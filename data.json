@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "28.11.2026, 12:03 Uhr",
+  "aktualisiert": "28.11.2026, 15:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -747,6 +747,17 @@
   "politik": {
     "welt": [
       {
+        "tag": "Asien",
+        "titel": "Taiwan-Kommunalwahl: KMT verteidigt Taipeh, Neu-Taipeh und Taoyuan, DPP erobert Taichung",
+        "warum": "Die chinafreundlichere Opposition hält den Norden (Chiang Wan-an in Taipeh mit 53,7 %), Präsident Lais DPP gewinnt Taichung nach acht Jahren KMT und Yilan hinzu und hält Kaohsiung und Tainan – kein klarer Denkzettel vor 2028.",
+        "quelle": "Focus Taiwan",
+        "url": "https://focustaiwan.tw/politics/202611285002",
+        "zeit": "28.11., 14:46",
+        "medien": [
+          "Focus Taiwan"
+        ]
+      },
+      {
         "tag": "Golf",
         "titel": "Kuwait bestellt Irans Botschafter ein und übergibt Protestnote",
         "warum": "Nach dem Drohnenangriff mit zwei toten italienischen Rheinmetall-Technikern verschärft sich der Ton am Golf, obwohl Teheran jede Beteiligung bestreitet.",
@@ -793,18 +804,6 @@
           "Reuters",
           "Al Jazeera",
           "AP"
-        ]
-      },
-      {
-        "tag": "Russland",
-        "titel": "Nordkorea setzt Militärhilfe für Russland laut ukrainischem Geheimdienst aus",
-        "warum": "Laut HUR stoppt Pjöngjang KN-23-Raketen und Granaten nach einem diplomatischen Streit; unabhängig nicht bestätigt.",
-        "quelle": "Kyiv Independent",
-        "url": "https://kyivindependent.com/north-korea-pauses-military-aid-to-russia-ukrainian-intelligence-says/",
-        "zeit": "26.11., 10:56",
-        "medien": [
-          "Kyiv Independent",
-          "Handelsblatt"
         ]
       }
     ],
@@ -4654,6 +4653,18 @@
       "lage": "Europa ringt um Geld und Sicherheit: Der EU-Gipfel scheiterte beim Haushalt 2028–2034 und beim Ukraine-Kredit, einigte sich aber auf die neue EZB-Spitze. Am Golf weitet sich der Krieg aus – mit Toten in Kuwait und Angriffen auf saudische Raffinerien.",
       "meldungen": [
         {
+          "tag": "Russland",
+          "titel": "Nordkorea setzt Militärhilfe für Russland laut ukrainischem Geheimdienst aus",
+          "warum": "Laut HUR stoppt Pjöngjang KN-23-Raketen und Granaten nach einem diplomatischen Streit; unabhängig nicht bestätigt.",
+          "quelle": "Kyiv Independent",
+          "url": "https://kyivindependent.com/north-korea-pauses-military-aid-to-russia-ukrainian-intelligence-says/",
+          "zeit": "26.11., 10:56",
+          "medien": [
+            "Kyiv Independent",
+            "Handelsblatt"
+          ]
+        },
+        {
           "tag": "EU",
           "titel": "Hernández de Cos wird EZB-Präsident",
           "warum": "Die Chefs einigten sich beim Gipfel auf den BIZ-Chef als Nachfolger Lagardes ab Februar.",
@@ -4735,17 +4746,6 @@
           "medien": [
             "Jerusalem Post",
             "New York Post"
-          ]
-        },
-        {
-          "titel": "EU legt 22. Sanktionspaket gegen Russland vor",
-          "warum": "Von der Leyen stellte das Paket vor; Selenskyj warnt zugleich vor neuen russischen Großangriffen, in Saporischschja starben in der Nacht zwei Menschen.",
-          "quelle": "Reuters",
-          "url": "https://www.reuters.com/world/russian-attack-kills-2-people-wounds-22-ukraines-zaporizhzhia-official-says-2026-11-24/",
-          "zeit": "24.11.",
-          "medien": [
-            "Reuters",
-            "Euronews"
           ]
         }
       ]
@@ -6010,7 +6010,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 28.11., 12:03 Uhr",
+    "stand": "Stand 28.11., 15:05 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -6373,18 +6373,17 @@
         "name": "Taiwanstraße",
         "stufe": 1,
         "seit": "1949",
-        "lage": "China hatte Anfang November mehr als 100 Marine- und Küstenwachschiffe rund um Taiwan zusammengezogen, ohne Manöver anzukündigen. Heute (28.11.) wählt Taiwan Bürgermeister und Kreischefs; die Wahl gilt als Stimmungstest für Präsident Lai vor 2028, Ergebnisse werden am Nachmittag deutscher Zeit erwartet.",
+        "lage": "China hatte Anfang November mehr als 100 Marine- und Küstenwachschiffe rund um Taiwan zusammengezogen, ohne Manöver anzukündigen. Bei den Kommunalwahlen am 28.11. hielt die KMT Taipeh, Neu-Taipeh und Taoyuan, die DPP von Präsident Lai eroberte Taichung und Yilan und hielt Kaohsiung und Tainan; ein Patt ohne klares Signal an Peking.",
         "meldungen": [
           {
             "tag": "Wahl",
-            "titel": "Taiwan wählt am 28. November Bürgermeister und Kreischefs",
-            "warum": "Die Nine-in-One-Wahlen gelten als Stimmungstest für Präsident Lai vor der Präsidentschaftswahl 2028.",
+            "titel": "Kommunalwahl: KMT hält den Norden, DPP gewinnt Taichung – vorläufig je 9 von 22 Kreisen",
+            "warum": "Ein ausgeglichenes Ergebnis nimmt Peking das Argument eines Erdrutschs gegen Lai; die KMT bleibt mit Chiang Wan-an und Lee Shu-chuan in den größten Städten stark.",
             "quelle": "Focus Taiwan",
-            "url": "https://focustaiwan.tw/politics/202510310018",
-            "zeit": "31.10.",
+            "url": "https://focustaiwan.tw/politics/202611285002",
+            "zeit": "28.11., 14:46",
             "medien": [
-              "Focus Taiwan",
-              "CSIS"
+              "Focus Taiwan"
             ]
           },
           {
@@ -6720,7 +6719,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Al Jazeera (14.11.), CBS News (24.11.); Stand 26.11."
   },
   "briefing": {
-    "stand": "28.11., 05:40 Uhr",
+    "stand": "28.11., 15:05 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
@@ -6881,13 +6880,13 @@
       },
       {
         "tag": "Politik",
-        "titel": "Taiwan wählt, Polen plant Flugverbotszone",
-        "text": "In Taiwan werden heute Bürgermeister und Kreischefs gewählt, Ergebnisse kommen am Nachmittag deutscher Zeit. Die Wahl gilt als Stimmungstest für Präsident Lai vor 2028, nachdem China Anfang November mehr als 100 Schiffe rund um die Insel zusammengezogen hatte.\n\nPolen will entlang der Grenze zur Ukraine und zu Belarus eine 30 bis 40 km breite Flugverbotszone einrichten, in der eindringende Objekte leichter abgeschossen werden können; sie soll Ende Dezember oder Anfang Januar gelten. Anlass sind russische Raketen, die zuletzt auf polnischem Gebiet niedergingen.",
+        "titel": "Taiwan-Wahl ohne Erdrutsch, Polen plant Flugverbotszone",
+        "text": "Taiwans Kommunalwahl endete ohne klaren Sieger: Die KMT verteidigte Taipeh (Chiang Wan-an, 53,7 %), Neu-Taipeh (Lee Shu-chuan, 51,2 %) und Taoyuan, die DPP von Präsident Lai eroberte Taichung nach acht Jahren KMT-Herrschaft und Yilan und hielt Kaohsiung und Tainan. Vorläufig steht es 9 zu 9 der 22 Kreise und Städte, Hualien muss womöglich nachgezählt werden. Für Peking fehlt damit das Signal eines Denkzettels gegen Lai vor der Präsidentschaftswahl 2028.\n\nPolen will entlang der Grenze zur Ukraine und zu Belarus eine 30 bis 40 km breite Flugverbotszone einrichten, in der eindringende Objekte leichter abgeschossen werden können; sie soll Ende Dezember oder Anfang Januar gelten. Anlass sind russische Raketen, die zuletzt auf polnischem Gebiet niedergingen.",
         "wirkung": [
           {
             "markt": "TSMC / Taiwan-Dollar",
-            "richtung": "unsicher",
-            "warum": "Ein klarer Sieg der chinakritischen Kräfte könnte Peking zu neuen Drohgebärden reizen; ein KMT-Erfolg eher beruhigen."
+            "richtung": "seitwaerts",
+            "warum": "Das Patt ändert weder die Regierung in Taipeh noch die Lage in der Taiwanstraße; zum Wochenstart dürfte das Ergebnis kaum bewegen."
           },
           {
             "markt": "Europäische Rüstungswerte",
@@ -6900,9 +6899,9 @@
             "warum": "Die Maßnahme ist defensiv und erhöht das Risiko kaum."
           }
         ],
-        "quelle": "Kyiv Post",
-        "url": "https://www.kyivpost.com/post/91383",
-        "zeit": "27.11."
+        "quelle": "Focus Taiwan",
+        "url": "https://focustaiwan.tw/politics/202611285002",
+        "zeit": "28.11., 14:46"
       }
     ],
     "begriffe": [
