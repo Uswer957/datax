@@ -1,7 +1,19 @@
 {
-  "aktualisiert": "29.11.2026, 12:03 Uhr",
+  "aktualisiert": "29.11.2026, 15:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Energie",
+        "titel": "OPEC+ einigt sich laut Delegierten grundsätzlich: Quoten bleiben im ersten Quartal 2027 unverändert",
+        "warum": "Der Streit um neue Basismengen (Irak will 6 statt 4,43 Mio. b/d) ist vertagt; für den Ölpreis zählt weiter vor allem die Lage in Hormus.",
+        "quelle": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+        "zeit": "29.11.",
+        "medien": [
+          "Bloomberg",
+          "Washington Post"
+        ]
+      },
       {
         "tag": "Anleihen",
         "titel": "S&P senkt Frankreichs Ausblick auf negativ, Rating bleibt bei A+",
@@ -72,17 +84,6 @@
         "medien": [
           "Reuters",
           "Kitco"
-        ]
-      },
-      {
-        "tag": "Technologie",
-        "titel": "Nvidia stoppt laut Bericht Serverlieferungen nach Malaysia, Singapur, Thailand und Indonesien",
-        "warum": "Grund sind neue US-Exportregeln gegen die Umleitung von KI-Chips nach China; Goldman erwartet zudem weitere Verkäufe systematischer Fonds von rund 100 Mrd. $.",
-        "quelle": "TradingKey",
-        "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey",
-        "zeit": "27.11.",
-        "medien": [
-          "TradingKey"
         ]
       },
       {
@@ -704,6 +705,18 @@
   "politik": {
     "welt": [
       {
+        "tag": "Nahost",
+        "titel": "Netanjahu und Eisenkot verhandeln zwei Stunden im Militärhauptquartier über Einheitsregierung",
+        "warum": "Netanjahu bietet Eisenkot den ersten Turnus als Regierungschef an; Eisenkots Mandat läuft diese Woche aus, parallel meldet seine Partei Fortschritte mit Bennett.",
+        "quelle": "Jerusalem Post",
+        "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916431",
+        "zeit": "29.11., 09:02",
+        "medien": [
+          "Jerusalem Post",
+          "Times of Israel"
+        ]
+      },
+      {
         "tag": "Europa",
         "titel": "Spanien wählt vorzeitig: PP vorn, Mehrheit nur mit Vox",
         "warum": "Sánchez hatte die Wahl im Oktober wegen der Wohnungskrise ausgerufen; 38,7 Mio. Wahlberechtigte, Wahllokale bis 20 Uhr, für die Mehrheit sind 176 von 350 Sitzen nötig.",
@@ -713,19 +726,6 @@
         "medien": [
           "Al Jazeera",
           "CNBC"
-        ]
-      },
-      {
-        "tag": "Nahost",
-        "titel": "Eisenkot stellt Netanjahu 24-Stunden-Frist für ernsthafte Gespräche über Einheitsregierung",
-        "warum": "Netanjahu hatte eine Rotation mit Eisenkot zuerst als Regierungschef angeboten; der Likud lag bei der Wahl rund 250.000 Stimmen vor Eisenkots Partei.",
-        "quelle": "Gulf News",
-        "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697",
-        "zeit": "29.11.",
-        "medien": [
-          "Gulf News",
-          "Haaretz",
-          "Times of Israel"
         ]
       },
       {
@@ -6602,17 +6602,17 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Al Jazeera (14.11.), CBS News (24.11.); Stand 26.11."
   },
   "briefing": {
-    "stand": "29.11., 12:03 Uhr",
+    "stand": "29.11., 15:03 Uhr",
     "saetze": [
       {
         "tag": "Energie",
-        "text": "Heute tagt OPEC+ (42. Ministerkonferenz, 69. JMMC): Erwartet wird laut Reuters-Quellen, dass die Förderziele bis Ende März 2027 unverändert bleiben – der Streit mit Irak (will 6 statt 4,43 Mio. b/d) wird wohl vertagt; Brent ging mit 95,44 $ ins Wochenende.",
-        "quelle": "Reuters",
-        "url": "https://www.dawn.com/news/2047238/opec-likely-to-roll-over-oil-output-targets-for-q1-as-capacity-disputes-persist-sources-say"
+        "text": "OPEC+ hat sich laut Delegierten grundsätzlich geeinigt, die Förderquoten im ersten Quartal 2027 unverändert zu lassen – der Streit mit Irak (will 6 statt 4,43 Mio. b/d) ist damit vertagt; Brent ging mit 95,44 $ ins Wochenende, der Handel öffnet heute Abend.",
+        "quelle": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say"
       },
       {
         "tag": "Politik",
-        "text": "Spanien wählt heute vorzeitig (Wahllokale 9 bis 20 Uhr, Ergebnis gegen Mitternacht): Umfragen sehen die konservative PP vorn, für 176 von 350 Sitzen bräuchte sie aber Vox – in Israel setzt Eisenkot Netanjahu eine 24-Stunden-Frist für ernsthafte Gespräche über eine Rotationsregierung.",
+        "text": "Spanien wählt heute vorzeitig (Wahllokale bis 20 Uhr, Ergebnis gegen Mitternacht), Umfragen sehen die PP vorn, aber nur mit Vox bei 176 Sitzen – in Israel trafen sich Netanjahu und Eisenkot zwei Stunden im Militärhauptquartier, nachdem Netanjahu ihm den ersten Turnus als Regierungschef angeboten hatte.",
         "quelle": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts"
       },
@@ -6638,13 +6638,13 @@
     "details": [
       {
         "tag": "Energie",
-        "titel": "OPEC+ heute: Verlängern statt Streiten",
-        "text": "Heute treffen sich die OPEC+-Minister zur 42. Ministerkonferenz und zum 69. Überwachungsausschuss (JMMC), zusätzlich beraten die sieben Länder mit freiwilligen Kürzungen. Eigentlich sollten erstmals neue, unabhängig geprüfte Basismengen für 2027 beschlossen werden; laut Reuters-Quellen läuft es aber darauf hinaus, die Förderziele mindestens bis Ende März 2027 unverändert zu lassen. Irak verlangt eine Basis von 6 Mio. b/d statt der Quote von 4,43 Mio. b/d (die IEA sieht seine Kapazität bei rund 4,9 Mio. b/d), auch Kasachstan will mehr.\n\nDer Markt steht zwischen zwei Kräften: Am Golf fehlen Mengen (durch Hormus fließt nur gut die Hälfte der Vorkriegsmenge, Katar verschifft im November laut Kpler nur rund 1,4 LNG-Ladungen am Tag, etwa halb so viel wie vor dem Krieg). Für 2027 erwarten Analysten dagegen ein deutliches Überangebot. Ein Ergebnis kommt voraussichtlich am Nachmittag oder Abend; Brent schloss Freitag bei 95,44 $.",
+        "titel": "OPEC+: Quoten bleiben, der Streit auch",
+        "text": "Die OPEC+-Minister haben sich laut Delegierten bei ihrem Treffen am Sonntag grundsätzlich darauf verständigt, die Förderquoten im ersten Quartal 2027 unverändert zu lassen. Eigentlich sollten erstmals neue, unabhängig geprüfte Basismengen für 2027 beschlossen werden; diese Frage wird nun vertagt. Irak verlangt eine Basis von 6 Mio. b/d statt der Quote von 4,43 Mio. b/d (die IEA sieht seine Kapazität bei rund 4,9 Mio. b/d), auch Kasachstan will mehr.\n\nDer Markt steht zwischen zwei Kräften: Am Golf fehlen Mengen (durch Hormus fließt nur gut die Hälfte der Vorkriegsmenge, Katar verschifft im November laut Kpler nur rund 1,4 LNG-Ladungen am Tag), für 2027 erwarten Analysten dagegen ein deutliches Überangebot. Die Verlängerung war erwartet; Brent schloss Freitag bei 95,44 $, der Terminhandel öffnet Sonntagabend.",
         "wirkung": [
           {
             "markt": "Brent",
-            "richtung": "unsicher",
-            "warum": "Reine Verlängerung bis März: eingepreist, eher seitwärts. Offener Streit oder Austrittsdrohung Iraks: fällt. Neue Angriffe am Golf: steigt."
+            "richtung": "seitwaerts",
+            "warum": "Die Verlängerung war eingepreist; Impulse kommen eher von neuen Angriffen am Golf (steigt) oder offenem Streit mit Irak (fällt)."
           },
           {
             "markt": "Öl- und Gaswerte (Shell, TotalEnergies)",
@@ -6662,14 +6662,14 @@
             "warum": "Halbierte LNG-Exporte aus Katar und leere EU-Speicher halten den Winterpreis hoch."
           }
         ],
-        "quelle": "Reuters",
-        "url": "https://www.dawn.com/news/2047238/opec-likely-to-roll-over-oil-output-targets-for-q1-as-capacity-disputes-persist-sources-say",
-        "zeit": "26.11."
+        "quelle": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+        "zeit": "29.11."
       },
       {
         "tag": "Politik",
         "titel": "Spanien wählt, Israel verhandelt über Rotation",
-        "text": "In Spanien finden heute vorgezogene Parlamentswahlen statt, die Ministerpräsident Sánchez im Oktober wegen der Wohnungskrise ausgerufen hatte. Rund 38,7 Mio. Menschen sind wahlberechtigt, die Wahllokale schließen um 20 Uhr; 2023 waren um 23:45 Uhr 99 % ausgezählt. Umfragen sehen die PP von Alberto Núñez Feijóo als stärkste Kraft, für die absolute Mehrheit (176 von 350 Sitzen) bräuchte sie aber die rechte Vox.\n\nIn Israel hat Netanjahu dem Oppositionsführer Gadi Eisenkot eine Einheitsregierung angeboten, in der Eisenkot zuerst Ministerpräsident wäre; Gespräche sind für Sonntag angesetzt. Für Märkte ist Spanien wichtiger: Das Land gehört zu den wachstumsstärksten im Euroraum, eine PP-Vox-Regierung würde Haushalts- und Energiepolitik verschieben.",
+        "text": "In Spanien finden heute vorgezogene Parlamentswahlen statt, die Ministerpräsident Sánchez im Oktober wegen der Wohnungskrise ausgerufen hatte. Rund 38,7 Mio. Menschen sind wahlberechtigt, die Wahllokale schließen um 20 Uhr; 2023 waren um 23:45 Uhr 99 % ausgezählt. Umfragen sehen die PP von Alberto Núñez Feijóo als stärkste Kraft, für die absolute Mehrheit (176 von 350 Sitzen) bräuchte sie aber die rechte Vox.\n\nIn Israel hat Netanjahu Oppositionsführer Gadi Eisenkot am Samstagabend eine Einheitsregierung angeboten, in der Eisenkot zuerst Ministerpräsident wäre. Eisenkot setzte eine 24-Stunden-Frist; am Sonntag trafen sich beide rund zwei Stunden im Militärhauptquartier Kirya in Tel Aviv, beginnend mit einem Sicherheitsbriefing. Parallel verhandelt Eisenkots Partei mit Bennett, Lapid und Liberman nennen das Angebot einen Trick. Eisenkots Mandat läuft diese Woche aus (Verlängerung um 14 Tage möglich). Für Märkte ist Spanien wichtiger: Eine PP-Vox-Regierung würde Haushalts- und Energiepolitik verschieben.",
         "wirkung": [
           {
             "markt": "IBEX 35 / spanische Banken",
@@ -6867,9 +6867,9 @@
     ]
   },
   "energie": {
-    "stand": "29.11. 12:03",
+    "stand": "29.11. 15:03",
     "oel": {
-      "lage": "Brent ging mit 95,44 $ (WTI 83,08 $) und rund +3 % Wochenplus ins Wochenende, gestützt durch Angriffe am Golf und Minen in Hormus. Heute (29.11.) tagt OPEC+: Laut Reuters-Quellen bleiben die Förderziele voraussichtlich bis Ende März 2027 unverändert, der Streit mit Irak über die Kapazitäten wird vertagt.",
+      "lage": "Brent ging mit 95,44 $ (WTI 83,08 $) und rund +3 % Wochenplus ins Wochenende, gestützt durch Angriffe am Golf und Minen in Hormus. OPEC+ hat sich am 29.11. laut Delegierten grundsätzlich auf unveränderte Quoten im ersten Quartal 2027 geeinigt, der Streit mit Irak über die Kapazitäten ist vertagt.",
       "foerderung": [
         {
           "land": "USA",
@@ -6941,8 +6941,8 @@
       ],
       "quelle": "Förderung: Rohöl 2025, Welt 84,4 Mio. b/d; Verbrauch: 2024 (EIA, Energy Institute Statistical Review 2026)",
       "opec": {
-        "stand": "Beschluss 1.11.",
-        "lage": "Die sieben Länder mit monatlichen Quoten ließen die Förderung im Dezember unverändert (3. Monat in Folge). Heute (29.11.) tagen die 42. Ministerkonferenz und der 69. JMMC; laut Reuters-Quellen sollen die Ziele mindestens bis März 2027 unverändert bleiben. Irak will eine Basis von 6 Mio. b/d statt 4,43 Mio. b/d, auch Kasachstan will mehr; die VAE sind seit 1.5.2026 nicht mehr dabei.",
+        "stand": "Treffen 29.11.",
+        "lage": "Die 42. Ministerkonferenz und der 69. JMMC einigten sich am 29.11. laut Delegierten (Bloomberg) grundsätzlich darauf, die Quoten im ersten Quartal 2027 unverändert zu lassen; neue Basismengen für 2027 sind vertagt. Irak will eine Basis von 6 Mio. b/d statt 4,43 Mio. b/d, auch Kasachstan will mehr; die VAE sind seit 1.5.2026 nicht mehr dabei.",
         "quoten": [
           {
             "land": "Saudi-Arabien",
@@ -7170,6 +7170,18 @@
     "news": [
       {
         "tag": "Öl",
+        "titel": "OPEC+ einigt sich laut Delegierten grundsätzlich: Quoten bleiben im ersten Quartal 2027 unverändert",
+        "warum": "Der Streit um neue Basismengen (Irak will 6 statt 4,43 Mio. b/d) ist vertagt; für den Ölpreis zählt weiter vor allem die Lage in Hormus.",
+        "quelle": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+        "zeit": "29.11.",
+        "medien": [
+          "Bloomberg",
+          "Washington Post"
+        ]
+      },
+      {
+        "tag": "Öl",
         "titel": "Iranische Marine: Öltanker trifft östlich der Straße von Hormus auf Seemine und gerät in Brand",
         "warum": "Schon der zweite gemeldete Minentreffer binnen drei Tagen – das Risiko für Tankerverkehr und Versicherungsprämien steigt am Tag des OPEC+-Treffens weiter.",
         "quelle": "Arab News",
@@ -7203,18 +7215,6 @@
         "medien": [
           "Reuters",
           "The National"
-        ]
-      },
-      {
-        "tag": "OPEC+",
-        "titel": "OPEC+ will Förderziele laut Insidern bis Ende März 2027 unverändert lassen",
-        "warum": "Der Streit über die neuen Kapazitätsbasen für 2027 soll am Sonntag vertagt werden.",
-        "quelle": "Reuters",
-        "url": "https://www.dawn.com/news/2047238/opec-likely-to-roll-over-oil-output-targets-for-q1-as-capacity-disputes-persist-sources-say",
-        "zeit": "26.11.",
-        "medien": [
-          "Reuters",
-          "Bloomberg"
         ]
       },
       {
