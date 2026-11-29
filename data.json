@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "29.11.2026, 09:03 Uhr",
+  "aktualisiert": "29.11.2026, 10:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -5894,7 +5894,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 29.11., 08:03 Uhr",
+    "stand": "Stand 29.11., 10:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -6102,6 +6102,19 @@
         "meldungen": [
           {
             "tag": "Hormus",
+            "titel": "Iranische Marine: Öltanker trifft östlich der Straße von Hormus auf Seemine und gerät in Brand",
+            "warum": "Schon der zweite gemeldete Minentreffer binnen drei Tagen – das Risiko für Tankerverkehr und Versicherungsprämien steigt am Tag des OPEC+-Treffens weiter.",
+            "quelle": "Arab News",
+            "url": "https://www.arabnews.com/middle-east/irans-navy-says-oil-tanker-on-fire-after-hitting-mine-east-of-hormuz-3012121",
+            "zeit": "29.11.",
+            "medien": [
+              "Arab News",
+              "Al Jazeera",
+              "Jerusalem Post"
+            ]
+          },
+          {
+            "tag": "Hormus",
             "titel": "Irans Armeechef Hatami: Straße von Hormus bleibt geschlossen, bis Teherans Bedingungen erfüllt sind",
             "warum": "Die Drohung zum Marinetag dämpft Hoffnungen auf eine baldige Öffnung; zugleich fing Saudi-Arabien eine weitere ballistische Rakete Richtung Riad ab.",
             "quelle": "Gulf News",
@@ -6145,18 +6158,6 @@
             "medien": [
               "Khaleej Times",
               "Al Jazeera"
-            ]
-          },
-          {
-            "tag": "Kuwait",
-            "titel": "Kuwait bestellt Irans Botschafter ein und übergibt Protestnote",
-            "warum": "Iran bestreitet den Drohnenangriff, bei dem zwei italienische Rheinmetall-Techniker starben.",
-            "quelle": "Khaleej Times",
-            "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-27-2026",
-            "zeit": "27.11., 15:52",
-            "medien": [
-              "Khaleej Times",
-              "Gulf News"
             ]
           }
         ]
@@ -6601,7 +6602,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Al Jazeera (14.11.), CBS News (24.11.); Stand 26.11."
   },
   "briefing": {
-    "stand": "29.11., 08:03 Uhr",
+    "stand": "29.11., 10:03 Uhr",
     "saetze": [
       {
         "tag": "Energie",
@@ -6617,9 +6618,9 @@
       },
       {
         "tag": "Konflikte",
-        "text": "Keine Entspannung am Golf: Irans Armeechef Hatami erklärt, Hormus bleibe geschlossen, bis Teherans Bedingungen erfüllt sind; Saudi-Arabien fing in der Nacht erneut eine ballistische Rakete Richtung Riad ab – für Brent zum OPEC+-Tag eher stützend.",
-        "quelle": "Gulf News",
-        "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
+        "text": "Keine Entspannung am Golf: Laut iranischer Marine geriet heute ein Öltanker östlich von Hormus nach einem Minentreffer in Brand, Armeechef Hatami erklärt die Meerenge bis zur Erfüllung von Teherans Bedingungen für geschlossen – für Brent zum OPEC+-Tag eher stützend.",
+        "quelle": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/irans-navy-says-oil-tanker-on-fire-after-hitting-mine-east-of-hormuz-3012121"
       },
       {
         "tag": "Zinsen",
@@ -6866,7 +6867,7 @@
     ]
   },
   "energie": {
-    "stand": "29.11. 07:03",
+    "stand": "29.11. 10:03",
     "oel": {
       "lage": "Brent ging mit 95,44 $ (WTI 83,08 $) und rund +3 % Wochenplus ins Wochenende, gestützt durch Angriffe am Golf und Minen in Hormus. Heute (29.11.) tagt OPEC+: Laut Reuters-Quellen bleiben die Förderziele voraussichtlich bis Ende März 2027 unverändert, der Streit mit Irak über die Kapazitäten wird vertagt.",
       "foerderung": [
@@ -7167,6 +7168,19 @@
       }
     ],
     "news": [
+      {
+        "tag": "Öl",
+        "titel": "Iranische Marine: Öltanker trifft östlich der Straße von Hormus auf Seemine und gerät in Brand",
+        "warum": "Schon der zweite gemeldete Minentreffer binnen drei Tagen – das Risiko für Tankerverkehr und Versicherungsprämien steigt am Tag des OPEC+-Treffens weiter.",
+        "quelle": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/irans-navy-says-oil-tanker-on-fire-after-hitting-mine-east-of-hormuz-3012121",
+        "zeit": "29.11.",
+        "medien": [
+          "Arab News",
+          "Al Jazeera",
+          "Jerusalem Post"
+        ]
+      },
       {
         "tag": "LNG",
         "titel": "Katar verschifft im November nur rund 1,4 LNG-Ladungen am Tag – halb so viel wie vor dem Krieg",
