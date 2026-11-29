@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "29.11.2026, 07:03 Uhr",
+  "aktualisiert": "29.11.2026, 08:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -717,15 +717,15 @@
       },
       {
         "tag": "Nahost",
-        "titel": "Netanjahu bietet Eisenkot die erste Amtszeit in einer Rotationsregierung an",
-        "warum": "Unter Druck schlägt der Regierungschef seinem Hauptrivalen eine Einheitsregierung vor, in der Eisenkot zuerst Ministerpräsident wäre; Gespräche am Sonntag.",
-        "quelle": "Haaretz",
-        "url": "https://www.haaretz.com/israel-news/2026-11-28/ty-article/.premium/netanyahu-proposes-rotational-agreement-with-eisenkot-serving-first-as-pm/000001a2-22ef-d809-adef-6befad4f0000",
-        "zeit": "28.11.",
+        "titel": "Eisenkot stellt Netanjahu 24-Stunden-Frist für ernsthafte Gespräche über Einheitsregierung",
+        "warum": "Netanjahu hatte eine Rotation mit Eisenkot zuerst als Regierungschef angeboten; der Likud lag bei der Wahl rund 250.000 Stimmen vor Eisenkots Partei.",
+        "quelle": "Gulf News",
+        "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697",
+        "zeit": "29.11.",
         "medien": [
-          "Times of Israel",
-          "CNN",
-          "Haaretz"
+          "Gulf News",
+          "Haaretz",
+          "Times of Israel"
         ]
       },
       {
@@ -5894,7 +5894,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 29.11., 07:03 Uhr",
+    "stand": "Stand 29.11., 08:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -6033,6 +6033,17 @@
         "lage": "Laut ISW (27.11.) rückt Russland nordöstlich von Charkiw und westlich von Huljajpole vor, die Ukraine gewinnt bei Kostjantyniwka–Druschkiwka, südlich von Dobropillja und bei Nowopawliwka Gelände; die Front bleibt insgesamt weitgehend stabil. Beide Seiten führen einen intensiven Drohnenkrieg gegen Energieanlagen und Raffinerien.",
         "meldungen": [
           {
+            "tag": "Luftkrieg",
+            "titel": "Russland greift in der Nacht mit 140 Drohnen an – 101 abgeschossen oder abgefangen, Treffer an 27 Orten",
+            "warum": "Laut ukrainischer Luftwaffe dauerte der Angriff am Morgen noch an; Startorte waren u. a. Orel, Millerowo, Donezk und die Krim.",
+            "quelle": "UA.News",
+            "url": "https://ua.news/en/war-vs-rf/ppo-vnochi-29-listopada-zbila-ta-podavila-101-zi-140-rosiiskikh-bezpilotnikiv",
+            "zeit": "29.11., 07:12",
+            "medien": [
+              "UA.News"
+            ]
+          },
+          {
             "tag": "Angriff",
             "titel": "Ukraine trifft Basis der Drohneneinheit „Rubicon“ in Berdjansk – laut Militär über 30 Tote",
             "warum": "Rund 107 km hinter der Front sollen eine Ausbildungsbasis und Drohnenlager zerstört worden sein.",
@@ -6078,18 +6089,6 @@
               "Kyiv Independent",
               "Ukrinform"
             ]
-          },
-          {
-            "tag": "Luftkrieg",
-            "titel": "Ukraine trifft Kautschukwerk in Jefremow, das laut Generalstab Iskander-Treibstoff herstellt",
-            "warum": "Dazu Angriffe auf die Raffinerie Slawjansk-Eko und eine Transneft-Station in Baschkortostan; Russland verschärft die Zensur über Schäden.",
-            "quelle": "ISW",
-            "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-27-2026",
-            "zeit": "27.11.",
-            "medien": [
-              "ISW",
-              "Kyiv Post"
-            ]
           }
         ]
       },
@@ -6101,6 +6100,17 @@
         "seit": "2026",
         "lage": "Seit dem Zusammenbruch der Waffenruhe im Juli blockieren die USA Irans Häfen (CENTCOM: 6 Schiffe gestoppt, 158 umgeleitet), Iran behauptet, die Blockade zu brechen, und meldet Minentreffer in Hormus. Der Krieg erfasst Saudi-Arabien: Houthis feuern auf Riad, die Koalition greift Sanaa an; Irans Rial fiel auf ein Rekordtief.",
         "meldungen": [
+          {
+            "tag": "Hormus",
+            "titel": "Irans Armeechef Hatami: Straße von Hormus bleibt geschlossen, bis Teherans Bedingungen erfüllt sind",
+            "warum": "Die Drohung zum Marinetag dämpft Hoffnungen auf eine baldige Öffnung; zugleich fing Saudi-Arabien eine weitere ballistische Rakete Richtung Riad ab.",
+            "quelle": "Gulf News",
+            "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697",
+            "zeit": "29.11.",
+            "medien": [
+              "Gulf News"
+            ]
+          },
           {
             "tag": "Saudi-Arabien",
             "titel": "Koalition fängt Houthi-Marschflugkörper Richtung Riad ab, in der Nacht auch eine ballistische Rakete",
@@ -6146,18 +6156,6 @@
             "zeit": "27.11., 15:52",
             "medien": [
               "Khaleej Times",
-              "Gulf News"
-            ]
-          },
-          {
-            "tag": "Kuwait",
-            "titel": "Araghchi nennt tödlichen Angriff in Kuwait „verdächtig“ – Trump sieht „Sieg in Reichweite“",
-            "warum": "Irans Außenminister spricht von einem „vorgefertigten Rezept für Krieg“ und bietet Kuwait Zusammenarbeit an; Trump gibt Teheran nach eigenen Worten noch eine Chance auf einen Deal.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/liveblog/2026/11/27/iran-war-live-irans-araghchi-calls-deadly-kuwait-attack-suspicious",
-            "zeit": "27.11.",
-            "medien": [
-              "Al Jazeera",
               "Gulf News"
             ]
           }
@@ -6603,7 +6601,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Al Jazeera (14.11.), CBS News (24.11.); Stand 26.11."
   },
   "briefing": {
-    "stand": "29.11., 07:03 Uhr",
+    "stand": "29.11., 08:03 Uhr",
     "saetze": [
       {
         "tag": "Energie",
@@ -6613,15 +6611,15 @@
       },
       {
         "tag": "Politik",
-        "text": "Spanien wählt heute vorzeitig (Wahllokale 9 bis 20 Uhr, Ergebnis gegen Mitternacht): Umfragen sehen die konservative PP vorn, für 176 von 350 Sitzen bräuchte sie aber Vox – in Israel bietet Netanjahu Rivale Eisenkot die erste Amtszeit in einer Rotation an.",
+        "text": "Spanien wählt heute vorzeitig (Wahllokale 9 bis 20 Uhr, Ergebnis gegen Mitternacht): Umfragen sehen die konservative PP vorn, für 176 von 350 Sitzen bräuchte sie aber Vox – in Israel setzt Eisenkot Netanjahu eine 24-Stunden-Frist für ernsthafte Gespräche über eine Rotationsregierung.",
         "quelle": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts"
       },
       {
         "tag": "Konflikte",
-        "text": "Saudi-Arabien und die Houthis beschießen sich gegenseitig: Riad fing am Samstag einen Marschflugkörper und in der Nacht eine ballistische Rakete ab, Houthi-Medien melden Angriffe auf Sanaa; CENTCOM weist Irans Behauptung zurück, die Blockade gebrochen zu haben (6 Schiffe gestoppt, 158 umgeleitet).",
-        "quelle": "CBS News",
-        "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+        "text": "Keine Entspannung am Golf: Irans Armeechef Hatami erklärt, Hormus bleibe geschlossen, bis Teherans Bedingungen erfüllt sind; Saudi-Arabien fing in der Nacht erneut eine ballistische Rakete Richtung Riad ab – für Brent zum OPEC+-Tag eher stützend.",
+        "quelle": "Gulf News",
+        "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
       },
       {
         "tag": "Zinsen",
@@ -6695,7 +6693,7 @@
       {
         "tag": "Konflikte",
         "titel": "Golf: Saudi-Houthi-Schlagabtausch, Streit um die Blockade",
-        "text": "Der Krieg greift auf Saudi-Arabien über: Die Koalition fing am Samstag einen Marschflugkörper Richtung Riad ab und meldete in der Nacht zum Sonntag eine weitere abgefangene ballistische Rakete; Houthi-Medien berichten von saudischen Angriffen auf Sanaa mit mindestens 13 Verletzten und von 11 toten Zivilisten in Taiz. Pakistan und die Türkei sicherten Riad bei einem Treffen der „Mekka-Allianz“ in Islamabad Unterstützung zu.\n\nIm Golf von Oman setzte die US-Marine ein weiteres Frachtschiff außer Gefecht, das Bandar Abbas verlassen hatte; CENTCOM zählt sechs gestoppte und 158 umgeleitete Schiffe und nennt iranische Angaben über gekaperte Tanker und einen Treffer auf die USS Abraham Lincoln falsch. Irans Rial fiel auf ein Rekordtief nahe 3 Mio. je Dollar.",
+        "text": "Irans Armeechef Amir Hatami sagte zum Marinetag am 29.11., die Straße von Hormus bleibe geschlossen, bis die Bedingungen Teherans erfüllt seien. In der Nacht fing die saudisch geführte Koalition erneut eine ballistische Rakete Richtung Riad ab, nachdem sie am Samstag bereits einen Marschflugkörper abgewehrt hatte.\n\nDer Krieg greift auf Saudi-Arabien über: Die Koalition fing am Samstag einen Marschflugkörper Richtung Riad ab und meldete in der Nacht zum Sonntag eine weitere abgefangene ballistische Rakete; Houthi-Medien berichten von saudischen Angriffen auf Sanaa mit mindestens 13 Verletzten und von 11 toten Zivilisten in Taiz. Pakistan und die Türkei sicherten Riad bei einem Treffen der „Mekka-Allianz“ in Islamabad Unterstützung zu.\n\nIm Golf von Oman setzte die US-Marine ein weiteres Frachtschiff außer Gefecht, das Bandar Abbas verlassen hatte; CENTCOM zählt sechs gestoppte und 158 umgeleitete Schiffe und nennt iranische Angaben über gekaperte Tanker und einen Treffer auf die USS Abraham Lincoln falsch. Irans Rial fiel auf ein Rekordtief nahe 3 Mio. je Dollar.",
         "wirkung": [
           {
             "markt": "Brent",
