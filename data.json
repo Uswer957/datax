@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "29.11.2026, 17:03 Uhr",
+  "aktualisiert": "29.11.2026, 18:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -1870,13 +1870,6 @@
           "naechste": [
             {
               "datum": "So 29.11.",
-              "zeit": "15:30",
-              "heim": "SC Freiburg",
-              "gast": "RB Leipzig",
-              "info": "11. Spieltag"
-            },
-            {
-              "datum": "So 29.11.",
               "zeit": "19:30",
               "heim": "Borussia Dortmund",
               "gast": "Bayer 04 Leverkusen",
@@ -1884,6 +1877,13 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "So 29.11.",
+              "heim": "SC Freiburg",
+              "gast": "RB Leipzig",
+              "ergebnis": "2:2",
+              "info": "11. Spieltag"
+            },
             {
               "datum": "Sa 28.11.",
               "heim": "SC Paderborn 07",
@@ -1931,13 +1931,6 @@
               "heim": "FC Augsburg",
               "gast": "1. FSV Mainz 05",
               "ergebnis": "3:1",
-              "info": "10. Spieltag"
-            },
-            {
-              "datum": "Sa 21.11.",
-              "heim": "Bayer 04 Leverkusen",
-              "gast": "SC Paderborn 07",
-              "ergebnis": "4:0",
               "info": "10. Spieltag"
             }
           ],
@@ -2122,30 +2115,36 @@
         ],
         "stand": "23.11.2026, 11. Spieltag (Everton – Brentford vom 23.11. noch nicht eingerechnet; Quelle: Standings Today)",
         "spiele": {
-          "naechste": [
+          "naechste": [],
+          "letzte": [
             {
               "datum": "So 29.11.",
-              "zeit": "15:05",
               "heim": "Sunderland",
               "gast": "Tottenham Hotspur",
+              "ergebnis": "0:2",
               "info": "12. Spieltag"
             },
             {
               "datum": "So 29.11.",
-              "zeit": "15:05",
               "heim": "FC Fulham",
               "gast": "AFC Bournemouth",
+              "ergebnis": "1:2",
               "info": "12. Spieltag"
             },
             {
               "datum": "So 29.11.",
-              "zeit": "15:05",
               "heim": "Crystal Palace",
               "gast": "Hull City",
+              "ergebnis": "2:3",
               "info": "12. Spieltag"
-            }
-          ],
-          "letzte": [
+            },
+            {
+              "datum": "So 29.11.",
+              "heim": "Brighton & Hove Albion",
+              "gast": "Newcastle United",
+              "ergebnis": "0:1",
+              "info": "12. Spieltag"
+            },
             {
               "datum": "So 29.11.",
               "heim": "FC Everton",
@@ -2172,34 +2171,6 @@
               "heim": "FC Liverpool",
               "gast": "Manchester United",
               "ergebnis": "4:0",
-              "info": "11. Spieltag"
-            },
-            {
-              "datum": "So 22.11.",
-              "heim": "Hull City",
-              "gast": "Brighton & Hove Albion",
-              "ergebnis": "2:0",
-              "info": "11. Spieltag"
-            },
-            {
-              "datum": "Sa 21.11.",
-              "heim": "Newcastle United",
-              "gast": "FC Arsenal",
-              "ergebnis": "2:2",
-              "info": "11. Spieltag"
-            },
-            {
-              "datum": "Sa 21.11.",
-              "heim": "Tottenham Hotspur",
-              "gast": "Ipswich Town",
-              "ergebnis": "2:0",
-              "info": "11. Spieltag"
-            },
-            {
-              "datum": "Sa 21.11.",
-              "heim": "FC Chelsea",
-              "gast": "Leeds United",
-              "ergebnis": "1:4",
               "info": "11. Spieltag"
             }
           ],
