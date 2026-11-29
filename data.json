@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "29.11.2026, 15:03 Uhr",
+  "aktualisiert": "29.11.2026, 17:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -2125,13 +2125,6 @@
           "naechste": [
             {
               "datum": "So 29.11.",
-              "zeit": "13:00",
-              "heim": "FC Everton",
-              "gast": "FC Liverpool",
-              "info": "12. Spieltag"
-            },
-            {
-              "datum": "So 29.11.",
               "zeit": "15:05",
               "heim": "Sunderland",
               "gast": "Tottenham Hotspur",
@@ -2153,6 +2146,13 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "So 29.11.",
+              "heim": "FC Everton",
+              "gast": "FC Liverpool",
+              "ergebnis": "1:1",
+              "info": "12. Spieltag"
+            },
             {
               "datum": "Sa 28.11.",
               "heim": "Manchester United",
@@ -2200,13 +2200,6 @@
               "heim": "FC Chelsea",
               "gast": "Leeds United",
               "ergebnis": "1:4",
-              "info": "11. Spieltag"
-            },
-            {
-              "datum": "Sa 21.11.",
-              "heim": "Coventry City",
-              "gast": "Crystal Palace",
-              "ergebnis": "3:2",
               "info": "11. Spieltag"
             }
           ],
@@ -2395,13 +2388,6 @@
           "naechste": [
             {
               "datum": "So 29.11.",
-              "zeit": "14:00",
-              "heim": "FC Valencia",
-              "gast": "CA Osasuna",
-              "info": "14. Spieltag"
-            },
-            {
-              "datum": "So 29.11.",
               "zeit": "16:15",
               "heim": "Deportivo La Coruña",
               "gast": "FC Barcelona",
@@ -2416,6 +2402,13 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "So 29.11.",
+              "heim": "FC Valencia",
+              "gast": "CA Osasuna",
+              "ergebnis": "1:1",
+              "info": "14. Spieltag"
+            },
             {
               "datum": "Sa 28.11.",
               "heim": "Real Madrid",
@@ -2463,13 +2456,6 @@
               "heim": "CA Osasuna",
               "gast": "Málaga CF",
               "ergebnis": "1:0",
-              "info": "13. Spieltag"
-            },
-            {
-              "datum": "So 22.11.",
-              "heim": "Racing Santander",
-              "gast": "Real Sociedad",
-              "ergebnis": "3:2",
               "info": "13. Spieltag"
             }
           ],
@@ -2658,20 +2644,6 @@
           "naechste": [
             {
               "datum": "So 29.11.",
-              "zeit": "12:30",
-              "heim": "Udinese",
-              "gast": "AC Florenz",
-              "info": "13. Spieltag"
-            },
-            {
-              "datum": "So 29.11.",
-              "zeit": "15:00",
-              "heim": "Sassuolo",
-              "gast": "SSC Neapel",
-              "info": "13. Spieltag"
-            },
-            {
-              "datum": "So 29.11.",
               "zeit": "18:00",
               "heim": "AS Rom",
               "gast": "Monza",
@@ -2686,6 +2658,20 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "So 29.11.",
+              "heim": "Sassuolo",
+              "gast": "SSC Neapel",
+              "ergebnis": "0:0",
+              "info": "13. Spieltag"
+            },
+            {
+              "datum": "So 29.11.",
+              "heim": "Udinese",
+              "gast": "AC Florenz",
+              "ergebnis": "1:0",
+              "info": "13. Spieltag"
+            },
             {
               "datum": "Sa 28.11.",
               "heim": "Inter Mailand",
@@ -2726,20 +2712,6 @@
               "heim": "Atalanta Bergamo",
               "gast": "Inter Mailand",
               "ergebnis": "4:4",
-              "info": "12. Spieltag"
-            },
-            {
-              "datum": "So 22.11.",
-              "heim": "AC Mailand",
-              "gast": "Frosinone",
-              "ergebnis": "5:1",
-              "info": "12. Spieltag"
-            },
-            {
-              "datum": "So 22.11.",
-              "heim": "Sassuolo",
-              "gast": "CFC Genua",
-              "ergebnis": "0:2",
               "info": "12. Spieltag"
             }
           ]
@@ -5894,7 +5866,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 29.11., 12:03 Uhr",
+    "stand": "Stand 29.11., 17:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -6102,6 +6074,18 @@
         "meldungen": [
           {
             "tag": "Hormus",
+            "titel": "Revolutionsgarden melden zwei Minentreffer an einem Tag: Tanker mit über 2 Mio. Barrel nahe Khasab getroffen",
+            "warum": "Nach iranischer Darstellung traf ein zweiter Tanker beim Verlassen der Meerenge eine Mine – unabhängig bestätigt ist das nicht, aber Versicherer und Reedereien dürften den Transit weiter meiden.",
+            "quelle": "AFP",
+            "url": "https://www.anews.com.tr/world/2026/11/29/two-tankers-hit-naval-mines-in-strait-of-hormuz",
+            "zeit": "29.11.",
+            "medien": [
+              "AFP",
+              "Arab News"
+            ]
+          },
+          {
+            "tag": "Hormus",
             "titel": "Iranische Marine: Öltanker trifft östlich der Straße von Hormus auf Seemine und gerät in Brand",
             "warum": "Schon der zweite gemeldete Minentreffer binnen drei Tagen – das Risiko für Tankerverkehr und Versicherungsprämien steigt am Tag des OPEC+-Treffens weiter.",
             "quelle": "Arab News",
@@ -6146,18 +6130,6 @@
             "medien": [
               "Gulf News",
               "CBS News"
-            ]
-          },
-          {
-            "tag": "Hormus",
-            "titel": "IRGC meldet erneuten Minentreffer an Tanker in Hormus, Iran feuert Warnschüsse auf US-F-16",
-            "warum": "Teheran droht, die US-Seeblockade zu brechen; Centcom meldet, ein Handelsschiff im Golf von Oman außer Gefecht gesetzt zu haben.",
-            "quelle": "Khaleej Times",
-            "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-27-2026",
-            "zeit": "27.11., 12:21",
-            "medien": [
-              "Khaleej Times",
-              "Al Jazeera"
             ]
           }
         ]
@@ -6602,11 +6574,11 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Al Jazeera (14.11.), CBS News (24.11.); Stand 26.11."
   },
   "briefing": {
-    "stand": "29.11., 15:03 Uhr",
+    "stand": "29.11., 17:03 Uhr",
     "saetze": [
       {
         "tag": "Energie",
-        "text": "OPEC+ hat sich laut Delegierten grundsätzlich geeinigt, die Förderquoten im ersten Quartal 2027 unverändert zu lassen – der Streit mit Irak (will 6 statt 4,43 Mio. b/d) ist damit vertagt; Brent ging mit 95,44 $ ins Wochenende, der Handel öffnet heute Abend.",
+        "text": "OPEC+ lässt die Förderquoten im ersten Quartal 2027 unverändert, die Erklärung der sieben Kernländer nennt laut Reuters aber keine Förderziele für 2027 – der Streit mit Irak (will 6 statt 4,43 Mio. b/d) ist vertagt; Brent ging mit 95,44 $ ins Wochenende, der Handel öffnet heute Abend.",
         "quelle": "Bloomberg",
         "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say"
       },
@@ -6618,9 +6590,9 @@
       },
       {
         "tag": "Konflikte",
-        "text": "Keine Entspannung am Golf: Laut iranischer Marine geriet heute ein Öltanker östlich von Hormus nach einem Minentreffer in Brand, Armeechef Hatami erklärt die Meerenge bis zur Erfüllung von Teherans Bedingungen für geschlossen – für Brent zum OPEC+-Tag eher stützend.",
-        "quelle": "Arab News",
-        "url": "https://www.arabnews.com/middle-east/irans-navy-says-oil-tanker-on-fire-after-hitting-mine-east-of-hormuz-3012121"
+        "text": "Keine Entspannung am Golf: Irans Revolutionsgarden melden heute zwei Minentreffer an Öltankern in Hormus, einer davon mit über 2 Mio. Barrel nahe Khasab, Armeechef Hatami erklärt die Meerenge bis zur Erfüllung von Teherans Bedingungen für geschlossen – Risiko für Brent zur Handelsöffnung heute Abend.",
+        "quelle": "AFP",
+        "url": "https://www.anews.com.tr/world/2026/11/29/two-tankers-hit-naval-mines-in-strait-of-hormuz"
       },
       {
         "tag": "Zinsen",
@@ -6867,9 +6839,9 @@
     ]
   },
   "energie": {
-    "stand": "29.11. 15:03",
+    "stand": "29.11. 17:03",
     "oel": {
-      "lage": "Brent ging mit 95,44 $ (WTI 83,08 $) und rund +3 % Wochenplus ins Wochenende, gestützt durch Angriffe am Golf und Minen in Hormus. OPEC+ hat sich am 29.11. laut Delegierten grundsätzlich auf unveränderte Quoten im ersten Quartal 2027 geeinigt, der Streit mit Irak über die Kapazitäten ist vertagt.",
+      "lage": "Brent ging mit 95,44 $ (WTI 83,08 $) und rund +3 % Wochenplus ins Wochenende; Iran meldet am Sonntag zwei Minentreffer an Tankern in Hormus, das stützt den Preis zur Handelsöffnung. OPEC+ lässt die Quoten im ersten Quartal 2027 unverändert, Förderziele für 2027 nennt die Erklärung nicht.",
       "foerderung": [
         {
           "land": "USA",
@@ -6942,7 +6914,7 @@
       "quelle": "Förderung: Rohöl 2025, Welt 84,4 Mio. b/d; Verbrauch: 2024 (EIA, Energy Institute Statistical Review 2026)",
       "opec": {
         "stand": "Treffen 29.11.",
-        "lage": "Die 42. Ministerkonferenz und der 69. JMMC einigten sich am 29.11. laut Delegierten (Bloomberg) grundsätzlich darauf, die Quoten im ersten Quartal 2027 unverändert zu lassen; neue Basismengen für 2027 sind vertagt. Irak will eine Basis von 6 Mio. b/d statt 4,43 Mio. b/d, auch Kasachstan will mehr; die VAE sind seit 1.5.2026 nicht mehr dabei.",
+        "lage": "Die 42. Ministerkonferenz und der 69. JMMC einigten sich am 29.11. laut Delegierten (Bloomberg) grundsätzlich darauf, die Quoten im ersten Quartal 2027 unverändert zu lassen; neue Basismengen für 2027 sind vertagt – die Erklärung der sieben Kernländer nennt laut Reuters keine Förderziele für 2027. Irak will eine Basis von 6 Mio. b/d statt 4,43 Mio. b/d, auch Kasachstan will mehr; die VAE sind seit 1.5.2026 nicht mehr dabei.",
         "quoten": [
           {
             "land": "Saudi-Arabien",
@@ -7181,16 +7153,27 @@
         ]
       },
       {
+        "tag": "OPEC+",
+        "titel": "Erklärung der sieben OPEC+-Kernländer nennt keine Förderziele für 2027",
+        "warum": "Alle Quoten laufen Ende 2026 aus – ohne neue Basismengen bleibt offen, wie viel Irak und Kasachstan ab 2027 fördern dürfen.",
+        "quelle": "Reuters",
+        "url": "https://www.dailysabah.com/business/energy/opec-skips-to-mention-any-2027-quotas-after-meeting",
+        "zeit": "29.11., 15:33",
+        "medien": [
+          "Reuters",
+          "Bloomberg"
+        ]
+      },
+      {
         "tag": "Öl",
-        "titel": "Iranische Marine: Öltanker trifft östlich der Straße von Hormus auf Seemine und gerät in Brand",
-        "warum": "Schon der zweite gemeldete Minentreffer binnen drei Tagen – das Risiko für Tankerverkehr und Versicherungsprämien steigt am Tag des OPEC+-Treffens weiter.",
-        "quelle": "Arab News",
-        "url": "https://www.arabnews.com/middle-east/irans-navy-says-oil-tanker-on-fire-after-hitting-mine-east-of-hormuz-3012121",
+        "titel": "Iran meldet zweiten Minentreffer an Öltanker in der Straße von Hormus",
+        "warum": "Zwei gemeldete Minentreffer an einem Tag verschärfen das Risiko für den Ölpreis, wenn der Handel heute Abend öffnet.",
+        "quelle": "AFP",
+        "url": "https://www.anews.com.tr/world/2026/11/29/two-tankers-hit-naval-mines-in-strait-of-hormuz",
         "zeit": "29.11.",
         "medien": [
-          "Arab News",
-          "Al Jazeera",
-          "Jerusalem Post"
+          "AFP",
+          "Arab News"
         ]
       },
       {
@@ -7238,19 +7221,6 @@
         "zeit": "27.11., 13:16",
         "medien": [
           "dpa"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "Houthis treffen saudische Raffinerie Jazan, Betrieb teilweise gestoppt",
-        "warum": "Nach Ras Tanura der zweite Angriff auf saudische Raffinerien binnen zwei Tagen.",
-        "quelle": "The New Arab",
-        "url": "https://www.newarab.com/news/iran-denies-deadly-kuwait-attack-houthis-target-saudi-refinery",
-        "zeit": "26.11., 17:55",
-        "medien": [
-          "Bloomberg",
-          "Khaleej Times",
-          "The National"
         ]
       }
     ]
