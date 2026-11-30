@@ -1,17 +1,53 @@
 {
-  "aktualisiert": "29.11.2026, 18:03 Uhr",
+  "aktualisiert": "30.11.2026, 05:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
-        "tag": "Energie",
-        "titel": "OPEC+ einigt sich laut Delegierten grundsätzlich: Quoten bleiben im ersten Quartal 2027 unverändert",
-        "warum": "Der Streit um neue Basismengen (Irak will 6 statt 4,43 Mio. b/d) ist vertagt; für den Ölpreis zählt weiter vor allem die Lage in Hormus.",
-        "quelle": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
-        "zeit": "29.11.",
+        "tag": "Politik",
+        "titel": "Spanien: PP und Vox gewinnen 184 von 350 Sitzen, Sánchez räumt Niederlage ein",
+        "warum": "Klare rechte Mehrheit statt Patt – positiv für den IBEX 35, offen bleibt, wie viel Ausgabenpolitik Vox durchsetzt.",
+        "quelle": "Politics Today",
+        "url": "https://www.politicstoday.org/spain-votes-in-pivotal-election-as-far-right-edges-closer-to-power",
+        "zeit": "30.11., 02:50",
         "medien": [
-          "Bloomberg",
-          "Washington Post"
+          "Reuters",
+          "Al Jazeera"
+        ]
+      },
+      {
+        "tag": "Energie",
+        "titel": "Brent fällt zum Wochenstart auf 94,94 $ und steuert auf rund −20 % im November zu",
+        "warum": "Erster Monatsverlust seit Juni; OPEC+ fand am Sonntag wegen Iraks Blockade keine Einigung über die Kapazitätsprüfung, Januar-Kontrakt verfällt heute.",
+        "quelle": "Reuters",
+        "url": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
+        "zeit": "30.11., 03:48",
+        "medien": [
+          "Reuters",
+          "Bloomberg"
+        ]
+      },
+      {
+        "tag": "Energie",
+        "titel": "Houthis melden Angriffe auf Hafen Dschidda und zwei saudische Gasanlagen",
+        "warum": "Bedroht die Exportroute über das Rote Meer, mit der Saudi-Arabien Hormus umgeht; Riad bestätigt keine Schäden.",
+        "quelle": "Reuters",
+        "url": "https://www.brecorder.com/news/40451269/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port",
+        "zeit": "30.11., 04:30",
+        "medien": [
+          "Reuters",
+          "Al Jazeera"
+        ]
+      },
+      {
+        "tag": "Geldpolitik",
+        "titel": "Verbraucher im Euroraum erwarten 3,5 % Inflation in zwölf Monaten – EZB-Erhöhung am 17.12. fast sicher",
+        "warum": "Steigende Inflationserwartungen stützen die Falken vor der HVPI-Schnellschätzung am Dienstag (Konsens 3,9 %).",
+        "quelle": "Reuters",
+        "url": "https://whbl.com/2026/11/27/euro-zone-consumers-sharply-increase-inflation-expectation-ecb-survey-shows/",
+        "zeit": "27.11.",
+        "medien": [
+          "Reuters",
+          "Bloomberg"
         ]
       },
       {
@@ -37,41 +73,6 @@
         "medien": [
           "Reuters",
           "JBizNews"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "Chipwerte haussieren: Halbleiterindex SOX +4,7 %, SanDisk +16 %, Micron +7,6 % – Anthropic-Aktie +11 %",
-        "warum": "Speicherhersteller profitieren von knappen Kapazitäten; Anthropic legte nach Angaben zu deutlich effizienterer Claude-Infrastruktur zu.",
-        "quelle": "TradingKey",
-        "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey",
-        "zeit": "27.11.",
-        "medien": [
-          "TradingKey"
-        ]
-      },
-      {
-        "tag": "Energie",
-        "titel": "Brent fällt am Freitag 1,2 % auf 95,44 $, schafft aber das erste Wochenplus im November",
-        "warum": "Angriffe auf Tanker und saudische Anlagen stützen, das erwartete Überangebot 2027 bremst; am Sonntag entscheidet OPEC+ über die Quoten.",
-        "quelle": "Reuters",
-        "url": "https://www.asiaone.com/money/oil-notches-first-weekly-gain-november-supply-fears",
-        "zeit": "28.11., 04:48",
-        "medien": [
-          "Reuters",
-          "The National"
-        ]
-      },
-      {
-        "tag": "Zinsen",
-        "titel": "US-Rendite 10 J. steigt auf 4,94 %, Zinskurve so flach wie seit Februar nicht",
-        "warum": "Zweijährige bei 4,72 % (+7 bp in der Woche): Der Markt preist zwei Fed-Erhöhungen bis März voll ein; Dollar-Index 104,0.",
-        "quelle": "Stocktwits",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/weekly-spread-shaped-us-treasury-235226152.html",
-        "zeit": "28.11., 00:52",
-        "medien": [
-          "Stocktwits",
-          "Reuters"
         ]
       },
       {
@@ -203,7 +204,7 @@
     ],
     "renditen_stand": "Stand 29.11., 05:03 Uhr (Wochenende): USA Schluss 27.11. (Stocktwits/Yahoo Finance), übrige Schlusskurse 24./25.11. (Trading Economics)",
     "watchlist": {
-      "stand": "Stand 29.11., 05:03 Uhr (Wochenende; nächster Handelstag Mo 30.11.)",
+      "stand": "Stand 30.11., 05:03 Uhr",
       "maerkte": [
         {
           "markt": "USA",
@@ -212,27 +213,27 @@
             {
               "name": "Nvidia",
               "symbol": "NASDAQ:NVDA",
-              "grund": "Stoppt laut Bericht Serverlieferungen nach Südostasien wegen neuer US-Exportregeln – Belastungsprobe nach der Chip-Rally."
+              "grund": "Stoppt laut Bericht Serverlieferungen nach Südostasien wegen neuer US-Exportregeln – Belastungsprobe nach der Chip-Rally der Vorwoche."
             },
             {
               "name": "Micron",
               "symbol": "NASDAQ:MU",
-              "grund": "Speicherwerte führten die Black-Friday-Rally an (+7,6 %), Halbleiterindex +4,7 % mit allen 30 Werten im Plus."
-            },
-            {
-              "name": "SanDisk",
-              "symbol": "NASDAQ:SNDK",
-              "grund": "Stärkster Speicherwert am Freitag mit fast +16 %."
+              "grund": "Speicherwerte führten die Black-Friday-Rally an (+7,6 %); zeigt, ob die Erholung der Chipwerte trägt."
             },
             {
               "name": "CrowdStrike",
               "symbol": "NASDAQ:CRWD",
-              "grund": "Legt am Di 1.12. nachbörslich Zahlen zum 3. Quartal vor."
+              "grund": "Legt am Di 1.12. nach Börsenschluss Zahlen zum 3. Geschäftsquartal vor."
             },
             {
               "name": "Salesforce",
               "symbol": "NYSE:CRM",
               "grund": "Zahlen am Mi 2.12. nachbörslich: Konsens EPS 3,44 $ bei rund 11,5 Mrd. $ Umsatz, Optionen preisen etwa ±10 % ein."
+            },
+            {
+              "name": "ExxonMobil",
+              "symbol": "NYSE:XOM",
+              "grund": "Größter Ölwert des Index; Brent steuert auf rund −20 % im November zu, OPEC+ ohne Einigung über 2027."
             },
             {
               "name": "Tesla",
@@ -246,24 +247,24 @@
           "gewicht": "ca. 13 %",
           "titel": [
             {
-              "name": "Rheinmetall",
-              "symbol": "XETR:RHM",
-              "grund": "Neues Umsatzziel 2030 von 33 bis 37 Mrd. € und Tod zweier Techniker der Tochter in Kuwait."
+              "name": "Banco Santander",
+              "symbol": "BME:SAN",
+              "grund": "Größte Bank Spaniens reagiert als erstes auf den Wahlsieg von PP und Vox; schon am Freitag +4,4 %."
             },
             {
-              "name": "SAP",
-              "symbol": "XETR:SAP",
-              "grund": "Berichte über möglichen Abbau von mehr als 10.000 Stellen und einen IT-Sicherheitsvorfall."
+              "name": "Iberdrola",
+              "symbol": "BME:IBE",
+              "grund": "Spaniens größter Versorger; eine Rechtsregierung könnte Energie- und Klimapolitik neu ausrichten."
             },
             {
               "name": "MTU Aero Engines",
               "symbol": "XETR:MTX",
-              "grund": "Kapitalmarkttag am Mo 30.11.; Airlines leiden unter dem Kerosinpreis-Schock des Iran-Kriegs."
+              "grund": "Kapitalmarkttag heute; der fallende Kerosinpreis entlastet die Airline-Kunden."
             },
             {
-              "name": "Aurubis",
-              "symbol": "XETR:NDA",
-              "grund": "Jahreszahlen 2025/26 am Mi 2.12."
+              "name": "Rheinmetall",
+              "symbol": "XETR:RHM",
+              "grund": "Neues Umsatzziel 2030 von 33 bis 37 Mrd. €; Selenskyjs Signal zu einer Waffenruhe an der jetzigen Front ist ein Test für Rüstungswerte."
             }
           ]
         },
@@ -274,7 +275,7 @@
             {
               "name": "Toyota",
               "symbol": "NYSE:TM",
-              "grund": "Größter Wert Japans; reagiert auf den Yen, der gegenüber dem Dollar zuletzt nachgab."
+              "grund": "Größter Wert Japans; reagiert auf den Yen und die BoJ-Spekulation vor dem 18.12."
             },
             {
               "name": "Mitsubishi UFJ",
@@ -290,19 +291,19 @@
             {
               "name": "TSMC",
               "symbol": "NYSE:TSM",
-              "grund": "Profitiert von der Chip-Rally; Taiwan wählt am Samstag Bürgermeister und Kreischefs."
+              "grund": "Größter Chipfertiger, Gradmesser für die KI-Nachfrage vor den Broadcom-Zahlen am 9.12."
             },
             {
               "name": "Alibaba",
               "symbol": "NYSE:BABA",
-              "grund": "Schwergewicht Chinas; am Montag früh kommen die offiziellen Einkaufsmanagerindizes (Konsens 49,4)."
+              "grund": "Schwergewicht Chinas; heute früh kamen die offiziellen Einkaufsmanagerindizes für November."
             }
           ]
         }
       ]
     },
     "notenbanken": {
-      "stand": "Markterwartung 27.11., 22:00 Uhr",
+      "stand": "Markterwartung 27.11., 13:00 Uhr",
       "banken": [
         {
           "kuerzel": "Fed",
@@ -331,16 +332,16 @@
           "szenarien": [
             {
               "was": "+25 bp",
-              "p": 82
+              "p": 94
             },
             {
               "was": "Halten",
-              "p": 18
+              "p": 6
             }
           ],
-          "notiz": "EU-Gipfel bestimmt Pablo Hernández de Cos zum Nachfolger von Lagarde (ab Februar), Brunnermeier wird Chefvolkswirt. Laut Protokoll hätte schon im Oktober eine große Zahl der Ratsmitglieder eine Erhöhung mitgetragen; Reuters-Umfrage erwartet 2,75 % am 17.12.",
-          "quelle": "WatchTower, 24.11.",
-          "url": "https://watchtowerterminal.com/ecb-preview-december-2026/"
+          "notiz": "Geldmarkt preist die dritte Erhöhung 2026 auf 2,75 % zu rund 94 % ein, alle 71 von Reuters befragten Ökonomen erwarten sie; Ratsmitglied Dolenc hält zwei Schritte für nicht genug. Für März sehen Derivate rund 54 %. Ab Februar führt Pablo Hernández de Cos die EZB.",
+          "quelle": "Geldmarkt laut ROIC News, 27.11.",
+          "url": "https://www.roic.ai/news/ecbs-dolenc-two-hikes-not-enough-to-tame-inflation-11-27-2026"
         },
         {
           "kuerzel": "BoE",
@@ -384,7 +385,7 @@
       ]
     },
     "kalender": {
-      "stand": "29.11., 05:03 Uhr",
+      "stand": "30.11., 05:03 Uhr",
       "termine": [
         {
           "zeit": "2026-11-30T02:30:00+01:00",
@@ -411,7 +412,8 @@
           "was": "Verbraucherpreise Nov. (vorl., J/J)",
           "prognose": null,
           "vorher": "2,8 %",
-          "ist": null
+          "ist": null,
+          "lesart": "Erster Hinweis auf den HVPI am Dienstag; Oktober 2,8 %."
         },
         {
           "zeit": "2026-11-30T15:45:00+01:00",
@@ -436,10 +438,10 @@
           "land": "EZ",
           "wichtig": 3,
           "was": "HVPI-Schnellschätzung Nov. (J/J)",
-          "prognose": "4,0 %",
+          "prognose": "3,9 %",
           "vorher": "4,0 %",
           "ist": null,
-          "lesart": "Über 4,0 % festigt die EZB-Erhöhung am 17.12., darunter steigt die Hoffnung auf das Ende der Erhöhungen."
+          "lesart": "Konsens laut Trading Economics 3,9 %; Frankreich (3,2 %) und Spanien (4,1 %) lagen unter den Prognosen. Über 4,0 % festigt die EZB-Erhöhung am 17.12. und Spekulation auf März, darunter steigt die Hoffnung auf das Ende des Zyklus."
         },
         {
           "zeit": "2026-12-01T16:00:00+01:00",
@@ -535,7 +537,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "29.11., 05:03 Uhr",
+      "stand": "30.11., 05:03 Uhr",
       "termine": [
         {
           "zeit": "2026-11-30T10:30:00+01:00",
@@ -585,7 +587,7 @@
           "prognose": null,
           "vorher": null,
           "ist": null,
-          "lesart": "Telefonkonferenz 23:00 Uhr."
+          "lesart": "Nach US-Börsenschluss; Telefonkonferenz 23:00 Uhr Berliner Zeit (14:00 Uhr Pazifikzeit)."
         },
         {
           "zeit": "2026-12-02T07:00:00+01:00",
@@ -705,40 +707,39 @@
   "politik": {
     "welt": [
       {
-        "tag": "Nahost",
-        "titel": "Netanjahu und Eisenkot verhandeln zwei Stunden im Militärhauptquartier über Einheitsregierung",
-        "warum": "Netanjahu bietet Eisenkot den ersten Turnus als Regierungschef an; Eisenkots Mandat läuft diese Woche aus, parallel meldet seine Partei Fortschritte mit Bennett.",
-        "quelle": "Jerusalem Post",
-        "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916431",
-        "zeit": "29.11., 09:02",
+        "tag": "Spanien",
+        "titel": "Spanien: PP und Vox holen 184 Sitze, Sánchez gesteht Niederlage ein",
+        "warum": "Nach acht Jahren endet die sozialistische Regierung; Feijóo braucht Vox, das Parlament tritt am 23.12. zusammen.",
+        "quelle": "Politics Today",
+        "url": "https://www.politicstoday.org/spain-votes-in-pivotal-election-as-far-right-edges-closer-to-power",
+        "zeit": "30.11., 02:50",
         "medien": [
-          "Jerusalem Post",
-          "Times of Israel"
-        ]
-      },
-      {
-        "tag": "Europa",
-        "titel": "Spanien wählt vorzeitig: PP vorn, Mehrheit nur mit Vox",
-        "warum": "Sánchez hatte die Wahl im Oktober wegen der Wohnungskrise ausgerufen; 38,7 Mio. Wahlberechtigte, Wahllokale bis 20 Uhr, für die Mehrheit sind 176 von 350 Sitzen nötig.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts",
-        "zeit": "27.11.",
-        "medien": [
-          "Al Jazeera",
-          "CNBC"
-        ]
-      },
-      {
-        "tag": "Golf",
-        "titel": "Saudi-Arabien fängt Houthi-Marschflugkörper auf Riad ab, Angriffe auf Sanaa",
-        "warum": "Der Krieg erreicht die saudische Hauptstadt; Pakistan und die Türkei sichern Riad Unterstützung zu.",
-        "quelle": "CBS News",
-        "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
-        "zeit": "28.11., 11:26",
-        "medien": [
-          "CBS News",
           "Reuters",
           "Al Jazeera"
+        ]
+      },
+      {
+        "tag": "Israel",
+        "titel": "Eisenkot nach Treffen mit Netanjahu: keine Einheitsregierung in Sicht",
+        "warum": "Eisenkot bleibt bei seinen Oppositionspartnern, weitere Treffen sind nicht geplant; seine Frist zur Regierungsbildung läuft am 6.12. ab.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu",
+        "zeit": "29.11., 21:16",
+        "medien": [
+          "Al Jazeera",
+          "AP"
+        ]
+      },
+      {
+        "tag": "Ukraine",
+        "titel": "Selenskyj: Ukraine zu Waffenruhe entlang der aktuellen Front bereit",
+        "warum": "Signal an Washington und Moskau, während Russland in einer Woche über 3.500 Drohnen, Bomben und Raketen einsetzte.",
+        "quelle": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
+        "zeit": "29.11., 11:25",
+        "medien": [
+          "Kyiv Independent",
+          "Reuters"
         ]
       },
       {
@@ -754,14 +755,15 @@
       },
       {
         "tag": "Golf",
-        "titel": "Kuwait bestellt Irans Botschafter ein und übergibt Protestnote",
-        "warum": "Nach dem Drohnenangriff mit zwei toten italienischen Rheinmetall-Technikern verschärft sich der Ton am Golf, obwohl Teheran jede Beteiligung bestreitet.",
-        "quelle": "Khaleej Times",
-        "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-27-2026",
-        "zeit": "27.11., 15:52",
+        "titel": "Saudi-Arabien fängt Houthi-Marschflugkörper auf Riad ab, Angriffe auf Sanaa",
+        "warum": "Der Krieg erreicht die saudische Hauptstadt; Pakistan und die Türkei sichern Riad Unterstützung zu.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+        "zeit": "28.11., 11:26",
         "medien": [
-          "Khaleej Times",
-          "Gulf News"
+          "CBS News",
+          "Reuters",
+          "Al Jazeera"
         ]
       }
     ],
@@ -825,6 +827,19 @@
     ],
     "deutschland": [
       {
+        "tag": "Rente",
+        "titel": "Union verlangt Korrekturen an Schweitzers Rentenkonzept – Klingbeil: „kluger Kompromiss“",
+        "warum": "Frei sieht eine Milliardenlücke, Kanzleramtschefin Warken keine Verständigung; Merz will Kernpunkte vor Weihnachten im Kabinett.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/deutschland/zukunft-der-altersversorgung-union-verlangt-von-schweitzer-korrekturen-am-rentenkonzept/100273545.html",
+        "zeit": "29.11., 19:49",
+        "medien": [
+          "Handelsblatt",
+          "dpa",
+          "Tagesspiegel"
+        ]
+      },
+      {
         "tag": "Koalition",
         "titel": "Rentenstreit: Union spricht von „Katastrophe“, SPD blockiert Arbeitszeit-Flexibilisierung",
         "warum": "Nach Schweitzers unabgestimmtem 287-Seiten-Entwurf zur Rente nach 45 Jahren wächst der Ärger in der Unionsfraktion; Frei: „Wir sind nicht bei ‚Wünsch dir was‘“.",
@@ -847,18 +862,6 @@
           "ZDFheute",
           "Handelsblatt",
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Rente",
-        "titel": "Arbeitsminister Schweitzer legt eigenen Entwurf zur „Rente mit 63“ vor – Union spricht von Eskalation",
-        "warum": "Der 287-Seiten-Entwurf erhält die Rente nach 45 Jahren, verschärft aber den Zugang ab 2029 und koppelt das Rentenalter an die Lebenserwartung; das Kanzleramt sieht keine Einigung.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/deutschland/rentenreform-schweitzer-legt-neuen-gesetzentwurf-vor-union-laeuft-sturm/100273340.html",
-        "zeit": "27.11., 15:35",
-        "medien": [
-          "Handelsblatt",
-          "ZDFheute"
         ]
       },
       {
@@ -886,14 +889,19 @@
     ],
     "termine": [
       {
-        "datum": "29.11.",
-        "was": "Spanien: vorgezogene Parlamentswahl",
-        "art": "Wahl"
+        "datum": "06.12.",
+        "was": "Israel: Frist für Eisenkots Regierungsbildung",
+        "art": "Regierungsbildung"
       },
       {
         "datum": "07.12.",
         "was": "Alaska: neuer Gouverneur tritt sein Amt an (Parteiwechsel)",
         "art": "Amtsantritt"
+      },
+      {
+        "datum": "23.12.",
+        "was": "Spanien: neues Parlament tritt zusammen, danach Wahl des Ministerpräsidenten",
+        "art": "Regierungsbildung"
       },
       {
         "datum": "03.01.",
@@ -918,11 +926,6 @@
       {
         "datum": "18.04.",
         "was": "Landtagswahl Schleswig-Holstein",
-        "art": "Landtagswahl"
-      },
-      {
-        "datum": "25.04.",
-        "was": "Landtagswahl Nordrhein-Westfalen",
         "art": "Landtagswahl"
       }
     ],
@@ -1708,22 +1711,22 @@
         "name": "Bundesliga",
         "schlagzeilen": [
           {
+            "titel": "Leverkusen gewinnt 2:1 in Dortmund – BVB bleibt trotzdem knapp Tabellenführer",
+            "quelle": "Depor",
+            "url": "https://depor.com/resultados/2026-11-29/",
+            "zeit": "29.11."
+          },
+          {
+            "titel": "Augsburg siegt 4:0 in Hoffenheim, Freiburg und Leipzig trennen sich 2:2",
+            "quelle": "Depor",
+            "url": "https://depor.com/resultados/2026-11-29/",
+            "zeit": "29.11."
+          },
+          {
             "titel": "Wahnsinn in Bremen: Füllkrug rettet Werder in der Nachspielzeit ein 3:3 gegen Gladbach",
             "quelle": "t-online",
             "url": "https://www.t-online.de/sport/fussball/bundesliga/id_101550464/bundesliga-wahnsinn-in-bremen-fuellkrug-rettet-werder-gegen-gladbach.html",
             "zeit": "27.11., 22:30"
-          },
-          {
-            "titel": "Werder Bremen gewinnt Nordderby 4:0 gegen den HSV",
-            "warum": "Bremen klettert auf Rang 6, der HSV rutscht ins untere Mittelfeld.",
-            "quelle": "Sky Sport",
-            "url": "https://sport.sky.de/fussball/bremen-vs-hamburg/spielbericht/563398"
-          },
-          {
-            "titel": "Augsburg beendet Krise, Mainz stürzt ab",
-            "warum": "Sieg im direkten Duell, Mainz fällt auf Platz 13.",
-            "quelle": "Sky Sport",
-            "url": "https://sport.sky.de/fussball/augsburg-vs-mainz/spielbericht/563394"
           }
         ],
         "tabellen": [
@@ -1739,148 +1742,218 @@
               [
                 "1",
                 "Borussia Dortmund",
-                "10",
-                "+10",
+                "11",
+                "+9",
                 "24"
               ],
               [
                 "2",
                 "FC Bayern München",
-                "10",
+                "11",
                 "+20",
-                "22"
+                "23"
               ],
               [
                 "3",
                 "SC Freiburg",
-                "10",
+                "11",
                 "+11",
-                "22"
+                "23"
               ],
               [
                 "4",
                 "RB Leipzig",
-                "10",
+                "11",
                 "+18",
-                "21"
+                "22"
               ],
               [
                 "5",
                 "Bayer 04 Leverkusen",
-                "10",
-                "+7",
-                "19"
+                "11",
+                "+8",
+                "22"
               ],
               [
                 "6",
                 "Werder Bremen",
-                "10",
+                "11",
                 "+6",
-                "18"
+                "19"
               ],
               [
                 "7",
                 "Eintracht Frankfurt",
-                "10",
+                "11",
                 "-4",
-                "15"
+                "16"
               ],
               [
                 "8",
+                "FC Augsburg",
+                "11",
+                "+6",
+                "15"
+              ],
+              [
+                "9",
                 "VfB Stuttgart",
+                "11",
+                "0",
+                "14"
+              ],
+              [
                 "10",
+                "1. FC Köln",
+                "11",
+                "+1",
+                "13"
+              ],
+              [
+                "11",
+                "SC Paderborn 07",
+                "11",
                 "0",
                 "13"
               ],
               [
-                "9",
-                "SV Elversberg",
-                "10",
+                "12",
+                "1. FSV Mainz 05",
+                "11",
                 "-2",
                 "13"
               ],
               [
-                "10",
-                "FC Augsburg",
-                "10",
-                "+2",
-                "12"
-              ],
-              [
-                "11",
-                "TSG Hoffenheim",
-                "10",
-                "-2",
-                "12"
-              ],
-              [
-                "12",
-                "Hamburger SV",
-                "10",
-                "-14",
-                "12"
-              ],
-              [
                 "13",
-                "1. FSV Mainz 05",
-                "10",
-                "-3",
-                "10"
+                "SV Elversberg",
+                "11",
+                "-7",
+                "13"
               ],
               [
                 "14",
-                "1. FC Köln",
-                "10",
-                "-4",
-                "10"
+                "Hamburger SV",
+                "11",
+                "-14",
+                "13"
               ],
               [
                 "15",
-                "SC Paderborn 07",
-                "10",
-                "-7",
-                "10"
+                "TSG Hoffenheim",
+                "11",
+                "-6",
+                "12"
               ],
               [
                 "16",
                 "FC Schalke 04",
-                "10",
-                "-6",
+                "11",
+                "-13",
                 "7"
               ],
               [
                 "17",
                 "1. FC Union Berlin",
-                "10",
-                "-18",
+                "11",
+                "-19",
                 "7"
               ],
               [
                 "18",
                 "Borussia Mönchengladbach",
-                "10",
+                "11",
                 "-14",
-                "4"
+                "5"
               ]
             ]
           }
         ],
-        "stand": "22.11.2026, nach dem 10. Spieltag (Quelle: Sky Sport)",
+        "stand": "29.11.2026, nach dem 11. Spieltag (Quellen: kicker, Depor)",
         "spiele": {
           "naechste": [
             {
-              "datum": "So 29.11.",
-              "zeit": "19:30",
-              "heim": "Borussia Dortmund",
-              "gast": "Bayer 04 Leverkusen",
-              "info": "11. Spieltag"
+              "datum": "Fr 04.12.",
+              "zeit": "20:30",
+              "heim": "FC Bayern München",
+              "gast": "SC Paderborn 07",
+              "info": "12. Spieltag"
+            },
+            {
+              "datum": "Sa 05.12.",
+              "zeit": "15:30",
+              "heim": "RB Leipzig",
+              "gast": "1. FSV Mainz 05",
+              "info": "12. Spieltag"
+            },
+            {
+              "datum": "Sa 05.12.",
+              "zeit": "15:30",
+              "heim": "Bayer 04 Leverkusen",
+              "gast": "Borussia Mönchengladbach",
+              "info": "12. Spieltag"
+            },
+            {
+              "datum": "Sa 05.12.",
+              "zeit": "15:30",
+              "heim": "SC Freiburg",
+              "gast": "TSG Hoffenheim",
+              "info": "12. Spieltag"
+            },
+            {
+              "datum": "Sa 05.12.",
+              "zeit": "15:30",
+              "heim": "FC Augsburg",
+              "gast": "1. FC Köln",
+              "info": "12. Spieltag"
+            },
+            {
+              "datum": "Sa 05.12.",
+              "zeit": "15:30",
+              "heim": "1. FC Union Berlin",
+              "gast": "Hamburger SV",
+              "info": "12. Spieltag"
+            },
+            {
+              "datum": "Sa 05.12.",
+              "zeit": "18:30",
+              "heim": "Eintracht Frankfurt",
+              "gast": "Werder Bremen",
+              "info": "12. Spieltag"
+            },
+            {
+              "datum": "So 06.12.",
+              "zeit": "15:30",
+              "heim": "FC Schalke 04",
+              "gast": "Borussia Dortmund",
+              "info": "12. Spieltag"
             }
           ],
           "letzte": [
             {
               "datum": "So 29.11.",
+              "heim": "Borussia Dortmund",
+              "gast": "Bayer 04 Leverkusen",
+              "ergebnis": "1:2",
+              "info": "11. Spieltag"
+            },
+            {
+              "datum": "So 29.11.",
+              "heim": "TSG Hoffenheim",
+              "gast": "FC Augsburg",
+              "ergebnis": "0:4",
+              "info": "11. Spieltag"
+            },
+            {
+              "datum": "So 29.11.",
               "heim": "SC Freiburg",
               "gast": "RB Leipzig",
+              "ergebnis": "2:2",
+              "info": "11. Spieltag"
+            },
+            {
+              "datum": "Sa 28.11.",
+              "heim": "VfB Stuttgart",
+              "gast": "Eintracht Frankfurt",
               "ergebnis": "2:2",
               "info": "11. Spieltag"
             },
@@ -1911,30 +1984,9 @@
               "gast": "FC Bayern München",
               "ergebnis": "0:0",
               "info": "11. Spieltag"
-            },
-            {
-              "datum": "Fr 27.11.",
-              "heim": "Werder Bremen",
-              "gast": "Borussia Mönchengladbach",
-              "ergebnis": "3:3",
-              "info": "11. Spieltag"
-            },
-            {
-              "datum": "So 22.11.",
-              "heim": "Werder Bremen",
-              "gast": "Hamburger SV",
-              "ergebnis": "4:0",
-              "info": "10. Spieltag"
-            },
-            {
-              "datum": "So 22.11.",
-              "heim": "FC Augsburg",
-              "gast": "1. FSV Mainz 05",
-              "ergebnis": "3:1",
-              "info": "10. Spieltag"
             }
           ],
-          "hinweis": "Außerdem So 29.11., 17:30: TSG Hoffenheim – FC Augsburg (Ergebnis folgt). Ergebnis VfB Stuttgart – Eintracht Frankfurt (Sa 18:30) folgt im nächsten Lauf."
+          "hinweis": "Außerdem So 06.12., 17:30: SV Elversberg – VfB Stuttgart."
         }
       },
       {
@@ -2119,6 +2171,13 @@
           "letzte": [
             {
               "datum": "So 29.11.",
+              "heim": "FC Arsenal",
+              "gast": "Manchester City",
+              "ergebnis": "2:2",
+              "info": "12. Spieltag"
+            },
+            {
+              "datum": "So 29.11.",
               "heim": "Sunderland",
               "gast": "Tottenham Hotspur",
               "ergebnis": "0:2",
@@ -2165,22 +2224,21 @@
               "gast": "FC Chelsea",
               "ergebnis": "3:2",
               "info": "12. Spieltag"
-            },
-            {
-              "datum": "So 22.11.",
-              "heim": "FC Liverpool",
-              "gast": "Manchester United",
-              "ergebnis": "4:0",
-              "info": "11. Spieltag"
             }
           ],
-          "hinweis": "Ansetzungen des 13. Spieltags folgen im nächsten Lauf. Ergebnisse Leeds – Coventry und Ipswich – Aston Villa (Sa) noch nachzutragen."
+          "hinweis": "13. Spieltag ab Mi 02.12. (u. a. FC Chelsea – Crystal Palace). Ergebnisse Leeds – Coventry und Ipswich – Aston Villa (Sa) noch nachzutragen."
         }
       },
       {
         "kurz": "LaLiga",
         "name": "LaLiga",
         "schlagzeilen": [
+          {
+            "titel": "Barcelona gewinnt 5:1 bei Deportivo La Coruña",
+            "quelle": "Depor",
+            "url": "https://depor.com/resultados/2026-11-29/",
+            "zeit": "29.11."
+          },
           {
             "titel": "Heimpleite für Real Madrid: 1:2 gegen Alavés, Bellingham sieht Gelb-Rot",
             "warum": "Real fällt mit 33 Punkten auf Platz 3 hinter Atlético (34), das 3:2 in Elche gewinnt; Barcelona führt.",
@@ -2193,12 +2251,6 @@
             "quelle": "ESPN",
             "url": "https://africa.espn.com/football/match/_/gameId/401882791",
             "zeit": "27.11."
-          },
-          {
-            "titel": "Barcelona schlägt Villarreal 3:2",
-            "warum": "Barça bleibt mit drei Punkten Vorsprung Tabellenführer; Raphinha führt mit 15 Toren die Torjägerliste an.",
-            "quelle": "Fútbol Total",
-            "url": "https://futboltotal.futbol/league/la-liga"
           }
         ],
         "tabellen": [
@@ -2356,23 +2408,29 @@
         ],
         "stand": "23.11.2026, 13. Spieltag (Quelle: Fútbol Total)",
         "spiele": {
-          "naechste": [
+          "naechste": [],
+          "letzte": [
             {
               "datum": "So 29.11.",
-              "zeit": "16:15",
-              "heim": "Deportivo La Coruña",
-              "gast": "FC Barcelona",
+              "heim": "Celta Vigo",
+              "gast": "FC Villarreal",
+              "ergebnis": "1:2",
               "info": "14. Spieltag"
             },
             {
               "datum": "So 29.11.",
-              "zeit": "18:30",
-              "heim": "Celta Vigo",
-              "gast": "FC Villarreal",
+              "heim": "Real Sociedad",
+              "gast": "FC Sevilla",
+              "ergebnis": "2:4",
               "info": "14. Spieltag"
-            }
-          ],
-          "letzte": [
+            },
+            {
+              "datum": "So 29.11.",
+              "heim": "Deportivo La Coruña",
+              "gast": "FC Barcelona",
+              "ergebnis": "1:5",
+              "info": "14. Spieltag"
+            },
             {
               "datum": "So 29.11.",
               "heim": "FC Valencia",
@@ -2407,36 +2465,21 @@
               "gast": "Racing Santander",
               "ergebnis": "1:3",
               "info": "14. Spieltag"
-            },
-            {
-              "datum": "Mo 23.11.",
-              "heim": "Levante UD",
-              "gast": "Elche CF",
-              "ergebnis": "1:1",
-              "info": "13. Spieltag"
-            },
-            {
-              "datum": "So 22.11.",
-              "heim": "Getafe CF",
-              "gast": "Atlético Madrid",
-              "ergebnis": "0:3",
-              "info": "13. Spieltag"
-            },
-            {
-              "datum": "So 22.11.",
-              "heim": "CA Osasuna",
-              "gast": "Málaga CF",
-              "ergebnis": "1:0",
-              "info": "13. Spieltag"
             }
           ],
-          "hinweis": "Ergebnis Málaga – Athletic Bilbao (Sa) folgt im nächsten Lauf."
+          "hinweis": "Ansetzungen des 15. Spieltags folgen im nächsten Lauf. Ergebnis Málaga – Athletic Bilbao (Sa) noch nachzutragen."
         }
       },
       {
         "kurz": "Serie A",
         "name": "Serie A",
         "schlagzeilen": [
+          {
+            "titel": "Como schlägt Juventus 3:0, Roma siegt 4:0 gegen Monza",
+            "quelle": "Depor",
+            "url": "https://depor.com/resultados/2026-11-29/",
+            "zeit": "29.11."
+          },
           {
             "titel": "Lazio siegt 2:1 in Turin und baut die Tabellenführung aus, Inter schlägt Genua 4:0",
             "warum": "Lazio hat 35 Punkte, drei vor Inter; Frosinone gewinnt dank Bobčeks Dreierpack 3:0 gegen Parma.",
@@ -2449,12 +2492,6 @@
             "quelle": "Diretta",
             "url": "https://www.diretta.it/news/serie-a-live-venezia-bologna-27-novembre-2026/z3z8IQ0d/",
             "zeit": "27.11."
-          },
-          {
-            "titel": "Spektakel in Bergamo: Atalanta – Inter 4:4",
-            "warum": "Inter verliert Boden auf Tabellenführer Lazio.",
-            "quelle": "bloooog.it",
-            "url": "https://www.bloooog.it/2026/11/21/serie-a-2026-27-12a-giornata-risultati-classifica-tabellini-e-statistiche/"
           }
         ],
         "tabellen": [
@@ -2612,23 +2649,22 @@
         ],
         "stand": "28.11.2026, 13. Spieltag (Samstagsspiele eingerechnet; Quelle: fr12)",
         "spiele": {
-          "naechste": [
+          "naechste": [],
+          "letzte": [
             {
               "datum": "So 29.11.",
-              "zeit": "18:00",
-              "heim": "AS Rom",
-              "gast": "Monza",
+              "heim": "Como",
+              "gast": "Juventus Turin",
+              "ergebnis": "3:0",
               "info": "13. Spieltag"
             },
             {
               "datum": "So 29.11.",
-              "zeit": "20:45",
-              "heim": "Como",
-              "gast": "Juventus Turin",
+              "heim": "AS Rom",
+              "gast": "Monza",
+              "ergebnis": "4:0",
               "info": "13. Spieltag"
-            }
-          ],
-          "letzte": [
+            },
             {
               "datum": "So 29.11.",
               "heim": "Sassuolo",
@@ -2670,22 +2706,9 @@
               "gast": "Bologna",
               "ergebnis": "0:0",
               "info": "13. Spieltag"
-            },
-            {
-              "datum": "Mo 23.11.",
-              "heim": "Monza",
-              "gast": "AC Florenz",
-              "ergebnis": "3:0",
-              "info": "12. Spieltag"
-            },
-            {
-              "datum": "So 22.11.",
-              "heim": "Atalanta Bergamo",
-              "gast": "Inter Mailand",
-              "ergebnis": "4:4",
-              "info": "12. Spieltag"
             }
-          ]
+          ],
+          "hinweis": "Ansetzungen des 14. Spieltags folgen im nächsten Lauf."
         }
       },
       {
@@ -2961,7 +2984,8 @@
               "ergebnis": "31:21",
               "info": "Week 11"
             }
-          ]
+          ],
+          "hinweis": "Endstände der Sonntagsspiele (Week 12) folgen im nächsten Lauf. Noch ausstehend: Mo 30.11. Carolina Panthers @ Tampa Bay Buccaneers (Di 02:15 Uhr Berliner Zeit)."
         }
       },
       {
@@ -3637,44 +3661,91 @@
   },
   "sonstiges": {
     "englisch": {
-      "wort": "pusillanimous",
-      "aussprache": "/ˌpjuː.sɪˈlæn.ɪ.məs/",
+      "wort": "obdurate",
+      "aussprache": "/ˈɒb.dʒʊ.rət/",
       "wortart": "Adjektiv",
-      "bedeutung": "Kleinmütig, zaghaft; ohne den Mut, eine schwierige Entscheidung zu treffen.",
-      "beispiel": "Critics called the cartel's decision to simply roll over its quotas pusillanimous rather than prudent."
+      "bedeutung": "Hartnäckig, unnachgiebig; sich trotz Argumenten oder Druck weigernd, die eigene Haltung zu ändern.",
+      "beispiel": "The coalition partners remained obdurate, and the pension reform stalled for another week."
     },
     "chinesisch": {
-      "zeichen": "未雨绸缪",
-      "pinyin": "wèi yǔ chóu móu",
+      "zeichen": "举棋不定",
+      "pinyin": "jǔ qí bú dìng",
       "wortart": "Chengyu (Redewendung)",
-      "bedeutung": "Vor dem Regen das Dach ausbessern: rechtzeitig Vorsorge treffen.",
-      "beispiel": "面对冬季能源短缺，欧洲各国必须未雨绸缪。 (Angesichts knapper Energie im Winter müssen Europas Staaten rechtzeitig vorsorgen.)"
+      "bedeutung": "Die Schachfigur heben und nicht wissen, wohin: unschlüssig sein, sich nicht entscheiden können.",
+      "beispiel": "在养老金改革问题上，联合政府至今仍举棋不定。 (Bei der Rentenreform ist die Koalition bis heute unschlüssig.)"
     },
-    "funfact": "Am 29. November 1972 stellte Atari den Spielautomaten „Pong“ in einer Bar in Sunnyvale auf – der erste kommerziell erfolgreiche Videospielautomat.",
+    "funfact": "Am 30. November 1872 fand in Glasgow das erste offizielle Fußball-Länderspiel der Welt statt: Schottland gegen England endete vor rund 4.000 Zuschauern 0:0.",
     "wissen": [
       {
         "bereich": "Geschichte",
-        "fakt": "Am 29. November 1947 beschloss die UN-Generalversammlung mit Resolution 181 den Teilungsplan für Palästina, der einen jüdischen und einen arabischen Staat vorsah."
+        "fakt": "Am 30. November 1939 griff die Sowjetunion Finnland an und begann den Winterkrieg; Finnland verlor im Frieden von Moskau im März 1940 rund ein Zehntel seines Staatsgebiets, blieb aber unabhängig."
       },
       {
         "bereich": "Wirtschaft",
-        "fakt": "S&P Global, Moody’s und Fitch teilen sich rund 95 % des weltweiten Markts für Kreditratings; in der EU sind Ratingagenturen seit 2011 der Aufsicht der ESMA unterstellt."
+        "fakt": "Die Stellenzahl im US-Arbeitsmarktbericht (Nonfarm Payrolls) stammt aus einer Betriebsbefragung des BLS bei rund 121.000 Unternehmen und Behörden mit etwa 631.000 Arbeitsstätten; die Arbeitslosenquote kommt aus einer separaten Haushaltsbefragung."
       },
       {
         "bereich": "Allgemeinwissen",
-        "fakt": "Spaniens Abgeordnetenhaus hat 350 Sitze, die nach dem D’Hondt-Verfahren in 52 Wahlkreisen vergeben werden: den 50 Provinzen sowie Ceuta und Melilla."
+        "fakt": "In Spanien wird der Ministerpräsident vom Abgeordnetenhaus gewählt (Art. 99 der Verfassung): Im ersten Wahlgang braucht er die absolute Mehrheit von 176 Stimmen, 48 Stunden später reicht die einfache Mehrheit."
       }
     ],
     "steuerrecht": {
-      "frage": "Bis zu welchem Betrag bleiben Sachbezüge wie Gutscheine vom Arbeitgeber steuerfrei?",
-      "antwort": "Sachbezüge sind bis 50 € im Monat steuer- und sozialversicherungsfrei (Freigrenze, kein Freibetrag: wird sie um einen Cent überschritten, ist der gesamte Betrag steuerpflichtig). Gutscheine zählen nur dazu, wenn sie zusätzlich zum ohnehin geschuldeten Lohn gewährt werden und die Voraussetzungen des § 8 Abs. 1 Satz 3 EStG erfüllen.",
-      "norm": "§ 8 Abs. 2 Satz 11 EStG"
+      "frage": "Wie viel der gesetzlichen Rente ist bei Rentenbeginn 2026 steuerpflichtig?",
+      "antwort": "Für Neurentner 2026 beträgt der Besteuerungsanteil 84 %; die übrigen 16 % des ersten vollen Rentenjahres werden als lebenslang fester Rentenfreibetrag in Euro festgeschrieben. Seit dem Wachstumschancengesetz steigt der Anteil nur noch um 0,5 Prozentpunkte pro Jahr, sodass erst Renten mit Beginn 2058 voll steuerpflichtig sind.",
+      "norm": "§ 22 Nr. 1 Satz 3 Buchst. a Doppelbuchst. aa EStG"
     }
   },
   "mehr": {
     "schlagzeilen": {
-      "lage": "Nach dem Fast-Bärenmarkt am Mittwoch hat Europa am Donnerstag kräftig aufgeholt (DAX +2,1 %), Asien folgt am Freitag. Im Fokus stehen die neue EZB-Spitze, SAPs möglicher Stellenabbau und der moderate Metall-Tarif; in New York zählt der verkürzte Black-Friday-Handel.",
+      "lage": "Zum Wochenstart zählen Spaniens klares Wahlergebnis für PP und Vox, der fallende Ölpreis (Brent knapp unter 95 $, Novemberminus rund 20 %) und eine dichte Datenwoche mit deutscher Inflation (heute), HVPI (Di) und US-Arbeitsmarktbericht (Fr) vor den Zinsentscheiden von Fed und EZB.",
       "meldungen": [
+        {
+          "tag": "Energie",
+          "titel": "OPEC+ einigt sich laut Delegierten grundsätzlich: Quoten bleiben im ersten Quartal 2027 unverändert",
+          "warum": "Der Streit um neue Basismengen (Irak will 6 statt 4,43 Mio. b/d) ist vertagt; für den Ölpreis zählt weiter vor allem die Lage in Hormus.",
+          "quelle": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+          "zeit": "29.11.",
+          "medien": [
+            "Bloomberg",
+            "Washington Post"
+          ]
+        },
+        {
+          "tag": "Unternehmen",
+          "titel": "Chipwerte haussieren: Halbleiterindex SOX +4,7 %, SanDisk +16 %, Micron +7,6 % – Anthropic-Aktie +11 %",
+          "warum": "Speicherhersteller profitieren von knappen Kapazitäten; Anthropic legte nach Angaben zu deutlich effizienterer Claude-Infrastruktur zu.",
+          "quelle": "TradingKey",
+          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey",
+          "zeit": "27.11.",
+          "medien": [
+            "TradingKey"
+          ]
+        },
+        {
+          "tag": "Energie",
+          "titel": "Brent fällt am Freitag 1,2 % auf 95,44 $, schafft aber das erste Wochenplus im November",
+          "warum": "Angriffe auf Tanker und saudische Anlagen stützen, das erwartete Überangebot 2027 bremst; am Sonntag entscheidet OPEC+ über die Quoten.",
+          "quelle": "Reuters",
+          "url": "https://www.asiaone.com/money/oil-notches-first-weekly-gain-november-supply-fears",
+          "zeit": "28.11., 04:48",
+          "medien": [
+            "Reuters",
+            "The National"
+          ]
+        },
+        {
+          "tag": "Zinsen",
+          "titel": "US-Rendite 10 J. steigt auf 4,94 %, Zinskurve so flach wie seit Februar nicht",
+          "warum": "Zweijährige bei 4,72 % (+7 bp in der Woche): Der Markt preist zwei Fed-Erhöhungen bis März voll ein; Dollar-Index 104,0.",
+          "quelle": "Stocktwits",
+          "url": "https://finance.yahoo.com/markets/currencies/articles/weekly-spread-shaped-us-treasury-235226152.html",
+          "zeit": "28.11., 00:52",
+          "medien": [
+            "Stocktwits",
+            "Reuters"
+          ]
+        },
         {
           "tag": "Konjunktur",
           "titel": "US-Warenhandelsdefizit springt im Oktober auf 149,5 Mrd. $ – Importe +6,1 %",
@@ -3721,53 +3792,6 @@
           "url": "https://www.handelsblatt.com/technik/ki/sap-dax-konzern-plant-massiven-stellenabbau/100273115.html",
           "zeit": "26.11., 19:02",
           "medien": [
-            "Handelsblatt"
-          ]
-        },
-        {
-          "tag": "Tarife",
-          "titel": "Metall-Tarifabschluss: 2,0 % ab Mai 2027, 2,3 % ab April 2028, 25 Monate Laufzeit",
-          "warum": "Moderater Pilotabschluss für 3,7 Mio. Beschäftigte senkt Lohnkostenrisiken für Industrie und EZB-Sorgen.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/tarifabschluss-mehr-geld-fuer-metaller-mehr-flexibilitaet-fuer-unternehmen/100272604.html",
-          "zeit": "26.11., 16:26",
-          "medien": [
-            "Handelsblatt"
-          ]
-        },
-        {
-          "tag": "Asien",
-          "titel": "Nikkei +1,2 % auf 58.172 Punkte, Kospi +2,8 % – Tokioter Kerninflation 2,9 % unter Konsens",
-          "warum": "Asien holt die europäische Rallye nach; schwächere Inflation dämpft BoJ-Wetten leicht.",
-          "quelle": "RTTNews",
-          "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70241350-asian-markets-trade-mostly-higher-020.htm",
-          "zeit": "27.11., 04:42",
-          "medien": [
-            "RTTNews",
-            "AP"
-          ]
-        },
-        {
-          "tag": "Chips",
-          "titel": "Neue US-Exportregeln für KI-Chips erschüttern Südostasiens Rechenzentrumsboom",
-          "warum": "Malaysia, Singapur, Thailand und Indonesien betroffen – Risiko für Nvidia-Absatz und Investitionsprojekte.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/unternehmen/industrie/nvidia-neue-us-exportbeschraenkungen-erschuettern-suedostasiens-ki-boom/100272882.html",
-          "zeit": "26.11., 14:25",
-          "medien": [
-            "Handelsblatt",
-            "Fortune"
-          ]
-        },
-        {
-          "tag": "Märkte",
-          "titel": "DAX schließt 2,08 % höher bei 25.215,52 Punkten, MDAX +2,3 %",
-          "warum": "Rallye ohne US-Impulse; heute folgt ein verkürzter Black-Friday-Handel in New York bis 19 Uhr.",
-          "quelle": "dpa-AFX",
-          "url": "https://aktiencheck.de/artikel/boersentermine-morgen-black-friday-rheinmetall-showdown-inflation-aus-frankreich",
-          "zeit": "26.11., 21:37",
-          "medien": [
-            "dpa-AFX",
             "Handelsblatt"
           ]
         }
@@ -4404,8 +4428,44 @@
       ]
     },
     "welt": {
-      "lage": "Europa schaut heute auf Spaniens Wahl, in der die PP nur mit Vox regieren könnte. Im Nahen Osten weitet sich der Krieg auf Saudi-Arabien aus, während Israel über eine Einheitsregierung mit Rotation verhandelt. Der EU-Haushalt 2028–2034 und der Ukraine-Kredit bleiben ungelöst.",
+      "lage": "Spanien bekommt nach dem Wahlsieg von PP und Vox eine Rechtsregierung, Israel steckt in der Regierungsbildung fest (Frist 6.12.). Im Nahen Osten greifen die Houthis inzwischen Dschidda an, in der Ukraine signalisiert Selenskyj Bereitschaft zu einer Waffenruhe an der jetzigen Front.",
       "meldungen": [
+        {
+          "tag": "Nahost",
+          "titel": "Netanjahu und Eisenkot verhandeln zwei Stunden im Militärhauptquartier über Einheitsregierung",
+          "warum": "Netanjahu bietet Eisenkot den ersten Turnus als Regierungschef an; Eisenkots Mandat läuft diese Woche aus, parallel meldet seine Partei Fortschritte mit Bennett.",
+          "quelle": "Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916431",
+          "zeit": "29.11., 09:02",
+          "medien": [
+            "Jerusalem Post",
+            "Times of Israel"
+          ]
+        },
+        {
+          "tag": "Europa",
+          "titel": "Spanien wählt vorzeitig: PP vorn, Mehrheit nur mit Vox",
+          "warum": "Sánchez hatte die Wahl im Oktober wegen der Wohnungskrise ausgerufen; 38,7 Mio. Wahlberechtigte, Wahllokale bis 20 Uhr, für die Mehrheit sind 176 von 350 Sitzen nötig.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts",
+          "zeit": "27.11.",
+          "medien": [
+            "Al Jazeera",
+            "CNBC"
+          ]
+        },
+        {
+          "tag": "Golf",
+          "titel": "Kuwait bestellt Irans Botschafter ein und übergibt Protestnote",
+          "warum": "Nach dem Drohnenangriff mit zwei toten italienischen Rheinmetall-Technikern verschärft sich der Ton am Golf, obwohl Teheran jede Beteiligung bestreitet.",
+          "quelle": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-27-2026",
+          "zeit": "27.11., 15:52",
+          "medien": [
+            "Khaleej Times",
+            "Gulf News"
+          ]
+        },
         {
           "tag": "Asien",
           "titel": "Explosion neben Schule in Afghanistans Provinz Kunar: mindestens 10 Schüler tot, über 100 Verletzte",
@@ -4465,42 +4525,6 @@
           "medien": [
             "Kyiv Independent",
             "Handelsblatt"
-          ]
-        },
-        {
-          "tag": "EU",
-          "titel": "Hernández de Cos wird EZB-Präsident",
-          "warum": "Die Chefs einigten sich beim Gipfel auf den BIZ-Chef als Nachfolger Lagardes ab Februar.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-pablo-hernandez-de-cos-wird-neuer-chef-der-euro-notenbank/100272970.html",
-          "zeit": "26.11., 14:48",
-          "medien": [
-            "Handelsblatt",
-            "Euronews"
-          ]
-        },
-        {
-          "tag": "Golf",
-          "titel": "Zwei Italiener bei iranischem Drohnenangriff in Kuwait getötet – Iran bestreitet",
-          "warum": "Die Techniker arbeiteten an einem Luftabwehrsystem; laut Handelsblatt waren es Rheinmetall-Mitarbeiter.",
-          "quelle": "The New Arab",
-          "url": "https://www.newarab.com/news/iran-denies-deadly-kuwait-attack-houthis-target-saudi-refinery",
-          "zeit": "26.11., 17:55",
-          "medien": [
-            "Handelsblatt",
-            "CBS News",
-            "Khaleej Times"
-          ]
-        },
-        {
-          "tag": "Ukraine",
-          "titel": "Trump: Habe Putin aufgefordert, Aggression gegen Gebiete in ganz Europa zurückzufahren",
-          "warum": "Trump nennt keine Details; Putin wolle laut Trump „einen Deal“ – Europa fürchtet eine Ausweitung des Krieges.",
-          "quelle": "Reuters",
-          "url": "https://www.thestandard.com.hk/world/article/349801/Trump-says-he-asked-Putin-to-pull-back-military-aggression-throughout-Europe",
-          "zeit": "26.11.",
-          "medien": [
-            "Reuters"
           ]
         }
       ]
@@ -4603,8 +4627,20 @@
       ]
     },
     "deutschland": {
-      "lage": "Nach dem Haushaltsbeschluss rückt die Rente ins Zentrum: Arbeitsminister Schweitzer hat einen eigenen Entwurf vorgelegt, die Union reagiert empört, das Kanzleramt sieht keine Einigung. Am Wochenende tagen BSW und Jusos, der Kabinettsbeschluss zur Rente war für Mitte Dezember geplant.",
+      "lage": "Nach dem Haushaltsbeschluss dominiert der Rentenstreit: Die Union fordert Nachbesserungen an Schweitzers Entwurf, die SPD verteidigt ihn, Merz will vor Weihnachten eine Kabinettsentscheidung. Heute kommen die Inflationsdaten für November.",
       "meldungen": [
+        {
+          "tag": "Rente",
+          "titel": "Arbeitsminister Schweitzer legt eigenen Entwurf zur „Rente mit 63“ vor – Union spricht von Eskalation",
+          "warum": "Der 287-Seiten-Entwurf erhält die Rente nach 45 Jahren, verschärft aber den Zugang ab 2029 und koppelt das Rentenalter an die Lebenserwartung; das Kanzleramt sieht keine Einigung.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/rentenreform-schweitzer-legt-neuen-gesetzentwurf-vor-union-laeuft-sturm/100273340.html",
+          "zeit": "27.11., 15:35",
+          "medien": [
+            "Handelsblatt",
+            "ZDFheute"
+          ]
+        },
         {
           "tag": "Haushalt",
           "titel": "Haushalt 2027: Neuverschuldung steigt von 98 auf 123 Mrd. €",
@@ -4689,23 +4725,11 @@
             "Handelsblatt",
             "dpa"
           ]
-        },
-        {
-          "titel": "Haushaltswoche: Bund will 2027 so viel ausgeben wie nie",
-          "warum": "Kernhaushalt rund 560 Mrd. Euro (+36 Mrd.), Verteidigung rund 140 Mrd., insgesamt rund 210 Mrd. Euro neue Schulden inklusive Sondervermögen; Stromsteuersenkung für alle kostet 5,4 Mrd. Schlussabstimmung am Freitag.",
-          "quelle": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/bundestagswoche-haushalt-2027-100.html",
-          "zeit": "24.11., 09:13",
-          "medien": [
-            "ZDFheute",
-            "t-online",
-            "dpa"
-          ]
         }
       ]
     },
     "termine": {
-      "lage": "Heute wählt Spanien; das Ergebnis entscheidet, ob eine PP-Vox-Regierung kommt oder eine lange Hängepartie folgt. Danach folgen der Amtsantritt in Alaska (7.12.), der neue US-Kongress (3.1.) und die Bundesversammlung am 30.1.",
+      "lage": "Als Nächstes zählen die Frist für Israels Regierungsbildung am 6.12. und die konstituierende Sitzung des spanischen Parlaments am 23.12.; Anfang Januar übernimmt in den USA der demokratisch dominierte Kongress, Ende Januar wählt die Bundesversammlung.",
       "meldungen": [
         {
           "tag": "Wahl",
@@ -4868,7 +4892,7 @@
       ]
     },
     "konflikte": {
-      "lage": "Drei Kriege bestimmen die Lage: Ukraine (Front weitgehend stabil, intensiver Drohnenkrieg), Iran/Golf mit US-Blockade und Houthi-Angriffen auf Saudi-Arabien, sowie Sudan. Der Jemen-Krieg flammt wieder auf, Saudi-Arabien und die Houthis greifen gegenseitig ihre Hauptstädte an.",
+      "lage": "Drei Kriege bestimmen die Lage: Ukraine (Selenskyj signalisiert Waffenruhe an der jetzigen Front, intensiver Drohnenkrieg), Iran/Golf mit US-Blockade und Houthi-Angriffen auf Saudi-Arabien bis Dschidda, sowie Sudan. Im Jemen sind seit Juli rund 330.000 Menschen neu vertrieben.",
       "meldungen": [
         {
           "tag": "Jemen",
@@ -5430,7 +5454,7 @@
       ]
     },
     "energie_oel": {
-      "lage": "Der Ölmarkt schwankt zwischen akuten Lieferausfällen am Golf und einem für 2027 erwarteten Überangebot von 4 bis 5 Mio. b/d (IEA, Rystad). Brent liegt nach dem ersten Wochenplus im November bei gut 95 $; entscheidend sind OPEC+ am Sonntag und die Lage in Hormus.",
+      "lage": "Der Ölmarkt schwankt zwischen Lieferrisiken am Golf und einem für 2027 erwarteten Überangebot: Brent verliert im November rund 20 % auf knapp 95 $, OPEC+ ist uneins über neue Basismengen, und die Houthis bedrohen nun auch saudische Rotmeerhäfen.",
       "meldungen": [
         {
           "tag": "Öl",
@@ -5837,7 +5861,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 29.11., 17:03 Uhr",
+    "stand": "Stand 30.11., 05:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -5873,7 +5897,7 @@
         "code": "SAU",
         "stufe": 2,
         "konflikt": "iran",
-        "hinweis": "Houthi-Angriffe auf Riad"
+        "hinweis": "Houthi-Angriffe auf Riad, Dschidda und Gasanlagen"
       },
       {
         "code": "BHR",
@@ -5973,8 +5997,51 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Laut ISW (27.11.) rückt Russland nordöstlich von Charkiw und westlich von Huljajpole vor, die Ukraine gewinnt bei Kostjantyniwka–Druschkiwka, südlich von Dobropillja und bei Nowopawliwka Gelände; die Front bleibt insgesamt weitgehend stabil. Beide Seiten führen einen intensiven Drohnenkrieg gegen Energieanlagen und Raffinerien.",
+        "lage": "Selenskyj erklärt die Ukraine zu einer Waffenruhe entlang der aktuellen Front bereit. Russland setzte in einer Woche über 1.960 Drohnen, 1.600 Gleitbomben und acht Raketen ein, die Ukraine greift russische Industrie- und Ölanlagen an (Moskau meldet 1.017 abgeschossene Drohnen in einer Nacht). Die Front bleibt laut ISW weitgehend stabil.",
         "meldungen": [
+          {
+            "titel": "Selenskyj: Ukraine bereit zu Waffenruhe entlang der aktuellen Frontlinie",
+            "warum": "Erstes klares Signal für einen Waffenstillstand ohne vorherige Gebietsrückgabe.",
+            "quelle": "Kyiv Independent",
+            "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
+            "zeit": "29.11., 11:25",
+            "medien": [
+              "Kyiv Independent",
+              "Reuters"
+            ]
+          },
+          {
+            "titel": "Russland griff in einer Woche mit über 3.500 Drohnen, Bomben und Raketen an",
+            "warum": "Über 1.000 Angriffe auf das Energiesystem seit September, die Ukraine exportiert seit 22.11. keinen Strom mehr.",
+            "quelle": "Kyiv Independent",
+            "url": "https://kyivindependent.com/russia-attacked-ukraine-with-over-3-500-drones-bombs-missiles-in-past-week-zelensky-says/",
+            "zeit": "29.11., 22:03",
+            "medien": [
+              "Kyiv Independent",
+              "Reuters"
+            ]
+          },
+          {
+            "titel": "Russland meldet 1.017 abgeschossene ukrainische Drohnen in einer Nacht, Brände in Industriestädten",
+            "warum": "Unbestätigte Brände in Toljatti, Nischnekamsk und Kapustin Jar – die Ukraine trifft gezielt Öl- und Rüstungsindustrie.",
+            "quelle": "Kyiv Independent",
+            "url": "https://kyivindependent.com/russia-claims-over-1-000-ukrainian-drones-downed-in-one-night-as-fires-rage-across-industrial-towns/",
+            "zeit": "29.11., 10:03",
+            "medien": [
+              "Kyiv Independent",
+              "Reuters"
+            ]
+          },
+          {
+            "titel": "Drohne verletzt Fünfjährigen bei Lwiw",
+            "warum": "Angriffe reichen bis 70 km an die polnische Grenze.",
+            "quelle": "Kyiv Independent",
+            "url": "https://kyivindependent.com/russian-drone-strike-injures-child-in-western-ukraines-lviv-oblast/",
+            "zeit": "30.11., 04:39",
+            "medien": [
+              "Kyiv Independent"
+            ]
+          },
           {
             "tag": "Luftkrieg",
             "titel": "Russland greift in der Nacht mit 140 Drohnen an – 101 abgeschossen oder abgefangen, Treffer an 27 Orten",
@@ -5985,53 +6052,6 @@
             "medien": [
               "UA.News"
             ]
-          },
-          {
-            "tag": "Angriff",
-            "titel": "Ukraine trifft Basis der Drohneneinheit „Rubicon“ in Berdjansk – laut Militär über 30 Tote",
-            "warum": "Rund 107 km hinter der Front sollen eine Ausbildungsbasis und Drohnenlager zerstört worden sein.",
-            "quelle": "Kyiv Independent",
-            "url": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
-            "zeit": "28.11., 19:29",
-            "medien": [
-              "Kyiv Independent"
-            ]
-          },
-          {
-            "tag": "Luftkrieg",
-            "titel": "Russische Drohnen greifen Kiew am Tag an, ein Toter; Wohnhaus in Charkiw getroffen",
-            "warum": "Russland setzt die Angriffe auf die Energieversorgung fort, die Ukraine hat den Stromexport gestoppt.",
-            "quelle": "Kyiv Independent",
-            "url": "https://kyivindependent.com/russian-drones-target-critical-infrastructure-in-kyiv-residential-building-in-kharkiv/",
-            "zeit": "28.11., 15:21",
-            "medien": [
-              "Kyiv Independent",
-              "Kyiv Post"
-            ]
-          },
-          {
-            "tag": "Innenpolitik",
-            "titel": "Selenskyj verbietet Berichte über Schäden an Energieanlagen",
-            "warum": "Das Dekret untersagt Veröffentlichungen über Treffer, Reparaturpläne und Schutzbauten; binnen eines Monats sollen kritische Anlagen mit EloKa geschützt werden.",
-            "quelle": "Kyiv Post",
-            "url": "https://www.kyivpost.com/post/91504",
-            "zeit": "28.11., 18:14",
-            "medien": [
-              "Kyiv Post",
-              "Kyiv Independent"
-            ]
-          },
-          {
-            "tag": "Luftkrieg",
-            "titel": "Ukraine greift Region Moskau laut Sobjanin mit 460 Drohnen an – Flughäfen Wnukowo und Domodedowo eingeschränkt",
-            "warum": "Russland meldet 1.246 abgefangene Drohnen über 14 Regionen und der Krim; zugleich feuerte Russland 162 Drohnen auf die Ukraine, 141 wurden abgewehrt, binnen eines Tages starben laut Behörden 10 Menschen.",
-            "quelle": "Kyiv Independent",
-            "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/",
-            "zeit": "28.11., 11:05",
-            "medien": [
-              "Kyiv Independent",
-              "Ukrinform"
-            ]
           }
         ]
       },
@@ -6041,8 +6061,39 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Seit dem Zusammenbruch der Waffenruhe im Juli blockieren die USA Irans Häfen (CENTCOM: 6 Schiffe gestoppt, 158 umgeleitet), Iran behauptet, die Blockade zu brechen, und meldet Minentreffer in Hormus. Der Krieg erfasst Saudi-Arabien: Houthis feuern auf Riad, die Koalition greift Sanaa an; Irans Rial fiel auf ein Rekordtief.",
+        "lage": "Die USA blockieren seit dem Zusammenbruch der Waffenruhe im Juli Irans Häfen, Iran erklärt Hormus für geschlossen und meldet Minentreffer; die UKMTO zählte zuletzt sieben Zwischenfälle in einer Woche. Der Krieg erfasst Saudi-Arabien: Die Houthis melden Angriffe auf Dschidda und Gasanlagen in der Ostprovinz, die Koalition bombardiert Hodeida.",
         "meldungen": [
+          {
+            "titel": "Houthis melden Angriffe auf Hafen Dschidda und zwei Gasanlagen in der Ostprovinz",
+            "warum": "Bedroht Saudi-Arabiens Ausweichroute am Roten Meer; Riad bestätigt keine Schäden.",
+            "quelle": "Reuters",
+            "url": "https://www.brecorder.com/news/40451269/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port",
+            "zeit": "30.11., 04:30",
+            "medien": [
+              "Reuters",
+              "Al Jazeera"
+            ]
+          },
+          {
+            "titel": "Koalition fängt drei Marschflugkörper und eine Drohne ab, greift Hafen Ras Isa an",
+            "warum": "Fünf Ziele in Ras Isa und 19 weitere Stellungen getroffen; UN zählen 330.000 neue Vertriebene im Jemen.",
+            "quelle": "Khaama Press",
+            "url": "https://www.khaama.com/houthis-attacks-saudi-gas-facilities-jeddah-port/",
+            "zeit": "30.11., 04:47",
+            "medien": [
+              "Reuters"
+            ]
+          },
+          {
+            "titel": "UKMTO: Sieben Zwischenfälle in Hormus binnen einer Woche, Iran greift auch Schlepper an",
+            "warum": "Schiff-zu-Schiff-Umladungen werden riskanter, die Blockade iranischer Häfen dauert an.",
+            "quelle": "Reuters",
+            "url": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
+            "zeit": "30.11., 03:48",
+            "medien": [
+              "Reuters"
+            ]
+          },
           {
             "tag": "Hormus",
             "titel": "Revolutionsgarden melden zwei Minentreffer an einem Tag: Tanker mit über 2 Mio. Barrel nahe Khasab getroffen",
@@ -6066,41 +6117,6 @@
               "Arab News",
               "Al Jazeera",
               "Jerusalem Post"
-            ]
-          },
-          {
-            "tag": "Hormus",
-            "titel": "Irans Armeechef Hatami: Straße von Hormus bleibt geschlossen, bis Teherans Bedingungen erfüllt sind",
-            "warum": "Die Drohung zum Marinetag dämpft Hoffnungen auf eine baldige Öffnung; zugleich fing Saudi-Arabien eine weitere ballistische Rakete Richtung Riad ab.",
-            "quelle": "Gulf News",
-            "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697",
-            "zeit": "29.11.",
-            "medien": [
-              "Gulf News"
-            ]
-          },
-          {
-            "tag": "Saudi-Arabien",
-            "titel": "Koalition fängt Houthi-Marschflugkörper Richtung Riad ab, in der Nacht auch eine ballistische Rakete",
-            "warum": "Houthi-Medien melden saudische Angriffe auf Sanaa mit mindestens 13 Verletzten.",
-            "quelle": "CBS News",
-            "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
-            "zeit": "28.11., 11:26",
-            "medien": [
-              "CBS News",
-              "Reuters"
-            ]
-          },
-          {
-            "tag": "Blockade",
-            "titel": "CENTCOM weist iranische Angaben über gekaperte Tanker und Treffer auf USS Abraham Lincoln zurück",
-            "warum": "Laut CENTCOM wurden unter der Blockade sechs Schiffe außer Gefecht gesetzt und 158 umgeleitet.",
-            "quelle": "Gulf News",
-            "url": "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810",
-            "zeit": "28.11.",
-            "medien": [
-              "Gulf News",
-              "CBS News"
             ]
           }
         ]
@@ -6316,6 +6332,18 @@
     },
     "diplomatie": [
       {
+        "tag": "Ukraine",
+        "titel": "Selenskyj bietet Waffenruhe entlang der aktuellen Front an",
+        "warum": "Öffnet Spielraum für die von den USA vermittelten Gespräche; in Abu Dhabi gab es zuletzt nur eine Grundsatzeinigung über Gefangenenaustausch.",
+        "quelle": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
+        "zeit": "29.11., 11:25",
+        "medien": [
+          "Kyiv Independent",
+          "Reuters"
+        ]
+      },
+      {
         "tag": "Golf",
         "titel": "Mekka-Allianz aus Türkei, Pakistan und Saudi-Arabien legt Regeln für neue Mitglieder fest",
         "warum": "Der Verteidigungspakt sucht Erweiterung, während Saudi-Arabien Houthi-Angriffe abwehrt und Jemen bombardiert.",
@@ -6361,17 +6389,6 @@
         "medien": [
           "Khaleej Times",
           "CBS News"
-        ]
-      },
-      {
-        "tag": "Russland",
-        "titel": "Trump fordert Putin auf, Aggression gegen Europa zurückzufahren",
-        "warum": "Die Botschaft fiel laut Trump beim APEC-Treffen in Shenzhen.",
-        "quelle": "Reuters",
-        "url": "https://www.thestandard.com.hk/world/article/349801/Trump-says-he-asked-Putin-to-pull-back-military-aggression-throughout-Europe",
-        "zeit": "26.11.",
-        "medien": [
-          "Reuters"
         ]
       }
     ],
@@ -6436,15 +6453,15 @@
       }
     ],
     "markt": {
-      "lage": "Brent schloss am Freitag bei 95,44 $ (Woche rund +3 %), Gold bei rund 3.630 $; Angriffe der Houthis auf Riad und Sanaa erhöhen die Risikoprämie vor dem OPEC+-Treffen am Sonntag. Katar verschifft im November nur rund 1,4 LNG-Ladungen am Tag, etwa die Hälfte der Vorkriegsmenge (Kpler).",
+      "lage": "Brent startet mit 94,94 $ in die Woche und verliert im November rund 20 %, weil die Golfexporte trotz Angriffen bei rund 15 Mio. b/d lagen; Gold notierte Freitag bei rund 3.630 $. Die Houthis drohen nun Saudi-Arabiens Rotmeerhäfen, die UKMTO zählt sieben Zwischenfälle in Hormus binnen einer Woche.",
       "routen": [
         {
           "route": "Straße von Hormus",
-          "status": "nur ca. 54 % der Vorkriegsmenge (Kpler, 7 Tage bis 24.11.), US-Blockade seit 130 Tagen, neue Minentreffer"
+          "status": "nur ca. 54 % der Vorkriegsmenge (Kpler), US-Blockade, 7 UKMTO-Zwischenfälle in einer Woche"
         },
         {
           "route": "Rotes Meer / Bab al-Mandab",
-          "status": "Houthis greifen saudische Häfen und Raffinerien an (Jazan, Ras Tanura) und rücken Richtung Bab al-Mandab vor"
+          "status": "Houthis melden Angriff auf Dschidda und fordern Reedereien auf, saudische Rotmeerhäfen zu meiden"
         },
         {
           "route": "Suezkanal",
@@ -6470,7 +6487,7 @@
       {
         "konflikt": "Iran / Golf",
         "tote": "über 3.400 Zivilisten in Iran (OCHA); Iran nennt 3.528 Tote",
-        "vertriebene": "keine belastbare Zahl",
+        "vertriebene": "Iran: keine belastbare Zahl; Jemen: rund 330.000 neue Vertriebene seit Juli (UN)",
         "zugang": "US-Seeblockade, Inflation 88,7 %"
       },
       {
@@ -6496,10 +6513,10 @@
       {
         "ort": "Rotes Meer / Saudi-Arabien",
         "stufe": "hoch",
-        "warum": "Die Koalition droht mit einem Angriff auf Hodeida, die Houthis mit Schlägen gegen Dschidda und alle saudischen Häfen am Roten Meer.",
-        "quelle": "Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog-november-25-2026/",
-        "zeit": "25.11."
+        "warum": "Die Houthis melden Angriffe auf den Hafen Dschidda und Gasanlagen in der Ostprovinz und warnen Reedereien vor saudischen Rotmeerhäfen; die Koalition bombardiert Hodeida.",
+        "quelle": "Reuters",
+        "url": "https://www.brecorder.com/news/40451269/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port",
+        "zeit": "30.11., 04:30"
       },
       {
         "ort": "Baltikum / Ostsee",
@@ -6542,248 +6559,249 @@
         "zeit": "04.11., 06:39"
       }
     ],
-    "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Al Jazeera (14.11.), CBS News (24.11.); Stand 26.11."
+    "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "29.11., 17:03 Uhr",
+    "stand": "30.11., 05:03 Uhr",
     "saetze": [
       {
-        "tag": "Energie",
-        "text": "OPEC+ lässt die Förderquoten im ersten Quartal 2027 unverändert, die Erklärung der sieben Kernländer nennt laut Reuters aber keine Förderziele für 2027 – der Streit mit Irak (will 6 statt 4,43 Mio. b/d) ist vertagt; Brent ging mit 95,44 $ ins Wochenende, der Handel öffnet heute Abend.",
-        "quelle": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say"
+        "tag": "Politik",
+        "text": "Machtwechsel in Spanien: PP (132 Sitze) und Vox (52) kommen nach fast vollständiger Auszählung auf 184 von 350 Sitzen, Sánchez räumt die Niederlage ein – der IBEX 35 (Freitag +1,7 % auf 19.387) reagiert heute ab 9 Uhr.",
+        "quelle": "Politics Today",
+        "url": "https://www.politicstoday.org/spain-votes-in-pivotal-election-as-far-right-edges-closer-to-power"
       },
       {
-        "tag": "Politik",
-        "text": "Spanien wählt heute vorzeitig (Wahllokale bis 20 Uhr, Ergebnis gegen Mitternacht), Umfragen sehen die PP vorn, aber nur mit Vox bei 176 Sitzen – in Israel trafen sich Netanjahu und Eisenkot zwei Stunden im Militärhauptquartier, nachdem Netanjahu ihm den ersten Turnus als Regierungschef angeboten hatte.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts"
+        "tag": "Energie",
+        "text": "Brent startet mit 94,94 $ (−0,5 %) in die Woche und steuert auf rund −20 % im November zu, den ersten Monatsverlust seit Juni; OPEC+ konnte sich am Sonntag nicht auf zentrale Fragen einigen, weil Irak die Kapazitätsprüfung blockierte.",
+        "quelle": "Reuters",
+        "url": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports"
       },
       {
         "tag": "Konflikte",
-        "text": "Keine Entspannung am Golf: Irans Revolutionsgarden melden heute zwei Minentreffer an Öltankern in Hormus, einer davon mit über 2 Mio. Barrel nahe Khasab, Armeechef Hatami erklärt die Meerenge bis zur Erfüllung von Teherans Bedingungen für geschlossen – Risiko für Brent zur Handelsöffnung heute Abend.",
-        "quelle": "AFP",
-        "url": "https://www.anews.com.tr/world/2026/11/29/two-tankers-hit-naval-mines-in-strait-of-hormuz"
+        "text": "Die Houthis melden Angriffe auf den Hafen Dschidda und zwei Gasanlagen in Saudi-Arabiens Ostprovinz und fordern Reedereien auf, saudische Rotmeerhäfen zu meiden; die Koalition fing drei Marschflugkörper und eine Drohne ab und griff den Hafen Ras Isa an.",
+        "quelle": "Reuters",
+        "url": "https://www.brecorder.com/news/40451269/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port"
       },
       {
         "tag": "Zinsen",
-        "text": "S&P bestätigt Frankreich mit A+, senkt den Ausblick aber auf negativ – ein Thema für den OAT-Bund-Abstand am Montag; danach zählen HVPI-Schnellschätzung Di 11:00 Uhr (Konsens 4,0 %), ISM Di 16:00 Uhr und der Arbeitsmarktbericht Fr 14:30 Uhr (Konsens +90.000).",
+        "text": "Datenwoche vor Fed (9.12.) und EZB (17.12.): heute 14 Uhr deutsche Inflation (Okt. 2,8 %), Di 11 Uhr HVPI-Schnellschätzung (Konsens 3,9 % nach 4,0 %), Fr 14:30 Uhr US-Arbeitsmarktbericht (Konsens +90.000); eine EZB-Erhöhung auf 2,75 % ist zu rund 94 % eingepreist.",
         "quelle": "Reuters",
-        "url": "https://www.investing.com/news/economy-news/sp-revises-france-outlook-to-negative-on-mounting-budget-pressures-weak-growth-5053881"
+        "url": "https://whbl.com/2026/11/27/euro-zone-consumers-sharply-increase-inflation-expectation-ecb-survey-shows/"
       },
       {
         "tag": "Deutschland",
-        "text": "Der Rentenstreit belastet die Koalition: Nach Schweitzers 287-seitigem Alleingang spricht ein Unionsabgeordneter von einer „Katastrophe“ in der Fraktion, Fraktionschef Frei sagt „Wir sind nicht bei Wünsch dir was“ – die SPD blockiert zugleich die Arbeitszeit-Flexibilisierung.",
-        "quelle": "Tagesspiegel",
-        "url": "https://www.tagesspiegel.de/politik/schweitzers-alleingang-und-die-wut-der-union-die-stimmung-in-der-fraktion-ist-jetzt-eine-katastrophe-16337364.html"
+        "text": "Rentenstreit eskaliert: Unionsfraktionschef Frei nennt Schweitzers Entwurf „nicht akzeptabel“ und sieht eine Milliardenlücke, SPD-Chef Klingbeil einen „klugen Kompromiss“ – Merz will die Kernpunkte noch vor Weihnachten im Kabinett.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/deutschland/zukunft-der-altersversorgung-union-verlangt-von-schweitzer-korrekturen-am-rentenkonzept/100273545.html"
       }
     ],
     "details": [
       {
-        "tag": "Energie",
-        "titel": "OPEC+: Quoten bleiben, der Streit auch",
-        "text": "Die OPEC+-Minister haben sich laut Delegierten bei ihrem Treffen am Sonntag grundsätzlich darauf verständigt, die Förderquoten im ersten Quartal 2027 unverändert zu lassen. Eigentlich sollten erstmals neue, unabhängig geprüfte Basismengen für 2027 beschlossen werden; diese Frage wird nun vertagt. Irak verlangt eine Basis von 6 Mio. b/d statt der Quote von 4,43 Mio. b/d (die IEA sieht seine Kapazität bei rund 4,9 Mio. b/d), auch Kasachstan will mehr.\n\nDer Markt steht zwischen zwei Kräften: Am Golf fehlen Mengen (durch Hormus fließt nur gut die Hälfte der Vorkriegsmenge, Katar verschifft im November laut Kpler nur rund 1,4 LNG-Ladungen am Tag), für 2027 erwarten Analysten dagegen ein deutliches Überangebot. Die Verlängerung war erwartet; Brent schloss Freitag bei 95,44 $, der Terminhandel öffnet Sonntagabend.",
-        "wirkung": [
-          {
-            "markt": "Brent",
-            "richtung": "seitwaerts",
-            "warum": "Die Verlängerung war eingepreist; Impulse kommen eher von neuen Angriffen am Golf (steigt) oder offenem Streit mit Irak (fällt)."
-          },
-          {
-            "markt": "Öl- und Gaswerte (Shell, TotalEnergies)",
-            "richtung": "seitwaerts",
-            "warum": "Ohne neue Beschlüsse fehlt ein Impuls; die Golflage stützt."
-          },
-          {
-            "markt": "Airlines (Lufthansa)",
-            "richtung": "unsicher",
-            "warum": "Kerosin bleibt teuer – Norse Atlantic meldete wegen der Treibstoffkosten Insolvenz an; nur fallender Ölpreis entlastet."
-          },
-          {
-            "markt": "TTF-Gas",
-            "richtung": "steigt",
-            "warum": "Halbierte LNG-Exporte aus Katar und leere EU-Speicher halten den Winterpreis hoch."
-          }
-        ],
-        "quelle": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
-        "zeit": "29.11."
-      },
-      {
         "tag": "Politik",
-        "titel": "Spanien wählt, Israel verhandelt über Rotation",
-        "text": "In Spanien finden heute vorgezogene Parlamentswahlen statt, die Ministerpräsident Sánchez im Oktober wegen der Wohnungskrise ausgerufen hatte. Rund 38,7 Mio. Menschen sind wahlberechtigt, die Wahllokale schließen um 20 Uhr; 2023 waren um 23:45 Uhr 99 % ausgezählt. Umfragen sehen die PP von Alberto Núñez Feijóo als stärkste Kraft, für die absolute Mehrheit (176 von 350 Sitzen) bräuchte sie aber die rechte Vox.\n\nIn Israel hat Netanjahu Oppositionsführer Gadi Eisenkot am Samstagabend eine Einheitsregierung angeboten, in der Eisenkot zuerst Ministerpräsident wäre. Eisenkot setzte eine 24-Stunden-Frist; am Sonntag trafen sich beide rund zwei Stunden im Militärhauptquartier Kirya in Tel Aviv, beginnend mit einem Sicherheitsbriefing. Parallel verhandelt Eisenkots Partei mit Bennett, Lapid und Liberman nennen das Angebot einen Trick. Eisenkots Mandat läuft diese Woche aus (Verlängerung um 14 Tage möglich). Für Märkte ist Spanien wichtiger: Eine PP-Vox-Regierung würde Haushalts- und Energiepolitik verschieben.",
+        "titel": "Spanien rückt nach rechts, Israel ohne Einheitsregierung",
+        "text": "Bei der vorgezogenen Wahl am Sonntag kam die PP von Alberto Núñez Feijóo nach Auszählung von 99,8 % der Stimmen auf 132 Sitze (32,5 %), die rechte Vox verbesserte sich auf 52 Sitze (16,1 %), die PSOE von Pedro Sánchez fiel auf 116 Sitze (28,9 %). Zusammen haben PP und Vox 184 Sitze, mit der Regionalpartei UPN 186 – klar über der absoluten Mehrheit von 176. Sánchez sprach von einem „traurigen Tag“, gratulierte Feijóo und kündigte harte Opposition an. Das neue Parlament tritt am 23.12. zusammen; offen ist, ob Vox in die Regierung eintritt oder eine PP-Minderheitsregierung duldet.\n\nIn Israel endete das zweistündige Treffen von Gadi Eisenkot und Benjamin Netanjahu ohne Ergebnis: Eisenkot erklärte, er bleibe seinen Oppositionspartnern verpflichtet, weitere Treffen sind nicht geplant. Er hat bis 6.12. Zeit, eine Mehrheit zu bilden; Netanjahu hatte ihm den ersten Turnus einer Rotation angeboten.",
         "wirkung": [
           {
             "markt": "IBEX 35 / spanische Banken",
-            "richtung": "unsicher",
-            "warum": "Klare Mehrheit (PP mit Vox): kurzfristig Erleichterung. Patt mit monatelanger Regierungsbildung: Abschläge."
+            "richtung": "steigt",
+            "warum": "Klare Mehrheit statt Patt beseitigt das Risiko monatelanger Regierungsbildung; Santander hatte schon Freitag 4,4 % zugelegt, daher ist ein Teil eingepreist."
           },
           {
             "markt": "Spanien-Bund-Spread 10 J.",
             "richtung": "unsicher",
-            "warum": "Stabile Regierung: eher enger. Unregierbarkeit oder Neuwahl: weiter."
+            "warum": "Stabile Regierung: eher enger. Setzt Vox teure Ausgaben oder Steuersenkungen durch (UBS-Sorge vor lockerer Fiskalpolitik): weiter."
+          },
+          {
+            "markt": "Spanische Versorger (Iberdrola, Acciona Energía)",
+            "richtung": "unsicher",
+            "warum": "Eine Rechtsregierung könnte Energie- und Klimapolitik ändern; konkrete Pläne fehlen noch."
           },
           {
             "markt": "EUR/USD",
             "richtung": "seitwaerts",
-            "warum": "Eine spanische Wahl bewegt den Euro selten deutlich, solange kein Euro-Streit droht."
+            "warum": "Die Wahl schafft Klarheit, aber der Euro hängt diese Woche an HVPI und US-Arbeitsmarktdaten."
           }
         ],
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts",
-        "zeit": "27.11."
+        "quelle": "Politics Today",
+        "url": "https://www.politicstoday.org/spain-votes-in-pivotal-election-as-far-right-edges-closer-to-power",
+        "zeit": "30.11., 02:50"
+      },
+      {
+        "tag": "Energie",
+        "titel": "Brent vor erstem Monatsverlust seit Juni, OPEC+ uneins",
+        "text": "Brent notierte am Montagmorgen in Asien bei 94,94 $ (−0,5 %), WTI bei 82,96 $. Der Januar-Kontrakt verfällt heute, der Februar-Kontrakt liegt mit 90,46 $ deutlich tiefer – ein Zeichen akuter Knappheit, aber auch ein Grund, warum die angezeigte Brent-Notierung ab morgen niedriger ausfallen kann. Im November verlieren beide Sorten rund 20 %, nachdem sie im Oktober noch über 110 $ lagen: Die Golfstaaten exportierten laut Kpler im September und Oktober trotz der Angriffe rund 15 Mio. b/d.\n\nOPEC+ konnte sich am Sonntag laut Reuters nicht auf zentrale Fragen einigen, weil Irak die Kapazitätsprüfung für neue Basismengen aufhielt; die Quoten für das erste Quartal 2027 bleiben unverändert, die Förderpolitik für 2027 ist unklar. Risiken bleiben: Die UKMTO zählte in der letzten Woche sieben Zwischenfälle in Hormus nach vier in der Vorwoche, Iran greift inzwischen auch Schlepper für Schiff-zu-Schiff-Umladungen an.",
+        "wirkung": [
+          {
+            "markt": "Brent",
+            "richtung": "unsicher",
+            "warum": "Kontraktwechsel und Überangebot 2027 drücken die Notierung. Neue Treffer auf saudische Anlagen oder Tanker: Risikoprämie steigt."
+          },
+          {
+            "markt": "Airlines (Lufthansa, MTU-Kunden)",
+            "richtung": "steigt",
+            "warum": "Ein Monatsminus von rund 20 % entlastet die Kerosinkosten, sofern der Preis nicht wieder anzieht."
+          },
+          {
+            "markt": "Öl- und Gaswerte (Shell, TotalEnergies)",
+            "richtung": "faellt",
+            "warum": "Niedrigere Ölpreise und fehlende OPEC+-Disziplin belasten die Gewinnaussichten."
+          },
+          {
+            "markt": "Inflationserwartungen Euroraum",
+            "richtung": "faellt",
+            "warum": "Billigeres Öl dämpft die Energiekomponente im HVPI der kommenden Monate."
+          }
+        ],
+        "quelle": "Reuters",
+        "url": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
+        "zeit": "30.11., 03:48"
       },
       {
         "tag": "Konflikte",
-        "titel": "Golf: Saudi-Houthi-Schlagabtausch, Streit um die Blockade",
-        "text": "Irans Armeechef Amir Hatami sagte zum Marinetag am 29.11., die Straße von Hormus bleibe geschlossen, bis die Bedingungen Teherans erfüllt seien. In der Nacht fing die saudisch geführte Koalition erneut eine ballistische Rakete Richtung Riad ab, nachdem sie am Samstag bereits einen Marschflugkörper abgewehrt hatte.\n\nDer Krieg greift auf Saudi-Arabien über: Die Koalition fing am Samstag einen Marschflugkörper Richtung Riad ab und meldete in der Nacht zum Sonntag eine weitere abgefangene ballistische Rakete; Houthi-Medien berichten von saudischen Angriffen auf Sanaa mit mindestens 13 Verletzten und von 11 toten Zivilisten in Taiz. Pakistan und die Türkei sicherten Riad bei einem Treffen der „Mekka-Allianz“ in Islamabad Unterstützung zu.\n\nIm Golf von Oman setzte die US-Marine ein weiteres Frachtschiff außer Gefecht, das Bandar Abbas verlassen hatte; CENTCOM zählt sechs gestoppte und 158 umgeleitete Schiffe und nennt iranische Angaben über gekaperte Tanker und einen Treffer auf die USS Abraham Lincoln falsch. Irans Rial fiel auf ein Rekordtief nahe 3 Mio. je Dollar.",
+        "titel": "Houthis zielen auf Dschidda und saudische Gasanlagen",
+        "text": "Houthi-Sprecher Yahya Saree beanspruchte für Sonntag fünf Operationen gegen militärische und wirtschaftliche Ziele in Saudi-Arabien, darunter der Rotmeerhafen Dschidda und zwei Gasanlagen in der Ostprovinz. Saudi-Arabien bestätigte keine Treffer; die Koalition meldete drei abgefangene Marschflugkörper und eine Drohne im Westen des Landes und zerstörte nach eigenen Angaben fünf Ziele im Hafen Ras Isa bei Hodeida sowie 19 weitere Stellungen.\n\nDie Houthis riefen Reedereien auf, saudische Rotmeerhäfen zu meiden – damit gerät die wichtigste Ausweichroute für saudisches Öl über Yanbu unter Druck. Die UN zählen seit dem Wiederaufflammen des Jemen-Kriegs im Juli rund 330.000 neue Vertriebene. Am Golf erklärte Irans Armeechef Hatami die Straße von Hormus für geschlossen, bis Teherans Bedingungen erfüllt sind.",
         "wirkung": [
           {
             "markt": "Brent",
             "richtung": "steigt",
-            "warum": "Angriffe auf saudisches Gebiet erhöhen die Risikoprämie, auch wenn der Markt bislang gelassen bleibt."
+            "warum": "Angriffe auf Dschidda bedrohen die Exporte, die Hormus umgehen; der Markt reagiert bislang verhalten."
+          },
+          {
+            "markt": "Tanker- und Frachtraten Rotes Meer",
+            "richtung": "steigt",
+            "warum": "Warnungen an Reedereien treiben Versicherungsprämien für saudische Häfen."
           },
           {
             "markt": "Gold",
             "richtung": "steigt",
-            "warum": "Sicherer Hafen bei Ausweitung des Konflikts."
-          },
-          {
-            "markt": "Tanker- und Frachtraten",
-            "richtung": "steigt",
-            "warum": "Rotes Meer und Hormus bleiben gefährlich, Versicherungsprämien hoch."
+            "warum": "Sicherer Hafen bei weiterer Ausweitung des Kriegs, gebremst durch den starken Dollar."
           },
           {
             "markt": "Rüstungswerte (Rheinmetall, Lockheed)",
             "richtung": "steigt",
-            "warum": "Luftabwehrbedarf am Golf wächst."
+            "warum": "Wachsender Bedarf an Luftabwehr am Golf."
           }
         ],
-        "quelle": "CBS News",
-        "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
-        "zeit": "28.11., 11:26"
+        "quelle": "Reuters",
+        "url": "https://www.brecorder.com/news/40451269/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port",
+        "zeit": "30.11., 04:30"
       },
       {
         "tag": "Zinsen",
-        "titel": "Frankreich unter Beobachtung, Woche der Daten",
-        "text": "S&P hat am Freitagabend Frankreichs Bonität bei A+ bestätigt, den Ausblick aber von stabil auf negativ gesenkt: Haushaltsdruck, schwaches Wachstum und steigende Zinskosten erschwerten den Defizitabbau. Fitch hatte bereits Ende Oktober den Ausblick gesenkt – eine Herabstufung im Frühjahr wird damit wahrscheinlicher.\n\nDanach beginnt eine dichte Datenwoche: Di 11 Uhr die HVPI-Schnellschätzung für November (Konsens 4,0 %, wie im Oktober), Di 16 Uhr ISM Industrie, Fr 14:30 Uhr der US-Arbeitsmarktbericht (Konsens +90.000 nach +165.000, Quote 4,1 %, Löhne +0,3 %). Die Fed-Erhöhung am 9.12. gilt als sicher; ein starker Bericht könnte laut CMC Markets sogar Rufe nach +50 bp auslösen.",
+        "titel": "Inflationswoche vor Fed und EZB",
+        "text": "Heute um 14 Uhr meldet Destatis die vorläufige Inflationsrate für November (Oktober 2,8 %). Am Dienstag um 11 Uhr folgt die HVPI-Schnellschätzung für den Euroraum: Erwartet werden 3,9 % nach 4,0 %, die Kernrate lag zuletzt bei 2,6 %. Frankreich (3,2 %) und Spanien (4,1 %) blieben am Freitag unter den Prognosen. Zugleich stiegen die Inflationserwartungen der Verbraucher laut EZB-Umfrage für zwölf Monate auf 3,5 % (vorher 3,1 %) – ein Argument für die Falken.\n\nEine EZB-Erhöhung auf 2,75 % am 17.12. ist laut Geldmarkt zu rund 94 % eingepreist, alle 71 von Reuters befragten Ökonomen rechnen damit; Ratsmitglied Dolenc hält zwei Erhöhungen für nicht ausreichend. In den USA folgen Di 16 Uhr ISM Industrie und Fr 14:30 Uhr der Arbeitsmarktbericht (Konsens +90.000, Quote 4,1 %); die Fed-Erhöhung am 9.12. gilt als sicher.",
         "wirkung": [
           {
-            "markt": "OAT-Bund-Spread 10 J.",
-            "richtung": "steigt",
-            "warum": "Negativer Ausblick verteuert französische Schulden, der Abstand dürfte sich am Montag ausweiten."
+            "markt": "EZB-Erhöhung 17.12.",
+            "richtung": "unsicher",
+            "warum": "HVPI bei 4,0 % oder höher: Erhöhung sicher, Debatte über März. Deutlich unter 3,9 %: Spekulation auf das Ende des Zyklus."
+          },
+          {
+            "markt": "Bund-Rendite 10 J.",
+            "richtung": "unsicher",
+            "warum": "Höhere Inflation: steigt. Fallender Ölpreis und schwächere Daten: fällt."
           },
           {
             "markt": "US-Renditen 10 J.",
             "richtung": "unsicher",
-            "warum": "Payrolls deutlich über 90.000: steigen Richtung 5 %. Darunter: fallen."
-          },
-          {
-            "markt": "EZB-Erhöhung 17.12.",
-            "richtung": "unsicher",
-            "warum": "HVPI über 4,0 %: Erhöhung fast sicher. Darunter: Spekulation auf letzte Erhöhung sinkt."
+            "warum": "Payrolls deutlich über 90.000: Richtung 5 %. Darunter: fallen."
           },
           {
             "markt": "EUR/USD",
             "richtung": "unsicher",
-            "warum": "Hängt davon ab, ob Fed oder EZB stärker überrascht."
+            "warum": "Hängt davon ab, ob Euroraum-Inflation oder US-Arbeitsmarkt stärker überrascht."
           }
         ],
         "quelle": "Reuters",
-        "url": "https://www.investing.com/news/economy-news/sp-revises-france-outlook-to-negative-on-mounting-budget-pressures-weak-growth-5053881",
+        "url": "https://whbl.com/2026/11/27/euro-zone-consumers-sharply-increase-inflation-expectation-ecb-survey-shows/",
         "zeit": "27.11."
       },
       {
         "tag": "Deutschland",
-        "titel": "Rentenstreit: Stimmung in der Union „eine Katastrophe“",
-        "text": "Arbeitsminister Alexander Schweitzer (SPD) hatte minutenlang nach dem Haushaltsbeschluss am Freitag einen 287-seitigen Rentenentwurf über die Bild-Zeitung veröffentlicht. Kern ist die abschlagsfreie Rente nach 45 Beitragsjahren, die die SPD im Sommer laut Kommissionsvorschlag weitgehend abschaffen wollte und die Schweitzer nun erhalten will. CDU-Generalsekretärin Hoppermann nennt die Medienarbeit zu unabgestimmten Entwürfen „wenig hilfreich“, Fraktionschef Frei sagt: „Wir sind nicht bei ‚Wünsch dir was‘“.\n\nZugleich blockiert die SPD-Fraktion laut Tagesspiegel die geplante Flexibilisierung der Arbeitszeit, die mit der Einkommensteuerreform verknüpft ist. Damit hängen zwei zentrale Reformen des Winters in der Luft.",
+        "titel": "Rente: Union fordert „ordentliche Nachbesserung“",
+        "text": "Schweitzers Entwurf hält an der abschlagsfreien Rente nach 45 Beitragsjahren fest, zählt aber Zeiten mit Arbeitslosengeld und Minijobs nicht mehr mit. Die vorgezogene Rente nach 35 Jahren bleibt, der Abschlag steigt aber von 0,3 auf 0,4 % je Monat, und sie ist erst ab 64 statt 63 möglich. Ab 2028 soll eine neue Kapitalrente mit 0,5 % des Bruttolohns starten und auf 2 % steigen.\n\nUnionsfraktionschef Frei sieht „ordentlichen Nachbesserungsbedarf“ und eine Finanzierungslücke in Milliardenhöhe, Kanzleramtschefin Warken betont, es gebe keine Verständigung. SPD-Chef Klingbeil verteidigt den Entwurf als klugen Kompromiss. Kanzler Merz will die Kernpunkte noch vor Weihnachten durchs Kabinett bringen; der Tagesspiegel hält eine Verabschiedung 2026 für ausgeschlossen.",
         "wirkung": [
           {
             "markt": "Bundesanleihen 10 J.",
             "richtung": "seitwaerts",
-            "warum": "Rentenkosten wirken langfristig; kurzfristig dominieren EZB und HVPI."
+            "warum": "Rentenkosten wirken langfristig; kurzfristig zählen EZB und Inflation."
           },
           {
             "markt": "DAX",
             "richtung": "seitwaerts",
-            "warum": "Koalitionsstreit ist bekannt, ein Bruch wäre aber ein Risiko."
+            "warum": "Koalitionsstreit ist bekannt; erst ein Bruch der Koalition wäre ein Marktthema."
           },
           {
-            "markt": "Versicherer / private Altersvorsorge",
-            "richtung": "unsicher",
-            "warum": "Kommt die Reform nicht, bleibt die Debatte über kapitalgedeckte Vorsorge offen."
+            "markt": "Versicherer / Fondsanbieter (Allianz, DWS)",
+            "richtung": "steigt",
+            "warum": "Eine Kapitalrente ab 2028 würde neues Anlagevolumen bringen, falls sie kommt."
           }
         ],
-        "quelle": "Tagesspiegel",
-        "url": "https://www.tagesspiegel.de/politik/schweitzers-alleingang-und-die-wut-der-union-die-stimmung-in-der-fraktion-ist-jetzt-eine-katastrophe-16337364.html",
-        "zeit": "28.11., 09:06"
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/deutschland/zukunft-der-altersversorgung-union-verlangt-von-schweitzer-korrekturen-am-rentenkonzept/100273545.html",
+        "zeit": "29.11., 19:49"
       },
       {
         "tag": "Ukraine",
-        "titel": "Ukraine trifft Rubicon-Basis, Kiew schränkt Berichte ein",
-        "text": "Ukrainische Kräfte haben nach eigenen Angaben einen Stützpunkt der russischen Elite-Drohneneinheit „Rubicon“ im besetzten Berdjansk getroffen, über 30 Soldaten seien getötet worden; zuvor brannte es an der Raffinerie Nowoschachtinsk im Gebiet Rostow. Russland griff Kiew am Samstag am helllichten Tag mit Drohnen an, in Charkiw wurde ein Wohnhaus getroffen.\n\nSelenskyj ließ per Dekret Berichte über Schäden an Energieanlagen, Reparaturzeiten und Schutzbauten verbieten, um Russland keine Zielhilfe zu geben. ISW sah zuletzt russische Gewinne nordöstlich von Charkiw und westlich von Huljajpole, ukrainische bei Kostjantyniwka–Druschkiwka und südlich von Dobropillja.",
+        "titel": "Selenskyj offen für Waffenruhe an der jetzigen Front",
+        "text": "Präsident Selenskyj sagte am Sonntag, die Ukraine sei zu einer Waffenruhe entlang der aktuellen Frontlinie bereit. Zugleich zog er Bilanz: Russland habe in der vergangenen Woche über 1.960 Angriffsdrohnen, 1.600 Gleitbomben und acht Raketen eingesetzt; seit September zählte das Center for Economic Strategy mehr als 1.000 Angriffe auf das Energiesystem, seit 22.11. exportiert die Ukraine keinen Strom mehr. In der Nacht zum Montag verletzte eine Drohne nördlich von Lwiw einen Fünfjährigen.\n\nRussland meldete seinerseits 1.017 abgeschossene ukrainische Drohnen in einer Nacht über 20 Regionen; in Toljatti, Nischnekamsk und Kapustin Jar brannten nach unbestätigten Berichten Industrieanlagen. Laut New York Times hat die Ukraine in 50 Tagen 40 Öl- und Rüstungsstandorte getroffen.",
         "wirkung": [
           {
             "markt": "Diesel / Ölprodukte",
             "richtung": "steigt",
-            "warum": "Ukrainische Angriffe auf Raffinerien drücken Russlands Verarbeitung und Exporte."
+            "warum": "Angriffe auf russische Raffinerien verknappen das Produktangebot."
           },
           {
-            "markt": "Europäische Gaspreise",
+            "markt": "Europäische Gas- und Strompreise",
             "richtung": "steigt",
-            "warum": "Angriffe auf das ukrainische Netz erhöhen Stromimporte aus der EU."
+            "warum": "Die Ukraine braucht wegen zerstörter Anlagen Importe statt Exporte."
           },
           {
             "markt": "Rüstungswerte",
-            "richtung": "steigt",
-            "warum": "Anhaltender Drohnenkrieg sichert Nachfrage nach Abwehrsystemen."
+            "richtung": "unsicher",
+            "warum": "Ernsthafte Waffenruhe-Gespräche: Gewinnmitnahmen. Weiter Drohnenkrieg: Nachfrage bleibt hoch."
           }
         ],
         "quelle": "Kyiv Independent",
-        "url": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
-        "zeit": "28.11., 19:29"
+        "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
+        "zeit": "29.11., 11:25"
       }
     ],
     "begriffe": [
       {
-        "begriff": "Rollover (OPEC+)",
-        "erklaerung": "Die bisherigen Förderziele werden unverändert für einen weiteren Zeitraum fortgeschrieben. Für den Markt bedeutet das: kein zusätzliches Angebot, aber auch keine neue Kürzung."
+        "begriff": "Investiturabstimmung",
+        "erklaerung": "Wahl des Regierungschefs durch das Parlament. In Spanien braucht ein Kandidat im ersten Wahlgang 176 von 350 Stimmen, im zweiten Wahlgang 48 Stunden später nur mehr Ja- als Nein-Stimmen – deshalb kann auch eine Enthaltung von Vox Feijóo ins Amt bringen."
       },
       {
-        "begriff": "Ratingausblick",
-        "erklaerung": "Zusatz zur Bonitätsnote, der die wahrscheinliche Richtung der nächsten 6 bis 24 Monate angibt (positiv, stabil, negativ). Ein negativer Ausblick bedeutet etwa eine Ein-Drittel-Chance auf eine Herabstufung."
+        "begriff": "Minderheitsregierung mit Duldung",
+        "erklaerung": "Eine Partei regiert allein, eine andere sichert ihr ohne Ministerposten im Parlament die Mehrheit zu, meist gegen inhaltliche Zugeständnisse. Für Märkte gilt sie als stabiler als ein Patt, aber anfälliger als eine feste Koalition."
       },
       {
-        "begriff": "Renditeabstand (Spread)",
-        "erklaerung": "Differenz zwischen der Rendite einer Staatsanleihe und einer Referenz, im Euroraum meist der zehnjährigen Bundesanleihe. Steigt der Spread, verlangen Anleger mehr Ausgleich für das Risiko dieses Landes."
+        "begriff": "Backwardation",
+        "erklaerung": "Marktlage, in der kurzfristig lieferbares Öl teurer ist als spätere Lieferungen (Januar-Brent 94,94 $ gegenüber Februar 90,46 $). Sie zeigt aktuelle Knappheit an und belohnt das sofortige Verkaufen statt Einlagern."
       },
       {
-        "begriff": "D’Hondt-Verfahren",
-        "erklaerung": "Sitzzuteilungsverfahren nach Höchstzahlen, das Spanien in seinen 52 Wahlkreisen anwendet. Es begünstigt große Parteien, besonders in kleinen Provinzen mit wenigen Sitzen."
+        "begriff": "Kontraktverfall (Rollover)",
+        "erklaerung": "Am Verfallstag eines Terminkontrakts wechselt die Notierung des „Frontmonats“ auf den nächsten Liefermonat. Liegt dieser deutlich tiefer, sinkt der angezeigte Brent-Preis, ohne dass sich der Markt bewegt hat."
       },
       {
-        "begriff": "Rotationsregierung",
-        "erklaerung": "Koalitionsmodell, bei dem zwei Partner das Amt des Regierungschefs nach einer festen Zeit tauschen – in Israel etwa 1984 Peres/Schamir und 2021 Bennett/Lapid."
+        "begriff": "Abschlagsfreie Rente nach 45 Jahren",
+        "erklaerung": "Sonderregel (§ 236b SGB VI), nach der besonders langjährig Versicherte vor der Regelaltersgrenze ohne Abschläge in Rente gehen. Sie kostet die Rentenkasse jährlich Milliarden und ist Kern des Koalitionsstreits um Schweitzers Entwurf."
       },
       {
-        "begriff": "Seeblockade",
-        "erklaerung": "Militärische Sperre der Häfen eines Staates, bei der ein- und auslaufende Schiffe gestoppt, umgeleitet oder notfalls außer Gefecht gesetzt werden. Völkerrechtlich gilt sie als Kriegshandlung."
-      },
-      {
-        "begriff": "HVPI-Schnellschätzung",
-        "erklaerung": "Vorläufige Inflationsrate des Euroraums, die Eurostat am Monatsende veröffentlicht. Sie ist die wichtigste Zahl für die EZB, weil die Kernrate ohne Energie und Lebensmittel bereits enthalten ist."
+        "begriff": "Kerninflation",
+        "erklaerung": "Teuerung ohne die schwankungsanfälligen Preise für Energie und Lebensmittel. Sie zeigt den hausgemachten Preisdruck und ist für die EZB-Entscheidung am 17.12. aussagekräftiger als die Gesamtrate."
       },
       {
         "begriff": "Nonfarm Payrolls",
-        "erklaerung": "Zahl der im Vormonat neu geschaffenen Stellen außerhalb der Landwirtschaft laut US-Arbeitsmarktbericht. Wichtigster Konjunkturindikator für die Fed."
+        "erklaerung": "Zahl der im Vormonat neu geschaffenen Stellen außerhalb der Landwirtschaft laut US-Arbeitsmarktbericht. Wichtigster Konjunkturindikator für die Fed vor ihrer Entscheidung am 9.12."
       }
     ],
     "literatur": [
       {
-        "titel": "The Prize: The Epic Quest for Oil, Money & Power",
-        "autor": "Daniel Yergin, 1991",
-        "warum": "Standardwerk zur Geschichte von Ölmarkt, OPEC und Machtpolitik am Golf."
+        "titel": "A People Betrayed: A History of Corruption, Political Incompetence and Social Division in Modern Spain",
+        "autor": "Paul Preston, 2020",
+        "warum": "Einordnung der spanischen Lagerpolitik, vor deren Hintergrund PP und Vox nun über eine Regierung verhandeln."
       },
       {
         "titel": "Harmonised Index of Consumer Prices (HICP)",
@@ -6798,21 +6816,21 @@
         "warum": "Primärquelle zum Arbeitsmarktbericht am 4.12. mit allen Tabellen und Revisionen."
       },
       {
-        "titel": "Patterns of Democracy",
-        "autor": "Arend Lijphart, 2. Aufl. 2012",
-        "warum": "Klassiker zu Wahlsystemen und Koalitionsbildung – hilft, Spaniens Wahlsystem und Israels Rotationsmodelle einzuordnen."
+        "titel": "The Prize: The Epic Quest for Oil, Money & Power",
+        "autor": "Daniel Yergin, 1991",
+        "warum": "Standardwerk zu Ölmarkt, OPEC und Machtpolitik am Golf – hilfreich für den Streit um Iraks Förderquote."
       },
       {
-        "titel": "This Time Is Different: Eight Centuries of Financial Folly",
-        "autor": "Carmen M. Reinhart, Kenneth S. Rogoff, 2009",
-        "warum": "Grundlage für die Debatte über Staatsverschuldung, Ratings und Schuldenkrisen wie jetzt in Frankreich."
+        "titel": "Rentenversicherung in Zahlen",
+        "autor": "Deutsche Rentenversicherung Bund (jährlich)",
+        "warum": "Amtliche Kennzahlen zu Rentenzugängen, Renteneintrittsalter und der Rente nach 45 Beitragsjahren."
       }
     ]
   },
   "energie": {
-    "stand": "29.11. 17:03",
+    "stand": "30.11. 05:03",
     "oel": {
-      "lage": "Brent ging mit 95,44 $ (WTI 83,08 $) und rund +3 % Wochenplus ins Wochenende; Iran meldet am Sonntag zwei Minentreffer an Tankern in Hormus, das stützt den Preis zur Handelsöffnung. OPEC+ lässt die Quoten im ersten Quartal 2027 unverändert, Förderziele für 2027 nennt die Erklärung nicht.",
+      "lage": "Brent startet mit 94,94 $ (−0,5 %, WTI 82,96 $) in die Woche und steuert auf rund −20 % im November zu, den ersten Monatsverlust seit Juni; der Januar-Kontrakt verfällt heute, Februar liegt bei 90,46 $. OPEC+ fand am Sonntag wegen Iraks Blockade der Kapazitätsprüfung keine Einigung über 2027, während Houthi-Angriffe auf Dschidda und UKMTO-Meldungen aus Hormus stützen.",
       "foerderung": [
         {
           "land": "USA",
@@ -6885,7 +6903,7 @@
       "quelle": "Förderung: Rohöl 2025, Welt 84,4 Mio. b/d; Verbrauch: 2024 (EIA, Energy Institute Statistical Review 2026)",
       "opec": {
         "stand": "Treffen 29.11.",
-        "lage": "Die 42. Ministerkonferenz und der 69. JMMC einigten sich am 29.11. laut Delegierten (Bloomberg) grundsätzlich darauf, die Quoten im ersten Quartal 2027 unverändert zu lassen; neue Basismengen für 2027 sind vertagt – die Erklärung der sieben Kernländer nennt laut Reuters keine Förderziele für 2027. Irak will eine Basis von 6 Mio. b/d statt 4,43 Mio. b/d, auch Kasachstan will mehr; die VAE sind seit 1.5.2026 nicht mehr dabei.",
+        "lage": "Die 42. Ministerkonferenz am 29.11. ließ die Quoten für das erste Quartal 2027 unverändert, konnte sich laut Reuters aber nicht auf zentrale Fragen einigen: Irak blockierte die Kapazitätsprüfung für neue Basismengen (Irak will 6 statt 4,43 Mio. b/d), die Förderpolitik für 2027 bleibt offen. Die VAE sind seit 1.5.2026 nicht mehr dabei.",
         "quoten": [
           {
             "land": "Saudi-Arabien",
@@ -6975,7 +6993,7 @@
       "quelle": "Ember, BDEW/ZSW"
     },
     "routen": {
-      "stand": "24.11.",
+      "stand": "30.11.",
       "quelle": "EIA (Normalwerte H1 2025), Kpler, IMF PortWatch",
       "liste": [
         {
@@ -6987,7 +7005,7 @@
         {
           "route": "Bab el-Mandeb / Rotes Meer",
           "normal": "ca. 5 Mio. b/d",
-          "lage": "Mehr Verkehr (saudische Exporte über Yanbu), aber Houthi-Angriffe; Tankerverkehr −36 % ggü. Vorjahr",
+          "lage": "Houthi-Angriffe auf Dschidda und Warnung an Reedereien vor saudischen Rotmeerhäfen; Tankerverkehr −36 % ggü. Vorjahr",
           "status": "gelb"
         },
         {
@@ -7082,10 +7100,6 @@
     },
     "termine": [
       {
-        "datum": "29.11.",
-        "was": "OPEC+-Ministerkonferenz: Quoten 2027, Kapazitätsprüfung"
-      },
-      {
         "datum": "02.12.",
         "was": "EIA-Wochenbericht US-Öllager"
       },
@@ -7111,6 +7125,42 @@
       }
     ],
     "news": [
+      {
+        "tag": "Öl",
+        "titel": "Öl vor erstem Monatsverlust seit Juni: Brent bei 94,94 $, rund −20 % im November",
+        "warum": "Golfexporte von rund 15 Mio. b/d trotz Angriffen und das Überangebot 2027 drücken den Preis.",
+        "quelle": "Reuters",
+        "url": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
+        "zeit": "30.11., 03:48",
+        "medien": [
+          "Reuters",
+          "Bloomberg"
+        ]
+      },
+      {
+        "tag": "OPEC+",
+        "titel": "OPEC+ ohne Einigung über zentrale Fragen – Irak hält Kapazitätsprüfung auf",
+        "warum": "Quoten Q1 2027 bleiben, die Förderpolitik für 2027 ist unklar.",
+        "quelle": "Reuters",
+        "url": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
+        "zeit": "30.11., 03:48",
+        "medien": [
+          "Reuters",
+          "Bloomberg"
+        ]
+      },
+      {
+        "tag": "Gas",
+        "titel": "Houthis melden Angriffe auf zwei saudische Gasanlagen und den Hafen Dschidda",
+        "warum": "Erstmals rücken saudische Gasanlagen in der Ostprovinz ins Visier; Bestätigung aus Riad fehlt.",
+        "quelle": "Reuters",
+        "url": "https://www.brecorder.com/news/40451269/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port",
+        "zeit": "30.11., 04:30",
+        "medien": [
+          "Reuters",
+          "Al Jazeera"
+        ]
+      },
       {
         "tag": "Öl",
         "titel": "OPEC+ einigt sich laut Delegierten grundsätzlich: Quoten bleiben im ersten Quartal 2027 unverändert",
@@ -7157,41 +7207,6 @@
         "medien": [
           "Gulf News",
           "Bloomberg"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "Brent fällt auf 95,44 $, verbucht aber erstes Wochenplus im November",
-        "warum": "Angriffe auf Tanker und saudische Anlagen überlagern die Sorge vor einem Überangebot 2027.",
-        "quelle": "Reuters",
-        "url": "https://www.asiaone.com/money/oil-notches-first-weekly-gain-november-supply-fears",
-        "zeit": "28.11., 04:48",
-        "medien": [
-          "Reuters",
-          "The National"
-        ]
-      },
-      {
-        "tag": "Hormus",
-        "titel": "Kpler: Durch Hormus fließen nur noch rund 54 % der Vorkriegsmenge",
-        "warum": "Im Schnitt 9,25 Mio. b/d in den sieben Tagen bis 24.11., vor dem Krieg waren es 17,1 Mio. b/d.",
-        "quelle": "The National",
-        "url": "https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/",
-        "zeit": "27.11., 08:47",
-        "medien": [
-          "The National",
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Hormus",
-        "titel": "Iran meldet erneut Minentreffer an Öltanker nördlich der VAE",
-        "warum": "Laut Revolutionsgarden lief ein Tanker auf eine Mine, ein zweiter kehrte um – unabhängig nicht bestätigt, hält aber die Risikoprämie im Ölpreis hoch.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.finanzen.at/nachrichten/aktien/iran-meldet-explosion-an-oeltanker-1036805295",
-        "zeit": "27.11., 13:16",
-        "medien": [
-          "dpa"
         ]
       }
     ]
