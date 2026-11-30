@@ -1,16 +1,17 @@
 {
-  "aktualisiert": "30.11.2026, 12:05 Uhr",
+  "aktualisiert": "30.11.2026, 15:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
         "tag": "Konjunktur",
-        "titel": "Bundesländer melden deutlich sinkende Preise: NRW 2,5 %, Bayern 2,6 %, Hessen 2,5 % im November",
-        "warum": "Die sechs Länder lagen im Schnitt bei −0,5 % zum Vormonat, Volkswirte erwarten bundesweit 2,8 % (J/J) – die Destatis-Zahl um 14 Uhr dürfte darunter liegen und dämpft vor dem Euroraum-HVPI am Dienstag die Falken.",
-        "quelle": "Dow Jones Newswires",
-        "url": "https://www.finanzen.net/nachricht/aktien/tabelle-bundeslaender-melden-deutliche-verbraucherpreisrueckgaenge-16092923",
-        "zeit": "30.11., 10:17",
+        "titel": "Deutsche Inflation sinkt im November auf 2,6 % – Kernrate steigt auf 2,2 %",
+        "warum": "Klar unter dem Konsens von 2,8 %, vor allem dank billigerer Energie; die feste Kernrate hält die EZB vor dem Euroraum-HVPI am Dienstag aber auf Erhöhungskurs.",
+        "quelle": "Destatis",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
+        "zeit": "30.11., 14:00",
         "medien": [
-          "Dow Jones Newswires"
+          "Destatis",
+          "Handelsblatt"
         ]
       },
       {
@@ -385,7 +386,7 @@
       ]
     },
     "kalender": {
-      "stand": "30.11., 12:05 Uhr",
+      "stand": "30.11., 15:03 Uhr",
       "termine": [
         {
           "zeit": "2026-11-30T02:30:00+01:00",
@@ -416,8 +417,9 @@
           "was": "Verbraucherpreise Nov. (vorl., J/J)",
           "prognose": "2,8 %",
           "vorher": "2,8 %",
-          "ist": null,
-          "lesart": "Die sechs Länder meldeten im Schnitt −0,5 % zum Vormonat (Konsens bundesweit −0,3 %), NRW 2,5 %, Bayern 2,6 %, Hessen 2,5 % – eine Rate unter 2,8 % ist wahrscheinlich, fallende Spritpreise drücken. Erster Hinweis auf den HVPI am Dienstag."
+          "ist": "2,6 %",
+          "lesart": "Deutlich unter Konsens (M/M −0,5 %), getrieben von Energie (9,6 % nach 12,7 %); die Kernrate steigt aber auf 2,2 % – dämpft Zinsängste leicht, ändert an der EZB-Erhöhung im Dezember wenig.",
+          "abweichung": "tiefer"
         },
         {
           "zeit": "2026-11-30T15:45:00+01:00",
@@ -832,6 +834,19 @@
     "deutschland": [
       {
         "tag": "Rente",
+        "titel": "SPD-Sozialpolitikerin Klose stellt Merz' Renten-Fahrplan bis Weihnachten infrage",
+        "warum": "Auch aus der SPD kommt nun Widerstand gegen einen Kabinettsbeschluss vor Weihnachten – die Reform droht sich ins neue Jahr zu verschieben.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/deutschland/rentenstreit-spd-fachpolitikerin-stellt-merz-renten-fahrplan-infrage/100273612.html",
+        "zeit": "30.11., 08:55",
+        "medien": [
+          "Handelsblatt",
+          "dpa",
+          "Tagesspiegel"
+        ]
+      },
+      {
+        "tag": "Rente",
         "titel": "Union verlangt Korrekturen an Schweitzers Rentenkonzept – Klingbeil: „kluger Kompromiss“",
         "warum": "Frei sieht eine Milliardenlücke, Kanzleramtschefin Warken keine Verständigung; Merz will Kernpunkte vor Weihnachten im Kabinett.",
         "quelle": "Handelsblatt",
@@ -875,17 +890,6 @@
         "quelle": "Handelsblatt",
         "url": "https://www.handelsblatt.com/politik/deutschland/tarifabschluss-mehr-geld-fuer-metaller-mehr-flexibilitaet-fuer-unternehmen/100272604.html",
         "zeit": "26.11., 16:26",
-        "medien": [
-          "Handelsblatt"
-        ]
-      },
-      {
-        "tag": "Sicherheit",
-        "titel": "Merz: Europäer und USA einig über „Artikel-5-ähnliche“ Garantien für die Ukraine",
-        "warum": "Die Zusagen sollen einer Waffenruhe Halt geben; offen bleibt, wie der US-Kongress zustimmt.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/international/ukraine-usa-aendert-wohl-strategie-zu-geschaeftsabschluessen-mit-russland/27982126.html",
-        "zeit": "26.11., 22:51",
         "medien": [
           "Handelsblatt"
         ]
@@ -3685,6 +3689,17 @@
       "lage": "Zum Wochenstart zählen Spaniens klares Wahlergebnis für PP und Vox, der fallende Ölpreis (Brent knapp unter 95 $, Novemberminus rund 20 %) und eine dichte Datenwoche mit deutscher Inflation (heute), HVPI (Di) und US-Arbeitsmarktbericht (Fr) vor den Zinsentscheiden von Fed und EZB.",
       "meldungen": [
         {
+          "tag": "Konjunktur",
+          "titel": "Bundesländer melden deutlich sinkende Preise: NRW 2,5 %, Bayern 2,6 %, Hessen 2,5 % im November",
+          "warum": "Die sechs Länder lagen im Schnitt bei −0,5 % zum Vormonat, Volkswirte erwarten bundesweit 2,8 % (J/J) – die Destatis-Zahl um 14 Uhr dürfte darunter liegen und dämpft vor dem Euroraum-HVPI am Dienstag die Falken.",
+          "quelle": "Dow Jones Newswires",
+          "url": "https://www.finanzen.net/nachricht/aktien/tabelle-bundeslaender-melden-deutliche-verbraucherpreisrueckgaenge-16092923",
+          "zeit": "30.11., 10:17",
+          "medien": [
+            "Dow Jones Newswires"
+          ]
+        },
+        {
           "tag": "Rohstoffe",
           "titel": "Gold steigt um fast 2 % auf rund 3.636 $ und steuert auf erstes Wochenplus seit drei Wochen zu",
           "warum": "Sichere Häfen sind trotz Dollar nahe 22-Monats-Hoch gefragt; Zinserhöhungsrisiken der Fed deckeln den Anstieg.",
@@ -3767,18 +3782,6 @@
             "Reuters",
             "ZDF",
             "t-online"
-          ]
-        },
-        {
-          "tag": "Geldpolitik",
-          "titel": "EU-Gipfel: Pablo Hernández de Cos wird Nachfolger von EZB-Chefin Lagarde, Brunnermeier Chefvolkswirt",
-          "warum": "Kontinuität an der EZB-Spitze ab Februar; der BIZ-Chef gilt als pragmatisch und stabilitätsorientiert.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-pablo-hernandez-de-cos-wird-neuer-chef-der-euro-notenbank/100272970.html",
-          "zeit": "26.11., 14:48",
-          "medien": [
-            "Handelsblatt",
-            "Euronews"
           ]
         }
       ]
@@ -6548,7 +6551,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "30.11., 12:05 Uhr",
+    "stand": "30.11., 15:03 Uhr",
     "saetze": [
       {
         "tag": "Politik",
@@ -6570,9 +6573,9 @@
       },
       {
         "tag": "Zinsen",
-        "text": "Inflation sinkt in den Ländern deutlich (NRW 2,5 %, Bayern 2,6 %, Hessen 2,5 %; im Schnitt −0,5 % zum Vormonat) – Destatis meldet um 14 Uhr (Konsens 2,8 %), Di 11 Uhr folgt der Euroraum-HVPI (Konsens 3,9 %); eine EZB-Erhöhung am 17.12. auf 2,75 % ist zu rund 94 % eingepreist.",
-        "quelle": "Dow Jones Newswires",
-        "url": "https://www.finanzen.net/nachricht/aktien/tabelle-bundeslaender-melden-deutliche-verbraucherpreisrueckgaenge-16092923"
+        "text": "Deutsche Inflation fällt im November auf 2,6 % (Konsens 2,8 %, M/M −0,5 %), die Kernrate steigt aber leicht auf 2,2 % – Di 11 Uhr folgt der Euroraum-HVPI (Konsens 3,9 %); eine EZB-Erhöhung am 17.12. auf 2,75 % bleibt zu rund 94 % eingepreist.",
+        "quelle": "Destatis",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
       },
       {
         "tag": "Deutschland",
@@ -6674,18 +6677,18 @@
       },
       {
         "tag": "Zinsen",
-        "titel": "Inflationswoche vor Fed und EZB: Länder melden fallende Preise",
-        "text": "Die Bundesländer meldeten am Vormittag deutlich sinkende Preise: Nordrhein-Westfalen 2,5 % (Okt. 2,7 %), Bayern 2,6 % (2,8 %), Baden-Württemberg 2,5 % (2,6 %), Hessen 2,5 % (2,9 %), Sachsen und Brandenburg je 2,7 %. Zum Vormonat fielen die Preise im Schnitt um 0,5 %, vor allem wegen billigeren Sprits; Volkswirte erwarten für Deutschland 2,8 % (J/J) und −0,3 % (M/M), Destatis meldet um 14 Uhr. Am Dienstag um 11 Uhr folgt die HVPI-Schnellschätzung für den Euroraum: Erwartet werden 3,9 % nach 4,0 %, die Kernrate lag zuletzt bei 2,6 %. Frankreich (3,2 %) und Spanien (4,1 %) blieben am Freitag unter den Prognosen. Zugleich stiegen die Inflationserwartungen der Verbraucher laut EZB-Umfrage für zwölf Monate auf 3,5 % (vorher 3,1 %) – ein Argument für die Falken.\n\nEine EZB-Erhöhung auf 2,75 % am 17.12. ist laut Geldmarkt zu rund 94 % eingepreist, alle 71 von Reuters befragten Ökonomen rechnen damit; Ratsmitglied Dolenc hält zwei Erhöhungen für nicht ausreichend. In den USA folgen Di 16 Uhr ISM Industrie und Fr 14:30 Uhr der Arbeitsmarktbericht (Konsens +90.000, Quote 4,1 %); die Fed-Erhöhung am 9.12. gilt als sicher.",
+        "titel": "Deutsche Inflation sinkt auf 2,6 % – Kernrate zieht an",
+        "text": "Destatis meldete um 14 Uhr für November eine Inflationsrate von 2,6 % nach 2,8 % im Oktober, Volkswirte hatten 2,8 % erwartet; zum Vormonat fielen die Preise um 0,5 % (Konsens −0,3 %). Haupttreiber ist Energie: Der Preisauftrieb dort ging auf 9,6 % zurück (Okt. 12,7 %), auch wegen des Tankrabatts, der zum Jahreswechsel ausläuft. Die Kernrate ohne Energie und Nahrungsmittel stieg dagegen leicht auf 2,2 % (Okt. 2,1 %) – der zugrunde liegende Preisdruck lässt also nicht nach.\n\nAm Dienstag um 11 Uhr folgt die HVPI-Schnellschätzung für den Euroraum: Erwartet werden 3,9 % nach 4,0 %, die Kernrate lag zuletzt bei 2,6 %. Eine EZB-Erhöhung auf 2,75 % am 17.12. ist laut Geldmarkt zu rund 94 % eingepreist; die gestiegenen Inflationserwartungen der Verbraucher (12 Monate 3,5 %) und die feste Kernrate stützen die Falken, die schwächere Gesamtrate die Tauben. In den USA folgen Di 16 Uhr ISM Industrie und Fr 14:30 Uhr der Arbeitsmarktbericht (Konsens +90.000, Quote 4,1 %); die Fed-Erhöhung am 9.12. gilt als sicher.",
         "wirkung": [
           {
             "markt": "EZB-Erhöhung 17.12.",
-            "richtung": "unsicher",
-            "warum": "HVPI bei 4,0 % oder höher: Erhöhung sicher, Debatte über März. Deutlich unter 3,9 %: Spekulation auf das Ende des Zyklus."
+            "richtung": "seitwaerts",
+            "warum": "Die niedrigere deutsche Rate kommt vor allem von Energie, die Kernrate steigt – an der eingepreisten Erhöhung ändert das wenig; entscheidend wird der Euroraum-HVPI am Dienstag."
           },
           {
             "markt": "Bund-Rendite 10 J.",
             "richtung": "faellt",
-            "warum": "Die Länderdaten deuten auf eine deutsche Rate unter dem Konsens von 2,8 % hin; bestätigt Destatis das um 14 Uhr, dürften die Renditen leicht nachgeben."
+            "warum": "Gesamtrate 0,2 Punkte unter Konsens dämpft die Erwartung weiterer Schritte über Dezember hinaus leicht."
           },
           {
             "markt": "US-Renditen 10 J.",
@@ -6695,12 +6698,12 @@
           {
             "markt": "EUR/USD",
             "richtung": "unsicher",
-            "warum": "Hängt davon ab, ob Euroraum-Inflation oder US-Arbeitsmarkt stärker überrascht."
+            "warum": "Euroraum-HVPI unter 3,9 %: Euro eher schwächer. Darüber oder starke US-Daten entscheiden die Richtung."
           }
         ],
-        "quelle": "Dow Jones Newswires",
-        "url": "https://www.finanzen.net/nachricht/aktien/tabelle-bundeslaender-melden-deutliche-verbraucherpreisrueckgaenge-16092923",
-        "zeit": "30.11., 10:17"
+        "quelle": "Destatis",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
+        "zeit": "30.11., 14:00"
       },
       {
         "tag": "Deutschland",
