@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "30.11.2026, 08:03 Uhr",
+  "aktualisiert": "30.11.2026, 09:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -385,7 +385,7 @@
       ]
     },
     "kalender": {
-      "stand": "30.11., 07:03 Uhr",
+      "stand": "30.11., 09:03 Uhr",
       "termine": [
         {
           "zeit": "2026-11-30T02:30:00+01:00",
@@ -403,9 +403,11 @@
           "land": "DE",
           "wichtig": 1,
           "was": "Einzelhandelsumsatz Okt. (M/M)",
-          "prognose": "+1,6 %",
-          "vorher": "−2,0 %",
-          "ist": null
+          "prognose": "+1,5 %",
+          "vorher": "−1,8 % (rev.)",
+          "ist": "+0,5 %",
+          "abweichung": "tiefer",
+          "lesart": "Real nur +0,5 % zum Vormonat statt erwarteter +1,5 %, zum Vorjahr −2,1 % – der Konsum bleibt schwach, für die EZB zählt aber eher die Inflation um 14 Uhr."
         },
         {
           "zeit": "2026-11-30T14:00:00+01:00",
@@ -2169,7 +2171,64 @@
         ],
         "stand": "23.11.2026, 11. Spieltag (Everton – Brentford vom 23.11. noch nicht eingerechnet; Quelle: Standings Today)",
         "spiele": {
-          "naechste": [],
+          "naechste": [
+            {
+              "datum": "Di 01.12.",
+              "zeit": "21:00",
+              "heim": "Coventry City",
+              "gast": "Ipswich Town",
+              "info": "13. Spieltag"
+            },
+            {
+              "datum": "Mi 02.12.",
+              "zeit": "20:30",
+              "heim": "FC Chelsea",
+              "gast": "Crystal Palace",
+              "info": "13. Spieltag"
+            },
+            {
+              "datum": "Mi 02.12.",
+              "zeit": "20:30",
+              "heim": "Hull City",
+              "gast": "Nottingham Forest",
+              "info": "13. Spieltag"
+            },
+            {
+              "datum": "Mi 02.12.",
+              "zeit": "20:30",
+              "heim": "FC Liverpool",
+              "gast": "Sunderland",
+              "info": "13. Spieltag"
+            },
+            {
+              "datum": "Mi 02.12.",
+              "zeit": "20:30",
+              "heim": "Manchester City",
+              "gast": "Leeds United",
+              "info": "13. Spieltag"
+            },
+            {
+              "datum": "Mi 02.12.",
+              "zeit": "21:15",
+              "heim": "Aston Villa",
+              "gast": "FC Everton",
+              "info": "13. Spieltag"
+            },
+            {
+              "datum": "Mi 02.12.",
+              "zeit": "21:15",
+              "heim": "AFC Bournemouth",
+              "gast": "Brighton & Hove Albion",
+              "info": "13. Spieltag"
+            },
+            {
+              "datum": "Mi 02.12.",
+              "zeit": "21:15",
+              "heim": "Brentford",
+              "gast": "FC Arsenal",
+              "info": "13. Spieltag"
+            }
+          ],
           "letzte": [
             {
               "datum": "So 29.11.",
@@ -2228,7 +2287,7 @@
               "info": "12. Spieltag"
             }
           ],
-          "hinweis": "13. Spieltag ab Mi 02.12. (u. a. FC Chelsea – Crystal Palace). Ergebnisse Leeds – Coventry und Ipswich – Aston Villa (Sa) noch nachzutragen."
+          "hinweis": "13. Spieltag außerdem Mi 02.12., 21:15: Newcastle United – Manchester United; Do 03.12., 21:00: Tottenham Hotspur – FC Fulham. Ergebnisse Leeds – Coventry und Ipswich – Aston Villa (Sa) noch nachzutragen."
         }
       },
       {
@@ -2881,18 +2940,6 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "So 29.11.",
-              "heim": "Los Angeles Chargers",
-              "gast": "New England Patriots",
-              "info": "Week 12"
-            },
-            {
-              "datum": "So 29.11.",
-              "heim": "San Francisco 49ers",
-              "gast": "Seattle Seahawks",
-              "info": "Week 12"
-            },
-            {
               "datum": "Di 01.12.",
               "zeit": "02:15",
               "heim": "Tampa Bay Buccaneers",
@@ -2901,6 +2948,20 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "So 29.11.",
+              "heim": "San Francisco 49ers",
+              "gast": "Seattle Seahawks",
+              "ergebnis": "20:17",
+              "info": "Week 12, Sunday Night"
+            },
+            {
+              "datum": "So 29.11.",
+              "heim": "Los Angeles Chargers",
+              "gast": "New England Patriots",
+              "ergebnis": "10:35",
+              "info": "Week 12"
+            },
             {
               "datum": "So 29.11.",
               "heim": "Houston Texans",
@@ -2942,23 +3003,9 @@
               "gast": "New Orleans Saints",
               "ergebnis": "19:9",
               "info": "Week 12"
-            },
-            {
-              "datum": "Fr 27.11.",
-              "heim": "Pittsburgh Steelers",
-              "gast": "Denver Broncos",
-              "ergebnis": "27:5",
-              "info": "Week 12, Black Friday"
-            },
-            {
-              "datum": "Fr 27.11.",
-              "heim": "Buffalo Bills",
-              "gast": "Kansas City Chiefs",
-              "ergebnis": "13:10",
-              "info": "Week 12, Thanksgiving"
             }
           ],
-          "hinweis": "Week 12: weitere Sonntagsendstände (u. a. Chargers – Patriots, 49ers – Seahawks) folgen im nächsten Lauf."
+          "hinweis": "Week 12: Patriots siegen 35:10 bei den Chargers (Stevenson 4 TDs), 49ers schlagen die Seahawks 20:17 ohne Purdy. Monday Night: Buccaneers – Panthers (Di 02:15)."
         }
       },
       {
@@ -3127,21 +3174,20 @@
         ],
         "stand": "25.11.2026 (Spiele bis 24.11.; Mavericks – Nuggets noch nicht eingerechnet)",
         "spiele": {
-          "naechste": [
+          "naechste": [],
+          "letzte": [
             {
               "datum": "So 29.11.",
-              "zeit": "22:00",
-              "heim": "Spurs",
-              "gast": "Celtics"
+              "heim": "Jazz",
+              "gast": "Suns",
+              "ergebnis": "112:105"
             },
             {
               "datum": "So 29.11.",
-              "zeit": "23:00",
-              "heim": "Jazz",
-              "gast": "Suns"
-            }
-          ],
-          "letzte": [
+              "heim": "Spurs",
+              "gast": "Celtics",
+              "ergebnis": "126:105"
+            },
             {
               "datum": "So 29.11.",
               "heim": "Grizzlies",
@@ -3180,23 +3226,9 @@
               "gast": "Nuggets",
               "ergebnis": "107:120",
               "info": "NBA Cup"
-            },
-            {
-              "datum": "Fr 27.11.",
-              "heim": "Clippers",
-              "gast": "Pelicans",
-              "ergebnis": "104:105",
-              "info": "NBA Cup"
-            },
-            {
-              "datum": "Fr 27.11.",
-              "heim": "Trail Blazers",
-              "gast": "Warriors",
-              "ergebnis": "116:94",
-              "info": "NBA Cup"
             }
           ],
-          "hinweis": "Lakers gewinnen in Memphis (Doncic 38 Punkte). Weitere Sonntagsergebnisse und die späten Samstagsspiele folgen im nächsten Lauf."
+          "hinweis": "Wembanyama mit 40 Punkten, 10 Rebounds und 7 Blocks beim 126:105 der Spurs gegen Boston; Lakers gewinnen in Memphis (Doncic 38). Neue Ansetzungen folgen im nächsten Lauf."
         }
       },
       {
@@ -6515,7 +6547,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "30.11., 05:03 Uhr",
+    "stand": "30.11., 09:03 Uhr",
     "saetze": [
       {
         "tag": "Politik",
