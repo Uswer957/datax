@@ -1,7 +1,18 @@
 {
-  "aktualisiert": "30.11.2026, 15:03 Uhr",
+  "aktualisiert": "30.11.2026, 17:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Börse",
+        "titel": "Wall Street trimmt November-Verlust: Nasdaq +0,5 %, 10-jährige US-Rendite bei 4,97 %",
+        "warum": "Chipwerte wie Micron (+7,1 %) und Broadcom (+3,3 %) ziehen, Nvidia gibt 1,6 % nach; der S&P 500 liegt nach dem Rutsch von über 11 % noch rund 6 % unter dem Rekord.",
+        "quelle": "AP",
+        "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-november-30-2026-YMHUFZWPLBYIFXPWILGVIQ7TV4",
+        "zeit": "30.11., 15:41",
+        "medien": [
+          "AP"
+        ]
+      },
       {
         "tag": "Konjunktur",
         "titel": "Deutsche Inflation sinkt im November auf 2,6 % – Kernrate steigt auf 2,2 %",
@@ -85,19 +96,6 @@
         "medien": [
           "Reuters",
           "Bloomberg"
-        ]
-      },
-      {
-        "tag": "Anleihen",
-        "titel": "S&P senkt Frankreichs Ausblick auf negativ, Rating bleibt bei A+",
-        "warum": "Budgetdruck, schwaches Wachstum und höhere Zinskosten: Der Abstand französischer Anleihen zu Bunds dürfte sich am Montag ausweiten, eine Herabstufung 2027 wird wahrscheinlicher.",
-        "quelle": "Reuters",
-        "url": "https://www.investing.com/news/economy-news/sp-revises-france-outlook-to-negative-on-mounting-budget-pressures-weak-growth-5053881",
-        "zeit": "27.11.",
-        "medien": [
-          "Reuters",
-          "AFP",
-          "Euronews"
         ]
       }
     ],
@@ -386,7 +384,7 @@
       ]
     },
     "kalender": {
-      "stand": "30.11., 15:03 Uhr",
+      "stand": "30.11., 17:03 Uhr",
       "termine": [
         {
           "zeit": "2026-11-30T02:30:00+01:00",
@@ -428,7 +426,9 @@
           "was": "Chicago-Einkaufsmanagerindex Nov.",
           "prognose": "54,6",
           "vorher": "55,3",
-          "ist": null
+          "ist": "57,4",
+          "abweichung": "hoeher",
+          "lesart": "Höchster Stand seit September, Beschäftigung und bezahlte Preise ziehen kräftig an – stützt die Erwartung einer Fed-Erhöhung am 9.12."
         },
         {
           "zeit": "2026-12-01T10:00:00+01:00",
@@ -3689,6 +3689,19 @@
       "lage": "Zum Wochenstart zählen Spaniens klares Wahlergebnis für PP und Vox, der fallende Ölpreis (Brent knapp unter 95 $, Novemberminus rund 20 %) und eine dichte Datenwoche mit deutscher Inflation (heute), HVPI (Di) und US-Arbeitsmarktbericht (Fr) vor den Zinsentscheiden von Fed und EZB.",
       "meldungen": [
         {
+          "tag": "Anleihen",
+          "titel": "S&P senkt Frankreichs Ausblick auf negativ, Rating bleibt bei A+",
+          "warum": "Budgetdruck, schwaches Wachstum und höhere Zinskosten: Der Abstand französischer Anleihen zu Bunds dürfte sich am Montag ausweiten, eine Herabstufung 2027 wird wahrscheinlicher.",
+          "quelle": "Reuters",
+          "url": "https://www.investing.com/news/economy-news/sp-revises-france-outlook-to-negative-on-mounting-budget-pressures-weak-growth-5053881",
+          "zeit": "27.11.",
+          "medien": [
+            "Reuters",
+            "AFP",
+            "Euronews"
+          ]
+        },
+        {
           "tag": "Konjunktur",
           "titel": "Bundesländer melden deutlich sinkende Preise: NRW 2,5 %, Bayern 2,6 %, Hessen 2,5 % im November",
           "warum": "Die sechs Länder lagen im Schnitt bei −0,5 % zum Vormonat, Volkswirte erwarten bundesweit 2,8 % (J/J) – die Destatis-Zahl um 14 Uhr dürfte darunter liegen und dämpft vor dem Euroraum-HVPI am Dienstag die Falken.",
@@ -3768,20 +3781,6 @@
           "medien": [
             "ANI",
             "Anadolu"
-          ]
-        },
-        {
-          "tag": "Konjunktur",
-          "titel": "Arbeitslosenzahl fällt leicht auf 2,936 Millionen – saisonbereinigt aber +9.000",
-          "warum": "Der Anstieg liegt über dem Konsens von +4.000 und zeigt, dass die leichte Erholung den Arbeitsmarkt noch nicht erreicht.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/arbeitsagentur-deutsche-arbeitslosenzahl-faellt-leicht-auf-293-millionen/100273230.html",
-          "zeit": "27.11., 09:59",
-          "medien": [
-            "Handelsblatt",
-            "Reuters",
-            "ZDF",
-            "t-online"
           ]
         }
       ]
@@ -6551,7 +6550,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "30.11., 15:03 Uhr",
+    "stand": "30.11., 17:03 Uhr",
     "saetze": [
       {
         "tag": "Politik",
@@ -6573,7 +6572,7 @@
       },
       {
         "tag": "Zinsen",
-        "text": "Deutsche Inflation fällt im November auf 2,6 % (Konsens 2,8 %, M/M −0,5 %), die Kernrate steigt aber leicht auf 2,2 % – Di 11 Uhr folgt der Euroraum-HVPI (Konsens 3,9 %); eine EZB-Erhöhung am 17.12. auf 2,75 % bleibt zu rund 94 % eingepreist.",
+        "text": "Deutsche Inflation fällt im November auf 2,6 % (Konsens 2,8 %), die Kernrate steigt aber auf 2,2 %; in den USA springt der Chicago-Einkaufsmanagerindex auf 57,4 (Konsens 54,6), die 10-jährige US-Rendite steigt auf 4,97 % – Di 11 Uhr folgt der Euroraum-HVPI (Konsens 3,9 %).",
         "quelle": "Destatis",
         "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
       },
