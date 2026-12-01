@@ -1,7 +1,18 @@
 {
-  "aktualisiert": "01.12.2026, 10:03 Uhr",
+  "aktualisiert": "01.12.2026, 12:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Konjunktur",
+        "titel": "Euroraum-Inflation sinkt im November überraschend auf 3,7 % – Kernrate 2,4 %",
+        "warum": "Erster Rückgang seit fünf Monaten und unter dem Konsens von 3,9 %; Energie bleibt mit +18 % Treiber, die EZB-Erhöhung am 17.12. gilt trotzdem als gesetzt.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/finanzen/geldpolitik/inflation-preise-im-euro-raum-steigen-im-november-um-37-prozent/100271254.html",
+        "zeit": "01.12., 11:01",
+        "medien": [
+          "Handelsblatt"
+        ]
+      },
       {
         "tag": "Börse",
         "titel": "Wall Street erholt sich zum Monatsende – S&P 500 und Nasdaq trotzdem mit schwächstem November seit 2008",
@@ -38,6 +49,17 @@
         ]
       },
       {
+        "tag": "Unternehmen",
+        "titel": "NIO mit Rekord-Bereinigtem-Gewinn im dritten Quartal, aber schwachem Q4-Ausblick",
+        "warum": "Umsatz +55,8 % auf 33,96 Mrd. Yuan, GAAP-Verlust schrumpft auf 32,8 Mio. Yuan – für Q4 erwartet NIO aber bis zu 19 % weniger Auslieferungen als im Vorjahr.",
+        "quelle": "CnEVPost",
+        "url": "https://cnevpost.com/2026/12/01/nio-q3-2026-earnings/",
+        "zeit": "01.12., 11:31",
+        "medien": [
+          "CnEVPost"
+        ]
+      },
+      {
         "tag": "Geldpolitik",
         "titel": "Ueda deutet BoJ-Erhöhung am 18.12. an – Swaps bei 86 %, Yen trotzdem nahe 160",
         "warum": "Eine Zinswende in Japan kann globale Anleihen und Carry-Trades bewegen; Tokio droht mit Intervention.",
@@ -49,27 +71,15 @@
         ]
       },
       {
-        "tag": "Geldpolitik",
-        "titel": "Lagarde: Inflationsrisiken bleiben nach oben gerichtet",
-        "warum": "Letzte Anhörung im EU-Parlament vor dem Wechsel an der EZB-Spitze; stützt die Erwartung einer Erhöhung am 17.12.",
-        "quelle": "EZB",
-        "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-        "zeit": "30.11.",
-        "medien": [
-          "EZB",
-          "LaPresse"
-        ]
-      },
-      {
         "tag": "Börse",
-        "titel": "DAX startet mit +0,6 % auf 25.521 Punkten in den Dezember – Gerresheimer +3,5 %, Lufthansa −1,6 % nach JP-Morgan-Abstufung",
-        "warum": "Vor der Euroraum-Inflation um 11 Uhr (erwartet knapp unter 4 %) gilt eine EZB-Erhöhung im Dezember als fast sicher; Gerresheimer schließt den Verkauf der Kunststoffsparte früher ab (rund 1,4 Mrd. € für den Schuldenabbau).",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-eroeffnet-den-dezember-im-plus-mdax-titel-gefragt/100273989.html",
-        "zeit": "01.12., 09:20",
+        "titel": "DAX baut Plus auf rund +0,7 % aus – Gerresheimer über +8 %, Nordex +4,5 %, Lufthansa fast −3 %",
+        "warum": "Gerresheimer schließt den Verkauf der Kunststoffsparte an Apax früher ab, BofA hebt Nordex und Siemens Energy als Favoriten hervor; Händler nennen das Kursniveau trotz Erholung fragil.",
+        "quelle": "finanzen.net (dpa-AFX)",
+        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-dax-steigt-wieder-etwas-kursniveau-bleibt-fragil-16095352",
+        "zeit": "01.12., 10:22",
         "medien": [
-          "Handelsblatt",
-          "dpa"
+          "dpa",
+          "Handelsblatt"
         ]
       },
       {
@@ -82,18 +92,6 @@
         "medien": [
           "Seoul Economic Daily",
           "MoneyToday"
-        ]
-      },
-      {
-        "tag": "Energie",
-        "titel": "Brent-Januar verfällt bei 95,66 $, Februar bei 90,44 $ – Monatsminus knapp 19 %",
-        "warum": "Der Kontraktwechsel senkt die angezeigte Notierung; der Ölmarkt bleibt zwischen Überangebot und Hormus-Risiko gefangen.",
-        "quelle": "Eurasia Business News",
-        "url": "https://eurasiabusinessnews.com/2026/12/01/u-s-stock-market-today-november-30-2026-nasdaq-leads-as-tech-rally-rolls-on-oil-at-84-and-gold-at-3665/",
-        "zeit": "01.12., 00:51",
-        "medien": [
-          "Reuters",
-          "Eurasia Business News"
         ]
       }
     ],
@@ -386,7 +384,7 @@
       ]
     },
     "kalender": {
-      "stand": "01.12., 05:03 Uhr",
+      "stand": "01.12., 12:03 Uhr",
       "termine": [
         {
           "zeit": "2026-11-30T02:30:00+01:00",
@@ -459,8 +457,9 @@
           "was": "HVPI-Schnellschätzung Nov. (J/J)",
           "prognose": "3,9 %",
           "vorher": "4,0 %",
-          "ist": null,
-          "lesart": "Konsens laut Trading Economics 3,9 %; Frankreich (3,2 %) und Spanien (4,1 %) lagen unter den Prognosen. Über 4,0 % festigt die EZB-Erhöhung am 17.12. und Spekulation auf März, darunter steigt die Hoffnung auf das Ende des Zyklus."
+          "ist": "3,7 %",
+          "lesart": "Erster Rückgang seit fünf Monaten, Kernrate 2,4 % nach 2,6 % – die EZB-Erhöhung am 17.12. bleibt eingepreist, Wetten auf weitere Schritte im Frühjahr verlieren an Boden.",
+          "abweichung": "tiefer"
         },
         {
           "zeit": "2026-12-01T16:00:00+01:00",
@@ -566,7 +565,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "01.12., 05:03 Uhr",
+      "stand": "01.12., 12:03 Uhr",
       "termine": [
         {
           "zeit": "2026-11-30T10:30:00+01:00",
@@ -597,7 +596,9 @@
           "was": "NIO: Zahlen Q3",
           "prognose": "EPS −0,03 $",
           "vorher": null,
-          "ist": null
+          "ist": "ber. Gewinn",
+          "abweichung": "hoeher",
+          "lesart": "Umsatz +55,8 % auf 33,96 Mrd. CNY, Rekord beim bereinigten Nettogewinn (837,9 Mio. CNY), GAAP-Verlust nur noch 32,8 Mio. CNY; Ausblick Q4 schwach mit 101.000–104.000 Auslieferungen (bis −19 % J/J)."
         },
         {
           "zeit": "2026-12-01T22:00:00+01:00",
@@ -3953,6 +3954,30 @@
       "lage": "Zum Wochenstart zählen Spaniens klares Wahlergebnis für PP und Vox, der fallende Ölpreis (Brent knapp unter 95 $, Novemberminus rund 20 %) und eine dichte Datenwoche mit deutscher Inflation (heute), HVPI (Di) und US-Arbeitsmarktbericht (Fr) vor den Zinsentscheiden von Fed und EZB.",
       "meldungen": [
         {
+          "tag": "Energie",
+          "titel": "Brent-Januar verfällt bei 95,66 $, Februar bei 90,44 $ – Monatsminus knapp 19 %",
+          "warum": "Der Kontraktwechsel senkt die angezeigte Notierung; der Ölmarkt bleibt zwischen Überangebot und Hormus-Risiko gefangen.",
+          "quelle": "Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/01/u-s-stock-market-today-november-30-2026-nasdaq-leads-as-tech-rally-rolls-on-oil-at-84-and-gold-at-3665/",
+          "zeit": "01.12., 00:51",
+          "medien": [
+            "Reuters",
+            "Eurasia Business News"
+          ]
+        },
+        {
+          "tag": "Geldpolitik",
+          "titel": "Lagarde: Inflationsrisiken bleiben nach oben gerichtet",
+          "warum": "Letzte Anhörung im EU-Parlament vor dem Wechsel an der EZB-Spitze; stützt die Erwartung einer Erhöhung am 17.12.",
+          "quelle": "EZB",
+          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+          "zeit": "30.11.",
+          "medien": [
+            "EZB",
+            "LaPresse"
+          ]
+        },
+        {
           "tag": "Börse",
           "titel": "Wall Street trimmt November-Verlust: Nasdaq +0,5 %, 10-jährige US-Rendite bei 4,97 %",
           "warum": "Chipwerte wie Micron (+7,1 %) und Broadcom (+3,3 %) ziehen, Nvidia gibt 1,6 % nach; der S&P 500 liegt nach dem Rutsch von über 11 % noch rund 6 % unter dem Rekord.",
@@ -4022,30 +4047,6 @@
           "zeit": "30.11., 10:17",
           "medien": [
             "Dow Jones Newswires"
-          ]
-        },
-        {
-          "tag": "Rohstoffe",
-          "titel": "Gold steigt um fast 2 % auf rund 3.636 $ und steuert auf erstes Wochenplus seit drei Wochen zu",
-          "warum": "Sichere Häfen sind trotz Dollar nahe 22-Monats-Hoch gefragt; Zinserhöhungsrisiken der Fed deckeln den Anstieg.",
-          "quelle": "Reuters",
-          "url": "https://www.kitco.com/news/off-the-wire/2026-11-27/gold-pares-gains-fed-hike-risks-linger-eyes-first-weekly-rise-three",
-          "zeit": "27.11., 16:03",
-          "medien": [
-            "Reuters",
-            "Kitco"
-          ]
-        },
-        {
-          "tag": "Energie",
-          "titel": "OPEC+ einigt sich laut Delegierten grundsätzlich: Quoten bleiben im ersten Quartal 2027 unverändert",
-          "warum": "Der Streit um neue Basismengen (Irak will 6 statt 4,43 Mio. b/d) ist vertagt; für den Ölpreis zählt weiter vor allem die Lage in Hormus.",
-          "quelle": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
-          "zeit": "29.11.",
-          "medien": [
-            "Bloomberg",
-            "Washington Post"
           ]
         }
       ]
@@ -6843,19 +6844,19 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "01.12., 10:03 Uhr",
+    "stand": "01.12., 12:03 Uhr",
     "saetze": [
       {
         "tag": "Daten",
-        "text": "Heute 11 Uhr Euroraum-HVPI für November (Konsens 3,9 % nach 4,0 %), 16 Uhr ISM Industrie (Konsens 55,2) und JOLTS – Lagarde sah gestern im EU-Parlament weiter Aufwärtsrisiken für die Inflation, die EZB-Erhöhung am 17.12. gilt als gesetzt.",
-        "quelle": "EZB",
-        "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
+        "text": "Euroraum-Inflation fiel im November überraschend deutlich auf 3,7 % (Konsens 3,9 %, Oktober 4,0 %), die Kernrate sank auf 2,4 % – Energie bleibt mit +18 % der Treiber; die EZB-Erhöhung am 17.12. gilt am Geldmarkt trotzdem als gesetzt, um 16 Uhr folgen ISM Industrie (Konsens 55,2) und JOLTS.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/finanzen/geldpolitik/inflation-preise-im-euro-raum-steigen-im-november-um-37-prozent/100271254.html"
       },
       {
         "tag": "Märkte",
-        "text": "Wall Street beendete den schwächsten November seit 2008 mit einer Erholung (S&P 500 +0,65 % auf 7.345, Nasdaq +1,45 %), Asien legte kräftig zu (Kospi +2,8 %, Taiex über +2 %) – der DAX startete mit +0,6 % auf 25.521 Punkte in den Dezember, Gerresheimer +3,5 %, Lufthansa −1,6 % nach Abstufung durch JP Morgan.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-eroeffnet-den-dezember-im-plus-mdax-titel-gefragt/100273989.html"
+        "text": "DAX am Vormittag rund +0,7 % bei gut 25.550 Punkten nach der Wall-Street-Erholung zum Monatsende – Gerresheimer über +8 % nach vorzeitigem Spartenverkauf an Apax, Nordex +4,5 % und Siemens Energy +2,7 % nach BofA-Lob, Lufthansa fast −3 % nach JP-Morgan-Skepsis.",
+        "quelle": "finanzen.net (dpa-AFX)",
+        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-dax-steigt-wieder-etwas-kursniveau-bleibt-fragil-16095352"
       },
       {
         "tag": "Zinsen",
@@ -6879,23 +6880,23 @@
     "details": [
       {
         "tag": "Daten",
-        "titel": "Euroraum-Inflation und ISM: der Datentag vor EZB und Fed",
-        "text": "Um 11 Uhr veröffentlicht Eurostat die Schnellschätzung für November. Erwartet werden 3,9 % nach 4,0 % im Oktober, dem höchsten Wert seit September 2023; die Kernrate lag zuletzt bei 2,6 %. Die Länderdaten fielen schwächer aus als befürchtet: Deutschland 2,6 % (Konsens 2,8 %), Frankreich HVPI 3,2 % (Umfrage 3,6 %), Spanien 4,1 % (4,7 %), Italien dagegen 5,6 %. Das spricht eher für eine Rate unter 3,9 %.\n\nChristine Lagarde sagte gestern in ihrer letzten Anhörung im Wirtschaftsausschuss des EU-Parlaments, es gebe weiter Aufwärtsrisiken für die Inflation und Abwärtsrisiken für das Wachstum; Energie verteuerte sich im Oktober um 21 %. Die EZB legt sich nicht auf einen Pfad fest, der Geldmarkt preist die Erhöhung auf 2,75 % am 17.12. aber zu über 90 % ein. In den USA folgen um 16 Uhr der ISM-Industrieindex (Vormonat 55,5, Preisindex 75,2) und die offenen Stellen (JOLTS) – Bausteine vor dem Arbeitsmarktbericht am Freitag.",
+        "titel": "Euroraum-Inflation sinkt auf 3,7 % – jetzt ISM und JOLTS",
+        "text": "Eurostat meldete um 11 Uhr für November eine Teuerung von 3,7 % nach 4,0 % im Oktober – der erste Rückgang seit fünf Monaten und deutlicher als die erwarteten 3,9 %. Die Kernrate ohne Energie und Lebensmittel fiel von 2,6 % auf 2,4 %, Lebensmittel verteuerten sich um 1,7 %. Treiber bleibt Energie mit rund +18 % zum Vorjahr; die schwachen Länderdaten (Deutschland 2,6 %, Frankreich 3,2 %, Spanien 4,1 %) hatten den Rückgang angekündigt.\n\nAn der Erwartung für die EZB ändert das wenig: Lagarde sah gestern im EU-Parlament weiter Aufwärtsrisiken, Bundesbank-Chef Nagel rechnet für 2027 durchgehend mit über 3 %, und der Geldmarkt preist die Erhöhung des Einlagensatzes auf 2,75 % am 17.12. weiter ein. Die sinkende Kernrate schwächt aber Wetten auf weitere Schritte im Frühjahr. In den USA folgen um 16 Uhr der ISM-Industrieindex (Vormonat 55,5, Preisindex 75,2) und die offenen Stellen (JOLTS) vor dem Arbeitsmarktbericht am Freitag.",
         "wirkung": [
           {
             "markt": "EZB-Erhöhung 17.12.",
             "richtung": "seitwaerts",
-            "warum": "Selbst eine Rate leicht unter 3,9 % ändert wenig, solange die Kernrate bei 2,6 % bleibt; ein Ausreißer nach oben würde Wetten auf einen weiteren Schritt im März stärken."
+            "warum": "Mit 3,7 % liegt die Inflation fast doppelt so hoch wie das Ziel – die Dezember-Erhöhung bleibt eingepreist, nur ein weiterer Schritt im März wird unwahrscheinlicher."
           },
           {
             "markt": "Bund-Rendite 10 J.",
-            "richtung": "unsicher",
-            "warum": "HVPI unter 3,9 %: Rendite fällt unter 3,25 %. Darüber oder Kernrate über 2,6 %: Anstieg Richtung 3,35 %."
+            "richtung": "faellt",
+            "warum": "Niedrigere Gesamt- und Kernrate dämpfen die Zinsfantasie über den Dezember hinaus."
           },
           {
             "markt": "EUR/USD",
             "richtung": "unsicher",
-            "warum": "Schwache Euro-Inflation plus starker ISM: Dollar fester. Umgekehrt Euro-Erholung."
+            "warum": "Schwächere Euro-Inflation belastet den Euro leicht; ein starker ISM um 16 Uhr stärkt den Dollar zusätzlich, ein schwacher kehrt das um."
           },
           {
             "markt": "US-Renditen 10 J.",
@@ -6903,14 +6904,14 @@
             "warum": "ISM-Preisindex erneut über 75: Renditen Richtung 5 %. Deutlicher Rückgang: Entlastung vor den Payrolls."
           }
         ],
-        "quelle": "EZB",
-        "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-        "zeit": "30.11."
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/finanzen/geldpolitik/inflation-preise-im-euro-raum-steigen-im-november-um-37-prozent/100271254.html",
+        "zeit": "01.12., 11:01"
       },
       {
         "tag": "Märkte",
         "titel": "Erholung zum Monatsende, aber schwächster November seit 2008",
-        "text": "Der S&P 500 stieg am Montag um 0,65 % auf 7.344,73 Punkte, der Nasdaq Composite um 1,45 % auf 24.479, der Dow um 0,1 % auf 50.824. Alphabet sprang um 7,35 % auf 295,16 $, nachdem die Aktie am 25.11. ein 52-Wochen-Tief markiert hatte; Palo Alto Networks gewann 10,1 %, Summit Therapeutics verdoppelte sich fast nach Studiendaten zu einem Krebsmittel. Trotzdem schlossen S&P 500 und Nasdaq ihren schwächsten November seit 2008 ab, die 10-jährige US-Rendite stieg auf 4,94 %, Bitcoin verlor im Monat rund 24 %.\n\nIn Frankfurt gab der DAX seine Anfangsgewinne ab und schloss 0,27 % tiefer bei 25.373,68 Punkten (November −1,7 %, Rekord Mitte November knapp über 27.000). MTU fiel nach dem Kapitalmarkttag um 5,1 %, Rheinmetall um 2,1 %; Siemens Energy, Hochtief und Infineon gewannen rund 2 %. In Asien setzt sich die Erholung fort: Der Kospi stieg zum Start um 1,8 % über 5.300 Punkte, nachdem Südkoreas Exporte im November auf einen Rekord von 121,6 Mrd. $ zulegten (Chips +265 %).",
+        "text": "Der S&P 500 stieg am Montag um 0,65 % auf 7.344,73 Punkte, der Nasdaq Composite um 1,45 % auf 24.479, der Dow um 0,1 % auf 50.824. Alphabet sprang um 7,35 % auf 295,16 $, nachdem die Aktie am 25.11. ein 52-Wochen-Tief markiert hatte; Palo Alto Networks gewann 10,1 %, Summit Therapeutics verdoppelte sich fast nach Studiendaten zu einem Krebsmittel. Trotzdem schlossen S&P 500 und Nasdaq ihren schwächsten November seit 2008 ab, die 10-jährige US-Rendite stieg auf 4,94 %, Bitcoin verlor im Monat rund 24 %.\n\nIn Frankfurt gab der DAX seine Anfangsgewinne ab und schloss 0,27 % tiefer bei 25.373,68 Punkten (November −1,7 %, Rekord Mitte November knapp über 27.000). MTU fiel nach dem Kapitalmarkttag um 5,1 %, Rheinmetall um 2,1 %; Siemens Energy, Hochtief und Infineon gewannen rund 2 %. In Asien setzt sich die Erholung fort: Der Kospi stieg zum Start um 1,8 % über 5.300 Punkte, nachdem Südkoreas Exporte im November auf einen Rekord von 121,6 Mrd. $ zulegten (Chips +265 %).\n\nIn Frankfurt hielt die Erholung am Vormittag: Der DAX legte rund 0,7 % auf gut 25.550 Punkte zu, Gerresheimer sprang über 8 %, weil der Verkauf der Kunststoff-Primärverpackung an Apax früher als erwartet abgeschlossen wurde. Nordex (+4,5 %, Kursziel BofA 70 €) und Siemens Energy (+2,7 %) profitierten von einer Bank-of-America-Studie, Lufthansa verlor fast 3 % nach JP-Morgan-Skepsis.",
         "wirkung": [
           {
             "markt": "Nasdaq / KI-Werte",
