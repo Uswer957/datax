@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "01.12.2026, 07:03 Uhr",
+  "aktualisiert": "01.12.2026, 08:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -16,14 +16,14 @@
       },
       {
         "tag": "Asien",
-        "titel": "Asiens Börsen überwiegend fester: Kospi +1,9 % auf 5.318, Nikkei +0,2 % bei 60.204 – Hang Seng und Shanghai im Minus",
-        "warum": "Die KI-Erholung trägt weiter (SK hynix, Samsung, MediaTek vorn), Hongkong und Shanghai bleiben nach Nvidias verschärften China-Exportkontrollen schwächer; Yen weiter bei 159,6 je Dollar.",
-        "quelle": "AFP",
-        "url": "https://kuwaittimes.com/article/54717/business/asian-stocks-mostly-rise-as-tech-rebound-continues/",
-        "zeit": "01.12., 05:03",
+        "titel": "Asiens Tech-Erholung beschleunigt sich: Kospi +2,8 %, Taiex über +2 %, Nikkei +0,6 % – SoftBank fast +7 %",
+        "warum": "Die Rückkehr in KI-Werte (SK hynix +5 %) trägt in den Handel; Europas Futures deuten auf einen festeren Start, offen bleibt, ob nach dem schwachen November eine Jahresendrally folgt.",
+        "quelle": "Reuters",
+        "url": "https://whtc.com/2026/12/01/morning-bid-santa-rally-coming-to-town/",
+        "zeit": "01.12., 00:34",
         "medien": [
-          "AFP",
-          "Kuwait Times"
+          "Reuters",
+          "AFP"
         ]
       },
       {
@@ -300,7 +300,7 @@
       ]
     },
     "notenbanken": {
-      "stand": "Markterwartung 30.11., 12:00 Uhr",
+      "stand": "Markterwartung 01.12., 08:00 Uhr",
       "banken": [
         {
           "kuerzel": "Fed",
@@ -309,17 +309,21 @@
           "termin": "2026-12-09T20:00:00+01:00",
           "szenarien": [
             {
+              "was": "+50 bp",
+              "p": 8
+            },
+            {
               "was": "+25 bp",
-              "p": 99
+              "p": 91
             },
             {
               "was": "Halten",
               "p": 1
             }
           ],
-          "notiz": "Futures preisen die Erhöhung am 9.12. zu rund 99 % ein und für die nächsten drei Sitzungen zusammen etwa 57 bp. PCE-Inflation im Oktober 3,8 %; Hammack und Cook wollten schon im Oktober erhöhen. Arbeitsmarktbericht am Fr 4.12. (Konsens rund 90.000).",
-          "quelle": "Futures laut FinancialMarkets.com, 30.11.",
-          "url": "https://www.financialmarkets.com/article/ueda-came-close-to-promising-a-december-hike-the-yen-ended-up-weaker-anyway"
+          "notiz": "Die Erhöhung am 9.12. gilt als sicher; CME FedWatch sieht rund 8 % für einen großen Schritt um 50 bp. PCE-Inflation im Oktober 3,8 %; Arbeitsmarktbericht am Fr 4.12. (Konsens rund 90.000).",
+          "quelle": "CME FedWatch laut Reuters, 01.12.",
+          "url": "https://whtc.com/2026/12/01/morning-bid-santa-rally-coming-to-town/"
         },
         {
           "kuerzel": "EZB",
@@ -6839,7 +6843,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "01.12., 06:03 Uhr",
+    "stand": "01.12., 08:03 Uhr",
     "saetze": [
       {
         "tag": "Daten",
@@ -6849,9 +6853,9 @@
       },
       {
         "tag": "Märkte",
-        "text": "Wall Street erholt sich zum Monatsende (S&P 500 +0,65 % auf 7.345, Nasdaq +1,45 %), beendet aber den schwächsten November seit 2008; in Asien legen Kospi (+1,9 %) und Nikkei (+0,2 % auf 60.204) heute früh weiter zu, der DAX schloss gestern 0,27 % tiefer bei 25.374.",
-        "quelle": "Motley Fool",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+        "text": "Wall Street beendete den schwächsten November seit 2008 mit einer Erholung (S&P 500 +0,65 % auf 7.345, Nasdaq +1,45 %); heute zum Mittag in Asien Kospi +2,8 % (SK hynix +5 %), Taiex über +2 %, Nikkei +0,6 % (SoftBank fast +7 %) – die europäischen Futures zeigen nach oben, der DAX schloss gestern bei 25.374.",
+        "quelle": "Reuters",
+        "url": "https://whtc.com/2026/12/01/morning-bid-santa-rally-coming-to-town/"
       },
       {
         "tag": "Zinsen",
