@@ -1,7 +1,18 @@
 {
-  "aktualisiert": "01.12.2026, 15:03 Uhr",
+  "aktualisiert": "01.12.2026, 17:06 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Konjunktur",
+        "titel": "ISM Industrie 55,4 und 7,74 Mio. offene Stellen übertreffen Erwartungen – US-Rendite wieder über 5 %",
+        "warum": "Neuaufträge und Beschäftigung ziehen an, der Preisindex fällt aber auf 70,2; die Fed-Erhöhung am 9.12. bleibt gesetzt, der Dollar legt zu.",
+        "quelle": "FXEmpire",
+        "url": "https://www.fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866",
+        "zeit": "01.12., 16:15",
+        "medien": [
+          "CNBC"
+        ]
+      },
       {
         "tag": "Konjunktur",
         "titel": "Euroraum-Inflation sinkt im November überraschend auf 3,7 % – Kernrate 2,4 %",
@@ -35,17 +46,6 @@
         "medien": [
           "Reuters",
           "AFP"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "Alphabet springt 7,35 % auf 295 $ – stärkster Tag seit Monaten",
-        "warum": "Fünf Tage nach dem 52-Wochen-Tief kehren Anleger in KI-Megacaps zurück; Microsoft (−1,2 %) blieb zurück.",
-        "quelle": "Motley Fool",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-alphabet-jumps-7-35-as-investors-rotate-back-into-ai-linked-mega-caps/",
-        "zeit": "30.11., 22:51",
-        "medien": [
-          "Motley Fool"
         ]
       },
       {
@@ -384,7 +384,7 @@
       ]
     },
     "kalender": {
-      "stand": "01.12., 15:03 Uhr",
+      "stand": "01.12., 17:06 Uhr",
       "termine": [
         {
           "zeit": "2026-11-30T02:30:00+01:00",
@@ -470,7 +470,9 @@
           "was": "ISM Einkaufsmanager Industrie (Nov.)",
           "prognose": "55,2",
           "vorher": "55,5",
-          "ist": null
+          "ist": "55,4",
+          "abweichung": "hoeher",
+          "lesart": "Elfter Wachstumsmonat, Neuaufträge 56,9, Preisindex fällt auf 70,2 (Vormonat 75,2) – robuste Industrie bei etwas weniger Preisdruck, 10-j. Rendite wieder über 5 %."
         },
         {
           "zeit": "2026-12-01T16:00:00+01:00",
@@ -479,7 +481,9 @@
           "was": "JOLTS offene Stellen (Okt.)",
           "prognose": "7,45 Mio.",
           "vorher": "7,52 Mio.",
-          "ist": null
+          "ist": "7,74 Mio.",
+          "abweichung": "hoeher",
+          "lesart": "Mehr offene Stellen als erwartet (Sept. rev. 7,53 Mio.), Kündigungen leicht rückläufig – stützt die Fed-Erhöhung am 9.12."
         },
         {
           "zeit": "2026-12-02T11:00:00+01:00",
@@ -804,6 +808,19 @@
     ],
     "usa": [
       {
+        "tag": "Senat",
+        "titel": "Schumer schlägt Van Hollen und bleibt Chef der Senats-Demokraten – ab Januar Mehrheitsführer",
+        "warum": "Erste umkämpfte Fraktionswahl seit Jahrzehnten; Schumer führt die neue Senatsmehrheit in die letzten zwei Trump-Jahre und in den Shutdown-Poker bis 11.12.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/",
+        "zeit": "01.12., 16:57",
+        "medien": [
+          "CBS News",
+          "Washington Examiner",
+          "The Hill"
+        ]
+      },
+      {
         "tag": "Kongress",
         "titel": "Elf Tage bis zur Shutdown-Frist: Weißes Haus will Übergangshaushalt bis 31. März",
         "warum": "Teile der Demokraten wollen die Finanzierung des Iran-Kriegs einschränken; ab Januar haben sie die Mehrheit.",
@@ -813,18 +830,6 @@
         "medien": [
           "CBS News",
           "The National News Desk"
-        ]
-      },
-      {
-        "tag": "Senat",
-        "titel": "Senats-Demokraten wählen heute ihren Fraktionschef: Van Hollen fordert Schumer heraus",
-        "warum": "Erste Kampfabstimmung um die demokratische Führung seit Jahren; Schumer gilt als Favorit.",
-        "quelle": "The National News Desk",
-        "url": "https://local21news.com/news/nation-world/congress-returns-to-work-just-days-before-a-potential-government-shutdown-pentagon-trump-chuck-schumer-mike-johnson-chris-van-hollen",
-        "zeit": "30.11., 16:01",
-        "medien": [
-          "The National News Desk",
-          "CBS News"
         ]
       },
       {
@@ -6846,13 +6851,13 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "01.12., 15:03 Uhr",
+    "stand": "01.12., 17:06 Uhr",
     "saetze": [
       {
         "tag": "Daten",
-        "text": "Euroraum-Inflation fiel im November überraschend deutlich auf 3,7 % (Konsens 3,9 %, Oktober 4,0 %), die Kernrate sank auf 2,4 % – Energie bleibt mit +18 % der Treiber; die EZB-Erhöhung am 17.12. gilt am Geldmarkt trotzdem als gesetzt, um 16 Uhr folgen ISM Industrie (Konsens 55,2) und JOLTS.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/geldpolitik/inflation-preise-im-euro-raum-steigen-im-november-um-37-prozent/100271254.html"
+        "text": "US-Industrie und Arbeitsmarkt überraschen nach oben: ISM Industrie 55,4 (Konsens 55,2), offene Stellen im Oktober 7,74 Mio. (Konsens 7,45 Mio.) – nur der ISM-Preisindex fiel deutlich auf 70,2 (Vormonat 75,2); die 10-jährige US-Rendite stieg wieder über 5 %, die Fed-Erhöhung am 9.12. bleibt praktisch eingepreist. Vormittags sank die Euroraum-Inflation auf 3,7 %.",
+        "quelle": "FXEmpire",
+        "url": "https://www.fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866"
       },
       {
         "tag": "Märkte",
@@ -6868,47 +6873,47 @@
       },
       {
         "tag": "Politik",
-        "text": "Washington hat bis 11.12. Zeit, einen Shutdown abzuwenden – das Weiße Haus will einen Übergangshaushalt bis 31.3.; heute stimmen die Senats-Demokraten über Schumer oder Herausforderer Van Hollen als Fraktionschef ab.",
+        "text": "Schumer bleibt Chef der Senats-Demokraten und wird im Januar Mehrheitsführer – er setzte sich in geheimer Wahl gegen Van Hollen durch; bis 11.12. muss der Kongress einen Shutdown abwenden, das Weiße Haus will einen Übergangshaushalt bis 31.3.",
         "quelle": "CBS News",
-        "url": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/"
+        "url": "https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/"
       },
       {
         "tag": "Energie",
-        "text": "Der Brent-Januarkontrakt lief mit 95,66 $ aus, der neue Frontmonat Februar notiert bei rund 90,4 $ – im November fiel Brent knapp 19 %; in Hormus zerstörten US-Kräfte ein iranisches Drohnenboot, bevor es Minen legen konnte.",
-        "quelle": "Gulf News",
-        "url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
+        "text": "Brent (Februar) zieht um 1,4 % auf rund 91,7 $ an: Irans Revolutionsgarden melden zwei Tanker-Minentreffer bei Hormus (unbestätigt) und setzen 26 weitere Serviceschiffe auf die Sperrliste; Prognosen eines Überangebots 2027 bremsen den Anstieg.",
+        "quelle": "FinanceFeeds",
+        "url": "https://financefeeds.com/brent-crude-oil-price-91-67-tuesday-iran-hormuz-mine-claims-february-contract-bull-92-44-bear-90-44/"
       }
     ],
     "details": [
       {
         "tag": "Daten",
-        "titel": "Euroraum-Inflation sinkt auf 3,7 % – jetzt ISM und JOLTS",
-        "text": "Eurostat meldete um 11 Uhr für November eine Teuerung von 3,7 % nach 4,0 % im Oktober – der erste Rückgang seit fünf Monaten und deutlicher als die erwarteten 3,9 %. Die Kernrate ohne Energie und Lebensmittel fiel von 2,6 % auf 2,4 %, Lebensmittel verteuerten sich um 1,7 %. Treiber bleibt Energie mit rund +18 % zum Vorjahr; die schwachen Länderdaten (Deutschland 2,6 %, Frankreich 3,2 %, Spanien 4,1 %) hatten den Rückgang angekündigt.\n\nAn der Erwartung für die EZB ändert das wenig: Lagarde sah gestern im EU-Parlament weiter Aufwärtsrisiken, Bundesbank-Chef Nagel rechnet für 2027 durchgehend mit über 3 %, und der Geldmarkt preist die Erhöhung des Einlagensatzes auf 2,75 % am 17.12. weiter ein. Die sinkende Kernrate schwächt aber Wetten auf weitere Schritte im Frühjahr. In den USA folgen um 16 Uhr der ISM-Industrieindex (Vormonat 55,5, Preisindex 75,2) und die offenen Stellen (JOLTS) vor dem Arbeitsmarktbericht am Freitag.",
+        "titel": "ISM und JOLTS stark, Preise geben nach – US-Rendite wieder über 5 %",
+        "text": "Der ISM-Industrieindex lag im November bei 55,4 (Konsens 55,2, Oktober 55,5) – das elfte Monat in Folge Wachstum. Neuaufträge stiegen auf 56,9, Beschäftigung auf 54,2, die Produktion gab auf 54,8 nach. Wichtigstes Detail: Der Preisindex fiel von 75,2 auf 70,2 und damit unter die erwarteten 71,4. Die offenen Stellen (JOLTS) kletterten im Oktober auf 7,74 Mio. (Konsens 7,45 Mio., September revidiert 7,53 Mio.), Kündigungen und Neueinstellungen gingen dagegen leicht zurück.\n\nDer Markt liest das als robuste Konjunktur mit etwas weniger Preisdruck: Die 10-jährige US-Rendite stieg von 4,99 % auf rund 5,03 %, der Dollar-Index auf 104,7. Für die Fed am 9.12. ändert sich wenig – eine Erhöhung um 25 bp gilt als nahezu sicher, entscheidend für das Tempo danach ist der Arbeitsmarktbericht am Freitag. Im Euroraum war die Inflation am Vormittag überraschend auf 3,7 % (Kernrate 2,4 %) gefallen; die EZB-Erhöhung am 17.12. bleibt dennoch eingepreist.",
         "wirkung": [
           {
-            "markt": "EZB-Erhöhung 17.12.",
-            "richtung": "seitwaerts",
-            "warum": "Mit 3,7 % liegt die Inflation fast doppelt so hoch wie das Ziel – die Dezember-Erhöhung bleibt eingepreist, nur ein weiterer Schritt im März wird unwahrscheinlicher."
+            "markt": "US-Renditen 10 J.",
+            "richtung": "steigt",
+            "warum": "Starke Neuaufträge und mehr offene Stellen stützen die Erwartung weiterer Fed-Schritte, die Rendite liegt wieder über 5 %."
           },
           {
-            "markt": "Bund-Rendite 10 J.",
-            "richtung": "faellt",
-            "warum": "Niedrigere Gesamt- und Kernrate dämpfen die Zinsfantasie über den Dezember hinaus."
+            "markt": "Fed-Erhöhung 9.12.",
+            "richtung": "seitwaerts",
+            "warum": "Mit über 90 % war der Schritt schon eingepreist; die Daten bestätigen ihn, der sinkende Preisindex spricht gegen +50 bp."
           },
           {
             "markt": "EUR/USD",
-            "richtung": "unsicher",
-            "warum": "Schwächere Euro-Inflation belastet den Euro leicht; ein starker ISM um 16 Uhr stärkt den Dollar zusätzlich, ein schwacher kehrt das um."
+            "richtung": "faellt",
+            "warum": "Robuste US-Daten und die schwächere Euro-Inflation vergrößern den Zinsvorsprung des Dollars."
           },
           {
-            "markt": "US-Renditen 10 J.",
+            "markt": "US-Payrolls 4.12.",
             "richtung": "unsicher",
-            "warum": "ISM-Preisindex erneut über 75: Renditen Richtung 5 %. Deutlicher Rückgang: Entlastung vor den Payrolls."
+            "warum": "Starke Zahl: Wetten auf eine weitere Erhöhung im Januar steigen. Schwache Zahl: Die Rendite fällt zurück unter 5 %."
           }
         ],
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/geldpolitik/inflation-preise-im-euro-raum-steigen-im-november-um-37-prozent/100271254.html",
-        "zeit": "01.12., 11:01"
+        "quelle": "FXEmpire",
+        "url": "https://www.fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866",
+        "zeit": "01.12., 16:15"
       },
       {
         "tag": "Märkte",
@@ -6962,8 +6967,8 @@
       },
       {
         "tag": "Politik",
-        "titel": "Shutdown-Frist 11.12., Machtkampf bei den Demokraten, neue Zölle",
-        "text": "Der Kongress ist aus der Thanksgiving-Pause zurück und hat elf Tage bis zum Ende der Finanzierung am 11.12. Das Weiße Haus wünscht einen Übergangshaushalt bis 31.3. mit Sonderposten etwa für den Raketenschirm Golden Dome; Teile der Demokraten wollen Geld für den Iran-Krieg einschränken. Heute wählen die Senats-Demokraten ihren Fraktionschef: Chris Van Hollen fordert Chuck Schumer heraus, der sich der Mehrheit sicher zeigt. Ab Januar haben die Demokraten in beiden Kammern die Mehrheit.\n\nHandelspolitisch hat der US-Handelsbeauftragte nach einer Section-301-Prüfung neue Zölle gegen die EU und 13 weitere Partner vorgeschlagen, darunter 20 % „Überkapazitätszoll“ gegen China. Die EU-Kommission „weist die Prämisse zurück“ und pocht auf die im Turnberry-Abkommen vereinbarte Obergrenze von 15 %; die EU-Handelsminister trafen gestern USTR Jamieson Greer. In Kraft treten könnten die Zölle frühestens im Januar.",
+        "titel": "Schumer bleibt Fraktionschef, Shutdown-Frist 11.12.",
+        "text": "Chuck Schumer hat die erste umkämpfte Wahl zum Chef der Senats-Demokraten seit Jahrzehnten gewonnen und wird im Januar Mehrheitsführer; der progressive Herausforderer Chris Van Hollen hatte öffentlich sechs Unterstützer, darunter Bernie Sanders. Beide Lager riefen danach zur Geschlossenheit auf. Die Demokraten kontrollieren nach den Zwischenwahlen ab Januar beide Kammern.\n\nHandelspolitisch hat der US-Handelsbeauftragte nach einer Section-301-Prüfung neue Zölle gegen die EU und 13 weitere Partner vorgeschlagen, darunter 20 % „Überkapazitätszoll“ gegen China. Die EU-Kommission „weist die Prämisse zurück“ und pocht auf die im Turnberry-Abkommen vereinbarte Obergrenze von 15 %; die EU-Handelsminister trafen gestern USTR Jamieson Greer. In Kraft treten könnten die Zölle frühestens im Januar.",
         "wirkung": [
           {
             "markt": "US-Staatsanleihen kurz",
@@ -6982,13 +6987,13 @@
           }
         ],
         "quelle": "CBS News",
-        "url": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/",
-        "zeit": "30.11., 15:33"
+        "url": "https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/",
+        "zeit": "01.12., 16:57"
       },
       {
         "tag": "Energie",
-        "titel": "Brent wechselt den Kontrakt, Hormus bleibt gefährlich",
-        "text": "Der Brent-Januarkontrakt verfiel am Montag mit 95,66 $ (+0,2 %), der nun maßgebliche Februarkontrakt lag bei 90,44 $; WTI schloss bei 82,40 $. Im November verlor Brent laut Reuters knapp 19 %, WTI fast 21 %, nachdem die Preise im Oktober über 110 $ gestanden hatten. OPEC+ ließ die Quoten für das erste Quartal unverändert, konnte sich aber nicht auf die Förderpolitik 2027 einigen.\n\nAm Golf meldete das US-Zentralkommando, es habe am 29.11. ein unbemanntes Boot der Revolutionsgarden zerstört, bevor es in der Straße von Hormus Minen legen konnte; ein Sprecher der Revolutionsgarden kündigte an, die US-Seeblockade zu durchbrechen. Saudi-Arabien fing erneut Houthi-Marschflugkörper ab, die Koalition griff 41 Ziele im Jemen an. Gas bleibt knapp: Die EU-Speicher waren am 27.11. nur zu 66 % gefüllt, TTF zuletzt um 82 €/MWh.",
+        "titel": "Brent zieht wieder an – Iran meldet Minentreffer bei Hormus",
+        "text": "Der neue Brent-Frontmonat Februar stieg am Dienstag um 1,23 $ (+1,4 %) auf 91,67 $, WTI auf 83,37 $. Irans Revolutionsgarden behaupten, zwei Tanker seien östlich von Musandam auf Seeminen gelaufen, als sie die Meerenge unter US-Luftschutz auf einer südlichen Route verlassen wollten; unabhängig bestätigt ist das nicht. Zudem setzte Irans Meerengen-Behörde laut Wall Street Journal 26 weitere Serviceschiffe auf die Sperrliste.\n\nGebremst wird der Anstieg durch das erwartete Überangebot: Rystad hält 2027 einen Überschuss von bis zu 5 Mio. Barrel pro Tag für möglich, OPEC+ hat die Quoten für 2027 auf ein Treffen im Juni vertagt. Der Januarkontrakt war am Montag bei 95,66 $ verfallen, im November verlor Brent knapp 19 %.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -7006,9 +7011,9 @@
             "warum": "Ein um fast ein Fünftel billigeres Öl senkt die Kerosinkosten im Winterhalbjahr."
           }
         ],
-        "quelle": "Gulf News",
-        "url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596",
-        "zeit": "30.11."
+        "quelle": "FinanceFeeds",
+        "url": "https://financefeeds.com/brent-crude-oil-price-91-67-tuesday-iran-hormuz-mine-claims-february-contract-bull-92-44-bear-90-44/",
+        "zeit": "01.12., 14:17"
       },
       {
         "tag": "Ukraine",
@@ -7093,9 +7098,9 @@
     ]
   },
   "energie": {
-    "stand": "01.12. 05:03",
+    "stand": "01.12. 17:06",
     "oel": {
-      "lage": "Der Brent-Januarkontrakt verfiel am 30.11. bei 95,66 $ (+0,2 %), der neue Frontmonat Februar notiert bei 90,44 $, WTI schloss bei 82,40 $; im November verlor Brent laut Reuters knapp 19 %, WTI fast 21 %. OPEC+ ließ die Quoten für das erste Quartal unverändert, während CENTCOM in Hormus ein iranisches Minen-Drohnenboot zerstörte und Iran ankündigt, die US-Blockade zu durchbrechen.",
+      "lage": "Der neue Brent-Frontmonat Februar stieg am 1.12. um 1,4 % auf 91,67 $, WTI auf 83,37 $, nachdem Irans Revolutionsgarden zwei (unbestätigte) Minentreffer bei Tankern nahe Hormus meldeten und 26 weitere Schiffe auf die Sperrliste setzten. Im November hatte Brent knapp 19 % verloren; Prognosen eines Überangebots 2027 (Rystad: bis 5 Mio. b/d) und die auf Juni vertagte OPEC+-Quotenentscheidung bremsen.",
       "foerderung": [
         {
           "land": "USA",
