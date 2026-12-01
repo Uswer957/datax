@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "01.12.2026, 05:03 Uhr",
+  "aktualisiert": "01.12.2026, 06:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -12,6 +12,18 @@
         "medien": [
           "Motley Fool",
           "AP"
+        ]
+      },
+      {
+        "tag": "Asien",
+        "titel": "Asiens Börsen überwiegend fester: Kospi +1,9 % auf 5.318, Nikkei +0,2 % bei 60.204 – Hang Seng und Shanghai im Minus",
+        "warum": "Die KI-Erholung trägt weiter (SK hynix, Samsung, MediaTek vorn), Hongkong und Shanghai bleiben nach Nvidias verschärften China-Exportkontrollen schwächer; Yen weiter bei 159,6 je Dollar.",
+        "quelle": "AFP",
+        "url": "https://kuwaittimes.com/article/54717/business/asian-stocks-mostly-rise-as-tech-rebound-continues/",
+        "zeit": "01.12., 05:03",
+        "medien": [
+          "AFP",
+          "Kuwait Times"
         ]
       },
       {
@@ -70,20 +82,6 @@
         "medien": [
           "Seoul Economic Daily",
           "MoneyToday"
-        ]
-      },
-      {
-        "tag": "Handel",
-        "titel": "USA schlagen neue Section-301-Zölle gegen EU und 13 weitere Partner vor – Brüssel „weist Prämisse zurück“",
-        "warum": "Die EU pocht auf die Obergrenze von 15 %; frühestens im Januar könnten die Zölle greifen.",
-        "quelle": "RTÉ",
-        "url": "https://www.rte.ie/news/us/2026/1125/1600630-us-tariffs/",
-        "zeit": "25.11., 14:42",
-        "medien": [
-          "RTÉ",
-          "Reuters",
-          "AFP",
-          "Agence Europe"
         ]
       },
       {
@@ -3110,16 +3108,15 @@
         ],
         "stand": "23.11.2026, nach Woche 11 (Giants 6-3-1)",
         "spiele": {
-          "naechste": [
+          "naechste": [],
+          "letzte": [
             {
-              "datum": "Di 01.12.",
-              "zeit": "02:15",
+              "datum": "Mo 30.11.",
               "heim": "Tampa Bay Buccaneers",
               "gast": "Carolina Panthers",
-              "info": "Week 12, Monday Night"
-            }
-          ],
-          "letzte": [
+              "ergebnis": "20:38",
+              "info": "MNF"
+            },
             {
               "datum": "So 29.11.",
               "heim": "San Francisco 49ers",
@@ -3168,16 +3165,9 @@
               "gast": "New York Giants",
               "ergebnis": "30:34",
               "info": "Week 12"
-            },
-            {
-              "datum": "So 29.11.",
-              "heim": "Cincinnati Bengals",
-              "gast": "New Orleans Saints",
-              "ergebnis": "19:9",
-              "info": "Week 12"
             }
           ],
-          "hinweis": "Monday Night Buccaneers – Panthers (Di 01:15 Uhr): Ergebnis folgt im nächsten Lauf. Week 13 ab Do 03.12."
+          "hinweis": "Panthers gewinnen erstmals seit 2017 in Tampa und führen die NFC South mit drei Siegen Vorsprung. Ansetzungen Week 14 folgen im Morgenlauf."
         }
       },
       {
@@ -3598,7 +3588,56 @@
         ],
         "stand": "Osten 28.11.2026 (ESPN), Westen 23.11.2026",
         "spiele": {
-          "naechste": [],
+          "naechste": [
+            {
+              "datum": "Mi 02.12.",
+              "zeit": "01:00",
+              "heim": "Capitals",
+              "gast": "Canucks"
+            },
+            {
+              "datum": "Mi 02.12.",
+              "zeit": "01:00",
+              "heim": "Red Wings",
+              "gast": "Flames"
+            },
+            {
+              "datum": "Mi 02.12.",
+              "zeit": "01:00",
+              "heim": "Islanders",
+              "gast": "Panthers"
+            },
+            {
+              "datum": "Mi 02.12.",
+              "zeit": "01:30",
+              "heim": "Devils",
+              "gast": "Sharks"
+            },
+            {
+              "datum": "Mi 02.12.",
+              "zeit": "02:00",
+              "heim": "Oilers",
+              "gast": "Sabres"
+            },
+            {
+              "datum": "Mi 02.12.",
+              "zeit": "02:00",
+              "heim": "Bruins",
+              "gast": "Avalanche"
+            },
+            {
+              "datum": "Mi 02.12.",
+              "zeit": "03:40",
+              "heim": "Kraken",
+              "gast": "Stars"
+            },
+            {
+              "datum": "Mi 02.12.",
+              "zeit": "04:00",
+              "heim": "Ducks",
+              "gast": "Wild"
+            }
+          ],
           "letzte": [
             {
               "datum": "Mo 30.11.",
@@ -3652,7 +3691,7 @@
               "ergebnis": "4:1"
             }
           ],
-          "hinweis": "Senators drehen das Spiel in Nashville: Matinpalo trifft 1:23 Minuten vor Schluss zum 3:2. Weitere Montagsergebnisse und neue Ansetzungen folgen im nächsten Lauf."
+          "hinweis": "Senators drehen das Spiel in Nashville: Matinpalo trifft 1:23 Minuten vor Schluss zum 3:2. Dienstagabend (US-Zeit) neun Spiele, u. a. Bruins gegen Avalanche."
         }
       },
       {
@@ -6793,7 +6832,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "01.12., 05:03 Uhr",
+    "stand": "01.12., 06:03 Uhr",
     "saetze": [
       {
         "tag": "Daten",
@@ -6803,7 +6842,7 @@
       },
       {
         "tag": "Märkte",
-        "text": "Wall Street erholt sich zum Monatsende (S&P 500 +0,65 % auf 7.345, Nasdaq +1,45 %, Alphabet +7,4 %), beendet aber den schwächsten November seit 2008; der DAX schloss 0,27 % tiefer bei 25.374 Punkten (November −1,7 %).",
+        "text": "Wall Street erholt sich zum Monatsende (S&P 500 +0,65 % auf 7.345, Nasdaq +1,45 %), beendet aber den schwächsten November seit 2008; in Asien legen Kospi (+1,9 %) und Nikkei (+0,2 % auf 60.204) heute früh weiter zu, der DAX schloss gestern 0,27 % tiefer bei 25.374.",
         "quelle": "Motley Fool",
         "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
       },
