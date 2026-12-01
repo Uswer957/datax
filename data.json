@@ -1,7 +1,31 @@
 {
-  "aktualisiert": "01.12.2026, 17:06 Uhr",
+  "aktualisiert": "01.12.2026, 18:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Börse",
+        "titel": "DAX schließt +0,7 % bei 25.559 Punkten – Gerresheimer rund +13 %, Siemens Energy +3,8 %, Lufthansa −2,2 %",
+        "warum": "Der vorzeitige Apax-Deal bringt Gerresheimer rund 1,4 Mrd. €, BofA setzt auf Windkraft; trotz starker Industriestimmung zweifeln Händler an einer Jahresendrally.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html",
+        "zeit": "01.12., 17:55",
+        "medien": [
+          "Handelsblatt",
+          "dpa"
+        ]
+      },
+      {
+        "tag": "Energie",
+        "titel": "Brent steigt fast 5 % auf rund 94,85 $ – Minentreffer bei Hormus, Houthi-Angriffe auf Saudi-Arabien",
+        "warum": "Die Risikoprämie kehrt nach dem Novembereinbruch zurück und erschwert den Notenbanken den Kampf gegen die Inflation.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html",
+        "zeit": "01.12., 17:55",
+        "medien": [
+          "Handelsblatt",
+          "Reuters"
+        ]
+      },
       {
         "tag": "Konjunktur",
         "titel": "ISM Industrie 55,4 und 7,74 Mio. offene Stellen übertreffen Erwartungen – US-Rendite wieder über 5 %",
@@ -68,30 +92,6 @@
         "zeit": "30.11., 12:22",
         "medien": [
           "FinancialMarkets.com"
-        ]
-      },
-      {
-        "tag": "Börse",
-        "titel": "DAX baut Plus auf rund +0,7 % aus – Gerresheimer über +8 %, Nordex +4,5 %, Lufthansa fast −3 %",
-        "warum": "Gerresheimer schließt den Verkauf der Kunststoffsparte an Apax früher ab, BofA hebt Nordex und Siemens Energy als Favoriten hervor; Händler nennen das Kursniveau trotz Erholung fragil.",
-        "quelle": "finanzen.net (dpa-AFX)",
-        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-dax-steigt-wieder-etwas-kursniveau-bleibt-fragil-16095352",
-        "zeit": "01.12., 10:22",
-        "medien": [
-          "dpa",
-          "Handelsblatt"
-        ]
-      },
-      {
-        "tag": "Konjunktur",
-        "titel": "Südkoreas Exporte verdoppeln sich im November auf Rekord von 121,6 Mrd. $ – Kospi über 5.300",
-        "warum": "Chipexporte +265 % auf 63 Mrd. $ zeigen, wie stark die KI-Investitionen weiterlaufen.",
-        "quelle": "Seoul Economic Daily",
-        "url": "https://en.sedaily.com/market/2026/12/01/kospi-tops-5300-as-chip-exports-hit-record-high",
-        "zeit": "01.12., 01:05",
-        "medien": [
-          "Seoul Economic Daily",
-          "MoneyToday"
         ]
       }
     ],
@@ -384,7 +384,7 @@
       ]
     },
     "kalender": {
-      "stand": "01.12., 17:06 Uhr",
+      "stand": "01.12., 18:03 Uhr",
       "termine": [
         {
           "zeit": "2026-11-30T02:30:00+01:00",
@@ -571,7 +571,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "01.12., 12:03 Uhr",
+      "stand": "01.12., 18:03 Uhr",
       "termine": [
         {
           "zeit": "2026-11-30T10:30:00+01:00",
@@ -591,7 +591,7 @@
           "was": "KWS Saat: Hauptversammlung",
           "prognose": "Dividende 1,30 €",
           "vorher": null,
-          "ist": null
+          "ist": "erledigt"
         },
         {
           "zeit": "2026-12-01T12:00:00+01:00",
@@ -3961,6 +3961,30 @@
       "lage": "Zum Wochenstart zählen Spaniens klares Wahlergebnis für PP und Vox, der fallende Ölpreis (Brent knapp unter 95 $, Novemberminus rund 20 %) und eine dichte Datenwoche mit deutscher Inflation (heute), HVPI (Di) und US-Arbeitsmarktbericht (Fr) vor den Zinsentscheiden von Fed und EZB.",
       "meldungen": [
         {
+          "tag": "Börse",
+          "titel": "DAX baut Plus auf rund +0,7 % aus – Gerresheimer über +8 %, Nordex +4,5 %, Lufthansa fast −3 %",
+          "warum": "Gerresheimer schließt den Verkauf der Kunststoffsparte an Apax früher ab, BofA hebt Nordex und Siemens Energy als Favoriten hervor; Händler nennen das Kursniveau trotz Erholung fragil.",
+          "quelle": "finanzen.net (dpa-AFX)",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-dax-steigt-wieder-etwas-kursniveau-bleibt-fragil-16095352",
+          "zeit": "01.12., 10:22",
+          "medien": [
+            "dpa",
+            "Handelsblatt"
+          ]
+        },
+        {
+          "tag": "Konjunktur",
+          "titel": "Südkoreas Exporte verdoppeln sich im November auf Rekord von 121,6 Mrd. $ – Kospi über 5.300",
+          "warum": "Chipexporte +265 % auf 63 Mrd. $ zeigen, wie stark die KI-Investitionen weiterlaufen.",
+          "quelle": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/market/2026/12/01/kospi-tops-5300-as-chip-exports-hit-record-high",
+          "zeit": "01.12., 01:05",
+          "medien": [
+            "Seoul Economic Daily",
+            "MoneyToday"
+          ]
+        },
+        {
           "tag": "Energie",
           "titel": "Brent-Januar verfällt bei 95,66 $, Februar bei 90,44 $ – Monatsminus knapp 19 %",
           "warum": "Der Kontraktwechsel senkt die angezeigte Notierung; der Ölmarkt bleibt zwischen Überangebot und Hormus-Risiko gefangen.",
@@ -4030,30 +4054,6 @@
           "medien": [
             "Handelsblatt",
             "dpa"
-          ]
-        },
-        {
-          "tag": "Anleihen",
-          "titel": "S&P senkt Frankreichs Ausblick auf negativ, Rating bleibt bei A+",
-          "warum": "Budgetdruck, schwaches Wachstum und höhere Zinskosten: Der Abstand französischer Anleihen zu Bunds dürfte sich am Montag ausweiten, eine Herabstufung 2027 wird wahrscheinlicher.",
-          "quelle": "Reuters",
-          "url": "https://www.investing.com/news/economy-news/sp-revises-france-outlook-to-negative-on-mounting-budget-pressures-weak-growth-5053881",
-          "zeit": "27.11.",
-          "medien": [
-            "Reuters",
-            "AFP",
-            "Euronews"
-          ]
-        },
-        {
-          "tag": "Konjunktur",
-          "titel": "Bundesländer melden deutlich sinkende Preise: NRW 2,5 %, Bayern 2,6 %, Hessen 2,5 % im November",
-          "warum": "Die sechs Länder lagen im Schnitt bei −0,5 % zum Vormonat, Volkswirte erwarten bundesweit 2,8 % (J/J) – die Destatis-Zahl um 14 Uhr dürfte darunter liegen und dämpft vor dem Euroraum-HVPI am Dienstag die Falken.",
-          "quelle": "Dow Jones Newswires",
-          "url": "https://www.finanzen.net/nachricht/aktien/tabelle-bundeslaender-melden-deutliche-verbraucherpreisrueckgaenge-16092923",
-          "zeit": "30.11., 10:17",
-          "medien": [
-            "Dow Jones Newswires"
           ]
         }
       ]
@@ -5961,6 +5961,18 @@
       "lage": "Öl fällt trotz Hormus, weil der Markt ein Überangebot erwartet; Gas ist wegen leerer Speicher, Kälte und der Katar-Force-Majeure teuer. Der CO₂-Preis hat nach einem scharfen Wochenverlust wieder angezogen.",
       "meldungen": [
         {
+          "tag": "OPEC+",
+          "titel": "OPEC+ ohne Einigung über zentrale Fragen – Irak hält Kapazitätsprüfung auf",
+          "warum": "Quoten Q1 2027 bleiben, die Förderpolitik für 2027 ist unklar.",
+          "quelle": "Reuters",
+          "url": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
+          "zeit": "30.11., 03:48",
+          "medien": [
+            "Reuters",
+            "Bloomberg"
+          ]
+        },
+        {
           "tag": "Gas",
           "titel": "TTF bei knapp 88 €/MWh – Kälte gegen volle Norwegen-Flüsse",
           "warum": "Speicher unter 68 % machen den Markt anfällig für Kältewellen.",
@@ -6040,18 +6052,6 @@
           "medien": [
             "Investing.com",
             "Tradingpedia"
-          ]
-        },
-        {
-          "tag": "Öl",
-          "titel": "Ölpreise fallen: Überangebot wiegt schwerer als Hormus-Risiko",
-          "warum": "Brent gab früh auf 90,97 $ nach, WTI auf 81,58 $; die IEA-Prognose eines Überschusses dämpft, OPEC+ trifft sich am 29.11.",
-          "quelle": "Reuters",
-          "url": "https://www.brecorder.com/news/40450651/oil-prices-fall-as-supply-glut-concerns-offset-middle-east-disruption-fears",
-          "zeit": "25.11., 03:49",
-          "medien": [
-            "Reuters",
-            "CNBC"
           ]
         }
       ]
@@ -6851,7 +6851,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "01.12., 17:06 Uhr",
+    "stand": "01.12., 18:03 Uhr",
     "saetze": [
       {
         "tag": "Daten",
@@ -6860,10 +6860,16 @@
         "url": "https://www.fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866"
       },
       {
+        "tag": "Energie",
+        "text": "Brent (Februar) steigt am Abend auf rund 94,85 $, fast +5 % zum Vortag: Irans Revolutionsgarden melden Minentreffer bei Tankern an der Straße von Hormus, die Houthis greifen saudische Energieanlagen an; das erwartete Überangebot 2027 tritt vorerst in den Hintergrund.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html"
+      },
+      {
         "tag": "Märkte",
-        "text": "DAX am Vormittag rund +0,7 % bei gut 25.550 Punkten nach der Wall-Street-Erholung zum Monatsende – Gerresheimer über +8 % nach vorzeitigem Spartenverkauf an Apax, Nordex +4,5 % und Siemens Energy +2,7 % nach BofA-Lob, Lufthansa fast −3 % nach JP-Morgan-Skepsis.",
+        "text": "DAX schließt +0,73 % bei 25.558,80 Punkten, MDAX +1,07 % – Gerresheimer rund +13 % nach dem Spartenverkauf an Apax (Erlös rund 1,4 Mrd. €), Siemens Energy +3,8 % nach BofA-Studie, Lufthansa −2,2 % nach JP-Morgan-Abstufung; heute 22 Uhr folgen Marvell und MongoDB.",
         "quelle": "finanzen.net (dpa-AFX)",
-        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-dax-steigt-wieder-etwas-kursniveau-bleibt-fragil-16095352"
+        "url": "https://finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-zu-monatsbeginn-wieder-auf-erholungskurs-16096418"
       },
       {
         "tag": "Zinsen",
@@ -6876,12 +6882,6 @@
         "text": "Schumer bleibt Chef der Senats-Demokraten und wird im Januar Mehrheitsführer – er setzte sich in geheimer Wahl gegen Van Hollen durch; bis 11.12. muss der Kongress einen Shutdown abwenden, das Weiße Haus will einen Übergangshaushalt bis 31.3.",
         "quelle": "CBS News",
         "url": "https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/"
-      },
-      {
-        "tag": "Energie",
-        "text": "Brent (Februar) zieht um 1,4 % auf rund 91,7 $ an: Irans Revolutionsgarden melden zwei Tanker-Minentreffer bei Hormus (unbestätigt) und setzen 26 weitere Serviceschiffe auf die Sperrliste; Prognosen eines Überangebots 2027 bremsen den Anstieg.",
-        "quelle": "FinanceFeeds",
-        "url": "https://financefeeds.com/brent-crude-oil-price-91-67-tuesday-iran-hormuz-mine-claims-february-contract-bull-92-44-bear-90-44/"
       }
     ],
     "details": [
@@ -6917,8 +6917,8 @@
       },
       {
         "tag": "Märkte",
-        "titel": "Erholung zum Monatsende, aber schwächster November seit 2008",
-        "text": "Der S&P 500 stieg am Montag um 0,65 % auf 7.344,73 Punkte, der Nasdaq Composite um 1,45 % auf 24.479, der Dow um 0,1 % auf 50.824. Alphabet sprang um 7,35 % auf 295,16 $, nachdem die Aktie am 25.11. ein 52-Wochen-Tief markiert hatte; Palo Alto Networks gewann 10,1 %, Summit Therapeutics verdoppelte sich fast nach Studiendaten zu einem Krebsmittel. Trotzdem schlossen S&P 500 und Nasdaq ihren schwächsten November seit 2008 ab, die 10-jährige US-Rendite stieg auf 4,94 %, Bitcoin verlor im Monat rund 24 %.\n\nIn Frankfurt gab der DAX seine Anfangsgewinne ab und schloss 0,27 % tiefer bei 25.373,68 Punkten (November −1,7 %, Rekord Mitte November knapp über 27.000). MTU fiel nach dem Kapitalmarkttag um 5,1 %, Rheinmetall um 2,1 %; Siemens Energy, Hochtief und Infineon gewannen rund 2 %. In Asien setzt sich die Erholung fort: Der Kospi stieg zum Start um 1,8 % über 5.300 Punkte, nachdem Südkoreas Exporte im November auf einen Rekord von 121,6 Mrd. $ zulegten (Chips +265 %).\n\nIn Frankfurt hielt die Erholung am Vormittag: Der DAX legte rund 0,7 % auf gut 25.550 Punkte zu, Gerresheimer sprang über 8 %, weil der Verkauf der Kunststoff-Primärverpackung an Apax früher als erwartet abgeschlossen wurde. Nordex (+4,5 %, Kursziel BofA 70 €) und Siemens Energy (+2,7 %) profitierten von einer Bank-of-America-Studie, Lufthansa verlor fast 3 % nach JP-Morgan-Skepsis.",
+        "titel": "DAX erholt sich zum Dezemberstart – nach schwächstem US-November seit 2008",
+        "text": "Der S&P 500 stieg am Montag um 0,65 % auf 7.344,73 Punkte, der Nasdaq Composite um 1,45 % auf 24.479, der Dow um 0,1 % auf 50.824. Alphabet sprang um 7,35 % auf 295,16 $, nachdem die Aktie am 25.11. ein 52-Wochen-Tief markiert hatte; Palo Alto Networks gewann 10,1 %, Summit Therapeutics verdoppelte sich fast nach Studiendaten zu einem Krebsmittel. Trotzdem schlossen S&P 500 und Nasdaq ihren schwächsten November seit 2008 ab, die 10-jährige US-Rendite stieg auf 4,94 %, Bitcoin verlor im Monat rund 24 %.\n\nIn Frankfurt gab der DAX seine Anfangsgewinne ab und schloss 0,27 % tiefer bei 25.373,68 Punkten (November −1,7 %, Rekord Mitte November knapp über 27.000). MTU fiel nach dem Kapitalmarkttag um 5,1 %, Rheinmetall um 2,1 %; Siemens Energy, Hochtief und Infineon gewannen rund 2 %. In Asien setzt sich die Erholung fort: Der Kospi stieg zum Start um 1,8 % über 5.300 Punkte, nachdem Südkoreas Exporte im November auf einen Rekord von 121,6 Mrd. $ zulegten (Chips +265 %).\n\nZum Handelsschluss baute der DAX das Plus aus: +0,73 % auf 25.558,80 Punkte, der MDAX gewann 1,07 % auf 29.993,71. Gerresheimer schoss um rund 13 % nach oben, weil der Verkauf der Kunststoff-Primärverpackung an Apax früher als erwartet abgeschlossen wurde und rund 1,4 Mrd. € netto einbringt. Siemens Energy (+3,8 %) und Nordex (+3,3 %) profitierten von einer Bank-of-America-Studie zur Windkraft, Lufthansa verlor 2,2 % nach der Abstufung durch JP Morgan auf „Underweight“ (Kursziel 6,50 €). Händler sehen den Index trotz der starken Euroraum-Industriestimmung in einer Pattsituation und zweifeln an einer Jahresendrally.",
         "wirkung": [
           {
             "markt": "Nasdaq / KI-Werte",
@@ -6928,7 +6928,7 @@
           {
             "markt": "DAX",
             "richtung": "seitwaerts",
-            "warum": "Ohne eigenen Impuls hängt der Index am Euroraum-HVPI und an der Wall Street; die 50-Tage-Linie bleibt die Hürde."
+            "warum": "Nach +0,7 % fehlt ein neuer Impuls; der Index hängt an Marvell/MongoDB heute Abend und am US-Arbeitsmarktbericht am Freitag."
           },
           {
             "markt": "Halbleiter Asien (SK Hynix, TSMC)",
@@ -6936,9 +6936,9 @@
             "warum": "Rekordexporte bei Speicherchips belegen die anhaltende KI-Nachfrage."
           }
         ],
-        "quelle": "Motley Fool",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
-        "zeit": "30.11., 22:38"
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html",
+        "zeit": "01.12., 17:55"
       },
       {
         "tag": "Zinsen",
@@ -6992,13 +6992,13 @@
       },
       {
         "tag": "Energie",
-        "titel": "Brent zieht wieder an – Iran meldet Minentreffer bei Hormus",
-        "text": "Der neue Brent-Frontmonat Februar stieg am Dienstag um 1,23 $ (+1,4 %) auf 91,67 $, WTI auf 83,37 $. Irans Revolutionsgarden behaupten, zwei Tanker seien östlich von Musandam auf Seeminen gelaufen, als sie die Meerenge unter US-Luftschutz auf einer südlichen Route verlassen wollten; unabhängig bestätigt ist das nicht. Zudem setzte Irans Meerengen-Behörde laut Wall Street Journal 26 weitere Serviceschiffe auf die Sperrliste.\n\nGebremst wird der Anstieg durch das erwartete Überangebot: Rystad hält 2027 einen Überschuss von bis zu 5 Mio. Barrel pro Tag für möglich, OPEC+ hat die Quoten für 2027 auf ein Treffen im Juni vertagt. Der Januarkontrakt war am Montag bei 95,66 $ verfallen, im November verlor Brent knapp 19 %.",
+        "titel": "Brent springt fast 5 % – Angriffe auf Tanker und Saudi-Anlagen",
+        "text": "Der Brent-Frontmonat Februar stieg bis zum Abend auf rund 94,85 $, fast 5 % über dem Vortagesschluss von 90,44 $. Irans Revolutionsgarden melden, dass Tanker beim Verlassen der Straße von Hormus auf einer von Iran als „unerlaubt“ bezeichneten Route nördlich der omanischen Halbinsel Musandam auf Minen gelaufen seien; unabhängig bestätigt ist das nicht. Zudem setzte Irans Meerengen-Behörde laut Wall Street Journal 26 weitere Serviceschiffe auf die Sperrliste, und die Houthis haben ihre Angriffe auf saudische Energieanlagen verstärkt (abgefangene Marschflugkörper Richtung Riad, Drohnen über der Ostprovinz).\n\nDem steht das erwartete Überangebot gegenüber: Die IEA rechnet für das laufende Quartal mit einem Überschuss, Rystad hält 2027 bis zu 5 Mio. Barrel pro Tag für möglich, und OPEC+ hat die Quoten für 2027 auf Juni vertagt. Im November hatte Brent knapp 19 % verloren; Analysten sehen nun die Risikoprämie zurückkehren.",
         "wirkung": [
           {
             "markt": "Brent",
             "richtung": "unsicher",
-            "warum": "Der Kontraktwechsel senkt die Notierung um rund 5 $. Neue Minen oder Treffer an Tankern: Risikoprämie kehrt zurück."
+            "warum": "Weitere Minentreffer oder Angriffe auf Saudi-Anlagen: Risikoprämie steigt Richtung 100 $. Bleibt es ruhig, drückt das Überangebot den Preis wieder unter 90 $."
           },
           {
             "markt": "TTF-Gas",
@@ -7007,13 +7007,13 @@
           },
           {
             "markt": "Airlines (Lufthansa)",
-            "richtung": "steigt",
-            "warum": "Ein um fast ein Fünftel billigeres Öl senkt die Kerosinkosten im Winterhalbjahr."
+            "richtung": "faellt",
+            "warum": "Der Ölsprung verteuert Kerosin, dazu kommt die JP-Morgan-Abstufung."
           }
         ],
-        "quelle": "FinanceFeeds",
-        "url": "https://financefeeds.com/brent-crude-oil-price-91-67-tuesday-iran-hormuz-mine-claims-february-contract-bull-92-44-bear-90-44/",
-        "zeit": "01.12., 14:17"
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html",
+        "zeit": "01.12., 17:55"
       },
       {
         "tag": "Ukraine",
@@ -7098,9 +7098,9 @@
     ]
   },
   "energie": {
-    "stand": "01.12. 17:06",
+    "stand": "01.12. 18:03",
     "oel": {
-      "lage": "Der neue Brent-Frontmonat Februar stieg am 1.12. um 1,4 % auf 91,67 $, WTI auf 83,37 $, nachdem Irans Revolutionsgarden zwei (unbestätigte) Minentreffer bei Tankern nahe Hormus meldeten und 26 weitere Schiffe auf die Sperrliste setzten. Im November hatte Brent knapp 19 % verloren; Prognosen eines Überangebots 2027 (Rystad: bis 5 Mio. b/d) und die auf Juni vertagte OPEC+-Quotenentscheidung bremsen.",
+      "lage": "Brent (Februar) stieg am 1.12. bis zum Abend auf rund 94,85 $, fast 5 % über dem Vortag, nachdem Irans Revolutionsgarden Minentreffer bei Tankern nahe Hormus meldeten (unbestätigt) und die Houthis saudische Energieanlagen angriffen. Im November hatte Brent knapp 19 % verloren; die von der IEA erwartete Überversorgung und die auf Juni vertagte OPEC+-Quotenentscheidung begrenzen den Anstieg.",
       "foerderung": [
         {
           "land": "USA",
@@ -7397,6 +7397,18 @@
     "news": [
       {
         "tag": "Öl",
+        "titel": "Brent springt fast 5 % auf rund 94,85 $ – Minentreffer bei Hormus und Houthi-Angriffe",
+        "warum": "Nach dem stärksten Monatsverlust seit Jahren kehrt die Risikoprämie zurück; Tanker meiden zunehmend die Golfroute.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html",
+        "zeit": "01.12., 17:55",
+        "medien": [
+          "Handelsblatt",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Öl",
         "titel": "Brent-Januar verfällt bei 95,66 $, Februar bei 90,44 $ – Monatsminus knapp 19 %",
         "warum": "Der Kontraktwechsel senkt die Notierung; Überangebot 2027 steht gegen das Hormus-Risiko.",
         "quelle": "Eurasia Business News",
@@ -7458,18 +7470,6 @@
         "tag": "Öl",
         "titel": "Öl vor erstem Monatsverlust seit Juni: Brent bei 94,94 $, rund −20 % im November",
         "warum": "Golfexporte von rund 15 Mio. b/d trotz Angriffen und das Überangebot 2027 drücken den Preis.",
-        "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
-        "zeit": "30.11., 03:48",
-        "medien": [
-          "Reuters",
-          "Bloomberg"
-        ]
-      },
-      {
-        "tag": "OPEC+",
-        "titel": "OPEC+ ohne Einigung über zentrale Fragen – Irak hält Kapazitätsprüfung auf",
-        "warum": "Quoten Q1 2027 bleiben, die Förderpolitik für 2027 ist unklar.",
         "quelle": "Reuters",
         "url": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
         "zeit": "30.11., 03:48",
