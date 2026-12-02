@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "02.12.2026, 10:03 Uhr",
+  "aktualisiert": "02.12.2026, 12:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -385,7 +385,7 @@
       ]
     },
     "kalender": {
-      "stand": "02.12., 05:16 Uhr",
+      "stand": "02.12., 12:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-01T02:45:00+01:00",
@@ -449,7 +449,9 @@
           "was": "Arbeitslosenquote Okt.",
           "prognose": "6,5 %",
           "vorher": "6,5 %",
-          "ist": null
+          "ist": "6,6 %",
+          "abweichung": "hoeher",
+          "lesart": "Höchster Stand seit rund drei Jahren: Der schwächere Arbeitsmarkt stützt die EZB-Tauben, ändert an der eingepreisten Erhöhung am 17.12. aber zunächst wenig."
         },
         {
           "zeit": "2026-12-02T14:15:00+01:00",
@@ -828,16 +830,15 @@
     "deutschland": [
       {
         "tag": "Energie",
-        "titel": "Spritpreisdeckel: Kabinett soll heute beschließen – Höchstpreis aus Großhandelspreis, Tankstellenmarge und Mehrwertsteuer",
-        "warum": "Die Markttransparenzstelle soll ab 4. Januar werktäglich Höchstpreise festlegen (Großhandel nach dem 2. bis 4. teuersten von elf Tanklagerregionen, Marge nach dem 75. Perzentil der Tankstellen); die Verordnung gilt zunächst bis Ende März.",
-        "quelle": "taz",
-        "url": "https://taz.de/Kompromiss-beim-Spritpreis/!6235037/",
-        "zeit": "02.12., 08:06",
+        "titel": "Kabinett beschließt Spritpreisdeckel – auch Autobahntankstellen erfasst, Höchstpreis einige Cent niedriger als im Entwurf",
+        "warum": "Werktäglich festgelegte Höchstpreise für E5, E10 und Diesel sollen Anfang Januar greifen, wenn der Tankrabatt ausläuft; Bundestag und Bundesrat (bis 18.12.) müssen noch zustimmen, die Verordnung gilt zunächst bis Ende März 2027.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/deutschland/tankstellen-spritpreisdeckel-wird-verschaerft/100274300.html",
+        "zeit": "02.12., 11:25",
         "medien": [
-          "taz",
           "Handelsblatt",
           "Tagesspiegel",
-          "dpa"
+          "taz"
         ]
       },
       {
@@ -6971,7 +6972,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "02.12., 10:03 Uhr",
+    "stand": "02.12., 12:03 Uhr",
     "saetze": [
       {
         "tag": "Energie",
@@ -6999,9 +7000,9 @@
       },
       {
         "tag": "Daten",
-        "text": "Heute 11 Uhr Euroraum-Arbeitslosenquote (Konsens 6,5 %), 14:15 Uhr ADP-Beschäftigung (Konsens 80 Tsd.) als Vorgeschmack auf den Arbeitsmarktbericht am Freitag; dazu sprechen Lagarde, Lane und Schnabel, in Brüssel tagen die NATO-Außenminister.",
-        "quelle": "aktiencheck.de",
-        "url": "https://aktiencheck.de/artikel/boersentermine-am-2-dezember-adp-bericht-oellager-und-salesforce-us-rendite"
+        "text": "Die Euro-Arbeitslosigkeit stieg im Oktober auf 6,6 % (Konsens 6,5 %), den höchsten Stand seit rund drei Jahren; um 14:15 Uhr folgt die ADP-Beschäftigung (Konsens 80 Tsd.) als Vorgeschmack auf den Arbeitsmarktbericht am Freitag, dazu sprechen Lagarde, Lane und Schnabel.",
+        "quelle": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap"
       }
     ],
     "details": [
@@ -7118,7 +7119,7 @@
       {
         "tag": "Daten",
         "titel": "ADP und Euro-Arbeitsmarkt – Vorlauf zum Arbeitsmarktbericht",
-        "text": "Um 14:15 Uhr veröffentlicht ADP die private Beschäftigung für November; erwartet werden 80.000 neue Stellen nach 86.000. Der Bericht gilt als unzuverlässiger Vorbote des offiziellen Arbeitsmarktberichts am Freitag (Konsens rund 86.000 bis 90.000), bewegt aber Renditen, wenn er stark abweicht. Am Dienstag hatten bereits die offenen Stellen (7,74 Mio.) und der ISM-Index (55,4) überrascht.\n\nIm Euroraum kommt um 11 Uhr die Arbeitslosenquote für Oktober (Konsens 6,5 %). Mehrere EZB-Spitzen treten auf: Lagarde hält eine Grundsatzrede, Chefvolkswirt Lane spricht an der Frankfurt School, Schnabel sitzt auf einem Podium des Finanzministeriums. Nach der überraschend niedrigen Inflation von 3,7 % achten Märkte darauf, ob die EZB die für den 17.12. eingepreiste Erhöhung bestätigt.",
+        "text": "Um 14:15 Uhr veröffentlicht ADP die private Beschäftigung für November; erwartet werden 80.000 neue Stellen nach 86.000. Der Bericht gilt als unzuverlässiger Vorbote des offiziellen Arbeitsmarktberichts am Freitag (Konsens rund 86.000 bis 90.000), bewegt aber Renditen, wenn er stark abweicht. Am Dienstag hatten bereits die offenen Stellen (7,74 Mio.) und der ISM-Index (55,4) überrascht.\n\nIm Euroraum stieg die Arbeitslosenquote im Oktober auf 6,6 % (Konsens und Vormonat 6,5 %), laut Eurostat der höchste Wert seit rund drei Jahren. Das spricht für eine nachlassende Konjunktur und gibt den EZB-Tauben Argumente. Mehrere EZB-Spitzen treten auf: Lagarde hält eine Grundsatzrede, Chefvolkswirt Lane spricht an der Frankfurt School, Schnabel sitzt auf einem Podium des Finanzministeriums. Nach der überraschend niedrigen Inflation von 3,7 % achten Märkte darauf, ob die EZB die für den 17.12. eingepreiste Erhöhung bestätigt.",
         "wirkung": [
           {
             "markt": "US-Renditen 2 J.",
@@ -7138,7 +7139,7 @@
         ],
         "quelle": "aktiencheck.de",
         "url": "https://aktiencheck.de/artikel/boersentermine-am-2-dezember-adp-bericht-oellager-und-salesforce-us-rendite",
-        "zeit": "01.12., 23:37"
+        "zeit": "02.12., 11:00"
       },
       {
         "tag": "Ukraine",
@@ -7223,7 +7224,7 @@
     ]
   },
   "energie": {
-    "stand": "02.12. 10:03",
+    "stand": "02.12. 12:03",
     "oel": {
       "lage": "Brent (Februar) stieg am Mittwochmorgen auf rund 95,80 $ (+1 %), WTI auf etwa 87,60 $, nachdem Brent am 1.12. mit +4,35 $ auf 94,79 $ den stärksten Tagesanstieg seit mehr als zwei Monaten verbucht hatte; Auslöser sind Irans gemeldete Minentreffer bei drei Tankern an der Straße von Hormus. Trump schloss ein Abkommen mit Iran vorerst aus, Iran öffnet Hormus nicht vor Ende der US-Blockade – das für 2027 erwartete Überangebot tritt in den Hintergrund.",
       "foerderung": [
@@ -7551,16 +7552,15 @@
       },
       {
         "tag": "Energie",
-        "titel": "Spritpreisdeckel: Kabinett soll heute beschließen – Höchstpreis aus Großhandelspreis, Tankstellenmarge und Mehrwertsteuer",
-        "warum": "Die Markttransparenzstelle soll ab 4. Januar werktäglich Höchstpreise festlegen (Großhandel nach dem 2. bis 4. teuersten von elf Tanklagerregionen, Marge nach dem 75. Perzentil der Tankstellen); die Verordnung gilt zunächst bis Ende März.",
-        "quelle": "taz",
-        "url": "https://taz.de/Kompromiss-beim-Spritpreis/!6235037/",
-        "zeit": "02.12., 08:06",
+        "titel": "Kabinett beschließt Spritpreisdeckel – auch Autobahntankstellen erfasst, Höchstpreis einige Cent niedriger als im Entwurf",
+        "warum": "Werktäglich festgelegte Höchstpreise für E5, E10 und Diesel sollen Anfang Januar greifen, wenn der Tankrabatt ausläuft; Bundestag und Bundesrat (bis 18.12.) müssen noch zustimmen, die Verordnung gilt zunächst bis Ende März 2027.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/deutschland/tankstellen-spritpreisdeckel-wird-verschaerft/100274300.html",
+        "zeit": "02.12., 11:25",
         "medien": [
-          "taz",
           "Handelsblatt",
           "Tagesspiegel",
-          "dpa"
+          "taz"
         ]
       },
       {
