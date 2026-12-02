@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "02.12.2026, 12:03 Uhr",
+  "aktualisiert": "02.12.2026, 15:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -14,6 +14,18 @@
           "Fox News",
           "CNBC",
           "dpa"
+        ]
+      },
+      {
+        "tag": "Konjunktur",
+        "titel": "ADP: US-Privatwirtschaft schafft im November 76.000 Stellen – Konsens 80.000, Oktober auf 67.000 gesenkt",
+        "warum": "Der Stellenaufbau kühlt vor dem Arbeitsmarktbericht am Freitag ab; das nimmt etwas Druck von Wetten auf eine Fed-Erhöhung um 50 bp am 9.12.",
+        "quelle": "Investing.com",
+        "url": "https://www.investing.com/news/economic-indicators/us-private-payrolls-rise-to-76000-in-november--adp-5061672",
+        "zeit": "02.12., 14:27",
+        "medien": [
+          "Investing.com",
+          "Reuters"
         ]
       },
       {
@@ -39,18 +51,6 @@
         "medien": [
           "Bloomberg",
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Börse",
-        "titel": "S&P 500 +0,81 %, Nasdaq +1,31 % – KI-Werte erholen sich weiter, US-Rendite über 5 %",
-        "warum": "Die Tech-Erholung nach dem schwächsten November seit 2008 hält trotz steigender Renditen; Chips führten mit +4,7 %.",
-        "quelle": "AP",
-        "url": "https://www.dailyherald.com/2026/12/01/wall-street-december/",
-        "zeit": "01.12.",
-        "medien": [
-          "AP",
-          "CNBC"
         ]
       },
       {
@@ -385,7 +385,7 @@
       ]
     },
     "kalender": {
-      "stand": "02.12., 12:03 Uhr",
+      "stand": "02.12., 15:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-01T02:45:00+01:00",
@@ -460,7 +460,9 @@
           "was": "ADP-Beschäftigung Nov.",
           "prognose": "80 Tsd.",
           "vorher": "86 Tsd.",
-          "ist": null
+          "ist": "76 Tsd.",
+          "abweichung": "tiefer",
+          "lesart": "Knapp unter Konsens, Oktober auf 67 Tsd. gesenkt: Der Stellenaufbau kühlt ab, das dämpft Wetten auf +50 bp am 9.12. leicht – entscheidend bleibt der Arbeitsmarktbericht am Freitag."
         },
         {
           "zeit": "2026-12-03T14:30:00+01:00",
@@ -3978,6 +3980,18 @@
       "meldungen": [
         {
           "tag": "Börse",
+          "titel": "S&P 500 +0,81 %, Nasdaq +1,31 % – KI-Werte erholen sich weiter, US-Rendite über 5 %",
+          "warum": "Die Tech-Erholung nach dem schwächsten November seit 2008 hält trotz steigender Renditen; Chips führten mit +4,7 %.",
+          "quelle": "AP",
+          "url": "https://www.dailyherald.com/2026/12/01/wall-street-december/",
+          "zeit": "01.12.",
+          "medien": [
+            "AP",
+            "CNBC"
+          ]
+        },
+        {
+          "tag": "Börse",
           "titel": "DAX schließt +0,7 % bei 25.559 Punkten – Gerresheimer rund +13 %, Siemens Energy +3,8 %, Lufthansa −2,2 %",
           "warum": "Der vorzeitige Apax-Deal bringt Gerresheimer rund 1,4 Mrd. €, BofA setzt auf Windkraft; trotz starker Industriestimmung zweifeln Händler an einer Jahresendrally.",
           "quelle": "Handelsblatt",
@@ -4057,17 +4071,6 @@
           "medien": [
             "EZB",
             "LaPresse"
-          ]
-        },
-        {
-          "tag": "Börse",
-          "titel": "Wall Street trimmt November-Verlust: Nasdaq +0,5 %, 10-jährige US-Rendite bei 4,97 %",
-          "warum": "Chipwerte wie Micron (+7,1 %) und Broadcom (+3,3 %) ziehen, Nvidia gibt 1,6 % nach; der S&P 500 liegt nach dem Rutsch von über 11 % noch rund 6 % unter dem Rekord.",
-          "quelle": "AP",
-          "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-november-30-2026-YMHUFZWPLBYIFXPWILGVIQ7TV4",
-          "zeit": "30.11., 15:41",
-          "medien": [
-            "AP"
           ]
         }
       ]
@@ -6972,7 +6975,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "02.12., 12:03 Uhr",
+    "stand": "02.12., 15:03 Uhr",
     "saetze": [
       {
         "tag": "Energie",
@@ -7000,9 +7003,9 @@
       },
       {
         "tag": "Daten",
-        "text": "Die Euro-Arbeitslosigkeit stieg im Oktober auf 6,6 % (Konsens 6,5 %), den höchsten Stand seit rund drei Jahren; um 14:15 Uhr folgt die ADP-Beschäftigung (Konsens 80 Tsd.) als Vorgeschmack auf den Arbeitsmarktbericht am Freitag, dazu sprechen Lagarde, Lane und Schnabel.",
-        "quelle": "Eurostat",
-        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap"
+        "text": "ADP meldet für November nur 76.000 neue Privatstellen (Konsens 80 Tsd.), der Oktober wurde von 86.000 auf 67.000 gesenkt – ein leichter Dämpfer vor dem Arbeitsmarktbericht am Freitag (Konsens 90 Tsd.); im Euroraum stieg die Arbeitslosigkeit im Oktober auf 6,6 %, den höchsten Stand seit rund drei Jahren.",
+        "quelle": "Investing.com",
+        "url": "https://www.investing.com/news/economic-indicators/us-private-payrolls-rise-to-76000-in-november--adp-5061672"
       }
     ],
     "details": [
@@ -7118,28 +7121,33 @@
       },
       {
         "tag": "Daten",
-        "titel": "ADP und Euro-Arbeitsmarkt – Vorlauf zum Arbeitsmarktbericht",
-        "text": "Um 14:15 Uhr veröffentlicht ADP die private Beschäftigung für November; erwartet werden 80.000 neue Stellen nach 86.000. Der Bericht gilt als unzuverlässiger Vorbote des offiziellen Arbeitsmarktberichts am Freitag (Konsens rund 86.000 bis 90.000), bewegt aber Renditen, wenn er stark abweicht. Am Dienstag hatten bereits die offenen Stellen (7,74 Mio.) und der ISM-Index (55,4) überrascht.\n\nIm Euroraum stieg die Arbeitslosenquote im Oktober auf 6,6 % (Konsens und Vormonat 6,5 %), laut Eurostat der höchste Wert seit rund drei Jahren. Das spricht für eine nachlassende Konjunktur und gibt den EZB-Tauben Argumente. Mehrere EZB-Spitzen treten auf: Lagarde hält eine Grundsatzrede, Chefvolkswirt Lane spricht an der Frankfurt School, Schnabel sitzt auf einem Podium des Finanzministeriums. Nach der überraschend niedrigen Inflation von 3,7 % achten Märkte darauf, ob die EZB die für den 17.12. eingepreiste Erhöhung bestätigt.",
+        "titel": "ADP etwas schwächer, Euro-Arbeitslosigkeit steigt – Blick auf Freitag",
+        "text": "ADP meldete um 14:15 Uhr 76.000 neue Stellen in der US-Privatwirtschaft für November, knapp unter dem Konsens von 80.000; den Oktober senkte der Dienstleister deutlich von 86.000 auf 67.000. Der Bericht gilt als unzuverlässiger Vorbote des offiziellen Arbeitsmarktberichts am Freitag (Reuters-Konsens 90.000), zeigt aber, dass sich der Stellenaufbau abkühlt, während ISM (55,4) und offene Stellen (7,74 Mio.) am Dienstag noch überrascht hatten. An der eingepreisten Fed-Erhöhung um 25 bp am 9.12. ändert die Zahl allein wenig; sie nimmt aber etwas Druck von Wetten auf +50 bp.\n\nIm Euroraum stieg die Arbeitslosenquote im Oktober auf 6,6 % (Konsens und Vormonat 6,5 %), laut Eurostat der höchste Wert seit rund drei Jahren. Das spricht für eine nachlassende Konjunktur und gibt den EZB-Tauben Argumente. Nach der überraschend niedrigen Inflation von 3,7 % achten Märkte darauf, ob Lagarde, Lane und Schnabel die für den 17.12. eingepreiste Erhöhung bestätigen.",
         "wirkung": [
           {
             "markt": "US-Renditen 2 J.",
+            "richtung": "faellt",
+            "warum": "Das leicht schwächere ADP-Ergebnis und die Abwärtsrevision dämpfen Wetten auf eine Fed-Erhöhung um 50 bp – der Effekt dürfte aber klein bleiben."
+          },
+          {
+            "markt": "US-Arbeitsmarktbericht 4.12.",
             "richtung": "unsicher",
-            "warum": "ADP deutlich über 100 Tsd.: Wetten auf +50 bp steigen. Unter 50 Tsd.: Renditen geben nach."
+            "warum": "Deutlich über 90 Tsd. Stellen: Renditen und Dollar steigen wieder. Darunter: Erwartung eines langsameren Zinspfads nach dem 9.12."
           },
           {
             "markt": "EZB-Erhöhung 17.12.",
             "richtung": "unsicher",
-            "warum": "Bestätigen Lagarde/Lane die Aufwärtsrisiken, bleibt der Schritt sicher; betonen sie die gesunkene Inflation, sinkt die Wahrscheinlichkeit."
+            "warum": "Bestätigen Lagarde/Lane die Aufwärtsrisiken, bleibt der Schritt sicher; betonen sie Inflation 3,7 % und steigende Arbeitslosigkeit, sinkt die Wahrscheinlichkeit."
           },
           {
             "markt": "Bund-Rendite 10 J.",
             "richtung": "seitwaerts",
-            "warum": "Zwischen Ölpreisanstieg und niedrigerer Inflation fehlt ein klarer Impuls bis zu den US-Daten am Freitag."
+            "warum": "Zwischen Ölpreisanstieg und schwächeren Arbeitsmarktdaten fehlt ein klarer Impuls bis Freitag."
           }
         ],
-        "quelle": "aktiencheck.de",
-        "url": "https://aktiencheck.de/artikel/boersentermine-am-2-dezember-adp-bericht-oellager-und-salesforce-us-rendite",
-        "zeit": "02.12., 11:00"
+        "quelle": "Investing.com",
+        "url": "https://www.investing.com/news/economic-indicators/us-private-payrolls-rise-to-76000-in-november--adp-5061672",
+        "zeit": "02.12., 14:27"
       },
       {
         "tag": "Ukraine",
