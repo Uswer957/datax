@@ -1,97 +1,103 @@
 {
-  "aktualisiert": "01.12.2026, 18:03 Uhr",
+  "aktualisiert": "02.12.2026, 05:16 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
-        "tag": "Börse",
-        "titel": "DAX schließt +0,7 % bei 25.559 Punkten – Gerresheimer rund +13 %, Siemens Energy +3,8 %, Lufthansa −2,2 %",
-        "warum": "Der vorzeitige Apax-Deal bringt Gerresheimer rund 1,4 Mrd. €, BofA setzt auf Windkraft; trotz starker Industriestimmung zweifeln Händler an einer Jahresendrally.",
+        "tag": "Unternehmen",
+        "titel": "Warren Buffett mit 96 Jahren gestorben – Berkshire-Nachfolge mit Abel und Howard Buffett längst geregelt",
+        "warum": "Das Ende einer Ära für Value-Investoren; die Märkte reagieren kaum, entscheidend sind Abels Kapitalentscheidungen und der Umgang mit Buffetts Aktien.",
         "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html",
-        "zeit": "01.12., 17:55",
+        "url": "https://www.handelsblatt.com/finanzen/maerkte/investorenlegende-warren-buffett-stirbt-im-alter-von-96-jahren/100274269.html",
+        "zeit": "02.12., 00:17",
         "medien": [
           "Handelsblatt",
+          "Fox News",
+          "CNBC",
           "dpa"
         ]
       },
       {
         "tag": "Energie",
-        "titel": "Brent steigt fast 5 % auf rund 94,85 $ – Minentreffer bei Hormus, Houthi-Angriffe auf Saudi-Arabien",
-        "warum": "Die Risikoprämie kehrt nach dem Novembereinbruch zurück und erschwert den Notenbanken den Kampf gegen die Inflation.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html",
-        "zeit": "01.12., 17:55",
+        "titel": "Iran meldet Minentreffer bei drei Tankern – Brent schließt bei 94,79 $ (+4,35 $)",
+        "warum": "Ohne Verhandlungen über Hormus kehrt die Risikoprämie zurück und überlagert die Überangebotssorgen für 2027.",
+        "quelle": "Asharq Al-Awsat",
+        "url": "https://english.aawsat.com/world/5347654-iran-says-three-tankers-hit-naval-mines-near-strait-hormuz",
+        "zeit": "01.12., 13:06",
         "medien": [
-          "Handelsblatt",
+          "Reuters",
+          "CBS News",
+          "Washington Times"
+        ]
+      },
+      {
+        "tag": "Devisen",
+        "titel": "Yen fällt über 160 je Dollar – Katayama: zu entschlossenem Handeln bereit",
+        "warum": "Die Marke 160 gilt als Interventionszone; ein Eingriff würde Dollar und japanische Aktien kurzfristig stark bewegen.",
+        "quelle": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-02/japan-s-katayama-says-will-take-bold-action-on-fx-if-necessary",
+        "zeit": "02.12.",
+        "medien": [
+          "Bloomberg",
           "Reuters"
         ]
       },
       {
-        "tag": "Konjunktur",
-        "titel": "ISM Industrie 55,4 und 7,74 Mio. offene Stellen übertreffen Erwartungen – US-Rendite wieder über 5 %",
-        "warum": "Neuaufträge und Beschäftigung ziehen an, der Preisindex fällt aber auf 70,2; die Fed-Erhöhung am 9.12. bleibt gesetzt, der Dollar legt zu.",
-        "quelle": "FXEmpire",
-        "url": "https://www.fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866",
-        "zeit": "01.12., 16:15",
+        "tag": "Börse",
+        "titel": "S&P 500 +0,81 %, Nasdaq +1,31 % – KI-Werte erholen sich weiter, US-Rendite über 5 %",
+        "warum": "Die Tech-Erholung nach dem schwächsten November seit 2008 hält trotz steigender Renditen; Chips führten mit +4,7 %.",
+        "quelle": "AP",
+        "url": "https://www.dailyherald.com/2026/12/01/wall-street-december/",
+        "zeit": "01.12.",
         "medien": [
+          "AP",
+          "CNBC"
+        ]
+      },
+      {
+        "tag": "Unternehmen",
+        "titel": "Marvell mit Rekordumsatz von 3,16 Mrd. $ – Aktie nachbörslich rund −4 %, Okta −8 %, GitLab +22 %",
+        "warum": "Die Messlatte für KI- und Softwarewerte liegt hoch: Selbst übertroffene Zahlen reichen nicht, der Ausblick entscheidet.",
+        "quelle": "Investing.com",
+        "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-gtlb-mdb-okta-ntap-mrvl-crdo-432SI-5059685",
+        "zeit": "01.12., 22:28",
+        "medien": [
+          "Reuters",
+          "CNBC"
+        ]
+      },
+      {
+        "tag": "Asien",
+        "titel": "Nikkei steigt über 2 %, Kospi über 3 % – Südkoreas Exporte verdoppeln sich im November",
+        "warum": "Rekordexporte von Chips (121,6 Mrd. $) stützen die KI-Erholung in Asien; Hongkong bleibt zurück.",
+        "quelle": "Reuters",
+        "url": "https://ca.investing.com/news/economy-news/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets-4989446",
+        "zeit": "02.12., 03:55",
+        "medien": [
+          "Reuters",
+          "Bloomberg"
+        ]
+      },
+      {
+        "tag": "Unternehmen",
+        "titel": "Heute nachbörslich Salesforce: Konsens 3,45 $ je Aktie, Optionen preisen rund 11 % Bewegung ein",
+        "warum": "Salesforce gilt als Gradmesser für Software und KI-Agenten; der Q4-Ausblick (Konsens 12,34 Mrd. $) dürfte den Kurs bestimmen.",
+        "quelle": "TipRanks",
+        "url": "https://www.tipranks.com/news/salesforce-earnings-preview-options-traders-brace-for-an-11-6-move-in-crm-stock",
+        "zeit": "27.11.",
+        "medien": [
+          "Reuters",
           "CNBC"
         ]
       },
       {
         "tag": "Konjunktur",
-        "titel": "Euroraum-Inflation sinkt im November überraschend auf 3,7 % – Kernrate 2,4 %",
-        "warum": "Erster Rückgang seit fünf Monaten und unter dem Konsens von 3,9 %; Energie bleibt mit +18 % Treiber, die EZB-Erhöhung am 17.12. gilt trotzdem als gesetzt.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/geldpolitik/inflation-preise-im-euro-raum-steigen-im-november-um-37-prozent/100271254.html",
-        "zeit": "01.12., 11:01",
+        "titel": "ISM Industrie 55,4 und 7,74 Mio. offene Stellen übertreffen Erwartungen – US-Rendite wieder über 5 %",
+        "warum": "Robuste US-Daten bestätigen die Fed-Erhöhung am 9.12.; der sinkende Preisindex spricht gegen einen großen Schritt.",
+        "quelle": "FXEmpire",
+        "url": "https://www.fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866",
+        "zeit": "01.12., 16:15",
         "medien": [
-          "Handelsblatt"
-        ]
-      },
-      {
-        "tag": "Börse",
-        "titel": "Wall Street erholt sich zum Monatsende – S&P 500 und Nasdaq trotzdem mit schwächstem November seit 2008",
-        "warum": "S&P 500 +0,65 % auf 7.345, Nasdaq +1,45 %; die Rotation zurück in KI-Megacaps wird diese Woche von Marvell und Salesforce getestet.",
-        "quelle": "Motley Fool",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
-        "zeit": "30.11., 22:38",
-        "medien": [
-          "Motley Fool",
-          "AP"
-        ]
-      },
-      {
-        "tag": "Asien",
-        "titel": "Asiens Tech-Erholung beschleunigt sich: Kospi +2,8 %, Taiex über +2 %, Nikkei +0,6 % – SoftBank fast +7 %",
-        "warum": "Die Rückkehr in KI-Werte (SK hynix +5 %) trägt in den Handel; Europas Futures deuten auf einen festeren Start, offen bleibt, ob nach dem schwachen November eine Jahresendrally folgt.",
-        "quelle": "Reuters",
-        "url": "https://whtc.com/2026/12/01/morning-bid-santa-rally-coming-to-town/",
-        "zeit": "01.12., 00:34",
-        "medien": [
-          "Reuters",
-          "AFP"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "NIO mit Rekord-Bereinigtem-Gewinn im dritten Quartal, aber schwachem Q4-Ausblick",
-        "warum": "Umsatz +55,8 % auf 33,96 Mrd. Yuan, GAAP-Verlust schrumpft auf 32,8 Mio. Yuan – für Q4 erwartet NIO aber bis zu 19 % weniger Auslieferungen als im Vorjahr.",
-        "quelle": "CnEVPost",
-        "url": "https://cnevpost.com/2026/12/01/nio-q3-2026-earnings/",
-        "zeit": "01.12., 11:31",
-        "medien": [
-          "CnEVPost"
-        ]
-      },
-      {
-        "tag": "Geldpolitik",
-        "titel": "Ueda deutet BoJ-Erhöhung am 18.12. an – Swaps bei 86 %, Yen trotzdem nahe 160",
-        "warum": "Eine Zinswende in Japan kann globale Anleihen und Carry-Trades bewegen; Tokio droht mit Intervention.",
-        "quelle": "FinancialMarkets.com",
-        "url": "https://www.financialmarkets.com/article/ueda-came-close-to-promising-a-december-hike-the-yen-ended-up-weaker-anyway",
-        "zeit": "30.11., 12:22",
-        "medien": [
-          "FinancialMarkets.com"
+          "CNBC"
         ]
       }
     ],
@@ -135,20 +141,16 @@
     "verschuldung_quelle": "Quote: IWF Fiscal Monitor April 2026 (Stand 2025), via Analysis Atlas. Absolut: Destatis (DE, Q1 2026), US-Treasury (Sept. 2026), Japan Zentralregierung (Juni 2026), INSEE (März 2026).",
     "termine": [
       {
-        "datum": "01.12.",
-        "was": "Marvell, MongoDB und Okta: Quartalszahlen (nachbörslich)"
-      },
-      {
-        "datum": "01.12.",
-        "was": "KWS Saat: Hauptversammlung (Ex-Dividende 1,30 € am 02.12.)"
-      },
-      {
         "datum": "02.12.",
         "was": "Inditex: Neunmonatszahlen; Aurubis: Jahreszahlen"
       },
       {
         "datum": "02.12.",
-        "was": "Salesforce und Snowflake: Zahlen zum 3. Geschäftsquartal"
+        "was": "KWS Saat: Ex-Dividende (1,30 €)"
+      },
+      {
+        "datum": "02.12.",
+        "was": "Salesforce und Snowflake: Zahlen zum 3. Geschäftsquartal (nachbörslich)"
       },
       {
         "datum": "03.12.",
@@ -156,7 +158,11 @@
       },
       {
         "datum": "03.12.",
-        "was": "Tesla: Hauptversammlung; abends DAX-Indexüberprüfung"
+        "was": "Tesla: Hauptversammlung"
+      },
+      {
+        "datum": "03.12.",
+        "was": "Deutsche Börse: Überprüfung der DAX-Indizes (abends)"
       },
       {
         "datum": "09.12.",
@@ -174,7 +180,7 @@
       },
       {
         "land": "USA",
-        "rendite": "4,94 %"
+        "rendite": "5,05 %"
       },
       {
         "land": "UK",
@@ -190,50 +196,50 @@
       },
       {
         "land": "Japan",
-        "rendite": "2,64 %"
+        "rendite": "2,65 %"
       },
       {
         "land": "China",
         "rendite": "1,60 %"
       }
     ],
-    "renditen_stand": "Stand 30.11.: Deutschland 09:33 Uhr (dpa-AFX), Frankreich 12:30 Uhr (Trading Economics), USA Schluss (Motley Fool), Japan Schluss (The Library); UK, Italien, China Stand 24./25.11. (Trading Economics)",
+    "renditen_stand": "Stand 01./02.12.: USA und Japan Schluss 01.12. (Reuters, The Private Banker); Deutschland, Frankreich 30.11. (dpa-AFX, Trading Economics); UK, Italien, China 24./25.11. (Trading Economics)",
     "watchlist": {
-      "stand": "Stand 01.12., 05:03 Uhr",
+      "stand": "Stand 02.12., 05:16 Uhr",
       "maerkte": [
         {
           "markt": "USA",
           "gewicht": "ca. 60 %",
           "titel": [
             {
-              "name": "Alphabet",
-              "symbol": "NASDAQ:GOOGL",
-              "grund": "Sprang am Montag um 7,35 % auf 295 $ – zeigt, ob die Rückkehr in KI-Megacaps nach dem schwachen November trägt."
+              "name": "Salesforce",
+              "symbol": "NYSE:CRM",
+              "grund": "Zahlen heute nach 22 Uhr (Konsens EPS 3,45 $, Umsatz 11,46 Mrd. $); Optionen preisen rund 11 % Bewegung ein."
+            },
+            {
+              "name": "Berkshire Hathaway",
+              "symbol": "NYSE:BRK.B",
+              "grund": "Erster Handelstag nach dem Tod Warren Buffetts; Anleger achten auf Signale von CEO Greg Abel."
             },
             {
               "name": "Marvell Technology",
               "symbol": "NASDAQ:MRVL",
-              "grund": "Legt heute nachbörslich Zahlen vor (Konsens EPS 1,10 $, Umsatz 3,16 Mrd. $) – Test für KI-Netzwerkchips."
+              "grund": "Rekordumsatz 3,16 Mrd. $ und starker Ausblick, nachbörslich trotzdem rund −4 % (Lumentum-Übernahme)."
             },
             {
-              "name": "Nvidia",
-              "symbol": "NASDAQ:NVDA",
-              "grund": "Jensen Huang spricht heute hinter verschlossenen Türen mit Kongressabgeordneten; Aktie +1,4 % am Montag."
+              "name": "MongoDB",
+              "symbol": "NASDAQ:MDB",
+              "grund": "Übertraf Gewinn und Umsatz und hob die Prognose an, fiel nachbörslich aber bis zu 10 %."
             },
             {
-              "name": "Salesforce",
-              "symbol": "NYSE:CRM",
-              "grund": "Zahlen am Mi 2.12. nachbörslich: Konsens EPS 3,43 $ bei 11,46 Mrd. $ Umsatz."
+              "name": "Okta",
+              "symbol": "NASDAQ:OKTA",
+              "grund": "Nachbörslich rund −8 %: Q4-Gewinnausblick unter Konsens trotz angehobener Jahresprognose."
             },
             {
-              "name": "Palo Alto Networks",
-              "symbol": "NASDAQ:PANW",
-              "grund": "Stieg am Montag um 10,1 % und führte die Erholung der Cybersecurity-Werte an."
-            },
-            {
-              "name": "ExxonMobil",
-              "symbol": "NYSE:XOM",
-              "grund": "Größter Ölwert: Brent verlor im November knapp 19 %, der Kontraktwechsel drückt die Notierung weiter."
+              "name": "GitLab",
+              "symbol": "NASDAQ:GTLB",
+              "grund": "Nachbörslich +22 %: Umsatz 293,6 Mio. $ über Konsens, Jahresprognose angehoben."
             }
           ]
         },
@@ -242,24 +248,24 @@
           "gewicht": "ca. 13 %",
           "titel": [
             {
-              "name": "MTU Aero Engines",
-              "symbol": "XETR:MTX",
-              "grund": "Fiel nach dem Kapitalmarkttag um 5,1 % und war schwächster DAX-Wert – zeigt, ob Anleger nachkaufen."
-            },
-            {
-              "name": "Siemens Energy",
-              "symbol": "XETR:ENR",
-              "grund": "Gehörte am Montag mit rund +2 % zu den stärksten DAX-Werten."
-            },
-            {
-              "name": "Rheinmetall",
-              "symbol": "XETR:RHM",
-              "grund": "−2,1 % am Montag; Signale zu Waffenruhe und Sicherheitsgarantien für die Ukraine drücken auf Rüstungswerte."
-            },
-            {
               "name": "Inditex",
               "symbol": "BME:ITX",
-              "grund": "Größter Wert Spaniens legt am Mi 2.12. Neunmonatszahlen vor."
+              "grund": "Legt heute um 7:30 Uhr Neunmonatszahlen vor – Gradmesser für Europas Konsum."
+            },
+            {
+              "name": "Aurubis",
+              "symbol": "XETR:NDA",
+              "grund": "Jahreszahlen heute um 7 Uhr, Bilanz-Pressekonferenz um 10 Uhr; Kupfer stieg am Dienstag um rund 1,2 %."
+            },
+            {
+              "name": "Gerresheimer",
+              "symbol": "XETR:GXI",
+              "grund": "Sprang am Dienstag um rund 13 % nach dem Verkauf der Kunststoffsparte an Apax – zeigt, ob die Erholung hält."
+            },
+            {
+              "name": "Lufthansa",
+              "symbol": "XETR:LHA",
+              "grund": "−2,2 % nach JP-Morgan-Abstufung; der Ölpreissprung nach den Minentreffern in Hormus belastet zusätzlich."
             }
           ]
         },
@@ -268,14 +274,14 @@
           "gewicht": "ca. 5 %",
           "titel": [
             {
-              "name": "Mitsubishi UFJ",
-              "symbol": "NYSE:MUFG",
-              "grund": "Größte Bank Japans profitiert von einer BoJ-Erhöhung, die Swaps nach Uedas Rede zu 86 % einpreisen."
-            },
-            {
               "name": "Toyota",
               "symbol": "NYSE:TM",
-              "grund": "Größter Wert Japans; reagiert auf den Yen nahe 160 je Dollar und mögliche Interventionen."
+              "grund": "Größter Exporteur Japans: profitiert vom Yen über 160, wäre aber von einer Intervention direkt betroffen."
+            },
+            {
+              "name": "Mitsubishi UFJ",
+              "symbol": "NYSE:MUFG",
+              "grund": "Größte Bank Japans; eine BoJ-Erhöhung am 18.12. stützt die Zinsmarge."
             }
           ]
         },
@@ -286,19 +292,19 @@
             {
               "name": "TSMC",
               "symbol": "NYSE:TSM",
-              "grund": "Taiwans Einkaufsmanagerindex stieg auf 55,7, Südkoreas Chipexporte auf Rekord – Rückenwind für den größten Chipfertiger."
+              "grund": "Südkoreas Exporte verdoppelten sich im November dank Chips – Rückenwind für den größten Auftragsfertiger."
             },
             {
               "name": "Alibaba",
               "symbol": "NYSE:BABA",
-              "grund": "Umsatz im Quartal +10 % auf 271,5 Mrd. Yuan; Chinas RatingDog-Index fiel auf 51,6."
+              "grund": "Hongkong fiel rund 1 %, weil Anleger auf Konjunkturhilfen Pekings warten."
             }
           ]
         }
       ]
     },
     "notenbanken": {
-      "stand": "Markterwartung 01.12., 08:00 Uhr",
+      "stand": "Markterwartung 02.12., 05:16 Uhr",
       "banken": [
         {
           "kuerzel": "Fed",
@@ -308,20 +314,16 @@
           "szenarien": [
             {
               "was": "+50 bp",
-              "p": 8
+              "p": 12
             },
             {
               "was": "+25 bp",
-              "p": 91
-            },
-            {
-              "was": "Halten",
-              "p": 1
+              "p": 88
             }
           ],
-          "notiz": "Die Erhöhung am 9.12. gilt als sicher; CME FedWatch sieht rund 8 % für einen großen Schritt um 50 bp. PCE-Inflation im Oktober 3,8 %; Arbeitsmarktbericht am Fr 4.12. (Konsens rund 90.000).",
-          "quelle": "CME FedWatch laut Reuters, 01.12.",
-          "url": "https://whtc.com/2026/12/01/morning-bid-santa-rally-coming-to-town/"
+          "notiz": "Nach starken ISM- und JOLTS-Daten sieht CME FedWatch rund 12 % für einen großen Schritt um 50 bp, die Erhöhung um 25 bp gilt als sicher. Entscheidend für das Tempo ist der Arbeitsmarktbericht am Freitag.",
+          "quelle": "CME FedWatch laut Reuters, 02.12.",
+          "url": "https://ca.investing.com/news/economy-news/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets-4989446"
         },
         {
           "kuerzel": "EZB",
@@ -377,59 +379,15 @@
               "p": 14
             }
           ],
-          "notiz": "Ueda kündigte am 30.11. in Nagoya weitere Erhöhungen an, „einschließlich der nächsten Sitzung“; OIS-Swaps stiegen auf rund 86 % (Vorwoche unter 80 %). Uhrzeit nicht fest, meist gegen Mittag Tokio.",
+          "notiz": "Ueda kündigte am 30.11. weitere Erhöhungen an, „einschließlich der nächsten Sitzung“; OIS-Swaps sehen rund 86 %, andere Quellen rund 75 %. Der Yen über 160 je Dollar erhöht den Druck zusätzlich.",
           "quelle": "OIS laut FinancialMarkets.com, 30.11.",
           "url": "https://www.financialmarkets.com/article/ueda-came-close-to-promising-a-december-hike-the-yen-ended-up-weaker-anyway"
         }
       ]
     },
     "kalender": {
-      "stand": "01.12., 18:03 Uhr",
+      "stand": "02.12., 05:16 Uhr",
       "termine": [
-        {
-          "zeit": "2026-11-30T02:30:00+01:00",
-          "land": "CN",
-          "wichtig": 2,
-          "was": "Einkaufsmanager Industrie Nov. (NBS)",
-          "prognose": "49,4",
-          "vorher": "49,3",
-          "ist": "49,4",
-          "abweichung": "gleich",
-          "lesart": "Zweiter Monat unter 50 (Okt. 49,3), Dienstleister 49,7 unverändert – keine Überraschung, Rohstoff- und Asien-Märkte ohne neuen Impuls."
-        },
-        {
-          "zeit": "2026-11-30T08:00:00+01:00",
-          "land": "DE",
-          "wichtig": 1,
-          "was": "Einzelhandelsumsatz Okt. (M/M)",
-          "prognose": "+1,5 %",
-          "vorher": "−1,8 % (rev.)",
-          "ist": "+0,5 %",
-          "abweichung": "tiefer",
-          "lesart": "Real nur +0,5 % zum Vormonat statt erwarteter +1,5 %, zum Vorjahr −2,1 % – der Konsum bleibt schwach, für die EZB zählt aber eher die Inflation um 14 Uhr."
-        },
-        {
-          "zeit": "2026-11-30T14:00:00+01:00",
-          "land": "DE",
-          "wichtig": 2,
-          "was": "Verbraucherpreise Nov. (vorl., J/J)",
-          "prognose": "2,8 %",
-          "vorher": "2,8 %",
-          "ist": "2,6 %",
-          "lesart": "Deutlich unter Konsens (M/M −0,5 %), getrieben von Energie (9,6 % nach 12,7 %); die Kernrate steigt aber auf 2,2 % – dämpft Zinsängste leicht, ändert an der EZB-Erhöhung im Dezember wenig.",
-          "abweichung": "tiefer"
-        },
-        {
-          "zeit": "2026-11-30T15:45:00+01:00",
-          "land": "US",
-          "wichtig": 1,
-          "was": "Chicago-Einkaufsmanagerindex Nov.",
-          "prognose": "54,6",
-          "vorher": "55,3",
-          "ist": "57,4",
-          "abweichung": "hoeher",
-          "lesart": "Höchster Stand seit September, Beschäftigung und bezahlte Preise ziehen kräftig an – stützt die Erwartung einer Fed-Erhöhung am 9.12."
-        },
         {
           "zeit": "2026-12-01T02:45:00+01:00",
           "land": "CN",
@@ -571,18 +529,8 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "01.12., 18:03 Uhr",
+      "stand": "02.12., 05:16 Uhr",
       "termine": [
-        {
-          "zeit": "2026-11-30T10:30:00+01:00",
-          "land": "DE",
-          "wichtig": 1,
-          "was": "MTU Aero Engines: Kapitalmarkttag",
-          "prognose": null,
-          "vorher": null,
-          "ist": "erledigt",
-          "lesart": "Aktie fiel nach dem Kapitalmarkttag um 5,1 % und war schwächster DAX-Wert."
-        },
         {
           "zeit": "2026-12-01T12:00:00+01:00",
           "ohne_zeit": true,
@@ -614,7 +562,9 @@
           "was": "Okta: Zahlen Q3 GJ 2027",
           "prognose": "EPS 0,93 $",
           "vorher": null,
-          "ist": null
+          "ist": "1,04 $",
+          "abweichung": "hoeher",
+          "lesart": "Umsatz 834 Mio. $ über Konsens, Jahresprognose angehoben, aber Q4-Gewinnausblick (0,97–0,99 $) unter 1,03 $ – Aktie nachbörslich rund −8 %."
         },
         {
           "zeit": "2026-12-01T22:05:00+01:00",
@@ -624,8 +574,9 @@
           "was": "Marvell Technology: Zahlen Q3 GJ 2027",
           "prognose": "EPS 1,10 $",
           "vorher": null,
-          "ist": null,
-          "lesart": "Umsatzkonsens rund 3,16 Mrd. $; Gradmesser für KI-Netzwerkchips."
+          "ist": "1,11 $",
+          "lesart": "Rekordumsatz 3,16 Mrd. $ (+52 %), Rechenzentren +75 %, Q4-Ausblick 3,9 Mrd. $ über Konsens; Aktie nachbörslich rund −4 % wegen Verwässerungssorgen durch die Lumentum-Übernahme.",
+          "abweichung": "hoeher"
         },
         {
           "zeit": "2026-12-01T22:05:00+01:00",
@@ -635,7 +586,9 @@
           "was": "MongoDB: Zahlen Q3 GJ 2027",
           "prognose": "EPS 1,60 $",
           "vorher": null,
-          "ist": null
+          "ist": "1,68 $",
+          "abweichung": "hoeher",
+          "lesart": "Umsatz 781,7 Mio. $ (+24 %), Jahresprognose angehoben; Aktie nachbörslich bis zu −10 %, weil Anleger mehr Wachstum erhofft hatten."
         },
         {
           "zeit": "2026-12-02T07:00:00+01:00",
@@ -673,10 +626,10 @@
           "land": "US",
           "wichtig": 3,
           "was": "Salesforce: Zahlen Q3 GJ 2027",
-          "prognose": "EPS 3,43 $",
-          "vorher": null,
+          "prognose": "EPS 3,45 $",
+          "vorher": "EPS 3,25 $",
           "ist": null,
-          "lesart": "Umsatzkonsens rund 11,46 Mrd. $; Optionen preisen etwa ±10 % ein."
+          "lesart": "Konsensumsatz 11,46 Mrd. $; Optionen preisen rund 11 % Kursbewegung ein, entscheidend ist der Q4-Ausblick (Konsens 12,34 Mrd. $)."
         },
         {
           "zeit": "2026-12-02T22:05:00+01:00",
@@ -744,69 +697,81 @@
   "politik": {
     "welt": [
       {
-        "tag": "Ukraine",
-        "titel": "Selenskyj warnt vor neuen russischen Großangriffen in den nächsten Nächten",
-        "warum": "Er fordert mehr Patriot-Raketen; zugleich sollen Sicherheitsgarantien „konkretere Form“ annehmen.",
-        "quelle": "Kyiv Independent",
-        "url": "https://kyivindependent.com/zelensky-warns-russia-preparing-new-large-scale-strikes-against-ukraine/",
-        "zeit": "01.12., 04:45",
+        "tag": "Golf",
+        "titel": "Iran: Drei Tanker laufen in Hormus auf Minen – Trump: „Wir brauchen kein Abkommen mehr“",
+        "warum": "Mit dem Ende der Verhandlungsperspektive drohen weitere Angriffe auf die Schifffahrt; Iran will Hormus erst nach Ende der US-Blockade öffnen.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+        "zeit": "01.12., 19:45",
         "medien": [
-          "Kyiv Independent"
+          "CBS News",
+          "Reuters",
+          "Washington Times"
         ]
       },
       {
-        "tag": "Nahost",
-        "titel": "Israels Kabinett billigt Pilotentsendung der internationalen Stabilisierungstruppe nach Gaza",
-        "warum": "Erster Schritt zur Entwaffnung der Hamas; ohne sie soll es keinen Wiederaufbau geben.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
-        "zeit": "30.11.",
+        "tag": "Ukraine",
+        "titel": "Seltener Tagesangriff auf Kyjiw: mindestens fünf Tote, Residenz des britischen Botschafters beschädigt",
+        "warum": "Russland weitet den Luftkrieg aus, während Gespräche über Sicherheitsgarantien laufen; Kyjiw sperrte alle Brücken.",
+        "quelle": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraine-war-latest-kyiv-cherkasy-hit-in-deadly-day-time-russian-barrage-on-ukraine/",
+        "zeit": "01.12., 20:21",
         "medien": [
-          "Al Jazeera",
-          "AP",
-          "Washington Post"
+          "Kyiv Independent",
+          "Reuters",
+          "AP"
         ]
       },
       {
         "tag": "Israel",
-        "titel": "Eisenkot lehnt Netanjahus Rotationsangebot ab – Frist zur Regierungsbildung bis 6.12.",
-        "warum": "Herzog kann bis 20.12. verlängern; diskutiert wird auch eine Minderheitsregierung mit 48 Sitzen.",
-        "quelle": "JTA",
-        "url": "https://www.jta.org/2026/11/29/israel/eisenkot-pushes-to-meet-dec-6-deadline-to-form-government-as-netanyahu-unity-talks-falter",
-        "zeit": "30.11.",
+        "titel": "Eisenkot unterzeichnet Koalitionsverträge – Mandat zur Regierungsbildung läuft am 6.12. ab",
+        "warum": "Eine Regierung ohne Netanjahu rückt näher; die Frist kann um zwei Wochen verlängert werden.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+        "zeit": "01.12., 17:54",
         "medien": [
-          "JTA",
+          "CBS News",
+          "Times of Israel"
+        ]
+      },
+      {
+        "tag": "Libanon",
+        "titel": "Libanon überweist Hisbollah-Sprengstofffall an den Justizrat – Proteste in Beirut",
+        "warum": "Erstmals geht der Staat juristisch gegen Waffen der Hisbollah vor (780 kg Sprengstoff); Anhänger blockierten die Straße zum Flughafen.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council",
+        "zeit": "01.12.",
+        "medien": [
           "Al Jazeera",
-          "CNBC"
+          "CBS News"
         ]
       },
       {
-        "tag": "Spanien",
-        "titel": "Spanien: PP und Vox holen 184 Sitze, Sánchez gesteht Niederlage ein",
-        "warum": "Klare rechte Mehrheit; das neue Parlament tritt am 23.12. zusammen.",
-        "quelle": "Politics Today",
-        "url": "https://www.politicstoday.org/spain-votes-in-pivotal-election-as-far-right-edges-closer-to-power",
-        "zeit": "30.11., 02:50",
+        "tag": "Baltikum",
+        "titel": "Litauen verstärkt Truppen an der Grenze zu Kaliningrad, Estland schließt Straßenübergänge zu Russland",
+        "warum": "Die Spannungen an der NATO-Ostflanke steigen vor dem Außenministertreffen in Brüssel heute.",
+        "quelle": "Kyiv Independent",
+        "url": "https://kyivindependent.com/lithuania-to-reinforce-troops-along-russias-kaliningrad-border-amid-threat-of-provocations/",
+        "zeit": "02.12.",
         "medien": [
-          "Politics Today",
-          "ZDFheute",
-          "Kyiv Independent"
-        ]
-      },
-      {
-        "tag": "Golf",
-        "titel": "US-Kräfte zerstören iranisches Drohnenboot, bevor es in Hormus Minen legen kann",
-        "warum": "Die Revolutionsgarden kündigen an, die US-Seeblockade zu durchbrechen; der Rial fiel auf 3 Mio. je Dollar.",
-        "quelle": "Gulf News",
-        "url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596",
-        "zeit": "30.11.",
-        "medien": [
-          "Gulf News",
-          "dpa"
+          "Kyiv Independent",
+          "Reuters"
         ]
       }
     ],
     "usa": [
+      {
+        "tag": "Iran",
+        "titel": "Trump: Seeblockade gegen Iran bleibt „so lange wie nötig“ – Katar will Gespräche wiederbeleben",
+        "warum": "Trump setzt auf Druck statt Diplomatie; Demokraten erwägen, im Haushaltsstreit Mittel für Offensivoperationen zu blockieren.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+        "zeit": "01.12., 19:45",
+        "medien": [
+          "CBS News",
+          "Reuters"
+        ]
+      },
       {
         "tag": "Senat",
         "titel": "Schumer schlägt Van Hollen und bleibt Chef der Senats-Demokraten – ab Januar Mehrheitsführer",
@@ -833,16 +798,15 @@
         ]
       },
       {
-        "tag": "Handel",
-        "titel": "USTR schlägt Section-301-Zölle gegen 14 Volkswirtschaften vor, darunter EU und China",
-        "warum": "China drohen 20 % Überkapazitätszoll; Inkrafttreten frühestens im Januar.",
-        "quelle": "RTÉ",
-        "url": "https://www.rte.ie/news/us/2026/1125/1600630-us-tariffs/",
-        "zeit": "25.11., 14:42",
+        "tag": "Supreme Court",
+        "titel": "Supreme Court verhandelt heute über Verbote von AR-15-Gewehren",
+        "warum": "Erster großer Waffenrechtsfall seit Jahren: Es geht darum, ob Bundesstaaten halbautomatische Gewehre verbieten dürfen.",
+        "quelle": "Washington Examiner",
+        "url": "https://www.denvergazette.com/2026/11/30/supreme-court-returns-from-thanksgiving-with-busy-december-schedule/",
+        "zeit": "30.11., 16:37",
         "medien": [
-          "Reuters",
-          "AFP",
-          "RTÉ"
+          "Washington Examiner",
+          "Washington Post"
         ]
       },
       {
@@ -856,20 +820,45 @@
           "Kyiv Post",
           "Reuters"
         ]
-      },
-      {
-        "tag": "Weißes Haus",
-        "titel": "Trotz Wahlschlappe: Trump hält an Zöllen und Konfrontationskurs fest",
-        "warum": "Nach dem Verlust von Repräsentantenhaus und Senat setzt Trump auf neue Zölle gegen China, Japan, Südkorea und die EU und lässt die BIP-Revision untersuchen – Historiker sehen einen Bruch mit dem Kurswechsel früherer Präsidenten.",
-        "quelle": "AP",
-        "url": "https://www.news4jax.com/news/politics/2026/11/28/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda/",
-        "zeit": "28.11., 13:51",
-        "medien": [
-          "AP"
-        ]
       }
     ],
     "deutschland": [
+      {
+        "tag": "Sachsen-Anhalt",
+        "titel": "Landtag wählt am 8.12. den Ministerpräsidenten – Vorschläge nur von AfD (Siegmund) und Linke (von Angern)",
+        "warum": "Die Sondersitzung beruft der Landtag auf Verlangen eines Viertels der Abgeordneten ein; die Wahl wird zum Test für die Brandmauer.",
+        "quelle": "Landtag Sachsen-Anhalt",
+        "url": "https://www.landtag.sachsen-anhalt.de/artikel/wahl-des-ministerpraesidenten-am-8-dezember-2026",
+        "zeit": "27.11.",
+        "medien": [
+          "MDR",
+          "dpa"
+        ]
+      },
+      {
+        "tag": "Rente",
+        "titel": "Koalition ringt um abschlagsfreie Rente nach 45 Jahren – Union bietet „Respekt-Rente“ nur für Geringverdiener",
+        "warum": "Die SPD lehnt ab; Beobachter sehen den Fortbestand der Koalition mit nur zwölf Stimmen Mehrheit gefährdet.",
+        "quelle": "Tagesspiegel",
+        "url": "https://www.tagesspiegel.de/politik/ringen-um-die-grossreform-statt-um-die-rente-geht-es-jetzt-um-den-fortbestand-der-koalition-16327479.html",
+        "zeit": "26.11., 16:26",
+        "medien": [
+          "Tagesspiegel",
+          "dpa"
+        ]
+      },
+      {
+        "tag": "Energie",
+        "titel": "Spritpreisdeckel 2.0: Reiches Entwurf mit Margen von 15 bis 20 Cent wäre laut Analyse weitgehend wirkungslos",
+        "warum": "Der Deckel soll ab Januar für drei Monate gelten; Finanzministerium und SPD fordern Nachbesserungen.",
+        "quelle": "Tagesspiegel",
+        "url": "https://www.tagesspiegel.de/politik/spritpreisdeckel-20-auch-reiches-neuer-entwurf-ware-wohl-weitgehend-wirkungslos-16319544.html",
+        "zeit": "25.11., 12:06",
+        "medien": [
+          "Tagesspiegel",
+          "Handelsblatt"
+        ]
+      },
       {
         "tag": "Rente",
         "titel": "DIW-Chef Fratzscher nennt Schweitzers Rentenkonzept „sozial unausgewogen“",
@@ -894,51 +883,18 @@
           "dpa",
           "Handelsblatt"
         ]
-      },
-      {
-        "tag": "Kanzler",
-        "titel": "Merz zwischen Papstaudienz und Rentenstreit – Koalition hat nur zwölf Sitze Mehrheit",
-        "warum": "Junge-Union-Chef Winkel nennt Schweitzers Entwurf unzureichend, Klingbeil einen klugen Kompromiss.",
-        "quelle": "ZDFheute",
-        "url": "https://www.zdfheute.de/briefing/merz-papst-rente-ferber-zdfheute-update-100.html",
-        "zeit": "30.11., 06:57",
-        "medien": [
-          "ZDFheute",
-          "Handelsblatt"
-        ]
-      },
-      {
-        "tag": "Rente",
-        "titel": "SPD-Sozialpolitikerin Klose stellt Merz' Renten-Fahrplan bis Weihnachten infrage",
-        "warum": "Auch aus der SPD kommt nun Widerstand gegen einen Kabinettsbeschluss vor Weihnachten – die Reform droht sich ins neue Jahr zu verschieben.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/deutschland/rentenstreit-spd-fachpolitikerin-stellt-merz-renten-fahrplan-infrage/100273612.html",
-        "zeit": "30.11., 08:55",
-        "medien": [
-          "Handelsblatt",
-          "dpa",
-          "Tagesspiegel"
-        ]
-      },
-      {
-        "tag": "Rente",
-        "titel": "Union verlangt Korrekturen an Schweitzers Rentenkonzept – Klingbeil: „kluger Kompromiss“",
-        "warum": "Frei sieht eine Milliardenlücke, Kanzleramtschefin Warken keine Verständigung; Merz will Kernpunkte vor Weihnachten im Kabinett.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/deutschland/zukunft-der-altersversorgung-union-verlangt-von-schweitzer-korrekturen-am-rentenkonzept/100273545.html",
-        "zeit": "29.11., 19:49",
-        "medien": [
-          "Handelsblatt",
-          "dpa",
-          "Tagesspiegel"
-        ]
       }
     ],
     "termine": [
       {
-        "datum": "01.12.",
-        "was": "USA: Senats-Demokraten wählen ihren Fraktionschef (Schumer gegen Van Hollen)",
-        "art": "Abstimmung"
+        "datum": "02.12.",
+        "was": "NATO-Außenminister in Brüssel (Pk Rutte 16:15 Uhr)",
+        "art": "Gipfel"
+      },
+      {
+        "datum": "03.12.",
+        "was": "OSZE-Ministerrat in Lugano (bis 4.12.)",
+        "art": "Gipfel"
       },
       {
         "datum": "06.12.",
@@ -949,6 +905,11 @@
         "datum": "07.12.",
         "was": "Alaska: neuer Gouverneur tritt sein Amt an (Parteiwechsel)",
         "art": "Amtsantritt"
+      },
+      {
+        "datum": "08.12.",
+        "was": "Sachsen-Anhalt: Landtag wählt den Ministerpräsidenten",
+        "art": "Wahl"
       },
       {
         "datum": "11.12.",
@@ -964,16 +925,6 @@
         "datum": "23.12.",
         "was": "Spanien: neues Parlament tritt zusammen, danach Wahl des Ministerpräsidenten",
         "art": "Regierungsbildung"
-      },
-      {
-        "datum": "03.01.",
-        "was": "USA: Neuer Kongress mit demokratischen Mehrheiten tritt zusammen",
-        "art": "Amtsantritt"
-      },
-      {
-        "datum": "30.01.",
-        "was": "Bundesversammlung wählt den Bundespräsidenten",
-        "art": "Wahl"
       }
     ],
     "recht": [
@@ -1141,7 +1092,7 @@
             "regierungschef": "Sven Schulze",
             "partei": "CDU",
             "koalition": "CDU–SPD–FDP",
-            "hinweis": "geschäftsführend; AfD stärkste Kraft, Wahl des Ministerpräsidenten im Dezember geplant"
+            "hinweis": "geschäftsführend; Wahl des Ministerpräsidenten am 08.12. (Vorschläge: AfD Ulrich Siegmund, Linke Eva von Angern)"
           },
           {
             "code": "SH",
@@ -2066,6 +2017,17 @@
         "name": "Premier League",
         "schlagzeilen": [
           {
+            "titel": "Thomas-Asante trifft doppelt: Coventry schlägt Ipswich 2:0 und hat sechs Punkte Vorsprung auf die Abstiegszone",
+            "warum": "Wichtiger Sieg im Duell der Aufsteiger; heute Abend folgen Chelsea, Liverpool, Manchester City und Arsenal.",
+            "quelle": "Sky Sports",
+            "url": "https://www.skysports.com/football/news/13618329/coventry-2-0-ipswich-brandon-thomas-asante-scores-twice-to-move-sky-blues-six-points-clear-of-relegation-zone",
+            "zeit": "01.12., 23:00",
+            "medien": [
+              "Sky Sports",
+              "BBC"
+            ]
+          },
+          {
             "titel": "Gibbs-White trifft doppelt: Forest schlägt Chelsea 3:2, Druck auf Xabi Alonso wächst",
             "quelle": "Sky Sports",
             "url": "https://www.skysports.com/football/nottingham-forest-vs-chelsea/report/559562",
@@ -2076,12 +2038,6 @@
             "warum": "Bitteres Debüt für Pochettino, United auf Rang 19.",
             "quelle": "Sky Sport",
             "url": "https://sport.sky.de/fussball/liverpool-vs-man-united/spielbericht/559550"
-          },
-          {
-            "titel": "Hürzeler und Brighton verlieren überraschend bei Hull City",
-            "warum": "Arsenal baut die Führung auf sechs Punkte aus.",
-            "quelle": "Sky Sport",
-            "url": "https://sport.sky.de/fussball/artikel/fabian-huerzeler-und-brighton-verlieren-ueberraschend-bei-hull-city/13615320/34130"
           }
         ],
         "tabellen": [
@@ -2241,13 +2197,6 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Di 01.12.",
-              "zeit": "21:00",
-              "heim": "Coventry City",
-              "gast": "Ipswich Town",
-              "info": "13. Spieltag"
-            },
-            {
               "datum": "Mi 02.12.",
               "zeit": "20:30",
               "heim": "FC Chelsea",
@@ -2299,6 +2248,12 @@
           ],
           "letzte": [
             {
+              "datum": "Di 01.12.",
+              "heim": "Coventry City",
+              "gast": "Ipswich Town",
+              "ergebnis": "2:0"
+            },
+            {
               "datum": "So 29.11.",
               "heim": "FC Arsenal",
               "gast": "Manchester City",
@@ -2345,13 +2300,6 @@
               "heim": "Leeds United",
               "gast": "Coventry City",
               "ergebnis": "3:0",
-              "info": "12. Spieltag"
-            },
-            {
-              "datum": "Sa 28.11.",
-              "heim": "Ipswich Town",
-              "gast": "Aston Villa",
-              "ergebnis": "2:2",
               "info": "12. Spieltag"
             }
           ],
@@ -2994,58 +2942,58 @@
               [
                 "1",
                 "Buffalo Bills",
-                "9",
+                "10",
                 "1",
-                ".900"
+                ".909"
               ],
               [
                 "2",
+                "Jacksonville Jaguars",
+                "8",
+                "3",
+                ".727"
+              ],
+              [
+                "3",
+                "Cincinnati Bengals",
+                "8",
+                "3",
+                ".727"
+              ],
+              [
+                "4",
                 "Denver Broncos",
                 "8",
-                "2",
-                ".800"
+                "4",
+                ".667"
               ],
               [
-                "3",
+                "5",
                 "Kansas City Chiefs",
                 "8",
-                "2",
-                ".800"
-              ],
-              [
-                "4",
-                "Cincinnati Bengals",
-                "7",
-                "2",
-                ".778"
-              ],
-              [
-                "5",
-                "Jacksonville Jaguars",
-                "7",
                 "3",
-                ".700"
+                ".727"
               ],
               [
                 "6",
-                "Cleveland Browns",
-                "6",
+                "Pittsburgh Steelers",
+                "7",
                 "4",
-                ".600"
+                ".636"
               ],
               [
                 "7",
-                "Pittsburgh Steelers",
+                "New England Patriots",
                 "6",
-                "4",
-                ".600"
+                "5",
+                ".545"
               ],
               [
                 "8",
-                "New England Patriots",
+                "Cleveland Browns",
+                "6",
                 "5",
-                "5",
-                ".500"
+                ".545"
               ]
             ]
           },
@@ -3062,63 +3010,63 @@
               [
                 "1",
                 "San Francisco 49ers",
-                "9",
+                "10",
                 "1",
-                ".900"
+                ".909"
               ],
               [
                 "2",
-                "Detroit Lions",
-                "8",
+                "Chicago Bears",
+                "9",
                 "2",
-                ".800"
+                ".818"
               ],
               [
                 "3",
-                "Chicago Bears",
-                "8",
-                "2",
-                ".800"
+                "New York Giants",
+                "7",
+                "3",
+                ".682"
               ],
               [
                 "4",
-                "Minnesota Vikings",
-                "7",
-                "3",
-                ".700"
+                "Carolina Panthers",
+                "6",
+                "5",
+                ".545"
               ],
               [
                 "5",
-                "New York Giants",
-                "6",
+                "Detroit Lions",
+                "8",
                 "3",
-                ".650"
+                ".727"
               ],
               [
                 "6",
-                "Green Bay Packers",
-                "6",
-                "4",
-                ".600"
+                "Minnesota Vikings",
+                "8",
+                "3",
+                ".727"
               ],
               [
                 "7",
-                "Seattle Seahawks",
-                "6",
+                "Los Angeles Rams",
+                "7",
                 "4",
-                ".600"
+                ".636"
               ],
               [
                 "8",
-                "Los Angeles Rams",
+                "Green Bay Packers",
                 "6",
-                "4",
-                ".600"
+                "5",
+                ".545"
               ]
             ]
           }
         ],
-        "stand": "23.11.2026, nach Woche 11 (Giants 6-3-1)",
+        "stand": "01.12.2026, nach Woche 12 – Playoff-Setzliste (Divisionssieger auf 1–4; Giants 7-3-1; Quelle: Bleacher Report)",
         "spiele": {
           "naechste": [
             {
@@ -3126,7 +3074,56 @@
               "zeit": "02:15",
               "heim": "Los Angeles Rams",
               "gast": "Kansas City Chiefs",
-              "info": "Week 13, TNF"
+              "info": "Week 13"
+            },
+            {
+              "datum": "So 06.12.",
+              "zeit": "19:00",
+              "heim": "Cleveland Browns",
+              "gast": "Cincinnati Bengals",
+              "info": "Week 13"
+            },
+            {
+              "datum": "So 06.12.",
+              "zeit": "19:00",
+              "heim": "Atlanta Falcons",
+              "gast": "Detroit Lions",
+              "info": "Week 13"
+            },
+            {
+              "datum": "So 06.12.",
+              "zeit": "19:00",
+              "heim": "New Orleans Saints",
+              "gast": "Green Bay Packers",
+              "info": "Week 13"
+            },
+            {
+              "datum": "So 06.12.",
+              "zeit": "19:00",
+              "heim": "Chicago Bears",
+              "gast": "Jacksonville Jaguars",
+              "info": "Week 13"
+            },
+            {
+              "datum": "So 06.12.",
+              "zeit": "19:00",
+              "heim": "Tampa Bay Buccaneers",
+              "gast": "Los Angeles Chargers",
+              "info": "Week 13"
+            },
+            {
+              "datum": "So 06.12.",
+              "zeit": "19:00",
+              "heim": "New York Giants",
+              "gast": "San Francisco 49ers",
+              "info": "Week 13"
+            },
+            {
+              "datum": "So 06.12.",
+              "zeit": "19:00",
+              "heim": "Tennessee Titans",
+              "gast": "Washington Commanders",
+              "info": "Week 13"
             }
           ],
           "letzte": [
@@ -3196,24 +3193,32 @@
         "us": true,
         "schlagzeilen": [
           {
+            "titel": "Buzelis mit 26 Punkten: Bulls schlagen Knicks 123:117 und feiern vierten Sieg in Folge",
+            "warum": "Chicago dreht das Spiel im United Center und setzt die Serie fort.",
+            "quelle": "NBA.com",
+            "url": "https://www.nba.com/game/nyk-vs-chi-0022600322",
+            "zeit": "02.12.",
+            "medien": [
+              "AP",
+              "ESPN"
+            ]
+          },
+          {
+            "titel": "Siakam mit 38 Punkten: Pacers gewinnen 124:107 in Cleveland",
+            "warum": "Indiana holt einen deutlichen Auswärtssieg beim Conference-Rivalen.",
+            "quelle": "NBA.com",
+            "url": "https://www.nba.com/games?date=2026-12-01",
+            "zeit": "02.12.",
+            "medien": [
+              "AP",
+              "ESPN"
+            ]
+          },
+          {
             "titel": "Pistons schlagen ersatzgeschwächte Nuggets 112:99",
             "quelle": "ESPN",
             "url": "https://www.espn.com/nba/scoreboard/_/view/default",
             "zeit": "30.11."
-          },
-          {
-            "titel": "Spurs drehen 16-Punkte-Rückstand und schlagen Lakers 99:96 – Lakers aus dem NBA Cup",
-            "warum": "Stephon Castle mit 26 Punkten; die Spurs (16-4) führen den Westen an.",
-            "quelle": "CBNC",
-            "url": "https://cbnc.com/saturday-morning-nba-recap-november-28-2026/",
-            "zeit": "28.11."
-          },
-          {
-            "titel": "Cooper Flagg mit 34 Punkten: Mavericks holen 21 Punkte auf und siegen 113:109 in Phoenix",
-            "warum": "Dallas beendet die Cup-Gruppenphase ungeschlagen.",
-            "quelle": "CBNC",
-            "url": "https://cbnc.com/saturday-morning-nba-recap-november-28-2026/",
-            "zeit": "28.11."
           }
         ],
         "tabellen": [
@@ -3358,55 +3363,73 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Mi 02.12.",
+              "datum": "Do 03.12.",
               "zeit": "01:00",
-              "heim": "Cavaliers",
-              "gast": "Pacers"
-            },
-            {
-              "datum": "Mi 02.12.",
-              "zeit": "01:00",
-              "heim": "76ers",
+              "heim": "Pistons",
               "gast": "Grizzlies"
             },
             {
-              "datum": "Mi 02.12.",
-              "zeit": "01:30",
-              "heim": "Heat",
-              "gast": "Hawks"
+              "datum": "Do 03.12.",
+              "zeit": "01:00",
+              "heim": "76ers",
+              "gast": "Nuggets"
             },
             {
-              "datum": "Mi 02.12.",
+              "datum": "Do 03.12.",
+              "zeit": "01:30",
+              "heim": "Celtics",
+              "gast": "Hornets"
+            },
+            {
+              "datum": "Do 03.12.",
               "zeit": "02:00",
-              "heim": "Bulls",
+              "heim": "Bucks",
               "gast": "Knicks"
             },
             {
-              "datum": "Mi 02.12.",
-              "zeit": "02:30",
-              "heim": "Rockets",
-              "gast": "Raptors"
+              "datum": "Do 03.12.",
+              "zeit": "02:00",
+              "heim": "Mavericks",
+              "gast": "Magic"
             },
             {
-              "datum": "Mi 02.12.",
-              "zeit": "03:00",
-              "heim": "Suns",
-              "gast": "Clippers"
+              "datum": "Do 03.12.",
+              "zeit": "02:00",
+              "heim": "Pelicans",
+              "gast": "Lakers"
             },
             {
-              "datum": "Mi 02.12.",
-              "zeit": "04:00",
-              "heim": "Warriors",
-              "gast": "Jazz"
+              "datum": "Do 03.12.",
+              "zeit": "02:00",
+              "heim": "Thunder",
+              "gast": "Nets"
             },
             {
-              "datum": "Mi 02.12.",
-              "zeit": "05:00",
-              "heim": "Trail Blazers",
-              "gast": "Timberwolves"
+              "datum": "Do 03.12.",
+              "zeit": "02:00",
+              "heim": "Hawks",
+              "gast": "Pacers"
             }
           ],
           "letzte": [
+            {
+              "datum": "Di 01.12.",
+              "heim": "Bulls",
+              "gast": "Knicks",
+              "ergebnis": "123:117"
+            },
+            {
+              "datum": "Di 01.12.",
+              "heim": "Cavaliers",
+              "gast": "Pacers",
+              "ergebnis": "107:124"
+            },
+            {
+              "datum": "Di 01.12.",
+              "heim": "Heat",
+              "gast": "Hawks",
+              "ergebnis": "105:100"
+            },
             {
               "datum": "Mo 30.11.",
               "heim": "Mavericks",
@@ -3436,24 +3459,6 @@
               "heim": "Kings",
               "gast": "Pelicans",
               "ergebnis": "105:113"
-            },
-            {
-              "datum": "Mo 30.11.",
-              "heim": "Nets",
-              "gast": "Thunder",
-              "ergebnis": "101:109"
-            },
-            {
-              "datum": "Mo 30.11.",
-              "heim": "Pistons",
-              "gast": "Nuggets",
-              "ergebnis": "112:99"
-            },
-            {
-              "datum": "So 29.11.",
-              "heim": "Jazz",
-              "gast": "Suns",
-              "ergebnis": "112:105"
             }
           ],
           "hinweis": "Montag: Bucks schlagen Spitzenreiter Spurs 132:125, Rockets gewinnen 110:105 gegen die Lakers, Celtics siegen 125:101 in Dallas. Dienstagabend (US-Zeit) acht Spiele, u. a. Bulls gegen Knicks."
@@ -3465,24 +3470,32 @@
         "us": true,
         "schlagzeilen": [
           {
+            "titel": "Devils schlagen Sharks 5:2 und gewinnen zum fünften Mal in Folge",
+            "warum": "Brown und Hischier mit je zwei Punkten – New Jersey festigt Platz zwei im Osten.",
+            "quelle": "NHL.com",
+            "url": "https://www.nhl.com/news/san-jose-sharks-new-jersey-devils-game-recap-december-1-2026",
+            "zeit": "02.12.",
+            "medien": [
+              "AP",
+              "ESPN"
+            ]
+          },
+          {
+            "titel": "Cooley mit 29 Paraden: Flames gewinnen 3:1 in Detroit",
+            "warum": "Calgary bleibt im Westen im Rennen um die Playoff-Plätze.",
+            "quelle": "NHL.com",
+            "url": "https://www.nhl.com/news/calgary-flames-detroit-red-wings-game-recap-december-1-2026",
+            "zeit": "02.12.",
+            "medien": [
+              "AP",
+              "ESPN"
+            ]
+          },
+          {
             "titel": "Matinpalo trifft spät im dritten Drittel: Senators drehen Spiel in Nashville",
             "quelle": "NHL.com",
             "url": "https://nhl.com/news/ottawa-senators-nashville-predators-game-recap-november-30-2026",
             "zeit": "30.11."
-          },
-          {
-            "titel": "Lapierre trifft in der Verlängerung: Penguins schlagen Maple Leafs 3:2",
-            "warum": "Toronto hat 12 der letzten 15 Spiele verloren.",
-            "quelle": "AP",
-            "url": "https://www.espn.com/nhl/recap/_/gameId/401892815",
-            "zeit": "29.11."
-          },
-          {
-            "titel": "Avalanche drehen 0:3 und gewinnen 4:3 nach Penaltyschießen bei Ligaprimus Minnesota",
-            "warum": "Cale Makar entscheidet das Shootout, die Wild verlieren zum zweiten Mal in Folge.",
-            "quelle": "CBNC",
-            "url": "https://cbnc.com/saturday-morning-nhl-recap-november-28-2026/",
-            "zeit": "28.11."
           }
         ],
         "tabellen": [
@@ -3609,55 +3622,85 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Mi 02.12.",
-              "zeit": "01:00",
-              "heim": "Capitals",
-              "gast": "Canucks"
+              "datum": "Do 03.12.",
+              "zeit": "01:30",
+              "heim": "Canadiens",
+              "gast": "Lightning"
             },
             {
-              "datum": "Mi 02.12.",
-              "zeit": "01:00",
-              "heim": "Red Wings",
-              "gast": "Flames"
+              "datum": "Do 03.12.",
+              "zeit": "02:00",
+              "heim": "Blues",
+              "gast": "Penguins"
             },
             {
-              "datum": "Mi 02.12.",
+              "datum": "Do 03.12.",
+              "zeit": "03:30",
+              "heim": "Mammoth",
+              "gast": "Jets"
+            },
+            {
+              "datum": "Fr 04.12.",
               "zeit": "01:00",
-              "heim": "Islanders",
+              "heim": "Maple Leafs",
               "gast": "Panthers"
             },
             {
-              "datum": "Mi 02.12.",
-              "zeit": "01:30",
-              "heim": "Devils",
-              "gast": "Sharks"
+              "datum": "Fr 04.12.",
+              "zeit": "01:00",
+              "heim": "Senators",
+              "gast": "Devils"
             },
             {
-              "datum": "Mi 02.12.",
-              "zeit": "02:00",
-              "heim": "Oilers",
-              "gast": "Sabres"
-            },
-            {
-              "datum": "Mi 02.12.",
-              "zeit": "02:00",
-              "heim": "Bruins",
+              "datum": "Fr 04.12.",
+              "zeit": "01:00",
+              "heim": "Red Wings",
               "gast": "Avalanche"
             },
             {
-              "datum": "Mi 02.12.",
-              "zeit": "03:40",
-              "heim": "Kraken",
-              "gast": "Stars"
+              "datum": "Fr 04.12.",
+              "zeit": "01:00",
+              "heim": "Rangers",
+              "gast": "Sharks"
             },
             {
-              "datum": "Mi 02.12.",
-              "zeit": "04:00",
-              "heim": "Ducks",
-              "gast": "Wild"
+              "datum": "Fr 04.12.",
+              "zeit": "01:00",
+              "heim": "Hurricanes",
+              "gast": "Blue Jackets"
             }
           ],
           "letzte": [
+            {
+              "datum": "Di 01.12.",
+              "heim": "Capitals",
+              "gast": "Canucks",
+              "ergebnis": "3:0"
+            },
+            {
+              "datum": "Di 01.12.",
+              "heim": "Islanders",
+              "gast": "Panthers",
+              "ergebnis": "3:6"
+            },
+            {
+              "datum": "Di 01.12.",
+              "heim": "Red Wings",
+              "gast": "Flames",
+              "ergebnis": "1:3"
+            },
+            {
+              "datum": "Di 01.12.",
+              "heim": "Devils",
+              "gast": "Sharks",
+              "ergebnis": "5:2"
+            },
+            {
+              "datum": "Di 01.12.",
+              "heim": "Bruins",
+              "gast": "Avalanche",
+              "ergebnis": "3:6"
+            },
             {
               "datum": "Mo 30.11.",
               "heim": "Predators",
@@ -3676,41 +3719,8 @@
               "heim": "Blackhawks",
               "gast": "Wild",
               "ergebnis": "3:2"
-            },
-            {
-              "datum": "Sa 28.11.",
-              "heim": "Penguins",
-              "gast": "Maple Leafs",
-              "ergebnis": "3:2",
-              "info": "OT"
-            },
-            {
-              "datum": "Fr 27.11.",
-              "heim": "Wild",
-              "gast": "Avalanche",
-              "ergebnis": "3:4",
-              "info": "SO"
-            },
-            {
-              "datum": "Fr 27.11.",
-              "heim": "Lightning",
-              "gast": "Senators",
-              "ergebnis": "2:6"
-            },
-            {
-              "datum": "Fr 27.11.",
-              "heim": "Oilers",
-              "gast": "Kraken",
-              "ergebnis": "2:4"
-            },
-            {
-              "datum": "Fr 27.11.",
-              "heim": "Sharks",
-              "gast": "Golden Knights",
-              "ergebnis": "4:1"
             }
-          ],
-          "hinweis": "Senators drehen das Spiel in Nashville: Matinpalo trifft 1:23 Minuten vor Schluss zum 3:2. Dienstagabend (US-Zeit) neun Spiele, u. a. Bruins gegen Avalanche."
+          ]
         }
       },
       {
@@ -3922,44 +3932,79 @@
   },
   "sonstiges": {
     "englisch": {
-      "wort": "pusillanimous",
-      "aussprache": "/ˌpjuː.sɪˈlæn.ɪ.məs/",
+      "wort": "sagacious",
+      "aussprache": "/səˈɡeɪ.ʃəs/",
       "wortart": "Adjektiv",
-      "bedeutung": "Kleinmütig, zaghaft; aus Mangel an Mut oder Entschlossenheit vor einer Entscheidung zurückschreckend.",
-      "beispiel": "Critics called the stopgap bill a pusillanimous retreat from the hard budget choices Congress keeps postponing."
+      "bedeutung": "Scharfsinnig und klug urteilend; mit tiefer praktischer Einsicht und gutem Urteilsvermögen ausgestattet.",
+      "beispiel": "Generations of investors studied the sagacious letters in which Buffett explained his decisions in plain language."
     },
     "chinesisch": {
-      "zeichen": "未雨绸缪",
-      "pinyin": "wèi yǔ chóu móu",
+      "zeichen": "深谋远虑",
+      "pinyin": "shēn móu yuǎn lǜ",
       "wortart": "Chengyu (Redewendung)",
-      "bedeutung": "Vor dem Regen das Fenster ausbessern: rechtzeitig vorsorgen, bevor ein Problem eintritt.",
-      "beispiel": "日本央行未雨绸缪，可能在十二月再次加息。 (Die japanische Notenbank sorgt vor und könnte im Dezember erneut die Zinsen erhöhen.)"
+      "bedeutung": "Tief planen und weit vorausdenken: langfristig und umsichtig handeln.",
+      "beispiel": "巴菲特的投资风格以深谋远虑著称。 (Buffetts Anlagestil ist für seine Weitsicht bekannt.)"
     },
-    "funfact": "Am 1. Dezember 1990 trafen sich britische und französische Tunnelbauer erstmals unter dem Ärmelkanal: Mit dem Durchbruch im Service-Tunnel waren Großbritannien und das europäische Festland zum ersten Mal seit der letzten Eiszeit wieder auf dem Landweg verbunden.",
+    "funfact": "Warren Buffett kaufte seine erste Aktie mit elf Jahren: 1942 erwarb er drei Vorzugsaktien von Cities Service für je 38 Dollar, verkaufte sie bei 40 Dollar – und sah den Kurs danach auf über 200 Dollar steigen. Die Lehre, geduldig zu bleiben, nannte er später eine der wichtigsten seines Lebens.",
     "wissen": [
       {
         "bereich": "Geschichte",
-        "fakt": "Am 1. Dezember 1959 unterzeichneten zwölf Staaten in Washington den Antarktisvertrag: Er erklärt die Antarktis zu einem Gebiet für friedliche Forschung, verbietet militärische Nutzung und friert alle Gebietsansprüche ein."
+        "fakt": "Am 2. Dezember 1805 besiegte Napoleon bei Austerlitz die Heere Österreichs und Russlands – genau ein Jahr nach seiner Kaiserkrönung. Die „Dreikaiserschlacht“ führte zum Frieden von Pressburg und 1806 zum Ende des Heiligen Römischen Reiches."
       },
       {
         "bereich": "Wirtschaft",
-        "fakt": "Einkaufsmanagerindizes wie der ISM-Index beruhen auf Umfragen unter Einkaufsleitern: Werte über 50 bedeuten, dass mehr Unternehmen eine Verbesserung als eine Verschlechterung melden. Weil Einkäufer früh sehen, wie sich Aufträge entwickeln, gelten sie als Frühindikator für die Konjunktur."
+        "fakt": "Berkshire Hathaway war ursprünglich eine Textilfirma aus Massachusetts, die Buffett ab 1962 aufkaufte. Er baute sie zur Holding um und finanzierte Übernahmen mit dem „Float“ seiner Versicherungen – Prämien, die eingehen, bevor Schäden bezahlt werden."
       },
       {
         "bereich": "Allgemeinwissen",
-        "fakt": "Am 1. Dezember 1955 weigerte sich Rosa Parks in Montgomery (Alabama), ihren Busplatz für einen weißen Fahrgast zu räumen. Ihre Festnahme löste den 381 Tage dauernden Busboykott aus, der zum Wendepunkt der US-Bürgerrechtsbewegung wurde."
+        "fakt": "Am 2. Dezember 1942 gelang Enrico Fermi und seinem Team in Chicago unter einer Zuschauertribüne die erste kontrollierte nukleare Kettenreaktion (Chicago Pile-1) – der Beginn des Atomzeitalters."
       }
     ],
     "steuerrecht": {
-      "frage": "Bis wann kann ich freiwillig eine Steuererklärung für 2022 abgeben, um Geld zurückzubekommen?",
-      "antwort": "Wer nicht zur Abgabe verpflichtet ist (Antragsveranlagung, z. B. Arbeitnehmer mit nur Lohneinkünften), hat dafür die vierjährige Festsetzungsfrist. Sie beginnt mit Ablauf des Steuerjahres, für 2022 endet sie also am 31.12.2026 – die Erklärung muss bis dahin beim Finanzamt eingehen.",
-      "norm": "§ 46 Abs. 2 Nr. 8 EStG i. V. m. § 169 Abs. 2 Satz 1 Nr. 2 AO"
+      "frage": "Muss ich auf eine Erbschaft in Deutschland Erbschaftsteuer zahlen, wenn ich von meinen Eltern erbe?",
+      "antwort": "Erst oberhalb des persönlichen Freibetrags: Kinder haben gegenüber jedem Elternteil 400.000 € Freibetrag, Ehegatten 500.000 €. Darüber gilt Steuerklasse I mit Sätzen von 7 % bis 30 %. Das selbst genutzte Familienheim kann zusätzlich steuerfrei bleiben, wenn Kinder es zehn Jahre selbst bewohnen (bis 200 m²).",
+      "norm": "§§ 15, 16 Abs. 1 Nr. 2, 19, 13 Abs. 1 Nr. 4c ErbStG"
     }
   },
   "mehr": {
     "schlagzeilen": {
       "lage": "Zum Wochenstart zählen Spaniens klares Wahlergebnis für PP und Vox, der fallende Ölpreis (Brent knapp unter 95 $, Novemberminus rund 20 %) und eine dichte Datenwoche mit deutscher Inflation (heute), HVPI (Di) und US-Arbeitsmarktbericht (Fr) vor den Zinsentscheiden von Fed und EZB.",
       "meldungen": [
+        {
+          "tag": "Börse",
+          "titel": "DAX schließt +0,7 % bei 25.559 Punkten – Gerresheimer rund +13 %, Siemens Energy +3,8 %, Lufthansa −2,2 %",
+          "warum": "Der vorzeitige Apax-Deal bringt Gerresheimer rund 1,4 Mrd. €, BofA setzt auf Windkraft; trotz starker Industriestimmung zweifeln Händler an einer Jahresendrally.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html",
+          "zeit": "01.12., 17:55",
+          "medien": [
+            "Handelsblatt",
+            "dpa"
+          ]
+        },
+        {
+          "tag": "Konjunktur",
+          "titel": "Euroraum-Inflation sinkt im November überraschend auf 3,7 % – Kernrate 2,4 %",
+          "warum": "Erster Rückgang seit fünf Monaten und unter dem Konsens von 3,9 %; Energie bleibt mit +18 % Treiber, die EZB-Erhöhung am 17.12. gilt trotzdem als gesetzt.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/geldpolitik/inflation-preise-im-euro-raum-steigen-im-november-um-37-prozent/100271254.html",
+          "zeit": "01.12., 11:01",
+          "medien": [
+            "Handelsblatt"
+          ]
+        },
+        {
+          "tag": "Börse",
+          "titel": "Wall Street erholt sich zum Monatsende – S&P 500 und Nasdaq trotzdem mit schwächstem November seit 2008",
+          "warum": "S&P 500 +0,65 % auf 7.345, Nasdaq +1,45 %; die Rotation zurück in KI-Megacaps wird diese Woche von Marvell und Salesforce getestet.",
+          "quelle": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
+          "zeit": "30.11., 22:38",
+          "medien": [
+            "Motley Fool",
+            "AP"
+          ]
+        },
         {
           "tag": "Börse",
           "titel": "DAX baut Plus auf rund +0,7 % aus – Gerresheimer über +8 %, Nordex +4,5 %, Lufthansa fast −3 %",
@@ -4018,48 +4063,11 @@
           "medien": [
             "AP"
           ]
-        },
-        {
-          "tag": "Konjunktur",
-          "titel": "Deutsche Inflation sinkt im November auf 2,6 % – Kernrate steigt auf 2,2 %",
-          "warum": "Klar unter dem Konsens von 2,8 %, vor allem dank billigerer Energie; die feste Kernrate hält die EZB vor dem Euroraum-HVPI am Dienstag aber auf Erhöhungskurs.",
-          "quelle": "Destatis",
-          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
-          "zeit": "30.11., 14:00",
-          "medien": [
-            "Destatis",
-            "Handelsblatt"
-          ]
-        },
-        {
-          "tag": "Märkte",
-          "titel": "IBEX 35 eröffnet nach Wahlsieg von PP und Vox 1,1 % höher bei 19.604 Punkten",
-          "warum": "Die klare rechte Mehrheit nimmt das Risiko einer Hängepartie; Immobilien- und Bankwerte (Merlin +5,2 %, CaixaBank +2,8 %) führen, Mailand startet dagegen 1 % schwächer.",
-          "quelle": "Europa Press",
-          "url": "https://www.infobae.com/america/agencias/2026/11/30/el-ibex-35-abre-con-un-alza-del-11-y-supera-los-19600-puntos-tras-la-victoria-del-pp-en-las-elecciones/",
-          "zeit": "30.11., 09:46",
-          "medien": [
-            "Europa Press",
-            "The Objective",
-            "Investing.com"
-          ]
-        },
-        {
-          "tag": "Märkte",
-          "titel": "DAX startet 0,3 % höher bei 25.516 Punkten, Infineon +3,2 %",
-          "warum": "Chipwerte werden nach dem Tech-Ausverkauf im November weiter zurückgekauft; um 14 Uhr folgt die deutsche Inflation für November (Okt. 2,8 %).",
-          "quelle": "Handelsblatt",
-          "url": "https://handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-startet-mit-leichtem-plus-in-die-neue-woche/100273645.html",
-          "zeit": "30.11., 09:20",
-          "medien": [
-            "Handelsblatt",
-            "dpa"
-          ]
         }
       ]
     },
     "watch": {
-      "lage": "Nach der Chip-Rally vom Freitag stehen Speicher- und Halbleiterwerte im Fokus, Nvidia muss neue US-Exportregeln verkraften. In der neuen Woche testen CrowdStrike, Salesforce und die Tesla-Hauptversammlung die Stimmung, in Europa Rheinmetall, SAP und MTU.",
+      "lage": "Im Fokus stehen Software-Titel nach gemischten Zahlen und Salesforce heute Abend, dazu Berkshire nach Buffetts Tod. In Europa legen Inditex und Aurubis vor, in Japan bewegt der Yen über 160 die Exporteure.",
       "meldungen": [
         {
           "tag": "Technologie",
@@ -4157,8 +4165,20 @@
       ]
     },
     "devisen": {
-      "lage": "Der Dollar profitiert von der sicher eingepreisten Fed-Zinserhöhung: Der Euro notiert nahe einem 18-Monats-Tief um 1,09 Dollar, der Yen nahe 160 je Dollar. Tokio droht erneut mit Interventionen.",
+      "lage": "Der Dollar steht nahe einem 21-Monats-Hoch: Der Yen fiel über 160 je Dollar, Finanzministerin Katayama droht mit Intervention, der Euro rutschte auf 1,0854 $. Treiber ist der Zinsabstand vor der Fed-Erhöhung am 9.12.",
       "meldungen": [
+        {
+          "tag": "Yen",
+          "titel": "USD/JPY schließt bei 160,86 – erstmals seit Juli über 160",
+          "warum": "Die Marke gilt als Interventionszone des Finanzministeriums; der Zinsabstand von rund 240 bp treibt den Dollar.",
+          "quelle": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/japan-s-katayama-says-will-take-bold-action-on-fx-if-necessary",
+          "zeit": "02.12.",
+          "medien": [
+            "Bloomberg",
+            "Reuters"
+          ]
+        },
         {
           "tag": "Yen",
           "titel": "Yen bleibt trotz Ueda-Signal schwach: Dollar bei 159,7 Yen",
@@ -4236,7 +4256,7 @@
       ]
     },
     "rohstoffe": {
-      "lage": "Öl schloss die Woche erstmals im November im Plus (Brent 95,44 $), Gold stieg auf rund 3.636 $ und damit erstmals seit drei Wochen. Am Sonntag entscheidet OPEC+, gleichzeitig halten Angriffe am Golf das Risiko hoch.",
+      "lage": "Brent sprang am 1.12. auf 94,79 $ (+4,35 $), WTI auf 86,41 $; Kupfer stieg rund 1,2 %, Silber 0,5 %. Gold gab mit starkem Dollar und US-Renditen über 5 % auf rund 3.580 $ nach.",
       "meldungen": [
         {
           "tag": "Gold",
@@ -4334,7 +4354,7 @@
       ]
     },
     "anleihen": {
-      "lage": "US-Renditen bleiben hoch (10 J. 4,94 %, 2 J. 4,72 %), weil die Fed-Erhöhung am 9.12. eingepreist ist. In Europa rückt Frankreich in den Fokus: Nach Fitch senkt auch S&P den Ausblick auf negativ, der Abstand zu Bunds dürfte steigen.",
+      "lage": "Die 10-jährige US-Rendite liegt wieder über 5 % (rund 5,05 %), die 2-jährige bei rund 4,84 %, weil starke ISM- und JOLTS-Daten die Fed-Erhöhung am 9.12. bestätigen. Japans 10-Jährige notiert bei rund 2,65 %; in Europa drückt die niedrigere Inflation leicht auf die Renditen.",
       "meldungen": [
         {
           "tag": "Bund",
@@ -4431,7 +4451,7 @@
       ]
     },
     "indizes": {
-      "lage": "Die Wall Street erholt sich kräftig vom November-Abverkauf: S&P 500 (+5,6 %) und Nasdaq (+6,7 %) hatten ihre beste Woche seit Frühjahr 2025, der Dow die beste seit Oktober 2022; auch der DAX schloss die Woche 2,6 % höher. Goldman warnt aber vor weiteren Verkäufen systematischer Fonds von rund 100 Mrd. $.",
+      "lage": "Die Erholung nach dem schwachen November geht weiter: S&P 500 +0,81 % auf 7.404, Nasdaq +1,31 %, Dow 50.935; der DAX schloss am 1.12. 0,73 % höher bei 25.559 Punkten. In Asien stiegen Nikkei und Kospi kräftig, Hongkong gab nach. Bitcoin erholte sich auf rund 60.000 $.",
       "meldungen": [
         {
           "tag": "Asien",
@@ -4612,8 +4632,44 @@
       ]
     },
     "unternehmen": {
-      "lage": "Die Thanksgiving-Woche ist fast durch: Dell und HP überzeugten nachbörslich, Workday, Autodesk und Nutanix enttäuschten trotz solider Zahlen. Heute legt Deere vor, am Donnerstag ruht der US-Handel; Anfang Dezember folgen Salesforce und Broadcom.",
+      "lage": "Die Software-Saison läuft: Marvell, MongoDB und Okta übertrafen die Erwartungen, fielen nachbörslich aber, GitLab sprang um 22 %. Heute folgen Salesforce und Snowflake, am Donnerstag die Tesla-Hauptversammlung und abends die DAX-Indexüberprüfung.",
       "meldungen": [
+        {
+          "tag": "Unternehmen",
+          "titel": "Credo: Umsatz verdoppelt (540 Mio. $), Aktie nachbörslich dennoch rund −6 %",
+          "warum": "Auch bei KI-Netzwerkchips reicht ein leichter Beat nicht mehr; der Markt verlangt deutliche Ausblickserhöhungen.",
+          "quelle": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-gtlb-mdb-okta-ntap-mrvl-crdo-432SI-5059685",
+          "zeit": "01.12., 22:28",
+          "medien": [
+            "Reuters",
+            "CNBC"
+          ]
+        },
+        {
+          "tag": "Unternehmen",
+          "titel": "NetApp hebt Jahresprognose deutlich an – Aktie nachbörslich rund +3 %",
+          "warum": "EPS 2,84 $ statt 2,60 $ und Umsatz 2,30 Mrd. $ zeigen die Nachfrage nach Datenspeichern für KI.",
+          "quelle": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-gtlb-mdb-okta-ntap-mrvl-crdo-432SI-5059685",
+          "zeit": "01.12., 22:28",
+          "medien": [
+            "Reuters",
+            "CNBC"
+          ]
+        },
+        {
+          "tag": "Unternehmen",
+          "titel": "MongoDB übertrifft Erwartungen und hebt Jahresprognose – Aktie fällt nachbörslich fast 10 %",
+          "warum": "EPS 1,68 $ (Konsens 1,61 $), Umsatz 781,7 Mio. $ (+24 %); Anleger hatten mehr Dynamik erhofft.",
+          "quelle": "Investing.com",
+          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-mongodb-tops-q3-2026-estimates-but-shares-fall-after-hours-93CH-5059975",
+          "zeit": "02.12., 00:12",
+          "medien": [
+            "Reuters",
+            "CNBC"
+          ]
+        },
         {
           "tag": "Termine",
           "titel": "Marvell, MongoDB, Okta (Di), Salesforce, Snowflake (Mi), DocuSign (Do): die KI- und Software-Zahlen der Woche",
@@ -4672,43 +4728,63 @@
           "medien": [
             "CNBC"
           ]
-        },
-        {
-          "titel": "Sanofi gewinnt nach Insmed-Kauf rund 5,6 %",
-          "warum": "Der 41-Mrd.-Dollar-Deal stützt den Pharmasektor in Europa.",
-          "quelle": "Reuters",
-          "url": "https://www.investing.com/news/stock-market-news/europes-stoxx-600-subdued-after-aidriven-rally-5047331",
-          "zeit": "24.11.",
-          "medien": [
-            "Reuters",
-            "Bloomberg"
-          ]
-        },
-        {
-          "titel": "Dell: KI-Backlog muss sich in Cash verwandeln",
-          "warum": "Zahlen heute nachbörslich.",
-          "quelle": "Earnings Whispers (Finviz)",
-          "url": "https://finviz.com/news/423394/dell-must-prove-its-95-billion-ai-backlog-can-convert-despite-memory-constraints",
-          "zeit": "16.11.",
-          "medien": [
-            "Earnings Whispers"
-          ]
-        },
-        {
-          "titel": "Trump: China kauft weitere 250 Boeing-Flugzeuge",
-          "warum": "Möglicher Großauftrag für den US-Flugzeugbauer.",
-          "quelle": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/trump-thinks-china-will-buy-another-250-boeing-airplanes-2026-11-23/",
-          "zeit": "23.11.",
-          "medien": [
-            "Reuters"
-          ]
         }
       ]
     },
     "welt": {
       "lage": "Spanien bekommt nach dem Wahlsieg von PP und Vox eine Rechtsregierung, Israel steckt in der Regierungsbildung fest (Frist 6.12.). Im Nahen Osten greifen die Houthis inzwischen Dschidda an, in der Ukraine signalisiert Selenskyj Bereitschaft zu einer Waffenruhe an der jetzigen Front.",
       "meldungen": [
+        {
+          "tag": "Nahost",
+          "titel": "Israels Kabinett billigt Pilotentsendung der internationalen Stabilisierungstruppe nach Gaza",
+          "warum": "Erster Schritt zur Entwaffnung der Hamas; ohne sie soll es keinen Wiederaufbau geben.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
+          "zeit": "30.11.",
+          "medien": [
+            "Al Jazeera",
+            "AP",
+            "Washington Post"
+          ]
+        },
+        {
+          "tag": "Israel",
+          "titel": "Eisenkot lehnt Netanjahus Rotationsangebot ab – Frist zur Regierungsbildung bis 6.12.",
+          "warum": "Herzog kann bis 20.12. verlängern; diskutiert wird auch eine Minderheitsregierung mit 48 Sitzen.",
+          "quelle": "JTA",
+          "url": "https://www.jta.org/2026/11/29/israel/eisenkot-pushes-to-meet-dec-6-deadline-to-form-government-as-netanyahu-unity-talks-falter",
+          "zeit": "30.11.",
+          "medien": [
+            "JTA",
+            "Al Jazeera",
+            "CNBC"
+          ]
+        },
+        {
+          "tag": "Spanien",
+          "titel": "Spanien: PP und Vox holen 184 Sitze, Sánchez gesteht Niederlage ein",
+          "warum": "Klare rechte Mehrheit; das neue Parlament tritt am 23.12. zusammen.",
+          "quelle": "Politics Today",
+          "url": "https://www.politicstoday.org/spain-votes-in-pivotal-election-as-far-right-edges-closer-to-power",
+          "zeit": "30.11., 02:50",
+          "medien": [
+            "Politics Today",
+            "ZDFheute",
+            "Kyiv Independent"
+          ]
+        },
+        {
+          "tag": "Golf",
+          "titel": "US-Kräfte zerstören iranisches Drohnenboot, bevor es in Hormus Minen legen kann",
+          "warum": "Die Revolutionsgarden kündigen an, die US-Seeblockade zu durchbrechen; der Rial fiel auf 3 Mio. je Dollar.",
+          "quelle": "Gulf News",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596",
+          "zeit": "30.11.",
+          "medien": [
+            "Gulf News",
+            "dpa"
+          ]
+        },
         {
           "tag": "Israel",
           "titel": "Eisenkot nach Treffen mit Netanjahu: keine Einheitsregierung in Sicht",
@@ -4755,60 +4831,36 @@
             "Jerusalem Post",
             "Times of Israel"
           ]
-        },
-        {
-          "tag": "Europa",
-          "titel": "Spanien wählt vorzeitig: PP vorn, Mehrheit nur mit Vox",
-          "warum": "Sánchez hatte die Wahl im Oktober wegen der Wohnungskrise ausgerufen; 38,7 Mio. Wahlberechtigte, Wahllokale bis 20 Uhr, für die Mehrheit sind 176 von 350 Sitzen nötig.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts",
-          "zeit": "27.11.",
-          "medien": [
-            "Al Jazeera",
-            "CNBC"
-          ]
-        },
-        {
-          "tag": "Golf",
-          "titel": "Kuwait bestellt Irans Botschafter ein und übergibt Protestnote",
-          "warum": "Nach dem Drohnenangriff mit zwei toten italienischen Rheinmetall-Technikern verschärft sich der Ton am Golf, obwohl Teheran jede Beteiligung bestreitet.",
-          "quelle": "Khaleej Times",
-          "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-27-2026",
-          "zeit": "27.11., 15:52",
-          "medien": [
-            "Khaleej Times",
-            "Gulf News"
-          ]
-        },
-        {
-          "tag": "Asien",
-          "titel": "Explosion neben Schule in Afghanistans Provinz Kunar: mindestens 10 Schüler tot, über 100 Verletzte",
-          "warum": "Laut Regierung explodierte ein Sprengstofflager einer Bergbaufirma in Asadabad, Ursache sei Fahrlässigkeit.",
-          "quelle": "Dawn",
-          "url": "https://www.dawn.com/news/2047817/10-students-killed-over-100-injured-in-explosion-near-afghan-school",
-          "zeit": "29.11., 01:20",
-          "medien": [
-            "Reuters",
-            "Al Jazeera"
-          ]
-        },
-        {
-          "tag": "Europa",
-          "titel": "Polen plant 30 bis 40 km breite Flugverbotszone an der Grenze zur Ukraine und zu Belarus",
-          "warum": "Nach russischen Raketen auf polnischem Gebiet sollen Objekte in der Zone künftig leichter abgeschossen werden können; Start Ende Dezember oder Anfang Januar.",
-          "quelle": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/91383",
-          "zeit": "27.11.",
-          "medien": [
-            "Kyiv Post",
-            "TVP World"
-          ]
         }
       ]
     },
     "usa": {
       "lage": "Nach den verlorenen Midterms greift Trump Institutionen an, an Thanksgiving zuletzt die Statistikbehörde BEA. Außenpolitisch sucht Washington Deals mit Russland und Kontakte nach Teheran, während der Zollvorstoß gegen 14 Länder läuft.",
       "meldungen": [
+        {
+          "tag": "Handel",
+          "titel": "USTR schlägt Section-301-Zölle gegen 14 Volkswirtschaften vor, darunter EU und China",
+          "warum": "China drohen 20 % Überkapazitätszoll; Inkrafttreten frühestens im Januar.",
+          "quelle": "RTÉ",
+          "url": "https://www.rte.ie/news/us/2026/1125/1600630-us-tariffs/",
+          "zeit": "25.11., 14:42",
+          "medien": [
+            "Reuters",
+            "AFP",
+            "RTÉ"
+          ]
+        },
+        {
+          "tag": "Weißes Haus",
+          "titel": "Trotz Wahlschlappe: Trump hält an Zöllen und Konfrontationskurs fest",
+          "warum": "Nach dem Verlust von Repräsentantenhaus und Senat setzt Trump auf neue Zölle gegen China, Japan, Südkorea und die EU und lässt die BIP-Revision untersuchen – Historiker sehen einen Bruch mit dem Kurswechsel früherer Präsidenten.",
+          "quelle": "AP",
+          "url": "https://www.news4jax.com/news/politics/2026/11/28/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda/",
+          "zeit": "28.11., 13:51",
+          "medien": [
+            "AP"
+          ]
+        },
         {
           "tag": "Iran",
           "titel": "Trump spielt Unterstützung Russlands und Chinas für Iran herunter",
@@ -4876,38 +4928,50 @@
           "medien": [
             "Reuters"
           ]
-        },
-        {
-          "tag": "Handel",
-          "titel": "USTR schlägt Zölle gegen 14 Länder vor – China bis 20 % zusätzlich",
-          "warum": "Ersatz für die vom Supreme Court gekippten Notstandszölle; Experten erwarten Klagen. Kommentarfrist bis 5. Januar.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/25/trump-announces-new-trade-tariffs-which-countries-will-they-target",
-          "zeit": "25.11.",
-          "medien": [
-            "Al Jazeera",
-            "Washington Post",
-            "AP"
-          ]
-        },
-        {
-          "tag": "Kongress",
-          "titel": "Trump will Demokraten El-Sayed treffen – „Trumpcare“ statt Medicare for All?",
-          "warum": "Der künftige Senator aus Michigan schlug eine Umbenennung vor, Trump nannte das „very smart“; zugleich droht er, alles per Veto zu blockieren, bis die neue Demokraten-Mehrheit (Senat 56:44) verhandelt.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/25/trump-to-meet-abdul-el-sayed-will-he-agree-to-a-renamed-medicare-for-all",
-          "zeit": "25.11.",
-          "medien": [
-            "Al Jazeera",
-            "New York Post",
-            "NBC News"
-          ]
         }
       ]
     },
     "deutschland": {
       "lage": "Nach dem Haushaltsbeschluss dominiert der Rentenstreit: Die Union fordert Nachbesserungen an Schweitzers Entwurf, die SPD verteidigt ihn, Merz will vor Weihnachten eine Kabinettsentscheidung. Heute kommen die Inflationsdaten für November.",
       "meldungen": [
+        {
+          "tag": "Kanzler",
+          "titel": "Merz zwischen Papstaudienz und Rentenstreit – Koalition hat nur zwölf Sitze Mehrheit",
+          "warum": "Junge-Union-Chef Winkel nennt Schweitzers Entwurf unzureichend, Klingbeil einen klugen Kompromiss.",
+          "quelle": "ZDFheute",
+          "url": "https://www.zdfheute.de/briefing/merz-papst-rente-ferber-zdfheute-update-100.html",
+          "zeit": "30.11., 06:57",
+          "medien": [
+            "ZDFheute",
+            "Handelsblatt"
+          ]
+        },
+        {
+          "tag": "Rente",
+          "titel": "SPD-Sozialpolitikerin Klose stellt Merz' Renten-Fahrplan bis Weihnachten infrage",
+          "warum": "Auch aus der SPD kommt nun Widerstand gegen einen Kabinettsbeschluss vor Weihnachten – die Reform droht sich ins neue Jahr zu verschieben.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/rentenstreit-spd-fachpolitikerin-stellt-merz-renten-fahrplan-infrage/100273612.html",
+          "zeit": "30.11., 08:55",
+          "medien": [
+            "Handelsblatt",
+            "dpa",
+            "Tagesspiegel"
+          ]
+        },
+        {
+          "tag": "Rente",
+          "titel": "Union verlangt Korrekturen an Schweitzers Rentenkonzept – Klingbeil: „kluger Kompromiss“",
+          "warum": "Frei sieht eine Milliardenlücke, Kanzleramtschefin Warken keine Verständigung; Merz will Kernpunkte vor Weihnachten im Kabinett.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/zukunft-der-altersversorgung-union-verlangt-von-schweitzer-korrekturen-am-rentenkonzept/100273545.html",
+          "zeit": "29.11., 19:49",
+          "medien": [
+            "Handelsblatt",
+            "dpa",
+            "Tagesspiegel"
+          ]
+        },
         {
           "tag": "Koalition",
           "titel": "Rentenstreit: Union spricht von „Katastrophe“, SPD blockiert Arbeitszeit-Flexibilisierung",
@@ -4966,41 +5030,6 @@
           "zeit": "27.11., 15:30",
           "medien": [
             "ZDFheute",
-            "Handelsblatt"
-          ]
-        },
-        {
-          "tag": "Bundestag",
-          "titel": "Bundestag beschließt Rekordhaushalt 2027",
-          "warum": "556 Mrd. € Ausgaben im Kernhaushalt, 123 Mrd. € Schulden, fast 140 Mrd. € Verteidigung – jeder dritte Euro ist kreditfinanziert.",
-          "quelle": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/haushalt-2027-beschlossen-abstimmung-bundestag-100.html",
-          "zeit": "27.11., 14:50",
-          "medien": [
-            "ZDFheute",
-            "t-online"
-          ]
-        },
-        {
-          "tag": "Koalition",
-          "titel": "Rentenreform: Koalitionsspitzen verhandeln im Kanzleramt über Rente nach 45 Jahren",
-          "warum": "Unions-Abgeordnete wollen die abschlagsfreie Rente nur für Geringverdiener erhalten, die SPD lehnt ab – Existenzfrage für Schwarz-Rot.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/rentenreform-warum-diese-reform-zur-existenzfrage-fuer-die-koalition-wird/100272907.html",
-          "zeit": "26.11., 13:49",
-          "medien": [
-            "Handelsblatt"
-          ]
-        },
-        {
-          "tag": "Steuern",
-          "titel": "Klingbeil will Steuerschlupfloch bei Share Deals schließen",
-          "warum": "Ab Juli 2027 soll Grunderwerbsteuer schon ab 90 % Anteilserwerb mehrerer Käufer fällig werden.",
-          "quelle": "Reuters",
-          "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-klingbeil-will-steuerschlupfloch-beim-hauskauf-schliessen/100272430.html",
-          "zeit": "24.11., 14:34",
-          "medien": [
-            "Reuters",
             "Handelsblatt"
           ]
         }
@@ -5170,7 +5199,7 @@
       ]
     },
     "konflikte": {
-      "lage": "Drei Kriege bestimmen die Lage: Ukraine (Selenskyj signalisiert Waffenruhe an der jetzigen Front, intensiver Drohnenkrieg), Iran/Golf mit US-Blockade und Houthi-Angriffen auf Saudi-Arabien bis Dschidda, sowie Sudan. Im Jemen sind seit Juli rund 330.000 Menschen neu vertrieben.",
+      "lage": "Die Lage verschärft sich an mehreren Fronten zugleich: Iran meldet Minentreffer bei Tankern in Hormus, Trump schließt ein Abkommen aus, die Houthis greifen Saudi-Arabien an. In der Ukraine griff Russland Kyjiw bei Tag an, während über Sicherheitsgarantien verhandelt wird; im Libanon geht der Staat erstmals juristisch gegen die Hisbollah vor.",
       "meldungen": [
         {
           "tag": "Gaza",
@@ -5337,6 +5366,40 @@
       "lage": "ISW sieht die russischen Festungsgürtel-Pläne als militärisch gescheitert; Russland kommt fast nur noch bei Dobropillja voran, während die Ukraine im Raum Charkiw Gelände zurückholt. Entscheidend für den Winter sind Luftabwehr und Patriot-Nachschub.",
       "meldungen": [
         {
+          "tag": "UA-Gegenangriff",
+          "titel": "Donezk: Ukraine gewinnt im Raum Kostjantyniwka–Druschkiwka und südlich von Dobropillja",
+          "warum": "Die Gegenstöße sichern die Zugänge nach Kramatorsk und Slowjansk.",
+          "quelle": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/91452",
+          "zeit": "28.11., 07:02",
+          "medien": [
+            "Kyiv Post",
+            "ISW"
+          ]
+        },
+        {
+          "tag": "Luftkrieg",
+          "titel": "Ukraine trifft Rubicon-Basis in Berdjansk und Raffinerie Nowoschachtinsk",
+          "warum": "Die Angriffe zielen auf Russlands Drohnenelite und die Treibstoffversorgung.",
+          "quelle": "Kyiv Independent",
+          "url": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
+          "zeit": "28.11., 19:29",
+          "medien": [
+            "Kyiv Independent"
+          ]
+        },
+        {
+          "tag": "UA-Gegenangriff",
+          "titel": "Dnipropetrowsk: Azow-Korps meldet Rückeroberung von Filija nach dreiwöchiger Operation",
+          "warum": "Hält russische Vorstöße an der Grenze zum Gebiet Dnipropetrowsk auf.",
+          "quelle": "Kyiv Post",
+          "url": "https://www.kyivpost.com/thread/91548",
+          "zeit": "30.11.",
+          "medien": [
+            "Kyiv Post"
+          ]
+        },
+        {
           "tag": "Raffinerien",
           "titel": "Brand an Raffinerie Nowoschachtinsk im Gebiet Rostow nach ukrainischem Drohnenangriff",
           "warum": "Die Anlage verarbeitet bis zu 7,5 Mio. t im Jahr; laut Reuters haben ukrainische Angriffe seit Ende Oktober Russlands Rohölverarbeitung um 45 % gesenkt.",
@@ -5395,45 +5458,47 @@
             "Kyiv Post",
             "ISW"
           ]
-        },
-        {
-          "tag": "Unklar",
-          "titel": "Kupjansk-Wusliwyj: Beide Seiten beanspruchen den Ort",
-          "warum": "ISW kann die Videos nicht verifizieren; die Lage bleibt unklar.",
-          "quelle": "ISW",
-          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-25-2026",
-          "zeit": "26.11., 00:00",
-          "medien": [
-            "ISW"
-          ]
-        },
-        {
-          "tag": "Luftkrieg",
-          "titel": "Ukrainische Drohnen treffen zwei Rosneft-Raffinerien in Samara",
-          "warum": "Syzran und Kuibyshew brennen; seit Anfang November wurden 16 russische Raffinerien getroffen, die Verarbeitung soll um 45 % gefallen sein.",
-          "quelle": "Kyiv Post",
-          "url": "https://kyivpost.com/post/91110",
-          "zeit": "25.11.",
-          "medien": [
-            "Kyiv Post"
-          ]
-        },
-        {
-          "tag": "Ukraine",
-          "titel": "UN: Höchste Zahl ziviler Opfer in einem Oktober seit Kriegsbeginn",
-          "warum": "372 Tote und 1.981 Verletzte im Oktober, 55 % durch Langstreckenraketen und Drohnen.",
-          "quelle": "OHCHR",
-          "url": "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-October-2026",
-          "zeit": "16.11.",
-          "medien": [
-            "OHCHR"
-          ]
         }
       ]
     },
     "diplomatie": {
       "lage": "Washington verhandelt parallel an drei Fronten: Ukraine (Deal bis Januar, Russland verlangt den Donbas), Gaza (Kushner drängt Netanjahu) und Iran (Teheran stellt Bedingungen, Trump setzt Frist bis Ende Januar). In Brüssel berät heute ein EU-Sondergipfel über Geld für die Ukraine.",
       "meldungen": [
+        {
+          "tag": "Ukraine",
+          "titel": "Selenskyj: Optionen für Sicherheitsgarantien von USA und Europa bestätigt",
+          "warum": "Grundlage für ein mögliches Waffenstillstandsabkommen.",
+          "quelle": "Kyiv Independent",
+          "url": "https://kyivindependent.com/",
+          "zeit": "01.12.",
+          "medien": [
+            "Kyiv Independent"
+          ]
+        },
+        {
+          "tag": "Handel",
+          "titel": "EU-Handelsminister treffen USTR Greer wegen neuer Zölle",
+          "warum": "Es geht auch um die Stahl- und Aluminiumzuschläge, die die USA bis Jahresende aufheben sollen.",
+          "quelle": "Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/13990/2/eu-strongly-rejects-new-us-customs-tariffs",
+          "zeit": "25.11.",
+          "medien": [
+            "Agence Europe",
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "Golf",
+          "titel": "Mekka-Allianz aus Türkei, Pakistan und Saudi-Arabien legt Regeln für neue Mitglieder fest",
+          "warum": "Der Verteidigungspakt sucht Erweiterung, während Saudi-Arabien Houthi-Angriffe abwehrt und Jemen bombardiert.",
+          "quelle": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-27-2026",
+          "zeit": "27.11., 19:56",
+          "medien": [
+            "Khaleej Times",
+            "AFP"
+          ]
+        },
         {
           "tag": "Ukraine",
           "titel": "ISW: Sicherheitsgarantien hängen am US-Kongress – Russland verlangt Donbas-Abzug",
@@ -5492,47 +5557,35 @@
             "Gulf News",
             "CBS News"
           ]
-        },
-        {
-          "tag": "Iran",
-          "titel": "Trump: Iran-Krieg bis Ende Januar finanziert, Ziel ist die Atomwaffe, nicht der Regimewechsel",
-          "warum": "Die Aussage begrenzt den Zeithorizont des Kriegs und setzt Teheran unter Verhandlungsdruck.",
-          "quelle": "Times of Israel",
-          "url": "https://www.timesofisrael.com/liveblog-november-25-2026/",
-          "zeit": "25.11.",
-          "medien": [
-            "Times of Israel",
-            "Jerusalem Post"
-          ]
-        },
-        {
-          "tag": "Gaza",
-          "titel": "Netanjahu und Kushner beraten über humanitäre Lage in Gaza",
-          "warum": "Kushner warnte vor einem „globalen Paria-Status“ Israels; Netanjahu soll Bereitschaft für den Gaza-Plan signalisiert haben, was eine Quelle bestreitet.",
-          "quelle": "Times of Israel",
-          "url": "https://www.timesofisrael.com/liveblog-november-25-2026/",
-          "zeit": "25.11.",
-          "medien": [
-            "Times of Israel",
-            "Democracy Now"
-          ]
-        },
-        {
-          "tag": "Deutschland",
-          "titel": "Pistorius und Chmara einigen sich vorläufig auf weitere Abfangraketen",
-          "warum": "Aus eigenen Patriot-Beständen kann Deutschland nicht mehr liefern; besprochen wurde auch der Drohnenkauf für 2027.",
-          "quelle": "European Pravda",
-          "url": "https://www.eurointegration.com.ua/eng/news/2026/11/24/7250656/",
-          "zeit": "24.11.",
-          "medien": [
-            "European Pravda"
-          ]
         }
       ]
     },
     "ruestung": {
       "lage": "Die Ukraine wartet auf zugesagte Patriot-Raketen, testet erstmals Laserabwehr und trifft russische Flugplätze tief im Hinterland. In Deutschland stellt Rheinmetall nach dem Kurssturz neue Ziele vor.",
       "meldungen": [
+        {
+          "tag": "Ukraine",
+          "titel": "Deutschland und Norwegen finanzieren Patriot-Raketen für die Ukraine",
+          "warum": "Berlin gibt 300 Mio. $ für PAC-2/PAC-3 über die NATO-Initiative PURL – das fünfte deutsche PURL-Paket.",
+          "quelle": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/11/17/8063227/",
+          "zeit": "17.11.",
+          "medien": [
+            "Ukrainska Pravda",
+            "European Pravda"
+          ]
+        },
+        {
+          "tag": "Ukraine",
+          "titel": "Ramstein: Zehn F-16 aus Belgien und zwei Mirage aus Frankreich bis Jahresende",
+          "warum": "Dänemark legt 645 Mio. € nach, Norwegen rund 800 Mio. $, Großbritannien 240 Mio. £ für Luftabwehr.",
+          "quelle": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/11/18/8063389/",
+          "zeit": "18.11.",
+          "medien": [
+            "Ukrainska Pravda"
+          ]
+        },
         {
           "tag": "Ukraine",
           "titel": "48 bezahlte Patriot-Raketen warten auf Hegseths Freigabe",
@@ -5594,7 +5647,7 @@
       ]
     },
     "konfliktmarkt": {
-      "lage": "Öl reagiert erstaunlich gelassen auf Hormus: Brent liegt um 90 $, weit unter dem Kriegshoch. Rüstungsaktien sind nach der Rally stark gefallen.",
+      "lage": "Die Konflikte schlagen wieder auf die Preise durch: Brent stieg am 1.12. um 4,35 $ auf 94,79 $, Versicherungsprämien für Golf-Fahrten steigen. Gold fiel dagegen wegen des starken Dollars auf rund 3.580 $.",
       "meldungen": [
         {
           "tag": "Hormus",
@@ -5659,6 +5712,18 @@
     "humanitaer": {
       "lage": "Sudan bleibt die größte humanitäre Krise der Welt, Hilfsprogramme schrumpfen wegen fehlender Mittel. In der Ukraine steigt die Zahl ziviler Opfer durch Luftangriffe vor dem Winter.",
       "meldungen": [
+        {
+          "tag": "Ukraine",
+          "titel": "UN: Russland hat in besetzten Gebieten mindestens 6.500 ukrainische Immobilien beschlagnahmt",
+          "warum": "Über 56.400 Adressen gelten als möglicherweise „herrenlos“ – die UN sehen einen Verstoß gegen das humanitäre Völkerrecht.",
+          "quelle": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/91673",
+          "zeit": "01.12.",
+          "medien": [
+            "Kyiv Post",
+            "Reuters"
+          ]
+        },
         {
           "tag": "UN",
           "titel": "UN-Bericht „Hunger Hotspots“: Hunger verschärft sich bis Mai in 16 Ländern",
@@ -5732,7 +5797,7 @@
       ]
     },
     "energie_oel": {
-      "lage": "Der Ölmarkt schwankt zwischen Lieferrisiken am Golf und einem für 2027 erwarteten Überangebot: Brent verliert im November rund 20 % auf knapp 95 $, OPEC+ ist uneins über neue Basismengen, und die Houthis bedrohen nun auch saudische Rotmeerhäfen.",
+      "lage": "Der Ölmarkt springt zurück in den Krisenmodus: Brent stieg am 1.12. um fast 5 % auf 94,79 $, weil Iran Minentreffer bei Tankern meldete und Trump ein Abkommen ausschließt. Das für 2027 erwartete Überangebot und die uneinige OPEC+ begrenzen den Anstieg bislang.",
       "meldungen": [
         {
           "tag": "Öl",
@@ -5845,7 +5910,7 @@
       ]
     },
     "energie_gas": {
-      "lage": "Die EU-Speicher sind so leer wie seit über zehn Jahren nicht zu dieser Jahreszeit; Kälte ab dieser Woche und die Force Majeure von QatarEnergy (bis Ende Dezember) treiben TTF. Ab Januar gilt das EU-Importverbot für russisches Gas.",
+      "lage": "Die EU-Speicher sind mit rund 65 % so leer wie seit über zehn Jahren nicht zu dieser Jahreszeit; TTF liegt bei rund 83 €/MWh, etwa dreimal so hoch wie vor einem Jahr. US-Spot-LNG fließt wegen des hohen Preisabstands zu Asien nach Europa, Katar liefert weiter nur eingeschränkt. Ab Januar gilt das EU-Importverbot für russisches Gas.",
       "meldungen": [
         {
           "tag": "LNG",
@@ -5961,6 +6026,54 @@
       "lage": "Öl fällt trotz Hormus, weil der Markt ein Überangebot erwartet; Gas ist wegen leerer Speicher, Kälte und der Katar-Force-Majeure teuer. Der CO₂-Preis hat nach einem scharfen Wochenverlust wieder angezogen.",
       "meldungen": [
         {
+          "tag": "Öl",
+          "titel": "Brent springt fast 5 % auf rund 94,85 $ – Minentreffer bei Hormus und Houthi-Angriffe",
+          "warum": "Nach dem stärksten Monatsverlust seit Jahren kehrt die Risikoprämie zurück; Tanker meiden zunehmend die Golfroute.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html",
+          "zeit": "01.12., 17:55",
+          "medien": [
+            "Handelsblatt",
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "Hormus",
+          "titel": "CENTCOM zerstört iranisches Drohnenboot vor dem Minenlegen",
+          "warum": "Minen bleiben die größte Gefahr für Tanker in der Meerenge.",
+          "quelle": "Gulf News",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596",
+          "zeit": "30.11.",
+          "medien": [
+            "Gulf News",
+            "AFP"
+          ]
+        },
+        {
+          "tag": "Gas",
+          "titel": "EU-Gasspeicher nur noch zu 66 % gefüllt, TTF fällt in der Woche auf 26,7 $/MMBtu",
+          "warum": "Rund 22 % unter dem Fünfjahresmittel; schwache Asien-Nachfrage und mehr Katar-LNG entlasten kurzfristig.",
+          "quelle": "Global LNG Hub",
+          "url": "https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-30-november-2026/",
+          "zeit": "30.11., 07:19",
+          "medien": [
+            "Global LNG Hub",
+            "JOGMEC"
+          ]
+        },
+        {
+          "tag": "Gas",
+          "titel": "TTF fällt um 6,2 % auf 82 €/MWh – mildere Wetterprognosen",
+          "warum": "Speicher weit unter Normalniveau machen den Markt anfällig für Kälteeinbrüche.",
+          "quelle": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/gaspreis-ttf-faellt-um-6-prozent-auf-82-euro-doch-europas-speicher-sind-nur-zu",
+          "zeit": "27.11., 14:22",
+          "medien": [
+            "aktiencheck.de",
+            "dpa"
+          ]
+        },
+        {
           "tag": "OPEC+",
           "titel": "OPEC+ ohne Einigung über zentrale Fragen – Irak hält Kapazitätsprüfung auf",
           "warum": "Quoten Q1 2027 bleiben, die Förderpolitik für 2027 ist unklar.",
@@ -6005,59 +6118,11 @@
           "medien": [
             "Kyiv Independent"
           ]
-        },
-        {
-          "tag": "Öl",
-          "titel": "Ölpreis zieht nach Angriff auf Ras Tanura auf 95 $ an",
-          "warum": "Drohnen auf Saudi-Arabiens größte Raffinerie und Minentreffer in Hormus lassen den Risikoaufschlag zurückkehren – drei Tage vor dem OPEC+-Treffen.",
-          "quelle": "The National",
-          "url": "https://www.thenationalnews.com/business/energy/2026/11/26/oil-rebounds-to-95-per-barrel-after-saudi-refinery-attack/",
-          "zeit": "26.11.",
-          "medien": [
-            "The National",
-            "Business Recorder",
-            "OilPrice"
-          ]
-        },
-        {
-          "tag": "Gas",
-          "titel": "TTF fällt um 4,7 % auf 87,33 €/MWh – Speicher unter 69 %",
-          "warum": "Milderes Wetter drückt die Preise, doch der Speicherstand liegt weit unter dem Fünfjahresmittel von 86 %.",
-          "quelle": "Trading Economics",
-          "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
-          "zeit": "25.11.",
-          "medien": [
-            "Trading Economics",
-            "Investing.com"
-          ]
-        },
-        {
-          "tag": "CO₂",
-          "titel": "EU-CO₂-Preis fällt auf 82,86 €/t",
-          "warum": "Der Dezember-Future verliert 1,1 %; schwache Industrie und hohe Gaspreise bremsen die Nachfrage nach Zertifikaten.",
-          "quelle": "Trading Economics",
-          "url": "https://tradingeconomics.com/commodity/carbon",
-          "zeit": "25.11.",
-          "medien": [
-            "Trading Economics"
-          ]
-        },
-        {
-          "tag": "Gas",
-          "titel": "TTF fällt um 4,2 % auf 87,80 €/MWh – mildere Prognosen",
-          "warum": "Nach dem Sprung vom Dienstag nehmen mildere Wetterprognosen und 167 GWh/Tag mehr Norwegen-Gas Druck aus dem Markt; die niedrigen Speicher bleiben das Risiko.",
-          "quelle": "Investing.com",
-          "url": "https://www.investing.com/news/commodities-news/european-natural-gas-prices-drop-amid-forecasts-for-milder-temperatures-5050476",
-          "zeit": "25.11., 13:04",
-          "medien": [
-            "Investing.com",
-            "Tradingpedia"
-          ]
         }
       ]
     },
     "energie_routen": {
-      "lage": "Hormus bleibt der Engpass: Minen und die US-Blockade iranischer Häfen drücken den Tankerverkehr um über 40 %. Im Roten Meer normalisiert sich die Lage dagegen, Suez-Transits erreichen Rekordwerte seit Krisenbeginn, während Ausweichrouten über das Kap an Bedeutung verlieren.",
+      "lage": "Hormus bleibt der Engpass: Iran meldet neue Minentreffer, die USA halten die Blockade iranischer Häfen, im November wurden laut UKMTO mindestens 17 Tanker getroffen. Im Roten Meer greifen die Houthis nun Saudi-Arabien an.",
       "meldungen": [
         {
           "tag": "Öl",
@@ -6139,7 +6204,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 01.12., 05:03 Uhr",
+    "stand": "Stand 02.12., 05:16 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -6275,16 +6340,54 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Selenskyj warnt vor neuen russischen Großangriffen in den nächsten Nächten und klagt über leere Patriot-Startgeräte; zugleich nennt er die Gespräche über Sicherheitsgarantien mit USA und EU konkreter, Trump wertet sein Angebot einer Waffenruhe an der jetzigen Front als Fortschritt. An der Front meldet die Ukraine die Rückeroberung von Filija bei Dnipropetrowsk, Russland greift Saporischschja und Charkiw an.",
+        "lage": "Russland griff am 1.12. ungewöhnlich bei Tag an: In Kyjiw starben mindestens fünf Menschen, 62 wurden verletzt, auch Saporischschja und Tscherkassy wurden getroffen. An der Front meldet ISW kleine russische Gewinne bei Kupjansk und Huljajpole; Putin unterschrieb ein Rekord-Militärbudget, während über Sicherheitsgarantien verhandelt wird.",
         "meldungen": [
           {
             "tag": "Luftkrieg",
-            "titel": "Selenskyj: Russland bereitet neue Großangriffe vor – „Patriot-Startgeräte sind leer“",
-            "warum": "Die Ukraine erwartet die nächste Welle auf Städte und Energieanlagen.",
+            "titel": "Tagesangriff auf Kyjiw: mindestens fünf Tote und 62 Verletzte, alle Brücken gesperrt",
+            "warum": "Russland zielt auf Brücken und Logistik; die Luftabwehr ist nach Selenskyjs Worten knapp.",
             "quelle": "Kyiv Independent",
-            "url": "https://kyivindependent.com/zelensky-warns-russia-preparing-new-large-scale-strikes-against-ukraine/",
-            "zeit": "01.12., 04:45",
+            "url": "https://kyivindependent.com/ukraine-war-latest-kyiv-cherkasy-hit-in-deadly-day-time-russian-barrage-on-ukraine/",
+            "zeit": "01.12., 20:21",
             "medien": [
+              "Kyiv Independent",
+              "Reuters",
+              "AP"
+            ]
+          },
+          {
+            "tag": "Verluste",
+            "titel": "Ukraine meldet Rekord: 68.104 russische Verluste im November",
+            "warum": "Laut Generalstab „ein Regiment pro Tag“ – Angaben nicht unabhängig geprüft, aber Hinweis auf sehr verlustreiche Offensiven.",
+            "quelle": "Kyiv Independent",
+            "url": "https://kyivindependent.com/one-regiment-a-day-russia-suffers-record-troop-losses-in-november-ukraine-says/",
+            "zeit": "01.12., 10:59",
+            "medien": [
+              "Kyiv Independent",
+              "Reuters"
+            ]
+          },
+          {
+            "tag": "Russland",
+            "titel": "Putin unterzeichnet Haushalt mit 17,1 Bio. Rubel für Verteidigung",
+            "warum": "Rund 35 % der Staatsausgaben fließen ins Militär – Moskau plant trotz Gesprächen auf einen langen Krieg.",
+            "quelle": "Kyiv Independent",
+            "url": "https://kyivindependent.com/as-peace-talks-continue-putin-signs-budget-locking-in-record-military-spending/",
+            "zeit": "01.12., 18:20",
+            "medien": [
+              "Kyiv Independent",
+              "Reuters"
+            ]
+          },
+          {
+            "tag": "Angriff",
+            "titel": "Wohnhaus in Saporischschja teilweise eingestürzt – ein Toter",
+            "warum": "Nächtliche Angriffe auf Wohngebiete gehen weiter, auch eine Klinik in Kyjiw wurde beschädigt.",
+            "quelle": "Kyiv Post",
+            "url": "https://www.kyivpost.com/post/91679",
+            "zeit": "01.12.",
+            "medien": [
+              "Kyiv Post",
               "Kyiv Independent"
             ]
           },
@@ -6298,40 +6401,6 @@
             "medien": [
               "Kyiv Independent"
             ]
-          },
-          {
-            "tag": "Angriff",
-            "titel": "Zehn Verletzte bei russischem Angriff auf Saporischschja",
-            "warum": "Die Frontstadt bleibt Ziel täglicher Angriffe.",
-            "quelle": "Kyiv Independent",
-            "url": "https://kyivindependent.com/10-injured-in-russian-attack-on-zaporizhzhia/",
-            "zeit": "30.11.",
-            "medien": [
-              "Kyiv Independent",
-              "Kyiv Post"
-            ]
-          },
-          {
-            "titel": "Selenskyj: Ukraine bereit zu Waffenruhe entlang der aktuellen Frontlinie",
-            "warum": "Erstes klares Signal für einen Waffenstillstand ohne vorherige Gebietsrückgabe.",
-            "quelle": "Kyiv Independent",
-            "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
-            "zeit": "29.11., 11:25",
-            "medien": [
-              "Kyiv Independent",
-              "Reuters"
-            ]
-          },
-          {
-            "titel": "Russland griff in einer Woche mit über 3.500 Drohnen, Bomben und Raketen an",
-            "warum": "Über 1.000 Angriffe auf das Energiesystem seit September, die Ukraine exportiert seit 22.11. keinen Strom mehr.",
-            "quelle": "Kyiv Independent",
-            "url": "https://kyivindependent.com/russia-attacked-ukraine-with-over-3-500-drones-bombs-missiles-in-past-week-zelensky-says/",
-            "zeit": "29.11., 22:03",
-            "medien": [
-              "Kyiv Independent",
-              "Reuters"
-            ]
           }
         ]
       },
@@ -6341,8 +6410,45 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Die USA blockieren seit dem Zusammenbruch der Waffenruhe im Juli Irans Häfen; die Revolutionsgarden kündigen an, die Blockade zu durchbrechen, und versuchten laut CENTCOM, mit einem Drohnenboot Minen in Hormus zu legen. Die Houthis greifen Saudi-Arabien an, der Rial fiel auf 3 Mio. je Dollar.",
+        "lage": "Irans Revolutionsgarden melden drei Minentreffer bei Tankern an der Straße von Hormus; die UKMTO zählte im November mindestens 17 getroffene Tanker. Trump sagt, die USA bräuchten kein Abkommen mehr, und hält die Seeblockade aufrecht; die Houthis töteten an der saudischen Grenze rund 60 jemenitische Soldaten.",
         "meldungen": [
+          {
+            "tag": "Hormus",
+            "titel": "Iran: Drei Tanker beim Verlassen der Straße von Hormus auf Minen gelaufen",
+            "warum": "Die Angaben sind unbestätigt, treiben aber Ölpreis und Versicherungsprämien.",
+            "quelle": "Asharq Al-Awsat",
+            "url": "https://english.aawsat.com/world/5347654-iran-says-three-tankers-hit-naval-mines-near-strait-hormuz",
+            "zeit": "01.12., 13:06",
+            "medien": [
+              "Reuters",
+              "CBS News",
+              "Washington Times"
+            ]
+          },
+          {
+            "tag": "USA",
+            "titel": "Trump: „Wir brauchen kein Abkommen mehr“ – Blockade bleibt",
+            "warum": "Katars Vermittlungsversuch hat damit kaum Aussicht; Iran knüpft die Öffnung von Hormus an das Ende der Blockade.",
+            "quelle": "CBS News",
+            "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+            "zeit": "01.12., 19:45",
+            "medien": [
+              "CBS News",
+              "Reuters"
+            ]
+          },
+          {
+            "tag": "Jemen",
+            "titel": "Houthi-Raketen töten rund 60 jemenitische Soldaten nahe der saudischen Grenze",
+            "warum": "Der schwerste Angriff seit Wochen; über Riad wurden Marschflugkörper abgefangen.",
+            "quelle": "CBS News",
+            "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+            "zeit": "01.12., 12:10",
+            "medien": [
+              "CBS News",
+              "AFP"
+            ]
+          },
           {
             "tag": "Hormus",
             "titel": "CENTCOM: Iranisches Drohnenboot zerstört, bevor es Minen legen konnte",
@@ -6365,39 +6471,6 @@
             "medien": [
               "dpa"
             ]
-          },
-          {
-            "tag": "Jemen",
-            "titel": "Saudi-Arabien fängt drei Houthi-Marschflugkörper ab, Koalition zerstört 41 Ziele",
-            "warum": "Der Krieg um Saudi-Arabiens Rotmeerküste weitet sich aus.",
-            "quelle": "Gulf News",
-            "url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596",
-            "zeit": "30.11.",
-            "medien": [
-              "Gulf News",
-              "Reuters"
-            ]
-          },
-          {
-            "titel": "Houthis melden Angriffe auf Hafen Dschidda und zwei Gasanlagen in der Ostprovinz",
-            "warum": "Bedroht Saudi-Arabiens Ausweichroute am Roten Meer; Riad bestätigt keine Schäden.",
-            "quelle": "Reuters",
-            "url": "https://www.brecorder.com/news/40451269/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port",
-            "zeit": "30.11., 04:30",
-            "medien": [
-              "Reuters",
-              "Al Jazeera"
-            ]
-          },
-          {
-            "titel": "Koalition fängt drei Marschflugkörper und eine Drohne ab, greift Hafen Ras Isa an",
-            "warum": "Fünf Ziele in Ras Isa und 19 weitere Stellungen getroffen; UN zählen 330.000 neue Vertriebene im Jemen.",
-            "quelle": "Khaama Press",
-            "url": "https://www.khaama.com/houthis-attacks-saudi-gas-facilities-jeddah-port/",
-            "zeit": "30.11., 04:47",
-            "medien": [
-              "Reuters"
-            ]
           }
         ]
       },
@@ -6409,6 +6482,30 @@
         "seit": "15.04.2023",
         "lage": "Die Armee gewinnt in Kordofan an Boden und hat die Belagerung von al-Obeid gebrochen, mehrere RSF-Kommandeure sind übergelaufen. Die RSF hält Darfur und greift Khartum mit Drohnen an. Rund 19,5 Mio. Menschen hungern, das WFP muss Hilfe kürzen.",
         "meldungen": [
+          {
+            "tag": "Hunger",
+            "titel": "UN warnt: Hungersnöte nehmen durch Konflikte und El Niño weiter zu",
+            "warum": "Sudan bleibt die größte Hungerkrise der Welt; Hilfe ist unterfinanziert.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/27/famine-expect-to-rise-due-to-global-conflict-el-nino-warns-un",
+            "zeit": "27.11.",
+            "medien": [
+              "Al Jazeera",
+              "Reuters"
+            ]
+          },
+          {
+            "tag": "Sudan",
+            "titel": "RSF-Drohnenangriffe töten mindestens 19 Menschen im Bundesstaat Blauer Nil",
+            "warum": "Die RSF tragen den Krieg mit Drohnen in bisher ruhigere Regionen.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/25/overnight-rsf-drone-attacks-kill-19-in-sudan",
+            "zeit": "25.11.",
+            "medien": [
+              "Al Jazeera",
+              "Reuters"
+            ]
+          },
           {
             "tag": "Sudan",
             "titel": "Drohnenangriffe töten vier Menschen in Khartum und beschädigen UN-Gebäude",
@@ -6442,17 +6539,6 @@
             "medien": [
               "Al Jazeera"
             ]
-          },
-          {
-            "tag": "Hunger",
-            "titel": "WFP kürzt Nahrungshilfe für 900.000 Vertriebene, 19,5 Mio. Menschen hungern",
-            "warum": "Fünf Millionen Menschen sind auf Notfallstufe; Finanzierungslücken verschärfen die Hungersnot.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/features/2026/11/2/as-aid-situation-worsens-displaced-sudanese-worry-about-warnings-of-famine",
-            "zeit": "02.11.",
-            "medien": [
-              "Al Jazeera"
-            ]
           }
         ]
       },
@@ -6462,8 +6548,32 @@
         "name": "Israel – Hisbollah (Libanon)",
         "stufe": 2,
         "seit": "02.03.2026",
-        "lage": "Seit April gilt formal eine Waffenruhe, doch Israel hält eine rund 10 km tiefe Pufferzone im Südlibanon und greift weiter an. Libanon zählt seit März mehr als 4.300 Tote.",
+        "lage": "Seit April gilt formal eine Waffenruhe, doch Israel hält eine rund 10 km tiefe Pufferzone im Südlibanon und greift weiter an; das UN-Menschenrechtsbüro wirft Israel Kriegsverbrechen vor. Die Regierung in Beirut überwies erstmals einen Hisbollah-Sprengstofffall an den Justizrat, Anhänger protestierten.",
         "meldungen": [
+          {
+            "tag": "Libanon",
+            "titel": "Hisbollah-Sprengstofffall geht an den Justizrat – Proteste blockieren Straße zum Flughafen",
+            "warum": "Erster juristischer Schritt des Staates gegen Hisbollah-Waffen, Kern der Entwaffnungsforderung.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council",
+            "zeit": "01.12.",
+            "medien": [
+              "Al Jazeera",
+              "CBS News"
+            ]
+          },
+          {
+            "tag": "UN",
+            "titel": "UN-Menschenrechtsbüro wirft Israel Kriegsverbrechen im Libanon vor",
+            "warum": "Israel weist den Bericht zurück; er erhöht den diplomatischen Druck auf die Pufferzone.",
+            "quelle": "CBS News",
+            "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+            "zeit": "01.12., 12:10",
+            "medien": [
+              "CBS News",
+              "Al Jazeera"
+            ]
+          },
           {
             "tag": "Libanon",
             "titel": "Israelische Angriffe in der Pufferzone im Südlibanon",
@@ -6548,9 +6658,45 @@
       }
     ],
     "front": {
-      "stand": "ISW-Bewertung vom 27.11. (veröffentlicht 28.11.)",
-      "lage": "ISW meldet russische Vorstöße nordöstlich von Charkiw und westlich von Huljajpole, die Ukraine rückt im Raum Kostjantyniwka–Druschkiwka, südlich von Dobropillja sowie nordöstlich und südöstlich von Nowopawliwka vor. In der Woche halten sich Gewinne und Verluste etwa die Waage; die Front bleibt weitgehend stabil.",
+      "stand": "ISW-Bewertung vom 30.11. (veröffentlicht 01.12.)",
+      "lage": "ISW meldet kleine russische Gewinne südöstlich von Kupjansk (Nowoosynowe) und im Raum Huljajpole, wo Russland Orichiw von Nordosten zu umfassen versucht; zugleich rückte auch die Ukraine bei Huljajpole vor. Bei Lyman, Slowjansk und Kostjantyniwka blieben russische Angriffe ohne Erfolg – die Front bewegt sich insgesamt kaum, Frost begünstigt Motorrad- und Quad-Angriffe.",
       "punkte": [
+        {
+          "tag": "RU-Vorstoß",
+          "titel": "Kupjansk: russischer Vorstoß südöstlich der Stadt bei Nowoosynowe",
+          "warum": "Russland bombardierte zudem die Brücke der Fernstraße Kupjansk–Tschuhujiw über den Oskil mit einer FAB-3000.",
+          "quelle": "ISW",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-30-2026-6b0e22d9cad15",
+          "zeit": "30.11.",
+          "medien": [
+            "Kyiv Post",
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "RU-Vorstoß",
+          "titel": "Huljajpole/Orichiw: Russland versucht Orichiw von Nordosten zu umfassen",
+          "warum": "Laut Analyst Maschowez nahm Russland Zwitkowe und Krynytschne ein; Ukraine säuberte Infiltrationen bei Jehoriwka.",
+          "quelle": "ISW",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-30-2026-6b0e22d9cad15",
+          "zeit": "30.11.",
+          "medien": [
+            "Kyiv Post",
+            "Kyiv Independent"
+          ]
+        },
+        {
+          "tag": "Luftkrieg",
+          "titel": "Ukraine trifft Flugplatz Jejsk in der Region Krasnodar",
+          "warum": "Ziele waren Flugzeugtechnik, ein Tanklager und ein Osa-Flugabwehrsystem rund 175 km hinter der Front.",
+          "quelle": "ISW",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-30-2026-6b0e22d9cad15",
+          "zeit": "30.11.",
+          "medien": [
+            "Kyiv Post",
+            "Kyiv Independent"
+          ]
+        },
         {
           "tag": "RU-Vorstoß",
           "titel": "Charkiw: Russische Vorstöße nordöstlich der Stadt",
@@ -6574,40 +6720,6 @@
             "Kyiv Post",
             "ISW"
           ]
-        },
-        {
-          "tag": "UA-Gegenangriff",
-          "titel": "Donezk: Ukraine gewinnt im Raum Kostjantyniwka–Druschkiwka und südlich von Dobropillja",
-          "warum": "Die Gegenstöße sichern die Zugänge nach Kramatorsk und Slowjansk.",
-          "quelle": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/91452",
-          "zeit": "28.11., 07:02",
-          "medien": [
-            "Kyiv Post",
-            "ISW"
-          ]
-        },
-        {
-          "tag": "Luftkrieg",
-          "titel": "Ukraine trifft Rubicon-Basis in Berdjansk und Raffinerie Nowoschachtinsk",
-          "warum": "Die Angriffe zielen auf Russlands Drohnenelite und die Treibstoffversorgung.",
-          "quelle": "Kyiv Independent",
-          "url": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
-          "zeit": "28.11., 19:29",
-          "medien": [
-            "Kyiv Independent"
-          ]
-        },
-        {
-          "tag": "UA-Gegenangriff",
-          "titel": "Dnipropetrowsk: Azow-Korps meldet Rückeroberung von Filija nach dreiwöchiger Operation",
-          "warum": "Hält russische Vorstöße an der Grenze zum Gebiet Dnipropetrowsk auf.",
-          "quelle": "Kyiv Post",
-          "url": "https://www.kyivpost.com/thread/91548",
-          "zeit": "30.11.",
-          "medien": [
-            "Kyiv Post"
-          ]
         }
       ],
       "karten": [
@@ -6623,6 +6735,42 @@
     },
     "diplomatie": [
       {
+        "tag": "Iran",
+        "titel": "Trump schließt Abkommen mit Iran vorerst aus – Katar versucht zu vermitteln",
+        "warum": "Ohne Gespräche bleibt die Blockade, Iran hält Hormus geschlossen.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+        "zeit": "01.12., 19:45",
+        "medien": [
+          "CBS News",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Ukraine",
+        "titel": "Selenskyj: Sicherheitsgarantien nehmen „konkretere Form“ an",
+        "warum": "Nach Treffen mit NATO-Oberbefehlshaber Grynkewich; schriftliche US-Zusagen fehlen weiter.",
+        "quelle": "Kyiv Independent",
+        "url": "https://kyivindependent.com/security-guarantees-taking-on-a-more-concrete-form-zelensky-says-following-talks-with-top-nato-official/",
+        "zeit": "01.12., 03:01",
+        "medien": [
+          "Kyiv Independent",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "NATO",
+        "titel": "NATO-Außenminister beraten heute in Brüssel, Rutte-Pressekonferenz 16:15 Uhr",
+        "warum": "Themen sind Lastenteilung, Rüstungsproduktion und die Ukraine; US-Außenminister Rubio reist an.",
+        "quelle": "NATO",
+        "url": "https://www.nato.int/en/news-and-events/events/media-advisories/2026/11/13/meeting-of-nato-ministers-of-foreign-affairs",
+        "zeit": "13.11.",
+        "medien": [
+          "Reuters",
+          "AFP"
+        ]
+      },
+      {
         "tag": "Gaza",
         "titel": "Israel billigt Pilot der Stabilisierungstruppe in Rafah",
         "warum": "Die US-geführte Truppe (Ziel 20.000 Soldaten) soll die Hamas entwaffnen; Mladenov unterrichtet den UN-Sicherheitsrat.",
@@ -6636,29 +6784,6 @@
       },
       {
         "tag": "Ukraine",
-        "titel": "Selenskyj: Optionen für Sicherheitsgarantien von USA und Europa bestätigt",
-        "warum": "Grundlage für ein mögliches Waffenstillstandsabkommen.",
-        "quelle": "Kyiv Independent",
-        "url": "https://kyivindependent.com/",
-        "zeit": "01.12.",
-        "medien": [
-          "Kyiv Independent"
-        ]
-      },
-      {
-        "tag": "Handel",
-        "titel": "EU-Handelsminister treffen USTR Greer wegen neuer Zölle",
-        "warum": "Es geht auch um die Stahl- und Aluminiumzuschläge, die die USA bis Jahresende aufheben sollen.",
-        "quelle": "Agence Europe",
-        "url": "https://agenceurope.eu/en/bulletin/article/13990/2/eu-strongly-rejects-new-us-customs-tariffs",
-        "zeit": "25.11.",
-        "medien": [
-          "Agence Europe",
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Ukraine",
         "titel": "Selenskyj bietet Waffenruhe entlang der aktuellen Front an",
         "warum": "Öffnet Spielraum für die von den USA vermittelten Gespräche; in Abu Dhabi gab es zuletzt nur eine Grundsatzeinigung über Gefangenenaustausch.",
         "quelle": "Kyiv Independent",
@@ -6668,21 +6793,33 @@
           "Kyiv Independent",
           "Reuters"
         ]
-      },
-      {
-        "tag": "Golf",
-        "titel": "Mekka-Allianz aus Türkei, Pakistan und Saudi-Arabien legt Regeln für neue Mitglieder fest",
-        "warum": "Der Verteidigungspakt sucht Erweiterung, während Saudi-Arabien Houthi-Angriffe abwehrt und Jemen bombardiert.",
-        "quelle": "Khaleej Times",
-        "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-27-2026",
-        "zeit": "27.11., 19:56",
-        "medien": [
-          "Khaleej Times",
-          "AFP"
-        ]
       }
     ],
     "ruestung": [
+      {
+        "tag": "Russland",
+        "titel": "Russlands Militärbudget 2027: 17,1 Bio. Rubel (rund 206 Mrd. $), 35 % des Haushalts",
+        "warum": "Rekordausgaben bis 2029 zeigen, dass Moskau die Kriegswirtschaft festschreibt.",
+        "quelle": "Kyiv Independent",
+        "url": "https://kyivindependent.com/as-peace-talks-continue-putin-signs-budget-locking-in-record-military-spending/",
+        "zeit": "01.12., 18:20",
+        "medien": [
+          "Kyiv Independent",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Ukraine",
+        "titel": "Ukraine trifft Rostec-Werk für Iskander-Sprengstoff über 900 km hinter der Grenze",
+        "warum": "Langstreckenschläge auf die Rüstungsindustrie sollen Russlands Raketenproduktion bremsen.",
+        "quelle": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraine-strikes-russian-plant-producing-iskander-missile-parts-military-says/",
+        "zeit": "01.12., 15:13",
+        "medien": [
+          "Kyiv Independent",
+          "Reuters"
+        ]
+      },
       {
         "tag": "Finanzierung",
         "titel": "Neun Staaten einschließlich der Ukraine unterzeichnen Gründungsartikel einer von Kanada geführten Verteidigungsbank",
@@ -6716,41 +6853,18 @@
         "medien": [
           "European Pravda"
         ]
-      },
-      {
-        "tag": "Ukraine",
-        "titel": "Deutschland und Norwegen finanzieren Patriot-Raketen für die Ukraine",
-        "warum": "Berlin gibt 300 Mio. $ für PAC-2/PAC-3 über die NATO-Initiative PURL – das fünfte deutsche PURL-Paket.",
-        "quelle": "Ukrainska Pravda",
-        "url": "https://www.pravda.com.ua/eng/news/2026/11/17/8063227/",
-        "zeit": "17.11.",
-        "medien": [
-          "Ukrainska Pravda",
-          "European Pravda"
-        ]
-      },
-      {
-        "tag": "Ukraine",
-        "titel": "Ramstein: Zehn F-16 aus Belgien und zwei Mirage aus Frankreich bis Jahresende",
-        "warum": "Dänemark legt 645 Mio. € nach, Norwegen rund 800 Mio. $, Großbritannien 240 Mio. £ für Luftabwehr.",
-        "quelle": "Ukrainska Pravda",
-        "url": "https://www.pravda.com.ua/eng/news/2026/11/18/8063389/",
-        "zeit": "18.11.",
-        "medien": [
-          "Ukrainska Pravda"
-        ]
       }
     ],
     "markt": {
-      "lage": "Brent-Januar verfiel am 30.11. bei 95,66 $, der Februarkontrakt liegt bei 90,44 $ – im November knapp −19 %; Gold steuert mit rund 3.630 $ auf den dritten Monatsverlust zu. In Hormus zerstörten US-Kräfte ein iranisches Minenboot, die Houthis bedrohen Saudi-Arabiens Rotmeerhäfen.",
+      "lage": "Brent schloss am 1.12. bei 94,79 $ (+4,35 $), WTI bei 86,41 $, nach Irans Meldung über drei Minentreffer bei Tankern; Gold gab mit starkem Dollar um 0,7 % auf rund 3.580 $ nach. Tanker meiden die Route, die UKMTO zählte im November mindestens 17 Treffer – Fracht- und Versicherungsprämien steigen.",
       "routen": [
         {
           "route": "Straße von Hormus",
-          "status": "nur ca. 54 % der Vorkriegsmenge (Kpler), US-Blockade; CENTCOM zerstörte am 29.11. ein iranisches Minen-Drohnenboot"
+          "status": "stark eingeschränkt (zuletzt ca. 54 % der Vorkriegsmenge laut Kpler), US-Blockade iranischer Häfen; Iran meldet am 1.12. drei Minentreffer, im November mind. 17 getroffene Tanker (UKMTO)"
         },
         {
           "route": "Rotes Meer / Bab al-Mandab",
-          "status": "Houthis melden Angriff auf Dschidda und fordern Reedereien auf, saudische Rotmeerhäfen zu meiden"
+          "status": "Houthis greifen Saudi-Arabien mit Raketen und Drohnen an; Reedereien meiden saudische Rotmeerhäfen"
         },
         {
           "route": "Suezkanal",
@@ -6800,12 +6914,28 @@
     ],
     "radar": [
       {
+        "ort": "Litauen / Kaliningrad",
+        "stufe": "erhöht",
+        "warum": "Litauen verstärkt die Truppen an der Grenze zu Kaliningrad, nachdem Estland seine Straßenübergänge zu Russland schloss; Polen fing eine russische Il-20 über der Ostsee ab.",
+        "quelle": "Kyiv Independent",
+        "url": "https://kyivindependent.com/lithuania-to-reinforce-troops-along-russias-kaliningrad-border-amid-threat-of-provocations/",
+        "zeit": "02.12."
+      },
+      {
         "ort": "Rotes Meer / Saudi-Arabien",
         "stufe": "hoch",
-        "warum": "Die Houthis melden Angriffe auf den Hafen Dschidda und Gasanlagen in der Ostprovinz und warnen Reedereien vor saudischen Rotmeerhäfen; die Koalition bombardiert Hodeida.",
-        "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40451269/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port",
-        "zeit": "30.11., 04:30"
+        "warum": "Houthi-Raketen töteten nahe der saudischen Grenze rund 60 jemenitische Soldaten, über Riad wurden Marschflugkörper abgefangen.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+        "zeit": "01.12., 12:10"
+      },
+      {
+        "ort": "Arabisches Meer / Schattenflotte",
+        "stufe": "beobachten",
+        "warum": "Die EU-Marinemission Atalanta durchsuchte erstmals ein Schiff der russischen Schattenflotte; am 4.12. folgt eine Konferenz von Frankreich und Großbritannien zum Thema.",
+        "quelle": "Kyiv Independent",
+        "url": "https://kyivindependent.com/eu-naval-operation-boards-russian-shadow-fleet-ship-in-arabian-sea-for-first-time/",
+        "zeit": "02.12."
       },
       {
         "ort": "Estland / Russland",
@@ -6830,277 +6960,266 @@
         "quelle": "Kyiv Post",
         "url": "https://www.kyivpost.com/post/91108",
         "zeit": "25.11."
-      },
-      {
-        "ort": "Kaliningrad",
-        "stufe": "erhöht",
-        "warum": "Erstmals mutmaßlicher Drohnenangriff auf den Stützpunkt der Baltischen Flotte, Schäden unbestätigt.",
-        "quelle": "Euromaidan Press",
-        "url": "https://euromaidanpress.com/2026/11/22/explosions-reported-at-russias-baltic-fleet-base-in-kaliningrad/",
-        "zeit": "21.11., 23:47"
-      },
-      {
-        "ort": "Korea",
-        "stufe": "beobachten",
-        "warum": "Nordkorea feuerte am 4.11. zum vierten Mal binnen eines Monats Raketen ab und lehnt Gespräche mit Washington ab.",
-        "quelle": "Reuters",
-        "url": "https://www.thestar.com.my/news/world/2026/11/04/north-korea-fires-multiple-missiles-in-fourth-weapons-launch-in-a-month-seoul-says",
-        "zeit": "04.11., 06:39"
       }
     ],
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "01.12., 18:03 Uhr",
+    "stand": "02.12., 05:16 Uhr",
     "saetze": [
       {
-        "tag": "Daten",
-        "text": "US-Industrie und Arbeitsmarkt überraschen nach oben: ISM Industrie 55,4 (Konsens 55,2), offene Stellen im Oktober 7,74 Mio. (Konsens 7,45 Mio.) – nur der ISM-Preisindex fiel deutlich auf 70,2 (Vormonat 75,2); die 10-jährige US-Rendite stieg wieder über 5 %, die Fed-Erhöhung am 9.12. bleibt praktisch eingepreist. Vormittags sank die Euroraum-Inflation auf 3,7 %.",
-        "quelle": "FXEmpire",
-        "url": "https://www.fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866"
-      },
-      {
         "tag": "Energie",
-        "text": "Brent (Februar) steigt am Abend auf rund 94,85 $, fast +5 % zum Vortag: Irans Revolutionsgarden melden Minentreffer bei Tankern an der Straße von Hormus, die Houthis greifen saudische Energieanlagen an; das erwartete Überangebot 2027 tritt vorerst in den Hintergrund.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html"
-      },
-      {
-        "tag": "Märkte",
-        "text": "DAX schließt +0,73 % bei 25.558,80 Punkten, MDAX +1,07 % – Gerresheimer rund +13 % nach dem Spartenverkauf an Apax (Erlös rund 1,4 Mrd. €), Siemens Energy +3,8 % nach BofA-Studie, Lufthansa −2,2 % nach JP-Morgan-Abstufung; heute 22 Uhr folgen Marvell und MongoDB.",
-        "quelle": "finanzen.net (dpa-AFX)",
-        "url": "https://finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-zu-monatsbeginn-wieder-auf-erholungskurs-16096418"
+        "text": "Brent schloss am Dienstag bei 94,79 $ (+4,35 $), WTI bei 86,41 $: Irans Revolutionsgarden melden drei Minentreffer bei Tankern an der Straße von Hormus, und Trump sagt, die USA bräuchten „kein Abkommen mehr“ – die Seeblockade gegen Iran bleibt.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/"
       },
       {
         "tag": "Zinsen",
-        "text": "BoJ-Chef Ueda stellt eine Erhöhung schon am 18.12. in Aussicht: Swaps sehen 86 %, der Nikkei sprang 2,3 % auf 60.071 Punkte, der Yen liegt mit rund 159,6 je Dollar dicht an der Interventionsmarke 160.",
-        "quelle": "FinancialMarkets.com",
-        "url": "https://www.financialmarkets.com/article/ueda-came-close-to-promising-a-december-hike-the-yen-ended-up-weaker-anyway"
+        "text": "Der Yen fiel erstmals seit Juli über 160 je Dollar (Schluss 160,86), Finanzministerin Katayama droht mit „entschlossenem Handeln“; die 10-jährige US-Rendite liegt bei rund 5,05 %, der Euro mit 1,0854 $ nahe dem 20-Monats-Tief, CME FedWatch sieht 12 % für +50 bp am 9.12.",
+        "quelle": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-02/japan-s-katayama-says-will-take-bold-action-on-fx-if-necessary"
       },
       {
-        "tag": "Politik",
-        "text": "Schumer bleibt Chef der Senats-Demokraten und wird im Januar Mehrheitsführer – er setzte sich in geheimer Wahl gegen Van Hollen durch; bis 11.12. muss der Kongress einen Shutdown abwenden, das Weiße Haus will einen Übergangshaushalt bis 31.3.",
-        "quelle": "CBS News",
-        "url": "https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/"
+        "tag": "Unternehmen",
+        "text": "Warren Buffett ist mit 96 Jahren gestorben, teilte Berkshire Hathaway kurz nach Mitternacht MEZ mit; die Märkte reagierten kaum, seine Kinder sollen rund 160 Mrd. $ bis 2034 für gute Zwecke einsetzen.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/finanzen/maerkte/investorenlegende-warren-buffett-stirbt-im-alter-von-96-jahren/100274269.html"
+      },
+      {
+        "tag": "Märkte",
+        "text": "KI-Werte trugen die Wall Street: S&P 500 +0,81 % auf 7.404, Nasdaq +1,31 %, Nikkei heute früh über +2 %; nachbörslich fielen Marvell (rund −4 %), Okta (−8 %) und MongoDB trotz übertroffener Zahlen, GitLab sprang +22 % – heute ab 22 Uhr folgt Salesforce (Konsens EPS 3,45 $).",
+        "quelle": "Investing.com",
+        "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-gtlb-mdb-okta-ntap-mrvl-crdo-432SI-5059685"
+      },
+      {
+        "tag": "Daten",
+        "text": "Heute 11 Uhr Euroraum-Arbeitslosenquote (Konsens 6,5 %), 14:15 Uhr ADP-Beschäftigung (Konsens 80 Tsd.) als Vorgeschmack auf den Arbeitsmarktbericht am Freitag; dazu sprechen Lagarde, Lane und Schnabel, in Brüssel tagen die NATO-Außenminister.",
+        "quelle": "aktiencheck.de",
+        "url": "https://aktiencheck.de/artikel/boersentermine-am-2-dezember-adp-bericht-oellager-und-salesforce-us-rendite"
       }
     ],
     "details": [
       {
-        "tag": "Daten",
-        "titel": "ISM und JOLTS stark, Preise geben nach – US-Rendite wieder über 5 %",
-        "text": "Der ISM-Industrieindex lag im November bei 55,4 (Konsens 55,2, Oktober 55,5) – das elfte Monat in Folge Wachstum. Neuaufträge stiegen auf 56,9, Beschäftigung auf 54,2, die Produktion gab auf 54,8 nach. Wichtigstes Detail: Der Preisindex fiel von 75,2 auf 70,2 und damit unter die erwarteten 71,4. Die offenen Stellen (JOLTS) kletterten im Oktober auf 7,74 Mio. (Konsens 7,45 Mio., September revidiert 7,53 Mio.), Kündigungen und Neueinstellungen gingen dagegen leicht zurück.\n\nDer Markt liest das als robuste Konjunktur mit etwas weniger Preisdruck: Die 10-jährige US-Rendite stieg von 4,99 % auf rund 5,03 %, der Dollar-Index auf 104,7. Für die Fed am 9.12. ändert sich wenig – eine Erhöhung um 25 bp gilt als nahezu sicher, entscheidend für das Tempo danach ist der Arbeitsmarktbericht am Freitag. Im Euroraum war die Inflation am Vormittag überraschend auf 3,7 % (Kernrate 2,4 %) gefallen; die EZB-Erhöhung am 17.12. bleibt dennoch eingepreist.",
+        "tag": "Energie",
+        "titel": "Minen in Hormus, Trump setzt auf Blockade statt Abkommen",
+        "text": "Irans Revolutionsgarden meldeten am Dienstag, drei Öltanker seien beim Verlassen der Straße von Hormus auf Minen gelaufen; ein Schiff brannte nördlich der omanischen Halbinsel Musandam auf einer Route, die Teheran als „nicht genehmigt“ bezeichnet. Unabhängige Schifffahrtsstellen bestätigten die Zahl nicht, die britische UKMTO zählte aber allein im November mindestens 17 getroffene Tanker. Parlamentspräsident Ghalibaf bekräftigte, Iran öffne die Meerenge erst, wenn die USA ihre Hafenblockade aufheben.\n\nTrump sagte am Abend, man glaube nicht, „dass wir noch ein Abkommen brauchen“, die Blockade bleibe „so lange wie nötig“; Katar versucht dennoch, die seit Monaten stockenden Gespräche wiederzubeleben. Zugleich töteten Houthi-Raketen nahe der saudischen Grenze laut AFP rund 60 jemenitische Soldaten, über Riad wurden Marschflugkörper abgefangen. Brent schloss mit 94,79 $ (+4,35 $) und hielt sich in Asien über 94 $ – das im November eingepreiste Überangebot für 2027 tritt damit vorerst zurück.",
         "wirkung": [
           {
-            "markt": "US-Renditen 10 J.",
+            "markt": "Brent",
             "richtung": "steigt",
-            "warum": "Starke Neuaufträge und mehr offene Stellen stützen die Erwartung weiterer Fed-Schritte, die Rendite liegt wieder über 5 %."
+            "warum": "Jeder neue Treffer erhöht die Kriegsrisikoprämie; ohne Verhandlungsperspektive fehlt der Gegenpol."
           },
           {
-            "markt": "Fed-Erhöhung 9.12.",
-            "richtung": "seitwaerts",
-            "warum": "Mit über 90 % war der Schritt schon eingepreist; die Daten bestätigen ihn, der sinkende Preisindex spricht gegen +50 bp."
+            "markt": "Tankerfrachtraten",
+            "richtung": "steigt",
+            "warum": "Versicherer verlangen höhere Prämien, Reeder meiden die Route – das verteuert Transporte aus dem Golf."
           },
           {
-            "markt": "EUR/USD",
+            "markt": "Inflationserwartungen Euroraum",
+            "richtung": "steigt",
+            "warum": "Teureres Öl hebt die Energiekomponente des HVPI wieder an, nachdem die Inflation im November auf 3,7 % gefallen war."
+          },
+          {
+            "markt": "Airline-Aktien",
             "richtung": "faellt",
-            "warum": "Robuste US-Daten und die schwächere Euro-Inflation vergrößern den Zinsvorsprung des Dollars."
-          },
-          {
-            "markt": "US-Payrolls 4.12.",
-            "richtung": "unsicher",
-            "warum": "Starke Zahl: Wetten auf eine weitere Erhöhung im Januar steigen. Schwache Zahl: Die Rendite fällt zurück unter 5 %."
+            "warum": "Kerosin ist der größte variable Kostenblock; Lufthansa & Co. reagieren empfindlich auf Ölsprünge."
           }
         ],
-        "quelle": "FXEmpire",
-        "url": "https://www.fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866",
-        "zeit": "01.12., 16:15"
-      },
-      {
-        "tag": "Märkte",
-        "titel": "DAX erholt sich zum Dezemberstart – nach schwächstem US-November seit 2008",
-        "text": "Der S&P 500 stieg am Montag um 0,65 % auf 7.344,73 Punkte, der Nasdaq Composite um 1,45 % auf 24.479, der Dow um 0,1 % auf 50.824. Alphabet sprang um 7,35 % auf 295,16 $, nachdem die Aktie am 25.11. ein 52-Wochen-Tief markiert hatte; Palo Alto Networks gewann 10,1 %, Summit Therapeutics verdoppelte sich fast nach Studiendaten zu einem Krebsmittel. Trotzdem schlossen S&P 500 und Nasdaq ihren schwächsten November seit 2008 ab, die 10-jährige US-Rendite stieg auf 4,94 %, Bitcoin verlor im Monat rund 24 %.\n\nIn Frankfurt gab der DAX seine Anfangsgewinne ab und schloss 0,27 % tiefer bei 25.373,68 Punkten (November −1,7 %, Rekord Mitte November knapp über 27.000). MTU fiel nach dem Kapitalmarkttag um 5,1 %, Rheinmetall um 2,1 %; Siemens Energy, Hochtief und Infineon gewannen rund 2 %. In Asien setzt sich die Erholung fort: Der Kospi stieg zum Start um 1,8 % über 5.300 Punkte, nachdem Südkoreas Exporte im November auf einen Rekord von 121,6 Mrd. $ zulegten (Chips +265 %).\n\nZum Handelsschluss baute der DAX das Plus aus: +0,73 % auf 25.558,80 Punkte, der MDAX gewann 1,07 % auf 29.993,71. Gerresheimer schoss um rund 13 % nach oben, weil der Verkauf der Kunststoff-Primärverpackung an Apax früher als erwartet abgeschlossen wurde und rund 1,4 Mrd. € netto einbringt. Siemens Energy (+3,8 %) und Nordex (+3,3 %) profitierten von einer Bank-of-America-Studie zur Windkraft, Lufthansa verlor 2,2 % nach der Abstufung durch JP Morgan auf „Underweight“ (Kursziel 6,50 €). Händler sehen den Index trotz der starken Euroraum-Industriestimmung in einer Pattsituation und zweifeln an einer Jahresendrally.",
-        "wirkung": [
-          {
-            "markt": "Nasdaq / KI-Werte",
-            "richtung": "unsicher",
-            "warum": "Die Rotation zurück in Megacaps hält, wenn Marvell (heute) und Salesforce (Mi) überzeugen. Enttäuschen sie, droht nach dem schwachen November ein neuer Rückschlag."
-          },
-          {
-            "markt": "DAX",
-            "richtung": "seitwaerts",
-            "warum": "Nach +0,7 % fehlt ein neuer Impuls; der Index hängt an Marvell/MongoDB heute Abend und am US-Arbeitsmarktbericht am Freitag."
-          },
-          {
-            "markt": "Halbleiter Asien (SK Hynix, TSMC)",
-            "richtung": "steigt",
-            "warum": "Rekordexporte bei Speicherchips belegen die anhaltende KI-Nachfrage."
-          }
-        ],
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html",
-        "zeit": "01.12., 17:55"
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+        "zeit": "01.12., 19:45"
       },
       {
         "tag": "Zinsen",
-        "titel": "Ueda öffnet die Tür für eine BoJ-Erhöhung im Dezember",
-        "text": "BoJ-Gouverneur Kazuo Ueda sagte am Montag in Nagoya, die Notenbank werde die Zinsen weiter anheben und „einschließlich der nächsten Sitzung“ jeweils angemessen entscheiden. Overnight-Index-Swaps stiegen danach auf rund 86 % für eine Erhöhung von 1,25 auf 1,5 % am 18.12., nach unter 80 % in der Vorwoche; die Rendite zehnjähriger Staatsanleihen kletterte zeitweise auf 2,69 %.\n\nDer Yen profitierte kaum: Der Dollar schloss bei rund 159,7 Yen, nahe der Marke 160, an der das Finanzministerium bereits eingegriffen hat. Der Nikkei stieg dank Chipwerten (Tokyo Electron +6 %, Advantest +6 %) um 2,3 % auf 60.070,75 Punkte. Für die Fed preisen Futures eine Erhöhung am 9.12. zu rund 99 % ein, über drei Sitzungen etwa 57 Basispunkte.",
+        "titel": "Yen über 160, Dollar stark – Tokio droht mit Intervention",
+        "text": "USD/JPY schloss am Dienstag bei 160,86 und damit erstmals seit Ende Juli über der Marke von 160, die als informelle Schmerzgrenze des Finanzministeriums gilt. Finanzministerin Satsuki Katayama sagte am Mittwochmorgen, ihre Haltung sei unverändert und Japan sei zu entschlossenem Handeln bereit. Treiber ist der Zinsabstand: Die 10-jährige US-Rendite liegt bei rund 5,05 %, die japanische bei etwa 2,65 %.\n\nDer Dollar notiert nahe einem 21-Monats-Hoch, der Euro fiel auf 1,0854 $. Für den 9.12. preist CME FedWatch eine Fed-Erhöhung um 25 bp praktisch voll ein, rund 12 % entfallen auf einen großen Schritt um 50 bp. Die BoJ dürfte am 18.12. nachziehen – je nach Quelle liegen die Wahrscheinlichkeiten zwischen gut 75 und 86 %.",
         "wirkung": [
           {
             "markt": "USD/JPY",
             "richtung": "unsicher",
-            "warum": "Erhöhung am 18.12. plus Interventionsdrohung: Yen fester. Bleibt die Fed aggressiver, testet der Dollar die 160."
+            "warum": "Interveniert Tokio, kann der Dollar binnen Minuten 3–5 Yen verlieren; ohne Eingriff treibt der Zinsabstand weiter nach oben."
           },
           {
-            "markt": "Japanische Banken (MUFG)",
-            "richtung": "steigt",
-            "warum": "Höhere Zinsen verbessern die Zinsmarge."
-          },
-          {
-            "markt": "JGB-Rendite 10 J.",
-            "richtung": "steigt",
-            "warum": "Erwartete Erhöhung und hohe Inflationsrate drücken auf die Anleihekurse."
-          }
-        ],
-        "quelle": "FinancialMarkets.com",
-        "url": "https://www.financialmarkets.com/article/ueda-came-close-to-promising-a-december-hike-the-yen-ended-up-weaker-anyway",
-        "zeit": "30.11., 12:22"
-      },
-      {
-        "tag": "Politik",
-        "titel": "Schumer bleibt Fraktionschef, Shutdown-Frist 11.12.",
-        "text": "Chuck Schumer hat die erste umkämpfte Wahl zum Chef der Senats-Demokraten seit Jahrzehnten gewonnen und wird im Januar Mehrheitsführer; der progressive Herausforderer Chris Van Hollen hatte öffentlich sechs Unterstützer, darunter Bernie Sanders. Beide Lager riefen danach zur Geschlossenheit auf. Die Demokraten kontrollieren nach den Zwischenwahlen ab Januar beide Kammern.\n\nHandelspolitisch hat der US-Handelsbeauftragte nach einer Section-301-Prüfung neue Zölle gegen die EU und 13 weitere Partner vorgeschlagen, darunter 20 % „Überkapazitätszoll“ gegen China. Die EU-Kommission „weist die Prämisse zurück“ und pocht auf die im Turnberry-Abkommen vereinbarte Obergrenze von 15 %; die EU-Handelsminister trafen gestern USTR Jamieson Greer. In Kraft treten könnten die Zölle frühestens im Januar.",
-        "wirkung": [
-          {
-            "markt": "US-Staatsanleihen kurz",
-            "richtung": "seitwaerts",
-            "warum": "Ein weiterer Übergangshaushalt gilt als wahrscheinlich; ein Shutdown würde vor allem Datenveröffentlichungen verzögern."
-          },
-          {
-            "markt": "Europäische Exporteure (Autos, Maschinen)",
-            "richtung": "unsicher",
-            "warum": "Hält die 15-%-Obergrenze, bleibt der Schaden begrenzt. Kommen Zölle obendrauf, trifft es DAX-Exporteure."
-          },
-          {
-            "markt": "Rüstungs- und Raumfahrtwerte",
-            "richtung": "unsicher",
-            "warum": "Golden Dome im Übergangshaushalt: Rückenwind. Kürzungen beim Iran-Krieg: Gegenwind."
-          }
-        ],
-        "quelle": "CBS News",
-        "url": "https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/",
-        "zeit": "01.12., 16:57"
-      },
-      {
-        "tag": "Energie",
-        "titel": "Brent springt fast 5 % – Angriffe auf Tanker und Saudi-Anlagen",
-        "text": "Der Brent-Frontmonat Februar stieg bis zum Abend auf rund 94,85 $, fast 5 % über dem Vortagesschluss von 90,44 $. Irans Revolutionsgarden melden, dass Tanker beim Verlassen der Straße von Hormus auf einer von Iran als „unerlaubt“ bezeichneten Route nördlich der omanischen Halbinsel Musandam auf Minen gelaufen seien; unabhängig bestätigt ist das nicht. Zudem setzte Irans Meerengen-Behörde laut Wall Street Journal 26 weitere Serviceschiffe auf die Sperrliste, und die Houthis haben ihre Angriffe auf saudische Energieanlagen verstärkt (abgefangene Marschflugkörper Richtung Riad, Drohnen über der Ostprovinz).\n\nDem steht das erwartete Überangebot gegenüber: Die IEA rechnet für das laufende Quartal mit einem Überschuss, Rystad hält 2027 bis zu 5 Mio. Barrel pro Tag für möglich, und OPEC+ hat die Quoten für 2027 auf Juni vertagt. Im November hatte Brent knapp 19 % verloren; Analysten sehen nun die Risikoprämie zurückkehren.",
-        "wirkung": [
-          {
-            "markt": "Brent",
-            "richtung": "unsicher",
-            "warum": "Weitere Minentreffer oder Angriffe auf Saudi-Anlagen: Risikoprämie steigt Richtung 100 $. Bleibt es ruhig, drückt das Überangebot den Preis wieder unter 90 $."
-          },
-          {
-            "markt": "TTF-Gas",
-            "richtung": "steigt",
-            "warum": "Speicher 20 Punkte unter dem Fünfjahresmittel und Kälteprognosen machen jeden Lieferausfall teuer."
-          },
-          {
-            "markt": "Airlines (Lufthansa)",
+            "markt": "EUR/USD",
             "richtung": "faellt",
-            "warum": "Der Ölsprung verteuert Kerosin, dazu kommt die JP-Morgan-Abstufung."
+            "warum": "Fed-Erhöhung und höhere US-Renditen stützen den Dollar, solange die EZB erst am 17.12. folgt."
+          },
+          {
+            "markt": "Japanische Exporteure",
+            "richtung": "unsicher",
+            "warum": "Der schwache Yen bläht Gewinne auf; eine Intervention oder BoJ-Erhöhung würde den Vorteil schnell schmälern."
+          },
+          {
+            "markt": "Gold",
+            "richtung": "faellt",
+            "warum": "Hohe Realrenditen und starker Dollar drückten Gold auf rund 3.580 $ (−0,7 %)."
+          }
+        ],
+        "quelle": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-02/japan-s-katayama-says-will-take-bold-action-on-fx-if-necessary",
+        "zeit": "02.12."
+      },
+      {
+        "tag": "Unternehmen",
+        "titel": "Warren Buffett ist tot – was aus Berkshire und seinem Vermögen wird",
+        "text": "Berkshire Hathaway gab am Dienstag um 18:01 Uhr Ostküstenzeit (00:01 Uhr MEZ) den Tod von Warren Buffett bekannt; er wurde 96 Jahre alt. Die Nachfolge war längst geregelt: Greg Abel führt den Konzern seit Anfang 2026 als Vorstandschef, Buffetts Sohn Howard ist seit September Verwaltungsratschef, Buffett selbst war zuletzt Ehrenvorsitzender.\n\nSeine Berkshire-Anteile hat Buffett seinen drei Kindern Susie, Howard und Peter anvertraut; laut Handelsblatt sollen sie rund 160 Mrd. $ bis 2034 für gemeinnützige Zwecke einsetzen. Die Märkte reagierten in Asien kaum, die B-Aktie notierte nachbörslich nahezu unverändert. Mittelfristig wichtig ist, ob Abel an Buffetts Kapitalallokation festhält – Berkshire sitzt auf einem Rekord-Cashbestand – und wie die Stiftungen ihre Aktien über die Jahre verkaufen.",
+        "wirkung": [
+          {
+            "markt": "Berkshire Hathaway (BRK.B)",
+            "richtung": "seitwaerts",
+            "warum": "Die Nachfolge war seit Jahren eingepreist; kurzfristig zählen eher Abels erste Kapitalentscheidungen."
+          },
+          {
+            "markt": "Verkaufsdruck Berkshire-Aktie",
+            "richtung": "unsicher",
+            "warum": "Spenden-Verkäufe über acht Jahre können das Angebot erhöhen; gestreckt fällt das bei über 1 Bio. $ Börsenwert kaum ins Gewicht."
+          },
+          {
+            "markt": "US-Value-Aktien",
+            "richtung": "seitwaerts",
+            "warum": "Ein Symbol geht, die Bewertungslogik bleibt – kein fundamentaler Anlass für Umschichtungen."
           }
         ],
         "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html",
-        "zeit": "01.12., 17:55"
+        "url": "https://www.handelsblatt.com/finanzen/maerkte/investorenlegende-warren-buffett-stirbt-im-alter-von-96-jahren/100274269.html",
+        "zeit": "02.12., 00:17"
+      },
+      {
+        "tag": "Märkte",
+        "titel": "KI-Rally und gemischte Software-Zahlen – Salesforce als nächster Test",
+        "text": "Der S&P 500 stieg am Dienstag um 0,81 % auf 7.404 Punkte, die Nasdaq um 1,31 %, der Dow schaffte +0,2 % auf 50.935. Chipwerte führten (Nvidia +2,7 %), nachdem Nvidia eine Weltraum-Rechenplattform mit SpaceX vorstellte; der Halbleiterindex legte rund 4,7 % zu. In Asien zogen Nikkei (+2,2 %) und Kospi (über +3 %) nach, getrieben von einem Rekord bei Südkoreas Exporten (+100 % im November); Hongkong gab rund 1 % nach.\n\nNachbörslich zeigte sich, wie hoch die Latte liegt: Marvell meldete Rekordumsatz von 3,16 Mrd. $ (+52 %) und EPS 1,11 $ (Konsens 1,10 $) sowie einen Ausblick von 3,9 Mrd. $, fiel aber rund 4 %; Okta (EPS 1,04 $ statt 0,93 $) verlor wegen eines schwachen Q4-Gewinnausblicks rund 8 %, MongoDB trotz Anhebung der Jahresprognose bis zu 10 %. GitLab sprang dagegen um 22 %. Heute nach 22 Uhr legt Salesforce vor: Konsens 3,45 $ je Aktie bei 11,46 Mrd. $ Umsatz, der Optionsmarkt preist eine Bewegung um rund 11 % ein.",
+        "wirkung": [
+          {
+            "markt": "Nasdaq 100",
+            "richtung": "unsicher",
+            "warum": "Salesforce-Ausblick über 12,3 Mrd. $ für Q4: Software erholt sich. Darunter: neuer Druck auf den Sektor."
+          },
+          {
+            "markt": "Halbleiter",
+            "richtung": "steigt",
+            "warum": "Neue KI-Deals und starke Korea-Exporte stützen die Nachfrage-Story trotz Marvells Kursrückgang."
+          },
+          {
+            "markt": "DAX-Tech (SAP)",
+            "richtung": "unsicher",
+            "warum": "SAP orientiert sich an US-Software; ein starkes Salesforce-Ergebnis würde helfen, ein schwaches belasten."
+          }
+        ],
+        "quelle": "Investing.com",
+        "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-gtlb-mdb-okta-ntap-mrvl-crdo-432SI-5059685",
+        "zeit": "01.12., 22:28"
+      },
+      {
+        "tag": "Daten",
+        "titel": "ADP und Euro-Arbeitsmarkt – Vorlauf zum Arbeitsmarktbericht",
+        "text": "Um 14:15 Uhr veröffentlicht ADP die private Beschäftigung für November; erwartet werden 80.000 neue Stellen nach 86.000. Der Bericht gilt als unzuverlässiger Vorbote des offiziellen Arbeitsmarktberichts am Freitag (Konsens rund 86.000 bis 90.000), bewegt aber Renditen, wenn er stark abweicht. Am Dienstag hatten bereits die offenen Stellen (7,74 Mio.) und der ISM-Index (55,4) überrascht.\n\nIm Euroraum kommt um 11 Uhr die Arbeitslosenquote für Oktober (Konsens 6,5 %). Mehrere EZB-Spitzen treten auf: Lagarde hält eine Grundsatzrede, Chefvolkswirt Lane spricht an der Frankfurt School, Schnabel sitzt auf einem Podium des Finanzministeriums. Nach der überraschend niedrigen Inflation von 3,7 % achten Märkte darauf, ob die EZB die für den 17.12. eingepreiste Erhöhung bestätigt.",
+        "wirkung": [
+          {
+            "markt": "US-Renditen 2 J.",
+            "richtung": "unsicher",
+            "warum": "ADP deutlich über 100 Tsd.: Wetten auf +50 bp steigen. Unter 50 Tsd.: Renditen geben nach."
+          },
+          {
+            "markt": "EZB-Erhöhung 17.12.",
+            "richtung": "unsicher",
+            "warum": "Bestätigen Lagarde/Lane die Aufwärtsrisiken, bleibt der Schritt sicher; betonen sie die gesunkene Inflation, sinkt die Wahrscheinlichkeit."
+          },
+          {
+            "markt": "Bund-Rendite 10 J.",
+            "richtung": "seitwaerts",
+            "warum": "Zwischen Ölpreisanstieg und niedrigerer Inflation fehlt ein klarer Impuls bis zu den US-Daten am Freitag."
+          }
+        ],
+        "quelle": "aktiencheck.de",
+        "url": "https://aktiencheck.de/artikel/boersentermine-am-2-dezember-adp-bericht-oellager-und-salesforce-us-rendite",
+        "zeit": "01.12., 23:37"
       },
       {
         "tag": "Ukraine",
-        "titel": "Selenskyj warnt vor neuen Großangriffen, Sicherheitsgarantien werden konkreter",
-        "text": "Präsident Selenskyj warnte am Montagabend, Russland bereite nach Geheimdiensterkenntnissen neue massive Angriffe auf ukrainische Städte vor, möglicherweise schon in den nächsten Nächten; die Patriot-Startgeräte seien leer, Lieferungen verzögerten sich. Zuvor hatte er in Kiew NATO-Oberbefehlshaber Alexus Grynkewich und EU-Vertreter getroffen und erklärt, die Optionen für Sicherheitsgarantien nähmen „konkretere Form“ an; ein Treffen mit den USA auf höchster Ebene solle vorbereitet werden.\n\nUS-Präsident Trump nannte Selenskyjs Angebot einer Waffenruhe entlang der aktuellen Front einen „Fortschritt“. Am Boden meldet das Azow-Korps die Rückeroberung von Filija im Gebiet Dnipropetrowsk, ein russischer Angriff auf Saporischschja verletzte zehn Menschen. Estland schloss wegen einer „wachsenden Sabotagekampagne“ seine Straßenübergänge nach Russland.",
+        "titel": "Tagesangriff auf Kyjiw, Rekordbudget für Russlands Armee",
+        "text": "Russland griff am Dienstag ungewöhnlich bei Tag an: In Kyjiw starben mindestens fünf Menschen, 62 wurden verletzt, die Residenz des britischen Botschafters wurde beschädigt und alle Brücken der Hauptstadt vorübergehend gesperrt; auch Tscherkassy und Saporischschja wurden getroffen. Die Ukraine meldet für November mit 68.104 russischen Verlusten einen Rekord (ukrainische Angaben, nicht unabhängig geprüft) und traf eine Rostec-Fabrik für Iskander-Sprengstoff über 900 km hinter der Grenze.\n\nPutin unterzeichnete den Haushalt 2027 mit 17,1 Bio. Rubel (rund 206 Mrd. $) für Verteidigung, 35 % der Ausgaben – ein Signal, dass Moskau trotz laufender Gespräche mit Trumps Gesandten Witkoff und Kushner auf einen langen Krieg plant. Selenskyj sagt nach Gesprächen mit NATO-Oberbefehlshaber Grynkewich, die Sicherheitsgarantien nähmen „konkretere Form“ an; schriftliche Zusagen der USA gibt es aber nicht. Heute beraten die NATO-Außenminister in Brüssel.",
         "wirkung": [
           {
-            "markt": "Rüstungswerte (Rheinmetall)",
-            "richtung": "unsicher",
-            "warum": "Konkrete Waffenruhe-Gespräche: weitere Gewinnmitnahmen wie am Montag (−2,1 %). Neue Großangriffe: Nachfrage nach Luftabwehr steigt."
-          },
-          {
-            "markt": "Europäische Gaspreise",
+            "markt": "Rüstungsaktien Europa",
             "richtung": "steigt",
-            "warum": "Angriffe auf das ukrainische Energienetz erhöhen den Importbedarf im Winter."
+            "warum": "Russlands Rekord-Militärbudget und Angriffe auf Kyjiw sprechen gegen eine schnelle Waffenruhe."
           },
           {
-            "markt": "Osteuropa-Anleihen (Polen, Baltikum)",
+            "markt": "Weizen",
             "richtung": "seitwaerts",
-            "warum": "Grenzschließung Estlands und Drohnenvorfälle halten die Risikoprämie, ohne neue Eskalation."
+            "warum": "Die Schwarzmeerexporte laufen trotz Angriffen; ein Effekt entsteht erst bei Treffern auf Häfen."
+          },
+          {
+            "markt": "EUR/USD",
+            "richtung": "faellt",
+            "warum": "Geopolitische Risiken in Europa stützen tendenziell den Dollar als sicheren Hafen."
           }
         ],
         "quelle": "Kyiv Independent",
-        "url": "https://kyivindependent.com/zelensky-warns-russia-preparing-new-large-scale-strikes-against-ukraine/",
-        "zeit": "01.12., 04:45"
+        "url": "https://kyivindependent.com/ukraine-war-latest-kyiv-cherkasy-hit-in-deadly-day-time-russian-barrage-on-ukraine/",
+        "zeit": "01.12., 20:21"
       }
     ],
     "begriffe": [
       {
-        "begriff": "HVPI-Schnellschätzung",
-        "erklaerung": "Vorläufige Inflationsrate des Euroraums, die Eurostat am letzten oder ersten Arbeitstag des Monats veröffentlicht. Der Harmonisierte Verbraucherpreisindex ist die Zielgröße der EZB (2 % mittelfristig); die Schnellschätzung bewegt Anleihen und Euro, weil sie kurz vor der Zinsentscheidung kommt."
-      },
-      {
-        "begriff": "ISM-Einkaufsmanagerindex",
-        "erklaerung": "Monatliche Umfrage des Institute for Supply Management unter Einkaufsleitern der US-Industrie. Werte über 50 zeigen Expansion an; Teilindizes zu Preisen und Aufträgen geben früh Hinweise auf Inflation und Konjunktur."
-      },
-      {
-        "begriff": "Overnight Index Swap (OIS)",
-        "erklaerung": "Zinsswap, bei dem ein fester Satz gegen den durchschnittlichen Tagesgeldsatz getauscht wird. Aus OIS-Preisen lässt sich ablesen, mit welcher Wahrscheinlichkeit der Markt eine Zinsänderung der Notenbank erwartet – etwa die 86 % für eine BoJ-Erhöhung im Dezember."
-      },
-      {
         "begriff": "Devisenmarktintervention",
-        "erklaerung": "Kauf oder Verkauf der eigenen Währung durch Finanzministerium oder Notenbank, um den Kurs zu beeinflussen. Japan hat den Yen in der Vergangenheit bei Kursen um 160 je Dollar mit Dollarverkäufen gestützt, deshalb gilt diese Marke als Warnschwelle."
+        "erklaerung": "Kauf oder Verkauf der eigenen Währung durch Finanzministerium oder Notenbank, um den Kurs zu beeinflussen. In Japan entscheidet das Finanzministerium, die BoJ führt aus; zuletzt wurde bei rund 160 Yen je Dollar eingegriffen."
       },
       {
-        "begriff": "Continuing Resolution (Übergangshaushalt)",
-        "erklaerung": "Gesetz, das die US-Bundesbehörden vorübergehend auf dem bisherigen Ausgabenniveau finanziert, wenn der Kongress die zwölf regulären Haushaltsgesetze nicht rechtzeitig beschließt. Läuft sie ohne Anschlussregelung aus, droht ein Government Shutdown."
+        "begriff": "Zinsdifferenz und Carry Trade",
+        "erklaerung": "Anleger leihen sich Geld in einer Niedrigzinswährung (Yen) und legen es in einer Hochzinswährung (Dollar) an. Je größer der Zinsabstand, desto stärker der Druck auf die Niedrigzinswährung – bis eine Intervention oder Zinswende den Trade abrupt umkehrt."
       },
       {
-        "begriff": "Section 301",
-        "erklaerung": "Vorschrift des US-Handelsgesetzes von 1974, nach der der Handelsbeauftragte (USTR) gegen „unfaire“ Handelspraktiken anderer Länder Zölle verhängen kann. Sie braucht keine Zustimmung des Kongresses und ist die Grundlage der neu vorgeschlagenen Zölle gegen die EU und 13 weitere Partner."
+        "begriff": "Kriegsrisikoprämie (War Risk Premium)",
+        "erklaerung": "Zuschlag, den Seeversicherer für Fahrten durch Konfliktgebiete verlangen, meist in Prozent des Schiffswerts je Durchfahrt. Steigt er, werden Fracht und Öl teurer, auch wenn die physische Menge noch fließt."
       },
       {
-        "begriff": "Frontmonat und Rollover",
-        "erklaerung": "Der Frontmonat ist der nächstfällige Terminkontrakt, auf den sich Ölpreisangaben meist beziehen. Mit dem Verfall des Brent-Januarkontrakts am 30.11. springt die Notierung auf den Februar – der angezeigte Preis fällt dadurch um rund 5 $, ohne dass sich der Markt bewegt."
+        "begriff": "Value Investing",
+        "erklaerung": "Anlagestil, der Aktien unter ihrem inneren Wert kauft – begründet von Benjamin Graham, berühmt gemacht von Warren Buffett. Kern ist die Sicherheitsmarge: der Abstand zwischen Kaufpreis und geschätztem Unternehmenswert."
+      },
+      {
+        "begriff": "A- und B-Aktien",
+        "erklaerung": "Aktiengattungen mit unterschiedlichen Rechten. Bei Berkshire hat eine A-Aktie (rund 860.000 $) 1.500-mal den wirtschaftlichen Anspruch einer B-Aktie, aber 10.000-mal deren Stimmrecht; Buffett sicherte sich so die Kontrolle."
+      },
+      {
+        "begriff": "Guidance (Ausblick)",
+        "erklaerung": "Prognose eines Unternehmens für Umsatz und Gewinn des nächsten Quartals oder Jahres. Weil Kurse die Zukunft handeln, fällt eine Aktie oft trotz übertroffener Zahlen, wenn die Guidance unter den Erwartungen liegt – wie gestern bei Okta."
+      },
+      {
+        "begriff": "ADP-Beschäftigungsbericht",
+        "erklaerung": "Monatliche Schätzung der privaten US-Beschäftigung auf Basis von Lohnabrechnungsdaten des Dienstleisters ADP, zwei Tage vor dem offiziellen Arbeitsmarktbericht. Er weicht häufig deutlich ab und gilt daher nur als grober Indikator."
       }
     ],
     "literatur": [
       {
-        "titel": "Harmonised Index of Consumer Prices (HICP) – Methodik und Daten",
-        "autor": "Eurostat, laufend aktualisiert",
-        "url": "https://ec.europa.eu/eurostat/web/hicp",
-        "warum": "Primärquelle zur heutigen Schnellschätzung: wie der HVPI berechnet wird und welche Gewichte Energie, Dienstleistungen und Waren haben."
+        "titel": "Berkshire Hathaway Shareholder Letters (1977–2025)",
+        "autor": "Warren E. Buffett, Berkshire Hathaway",
+        "url": "https://www.berkshirehathaway.com/letters/letters.html",
+        "warum": "Buffetts Aktionärsbriefe sind die beste Primärquelle zu Kapitalallokation, Versicherungs-Float und Unternehmensbewertung."
       },
       {
-        "titel": "ISM Report On Business",
-        "autor": "Institute for Supply Management, monatlich",
-        "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
-        "warum": "Original des heute um 16 Uhr erscheinenden Industrie-Index mit allen Teilindizes und Kommentaren der Einkäufer."
+        "titel": "The Intelligent Investor",
+        "autor": "Benjamin Graham, 1949 (überarb. Ausgabe 2003 mit Kommentaren von Jason Zweig)",
+        "warum": "Das Buch, das Buffett als „das beste je geschriebene Buch über Geldanlage“ bezeichnete – Grundlage von Sicherheitsmarge und „Mr. Market“."
       },
       {
-        "titel": "Outlook for Economic Activity and Prices",
-        "autor": "Bank of Japan, vierteljährlich",
-        "url": "https://www.boj.or.jp/en/mopo/outlook/index.htm",
-        "warum": "Zeigt, mit welchen Inflations- und Wachstumsprognosen die BoJ ihre Zinsschritte begründet – Hintergrund zu Uedas Signal für Dezember."
+        "titel": "Foreign Exchange Intervention Operations",
+        "autor": "Ministry of Finance Japan, laufend aktualisiert",
+        "url": "https://www.mof.go.jp/english/policy/international_policy/reference/feio/index.html",
+        "warum": "Offizielle Daten zu allen japanischen Interventionen – zeigt, bei welchen Kursen und mit welchen Summen Tokio zuletzt eingegriffen hat."
       },
       {
-        "titel": "Clashing over Commerce: A History of US Trade Policy",
-        "autor": "Douglas A. Irwin, 2017 (University of Chicago Press)",
-        "warum": "Standardwerk zur Geschichte der US-Zollpolitik bis zu Section 301 – hilfreich, um die neuen Zolldrohungen gegen die EU einzuordnen."
+        "titel": "World Oil Transit Chokepoints",
+        "autor": "U.S. Energy Information Administration (EIA)",
+        "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+        "warum": "Erklärt, wie viel Öl durch Hormus, Bab al-Mandab und Suez fließt und welche Ausweichrouten es gibt."
       }
     ]
   },
   "energie": {
-    "stand": "01.12. 18:03",
+    "stand": "02.12. 05:16",
     "oel": {
-      "lage": "Brent (Februar) stieg am 1.12. bis zum Abend auf rund 94,85 $, fast 5 % über dem Vortag, nachdem Irans Revolutionsgarden Minentreffer bei Tankern nahe Hormus meldeten (unbestätigt) und die Houthis saudische Energieanlagen angriffen. Im November hatte Brent knapp 19 % verloren; die von der IEA erwartete Überversorgung und die auf Juni vertagte OPEC+-Quotenentscheidung begrenzen den Anstieg.",
+      "lage": "Brent (Februar) schloss am 1.12. bei 94,79 $ (+4,35 $), WTI bei 86,41 $, nachdem Irans Revolutionsgarden drei Minentreffer bei Tankern an der Straße von Hormus meldeten und Houthi-Raketen über Saudi-Arabien abgefangen wurden; in Asien hielt sich Brent über 94 $. Trump schloss ein Abkommen mit Iran vorerst aus, Iran öffnet Hormus nicht vor Ende der US-Blockade – das für 2027 erwartete Überangebot tritt in den Hintergrund.",
       "foerderung": [
         {
           "land": "USA",
@@ -7208,11 +7327,11 @@
       }
     },
     "gas": {
-      "lage": "TTF fiel am 27.11. um 6,2 % auf 82,20 €/MWh, weil mildere Prognosen und mehr Wind erwartet wurden, zog am Montag laut LSEG-Daten aber wieder um knapp 3 % an. Die EU-Speicher waren am 27.11. nur zu 66 % gefüllt (Deutschland rund 54 %), Katar liefert weiter nur etwa halb so viel LNG wie vor dem Krieg; ab Januar gilt das EU-Importverbot für russisches Gas.",
+      "lage": "TTF gab am 1.12. um rund 2 % auf etwa 83,4 €/MWh nach, weil US-Spot-LNG wegen des Rekord-Preisabstands zu Asien verstärkt nach Europa fließt – der Preis liegt aber rund dreimal so hoch wie vor einem Jahr. Die EU-Speicher sind nur noch zu rund 65 % gefüllt (Fünfjahresschnitt rund 84–86 %, Deutschland rund 53 %), Katar hat die Force Majeure für einzelne Ladungen bis Ende Dezember verlängert.",
       "ttf": {
-        "wert": 82.2,
-        "datum": "27.11.",
-        "veraenderung": -6.2
+        "wert": 83.38,
+        "datum": "01.12.",
+        "veraenderung": -2.1
       },
       "speicher": {
         "eu": 66.0,
@@ -7263,19 +7382,19 @@
       "quelle": "Ember, BDEW/ZSW"
     },
     "routen": {
-      "stand": "30.11.",
+      "stand": "02.12.",
       "quelle": "EIA (Normalwerte H1 2025), Kpler, IMF PortWatch",
       "liste": [
         {
           "route": "Straße von Hormus",
           "normal": "20,9 Mio. b/d",
-          "lage": "Stark eingeschränkt: ca. 9,3 Mio. b/d (Kpler, 7 Tage bis 24.11., rund 54 % der Vorkriegsmenge), US-Blockade iranischer Häfen, Minen",
+          "lage": "Stark eingeschränkt: ca. 9,3 Mio. b/d (Kpler, 7 Tage bis 24.11., rund 54 % der Vorkriegsmenge), US-Blockade iranischer Häfen; Iran meldet am 1.12. drei Minentreffer, UKMTO zählte im November mind. 17 getroffene Tanker",
           "status": "rot"
         },
         {
           "route": "Bab el-Mandeb / Rotes Meer",
           "normal": "ca. 5 Mio. b/d",
-          "lage": "Houthi-Angriffe auf Dschidda und Warnung an Reedereien vor saudischen Rotmeerhäfen; Tankerverkehr −36 % ggü. Vorjahr",
+          "lage": "Houthis greifen Saudi-Arabien mit Raketen und Drohnen an und warnen Reedereien vor saudischen Rotmeerhäfen; Tankerverkehr −36 % ggü. Vorjahr",
           "status": "gelb"
         },
         {
@@ -7365,13 +7484,17 @@
       "quelle": "UBA, EEA, UNFCCC-NDCs, Climate Action Tracker; Stände gerundet"
     },
     "eua": {
-      "wert": 82.43,
-      "datum": "26.11."
+      "wert": 84.05,
+      "datum": "01.12."
     },
     "termine": [
       {
         "datum": "02.12.",
-        "was": "EIA-Wochenbericht US-Öllager"
+        "was": "EIA-Wochenbericht US-Öllager (16:30 Uhr, Konsens Rohöl +1,0 Mio. Barrel)"
+      },
+      {
+        "datum": "04.12.",
+        "was": "Konferenz von Frankreich und Großbritannien zur russischen Schattenflotte"
       },
       {
         "datum": "09.12.",
@@ -7397,38 +7520,51 @@
     "news": [
       {
         "tag": "Öl",
-        "titel": "Brent springt fast 5 % auf rund 94,85 $ – Minentreffer bei Hormus und Houthi-Angriffe",
-        "warum": "Nach dem stärksten Monatsverlust seit Jahren kehrt die Risikoprämie zurück; Tanker meiden zunehmend die Golfroute.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html",
-        "zeit": "01.12., 17:55",
-        "medien": [
-          "Handelsblatt",
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "Brent-Januar verfällt bei 95,66 $, Februar bei 90,44 $ – Monatsminus knapp 19 %",
-        "warum": "Der Kontraktwechsel senkt die Notierung; Überangebot 2027 steht gegen das Hormus-Risiko.",
-        "quelle": "Eurasia Business News",
-        "url": "https://eurasiabusinessnews.com/2026/12/01/u-s-stock-market-today-november-30-2026-nasdaq-leads-as-tech-rally-rolls-on-oil-at-84-and-gold-at-3665/",
-        "zeit": "01.12., 00:51",
+        "titel": "Iran meldet drei Minentreffer bei Tankern in Hormus – Brent schließt bei 94,79 $",
+        "warum": "Die Risikoprämie kehrt zurück, solange weder Blockade noch Sperrung von Hormus enden.",
+        "quelle": "Asharq Al-Awsat",
+        "url": "https://english.aawsat.com/world/5347654-iran-says-three-tankers-hit-naval-mines-near-strait-hormuz",
+        "zeit": "01.12., 13:06",
         "medien": [
           "Reuters",
-          "Eurasia Business News"
+          "CBS News",
+          "Washington Times"
         ]
       },
       {
-        "tag": "Hormus",
-        "titel": "CENTCOM zerstört iranisches Drohnenboot vor dem Minenlegen",
-        "warum": "Minen bleiben die größte Gefahr für Tanker in der Meerenge.",
-        "quelle": "Gulf News",
-        "url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596",
-        "zeit": "30.11.",
+        "tag": "Gas",
+        "titel": "TTF fällt um 2,1 % auf rund 83 €/MWh – LNG-Arbitrage lenkt US-Ladungen nach Europa",
+        "warum": "Der Preisabstand Europa–Asien ist so hoch wie seit vier Jahren nicht; das entlastet die knappen EU-Speicher.",
+        "quelle": "FinScans",
+        "url": "https://finscans.com/news/2026/12/01/dutch-ttf-gas-price-slips-21-to-91-as-lng-arbitrage-favors",
+        "zeit": "01.12., 14:30",
         "medien": [
-          "Gulf News",
-          "AFP"
+          "Reuters",
+          "Bloomberg"
+        ]
+      },
+      {
+        "tag": "Gas",
+        "titel": "EU-Gasspeicher nur noch zu 66 % gefüllt – 20 Punkte unter dem saisonalen Schnitt",
+        "warum": "Der niedrigste Stand vor dem Winter seit 2013; ein kalter Januar könnte die Versorgung eng machen.",
+        "quelle": "Power Trading News Europe",
+        "url": "https://electricity.trade/eu-gas-storage-falls-to-66-20-points-below-seasonal-norm/",
+        "zeit": "30.11., 10:46",
+        "medien": [
+          "Reuters",
+          "Bloomberg"
+        ]
+      },
+      {
+        "tag": "Politik",
+        "titel": "Spritpreisdeckel ab Januar: Reiches zweiter Entwurf mit Margen bis 20 Cent",
+        "warum": "Analysen erwarten kaum Entlastung; SPD und Finanzministerium fordern Änderungen.",
+        "quelle": "Tagesspiegel",
+        "url": "https://www.tagesspiegel.de/politik/spritpreisdeckel-20-auch-reiches-neuer-entwurf-ware-wohl-weitgehend-wirkungslos-16319544.html",
+        "zeit": "25.11., 12:06",
+        "medien": [
+          "Tagesspiegel",
+          "Handelsblatt"
         ]
       },
       {
@@ -7443,27 +7579,15 @@
         ]
       },
       {
-        "tag": "Gas",
-        "titel": "EU-Gasspeicher nur noch zu 66 % gefüllt, TTF fällt in der Woche auf 26,7 $/MMBtu",
-        "warum": "Rund 22 % unter dem Fünfjahresmittel; schwache Asien-Nachfrage und mehr Katar-LNG entlasten kurzfristig.",
-        "quelle": "Global LNG Hub",
-        "url": "https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-30-november-2026/",
-        "zeit": "30.11., 07:19",
+        "tag": "Öl",
+        "titel": "Brent-Januar verfällt bei 95,66 $, Februar bei 90,44 $ – Monatsminus knapp 19 %",
+        "warum": "Der Kontraktwechsel senkt die Notierung; Überangebot 2027 steht gegen das Hormus-Risiko.",
+        "quelle": "Eurasia Business News",
+        "url": "https://eurasiabusinessnews.com/2026/12/01/u-s-stock-market-today-november-30-2026-nasdaq-leads-as-tech-rally-rolls-on-oil-at-84-and-gold-at-3665/",
+        "zeit": "01.12., 00:51",
         "medien": [
-          "Global LNG Hub",
-          "JOGMEC"
-        ]
-      },
-      {
-        "tag": "Gas",
-        "titel": "TTF fällt um 6,2 % auf 82 €/MWh – mildere Wetterprognosen",
-        "warum": "Speicher weit unter Normalniveau machen den Markt anfällig für Kälteeinbrüche.",
-        "quelle": "aktiencheck.de",
-        "url": "https://aktiencheck.de/artikel/gaspreis-ttf-faellt-um-6-prozent-auf-82-euro-doch-europas-speicher-sind-nur-zu",
-        "zeit": "27.11., 14:22",
-        "medien": [
-          "aktiencheck.de",
-          "dpa"
+          "Reuters",
+          "Eurasia Business News"
         ]
       },
       {
