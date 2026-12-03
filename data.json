@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "03.12.2026, 17:03 Uhr",
+  "aktualisiert": "03.12.2026, 18:05 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -480,7 +480,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "03.12., 05:40 Uhr",
+      "stand": "03.12., 18:05 Uhr",
       "termine": [
         {
           "zeit": "2026-12-02T07:00:00+01:00",
@@ -549,7 +549,9 @@
           "was": "Kroger und Dollar General: Quartalszahlen",
           "prognose": "EPS 1,16 $ / 1,40 $",
           "vorher": null,
-          "ist": null
+          "ist": "1,23 $ / 1,49 $",
+          "abweichung": "hoeher",
+          "lesart": "Beide über Konsens: Kroger hebt die EPS-Prognose auf 5,20–5,35 $ und legt 2 Mrd. $ Rückkäufe auf, aber flächenbereinigte Umsätze nur +0,1 %; Dollar General verfehlt mit 11,1 Mrd. $ Umsatz knapp die Erwartung, hebt aber die EPS-Prognose auf 7,90–8,00 $."
         },
         {
           "zeit": "2026-12-03T22:00:00+01:00",
@@ -6204,7 +6206,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 03.12., 12:03 Uhr",
+    "stand": "Stand 03.12., 18:05 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -6340,8 +6342,19 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Russland greift Kyjiw seit dem 1.12. auch bei Tag mit Strahldrohnen an (2.12.: mindestens acht Tote), dazu Raketenschläge auf Charkiw und Saporischschja. An der Front verstärkt Russland den Druck bei Saporischschja, Selenskyj meldet nach Besuchen an Gefechtsständen örtliche Erfolge. Diplomatisch prüft die NATO Polens Vorschlag, russische Raketen über der Ukraine abzufangen.",
+        "lage": "Russland greift Kyjiw seit dem 1.12. auch bei Tag an, am 3.12. traf es direkt ein Einkaufszentrum (vier Tote); binnen drei Tagen starben mindestens 33 Zivilisten, dazu Raketenschläge auf Charkiw und Saporischschja. An der Front verstärkt Russland den Druck bei Saporischschja, Selenskyj meldet nach Besuchen an Gefechtsständen örtliche Erfolge. Diplomatisch prüft die NATO Polens Vorschlag, russische Raketen über der Ukraine abzufangen.",
         "meldungen": [
+          {
+            "tag": "Luftkrieg",
+            "titel": "Dritter Tagesangriff in Folge: Direkter Treffer auf Einkaufszentrum in Kyjiw, vier Tote und zwölf Verletzte",
+            "warum": "Binnen drei Tagen starben in der Ukraine mindestens 33 Zivilisten; Russland setzt die Tagesangriffe auf die Hauptstadt fort, während die NATO über das Abfangen russischer Raketen berät.",
+            "quelle": "AP",
+            "url": "https://www.ksat.com/business/2026/12/03/a-third-straight-day-of-russian-daylight-strikes-kills-4-at-kyiv-shopping-mall/",
+            "zeit": "03.12.",
+            "medien": [
+              "AP"
+            ]
+          },
           {
             "tag": "Luftkrieg",
             "titel": "Kyjiw: 35 Strahldrohnen am Tag, mindestens acht Tote und über 50 Verletzte",
@@ -6389,18 +6402,6 @@
               "Kyiv Independent",
               "Reuters",
               "AP"
-            ]
-          },
-          {
-            "tag": "Verluste",
-            "titel": "Ukraine meldet Rekord: 68.104 russische Verluste im November",
-            "warum": "Laut Generalstab „ein Regiment pro Tag“ – Angaben nicht unabhängig geprüft, aber Hinweis auf sehr verlustreiche Offensiven.",
-            "quelle": "Kyiv Independent",
-            "url": "https://kyivindependent.com/one-regiment-a-day-russia-suffers-record-troop-losses-in-november-ukraine-says/",
-            "zeit": "01.12., 10:59",
-            "medien": [
-              "Kyiv Independent",
-              "Reuters"
             ]
           }
         ]
@@ -6970,7 +6971,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "03.12., 17:03 Uhr",
+    "stand": "03.12., 18:05 Uhr",
     "saetze": [
       {
         "tag": "Krypto",
