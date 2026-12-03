@@ -62,3 +62,6 @@
 [data-theme="light"] svg [stroke="#f85149"],[data-theme="light"] svg [stroke="rgb(248,81,73)"]{stroke:#c8312b}
 [data-theme="light"] svg [fill="#3fb950"],[data-theme="light"] svg [fill="rgb(63,185,80)"]{fill:#1a7f37}
 [data-theme="light"] svg [fill="#f85149"],[data-theme="light"] svg [fill="rgb(248,81,73)"]{fill:#c8312b}
+[data-theme="light"] .dl-st.st-klage,[data-theme="light"] .dl-st.st-geplatzt{background:rgba(200,49,43,.12)}
+[data-theme="light"] .dl-st.st-abgeschlossen{background:rgba(26,127,55,.12)}
+[data-theme="light"] .dl-st.st-pruefung{background:rgba(183,121,31,.15)}

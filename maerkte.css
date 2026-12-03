@@ -56,3 +56,28 @@
 .wq{display:flex;gap:6px;align-items:baseline;font:12px var(--f-data);font-variant-numeric:tabular-nums;white-space:nowrap}
 .wq-c{border-radius:3px;padding:0 4px}
 .wq-c.up{background:rgba(63,185,80,.13)}.wq-c.dn{background:rgba(248,81,73,.13)}
+
+/* M&A & Deals */
+.deals{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px}
+.deals>li{display:grid;gap:3px;padding:10px 0;border-top:1px solid var(--line);min-width:0}
+.deals>li:nth-child(-n+2){border-top:0;padding-top:2px}
+.deals .empty{color:var(--muted)}
+.dl-top{display:flex;align-items:center;flex-wrap:wrap;gap:4px 6px;font:11px var(--f-data);color:var(--muted)}
+.dl-top .tag{margin-right:0}
+.dl-st{border-radius:3px;padding:0 5px;background:var(--panel2);color:var(--fg)}
+.dl-st.st-klage,.dl-st.st-geplatzt{background:rgba(248,81,73,.16)}
+.dl-st.st-abgeschlossen{background:rgba(63,185,80,.14)}
+.dl-st.st-pruefung{background:rgba(210,153,34,.18)}
+.dl-d{margin-left:auto}
+.dl-h{font-size:14.5px;line-height:1.3}
+.dl-h b{font-weight:600}
+.dl-arr{color:var(--muted)}
+.dl-v{font:12.5px var(--f-data);margin-left:8px;white-space:nowrap}
+.dl-k{font-size:12.5px;color:var(--muted)}
+.dl-w{font-size:13px}
+.dl-w::before{content:"Wirkung: ";color:var(--muted)}
+.dl-f{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-top:2px}
+.dl-a{display:inline-flex;gap:6px;align-items:baseline;font-size:12.5px;font-weight:600}
+.dl-a .wq{font-weight:400}
+.dl-f .src{margin:0 0 0 auto}
+@media (max-width:900px){.deals{grid-template-columns:1fr}.deals>li:nth-child(2){border-top:1px solid var(--line);padding-top:10px}}
