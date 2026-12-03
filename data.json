@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "03.12.2026, 15:03 Uhr",
+  "aktualisiert": "03.12.2026, 17:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -18,22 +18,36 @@
       },
       {
         "tag": "Konjunktur",
-        "titel": "US-Erstanträge fallen auf 181.000 – tiefster Stand seit 1969, Konsens 193.000",
-        "warum": "Der Arbeitsmarkt bleibt eng und festigt die erwartete Fed-Erhöhung am 9.12.; am Freitag folgt der Arbeitsmarktbericht.",
-        "quelle": "Reuters",
-        "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579",
-        "zeit": "03.12.",
+        "titel": "ISM-Dienstleistungsindex steigt auf 55,8 – Konsens 54,5, Auftragseingang 61,9",
+        "warum": "Nach den Erstanträgen der zweite starke Datenpunkt des Tages; er bestätigt die erwartete Fed-Erhöhung, der sinkende Preisindex (68,5) dämpft aber die Sorge vor einem 50-bp-Schritt.",
+        "quelle": "ISM",
+        "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
+        "zeit": "03.12., 16:00",
         "medien": [
           "Reuters",
-          "Bloomberg"
+          "Bloomberg",
+          "CNBC"
         ]
       },
       {
         "tag": "Aktien",
-        "titel": "US-Futures rund 1 % im Minus – Nvidia vorbörslich −2,6 % vor Huangs Senatsanhörung, Salesforce −9 %",
-        "warum": "Krypto-Ausverkauf, Software-Schwäche und die Anhörung zu Chinaexporten bremsen die Rekordjagd des Dow nach sieben Gewinntagen.",
+        "titel": "Wall Street eröffnet schwächer: Dow −0,9 %, Nvidia −3,3 % bei Huangs Senatsanhörung, Cybersecurity-Aktien +7 bis 10 %",
+        "warum": "Die NSA-Warnung trifft Krypto und Chipwerte, Sicherheitsanbieter profitieren; VIX steigt auf gut 20, Gold +2,4 %.",
+        "quelle": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html",
+        "zeit": "03.12., 14:53",
+        "medien": [
+          "Reuters",
+          "Bloomberg",
+          "CNBC"
+        ]
+      },
+      {
+        "tag": "Konjunktur",
+        "titel": "US-Erstanträge fallen auf 181.000 – tiefster Stand seit 1969, Konsens 193.000",
+        "warum": "Der Arbeitsmarkt bleibt eng und festigt die erwartete Fed-Erhöhung am 9.12.; am Freitag folgt der Arbeitsmarktbericht.",
         "quelle": "Reuters",
-        "url": "https://investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926",
+        "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579",
         "zeit": "03.12.",
         "medien": [
           "Reuters",
@@ -48,9 +62,9 @@
         "url": "https://ca.investing.com/news/stock-market-news/salesforce-q3-fy27-slides-record-results-ai-surge-shares-sink-on-outlook-93CH-4991895",
         "zeit": "03.12., 00:40",
         "medien": [
-          "Investing.com",
-          "Yahoo Finance",
-          "Benzinga"
+          "Reuters",
+          "Bloomberg",
+          "CNBC"
         ]
       },
       {
@@ -61,9 +75,9 @@
         "url": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html",
         "zeit": "02.12., 23:00",
         "medien": [
-          "Yahoo Finance",
-          "Investing.com",
-          "Benzinga"
+          "Reuters",
+          "Bloomberg",
+          "CNBC"
         ]
       },
       {
@@ -81,27 +95,15 @@
       },
       {
         "tag": "Devisen",
-        "titel": "Katayama und Bessent sprechen heute über den Yen – Dollar fällt vom Viermonatshoch 161,47 auf rund 160,7",
-        "warum": "Ein Gespräch auf Ministerebene gilt als möglicher Vorbote einer abgestimmten Intervention wie am 31. Juli.",
-        "quelle": "Reuters",
-        "url": "https://investing.com/news/economy-news/japans-katayama-us-treasurys-bessent-to-hold-online-meeting-on-thursday-source-says-5062989",
-        "zeit": "03.12.",
+        "titel": "Katayama kündigt nach Gespräch mit Bessent „entschlossenes Handeln“ beim Yen an",
+        "warum": "Die Abstimmung mit Washington macht eine Intervention wie am 31. Juli glaubwürdiger; USD/JPY fiel schon vorab von 161,47 auf rund 160,3.",
+        "quelle": "FXStreet",
+        "url": "https://www.fxstreet.com/news/japans-katayama-signals-bold-fx-action-after-talks-with-bessent-202612031457",
+        "zeit": "03.12., 15:57",
         "medien": [
           "Reuters",
           "Investing.com",
           "FXStreet"
-        ]
-      },
-      {
-        "tag": "Aktien",
-        "titel": "DAX 0,4 % fester bei 25.898 Punkten – Salesforce-Ausblick drückt SAP, Daimler Truck +4 %",
-        "warum": "Die Erholung hält, getragen von starken deutschen Dienstleister-Daten (PMI 55,1); Software-Werte bleiben nach Salesforce unter Druck.",
-        "quelle": "Dow Jones Newswires",
-        "url": "https://www.finanzen.net/nachricht/aktien/maerkte-europa-etwas-fester-salesforce-ausblick-drueckt-auf-sap-16099904",
-        "zeit": "03.12., 10:30",
-        "medien": [
-          "Dow Jones Newswires",
-          "dpa"
         ]
       }
     ],
@@ -382,7 +384,7 @@
       ]
     },
     "kalender": {
-      "stand": "03.12., 15:03 Uhr",
+      "stand": "03.12., 17:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-02T11:00:00+01:00",
@@ -424,7 +426,9 @@
           "was": "ISM Einkaufsmanager Dienste (Nov.)",
           "prognose": "54,5",
           "vorher": "54,5",
-          "ist": null
+          "ist": "55,8",
+          "abweichung": "hoeher",
+          "lesart": "Kräftige Nachfrage (Auftragseingang 61,9) stützt die Fed-Erhöhung am 9.12.; der Preisindex fiel aber auf 68,5, die Beschäftigung auf 48,9."
         },
         {
           "zeit": "2026-12-04T14:30:00+01:00",
@@ -6966,19 +6970,25 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "03.12., 15:03 Uhr",
+    "stand": "03.12., 17:03 Uhr",
     "saetze": [
       {
         "tag": "Krypto",
-        "text": "Bitcoin stürzt um 11 bis 14 % auf rund 52.000 $ und damit auf den tiefsten Stand seit August 2024, nachdem die NSA Betreiber von Sicherheitssystemen wegen KI-Erkenntnissen zu sofortigem Umstieg auf Post-Quanten-Kryptografie drängte; US-Futures liegen rund 1 % im Minus, Coinbase und Strategy brechen ein, Nvidia fällt vorbörslich 2,6 % vor Huangs Senatsanhörung.",
+        "text": "Bitcoin stürzt um rund 11 % auf etwa 53.000 $ und damit auf den tiefsten Stand seit August 2024, nachdem die NSA wegen KI-Erkenntnissen zum sofortigen Umstieg auf Post-Quanten-Kryptografie drängte; die Wall Street eröffnet schwächer (Dow −0,9 %, S&P 500 −0,7 %, Nasdaq −0,6 %), Nvidia verliert 3,3 % während Huangs Senatsanhörung, Cybersecurity-Aktien steigen 7 bis 10 %.",
         "quelle": "CoinDesk",
         "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
       },
       {
         "tag": "Daten",
-        "text": "Die US-Erstanträge auf Arbeitslosenhilfe fielen um 14:30 Uhr auf 181.000 (Konsens 193.000, Vorwoche 191.000), den tiefsten Stand seit 1969 – das stützt die am 9.12. fast sicher eingepreiste Fed-Erhöhung um 25 bp; um 16 Uhr folgt der ISM-Dienstleistungsindex (Konsens 54,5), am Freitag der Arbeitsmarktbericht (Konsens 90.000).",
-        "quelle": "Reuters",
-        "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579"
+        "text": "Doppelt starke US-Daten: Die Erstanträge fielen auf 181.000 (Konsens 193.000), den tiefsten Stand seit 1969, und der ISM-Dienstleistungsindex stieg um 16 Uhr auf 55,8 (Konsens 54,5) mit Auftragseingang 61,9 – das zementiert die Fed-Erhöhung um 25 bp am 9.12.; am Freitag um 14:30 Uhr folgt der Arbeitsmarktbericht (Konsens 90.000).",
+        "quelle": "ISM",
+        "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html"
+      },
+      {
+        "tag": "Zinsen",
+        "text": "Nach dem Online-Gespräch mit US-Finanzminister Bessent kündigt Japans Finanzministerin Katayama „entschlossenes Handeln“ am Devisenmarkt an, beide wollen sich mit hoher Dringlichkeit eng abstimmen; der Dollar war schon vorab vom Viermonatshoch bei 161,47 auf rund 160,3 Yen gefallen – eine abgestimmte Intervention wie am 31. Juli wird wahrscheinlicher.",
+        "quelle": "FXStreet",
+        "url": "https://www.fxstreet.com/news/japans-katayama-signals-bold-fx-action-after-talks-with-bessent-202612031457"
       },
       {
         "tag": "Unternehmen",
@@ -6987,23 +6997,17 @@
         "url": "https://ca.investing.com/news/stock-market-news/salesforce-q3-fy27-slides-record-results-ai-surge-shares-sink-on-outlook-93CH-4991895"
       },
       {
-        "tag": "Zinsen",
-        "text": "Japans Finanzministerin Katayama spricht seit etwa 15 Uhr online mit US-Finanzminister Bessent über den schwachen Yen; schon vorab fiel der Dollar vom Viermonatshoch bei 161,47 auf rund 160,3 Yen – die Gefahr einer abgestimmten Intervention wie am 31. Juli steigt.",
-        "quelle": "Reuters",
-        "url": "https://investing.com/news/economy-news/japans-katayama-us-treasurys-bessent-to-hold-online-meeting-on-thursday-source-says-5062989"
-      },
-      {
         "tag": "Energie",
-        "text": "Brent gibt nach drei Gewinntagen (Schluss 95,43 $) am Donnerstagvormittag um 0,9 % auf 94,51 $ nach, obwohl Irans Revolutionsgarden einen weiteren Minentreffer eines Tankers in Hormus melden und Teheran mit Angriffen auf Energieanlagen der Region droht; die US-Ölreserve liegt auf dem tiefsten Stand seit 1982.",
-        "quelle": "Reuters",
-        "url": "https://www.business-standard.com/amp/markets/commodities/oil-extends-rally-as-fresh-attacks-on-hormuz-shipments-raise-supply-fears-126120201364_1.html"
+        "text": "Öl rutscht am Nachmittag deutlich ab: WTI fällt um 2,4 % auf rund 85 $, Brent auf etwa 92 $ (Schluss Mittwoch 95,43 $), obwohl Iran einen weiteren Minentreffer eines Tankers in Hormus meldet – steigende US-Lager und der Risikoabbau an den Märkten wiegen schwerer; die US-Ölreserve liegt auf dem tiefsten Stand seit 1982.",
+        "quelle": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"
       }
     ],
     "details": [
       {
         "tag": "Krypto",
-        "titel": "NSA-Warnung zu Verschlüsselung: Bitcoin auf Zweijahrestief, US-Futures im Minus",
-        "text": "Die NSA forderte am Mittwoch die Betreiber nationaler Sicherheitssysteme auf, den Wechsel zu Post-Quanten-Kryptografie „sofort zu beschleunigen“, und verwies auf nicht näher genannte Erkenntnisse führender KI-Unternehmen. Cloudflare-Chef Matthew Prince riet, alles als betroffen anzusehen, was RSA- oder Elliptische-Kurven-Kryptografie nutzt – also auch das Signaturverfahren von Bitcoin. Eine gemeinsame Erklärung von NSA, CISA und Weißem Haus betont zwar, es gebe keine unmittelbare und breite Bedrohung.\n\nDer Kryptomarkt reagierte trotzdem heftig: Bitcoin fiel am Donnerstag zeitweise um 11 bis 14 % auf rund 52.000 $, den tiefsten Stand seit August 2024, Ether verlor 7 bis 8 % auf gut 1.500 $; laut CoinGlass wurden binnen 24 Stunden gehebelte Positionen von rund 1,8 Mrd. $ aufgelöst. Die Verunsicherung schwappte auf Aktien über: US-Futures lagen am Nachmittag rund 1 % im Minus, Coinbase und Strategy brachen vorbörslich ein, Nvidia verlor 2,6 % vor der öffentlichen Anhörung von Jensen Huang im Bankenausschuss des Senats (China-Exporte, Spionagevorwurf gegen eine Bekannte).",
+        "titel": "NSA-Warnung zu Verschlüsselung: Bitcoin auf Zweijahrestief, Wall Street im Minus",
+        "text": "Die NSA forderte am Mittwoch die Betreiber nationaler Sicherheitssysteme auf, den Wechsel zu Post-Quanten-Kryptografie „sofort zu beschleunigen“, und verwies auf nicht näher genannte Erkenntnisse führender KI-Unternehmen. Cloudflare-Chef Matthew Prince riet, alles als betroffen anzusehen, was RSA- oder Elliptische-Kurven-Kryptografie nutzt – also auch das Signaturverfahren von Bitcoin. Eine gemeinsame Erklärung von NSA, CISA und Weißem Haus betont zwar, es gebe keine unmittelbare und breite Bedrohung.\n\nDer Kryptomarkt reagierte trotzdem heftig: Bitcoin fiel am Donnerstag zeitweise um 11 bis 14 % auf rund 52.000 $, den tiefsten Stand seit August 2024 (seit Jahresbeginn rund −40 %), Ether verlor 7 bis 8 %; laut CoinGlass wurden binnen 24 Stunden gehebelte Positionen von rund 1,8 Mrd. $ aufgelöst. Die Wall Street eröffnete schwächer: Dow −0,9 %, S&P 500 −0,7 %, Nasdaq −0,6 %, der Volatilitätsindex VIX stieg auf gut 20, Gold legte 2,4 % zu. Coinbase, Strategy und Circle verloren vorbörslich 12 bis 15 %, CrowdStrike, Palo Alto und Cloudflare gewannen 7 bis 10 %. Nvidia fiel um 3,3 %, während Jensen Huang im Bankenausschuss des Senats versicherte, Nvidia habe nicht wissentlich Chips nach China umgeleitet, und Schmuggel unterbinden will.",
         "wirkung": [
           {
             "markt": "Bitcoin",
@@ -7023,17 +7027,17 @@
           {
             "markt": "S&P 500 / Nasdaq",
             "richtung": "faellt",
-            "warum": "Futures rund 1 % im Minus; Nvidia-Anhörung und Krypto-Ausverkauf belasten die Tech-Schwergewichte."
+            "warum": "Die Indizes eröffneten 0,6 bis 0,9 % tiefer; Nvidia-Anhörung, Krypto-Ausverkauf und die starken Daten (höhere Zinsen) belasten die Tech-Schwergewichte."
           }
         ],
-        "quelle": "CoinDesk",
-        "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
-        "zeit": "03.12., 12:48"
+        "quelle": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html",
+        "zeit": "03.12., 14:53"
       },
       {
         "tag": "Daten",
-        "titel": "Erstanträge auf 57-Jahres-Tief – Fed-Erhöhung am 9.12. gilt als ausgemacht",
-        "text": "Die Zahl der Erstanträge auf Arbeitslosenhilfe fiel in der Woche bis 28. November auf 181.000 (Konsens 193.000, Vorwoche revidiert 191.000) und damit laut Reuters auf den tiefsten Stand seit 1969; der Vierwochenschnitt sank auf 194.000. Die fortgesetzten Anträge stiegen dagegen um 43.000 auf 1,73 Mio. – Entlassungen bleiben selten, wer arbeitslos ist, findet aber langsamer eine Stelle. Händler haben eine Fed-Erhöhung um 25 bp am 9.12. weitgehend eingepreist.\n\nIn Europa gab der DAX seine Vormittagsgewinne bis Mittag weitgehend wieder ab (rund 25.800 Punkte), SAP litt unter dem Salesforce-Ausblick, Daimler Truck war gefragt; der deutsche Dienstleister-PMI stieg im November auf 55,1. Um 16 Uhr folgt der ISM-Index für Dienstleister (Konsens 54,5), entscheidend ist der Arbeitsmarktbericht am Freitag um 14:30 Uhr (Konsens 90.000, Quote 4,1 %).",
+        "titel": "Erstanträge auf 57-Jahres-Tief, ISM-Dienste bei 55,8 – Fed-Erhöhung gilt als ausgemacht",
+        "text": "Die Zahl der Erstanträge auf Arbeitslosenhilfe fiel in der Woche bis 28. November auf 181.000 (Konsens 193.000, Vorwoche revidiert 191.000) und damit laut Reuters auf den tiefsten Stand seit 1969; der Vierwochenschnitt sank auf 194.000. Die fortgesetzten Anträge stiegen dagegen um 43.000 auf 1,73 Mio. – Entlassungen bleiben selten, wer arbeitslos ist, findet aber langsamer eine Stelle. Händler haben eine Fed-Erhöhung um 25 bp am 9.12. weitgehend eingepreist.\n\nUm 16 Uhr legte der ISM-Index für Dienstleister nach: 55,8 Punkte nach 54,5 im Oktober (Konsens 54,5). Der Auftragseingang sprang von 55,9 auf 61,9, der Preisindex fiel dagegen von 73,0 auf 68,5 und die Beschäftigungskomponente rutschte mit 48,9 unter die Wachstumsschwelle. Das Bild: Die Nachfrage ist kräftig, der Preisdruck lässt etwas nach, Firmen stellen aber zurückhaltend ein. Entscheidend ist nun der Arbeitsmarktbericht am Freitag um 14:30 Uhr (Konsens 90.000, Quote 4,1 %).",
         "wirkung": [
           {
             "markt": "US-Renditen 10 J.",
@@ -7043,7 +7047,7 @@
           {
             "markt": "Fed-Erhöhung 9.12. (+50 bp)",
             "richtung": "unsicher",
-            "warum": "Rund 12 % Wahrscheinlichkeit; erst ein Arbeitsmarktbericht deutlich über 90.000 oder ein ISM über 55 würde den großen Schritt wieder ins Spiel bringen."
+            "warum": "Der ISM über 55 hält den großen Schritt im Gespräch, der sinkende Preisindex spricht dagegen; ein Arbeitsmarktbericht deutlich über 90.000 würde die Wahrscheinlichkeit von zuletzt rund 12 % erhöhen."
           },
           {
             "markt": "Dollar",
@@ -7052,13 +7056,43 @@
           },
           {
             "markt": "DAX",
-            "richtung": "unsicher",
-            "warum": "Schwache US-Futures und Software-Schwäche belasten; hält die Marke von 25.700 Punkten, bleibt die Erholung intakt."
+            "richtung": "faellt",
+            "warum": "Schwache Wall Street, Krypto-Ausverkauf und steigende Zinserwartungen belasten zum Handelsschluss; im Blick bleibt die Marke von 25.700 Punkten."
           }
         ],
-        "quelle": "Reuters",
-        "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579",
-        "zeit": "03.12."
+        "quelle": "ISM",
+        "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
+        "zeit": "03.12., 16:00"
+      },
+      {
+        "tag": "Zinsen",
+        "titel": "Katayama nach Bessent-Gespräch: „Entschlossenes Handeln“ – Yen-Intervention rückt näher",
+        "text": "Der Dollar stieg am Mittwoch nach den robusten US-Daten auf ein Viermonatshoch von 161,47 Yen. Am Donnerstag sprach Finanzministerin Satsuki Katayama ab 15 Uhr MEZ online mit US-Finanzminister Scott Bessent. Danach kündigte sie „entschlossenes Handeln“ am Devisenmarkt an; beide Seiten vereinbarten, sich mit hoher Dringlichkeit eng abzustimmen. Schon die Ankündigung des Gesprächs hatte USD/JPY auf rund 160,3 gedrückt.\n\nZuletzt hatten Japan und die USA am 31. Juli gemeinsam am Devisenmarkt eingegriffen. Die Bank von Japan hat den Leitzins im September auf 1,25 % erhöht, BoJ-Chef Ueda stellte am Montag eine weitere Erhöhung zur Sitzung bis 18.12. in Aussicht. Die starken US-Daten vom Donnerstag (Erstanträge, ISM) halten den Zinsabstand jedoch groß, was den Yen weiter belastet.",
+        "wirkung": [
+          {
+            "markt": "USD/JPY",
+            "richtung": "faellt",
+            "warum": "Die ausdrückliche Rückendeckung aus Washington macht eine Intervention glaubwürdiger; der Zinsabstand zieht den Kurs ohne Eingriff aber wieder Richtung 161."
+          },
+          {
+            "markt": "Nikkei 225",
+            "richtung": "unsicher",
+            "warum": "Der schwache Yen stützt Exporteure; ein Interventionsschock würde den Index kurzfristig drücken."
+          },
+          {
+            "markt": "BoJ-Erhöhung 18.12.",
+            "richtung": "steigt",
+            "warum": "Der Yen-Druck macht eine Erhöhung auf 1,50 % wahrscheinlicher, weil sie den Zinsabstand verkleinert."
+          },
+          {
+            "markt": "EUR/USD",
+            "richtung": "seitwaerts",
+            "warum": "Bis zum Arbeitsmarktbericht am Freitag fehlt ein klarer Impuls; der Dollar bleibt durch die erwartete Fed-Erhöhung gestützt."
+          }
+        ],
+        "quelle": "FXStreet",
+        "url": "https://www.fxstreet.com/news/japans-katayama-signals-bold-fx-action-after-talks-with-bessent-202612031457",
+        "zeit": "03.12., 15:57"
       },
       {
         "tag": "Unternehmen",
@@ -7091,39 +7125,9 @@
         "zeit": "03.12., 00:40"
       },
       {
-        "tag": "Zinsen",
-        "titel": "Katayama trifft Bessent – Yen-Intervention rückt näher",
-        "text": "Der Dollar stieg am Mittwoch nach den robusten US-Daten der Vortage auf ein Viermonatshoch von 161,47 Yen. Finanzministerin Satsuki Katayama hatte schon am Morgen mit „entschlossenem Handeln“ gedroht; seit etwa 14 Uhr GMT (15 Uhr MEZ) spricht sie laut Reuters online mit US-Finanzminister Scott Bessent, Hauptthema ist die Yen-Schwäche. Allein die Ankündigung drückte USD/JPY unter 161, vor Beginn des Gesprächs lag der Kurs bei rund 160,3. Ein Ergebnis lag bei Redaktionsschluss noch nicht vor.\n\nZuletzt hatten Japan und die USA am 31. Juli gemeinsam am Devisenmarkt eingegriffen. Die Bank von Japan hat den Leitzins im September auf 1,25 % erhöht, BoJ-Chef Ueda stellte am Montag eine weitere Erhöhung zur Sitzung bis 18.12. in Aussicht. Der Nikkei stieg trotzdem zeitweise über 61.000 Punkte und auf den sechsten Gewinntag in Folge. Mizuho erwartet einen Alleingang Tokios erst bei neuen Jahreshochs des Dollars.",
-        "wirkung": [
-          {
-            "markt": "USD/JPY",
-            "richtung": "unsicher",
-            "warum": "Signalisiert Bessent Rückendeckung, kann der Dollar binnen Minuten mehrere Yen verlieren; ohne Ergebnis treibt der Zinsabstand den Kurs wieder Richtung 162."
-          },
-          {
-            "markt": "Nikkei 225",
-            "richtung": "unsicher",
-            "warum": "Der schwache Yen stützt Exporteure; ein Interventionsschock würde den Index kurzfristig drücken."
-          },
-          {
-            "markt": "BoJ-Erhöhung 18.12.",
-            "richtung": "steigt",
-            "warum": "Der Yen-Druck macht eine Erhöhung auf 1,50 % wahrscheinlicher, weil sie den Zinsabstand verkleinert."
-          },
-          {
-            "markt": "EUR/USD",
-            "richtung": "seitwaerts",
-            "warum": "Bis zum Arbeitsmarktbericht am Freitag fehlt ein klarer Impuls; der Dollar bleibt durch die erwartete Fed-Erhöhung gestützt."
-          }
-        ],
-        "quelle": "Reuters",
-        "url": "https://investing.com/news/economy-news/japans-katayama-us-treasurys-bessent-to-hold-online-meeting-on-thursday-source-says-5062989",
-        "zeit": "03.12."
-      },
-      {
         "tag": "Energie",
-        "titel": "Ölpreis steigt den dritten Tag – Hormus bleibt Brennpunkt",
-        "text": "Brent (Februar) schloss am Mittwoch 0,6 % höher bei 95,43 $, WTI bei 86,99 $; im frühen Asienhandel ging es leicht weiter auf rund 95,50 $. Treiber sind die Gefechte zwischen den USA und Iran rund um die Straße von Hormus und neue Angriffe auf Tanker – laut New York Times die heftigsten seit dem Sommer. Iran droht zudem mit Angriffen auf die Energieinfrastruktur der Region, die Houthis beschießen weiter Saudi-Arabien. Trump schloss ein Abkommen mit Teheran aus, die Seeblockade bleibt; im Senat wollen Demokraten Geld für Offensiveinsätze gegen Iran ohne Zustimmung des Kongresses sperren.\n\nGebremst wird der Anstieg vom Angebot: Die US-Rohöllager stiegen in der Woche bis 27.11. um 3,3 Mio. auf 422,2 Mio. Barrel, die IEA erwartet schon für dieses Quartal einen Überschuss, und die Hormus-Durchfahrten erreichten im November wieder mehr als 80 % des Vorkriegsniveaus. Die strategische US-Reserve fiel dagegen auf 270,5 Mio. Barrel, den tiefsten Stand seit August 1982 – Washington hat damit weniger Puffer für einen echten Lieferausfall.\n\nAm Donnerstagvormittag gab Brent um 0,9 % auf 94,51 $ nach, WTI notierte bei rund 86,6 $. Die Revolutionsgarden meldeten laut iranischen Medien einen weiteren Tanker, der in Hormus auf eine Seemine lief; Teheran drohte zudem, bei einem Angriff Energieanlagen der Region zu treffen.",
+        "titel": "Öl rutscht ab – Hormus bleibt Brennpunkt, Lager steigen",
+        "text": "Brent schloss am Mittwoch zum dritten Mal in Folge höher bei 95,43 $, getrieben von den Minentreffern in der Straße von Hormus und Trumps Absage an ein Abkommen mit Iran. Am Donnerstag drehte der Markt: WTI fiel am Nachmittag um 2,4 % auf rund 85 $, Brent auf etwa 92 $, obwohl Iran einen weiteren Minentreffer eines Tankers meldete. Steigende US-Lager (+3,3 Mio. Barrel) und der allgemeine Risikoabbau nach dem Krypto-Einbruch wiegen schwerer.\n\nGebremst wird der Anstieg vom Angebot: Die US-Rohöllager stiegen in der Woche bis 27.11. um 3,3 Mio. auf 422,2 Mio. Barrel, die IEA erwartet schon für dieses Quartal einen Überschuss, und die Hormus-Durchfahrten erreichten im November wieder mehr als 80 % des Vorkriegsniveaus. Die strategische US-Reserve fiel dagegen auf 270,5 Mio. Barrel, den tiefsten Stand seit August 1982 – Washington hat damit weniger Puffer für einen echten Lieferausfall.\n\nAm Donnerstagvormittag gab Brent um 0,9 % auf 94,51 $ nach, WTI notierte bei rund 86,6 $. Die Revolutionsgarden meldeten laut iranischen Medien einen weiteren Tanker, der in Hormus auf eine Seemine lief; Teheran drohte zudem, bei einem Angriff Energieanlagen der Region zu treffen.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -7233,9 +7237,9 @@
     ]
   },
   "energie": {
-    "stand": "03.12. 12:03",
+    "stand": "03.12. 17:03",
     "oel": {
-      "lage": "Brent (Februar) schloss am 2.12. mit +0,6 % bei 95,43 $, der dritte Gewinntag in Folge, getrieben von den heftigsten Gefechten um die Straße von Hormus seit dem Sommer und Trumps Absage an ein Abkommen mit Iran; am Donnerstagvormittag gab Brent um 0,9 % auf 94,51 $ nach, obwohl Iran einen weiteren Minentreffer meldet. Gebremst wird der Anstieg von steigenden US-Lagern (+3,3 Mio. Barrel auf 422,2 Mio.) und dem von der IEA erwarteten Überangebot; die US-Notreserve fiel auf 270,5 Mio. Barrel, den tiefsten Stand seit 1982.",
+      "lage": "Brent schloss am 2.12. bei 95,43 $, dem dritten Gewinntag in Folge, getrieben von den Gefechten um die Straße von Hormus und Trumps Absage an ein Abkommen mit Iran; am Donnerstagnachmittag fiel WTI um 2,4 % auf rund 85 $ und Brent auf etwa 92 $, obwohl Iran einen weiteren Minentreffer meldet. Gebremst wird der Markt von steigenden US-Lagern (+3,3 Mio. Barrel auf 422,2 Mio.) und dem Risikoabbau nach dem Krypto-Einbruch; die US-Notreserve fiel auf 270,5 Mio. Barrel, den tiefsten Stand seit 1982.",
       "foerderung": [
         {
           "land": "USA",
