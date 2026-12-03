@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "03.12.2026, 10:03 Uhr",
+  "aktualisiert": "03.12.2026, 12:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -56,14 +56,14 @@
       },
       {
         "tag": "Aktien",
-        "titel": "DAX baut Erholung aus: Start 0,3 % höher bei rund 25.890 Punkten – gute Vorgaben aus Fernost",
-        "warum": "Nach dem Sprung über die 50-Tage-Linie am Mittwoch hält die Erholung; Software-Werte wie SAP bremsen nach dem Salesforce-Ausblick.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-eroeffnung-dax-legt-etwas-weiter-zu-gute-vorgaben-aus-fernost-16099719",
-        "zeit": "03.12., 09:19",
+        "titel": "DAX 0,4 % fester bei 25.898 Punkten – Salesforce-Ausblick drückt SAP, Daimler Truck +4 %",
+        "warum": "Die Erholung hält, getragen von starken deutschen Dienstleister-Daten (PMI 55,1); Software-Werte bleiben nach Salesforce unter Druck.",
+        "quelle": "Dow Jones Newswires",
+        "url": "https://www.finanzen.net/nachricht/aktien/maerkte-europa-etwas-fester-salesforce-ausblick-drueckt-auf-sap-16099904",
+        "zeit": "03.12., 10:30",
         "medien": [
-          "dpa",
-          "finanzen.net"
+          "Dow Jones Newswires",
+          "dpa"
         ]
       },
       {
@@ -3231,15 +3231,26 @@
         ],
         "stand": "25.11.2026 (Spiele bis 24.11.; Mavericks – Nuggets noch nicht eingerechnet)",
         "spiele": {
-          "naechste": [
+          "naechste": [],
+          "letzte": [
             {
               "datum": "Do 03.12.",
-              "zeit": "02:00",
               "heim": "Hawks",
-              "gast": "Pacers"
-            }
-          ],
-          "letzte": [
+              "gast": "Pacers",
+              "ergebnis": "119:127"
+            },
+            {
+              "datum": "Do 03.12.",
+              "heim": "Spurs",
+              "gast": "Raptors",
+              "ergebnis": "120:109"
+            },
+            {
+              "datum": "Do 03.12.",
+              "heim": "Suns",
+              "gast": "Kings",
+              "ergebnis": "116:101"
+            },
             {
               "datum": "Mi 02.12.",
               "heim": "Thunder",
@@ -3269,27 +3280,9 @@
               "heim": "Mavericks",
               "gast": "Magic",
               "ergebnis": "74:72"
-            },
-            {
-              "datum": "Mi 02.12.",
-              "heim": "Bucks",
-              "gast": "Knicks",
-              "ergebnis": "95:92"
-            },
-            {
-              "datum": "Mi 02.12.",
-              "heim": "Pelicans",
-              "gast": "Lakers",
-              "ergebnis": "98:95"
-            },
-            {
-              "datum": "Di 01.12.",
-              "heim": "Bulls",
-              "gast": "Knicks",
-              "ergebnis": "123:117"
             }
           ],
-          "hinweis": "Mittwoch: Nets gewinnen überraschend 119:111 in Oklahoma City, 76ers schlagen Nuggets 119:103, Bucks 95:92 gegen die Knicks; Ergebnisse von Hawks–Pacers, Spurs–Raptors und Suns–Kings folgen."
+          "hinweis": "Mittwoch: Nets gewinnen überraschend 119:111 in Oklahoma City, Pacers siegen 127:119 in Atlanta, Spurs schlagen die Raptors 120:109 (Wembanyama 34 Punkte), Suns 116:101 gegen die Kings. Nächste Ansetzungen folgen im Morgenlauf."
         }
       },
       {
@@ -3449,12 +3442,6 @@
         "stand": "Osten 28.11.2026 (ESPN), Westen 23.11.2026",
         "spiele": {
           "naechste": [
-            {
-              "datum": "Do 03.12.",
-              "zeit": "03:30",
-              "heim": "Mammoth",
-              "gast": "Jets"
-            },
             {
               "datum": "Fr 04.12.",
               "zeit": "01:00",
@@ -6022,7 +6009,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 03.12., 05:40 Uhr",
+    "stand": "Stand 03.12., 12:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -6232,6 +6219,19 @@
         "lage": "Irans Revolutionsgarden melden seit Dienstag fünf Minentreffer bei Tankern an der Straße von Hormus; die UKMTO zählte im November mindestens 17 getroffene Tanker. Trump sagt, die USA bräuchten kein Abkommen mehr, und hält die Seeblockade aufrecht; die Houthis töteten an der saudischen Grenze rund 60 jemenitische Soldaten.",
         "meldungen": [
           {
+            "tag": "Hormus",
+            "titel": "Revolutionsgarden: weiterer Tanker läuft in Hormus auf Seemine",
+            "warum": "Die Minenserie hält an; Teheran droht bei einem Angriff mit Schlägen gegen Energieanlagen der Golfstaaten.",
+            "quelle": "Al Arabiya",
+            "url": "https://english.alarabiya.net/News/middle-east/2026/12/03/iran-s-irgc-says-tanker-hit-sea-mine-in-strait-of-hormuz-iranian-media",
+            "zeit": "03.12.",
+            "medien": [
+              "Al Jazeera",
+              "Al Arabiya",
+              "Asharq Al-Awsat"
+            ]
+          },
+          {
             "tag": "USA",
             "titel": "Trump: kein Abkommen mehr nötig – Senats-Demokraten wollen Kriegsfinanzierung begrenzen",
             "warum": "Ohne Verhandlungen bleibt die Blockade, Iran hält Hormus geschlossen.",
@@ -6280,18 +6280,6 @@
               "Reuters",
               "CBS News",
               "Washington Times"
-            ]
-          },
-          {
-            "tag": "USA",
-            "titel": "Trump: „Wir brauchen kein Abkommen mehr“ – Blockade bleibt",
-            "warum": "Katars Vermittlungsversuch hat damit kaum Aussicht; Iran knüpft die Öffnung von Hormus an das Ende der Blockade.",
-            "quelle": "CBS News",
-            "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
-            "zeit": "01.12., 19:45",
-            "medien": [
-              "CBS News",
-              "Reuters"
             ]
           }
         ]
@@ -6787,7 +6775,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "03.12., 10:03 Uhr",
+    "stand": "03.12., 12:03 Uhr",
     "saetze": [
       {
         "tag": "Unternehmen",
@@ -6797,7 +6785,7 @@
       },
       {
         "tag": "Energie",
-        "text": "Brent schließt den dritten Tag in Folge höher bei 95,43 $ (+0,6 %) und gibt am Donnerstagmorgen nur leicht auf rund 94,7 $ nach: Iran meldet weitere Minentreffer bei Tankern in Hormus, Trump will „kein Abkommen mehr“, und die US-Ölreserve fällt auf den tiefsten Stand seit 1982.",
+        "text": "Brent gibt nach drei Gewinntagen (Schluss 95,43 $) am Donnerstagvormittag um 0,9 % auf 94,51 $ nach, obwohl Irans Revolutionsgarden einen weiteren Minentreffer eines Tankers in Hormus melden und Teheran mit Angriffen auf Energieanlagen der Region droht; die US-Ölreserve liegt auf dem tiefsten Stand seit 1982.",
         "quelle": "Reuters",
         "url": "https://www.business-standard.com/amp/markets/commodities/oil-extends-rally-as-fresh-attacks-on-hormuz-shipments-raise-supply-fears-126120201364_1.html"
       },
@@ -6809,9 +6797,9 @@
       },
       {
         "tag": "Märkte",
-        "text": "Der DAX baut seine Erholung aus und steigt zum Start um 0,3 bis 0,4 % auf rund 25.900 Punkte (Vortag +0,95 % auf 25.801), gestützt von weiter starken Börsen in Seoul und Tokio; SAP gibt nach dem Salesforce-Ausblick knapp 1 % nach. Heute zählen um 14:30 Uhr die US-Erstanträge (Konsens 193 Tsd.) und um 16 Uhr der ISM-Dienstleistungsindex (54,5) als letzte Hinweise vor dem Arbeitsmarktbericht am Freitag.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-eroeffnung-dax-legt-etwas-weiter-zu-gute-vorgaben-aus-fernost-16099719"
+        "text": "Der DAX hält sein Plus und steht am Vormittag 0,4 % höher bei rund 25.900 Punkten (Daimler Truck +4 %), während SAP nach dem Salesforce-Ausblick rund 1,7 % verliert; der deutsche Dienstleister-PMI sprang im November auf 55,1 (Vormonat 52,5). Am Nachmittag zählen die US-Erstanträge um 14:30 Uhr (Konsens 193 Tsd.) und der ISM-Dienstleistungsindex um 16 Uhr (rund 54,5–54,7) als letzte Hinweise vor dem Arbeitsmarktbericht am Freitag.",
+        "quelle": "Dow Jones Newswires",
+        "url": "https://www.finanzen.net/nachricht/aktien/maerkte-europa-etwas-fester-salesforce-ausblick-drueckt-auf-sap-16099904"
       },
       {
         "tag": "Konflikte",
@@ -6854,7 +6842,7 @@
       {
         "tag": "Energie",
         "titel": "Ölpreis steigt den dritten Tag – Hormus bleibt Brennpunkt",
-        "text": "Brent (Februar) schloss am Mittwoch 0,6 % höher bei 95,43 $, WTI bei 86,99 $; im frühen Asienhandel ging es leicht weiter auf rund 95,50 $. Treiber sind die Gefechte zwischen den USA und Iran rund um die Straße von Hormus und neue Angriffe auf Tanker – laut New York Times die heftigsten seit dem Sommer. Iran droht zudem mit Angriffen auf die Energieinfrastruktur der Region, die Houthis beschießen weiter Saudi-Arabien. Trump schloss ein Abkommen mit Teheran aus, die Seeblockade bleibt; im Senat wollen Demokraten Geld für Offensiveinsätze gegen Iran ohne Zustimmung des Kongresses sperren.\n\nGebremst wird der Anstieg vom Angebot: Die US-Rohöllager stiegen in der Woche bis 27.11. um 3,3 Mio. auf 422,2 Mio. Barrel, die IEA erwartet schon für dieses Quartal einen Überschuss, und die Hormus-Durchfahrten erreichten im November wieder mehr als 80 % des Vorkriegsniveaus. Die strategische US-Reserve fiel dagegen auf 270,5 Mio. Barrel, den tiefsten Stand seit August 1982 – Washington hat damit weniger Puffer für einen echten Lieferausfall.",
+        "text": "Brent (Februar) schloss am Mittwoch 0,6 % höher bei 95,43 $, WTI bei 86,99 $; im frühen Asienhandel ging es leicht weiter auf rund 95,50 $. Treiber sind die Gefechte zwischen den USA und Iran rund um die Straße von Hormus und neue Angriffe auf Tanker – laut New York Times die heftigsten seit dem Sommer. Iran droht zudem mit Angriffen auf die Energieinfrastruktur der Region, die Houthis beschießen weiter Saudi-Arabien. Trump schloss ein Abkommen mit Teheran aus, die Seeblockade bleibt; im Senat wollen Demokraten Geld für Offensiveinsätze gegen Iran ohne Zustimmung des Kongresses sperren.\n\nGebremst wird der Anstieg vom Angebot: Die US-Rohöllager stiegen in der Woche bis 27.11. um 3,3 Mio. auf 422,2 Mio. Barrel, die IEA erwartet schon für dieses Quartal einen Überschuss, und die Hormus-Durchfahrten erreichten im November wieder mehr als 80 % des Vorkriegsniveaus. Die strategische US-Reserve fiel dagegen auf 270,5 Mio. Barrel, den tiefsten Stand seit August 1982 – Washington hat damit weniger Puffer für einen echten Lieferausfall.\n\nAm Donnerstagvormittag gab Brent um 0,9 % auf 94,51 $ nach, WTI notierte bei rund 86,6 $. Die Revolutionsgarden meldeten laut iranischen Medien einen weiteren Tanker, der in Hormus auf eine Seemine lief; Teheran drohte zudem, bei einem Angriff Energieanlagen der Region zu treffen.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -6913,8 +6901,8 @@
       },
       {
         "tag": "Märkte",
-        "titel": "DAX baut Erholung aus – heute Erstanträge und ISM",
-        "text": "Der DAX eröffnete am Donnerstag 0,3 % höher bei 25.882 Punkten und stieg bis 9:10 Uhr auf rund 25.900 Punkte; der MDAX legte 0,6 % zu, der EuroStoxx 50 0,3 %. Rückenwind kommt aus Asien, wo sich Kospi und Nikkei weiter klar erholten. Am Mittwoch hatte der DAX 0,95 % auf 25.801 Punkte gewonnen und sich über die 50-Tage-Linie geschoben (Airbus +6,4 %). SAP zählt nach dem schwachen Salesforce-Ausblick zu den Verlierern. In New York zeigte sich am Vortag eine Rotation: Der Dow stieg den siebten Tag in Folge, Halbleiter verloren rund 2,5 %.\n\nHeute stehen um 14:30 Uhr die Erstanträge auf Arbeitslosenhilfe (Konsens 193.000) und um 16 Uhr der ISM-Index für Dienstleister (Konsens 54,5) an. ADP hatte für November nur 76.000 neue Privatstellen gemeldet; entscheidend für Tempo und Ausmaß der Fed-Erhöhung am 9.12. ist der Arbeitsmarktbericht am Freitag um 14:30 Uhr (Konsens 90.000, Quote 4,1 %).",
+        "titel": "DAX hält Plus trotz SAP-Schwäche – heute Erstanträge und ISM",
+        "text": "Der DAX eröffnete am Donnerstag 0,3 % höher und lag um 10:30 Uhr 0,4 % im Plus bei 25.898 Punkten, der EuroStoxx 50 gewann 0,2 % auf 6.223 Punkte. Gefragt waren Daimler Truck (+4 %) sowie Immobilienwerte wie Vonovia; SAP verlor nach dem schwachen Salesforce-Ausblick rund 1,7 %. Der Einkaufsmanagerindex für den deutschen Dienstleistungssektor stieg im November auf 55,1 nach 52,5, die Renditen gaben leicht nach. In New York steht am Nachmittag Nvidia-Chef Jensen Huang vor einer öffentlichen Senatsanhörung.\n\nHeute stehen um 14:30 Uhr die Erstanträge auf Arbeitslosenhilfe (Konsens 193.000) und um 16 Uhr der ISM-Index für Dienstleister (Konsens 54,5, Dow Jones 54,7) an. ADP hatte für November nur 76.000 neue Privatstellen gemeldet; entscheidend für Tempo und Ausmaß der Fed-Erhöhung am 9.12. ist der Arbeitsmarktbericht am Freitag um 14:30 Uhr (Konsens 90.000, Quote 4,1 %).",
         "wirkung": [
           {
             "markt": "DAX",
@@ -6932,9 +6920,9 @@
             "warum": "Rund 12 % Wahrscheinlichkeit; erst ein Arbeitsmarktbericht deutlich über 90.000 würde den großen Schritt wieder ins Spiel bringen."
           }
         ],
-        "quelle": "dpa-AFX",
-        "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-eroeffnung-dax-legt-etwas-weiter-zu-gute-vorgaben-aus-fernost-16099719",
-        "zeit": "03.12., 09:19"
+        "quelle": "Dow Jones Newswires",
+        "url": "https://www.finanzen.net/nachricht/aktien/maerkte-europa-etwas-fester-salesforce-ausblick-drueckt-auf-sap-16099904",
+        "zeit": "03.12., 10:30"
       },
       {
         "tag": "Konflikte",
@@ -7044,9 +7032,9 @@
     ]
   },
   "energie": {
-    "stand": "03.12. 08:05",
+    "stand": "03.12. 12:03",
     "oel": {
-      "lage": "Brent (Februar) schloss am 2.12. mit +0,6 % bei 95,43 $, WTI bei 86,99 $ – der dritte Gewinntag in Folge, getrieben von den heftigsten Gefechten um die Straße von Hormus seit dem Sommer und Trumps Absage an ein Abkommen mit Iran; am Donnerstagmorgen notierte Brent leicht schwächer bei rund 94,7 $. Gebremst wird der Anstieg von steigenden US-Lagern (+3,3 Mio. Barrel auf 422,2 Mio.) und dem von der IEA erwarteten Überangebot; die US-Notreserve fiel auf 270,5 Mio. Barrel, den tiefsten Stand seit 1982.",
+      "lage": "Brent (Februar) schloss am 2.12. mit +0,6 % bei 95,43 $, der dritte Gewinntag in Folge, getrieben von den heftigsten Gefechten um die Straße von Hormus seit dem Sommer und Trumps Absage an ein Abkommen mit Iran; am Donnerstagvormittag gab Brent um 0,9 % auf 94,51 $ nach, obwohl Iran einen weiteren Minentreffer meldet. Gebremst wird der Anstieg von steigenden US-Lagern (+3,3 Mio. Barrel auf 422,2 Mio.) und dem von der IEA erwarteten Überangebot; die US-Notreserve fiel auf 270,5 Mio. Barrel, den tiefsten Stand seit 1982.",
       "foerderung": [
         {
           "land": "USA",
