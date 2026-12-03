@@ -15,11 +15,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preload" href="fonts/GeneralSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="style.css?v=21">
+<link rel="stylesheet" href="style.css?v=22">
 <link rel="stylesheet" href="energie.css?v=2">
-<link rel="stylesheet" href="maerkte.css?v=1">
+<link rel="stylesheet" href="maerkte.css?v=2">
 <link rel="stylesheet" href="mobile.css?v=2">
-<link rel="stylesheet" href="theme.css?v=1">
+<link rel="stylesheet" href="theme.css?v=2">
 <script src="theme.js?v=1"></script>
 </head>
 <body>
@@ -67,7 +67,7 @@
   <!-- MÄRKTE -->
   <section class="panel-set" id="p-maerkte" role="tabpanel" aria-labelledby="tab-maerkte" hidden>
     <div class="tv tv-tape"><div class="tradingview-widget-container" id="w-tape"></div></div>
-    <nav class="m-jump" aria-label="Abschnitte"><a href="#m-s1">Überblick</a><a href="#m-s2">Devisen · Rohstoffe · Krypto</a><a href="#m-s3">Zinsen &amp; Staaten</a><a href="#m-s4">Kalender</a><a href="#m-s5">Unternehmen</a></nav>
+    <nav class="m-jump" aria-label="Abschnitte"><a href="#m-s1">Überblick</a><a href="#m-s2">Devisen · Rohstoffe · Krypto</a><a href="#m-s3">Zinsen &amp; Staaten</a><a href="#m-s4">Kalender</a><a href="#m-s5">Unternehmen &amp; Deals</a></nav>
 
     <h2 class="m-sec" id="m-s1"><span>1</span>Überblick</h2>
     <div class="grid g-markets">
@@ -87,6 +87,10 @@
       <article class="card span2 kx" id="k-breadth">
         <h2><span class="kt">Market Breadth<button type="button" class="info" aria-label="Erklärung" data-tip="Anteil der S&amp;P-500-Aktien, die über ihrem gleitenden Durchschnitt der letzten 20, 50 bzw. 200 Handelstage schließen. Zeigt, wie breit eine Bewegung getragen wird: Steigt der Index, aber immer weniger Aktien liegen über ihrem Schnitt, wird der Anstieg von wenigen Schwergewichten getragen. Über 70 % gilt als überkauft, unter 30 % als überverkauft. Grafik: letztes Jahr.">?</button></span><span class="h2-note" id="k-breadth-stand"></span></h2>
         <div id="k-breadth-body"></div>
+      </article>
+      <article class="card full watch">
+        <h2 data-mehr="watch"><span>To Watch Today</span><span class="h2-note" id="m-watch-stand"></span></h2>
+        <div class="watch-list" id="m-watch"></div>
       </article>
     </div>
 
@@ -138,11 +142,11 @@
       </article>
     </div>
 
-    <h2 class="m-sec" id="m-s5"><span>5</span>Unternehmen</h2>
+    <h2 class="m-sec" id="m-s5"><span>5</span>Unternehmen &amp; Deals</h2>
     <div class="grid g-markets">
-      <article class="card full watch">
-        <h2 data-mehr="watch"><span>To Watch Today</span><span class="h2-note" id="m-watch-stand"></span></h2>
-        <div class="watch-list" id="m-watch"></div>
+      <article class="card full deals-card">
+        <h2 data-mehr="deals"><span class="kt">M&amp;A &amp; Deals<button type="button" class="info" aria-label="Erklärung" data-tip="Aktuelle Übernahmen, Fusionen und große strategische Verträge mit Wirkung auf die Märkte: wer kauft wen, für wie viel, wie bezahlt wird (bar oder in Aktien), wo der Deal steht und welche Aktien oder Branchen er bewegt. Bei Übernahmen fällt die Aktie des Käufers oft (er zahlt einen Aufschlag), die des Ziels steigt Richtung Angebotspreis. Kurse der beteiligten Aktien kommen live von CNBC.">?</button></span><span class="h2-note" id="m-deals-stand"></span></h2>
+        <ul class="deals" id="m-deals"></ul>
       </article>
       <article class="card full">
         <h2 data-mehr="schlagzeilen">Top-Schlagzeilen heute</h2>
@@ -359,9 +363,9 @@
   <p class="src" id="mehr-stand"></p>
 </dialog>
 
-<script src="app.js?v=23"></script>
+<script src="app.js?v=24"></script>
 <script src="energie.js?v=1"></script>
-<script src="maerkte.js?v=1"></script>
+<script src="maerkte.js?v=2"></script>
 <script src="mobile.js?v=1"></script>
 </body>
 </html>

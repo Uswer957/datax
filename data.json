@@ -607,6 +607,187 @@
           "ist": null
         }
       ]
+    },
+    "deals": {
+      "stand": "Stand 03.12., 14:10 Uhr",
+      "deals": [
+        {
+          "art": "Vertrag",
+          "status": "angekuendigt",
+          "datum": "02.12.",
+          "kaeufer": "Snowflake",
+          "ziel": "Microsoft",
+          "volumen": "mehrere Mrd. $",
+          "konditionen": "Ausgeweitete Azure-Ausgabenverpflichtung über rund fünf Jahre, dazu kommen Oracle und Nebius als Cloud-Partner; vorgestellt mit den Q3-Zahlen (Produktumsatz +45 % auf 1,68 Mrd. $).",
+          "wirkung": "Snowflake nachbörslich rund +7 bis +8 %; stützt Cloud-Anbieter und KI-Datenwerte, während Salesforce und klassische Anwendungssoftware unter Druck stehen.",
+          "aktien": [
+            {
+              "name": "Snowflake",
+              "symbol": "NYSE:SNOW"
+            },
+            {
+              "name": "Microsoft",
+              "symbol": "NASDAQ:MSFT"
+            },
+            {
+              "name": "Oracle",
+              "symbol": "NYSE:ORCL"
+            }
+          ],
+          "quelle": "MarketBeat / Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-snow-said-q3-earnings-011257404.html"
+        },
+        {
+          "art": "Übernahme",
+          "status": "abgeschlossen",
+          "datum": "02.12.",
+          "kaeufer": "Merck KGaA",
+          "ziel": "Bio-Techne",
+          "volumen": "11,3 Mrd. $",
+          "konditionen": "73 $ je Aktie in bar; zweitgrößte Übernahme der Firmengeschichte. Bio-Techne seit 02.12. nicht mehr an der Nasdaq gehandelt.",
+          "wirkung": "Merck baut das Life-Science-Geschäft aus; im Fokus stehen jetzt Integration und Schuldenabbau.",
+          "aktien": [
+            {
+              "name": "Merck KGaA",
+              "symbol": "XETR:MRK"
+            }
+          ],
+          "quelle": "TipRanks (Unternehmensmitteilung)",
+          "url": "https://www.tipranks.com/news/company-announcements/merck-completes-11-3-billion-acquisition-of-bio-techne"
+        },
+        {
+          "art": "Übernahme",
+          "status": "klage",
+          "datum": "02.12.",
+          "kaeufer": "Cintas",
+          "ziel": "UniFirst",
+          "volumen": "5,5 Mrd. $",
+          "konditionen": "155 $ bar plus 0,772 Cintas-Aktien je UniFirst-Aktie; FTC und mehrere US-Bundesstaaten klagen in Boston auf Untersagung, auch Kanadas Wettbewerbsbehörde ist dagegen. Abbruchgebühr 350 Mio. $.",
+          "wirkung": "UniFirst knapp −10 %, Cintas kaum verändert; Signal, dass die US-Kartellwächter große Branchenfusionen weiter angreifen.",
+          "aktien": [
+            {
+              "name": "Cintas",
+              "symbol": "NASDAQ:CTAS"
+            },
+            {
+              "name": "UniFirst",
+              "symbol": "NYSE:UNF"
+            }
+          ],
+          "quelle": "Reuters via AktienCheck",
+          "url": "https://aktiencheck.de/artikel/cintas-aktie-ftc-klage-unifirst-2026-12-03"
+        },
+        {
+          "art": "Übernahme",
+          "status": "angekuendigt",
+          "datum": "03.12.",
+          "kaeufer": "Hershey",
+          "ziel": "BUILT Brands",
+          "volumen": "2,8 Mrd. $",
+          "konditionen": "In bar, plus bis zu 400 Mio. $ erfolgsabhängig; Protein-Riegel-Hersteller (privat). Abschluss im 1. Quartal 2027 erwartet, US-Kartellfreigabe ausstehend.",
+          "wirkung": "Hershey baut das Geschäft mit Protein-Snacks aus und wird unabhängiger vom Kakao; Thema für den ganzen Süßwarensektor.",
+          "aktien": [
+            {
+              "name": "Hershey",
+              "symbol": "NYSE:HSY"
+            }
+          ],
+          "quelle": "SEC 8-K via StockSavvy",
+          "url": "https://stocksavvy.ai/filings/hershey-co-nyse/hershey-acquires-built-brands-for-2-8-billion"
+        },
+        {
+          "art": "Übernahme",
+          "status": "angekuendigt",
+          "datum": "01.12.",
+          "kaeufer": "Clariant",
+          "ziel": "Ashland",
+          "volumen": "4,7 Mrd. $",
+          "konditionen": "74 $ je Ashland-Aktie in bar; Ashland-Verwaltungsrat einstimmig dafür, Abschluss bis Ende 2027 geplant.",
+          "wirkung": "Schweizer Spezialchemie wird deutlich größer in den USA; Konsolidierung im schwachen Chemiesektor geht weiter.",
+          "aktien": [
+            {
+              "name": "Clariant",
+              "symbol": "SIX:CLN"
+            },
+            {
+              "name": "Ashland",
+              "symbol": "NYSE:ASH"
+            }
+          ],
+          "quelle": "Financier Worldwide via ad-hoc-news",
+          "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/ashland-aktie-clariant-vereinbart-uebernahme-fuer-4-7-milliarden-dollar/70599179"
+        },
+        {
+          "art": "Übernahme",
+          "status": "angekuendigt",
+          "datum": "02.12.",
+          "kaeufer": "DoorDash",
+          "ziel": "Instacart",
+          "volumen": "17 Mrd. $",
+          "konditionen": "65 $ je Aktie (26 % Aufschlag), mindestens 75 % bar; am 02.12. Finanzierung mit zusätzlichen Kreditlinien gesichert. Kartellprüfung gilt als Hauptrisiko.",
+          "wirkung": "DoorDash +3,9 % als Tagesgewinner im S&P 500; Lieferdienst-Markt in den USA konzentriert sich weiter.",
+          "aktien": [
+            {
+              "name": "DoorDash",
+              "symbol": "NASDAQ:DASH"
+            },
+            {
+              "name": "Instacart",
+              "symbol": "NASDAQ:CART"
+            }
+          ],
+          "quelle": "AktienCheck",
+          "url": "https://aktiencheck.de/artikel/doordash-aktie-sp-500-gewinner-des-tages-2026-12-02"
+        },
+        {
+          "art": "Übernahme",
+          "status": "angekuendigt",
+          "datum": "23.11.",
+          "kaeufer": "CrowdStrike",
+          "ziel": "Zscaler",
+          "volumen": "43,9 Mrd. $",
+          "konditionen": "Reiner Aktientausch: 1,135 CrowdStrike-Aktien je Zscaler-Aktie (260,41 $, +34 %). 500 Mio. $ Synergien pro Jahr geplant; Aktionärs- und Kartellfreigaben stehen aus.",
+          "wirkung": "Größter Cybersecurity-Deal überhaupt: CrowdStrike vorbörslich rund −8 %, Zscaler +12 %; Druck auf Palo Alto und kleinere Anbieter, ebenfalls zu konsolidieren.",
+          "aktien": [
+            {
+              "name": "CrowdStrike",
+              "symbol": "NASDAQ:CRWD"
+            },
+            {
+              "name": "Zscaler",
+              "symbol": "NASDAQ:ZS"
+            },
+            {
+              "name": "Palo Alto",
+              "symbol": "NASDAQ:PANW"
+            }
+          ],
+          "quelle": "Handelsblatt (dpa)",
+          "url": "https://www.handelsblatt.com/technik/it-internet/grossfusion-mega-deal-it-sicherheitsfirma-crowdstrike-uebernimmt-zscaler/100272095.html"
+        },
+        {
+          "art": "Übernahme",
+          "status": "angekuendigt",
+          "datum": "05.10.",
+          "kaeufer": "Schneider Electric",
+          "ziel": "PTC",
+          "volumen": "23,7 Mrd. $",
+          "konditionen": "Finanziert u. a. mit 6 Mrd. € Kapitalerhöhung (neue Aktien zu 240 €) und 16–17 Mrd. € neuen Schulden; Verwässerung rund 4,3 %.",
+          "wirkung": "Schneider-Aktie seit Ankündigung rund −25 %; Kapitalerhöhung läuft gerade und belastet den Kurs.",
+          "aktien": [
+            {
+              "name": "Schneider Electric",
+              "symbol": "EURONEXT:SU"
+            },
+            {
+              "name": "PTC",
+              "symbol": "NASDAQ:PTC"
+            }
+          ],
+          "quelle": "AktienCheck (Unternehmensangaben)",
+          "url": "https://aktiencheck.de/artikel/schneider-electric-aktie-kapitalerhoehung-ptc-uebernahme"
+        }
+      ]
     }
   },
   "politik": {
@@ -6006,6 +6187,10 @@
           ]
         }
       ]
+    },
+    "deals": {
+      "lage": "Die Deal-Welle läuft weiter: CrowdStrike will Zscaler für 43,9 Mrd. $ in Aktien übernehmen, DoorDash hat die Finanzierung für Instacart (17 Mrd. $) gesichert und Merck KGaA hat Bio-Techne abgeschlossen. Gleichzeitig zeigt die FTC-Klage gegen Cintas/UniFirst, dass große Branchenfusionen in den USA weiter auf Widerstand stoßen.",
+      "meldungen": []
     }
   },
   "konflikte": {

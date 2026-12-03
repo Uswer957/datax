@@ -130,11 +130,11 @@
   }
   function watchSyms() {
     const out = [];
-    document.querySelectorAll("#m-watch li[data-sym]").forEach((li) => cnbcFor(li.dataset.sym).forEach((s) => out.push(s)));
+    document.querySelectorAll("#m-watch li[data-sym], #m-deals [data-sym]").forEach((li) => cnbcFor(li.dataset.sym).forEach((s) => out.push(s)));
     return out;
   }
   function watchQuotes() {
-    document.querySelectorAll("#m-watch li[data-sym]").forEach((li) => {
+    document.querySelectorAll("#m-watch li[data-sym], #m-deals [data-sym]").forEach((li) => {
       const box = li.querySelector(".wq"); if (!box) return;
       const c = cnbcFor(li.dataset.sym).find((s) => live[s] && live[s].px != null);
       box.textContent = "";

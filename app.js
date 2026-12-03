@@ -132,6 +132,43 @@
       box.appendChild(sec);
     });
   }
+  /* M&A & Deals: Übernahmen, Fusionen, große Verträge mit Marktwirkung */
+  const DEAL_ST = { angekuendigt: "angekündigt", verhandlung: "in Gesprächen", pruefung: "Kartellprüfung", klage: "Klage", abgeschlossen: "abgeschlossen", geplatzt: "geplatzt" };
+  function renderDeals(dl) {
+    const box = $("m-deals"); if (!box) return; box.textContent = "";
+    dl = dl || {};
+    $("m-deals-stand").textContent = dl.stand || "";
+    const list = dl.deals || [];
+    if (!list.length) { box.appendChild(txt("li", "empty", "Wird beim nächsten Lauf gefüllt.")); return; }
+    list.forEach((x) => {
+      const li = document.createElement("li");
+      const top = txt("div", "dl-top", "");
+      if (x.art) top.appendChild(txt("span", "tag", x.art));
+      const st = txt("span", "dl-st st-" + (x.status || ""), DEAL_ST[x.status] || x.status || "");
+      if (x.status) top.appendChild(st);
+      if (x.datum) top.appendChild(txt("time", "dl-d", x.datum));
+      li.appendChild(top);
+      const h = txt("div", "dl-h", "");
+      h.appendChild(txt("b", "", x.kaeufer || ""));
+      if (x.ziel) { h.appendChild(txt("span", "dl-arr", x.art === "Partnerschaft" || x.art === "Vertrag" ? " × " : " → ")); h.appendChild(txt("b", "", x.ziel)); }
+      if (x.volumen) h.appendChild(txt("span", "dl-v", x.volumen));
+      li.appendChild(h);
+      if (x.konditionen) li.appendChild(txt("div", "dl-k", x.konditionen));
+      if (x.wirkung) li.appendChild(txt("div", "dl-w", x.wirkung));
+      const ft = txt("div", "dl-f", "");
+      (x.aktien || []).forEach((a) => {
+        if (!a || !a.symbol) return;
+        const c = txt("span", "dl-a", "");
+        c.dataset.sym = a.symbol;
+        c.appendChild(txt("span", "n", a.name || String(a.symbol).split(":").pop()));
+        c.appendChild(txt("span", "wq", ""));
+        ft.appendChild(c);
+      });
+      ft.appendChild(srcLine(x));
+      li.appendChild(ft);
+      box.appendChild(li);
+    });
+  }
   const $ = (id) => document.getElementById(id);
   const txt = (tag, cls, t) => { const e = document.createElement(tag); if (cls) e.className = cls; e.textContent = t == null ? "" : String(t); return e; };
   const safeUrl = (u) => (typeof u === "string" && u.startsWith("https://") ? u : null);
@@ -726,6 +763,7 @@
     const m = d.maerkte || {};
     newsList("m-headlines", m.schlagzeilen);
     renderWatch(m.watchlist);
+    renderDeals(m.deals);
     renderBriefing(d.briefing);
     renderNB(m.notenbanken);
     renderWK(m.kalender);
