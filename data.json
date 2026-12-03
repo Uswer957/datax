@@ -1,7 +1,45 @@
 {
-  "aktualisiert": "03.12.2026, 12:03 Uhr",
+  "aktualisiert": "03.12.2026, 15:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Krypto",
+        "titel": "Bitcoin stürzt auf Zweijahrestief um 52.000 $ – NSA drängt wegen KI-Funden auf Post-Quanten-Verschlüsselung",
+        "warum": "Die Warnung trifft das Signaturverfahren von Bitcoin; Liquidationen von rund 1,8 Mrd. $ verstärken den Absturz und ziehen Krypto-Aktien mit.",
+        "quelle": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+        "zeit": "03.12., 12:48",
+        "medien": [
+          "CoinDesk",
+          "Euronews",
+          "Reuters",
+          "Bloomberg"
+        ]
+      },
+      {
+        "tag": "Konjunktur",
+        "titel": "US-Erstanträge fallen auf 181.000 – tiefster Stand seit 1969, Konsens 193.000",
+        "warum": "Der Arbeitsmarkt bleibt eng und festigt die erwartete Fed-Erhöhung am 9.12.; am Freitag folgt der Arbeitsmarktbericht.",
+        "quelle": "Reuters",
+        "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579",
+        "zeit": "03.12.",
+        "medien": [
+          "Reuters",
+          "Bloomberg"
+        ]
+      },
+      {
+        "tag": "Aktien",
+        "titel": "US-Futures rund 1 % im Minus – Nvidia vorbörslich −2,6 % vor Huangs Senatsanhörung, Salesforce −9 %",
+        "warum": "Krypto-Ausverkauf, Software-Schwäche und die Anhörung zu Chinaexporten bremsen die Rekordjagd des Dow nach sieben Gewinntagen.",
+        "quelle": "Reuters",
+        "url": "https://investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926",
+        "zeit": "03.12.",
+        "medien": [
+          "Reuters",
+          "Bloomberg"
+        ]
+      },
       {
         "tag": "Unternehmen",
         "titel": "Salesforce übertrifft mit 4,14 $ je Aktie klar – Aktie nachbörslich −10 bis −14 % wegen schwachem Q4-Ausblick",
@@ -64,44 +102,6 @@
         "medien": [
           "Dow Jones Newswires",
           "dpa"
-        ]
-      },
-      {
-        "tag": "Aktien",
-        "titel": "Rotation an der Wall Street: Dow siebter Gewinntag, Chipwerte −2,5 %, MongoDB −19 %",
-        "warum": "Anleger meiden hoch bewertete Software- und Chipwerte und greifen bei Gesundheits- und Industrietiteln zu.",
-        "quelle": "StockTitan",
-        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026",
-        "zeit": "03.12., 00:11",
-        "medien": [
-          "StockTitan",
-          "Investing.com"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "Warren Buffett mit 96 Jahren gestorben – Berkshire-Nachfolge mit Abel und Howard Buffett längst geregelt",
-        "warum": "Das Ende einer Ära für Value-Investoren; die Märkte reagieren kaum, entscheidend sind Abels Kapitalentscheidungen und der Umgang mit Buffetts Aktien.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/maerkte/investorenlegende-warren-buffett-stirbt-im-alter-von-96-jahren/100274269.html",
-        "zeit": "02.12., 00:17",
-        "medien": [
-          "Handelsblatt",
-          "Fox News",
-          "CNBC",
-          "dpa"
-        ]
-      },
-      {
-        "tag": "Konjunktur",
-        "titel": "ADP: US-Privatwirtschaft schafft im November 76.000 Stellen – Konsens 80.000, Oktober auf 67.000 gesenkt",
-        "warum": "Der Stellenaufbau kühlt vor dem Arbeitsmarktbericht am Freitag ab; das nimmt etwas Druck von Wetten auf eine Fed-Erhöhung um 50 bp am 9.12.",
-        "quelle": "Investing.com",
-        "url": "https://www.investing.com/news/economic-indicators/us-private-payrolls-rise-to-76000-in-november--adp-5061672",
-        "zeit": "02.12., 14:27",
-        "medien": [
-          "Investing.com",
-          "Reuters"
         ]
       }
     ],
@@ -382,7 +382,7 @@
       ]
     },
     "kalender": {
-      "stand": "03.12., 05:40 Uhr",
+      "stand": "03.12., 15:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-02T11:00:00+01:00",
@@ -412,8 +412,10 @@
           "wichtig": 2,
           "was": "Erstanträge Arbeitslosenhilfe",
           "prognose": "193 Tsd.",
-          "vorher": "189 Tsd.",
-          "ist": null
+          "vorher": "191 Tsd. (rev.)",
+          "ist": "181 Tsd.",
+          "abweichung": "tiefer",
+          "lesart": "Tiefster Stand seit 1969: Der Arbeitsmarkt bleibt eng, die Fed-Erhöhung am 9.12. gilt als nahezu sicher; die fortgesetzten Anträge stiegen aber auf 1,73 Mio."
         },
         {
           "zeit": "2026-12-03T16:00:00+01:00",
@@ -3954,6 +3956,44 @@
       "lage": "Zum Wochenstart zählen Spaniens klares Wahlergebnis für PP und Vox, der fallende Ölpreis (Brent knapp unter 95 $, Novemberminus rund 20 %) und eine dichte Datenwoche mit deutscher Inflation (heute), HVPI (Di) und US-Arbeitsmarktbericht (Fr) vor den Zinsentscheiden von Fed und EZB.",
       "meldungen": [
         {
+          "tag": "Aktien",
+          "titel": "Rotation an der Wall Street: Dow siebter Gewinntag, Chipwerte −2,5 %, MongoDB −19 %",
+          "warum": "Anleger meiden hoch bewertete Software- und Chipwerte und greifen bei Gesundheits- und Industrietiteln zu.",
+          "quelle": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026",
+          "zeit": "03.12., 00:11",
+          "medien": [
+            "StockTitan",
+            "Investing.com"
+          ]
+        },
+        {
+          "tag": "Unternehmen",
+          "titel": "Warren Buffett mit 96 Jahren gestorben – Berkshire-Nachfolge mit Abel und Howard Buffett längst geregelt",
+          "warum": "Das Ende einer Ära für Value-Investoren; die Märkte reagieren kaum, entscheidend sind Abels Kapitalentscheidungen und der Umgang mit Buffetts Aktien.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/investorenlegende-warren-buffett-stirbt-im-alter-von-96-jahren/100274269.html",
+          "zeit": "02.12., 00:17",
+          "medien": [
+            "Handelsblatt",
+            "Fox News",
+            "CNBC",
+            "dpa"
+          ]
+        },
+        {
+          "tag": "Konjunktur",
+          "titel": "ADP: US-Privatwirtschaft schafft im November 76.000 Stellen – Konsens 80.000, Oktober auf 67.000 gesenkt",
+          "warum": "Der Stellenaufbau kühlt vor dem Arbeitsmarktbericht am Freitag ab; das nimmt etwas Druck von Wetten auf eine Fed-Erhöhung um 50 bp am 9.12.",
+          "quelle": "Investing.com",
+          "url": "https://www.investing.com/news/economic-indicators/us-private-payrolls-rise-to-76000-in-november--adp-5061672",
+          "zeit": "02.12., 14:27",
+          "medien": [
+            "Investing.com",
+            "Reuters"
+          ]
+        },
+        {
           "tag": "Märkte",
           "titel": "Nvidia und KI-Werte unter Druck vor Kongress-Befragung von Chefjurist Teter – DAX steigt um 0,8 % auf rund 25.750 Punkte",
           "warum": "Die China-Affäre um Nvidia hängt wie ein Damoklesschwert über dem KI-Rally; Huangs öffentliche Anhörung am Donnerstag ist das nächste Risiko.",
@@ -4013,40 +4053,6 @@
           "medien": [
             "Reuters",
             "Bloomberg"
-          ]
-        },
-        {
-          "tag": "Unternehmen",
-          "titel": "Inditex wächst in neun Monaten um 9,3 % auf 30,5 Mrd. €, November +8 % – Aurubis mit Rekorddividende von 2,10 €",
-          "warum": "Zara-Mutter liefert trotz Konsumflaute im Rahmen der Erwartungen und startet stark ins Weihnachtsquartal; Aurubis steigert das operative Ergebnis um 46 % auf 516 Mio. €.",
-          "quelle": "dpa",
-          "url": "https://www.textilwirtschaft.de/data-markets/zara-mutter-inditex-legt-trotz-konsumflaute-kraeftig-zu-668105",
-          "zeit": "02.12.",
-          "medien": [
-            "dpa"
-          ]
-        },
-        {
-          "tag": "Konjunktur",
-          "titel": "ISM Industrie 55,4 und 7,74 Mio. offene Stellen übertreffen Erwartungen – US-Rendite wieder über 5 %",
-          "warum": "Robuste US-Daten bestätigen die Fed-Erhöhung am 9.12.; der sinkende Preisindex spricht gegen einen großen Schritt.",
-          "quelle": "FXEmpire",
-          "url": "https://www.fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866",
-          "zeit": "01.12., 16:15",
-          "medien": [
-            "CNBC"
-          ]
-        },
-        {
-          "tag": "Börse",
-          "titel": "S&P 500 +0,81 %, Nasdaq +1,31 % – KI-Werte erholen sich weiter, US-Rendite über 5 %",
-          "warum": "Die Tech-Erholung nach dem schwächsten November seit 2008 hält trotz steigender Renditen; Chips führten mit +4,7 %.",
-          "quelle": "AP",
-          "url": "https://www.dailyherald.com/2026/12/01/wall-street-december/",
-          "zeit": "01.12.",
-          "medien": [
-            "AP",
-            "CNBC"
           ]
         }
       ]
@@ -6960,40 +6966,100 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "03.12., 12:03 Uhr",
+    "stand": "03.12., 15:03 Uhr",
     "saetze": [
       {
+        "tag": "Krypto",
+        "text": "Bitcoin stürzt um 11 bis 14 % auf rund 52.000 $ und damit auf den tiefsten Stand seit August 2024, nachdem die NSA Betreiber von Sicherheitssystemen wegen KI-Erkenntnissen zu sofortigem Umstieg auf Post-Quanten-Kryptografie drängte; US-Futures liegen rund 1 % im Minus, Coinbase und Strategy brechen ein, Nvidia fällt vorbörslich 2,6 % vor Huangs Senatsanhörung.",
+        "quelle": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
+      },
+      {
+        "tag": "Daten",
+        "text": "Die US-Erstanträge auf Arbeitslosenhilfe fielen um 14:30 Uhr auf 181.000 (Konsens 193.000, Vorwoche 191.000), den tiefsten Stand seit 1969 – das stützt die am 9.12. fast sicher eingepreiste Fed-Erhöhung um 25 bp; um 16 Uhr folgt der ISM-Dienstleistungsindex (Konsens 54,5), am Freitag der Arbeitsmarktbericht (Konsens 90.000).",
+        "quelle": "Reuters",
+        "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579"
+      },
+      {
         "tag": "Unternehmen",
-        "text": "Salesforce fällt nachbörslich um 10 bis 14 %, obwohl das Quartal mit 4,14 $ Gewinn je Aktie (Konsens 3,45 $) und 11,6 Mrd. $ Umsatz klar über den Erwartungen lag: Der Q4-Ausblick (12,14–12,29 Mrd. $) bleibt unter dem Konsens von 12,34 Mrd. $; Snowflake steigt dagegen um rund 8 % (Umsatz +43 %, Milliarden-Deal mit Microsoft).",
+        "text": "Salesforce verliert vorbörslich rund 9 %, obwohl das Quartal mit 4,14 $ Gewinn je Aktie (Konsens 3,45 $) und 11,6 Mrd. $ Umsatz klar über den Erwartungen lag: Der Q4-Ausblick (12,14–12,29 Mrd. $) bleibt unter dem Konsens von 12,34 Mrd. $; Snowflake steigt dagegen um rund 8 % (Umsatz +43 %, Milliarden-Deal mit Microsoft).",
         "quelle": "Investing.com",
         "url": "https://ca.investing.com/news/stock-market-news/salesforce-q3-fy27-slides-record-results-ai-surge-shares-sink-on-outlook-93CH-4991895"
+      },
+      {
+        "tag": "Zinsen",
+        "text": "Japans Finanzministerin Katayama spricht seit etwa 15 Uhr online mit US-Finanzminister Bessent über den schwachen Yen; schon vorab fiel der Dollar vom Viermonatshoch bei 161,47 auf rund 160,3 Yen – die Gefahr einer abgestimmten Intervention wie am 31. Juli steigt.",
+        "quelle": "Reuters",
+        "url": "https://investing.com/news/economy-news/japans-katayama-us-treasurys-bessent-to-hold-online-meeting-on-thursday-source-says-5062989"
       },
       {
         "tag": "Energie",
         "text": "Brent gibt nach drei Gewinntagen (Schluss 95,43 $) am Donnerstagvormittag um 0,9 % auf 94,51 $ nach, obwohl Irans Revolutionsgarden einen weiteren Minentreffer eines Tankers in Hormus melden und Teheran mit Angriffen auf Energieanlagen der Region droht; die US-Ölreserve liegt auf dem tiefsten Stand seit 1982.",
         "quelle": "Reuters",
         "url": "https://www.business-standard.com/amp/markets/commodities/oil-extends-rally-as-fresh-attacks-on-hormuz-shipments-raise-supply-fears-126120201364_1.html"
-      },
-      {
-        "tag": "Zinsen",
-        "text": "Japans Finanzministerin Katayama spricht heute gegen 15 Uhr online mit US-Finanzminister Bessent über den schwachen Yen; allein die Nachricht drückte den Dollar vom Viermonatshoch bei 161,47 auf rund 160,7 Yen – die Gefahr einer (abgestimmten) Intervention steigt.",
-        "quelle": "Reuters",
-        "url": "https://investing.com/news/economy-news/japans-katayama-us-treasurys-bessent-to-hold-online-meeting-on-thursday-source-says-5062989"
-      },
-      {
-        "tag": "Märkte",
-        "text": "Der DAX hält sein Plus und steht am Vormittag 0,4 % höher bei rund 25.900 Punkten (Daimler Truck +4 %), während SAP nach dem Salesforce-Ausblick rund 1,7 % verliert; der deutsche Dienstleister-PMI sprang im November auf 55,1 (Vormonat 52,5). Am Nachmittag zählen die US-Erstanträge um 14:30 Uhr (Konsens 193 Tsd.) und der ISM-Dienstleistungsindex um 16 Uhr (rund 54,5–54,7) als letzte Hinweise vor dem Arbeitsmarktbericht am Freitag.",
-        "quelle": "Dow Jones Newswires",
-        "url": "https://www.finanzen.net/nachricht/aktien/maerkte-europa-etwas-fester-salesforce-ausblick-drueckt-auf-sap-16099904"
-      },
-      {
-        "tag": "Konflikte",
-        "text": "Russland griff Kyjiw am Mittwoch erneut bei Tageslicht mit 35 Strahldrohnen an und tötete mindestens acht Menschen, in Charkiw starben sechs bei einem Raketenschlag auf den Busbahnhof; US-Außenminister Rubio zeigte sich beim NATO-Treffen offen für Polens Vorschlag, russische Raketen schon über der Ukraine abzufangen.",
-        "quelle": "Kyiv Independent",
-        "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/"
       }
     ],
     "details": [
+      {
+        "tag": "Krypto",
+        "titel": "NSA-Warnung zu Verschlüsselung: Bitcoin auf Zweijahrestief, US-Futures im Minus",
+        "text": "Die NSA forderte am Mittwoch die Betreiber nationaler Sicherheitssysteme auf, den Wechsel zu Post-Quanten-Kryptografie „sofort zu beschleunigen“, und verwies auf nicht näher genannte Erkenntnisse führender KI-Unternehmen. Cloudflare-Chef Matthew Prince riet, alles als betroffen anzusehen, was RSA- oder Elliptische-Kurven-Kryptografie nutzt – also auch das Signaturverfahren von Bitcoin. Eine gemeinsame Erklärung von NSA, CISA und Weißem Haus betont zwar, es gebe keine unmittelbare und breite Bedrohung.\n\nDer Kryptomarkt reagierte trotzdem heftig: Bitcoin fiel am Donnerstag zeitweise um 11 bis 14 % auf rund 52.000 $, den tiefsten Stand seit August 2024, Ether verlor 7 bis 8 % auf gut 1.500 $; laut CoinGlass wurden binnen 24 Stunden gehebelte Positionen von rund 1,8 Mrd. $ aufgelöst. Die Verunsicherung schwappte auf Aktien über: US-Futures lagen am Nachmittag rund 1 % im Minus, Coinbase und Strategy brachen vorbörslich ein, Nvidia verlor 2,6 % vor der öffentlichen Anhörung von Jensen Huang im Bankenausschuss des Senats (China-Exporte, Spionagevorwurf gegen eine Bekannte).",
+        "wirkung": [
+          {
+            "markt": "Bitcoin",
+            "richtung": "unsicher",
+            "warum": "Bleiben Details zur KI-Entdeckung aus, droht weiterer Druck durch Zwangsverkäufe; eine Entwarnung der Behörden könnte eine schnelle Gegenbewegung auslösen."
+          },
+          {
+            "markt": "Krypto-Aktien (Coinbase, Strategy)",
+            "richtung": "faellt",
+            "warum": "Sie reagieren gehebelt auf den Bitcoin-Kurs; Strategy hält Bitcoin als Hauptaktivum."
+          },
+          {
+            "markt": "Cybersecurity-Aktien",
+            "richtung": "steigt",
+            "warum": "Der verordnete schnellere Umstieg auf Post-Quanten-Verfahren verspricht Aufträge für Sicherheitsanbieter."
+          },
+          {
+            "markt": "S&P 500 / Nasdaq",
+            "richtung": "faellt",
+            "warum": "Futures rund 1 % im Minus; Nvidia-Anhörung und Krypto-Ausverkauf belasten die Tech-Schwergewichte."
+          }
+        ],
+        "quelle": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+        "zeit": "03.12., 12:48"
+      },
+      {
+        "tag": "Daten",
+        "titel": "Erstanträge auf 57-Jahres-Tief – Fed-Erhöhung am 9.12. gilt als ausgemacht",
+        "text": "Die Zahl der Erstanträge auf Arbeitslosenhilfe fiel in der Woche bis 28. November auf 181.000 (Konsens 193.000, Vorwoche revidiert 191.000) und damit laut Reuters auf den tiefsten Stand seit 1969; der Vierwochenschnitt sank auf 194.000. Die fortgesetzten Anträge stiegen dagegen um 43.000 auf 1,73 Mio. – Entlassungen bleiben selten, wer arbeitslos ist, findet aber langsamer eine Stelle. Händler haben eine Fed-Erhöhung um 25 bp am 9.12. weitgehend eingepreist.\n\nIn Europa gab der DAX seine Vormittagsgewinne bis Mittag weitgehend wieder ab (rund 25.800 Punkte), SAP litt unter dem Salesforce-Ausblick, Daimler Truck war gefragt; der deutsche Dienstleister-PMI stieg im November auf 55,1. Um 16 Uhr folgt der ISM-Index für Dienstleister (Konsens 54,5), entscheidend ist der Arbeitsmarktbericht am Freitag um 14:30 Uhr (Konsens 90.000, Quote 4,1 %).",
+        "wirkung": [
+          {
+            "markt": "US-Renditen 10 J.",
+            "richtung": "steigt",
+            "warum": "Der robuste Arbeitsmarkt bestätigt den Zinserhöhungskurs; die Krypto- und Tech-Schwäche sorgt aber für etwas Nachfrage nach sicheren Anleihen."
+          },
+          {
+            "markt": "Fed-Erhöhung 9.12. (+50 bp)",
+            "richtung": "unsicher",
+            "warum": "Rund 12 % Wahrscheinlichkeit; erst ein Arbeitsmarktbericht deutlich über 90.000 oder ein ISM über 55 würde den großen Schritt wieder ins Spiel bringen."
+          },
+          {
+            "markt": "Dollar",
+            "richtung": "steigt",
+            "warum": "Starke Daten stützen den Dollar gegenüber dem Euro; gegenüber dem Yen bremst die Interventionsgefahr."
+          },
+          {
+            "markt": "DAX",
+            "richtung": "unsicher",
+            "warum": "Schwache US-Futures und Software-Schwäche belasten; hält die Marke von 25.700 Punkten, bleibt die Erholung intakt."
+          }
+        ],
+        "quelle": "Reuters",
+        "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579",
+        "zeit": "03.12."
+      },
       {
         "tag": "Unternehmen",
         "titel": "Salesforce: Rekordquartal, aber der Ausblick enttäuscht – Snowflake überzeugt",
@@ -7023,6 +7089,36 @@
         "quelle": "Investing.com",
         "url": "https://ca.investing.com/news/stock-market-news/salesforce-q3-fy27-slides-record-results-ai-surge-shares-sink-on-outlook-93CH-4991895",
         "zeit": "03.12., 00:40"
+      },
+      {
+        "tag": "Zinsen",
+        "titel": "Katayama trifft Bessent – Yen-Intervention rückt näher",
+        "text": "Der Dollar stieg am Mittwoch nach den robusten US-Daten der Vortage auf ein Viermonatshoch von 161,47 Yen. Finanzministerin Satsuki Katayama hatte schon am Morgen mit „entschlossenem Handeln“ gedroht; seit etwa 14 Uhr GMT (15 Uhr MEZ) spricht sie laut Reuters online mit US-Finanzminister Scott Bessent, Hauptthema ist die Yen-Schwäche. Allein die Ankündigung drückte USD/JPY unter 161, vor Beginn des Gesprächs lag der Kurs bei rund 160,3. Ein Ergebnis lag bei Redaktionsschluss noch nicht vor.\n\nZuletzt hatten Japan und die USA am 31. Juli gemeinsam am Devisenmarkt eingegriffen. Die Bank von Japan hat den Leitzins im September auf 1,25 % erhöht, BoJ-Chef Ueda stellte am Montag eine weitere Erhöhung zur Sitzung bis 18.12. in Aussicht. Der Nikkei stieg trotzdem zeitweise über 61.000 Punkte und auf den sechsten Gewinntag in Folge. Mizuho erwartet einen Alleingang Tokios erst bei neuen Jahreshochs des Dollars.",
+        "wirkung": [
+          {
+            "markt": "USD/JPY",
+            "richtung": "unsicher",
+            "warum": "Signalisiert Bessent Rückendeckung, kann der Dollar binnen Minuten mehrere Yen verlieren; ohne Ergebnis treibt der Zinsabstand den Kurs wieder Richtung 162."
+          },
+          {
+            "markt": "Nikkei 225",
+            "richtung": "unsicher",
+            "warum": "Der schwache Yen stützt Exporteure; ein Interventionsschock würde den Index kurzfristig drücken."
+          },
+          {
+            "markt": "BoJ-Erhöhung 18.12.",
+            "richtung": "steigt",
+            "warum": "Der Yen-Druck macht eine Erhöhung auf 1,50 % wahrscheinlicher, weil sie den Zinsabstand verkleinert."
+          },
+          {
+            "markt": "EUR/USD",
+            "richtung": "seitwaerts",
+            "warum": "Bis zum Arbeitsmarktbericht am Freitag fehlt ein klarer Impuls; der Dollar bleibt durch die erwartete Fed-Erhöhung gestützt."
+          }
+        ],
+        "quelle": "Reuters",
+        "url": "https://investing.com/news/economy-news/japans-katayama-us-treasurys-bessent-to-hold-online-meeting-on-thursday-source-says-5062989",
+        "zeit": "03.12."
       },
       {
         "tag": "Energie",
@@ -7055,61 +7151,6 @@
         "zeit": "03.12., 03:30"
       },
       {
-        "tag": "Zinsen",
-        "titel": "Katayama trifft Bessent – Yen-Intervention rückt näher",
-        "text": "Der Dollar stieg am Mittwoch nach den robusten US-Daten der Vortage auf ein Viermonatshoch von 161,47 Yen. Finanzministerin Satsuki Katayama hatte schon am Morgen mit „entschlossenem Handeln“ gedroht; nun spricht sie laut Reuters heute gegen 14 Uhr GMT (15 Uhr MEZ) online mit US-Finanzminister Scott Bessent, Hauptthema ist die Yen-Schwäche. Allein die Nachricht drückte USD/JPY unter 161, im Asienhandel lag der Kurs bei rund 160,6 bis 160,8.\n\nZuletzt hatten Japan und die USA am 31. Juli gemeinsam am Devisenmarkt eingegriffen. Die Bank von Japan hat den Leitzins im September auf 1,25 % erhöht, BoJ-Chef Ueda stellte am Montag eine weitere Erhöhung zur Sitzung bis 18.12. in Aussicht. Der Nikkei stieg trotzdem zeitweise über 61.000 Punkte und auf den sechsten Gewinntag in Folge. Mizuho erwartet einen Alleingang Tokios erst bei neuen Jahreshochs des Dollars.",
-        "wirkung": [
-          {
-            "markt": "USD/JPY",
-            "richtung": "unsicher",
-            "warum": "Signalisiert Bessent Rückendeckung, kann der Dollar binnen Minuten mehrere Yen verlieren; ohne Ergebnis treibt der Zinsabstand den Kurs wieder Richtung 162."
-          },
-          {
-            "markt": "Nikkei 225",
-            "richtung": "unsicher",
-            "warum": "Der schwache Yen stützt Exporteure; ein Interventionsschock würde den Index kurzfristig drücken."
-          },
-          {
-            "markt": "BoJ-Erhöhung 18.12.",
-            "richtung": "steigt",
-            "warum": "Der Yen-Druck macht eine Erhöhung auf 1,50 % wahrscheinlicher, weil sie den Zinsabstand verkleinert."
-          },
-          {
-            "markt": "EUR/USD",
-            "richtung": "seitwaerts",
-            "warum": "Bis zum Arbeitsmarktbericht am Freitag fehlt ein klarer Impuls; der Dollar bleibt durch die erwartete Fed-Erhöhung gestützt."
-          }
-        ],
-        "quelle": "Reuters",
-        "url": "https://investing.com/news/economy-news/japans-katayama-us-treasurys-bessent-to-hold-online-meeting-on-thursday-source-says-5062989",
-        "zeit": "03.12."
-      },
-      {
-        "tag": "Märkte",
-        "titel": "DAX hält Plus trotz SAP-Schwäche – heute Erstanträge und ISM",
-        "text": "Der DAX eröffnete am Donnerstag 0,3 % höher und lag um 10:30 Uhr 0,4 % im Plus bei 25.898 Punkten, der EuroStoxx 50 gewann 0,2 % auf 6.223 Punkte. Gefragt waren Daimler Truck (+4 %) sowie Immobilienwerte wie Vonovia; SAP verlor nach dem schwachen Salesforce-Ausblick rund 1,7 %. Der Einkaufsmanagerindex für den deutschen Dienstleistungssektor stieg im November auf 55,1 nach 52,5, die Renditen gaben leicht nach. In New York steht am Nachmittag Nvidia-Chef Jensen Huang vor einer öffentlichen Senatsanhörung.\n\nHeute stehen um 14:30 Uhr die Erstanträge auf Arbeitslosenhilfe (Konsens 193.000) und um 16 Uhr der ISM-Index für Dienstleister (Konsens 54,5, Dow Jones 54,7) an. ADP hatte für November nur 76.000 neue Privatstellen gemeldet; entscheidend für Tempo und Ausmaß der Fed-Erhöhung am 9.12. ist der Arbeitsmarktbericht am Freitag um 14:30 Uhr (Konsens 90.000, Quote 4,1 %).",
-        "wirkung": [
-          {
-            "markt": "DAX",
-            "richtung": "unsicher",
-            "warum": "Software-Schwäche (Salesforce) und höherer Ölpreis bremsen; hält die 50-Tage-Linie, bleibt die Erholung intakt."
-          },
-          {
-            "markt": "US-Renditen 10 J.",
-            "richtung": "unsicher",
-            "warum": "ISM Dienste über 55: Renditen steigen Richtung 5,1 %. Darunter und mehr Erstanträge: leichte Entlastung."
-          },
-          {
-            "markt": "Fed-Erhöhung 9.12. (+50 bp)",
-            "richtung": "unsicher",
-            "warum": "Rund 12 % Wahrscheinlichkeit; erst ein Arbeitsmarktbericht deutlich über 90.000 würde den großen Schritt wieder ins Spiel bringen."
-          }
-        ],
-        "quelle": "Dow Jones Newswires",
-        "url": "https://www.finanzen.net/nachricht/aktien/maerkte-europa-etwas-fester-salesforce-ausblick-drueckt-auf-sap-16099904",
-        "zeit": "03.12., 10:30"
-      },
-      {
         "tag": "Konflikte",
         "titel": "Zweiter Tagesangriff auf Kyjiw, Rubio offen für Abfangen über der Ukraine",
         "text": "Russland feuerte am Mittwoch 35 strahlgetriebene Angriffsdrohnen ab, fast alle auf Kyjiw, vermutlich vom Typ Geran-5. Nach Angaben von Präsident Selenskyj starben mindestens acht Menschen, der Kyiv Independent meldet bis zu zehn Tote und mehr als 50 Verletzte; auch die deutsche Botschaft wurde beschädigt. Schon am Dienstag waren bei einem Tagesangriff fünf Menschen gestorben. In Charkiw tötete eine Rakete am Busbahnhof sechs Menschen, die Stadt trauert heute. Die Ukraine griff ihrerseits laut Berichten eine Pulverfabrik in Tambow und den Hafen Asow an.\n\nBeim NATO-Außenministertreffen in Brüssel zeigte sich US-Außenminister Rubio offen für Polens Vorschlag, russische Raketen und Drohnen schon über der Ukraine abzufangen, bevor sie NATO-Luftraum erreichen – das müsse mit Kyjiw abgestimmt werden. Generalsekretär Rutte sagte, es gebe noch keinen Konsens. Finanziell wird es enger: Der Ukraine fehlen laut Haushaltsausschuss 85,1 Mrd. Hrywnja (1,9 Mrd. $) gegenüber den geplanten Einnahmen 2026.",
@@ -7133,31 +7174,6 @@
         "quelle": "Kyiv Independent",
         "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/",
         "zeit": "02.12., 20:06"
-      },
-      {
-        "tag": "Deutschland",
-        "titel": "Rente mit 63: Koalition will den Vorteil schrittweise halbieren",
-        "text": "Union und SPD haben sich nach Berichten im Grundsatz geeinigt, die abschlagsfreie Rente nach 45 Beitragsjahren nicht abzuschaffen, aber zu kürzen: Statt zwei Jahre vor der Regelaltersgrenze soll sie langfristig nur noch ein Jahr früher möglich sein. Der Übergang beginnt 2030, 2035 sind es noch 18 Monate, ab 2047 zwölf Monate. Der Vorschlag von Arbeitsminister Schweitzer, Zeiten der Arbeitslosigkeit nicht mehr anzurechnen, ist vom Tisch; die Rentenkommission hatte im Juni die vollständige Abschaffung empfohlen.\n\nOffiziell bestätigt ist die Einigung noch nicht, die FAZ zitiert Regierungsmitglieder mit „auf der Zielgeraden“. Der Gesetzentwurf könnte am 9. oder 16. Dezember ins Kabinett gehen. Die Linke nannte den Kompromiss eine „bodenlose Frechheit“; für die Rentenkasse bringt die Kürzung erst ab den 2030er-Jahren nennenswerte Entlastung.",
-        "wirkung": [
-          {
-            "markt": "Rentenbeiträge (Lohnnebenkosten)",
-            "richtung": "seitwaerts",
-            "warum": "Die Entlastung setzt erst ab 2030 und langsam ein; kurzfristig ändert sich am Beitragssatz nichts."
-          },
-          {
-            "markt": "Bundesanleihen",
-            "richtung": "seitwaerts",
-            "warum": "Kein unmittelbarer Haushaltseffekt; Märkte achten eher auf den Bundeszuschuss in den Folgejahren."
-          },
-          {
-            "markt": "Arbeitsangebot Fachkräfte",
-            "richtung": "steigt",
-            "warum": "Ein späterer Renteneintritt hält langfristig mehr erfahrene Beschäftigte im Arbeitsmarkt."
-          }
-        ],
-        "quelle": "ZDFheute",
-        "url": "https://www.zdfheute.de/politik/deutschland/rente-mit-63-schwarz-rot-100.html",
-        "zeit": "01.12., 14:01"
       }
     ],
     "begriffe": [
