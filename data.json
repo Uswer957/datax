@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "04.12.2026, 08:03 Uhr",
+  "aktualisiert": "04.12.2026, 09:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -26,14 +26,15 @@
         ]
       },
       {
-        "tag": "Krypto",
-        "titel": "Bitcoin fällt in Asien weiter auf rund 52.400 $ – Nikkei auf Monatshoch, Kospi +2,7 %",
-        "warum": "Der Krypto-Abverkauf greift bisher nicht auf die Aktienmärkte über, belastet aber Krypto-Aktien und Bitcoin-Treasury-Firmen.",
+        "tag": "KI",
+        "titel": "WSJ: OpenAI liegt fast 20 % unter internem Q4-Umsatzziel – SoftBank −8,2 %, Nikkei rund −3 %",
+        "warum": "Der Bericht nährt Zweifel an den Erlösen hinter dem KI-Investitionsboom und trifft Chip- und Infrastrukturwerte weltweit.",
         "quelle": "Reuters",
-        "url": "https://www.business-standard.com/markets/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-126120400065_1.html",
-        "zeit": "04.12., 04:19",
+        "url": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184",
+        "zeit": "04.12.",
         "medien": [
-          "Reuters"
+          "Reuters",
+          "Wall Street Journal"
         ]
       },
       {
@@ -7276,7 +7277,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "04.12., 05:55 Uhr",
+    "stand": "04.12., 09:03 Uhr",
     "saetze": [
       {
         "tag": "Daten",
@@ -7291,16 +7292,16 @@
         "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
       },
       {
-        "tag": "Krypto",
-        "text": "Bitcoin fällt in Asien um weitere 2,5 % auf rund 52.400 $, nachdem er am Donnerstag rund 12 % verloren und mit knapp 51.000 $ den tiefsten Stand seit August 2024 erreicht hatte; Asiens Börsen steigen trotzdem (Nikkei +0,7 % auf Monatshoch, Kospi +2,7 %).",
+        "tag": "KI",
+        "text": "Laut Wall Street Journal liegt OpenAI fast 20 % unter seinem internen Umsatzziel fürs vierte Quartal (annualisiert rund 50 Mrd. $): Der Nikkei drehte vom Monatshoch auf rund −3 %, SoftBank verlor 8,2 %, Bitcoin bleibt bei rund 52.000 $ nahe dem Zweijahrestief – der DAX dürfte um 25.800 Punkte kaum verändert starten.",
         "quelle": "Reuters",
-        "url": "https://www.business-standard.com/markets/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-126120400065_1.html"
+        "url": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184"
       },
       {
         "tag": "Energie",
-        "text": "Öl gab am Donnerstag deutlich nach: Brent schloss 2,5 % tiefer bei 92,94 $, WTI 3 % tiefer bei 84,36 $ – steigende US-Lager und die sechste Rekordwoche der US-Förderung (14,09 Mio. b/d) wogen schwerer als die Gefechte um Hormus; TTF-Gas fiel um 3,7 % auf 84,27 €/MWh.",
-        "quelle": "Bloomberg (via Rigzone)",
-        "url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/"
+        "text": "Öl bleibt unter Druck: Brent notiert am Freitagmorgen bei rund 92,5 $ (Wochenminus über 3 %), WTI bei 84 $ – steigende US-Lager und die Rekordförderung (14,09 Mio. b/d) wiegen schwerer als die Angriffe auf Tanker in Hormus, wo laut Kpler nur 53 % der Vorkriegsmenge passieren; TTF-Gas fiel am Donnerstag um 3,7 % auf 84,27 €/MWh.",
+        "quelle": "The National",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
       },
       {
         "tag": "Konflikte",
@@ -7366,29 +7367,34 @@
         "zeit": "03.12., 22:45"
       },
       {
-        "tag": "Krypto",
-        "titel": "Bitcoin setzt Talfahrt fort – Asien steigt trotzdem",
-        "text": "Bitcoin fiel im asiatischen Handel um weitere 2,5 % auf rund 52.400 $, nachdem die Kryptowährung am Donnerstag rund 12 % verloren hatte. Auslöser ist die Sorge, dass Fortschritte bei KI und Quantencomputern die heute genutzte Kryptografie schneller angreifbar machen; die NSA hatte zum sofortigen Umstieg auf Post-Quanten-Verfahren gedrängt. Strategy und Coinbase verloren am Donnerstag zeitweise 17 bzw. 10 %.\n\nAsiens Aktienmärkte ließen sich davon nicht beirren: Der MSCI Asien-Pazifik ohne Japan stieg um 1,1 % auf ein Dreiwochenhoch, der Nikkei um 0,7 % auf ein Monatshoch, der Kospi um 2,7 %. Beide steuern auf ein Wochenplus von über 5 % zu.",
+        "tag": "KI",
+        "titel": "OpenAI verfehlt Umsatzziel – KI-Werte in Asien drehen ins Minus",
+        "text": "Das Wall Street Journal berichtet unter Berufung auf Insider, dass OpenAI den November mit einem annualisierten Umsatz von rund 50 Mrd. $ abgeschlossen hat – fast 20 % unter dem internen Ziel für das vierte Quartal. Der Umsatz stagniere seit Ende des dritten Quartals, vor allem wegen des schwachen Starts von GPT-6.2; OpenAI äußerte sich nicht. Im dritten Quartal war der Umsatz noch um rund 50 % auf 10 Mrd. $ gestiegen, bei hohen operativen Verlusten.\n\nIn Tokio kippte die Stimmung: SoftBank, mit rund 13 % größter Finanzinvestor von OpenAI (zuletzt 10 Mrd. $ nachgeschossen), stieg morgens zeitweise um 15 % und schloss dann 8,2 % im Minus; Tokyo Electron und Kioxia gaben ebenfalls nach, der Nikkei fiel um rund 3 %. Gleichzeitig hält der Krypto-Abverkauf an: Bitcoin liegt nach dem Einbruch vom Donnerstag (−12 %, Tief knapp 51.000 $) bei rund 52.000 $. Der DAX wird vorbörslich kaum verändert um 25.800 Punkte erwartet; Infineon und Siemens Energy geben auf Tradegate nach ihrer Rally rund 4 % ab.",
         "wirkung": [
+          {
+            "markt": "Nasdaq / KI-Infrastruktur (Nvidia, Oracle, Microsoft)",
+            "richtung": "faellt",
+            "warum": "Zweifel an den Umsätzen des wichtigsten KI-Kunden treffen die Bewertung der Rechenzentrums-Investitionen."
+          },
+          {
+            "markt": "SoftBank / Nikkei 225",
+            "richtung": "faellt",
+            "warum": "SoftBank hängt mit 64,6 Mrd. $ Investition direkt an OpenAI; Chipwerte stellen einen großen Teil des Nikkei."
+          },
+          {
+            "markt": "DAX-Tech (Infineon, SAP)",
+            "richtung": "unsicher",
+            "warum": "Greift die KI-Skepsis auf die Wall Street über, drohen Gewinnmitnahmen nach der Rally; ein starker Arbeitsmarktbericht kann den Fokus verschieben."
+          },
           {
             "markt": "Bitcoin",
             "richtung": "unsicher",
-            "warum": "Hält die Marke von 50.000 $ nicht, drohen weitere Zwangsverkäufe; ein klarer Fahrplan zur Umstellung der Bitcoin-Signaturen würde stabilisieren."
-          },
-          {
-            "markt": "Krypto-Aktien (Coinbase, Strategy)",
-            "richtung": "faellt",
-            "warum": "Hohe Abhängigkeit vom Bitcoin-Kurs und von Handelsvolumen."
-          },
-          {
-            "markt": "Nikkei 225 / Kospi",
-            "richtung": "steigt",
-            "warum": "Chipwerte profitieren von der KI-Nachfrage und der Erholung im Technologiesektor."
+            "warum": "Hält die Marke von 50.000 $ nicht, drohen weitere Zwangsverkäufe; geringere Risikobereitschaft bei KI-Werten belastet zusätzlich."
           }
         ],
         "quelle": "Reuters",
-        "url": "https://www.business-standard.com/markets/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-126120400065_1.html",
-        "zeit": "04.12., 04:19"
+        "url": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184",
+        "zeit": "04.12."
       },
       {
         "tag": "Energie",
@@ -7523,9 +7529,9 @@
     ]
   },
   "energie": {
-    "stand": "04.12. 05:55",
+    "stand": "04.12. 09:03",
     "oel": {
-      "lage": "Brent schloss am 3.12. 2,5 % tiefer bei 92,94 $, WTI 3 % tiefer bei 84,36 $, nach einem Plus von über 5 % in den beiden Vortagen; am Freitagmorgen notiert Brent bei rund 93,1 $. Steigende US-Lager (+3,3 Mio. Barrel auf 422,2 Mio.) und die sechste Rekordwoche der US-Förderung (14,09 Mio. b/d) wiegen die Gefechte um Hormus vorerst auf; die US-Notreserve liegt mit 270,5 Mio. Barrel auf dem tiefsten Stand seit 1982.",
+      "lage": "Brent notiert am Freitagmorgen bei rund 92,5 $ und steuert auf ein Wochenminus von über 3 % zu, nachdem es am 3.12. um 2,5 % auf 92,94 $ gefallen war; WTI liegt bei rund 84 $. Steigende US-Lager (+3,3 Mio. Barrel auf 422,2 Mio.) und die Rekordförderung (14,09 Mio. b/d) wiegen die Angriffe auf Tanker in Hormus auf, wo laut Kpler nur 9 Mio. b/d (53 % der Vorkriegsmenge) passieren; die US-Notreserve liegt auf dem tiefsten Stand seit 1982.",
       "foerderung": [
         {
           "land": "USA",
@@ -7826,6 +7832,17 @@
     "news": [
       {
         "tag": "Öl",
+        "titel": "Brent fällt am Freitag auf rund 92,5 $ – Wochenminus über 3 %, Hormus nur bei 53 % der Vorkriegsmenge",
+        "warum": "Das Überangebot aus den USA und steigende Lager drücken stärker als die anhaltenden Angriffe auf Tanker im Golf.",
+        "quelle": "The National",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+        "zeit": "04.12., 08:45",
+        "medien": [
+          "The National"
+        ]
+      },
+      {
+        "tag": "Öl",
         "titel": "Öl fällt um bis zu 3 %: Brent 92,94 $, WTI 84,36 $ – US-Förderung auf Rekord",
         "warum": "Die US-Schieferproduktion federt die Ausfälle am Golf ab und drückt die Preise trotz Hormus-Gefechten.",
         "quelle": "Bloomberg (via Rigzone)",
@@ -7896,18 +7913,6 @@
           "Military.com",
           "CNBC",
           "Yahoo News"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "Iran: zwei weitere Tanker treffen in Hormus Seeminen, einer gerät in Brand",
-        "warum": "Fünf Minentreffer in zwei Tagen halten den Risikoaufschlag beim Öl hoch – Brent klettert Richtung 96 $.",
-        "quelle": "Jerusalem Post",
-        "url": "https://www.jpost.com/middle-east/iran-news/article-916815",
-        "zeit": "02.12.",
-        "medien": [
-          "Reuters",
-          "Jerusalem Post"
         ]
       }
     ]
