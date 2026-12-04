@@ -1,16 +1,18 @@
 {
-  "aktualisiert": "04.12.2026, 12:03 Uhr",
+  "aktualisiert": "04.12.2026, 15:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
         "tag": "Konjunktur",
-        "titel": "Heute 14:30 Uhr US-Arbeitsmarktbericht: Konsens +90.000 Stellen – Futures sehen Fed-Erhöhung als sicher, 10 % für 50 bp",
-        "warum": "Letzter großer Datenpunkt vor der Fed am 9.12.; die 10-jährige US-Rendite steht bei 5,10 %, der Dollar auf dem höchsten Stand seit März 2025.",
-        "quelle": "Reuters",
-        "url": "https://www.business-standard.com/markets/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-126120400065_1.html",
-        "zeit": "04.12., 04:19",
+        "titel": "US-Arbeitsmarkt: 6.000 Stellen weniger im November statt +90.000 – Quote 4,0 %, Vormonate um 78.000 gesenkt",
+        "warum": "Der letzte große Datenpunkt vor der Fed am 9.12. fällt klar schwach aus: Renditen und Dollar geben nach, die Wette auf eine Erhöhung um 50 bp ist vorerst vom Tisch.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/international/usa-schwache-us-arbeitsmarktdaten-daempfen-zinserwartungen/100275150.html",
+        "zeit": "04.12., 14:56",
         "medien": [
-          "Reuters"
+          "Handelsblatt",
+          "Reuters",
+          "Bloomberg"
         ]
       },
       {
@@ -300,7 +302,7 @@
       ]
     },
     "notenbanken": {
-      "stand": "Markterwartung 04.12., 05:00 Uhr",
+      "stand": "Markterwartung 04.12., 15:00 Uhr",
       "banken": [
         {
           "kuerzel": "Fed",
@@ -317,9 +319,9 @@
               "p": 90
             }
           ],
-          "notiz": "Futures sehen die Erhöhung um 25 bp als ausgemacht und rund 10 % für 50 bp; bis Ende 2027 sind rund 90 bp Straffung eingepreist. Starke Erstanträge (181.000) und ISM (55,8) stützen, heute 14:30 Uhr entscheidet der Arbeitsmarktbericht (Konsens 90.000).",
-          "quelle": "Fed-Funds-Futures laut Reuters, 04.12.",
-          "url": "https://www.business-standard.com/markets/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-126120400065_1.html"
+          "notiz": "Nach dem schwachen Arbeitsmarktbericht (−6.000 Stellen) gilt die Erhöhung um 25 bp weiter als wahrscheinlich, aber mit unter 90 %; vor den Daten lagen laut CME FedWatch 87,5 % auf +25 bp und 12,5 % auf +50 bp. Die 50-bp-Fantasie dürfte vom Tisch sein, eine Pause-Wahrscheinlichkeit wird nun teils eingepreist.",
+          "quelle": "CME FedWatch vor den Daten / Handelsblatt, 04.12.",
+          "url": "https://www.handelsblatt.com/politik/international/usa-schwache-us-arbeitsmarktdaten-daempfen-zinserwartungen/100275150.html"
         },
         {
           "kuerzel": "EZB",
@@ -382,7 +384,7 @@
       ]
     },
     "kalender": {
-      "stand": "04.12., 12:03 Uhr",
+      "stand": "04.12., 15:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-03T14:30:00+01:00",
@@ -424,8 +426,9 @@
           "was": "Arbeitsmarktbericht Nov. (neue Stellen)",
           "prognose": "90 Tsd.",
           "vorher": "165 Tsd.",
-          "ist": null,
-          "lesart": "Konsens 90.000 (Spanne 82.000–95.000); deutlich über 120.000 könnte Spekulation auf +50 bp der Fed am 9.12. auslösen, unter 60.000 würde Renditen und Dollar drücken."
+          "ist": "−6 Tsd.",
+          "lesart": "Stellenabbau statt +90.000, Vormonate um 78.000 revidiert: Renditen und Dollar fallen, die Fed-Erhöhung am 9.12. bleibt aber wahrscheinlich.",
+          "abweichung": "tiefer"
         },
         {
           "zeit": "2026-12-04T14:30:00+01:00",
@@ -434,7 +437,8 @@
           "was": "Arbeitslosenquote Nov.",
           "prognose": "4,1 %",
           "vorher": "4,1 %",
-          "ist": null
+          "ist": "4,0 %",
+          "abweichung": "tiefer"
         },
         {
           "zeit": "2026-12-04T14:30:00+01:00",
@@ -443,7 +447,9 @@
           "was": "Stundenlöhne Nov. (M/M)",
           "prognose": "+0,3 %",
           "vorher": "+0,4 %",
-          "ist": null
+          "ist": "+0,2 %",
+          "abweichung": "tiefer",
+          "lesart": "Schwächerer Lohndruck (3,0 % J/J) nimmt Inflationssorgen etwas Druck."
         },
         {
           "zeit": "2026-12-04T16:00:00+01:00",
@@ -7280,13 +7286,13 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "04.12., 12:03 Uhr",
+    "stand": "04.12., 15:03 Uhr",
     "saetze": [
       {
         "tag": "Daten",
-        "text": "Heute um 14:30 Uhr kommt der US-Arbeitsmarktbericht für November (Konsens +90.000 Stellen, Quote 4,1 %, Löhne +0,3 %) – der letzte große Datenpunkt vor der Fed am 9.12.: Futures sehen die Erhöhung um 25 bp als sicher und rund 10 % für 50 bp, die 10-jährige US-Rendite steht bei 5,10 %.",
-        "quelle": "Reuters",
-        "url": "https://www.business-standard.com/markets/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-126120400065_1.html"
+        "text": "Schock vom US-Arbeitsmarkt: Im November gingen 6.000 Stellen verloren (Konsens +90.000), September und Oktober wurden um zusammen 78.000 nach unten revidiert, die Löhne stiegen nur 0,2 % – die 10-jährige US-Rendite fällt auf rund 5,03 %, die zweijährige um etwa 10 bp, eine Fed-Erhöhung am 9.12. bleibt aber eingepreist.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/international/usa-schwache-us-arbeitsmarktdaten-daempfen-zinserwartungen/100275150.html"
       },
       {
         "tag": "Märkte",
@@ -7316,33 +7322,33 @@
     "details": [
       {
         "tag": "Daten",
-        "titel": "Arbeitsmarktbericht heute 14:30 Uhr: letzter Test vor der Fed-Erhöhung am 9.12.",
-        "text": "Für November erwarten Ökonomen im Mittel 90.000 neue Stellen (Spanne etwa 82.000 bis 95.000), eine unveränderte Arbeitslosenquote von 4,1 % und einen Lohnanstieg von 0,3 % zum Vormonat. Im Oktober waren überraschend 165.000 Stellen entstanden. Die Woche lieferte gemischte Signale: ADP blieb mit 76.000 unter den Erwartungen, die Erstanträge fielen dagegen auf 181.000 und damit den tiefsten Stand seit 1969, der ISM-Dienstleistungsindex stieg auf 55,8.\n\nAn den Märkten gilt die Erhöhung um 25 bp am 9.12. als ausgemacht; Fed-Funds-Futures sehen rund 10 % für einen großen Schritt um 50 bp und bis Ende 2027 insgesamt rund 90 bp Straffung. Die 10-jährige US-Rendite liegt mit 5,10 % rund 17 bp höher als zu Wochenbeginn, der Dollar-Index steht auf dem höchsten Stand seit März 2025.\n\nEntscheidend ist das Gesamtbild aus Stellen und Löhnen: Ein deutlich stärkerer Bericht würde die 50-bp-Fantasie befeuern, ein schwacher Bericht nähme Druck von Anleihen und stützte Aktien und Yen.",
+        "titel": "US-Arbeitsmarkt: −6.000 Stellen im November – Zinserwartungen gedämpft",
+        "text": "Die US-Wirtschaft hat im November laut Arbeitsministerium 6.000 Stellen abgebaut, erwartet waren rund 90.000 neue Jobs. Zugleich wurden September (auf +3.000) und Oktober (auf +144.000) um zusammen 78.000 Stellen nach unten korrigiert. Die Arbeitslosenquote sank zwar auf 4,0 % (erwartet 4,1 %), die Stundenlöhne stiegen aber nur um 0,2 % zum Vormonat und 3,0 % zum Vorjahr. Zuwächse gab es im Gesundheitswesen (+17.000) und in der Industrie (+13.000), Verluste bei Kurier- und Transportdiensten sowie im Handel.\n\nAnleihen reagierten mit Kursgewinnen: Die 10-jährige Rendite fiel um rund 6 bp auf etwa 5,03 %, die zweijährige um rund 10 bp auf 4,8 %, der Dollar-Index gab von 105,2 auf 104,7 nach. Vor dem Bericht lagen die Wahrscheinlichkeiten laut CME FedWatch bei 87,5 % für +25 bp und 12,5 % für +50 bp; nun gilt eine Erhöhung weiter als wahrscheinlich, aber mit weniger als 90 %.\n\nDie Fed steckt im Dilemma: Die Inflation bleibt hoch (KfW-Ökonom Bales sieht kaum eine Alternative zur Erhöhung), der Arbeitsmarkt kühlt aber spürbar ab. Damit rücken die US-Verbraucherpreise am 10.12. – einen Tag nach der Fed – und die Tonlage von Powell am 9.12. in den Mittelpunkt. Die 50-bp-Fantasie ist vorerst vom Tisch.",
         "wirkung": [
           {
-            "markt": "US-Renditen 10 J.",
-            "richtung": "unsicher",
-            "warum": "Über 120.000 Stellen oder Löhne +0,4 %: Renditen steigen Richtung 5,2 %. Unter 60.000: Rückgang wahrscheinlich."
+            "markt": "US-Renditen 2 J.",
+            "richtung": "faellt",
+            "warum": "Der schwache Bericht drückt die Erwartung weiterer Erhöhungen 2027; das kurze Ende reagiert am stärksten."
           },
           {
-            "markt": "Fed-Erhöhung 9.12. (+50 bp)",
+            "markt": "Fed-Erhöhung 9.12.",
             "richtung": "unsicher",
-            "warum": "Nur ein klar starker Bericht dürfte die Wahrscheinlichkeit für 50 bp spürbar über 10 % heben."
+            "warum": "+25 bp bleibt wahrscheinlich, weil die Inflation hoch ist; ein Ausblick mit Pause würde Renditen weiter senken, ein falkenhafter Powell sie wieder heben."
           },
           {
             "markt": "Dollar / EUR/USD",
-            "richtung": "unsicher",
-            "warum": "Starke Daten stützen den Dollar nahe dem 21-Monats-Hoch, EUR/USD dann eher unter 1,08."
+            "richtung": "faellt",
+            "warum": "Geringerer Zinsvorsprung der USA belastet den Dollar nahe seinem 20-Monats-Hoch, EUR/USD erholt sich eher."
           },
           {
-            "markt": "Nasdaq 100",
-            "richtung": "unsicher",
-            "warum": "Hohe Renditen belasten Wachstumswerte; ein moderater Bericht wäre für Aktien am freundlichsten."
+            "markt": "Gold",
+            "richtung": "steigt",
+            "warum": "Fallende Renditen und ein schwächerer Dollar stützen das zinslose Gold, das kurz nach den Daten auf rund 3.700 $ zulegte."
           }
         ],
-        "quelle": "Reuters",
-        "url": "https://www.business-standard.com/markets/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-126120400065_1.html",
-        "zeit": "04.12., 04:19"
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/international/usa-schwache-us-arbeitsmarktdaten-daempfen-zinserwartungen/100275150.html",
+        "zeit": "04.12., 14:56"
       },
       {
         "tag": "Märkte",
