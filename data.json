@@ -1,7 +1,31 @@
 {
-  "aktualisiert": "04.12.2026, 15:03 Uhr",
+  "aktualisiert": "04.12.2026, 17:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Konjunktur",
+        "titel": "Uni Michigan: Verbraucherstimmung steigt im Dezember auf 55,7 – höchster Wert seit zehn Monaten",
+        "warum": "Trotz schwachem Arbeitsmarkt blicken US-Verbraucher optimistischer nach vorn, die Inflationserwartung (1 Jahr) sinkt auf 3,5 % – gut für den Konsum im Weihnachtsgeschäft.",
+        "quelle": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-04/us-consumer-sentiment-rises-to-10-month-high-on-economic-outlook",
+        "zeit": "04.12.",
+        "medien": [
+          "Bloomberg",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "KI",
+        "titel": "Nvidia vorbörslich über 4 % im Minus – OpenAI-Bericht und Huangs Senatsanhörung belasten KI-Werte",
+        "warum": "Nasdaq-Futures fallen um rund 2 %, AMD, Broadcom und Intel verlieren 4 bis 6 % – der KI-Handel steht nach dem Umsatzbericht zu OpenAI und der Exportkontroll-Untersuchung im Kongress unter Druck.",
+        "quelle": "Reuters",
+        "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+        "zeit": "04.12., 11:37",
+        "medien": [
+          "Reuters",
+          "AP"
+        ]
+      },
       {
         "tag": "Konjunktur",
         "titel": "US-Arbeitsmarkt: 6.000 Stellen weniger im November statt +90.000 – Quote 4,0 %, Vormonate um 78.000 gesenkt",
@@ -73,29 +97,6 @@
         "medien": [
           "Reuters",
           "AP"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "DocuSign schlägt die Erwartungen und hebt die Jahresprognose – Aktie nachbörslich +4 %",
-        "warum": "Bereinigt 1,25 $ je Aktie statt 1,18 $ und Rekordmarge: Gegenbeispiel zur Ausblicksschwäche bei Salesforce.",
-        "quelle": "Motley Fool",
-        "url": "https://www.fool.com/investing/2026/12/03/docusign-operating-income-jumps-63-rapid-earnings-reaction/",
-        "zeit": "03.12., 22:37",
-        "medien": [
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Deals",
-        "titel": "Safran kauft 70,1 % an Theon – Weg frei für Komplettübernahme, Wert rund 3,65 Mrd. €",
-        "warum": "Französischer Luftfahrt- und Rüstungskonzern stärkt sich bei Nachtsicht-Technik; weiterer Baustein der Rüstungskonsolidierung in Europa.",
-        "quelle": "MT Newswires (via MarketScreener)",
-        "url": "https://www.marketscreener.com/news/theon-shares-gain-as-safran-moves-to-buy-majority-stake-ce7851dddb8fff22",
-        "zeit": "03.12., 10:23",
-        "medien": [
-          "Reuters",
-          "Bloomberg"
         ]
       }
     ],
@@ -384,7 +385,7 @@
       ]
     },
     "kalender": {
-      "stand": "04.12., 15:03 Uhr",
+      "stand": "04.12., 17:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-03T14:30:00+01:00",
@@ -458,7 +459,9 @@
           "was": "Uni Michigan Verbraucherstimmung Dez. (vorl.)",
           "prognose": "52,5",
           "vorher": "51,5",
-          "ist": null
+          "ist": "55,7",
+          "abweichung": "hoeher",
+          "lesart": "Höchster Wert seit zehn Monaten, die Inflationserwartung auf Sicht eines Jahres fällt auf 3,5 % – stützt den Konsum, ändert an der Fed-Erhöhung am 9.12. aber wenig."
         },
         {
           "zeit": "2026-12-08T14:30:00+01:00",
@@ -3264,13 +3267,6 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Fr 04.12.",
-              "zeit": "02:15",
-              "heim": "Los Angeles Rams",
-              "gast": "Kansas City Chiefs",
-              "info": "Week 13"
-            },
-            {
               "datum": "So 06.12.",
               "zeit": "19:00",
               "heim": "Cleveland Browns",
@@ -3322,6 +3318,13 @@
           ],
           "letzte": [
             {
+              "datum": "Fr 04.12.",
+              "heim": "Los Angeles Rams",
+              "gast": "Kansas City Chiefs",
+              "ergebnis": "10:17",
+              "info": "Week 13, TNF"
+            },
+            {
               "datum": "Mo 30.11.",
               "heim": "Tampa Bay Buccaneers",
               "gast": "Carolina Panthers",
@@ -3368,13 +3371,6 @@
               "heim": "Miami Dolphins",
               "gast": "New York Jets",
               "ergebnis": "12:23",
-              "info": "Week 12"
-            },
-            {
-              "datum": "So 29.11.",
-              "heim": "Indianapolis Colts",
-              "gast": "New York Giants",
-              "ergebnis": "30:34",
               "info": "Week 12"
             }
           ],
@@ -7286,7 +7282,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "04.12., 15:03 Uhr",
+    "stand": "04.12., 17:03 Uhr",
     "saetze": [
       {
         "tag": "Daten",
@@ -7296,9 +7292,9 @@
       },
       {
         "tag": "Märkte",
-        "text": "Die Wall Street schloss gemischt (S&P 500 +0,06 % auf 7.406, Nasdaq +0,34 %, Dow −0,2 % beendet seine Gewinnserie): Cybersecurity-Werte wie Palo Alto (+14 %) und Chipwerte wie AMD (+7 %) waren nach der NSA-Warnung gefragt, C3.ai brach nach zurückgezogener Prognose um 34 % ein.",
-        "quelle": "Motley Fool",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+        "text": "KI-Werte ziehen die Wall Street nach unten: Nvidia fällt vorbörslich um über 4 % (OpenAI-Bericht, Senatsanhörung zu Exportkontrollen), Nasdaq-Futures rund −2 %, während der DAX dank Rheinmetall (+4,8 %) rund 0,6 % auf 25.977 Punkte zulegt; Bitcoin rutscht unter 52.000 $.",
+        "quelle": "Reuters",
+        "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
       },
       {
         "tag": "KI",
@@ -7308,9 +7304,9 @@
       },
       {
         "tag": "Energie",
-        "text": "Öl bleibt unter Druck: Brent notiert am Freitagmorgen bei rund 92,5 $ (Wochenminus über 3 %), WTI bei 84 $ – steigende US-Lager und die Rekordförderung (14,09 Mio. b/d) wiegen schwerer als die Angriffe auf Tanker in Hormus, wo laut Kpler nur 53 % der Vorkriegsmenge passieren; TTF-Gas fiel am Donnerstag um 3,7 % auf 84,27 €/MWh.",
-        "quelle": "The National",
-        "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
+        "text": "Öl rutscht weiter: Brent fällt am Freitag um 2,5 % auf rund 90,60 $, WTI auf 82,31 $ – steigende US-Lager und die Rekordförderung (14,09 Mio. b/d) wiegen schwerer als die Angriffe auf Tanker in Hormus.",
+        "quelle": "AP",
+        "url": "https://www.bnnbloomberg.ca/markets/2026/12/04/us-futures-mixed-as-cryptocurrencies-extend-losses-ahead-of-november-jobs-report/"
       },
       {
         "tag": "Konflikte",
@@ -7352,28 +7348,33 @@
       },
       {
         "tag": "Märkte",
-        "titel": "Wall Street gemischt: Cybersecurity und Chips gefragt, C3.ai bricht ein",
-        "text": "Der S&P 500 schloss am Donnerstag mit +0,06 % bei 7.406 Punkten, die Nasdaq stieg um 0,34 % auf 24.773, der Dow fiel um 0,2 % auf 51.157 und beendete damit seine längste Gewinnserie seit Mai 2025. Nach der Warnung der NSA vor KI-gestützten Angriffen auf heutige Verschlüsselung legten Cybersecurity-Werte kräftig zu (Palo Alto +14 %, dazu CrowdStrike und Cloudflare zweistellig), Chipwerte wie AMD (+7 %) und Micron (+7 %) zogen an. Nvidia schwankte während der Senatsanhörung von Jensen Huang zu China-Exporten und schloss knapp im Minus.\n\nVerlierer waren C3.ai (−34 % nach zurückgezogener Jahresprognose), DexCom (−16 % nach einem Medicare-Vorschlag zu Glukosesensoren) und Hormel (−14 %). Gold stieg um 2,4 % auf rund 3.768 $, der VIX lag bei 18,5. Der DAX schloss praktisch unverändert bei 25.813 Punkten.",
+        "titel": "KI-Werte unter Druck: Nvidia fällt, DAX hält sich dank Rheinmetall",
+        "text": "Vor dem US-Handelsstart am Freitag fielen die Nasdaq-100-Futures um rund 2 %, die S&P-500-Futures um bis zu 1 %, der Dow hielt sich besser. Nvidia verlor vorbörslich 4,3 %: Anleger wägen die Folgen der Senatsanhörung von Jensen Huang zu möglichen Verstößen gegen US-Exportkontrollen ab, dazu kommt der WSJ-Bericht, wonach OpenAI fast 20 % unter seinem internen Q4-Umsatzziel liegt. AMD (−6,3 %), Broadcom (−4,5 %), Intel (−5,8 %) und KI-Rechenzentrumsbetreiber wie CoreWeave fielen mit. Bitcoin rutschte nach der NSA-Warnung zu Verschlüsselungssystemen unter 52.000 $.\n\nIn Frankfurt lag der DAX am frühen Nachmittag 0,6 % höher bei 25.977 Punkten und steuert auf das zweite Wochenplus in Folge zu; Rheinmetall stieg nach einem Bundeswehr-Auftrag um 4,8 %, Infineon war mit −2,8 % Schlusslicht. Der schwache US-Arbeitsmarktbericht (−6.000 Stellen) dämpfte die Zinssorgen leicht, eine Fed-Erhöhung am 9.12. bleibt aber eingepreist. Am Donnerstag hatte der S&P 500 knapp im Plus bei 7.406 Punkten geschlossen.",
         "wirkung": [
           {
-            "markt": "Cybersecurity-Aktien",
-            "richtung": "steigt",
-            "warum": "Die Debatte um Post-Quanten-Kryptografie verspricht Firmen wie Palo Alto und CrowdStrike zusätzliche Aufträge."
-          },
-          {
-            "markt": "Gold",
-            "richtung": "steigt",
-            "warum": "Krypto-Abverkauf und geopolitische Risiken lenken Geld in den klassischen sicheren Hafen."
+            "markt": "Nasdaq / KI-Chipwerte",
+            "richtung": "faellt",
+            "warum": "Zweifel an den Umsätzen der KI-Anbieter und das Exportkontroll-Risiko bei Nvidia drücken auf die Bewertungen."
           },
           {
             "markt": "DAX",
             "richtung": "seitwaerts",
-            "warum": "Ohne eigene Impulse wartet der Markt auf die US-Daten am Nachmittag."
+            "warum": "Rüstungswerte und sinkende Renditen stützen, Chipwerte wie Infineon belasten."
+          },
+          {
+            "markt": "Bitcoin",
+            "richtung": "unsicher",
+            "warum": "Hält die Sorge um Verschlüsselung an, drohen weitere Verluste; beruhigende Signale der Behörden könnten eine Erholung auslösen."
+          },
+          {
+            "markt": "US-Renditen 10 J.",
+            "richtung": "faellt",
+            "warum": "Schwache Jobdaten und Flucht aus Risikoanlagen sprechen für Anleihekäufe."
           }
         ],
-        "quelle": "Motley Fool",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
-        "zeit": "03.12., 22:45"
+        "quelle": "Reuters",
+        "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+        "zeit": "04.12., 11:37"
       },
       {
         "tag": "KI",
@@ -7538,9 +7539,9 @@
     ]
   },
   "energie": {
-    "stand": "04.12. 09:03",
+    "stand": "04.12. 17:03",
     "oel": {
-      "lage": "Brent notiert am Freitagmorgen bei rund 92,5 $ und steuert auf ein Wochenminus von über 3 % zu, nachdem es am 3.12. um 2,5 % auf 92,94 $ gefallen war; WTI liegt bei rund 84 $. Steigende US-Lager (+3,3 Mio. Barrel auf 422,2 Mio.) und die Rekordförderung (14,09 Mio. b/d) wiegen die Angriffe auf Tanker in Hormus auf, wo laut Kpler nur 9 Mio. b/d (53 % der Vorkriegsmenge) passieren; die US-Notreserve liegt auf dem tiefsten Stand seit 1982.",
+      "lage": "Brent fiel am Freitag um 2,5 % auf rund 90,60 $, WTI auf 82,31 $ – damit steuert Öl auf ein deutliches Wochenminus zu. Steigende US-Lager (+3,3 Mio. Barrel) und die Rekordförderung (14,09 Mio. b/d) wiegen die Tanker-Angriffe in Hormus auf, wo laut Kpler nur 9 Mio. b/d (53 % der Vorkriegsmenge) passieren.",
       "foerderung": [
         {
           "land": "USA",
