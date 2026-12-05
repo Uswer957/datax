@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "05.12.2026, 10:03 Uhr",
+  "aktualisiert": "05.12.2026, 12:05 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -891,6 +891,20 @@
     "welt": [
       {
         "tag": "Iran",
+        "titel": "US-Kampfjet F-16 stürzt nahe der Straße von Hormus ab – Pilot gerettet, Ursache unklar",
+        "warum": "Iran meldete zunächst einen Abschuss, zog das zurück und spricht nun von Beschuss durch eine andere US-F-16; CENTCOM ermittelt – bestätigt sich iranisches Feuer, droht eine neue Eskalation um die Meerenge.",
+        "quelle": "Fox News",
+        "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
+        "zeit": "05.12., 02:18",
+        "medien": [
+          "Fox News",
+          "Al Jazeera",
+          "The Hill",
+          "ZDFheute"
+        ]
+      },
+      {
+        "tag": "Iran",
         "titel": "Iran: Hormus bleibt zu, bis „sieben Bedingungen“ erfüllt sind – Trump hält israelische Angriffe für „sinnvoll“",
         "warum": "Rezaei schließt Zugeständnisse aus, Trump setzt auf die Blockade und deutet Rückendeckung für neue Schläge nach Israels Regierungsbildung an – das Risiko einer neuen Eskalation steigt.",
         "quelle": "CBS News",
@@ -932,18 +946,6 @@
         "quelle": "Kyiv Independent",
         "url": "https://kyivindependent.com/kremlin-threatens-symmetrical-actions-if-poland-shoots-down-russian-missiles-over-ukraine/",
         "zeit": "04.12., 00:39",
-        "medien": [
-          "Reuters",
-          "AP"
-        ]
-      },
-      {
-        "tag": "Ukraine",
-        "titel": "Rakete trifft Einkaufszentrum in Kyjiw: vier Tote, 20 Verletzte – Trauertag in der Hauptstadt",
-        "warum": "Dritter Tagesangriff in Folge; in sechs Regionen fiel der Strom aus, am Mittwoch starben landesweit mindestens 21 Menschen.",
-        "quelle": "Reuters",
-        "url": "https://www.abc.net.au/news/2026-12-04/russian-strike-on-kyiv-shopping-mall-kills-four/107459536",
-        "zeit": "03.12., 14:30",
         "medien": [
           "Reuters",
           "AP"
@@ -6486,7 +6488,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 05.12., 05:13 Uhr",
+    "stand": "Stand 05.12., 12:05 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -6687,8 +6689,22 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Iran hält die Straße von Hormus geschlossen, bis seine sieben Bedingungen erfüllt sind; die Revolutionsgarden melden weitere Minentreffer bei Tankern, die US-Blockade hat 163 Schiffe umgeleitet. Trump hält neue israelische Angriffe nach einer Regierungsbildung in Israel für „sinnvoll“, Präsident Peseschkian signalisiert dagegen Gesprächsbereitschaft.",
+        "lage": "Iran hält die Straße von Hormus geschlossen, bis seine sieben Bedingungen erfüllt sind; vor der Küste Omans stürzte am Freitag eine US-F-16 ab, der Pilot wurde gerettet, die Ursache ist offen. Trump hält neue israelische Angriffe nach einer Regierungsbildung in Israel für „sinnvoll“, Präsident Peseschkian signalisiert dagegen Gesprächsbereitschaft.",
         "meldungen": [
+          {
+            "tag": "Hormus",
+            "titel": "US-Kampfjet F-16 stürzt nahe der Straße von Hormus ab – Pilot gerettet, Ursache unklar",
+            "warum": "Iran meldete zunächst einen Abschuss, zog das zurück und spricht nun von Beschuss durch eine andere US-F-16; CENTCOM ermittelt – bestätigt sich iranisches Feuer, droht eine neue Eskalation um die Meerenge.",
+            "quelle": "Fox News",
+            "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
+            "zeit": "05.12., 02:18",
+            "medien": [
+              "Fox News",
+              "Al Jazeera",
+              "The Hill",
+              "ZDFheute"
+            ]
+          },
           {
             "titel": "Peseschkian: Teheran ist zum Dialog mit den USA bereit",
             "warum": "Das Signal kommt, während Washington auf die Blockade setzt und Vance laut Berichten Kanäle über die Golfstaaten sucht.",
@@ -6732,19 +6748,6 @@
             "medien": [
               "Times of Israel",
               "AP"
-            ]
-          },
-          {
-            "tag": "Hormus",
-            "titel": "Öl steigt den dritten Tag: heftigste Gefechte um Hormus seit dem Sommer",
-            "warum": "Iran droht zusätzlich mit Angriffen auf Energieanlagen der Region.",
-            "quelle": "Reuters",
-            "url": "https://www.business-standard.com/amp/markets/commodities/oil-extends-rally-as-fresh-attacks-on-hormuz-shipments-raise-supply-fears-126120201364_1.html",
-            "zeit": "03.12., 03:30",
-            "medien": [
-              "Reuters",
-              "Investing.com",
-              "New York Times"
             ]
           }
         ]
@@ -7253,7 +7256,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "05.12., 05:13 Uhr",
+    "stand": "05.12., 12:05 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
@@ -7281,9 +7284,9 @@
       },
       {
         "tag": "Konflikte",
-        "text": "Iran nennt seine sieben Bedingungen für die Öffnung der Straße von Hormus „nicht verhandelbar“, Präsident Peseschkian signalisiert zugleich Gesprächsbereitschaft; Trump hält neue israelische Angriffe auf Iran nach einer Regierungsbildung in Israel für „sinnvoll“.",
-        "quelle": "CBS News",
-        "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+        "text": "Nahe der Straße von Hormus ist eine US-F-16 abgestürzt – Pilot gerettet, Ursache offen; Iran meldete erst einen Abschuss, spricht nun von „Friendly Fire“. Teheran nennt seine sieben Bedingungen für die Öffnung der Meerenge „nicht verhandelbar“, Trump hält israelische Angriffe für „sinnvoll“.",
+        "quelle": "Fox News",
+        "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat"
       }
     ],
     "details": [
@@ -7409,8 +7412,8 @@
       },
       {
         "tag": "Konflikte",
-        "titel": "Iran: Hormus bleibt zu – Trump hält israelische Angriffe für „sinnvoll“",
-        "text": "Irans Sicherheitschef Mohsen Rezaei erklärte, die Straße von Hormus bleibe geschlossen, bis Irans sieben Bedingungen „vollständig erfüllt“ seien – „keine Ausnahmen, keine Rabatte“. Die Revolutionsgarden melden drei weitere Minentreffer bei Tankern binnen 24 Stunden; die britische UKMTO zählte im November 17 Angriffe. Die US-Blockade iranischer Häfen hat laut CENTCOM 163 Schiffe umgeleitet. Präsident Peseschkian sagte am Abend, Teheran sei zum Dialog mit den USA bereit.\n\nTrump sagte, neue israelische Angriffe auf Iran würden „Sinn ergeben“, sobald Israel eine neue Regierung habe; ein Abkommen sei nicht nötig, die Blockade reiche. In Israel verhandelt Gadi Eisenkot weiter mit den ultraorthodoxen Parteien über eine Koalition, die Frist läuft am 6.12. ab (verlängerbar bis 20.12.).\n\nIn der Ukraine meldet das ISW nur kleine Verschiebungen; Moskau nutzt ein laut ISW gefälschtes Macron-Burnham-Protokoll, um Europas Rolle in Friedensgesprächen infrage zu stellen. Deutschland beschleunigt nach dem Drohnenschaden an seiner Botschaft in Kyjiw die Lieferung von IRIS-T-Abfangraketen.",
+        "titel": "Iran: F-16-Absturz bei Hormus, Meerenge bleibt zu – Trump hält israelische Angriffe für „sinnvoll“",
+        "text": "In der Nacht zum Samstag ist eine US-F-16 nahe der Straße von Hormus abgestürzt; der Pilot stieg vor der Küste Omans aus und wurde von einer US-Drohnenboot-Einheit gerettet. CENTCOM nennt die Ursache ungeklärt, Trump sagt, niemand wisse genau, was passiert sei. Irans Militärführung behauptet, eine andere US-F-16 habe die Maschine abgeschossen, nachdem die Agentur Mehr zuvor einen iranischen Abschuss gemeldet und wieder zurückgezogen hatte.\n\nIrans Sicherheitschef Mohsen Rezaei erklärte, die Straße von Hormus bleibe geschlossen, bis Irans sieben Bedingungen „vollständig erfüllt“ seien – „keine Ausnahmen, keine Rabatte“. Die Revolutionsgarden melden drei weitere Minentreffer bei Tankern binnen 24 Stunden; die britische UKMTO zählte im November 17 Angriffe. Die US-Blockade iranischer Häfen hat laut CENTCOM 163 Schiffe umgeleitet. Präsident Peseschkian sagte am Abend, Teheran sei zum Dialog mit den USA bereit.\n\nTrump sagte, neue israelische Angriffe auf Iran würden „Sinn ergeben“, sobald Israel eine neue Regierung habe; ein Abkommen sei nicht nötig, die Blockade reiche. In Israel verhandelt Gadi Eisenkot weiter mit den ultraorthodoxen Parteien über eine Koalition, die Frist läuft am 6.12. ab (verlängerbar bis 20.12.).\n\nIn der Ukraine meldet das ISW nur kleine Verschiebungen; Moskau nutzt ein laut ISW gefälschtes Macron-Burnham-Protokoll, um Europas Rolle in Friedensgesprächen infrage zu stellen. Deutschland beschleunigt nach dem Drohnenschaden an seiner Botschaft in Kyjiw die Lieferung von IRIS-T-Abfangraketen.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -7433,9 +7436,9 @@
             "warum": "Weitere Minentreffer halten die Kriegsrisikoprämien hoch."
           }
         ],
-        "quelle": "CBS News",
-        "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-        "zeit": "04.12., 14:20"
+        "quelle": "Fox News",
+        "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
+        "zeit": "05.12., 02:18"
       },
       {
         "tag": "Unternehmen",
