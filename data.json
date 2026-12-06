@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "06.12.2026, 08:03 Uhr",
+  "aktualisiert": "06.12.2026, 09:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -930,6 +930,19 @@
   "politik": {
     "welt": [
       {
+        "tag": "Iran",
+        "titel": "Revolutionsgarden: Fünf Tanker in der Straße von Hormus nach Explosionen in Brand",
+        "warum": "Iran meldet Treffer auf fünf Tanker, die beim Umladen auf größere Schiffe einen nicht genehmigten Südkurs mit abgeschaltetem Ortungssystem genutzt hätten – die bislang größte Einzelaktion gegen die Schifffahrt, die das Ölrisiko vor der neuen Handelswoche erhöht.",
+        "quelle": "Gulf News",
+        "url": "https://gulfnews.com/world/mena/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-1.500772686",
+        "zeit": "06.12.",
+        "medien": [
+          "AFP",
+          "Arab News",
+          "Gulf News"
+        ]
+      },
+      {
         "tag": "Ukraine",
         "titel": "MI6-Chefin Metreweli: Mehr als 600.000 russische Soldaten im Krieg gegen die Ukraine getötet",
         "warum": "Die britische Geheimdienstchefin hob die Schätzung deutlich an (Mai: knapp 500.000) und warnte vor Russlands hybriden Angriffen auf Europa.",
@@ -980,20 +993,6 @@
           "CBS News",
           "Breitbart",
           "Fox News"
-        ]
-      },
-      {
-        "tag": "Iran",
-        "titel": "US-Kampfjet F-16 stürzt nahe der Straße von Hormus ab – Pilot gerettet, Ursache unklar",
-        "warum": "Iran meldete zunächst einen Abschuss, zog das zurück und spricht nun von Beschuss durch eine andere US-F-16; CENTCOM ermittelt – bestätigt sich iranisches Feuer, droht eine neue Eskalation um die Meerenge.",
-        "quelle": "Fox News",
-        "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
-        "zeit": "05.12., 02:18",
-        "medien": [
-          "Fox News",
-          "Al Jazeera",
-          "The Hill",
-          "ZDFheute"
         ]
       }
     ],
@@ -6513,7 +6512,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 06.12., 05:30 Uhr",
+    "stand": "Stand 06.12., 09:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -6719,8 +6718,21 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Iran hält die Straße von Hormus geschlossen, bis seine sieben Bedingungen erfüllt sind; nach dem Absturz einer US-F-16 vor Oman, den das Pentagon für einen iranischen Abschuss hält, traf am Samstag erneut ein Geschoss einen Tanker vor Fudschaira. Die Revolutionsgarden melden ein gekapertes US-Drohnenboot, die Houthis greifen Saudi-Arabien an; Pakistan bietet Gespräche in Islamabad an.",
+        "lage": "Iran hält die Straße von Hormus geschlossen, bis seine sieben Bedingungen erfüllt sind; laut Revolutionsgarden gerieten am Wochenende fünf Tanker beim Umladen im Ostteil der Meerenge nach Explosionen in Brand, zuvor traf ein Geschoss einen Tanker vor Fudschaira. Die Houthis greifen Saudi-Arabien an; Pakistan bietet Gespräche in Islamabad an.",
         "meldungen": [
+          {
+            "tag": "Golf",
+            "titel": "Revolutionsgarden: Fünf Tanker in der Straße von Hormus nach Explosionen in Brand",
+            "warum": "Iran meldet Treffer auf fünf Tanker, die beim Umladen auf größere Schiffe einen nicht genehmigten Südkurs mit abgeschaltetem Ortungssystem genutzt hätten – die bislang größte Einzelaktion gegen die Schifffahrt, die das Ölrisiko vor der neuen Handelswoche erhöht.",
+            "quelle": "Gulf News",
+            "url": "https://gulfnews.com/world/mena/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-1.500772686",
+            "zeit": "06.12.",
+            "medien": [
+              "AFP",
+              "Arab News",
+              "Gulf News"
+            ]
+          },
           {
             "tag": "Golf",
             "titel": "Geschoss trifft Tanker östlich von Fudschaira – zweiter Treffer vor den VAE binnen eines Tages",
@@ -6771,20 +6783,6 @@
               "CBS News",
               "Breitbart",
               "Fox News"
-            ]
-          },
-          {
-            "tag": "Hormus",
-            "titel": "US-Kampfjet F-16 stürzt nahe der Straße von Hormus ab – Pilot gerettet, Ursache unklar",
-            "warum": "Iran meldete zunächst einen Abschuss, zog das zurück und spricht nun von Beschuss durch eine andere US-F-16; CENTCOM ermittelt – bestätigt sich iranisches Feuer, droht eine neue Eskalation um die Meerenge.",
-            "quelle": "Fox News",
-            "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
-            "zeit": "05.12., 02:18",
-            "medien": [
-              "Fox News",
-              "Al Jazeera",
-              "The Hill",
-              "ZDFheute"
             ]
           }
         ]
@@ -7294,7 +7292,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "06.12., 05:30 Uhr",
+    "stand": "06.12., 09:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7310,9 +7308,9 @@
       },
       {
         "tag": "Konflikte",
-        "text": "Am Golf eskaliert es weiter: Vor Fudschaira wurde am Samstag erneut ein Tanker von einem Geschoss getroffen, die Revolutionsgarden melden die Kaperung eines unbemannten US-Bootes, und Saudi-Arabien fing eine Houthi-Rakete auf Riad ab – während Pakistan Iran und die USA zu Gesprächen nach Islamabad einlädt.",
-        "quelle": "Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/tanker-hit-east-of-uaes-dibba-condition-of-vessel-and-crew-unclear-uk-maritime-agency-says/"
+        "text": "Am Golf eskaliert es weiter: Die Revolutionsgarden melden fünf brennende Tanker im Osten der Straße von Hormus, vor Fudschaira traf am Samstag erneut ein Geschoss einen Tanker, und Saudi-Arabien fing eine Houthi-Rakete auf Riad ab – Pakistan lädt Iran und die USA zu Gesprächen nach Islamabad ein; Öl dürfte am Montag mit Risikoaufschlag starten.",
+        "quelle": "Gulf News",
+        "url": "https://gulfnews.com/world/mena/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-1.500772686"
       },
       {
         "tag": "Deutschland",
@@ -7390,8 +7388,8 @@
       },
       {
         "tag": "Konflikte",
-        "titel": "Golf: Neuer Tankertreffer vor Fudschaira, IRGC melden gekapertes US-Boot – Pakistan lädt zu Gesprächen",
-        "text": "Nach dem Absturz einer US-F-16 nahe der Straße von Hormus in der Nacht zum Samstag – das Pentagon hält laut Washington Post einen iranischen Raketentreffer für wahrscheinlich, Irans Militär spricht von „Friendly Fire“ – ging die Eskalation am Wochenende weiter. Am Samstagvormittag traf laut britischer UKMTO ein Geschoss einen Tanker östlich von Fudschaira (VAE), es brach ein Feuer aus, die Besatzung blieb unverletzt; bereits am Freitag war dort der indische Tanker Desh Viraat getroffen worden. Die Revolutionsgarden behaupten, ein unbemanntes US-Militärboot gekapert zu haben, unabhängig bestätigt ist das nicht. CENTCOM hatte zuvor ein iranisches Drohnenboot zerstört, das Minen legen wollte.\n\nAuch im Roten Meer bleibt es heikel: Die saudisch geführte Koalition fing in der Nacht eine Houthi-Rakete auf die Region Riad ab und meldet einen Angriff auf einen saudischen Hafen. Iran hält die Meerenge geschlossen, bis seine sieben Bedingungen erfüllt sind; Trump droht mit neuen Angriffen, sollte es kein dauerhaftes Abkommen geben.\n\nDiplomatisch bewegt sich etwas: Pakistans Premier Shehbaz Sharif lud Iran und die USA am Rande des ECO-Gipfels zu neuen Gesprächen nach Islamabad ein, Präsident Peseschkian begrüßte das. Laut Times of Israel bat Teheran zudem Großbritannien um Vermittlung. In Israel lief die erste Frist für Gadi Eisenkots Regierungsbildung am 6.12. ab, sie kann bis 20.12. verlängert werden.",
+        "titel": "Golf: Iran meldet fünf brennende Tanker bei Hormus – neuer Treffer vor Fudschaira, Pakistan lädt zu Gesprächen",
+        "text": "Laut Revolutionsgarden gerieten im Ostteil der Straße von Hormus fünf Tanker nach Explosionen in Brand; Iran wirft ihnen vor, beim Umladen auf größere Schiffe einen nicht genehmigten Südkurs mit abgeschaltetem Ortungssystem genutzt zu haben. Unabhängige Bestätigungen zu Schiffsnamen und Schäden fehlen bislang.\n\nNach dem Absturz einer US-F-16 nahe der Straße von Hormus in der Nacht zum Samstag – das Pentagon hält laut Washington Post einen iranischen Raketentreffer für wahrscheinlich, Irans Militär spricht von „Friendly Fire“ – ging die Eskalation am Wochenende weiter. Am Samstagvormittag traf laut britischer UKMTO ein Geschoss einen Tanker östlich von Fudschaira (VAE), es brach ein Feuer aus, die Besatzung blieb unverletzt; bereits am Freitag war dort der indische Tanker Desh Viraat getroffen worden. Die Revolutionsgarden behaupten, ein unbemanntes US-Militärboot gekapert zu haben, unabhängig bestätigt ist das nicht. CENTCOM hatte zuvor ein iranisches Drohnenboot zerstört, das Minen legen wollte.\n\nAuch im Roten Meer bleibt es heikel: Die saudisch geführte Koalition fing in der Nacht eine Houthi-Rakete auf die Region Riad ab und meldet einen Angriff auf einen saudischen Hafen. Iran hält die Meerenge geschlossen, bis seine sieben Bedingungen erfüllt sind; Trump droht mit neuen Angriffen, sollte es kein dauerhaftes Abkommen geben.\n\nDiplomatisch bewegt sich etwas: Pakistans Premier Shehbaz Sharif lud Iran und die USA am Rande des ECO-Gipfels zu neuen Gesprächen nach Islamabad ein, Präsident Peseschkian begrüßte das. Laut Times of Israel bat Teheran zudem Großbritannien um Vermittlung. In Israel lief die erste Frist für Gadi Eisenkots Regierungsbildung am 6.12. ab, sie kann bis 20.12. verlängert werden.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -7414,9 +7412,9 @@
             "warum": "Golf-Eskalation und Russlands Angriffe auf die Ukraine halten Verteidigung im Fokus."
           }
         ],
-        "quelle": "Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/tanker-hit-east-of-uaes-dibba-condition-of-vessel-and-crew-unclear-uk-maritime-agency-says/",
-        "zeit": "05.12., 11:04"
+        "quelle": "Gulf News",
+        "url": "https://gulfnews.com/world/mena/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-1.500772686",
+        "zeit": "06.12."
       },
       {
         "tag": "Deutschland",
@@ -7557,7 +7555,7 @@
     ]
   },
   "energie": {
-    "stand": "06.12. 05:30",
+    "stand": "06.12. 09:03",
     "oel": {
       "lage": "Brent schloss am Freitag bei 91,63 $ (−1,4 %), WTI bei 83,15 $ – auf Wochensicht ein Minus von rund 4 %. Überschussprognosen für 2027 (Macquarie: rund 3 Mio. b/d, ähnlich IEA, Goldman, JPMorgan) und die US-Rekordförderung wiegen schwerer als die gemeldeten Minentreffer in Hormus, wo laut Kpler nur rund 53 % der Vorkriegsmenge passieren.",
       "foerderung": [
@@ -7856,6 +7854,19 @@
     "news": [
       {
         "tag": "Öl",
+        "titel": "Revolutionsgarden: Fünf Tanker in der Straße von Hormus nach Explosionen in Brand",
+        "warum": "Iran meldet Treffer auf fünf Tanker, die beim Umladen auf größere Schiffe einen nicht genehmigten Südkurs mit abgeschaltetem Ortungssystem genutzt hätten – die bislang größte Einzelaktion gegen die Schifffahrt, die das Ölrisiko vor der neuen Handelswoche erhöht.",
+        "quelle": "Gulf News",
+        "url": "https://gulfnews.com/world/mena/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-1.500772686",
+        "zeit": "06.12.",
+        "medien": [
+          "AFP",
+          "Arab News",
+          "Gulf News"
+        ]
+      },
+      {
+        "tag": "Öl",
         "titel": "Geschoss trifft Tanker östlich von Fudschaira – zweiter Treffer vor den VAE binnen eines Tages",
         "warum": "Die Angriffe reichen nun über die Straße von Hormus hinaus bis vor den wichtigsten Ölhafen der Emirate; Besatzung laut UKMTO unverletzt, am Freitag war dort bereits der indische Tanker Desh Viraat getroffen worden.",
         "quelle": "Times of Israel",
@@ -7922,18 +7933,6 @@
         "quelle": "Bloomberg (via Rigzone)",
         "url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/",
         "zeit": "03.12., 22:37",
-        "medien": [
-          "Bloomberg",
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Gas",
-        "titel": "TTF fällt um 3,7 % auf 84,27 €/MWh – mehr LNG für Europa, Speicher nur zu 64 % voll",
-        "warum": "Kurzfristige Entlastung, aber der rasche Speicherabbau macht Europa bei Kälte verwundbar.",
-        "quelle": "Tradingpedia",
-        "url": "https://www.tradingpedia.com/2026/12/03/eu-gas-drops-4-below-e84-as-lng-supply-eases-risk/",
-        "zeit": "03.12.",
         "medien": [
           "Bloomberg",
           "Reuters"
