@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "06.12.2026, 17:03 Uhr",
+  "aktualisiert": "06.12.2026, 18:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -2137,13 +2137,6 @@
           "naechste": [
             {
               "datum": "So 06.12.",
-              "zeit": "15:30",
-              "heim": "FC Schalke 04",
-              "gast": "Borussia Dortmund",
-              "info": "12. Spieltag"
-            },
-            {
-              "datum": "So 06.12.",
               "zeit": "17:30",
               "heim": "SV Elversberg",
               "gast": "VfB Stuttgart",
@@ -2157,6 +2150,13 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "So 06.12.",
+              "heim": "FC Schalke 04",
+              "gast": "Borussia Dortmund",
+              "ergebnis": "0:1",
+              "info": "12. Spieltag"
+            },
             {
               "datum": "Sa 05.12.",
               "heim": "Eintracht Frankfurt",
@@ -2204,13 +2204,6 @@
               "heim": "1. FC Union Berlin",
               "gast": "Hamburger SV",
               "ergebnis": "1:2",
-              "info": "12. Spieltag"
-            },
-            {
-              "datum": "Fr 04.12.",
-              "heim": "FC Bayern München",
-              "gast": "SC Paderborn 07",
-              "ergebnis": "1:0",
               "info": "12. Spieltag"
             }
           ]
@@ -2397,20 +2390,6 @@
           "naechste": [
             {
               "datum": "So 06.12.",
-              "zeit": "15:00",
-              "heim": "Everton",
-              "gast": "Fulham",
-              "info": "14. Spieltag"
-            },
-            {
-              "datum": "So 06.12.",
-              "zeit": "15:00",
-              "heim": "Newcastle United",
-              "gast": "Sunderland",
-              "info": "14. Spieltag"
-            },
-            {
-              "datum": "So 06.12.",
               "zeit": "17:30",
               "heim": "Tottenham Hotspur",
               "gast": "FC Arsenal",
@@ -2419,17 +2398,24 @@
           ],
           "letzte": [
             {
-              "datum": "Sa 05.12.",
-              "heim": "Brentford",
-              "gast": "Manchester City",
-              "ergebnis": "1:1",
+              "datum": "So 06.12.",
+              "heim": "Newcastle United",
+              "gast": "Sunderland",
+              "ergebnis": "0:1",
+              "info": "14. Spieltag"
+            },
+            {
+              "datum": "So 06.12.",
+              "heim": "Everton",
+              "gast": "Fulham",
+              "ergebnis": "2:2",
               "info": "14. Spieltag"
             },
             {
               "datum": "Sa 05.12.",
-              "heim": "Nottingham Forest",
-              "gast": "Brighton & Hove Albion",
-              "ergebnis": "0:0",
+              "heim": "Brentford",
+              "gast": "Manchester City",
+              "ergebnis": "1:1",
               "info": "14. Spieltag"
             },
             {
@@ -2465,15 +2451,9 @@
               "gast": "Liverpool",
               "ergebnis": "3:0",
               "info": "14. Spieltag"
-            },
-            {
-              "datum": "Do 03.12.",
-              "heim": "Tottenham Hotspur",
-              "gast": "Fulham",
-              "ergebnis": "1:1"
             }
           ],
-          "hinweis": "Am Sonntag außerdem Newcastle – Sunderland (15:00) und das Nordlondon-Derby Tottenham – Arsenal (17:30)."
+          "hinweis": "Am Sonntag noch das Nordlondon-Derby Tottenham – Arsenal (17:30)."
         }
       },
       {
