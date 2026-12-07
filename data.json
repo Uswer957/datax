@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "07.12.2026, 17:03 Uhr",
+  "aktualisiert": "07.12.2026, 18:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -79,11 +79,11 @@
       },
       {
         "tag": "Märkte",
-        "titel": "DAX bleibt 0,4 % im Minus bei 25.815 Punkten – Infineon −4 %, Stabilus +12,5 %, TKMS −6,5 %",
-        "warum": "Chipwerte leiden unter der Nvidia-Unsicherheit, Rüstungswerte unter Gewinnmitnahmen; vor der Fed am Mittwoch achten Anleger laut CMC Markets mehr auf den Ausblick als auf den eingepreisten Zinsschritt.",
+        "titel": "DAX schließt 0,45 % tiefer bei 25.799 Punkten – 26.000 erneut verfehlt, MDax −0,5 %",
+        "warum": "Die Nvidia-Unsicherheit belastet KI- und Chipwerte; vor der Fed am Mittwoch achten Anleger laut CMC Markets mehr auf den Ausblick für 2027 als auf den eingepreisten Zinsschritt.",
         "quelle": "dpa",
-        "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-weitere-dax-erholung-misslingt-16105758",
-        "zeit": "07.12., 15:05",
+        "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-kann-starken-lauf-nicht-fortsetzen-16106288",
+        "zeit": "07.12.",
         "medien": [
           "dpa",
           "Reuters"
@@ -1118,6 +1118,17 @@
         ]
       },
       {
+        "tag": "Sachsen-Anhalt",
+        "titel": "Sachsen-Anhalt: Dritter Wahlgang der MP-Wahl nur mit Nein-Option auf dem Stimmzettel",
+        "warum": "Die Eilentscheidung auf Antrag der Grünen verhindert, dass im dritten Wahlgang, in dem die einfache Mehrheit reicht, ein Kandidat mit sehr wenigen Stimmen gewählt wird – das erschwert einen AfD-Ministerpräsidenten Siegmund am Dienstag.",
+        "quelle": "Berliner Zeitung",
+        "url": "https://www.berliner-zeitung.de/article/ministerpraesidentenwahl-sachsen-anhalt-gericht-erlaesst-einstweilige-anordnung-10674031",
+        "zeit": "07.12., 09:54",
+        "medien": [
+          "ZDFheute"
+        ]
+      },
+      {
         "tag": "Außenpolitik",
         "titel": "Wadephul in Islamabad: Pakistan soll im Iran-Krieg und bei der Ukraine vermitteln",
         "warum": "Der Außenminister lobt Pakistans Kanal zwischen Washington und Teheran und fordert ein Ende der Hormus-Blockade, die ganz Europa trifft; Folgetreffen in Berlin am 18.12.",
@@ -1151,20 +1162,6 @@
         "medien": [
           "Kyiv Independent",
           "Handelsblatt"
-        ]
-      },
-      {
-        "tag": "Rente",
-        "titel": "Koalition will „Rente mit 63“ schrittweise einschränken – ab 2047 nur noch ein Jahr früher abschlagsfrei",
-        "warum": "Kompromiss statt Abschaffung; Gesetzentwurf könnte am 9. oder 16.12. ins Kabinett.",
-        "quelle": "ZDFheute",
-        "url": "https://www.zdfheute.de/politik/deutschland/rente-mit-63-schwarz-rot-100.html",
-        "zeit": "01.12., 14:01",
-        "medien": [
-          "ZDFheute",
-          "Spiegel",
-          "FAZ",
-          "Euronews"
         ]
       }
     ],
@@ -1212,6 +1209,17 @@
     ],
     "recht": [
       {
+        "tag": "Landesverfassungsgericht",
+        "titel": "Sachsen-Anhalt: Dritter Wahlgang der MP-Wahl nur mit Nein-Option auf dem Stimmzettel",
+        "warum": "Die Eilentscheidung auf Antrag der Grünen verhindert, dass im dritten Wahlgang, in dem die einfache Mehrheit reicht, ein Kandidat mit sehr wenigen Stimmen gewählt wird – das erschwert einen AfD-Ministerpräsidenten Siegmund am Dienstag.",
+        "quelle": "Berliner Zeitung",
+        "url": "https://www.berliner-zeitung.de/article/ministerpraesidentenwahl-sachsen-anhalt-gericht-erlaesst-einstweilige-anordnung-10674031",
+        "zeit": "07.12., 09:54",
+        "medien": [
+          "ZDFheute"
+        ]
+      },
+      {
         "tag": "BVerfG",
         "titel": "Organklage der Grünen gegen Aufhebung der Stoffstrombilanzverordnung unzulässig (5:3)",
         "warum": "Der Zweite Senat stellt klar: Aus Art. 80 GG folgt kein einklagbares Recht des Bundestags gegen den Verordnungsgeber; über die Sache selbst wurde nicht entschieden.",
@@ -1237,17 +1245,6 @@
         "tag": "Gesetzgebung",
         "titel": "Kabinett beschließt Reform des Kindschaftsrechts",
         "warum": "Häusliche Gewalt wird erstmals im BGB definiert, Umgang gewalttätiger Eltern kann ausgeschlossen werden; automatisches gemeinsames Sorgerecht für Unverheiratete gestrichen.",
-        "quelle": "LTO",
-        "url": "https://www.lto.de/recht/presseschau/p/2026-11-19-bverfg-bsw-wahlpruefung-kindschaftsrecht-gewalt-dazn-preiserhoehung",
-        "zeit": "19.11.",
-        "medien": [
-          "LTO"
-        ]
-      },
-      {
-        "tag": "OLG Hamm",
-        "titel": "DAZN-Preiserhöhungsklausel unwirksam",
-        "warum": "Erstes Abhilfegrundurteil nach dem neuen Verbandsklagegesetz: Preiserhöhungen von 11,99 auf 29,99 Euro unwirksam, rund 9.000 Kunden betroffen.",
         "quelle": "LTO",
         "url": "https://www.lto.de/recht/presseschau/p/2026-11-19-bverfg-bsw-wahlpruefung-kindschaftsrecht-gewalt-dazn-preiserhoehung",
         "zeit": "19.11.",
@@ -7132,6 +7129,18 @@
     "ruestung": [
       {
         "tag": "Deutschland",
+        "titel": "Bundeswehr stellt die 2012 aufgelöste Heeresflugabwehrtruppe in Lüneburg neu auf",
+        "warum": "Die Truppe soll kämpfende Einheiten des Heeres gegen Drohnen und Flugkörper schützen – eine direkte Lehre aus dem Ukraine-Krieg und ein Signal für weitere Aufträge an Flugabwehr-Hersteller.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/deutschland/landesverteidigung-bundeswehr-hat-wieder-eine-heeresflugabwehrtruppe/100275639.html",
+        "zeit": "07.12., 10:57",
+        "medien": [
+          "Handelsblatt",
+          "ZDFheute"
+        ]
+      },
+      {
+        "tag": "Deutschland",
         "titel": "Nach Drohnenschaden an Botschaft: Deutschland liefert IRIS-T-Abfangraketen schneller an die Ukraine",
         "warum": "Pistorius kündigt eine erste Tranche aus Bundeswehr-Beständen an; Kyjiw bittet um schnellstmögliche Lieferung und bietet an, die Bestände später aufzufüllen.",
         "quelle": "Kyiv Independent",
@@ -7176,17 +7185,6 @@
         "medien": [
           "Kyiv Independent",
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Finanzierung",
-        "titel": "Neun Staaten einschließlich der Ukraine unterzeichnen Gründungsartikel einer von Kanada geführten Verteidigungsbank",
-        "warum": "Soll Rüstungsbeschaffung der Partner günstiger finanzieren.",
-        "quelle": "Kyiv Independent",
-        "url": "https://kyivindependent.com/",
-        "zeit": "30.11.",
-        "medien": [
-          "Kyiv Independent"
         ]
       }
     ],
@@ -7300,7 +7298,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "07.12., 17:03 Uhr",
+    "stand": "07.12., 18:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7316,13 +7314,13 @@
       },
       {
         "tag": "Märkte",
-        "text": "Tesla bricht nach dem Aus der SpaceX-Fusionsgespräche zum US-Handelsstart um 12 % ein, Nvidia verliert 6 % – der Nasdaq fällt 1,2 %, der S&P 500 0,5 %, der Dow hält sich knapp im Plus; der DAX liegt mit 25.815 Punkten 0,4 % tiefer, Infineon −4 %.",
+        "text": "Tesla bricht nach dem Aus der SpaceX-Fusionsgespräche zum US-Handelsstart um 12 % ein, Nvidia verliert 6 % – der Nasdaq fällt 1,2 %, der S&P 500 0,5 %; der DAX schließt 0,45 % tiefer bei 25.799 Punkten, der MDax verliert 0,5 %.",
         "quelle": "AP",
         "url": "https://www.baltimoresun.com/2026/12/07/financial-markets-tesla-spacex/"
       },
       {
         "tag": "Deutschland",
-        "text": "Morgen, 9:30 Uhr, wählt der Landtag in Magdeburg den Ministerpräsidenten: AfD-Kandidat Siegmund fehlen drei Stimmen, die CDU will nun Innenministerin Tamara Zieschang aufstellen – damit könnten vier Kandidaten antreten, die Fraktion entscheidet am Wahlmorgen.",
+        "text": "Morgen, 9:30 Uhr, wählt der Landtag in Magdeburg den Ministerpräsidenten: AfD-Kandidat Siegmund fehlen drei Stimmen, die CDU will Innenministerin Zieschang aufstellen – und laut Landesverfassungsgericht darf ein dritter Wahlgang nur stattfinden, wenn die Abgeordneten auch mit „Nein“ stimmen können.",
         "quelle": "Handelsblatt",
         "url": "https://www.handelsblatt.com/politik/deutschland/wahl-des-regierungschefs-sachsen-anhalt-auch-cdu-kandidatin-tritt-gegen-siegmund-an/100275523.html"
       },
@@ -7367,7 +7365,7 @@
       {
         "tag": "Märkte",
         "titel": "Tesla −12 %, Nvidia −6 %: Tech-Werte ziehen Wall Street zum Start der Fed-Woche nach unten",
-        "text": "Tesla hat am Montag in einer SEC-Mitteilung bekannt gegeben, dass die Fusionsgespräche mit SpaceX beendet sind: Die Sonderausschüsse beider Firmen konnten sich nicht auf die Bedingungen einigen, auch nicht über die Bewertung. Der Zusammenschluss per Aktientausch hätte einen Konzern mit rund 3,4 Bio. $ Börsenwert geschaffen. Tesla löst den Sonderausschuss auf; die Aktie fiel vorbörslich um mehr als 9 % und zum Handelsstart um 12 %, SpaceX gab 3 % nach.\n\nNvidia hat in einer Pflichtmitteilung erklärt, „bestimmte Lieferungen kontrollierter Produkte in Taiwan“ auf die Einhaltung von US-Exportregeln zu überprüfen und die Folgen für Bilanzierung und Kontrollen zu bewerten. Hintergrund sind Berichte, wonach Blackwell-Server über Umwege in ein Shanghaier Rechenzentrum gelangten. Kunden mit Sitz in Taiwan standen im letzten Quartal für 30,3 Mrd. $ Umsatz, mehr als ein Viertel des Gesamtumsatzes von 115,8 Mrd. $. Taiwans Leitindex fiel am Montag bis zu 5 %, TSMC über 4 %; Taiwan erwägt schärfere Exportkontrollen.\n\nDen Quartalsbericht (10-Q) hatte Nvidia am Freitag wegen „wesentlicher Schwächen“ in den internen Kontrollen nicht fristgerecht eingereicht; die Nachfrist endet am Mittwoch, 9.12. CEO Jensen Huang soll am Donnerstag, 10.12., in geheimer Sitzung vor dem Geheimdienstausschuss des Repräsentantenhauses aussagen. Die Aktie fiel am Freitag um 8 %.\n\nAm Mittwochabend, nach der Fed, legen Adobe (22:05 Uhr) und Broadcom (22:15 Uhr) Zahlen vor – Broadcom gilt als wichtigster Test für die KI-Stimmung der Woche. Zum US-Handelsstart fiel der Nasdaq um 1,2 % und der S&P 500 um 0,5 %, der Dow lag knapp im Plus: Außerhalb der Technologie stiegen die meisten Werte. CoreWeave verlor 4 % nach Anmeldung einer Kapitalerhöhung. Der DAX notiert am Nachmittag 0,4 % tiefer bei 25.815 Punkten; Infineon fällt um 4 %, Stabilus steigt nach seinem Ausblick um 12,5 %.",
+        "text": "Tesla hat am Montag in einer SEC-Mitteilung bekannt gegeben, dass die Fusionsgespräche mit SpaceX beendet sind: Die Sonderausschüsse beider Firmen konnten sich nicht auf die Bedingungen einigen, auch nicht über die Bewertung. Der Zusammenschluss per Aktientausch hätte einen Konzern mit rund 3,4 Bio. $ Börsenwert geschaffen. Tesla löst den Sonderausschuss auf; die Aktie fiel vorbörslich um mehr als 9 % und zum Handelsstart um 12 %, SpaceX gab 3 % nach.\n\nNvidia hat in einer Pflichtmitteilung erklärt, „bestimmte Lieferungen kontrollierter Produkte in Taiwan“ auf die Einhaltung von US-Exportregeln zu überprüfen und die Folgen für Bilanzierung und Kontrollen zu bewerten. Hintergrund sind Berichte, wonach Blackwell-Server über Umwege in ein Shanghaier Rechenzentrum gelangten. Kunden mit Sitz in Taiwan standen im letzten Quartal für 30,3 Mrd. $ Umsatz, mehr als ein Viertel des Gesamtumsatzes von 115,8 Mrd. $. Taiwans Leitindex fiel am Montag bis zu 5 %, TSMC über 4 %; Taiwan erwägt schärfere Exportkontrollen.\n\nDen Quartalsbericht (10-Q) hatte Nvidia am Freitag wegen „wesentlicher Schwächen“ in den internen Kontrollen nicht fristgerecht eingereicht; die Nachfrist endet am Mittwoch, 9.12. CEO Jensen Huang soll am Donnerstag, 10.12., in geheimer Sitzung vor dem Geheimdienstausschuss des Repräsentantenhauses aussagen. Die Aktie fiel am Freitag um 8 %.\n\nAm Mittwochabend, nach der Fed, legen Adobe (22:05 Uhr) und Broadcom (22:15 Uhr) Zahlen vor – Broadcom gilt als wichtigster Test für die KI-Stimmung der Woche. Zum US-Handelsstart fiel der Nasdaq um 1,2 % und der S&P 500 um 0,5 %, der Dow lag knapp im Plus: Außerhalb der Technologie stiegen die meisten Werte. CoreWeave verlor 4 % nach Anmeldung einer Kapitalerhöhung. Der DAX schloss 0,45 % tiefer bei 25.799 Punkten und scheiterte erneut an der Marke von 26.000; der MDax verlor 0,5 %. Infineon fiel um 4 %, Stabilus stieg nach seinem Ausblick um 12,5 %.",
         "wirkung": [
           {
             "markt": "Nvidia",
@@ -7422,7 +7420,7 @@
       {
         "tag": "Deutschland",
         "titel": "Sachsen-Anhalt: CDU will Zieschang gegen Siegmund aufstellen – Wahl am Dienstag",
-        "text": "Der Landtag in Magdeburg wählt am Dienstag, 8.12., ab 9:30 Uhr den Ministerpräsidenten. Die AfD hat 39 der 83 Sitze, ihr Kandidat Ulrich Siegmund braucht in den ersten beiden Wahlgängen 42 Stimmen; im dritten reicht die einfache Mehrheit. Gegenkandidaten sind Eva von Angern (Linke) und Petra Grimm-Benne (SPD, unterstützt von den Grünen); das BSW will sich enthalten.\n\nDie CDU (15 Sitze) will laut dpa nun Innenministerin Tamara Zieschang (56) aufstellen; formell beschlossen ist das noch nicht, die Fraktion trifft sich am Dienstag vor der Wahl. Landeschef Sepp Müller wirft Siegmund vor, Zusagen gebrochen zu haben. Selbst mit SPD, Grünen und Linken käme Zieschang nur auf 39 Stimmen – so viele wie die AfD; enthält sich das BSW, fehlt ihr die Mehrheit. Ein eigener Kandidat mit allen 15 CDU-Stimmen soll vor allem Verdacht auf Abweichler entkräften, die AfD behauptet Gespräche mit einzelnen CDU-Abgeordneten. Grimm-Benne will bei einem gemeinsamen Kandidaten zurückziehen.\n\nEin ergebnisloser Verlauf könnte zur Vertagung auf den 15.12. führen. Der erste AfD-Regierungschef eines Landes wäre ein politisches Signal mit Wirkung auf Berlin.",
+        "text": "Der Landtag in Magdeburg wählt am Dienstag, 8.12., ab 9:30 Uhr den Ministerpräsidenten. Die AfD hat 39 der 83 Sitze, ihr Kandidat Ulrich Siegmund braucht in den ersten beiden Wahlgängen 42 Stimmen; im dritten reicht die einfache Mehrheit. Gegenkandidaten sind Eva von Angern (Linke) und Petra Grimm-Benne (SPD, unterstützt von den Grünen); das BSW will sich enthalten.\n\nDie CDU (15 Sitze) will laut dpa nun Innenministerin Tamara Zieschang (56) aufstellen; formell beschlossen ist das noch nicht, die Fraktion trifft sich am Dienstag vor der Wahl. Landeschef Sepp Müller wirft Siegmund vor, Zusagen gebrochen zu haben. Selbst mit SPD, Grünen und Linken käme Zieschang nur auf 39 Stimmen – so viele wie die AfD; enthält sich das BSW, fehlt ihr die Mehrheit. Ein eigener Kandidat mit allen 15 CDU-Stimmen soll vor allem Verdacht auf Abweichler entkräften, die AfD behauptet Gespräche mit einzelnen CDU-Abgeordneten. Grimm-Benne will bei einem gemeinsamen Kandidaten zurückziehen.\n\nDas Landesverfassungsgericht in Dessau-Roßlau hat am Sonntagabend auf Antrag von acht Grünen-Abgeordneten per einstweiliger Anordnung entschieden: Ein dritter Wahlgang mit mehreren Kandidaten ist nur zulässig, wenn auf dem Stimmzettel auch „Nein“ angekreuzt werden kann – sonst könnte im Extremfall eine einzige Stimme reichen. Andernfalls muss die Hauptsache abgewartet werden.\n\nEin ergebnisloser Verlauf könnte zur Vertagung auf den 15.12. führen. Der erste AfD-Regierungschef eines Landes wäre ein politisches Signal mit Wirkung auf Berlin.",
         "wirkung": [
           {
             "markt": "Investitionsklima Ostdeutschland",
@@ -7553,7 +7551,7 @@
     ]
   },
   "energie": {
-    "stand": "07.12. 08:03",
+    "stand": "07.12. 18:03",
     "oel": {
       "lage": "Brent dreht am Montagmorgen nach drei Verlusttagen ins Plus und steigt um 1,5 % auf 93,05 $ (WTI 84,42 $), weil Houthi-Angriffe auf saudische Infrastruktur, Tankertreffer vor den VAE und Staus an den türkischen Meerengen die Angebotssorgen anheizen. Dagegen stehen die IEA-Prognose eines Überschusses ab Q4 und Aramcos Januarpreise für Asien auf dem tiefsten Stand seit Jahrzehnten.",
       "foerderung": [
@@ -7663,11 +7661,11 @@
       }
     },
     "gas": {
-      "lage": "TTF fiel am Freitag um 3,7 % auf rund 78,5 €/MWh und damit auf ein Zweimonatstief, weil mehr LNG nach Europa umgeleitet wird. Die EU-Speicher sind nur zu knapp 64 % gefüllt (Fünfjahresschnitt 83 %, Deutschland rund 51 %) – der schnellste Abbau zu Winterbeginn seit 2016, ein Kälteeinbruch bleibt das größte Preisrisiko.",
+      "lage": "TTF gab am Montag um rund 1 % auf etwa 79,3 €/MWh nach und notiert erstmals seit Oktober unter 80 €, weil US-LNG weiter bevorzugt nach Europa statt Asien fließt. Die EU-Speicher sind nur zu rund 61 % gefüllt (Vorjahr 74 %, Deutschland rund 51 %) – der schnellste Abbau zu Winterbeginn seit einem Jahrzehnt, ein Kälteeinbruch bleibt das größte Preisrisiko.",
       "ttf": {
-        "wert": 78.52,
-        "datum": "04.12.",
-        "veraenderung": -3.7
+        "wert": 79.33,
+        "datum": "07.12.",
+        "veraenderung": -1.0
       },
       "speicher": {
         "eu": 66.0,
