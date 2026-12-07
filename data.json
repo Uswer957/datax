@@ -1,7 +1,31 @@
 {
-  "aktualisiert": "07.12.2026, 08:03 Uhr",
+  "aktualisiert": "07.12.2026, 09:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Unternehmen",
+        "titel": "Nvidia prüft Chip-Lieferungen nach Taiwan auf US-Exportregeln – Taiex fällt bis zu 5 %, TSMC über −4 %",
+        "warum": "Aus dem Governance-Problem bei Nvidia wird ein Lieferkettenrisiko: Taiwan-Kunden stehen für 30,3 Mrd. $ und mehr als ein Viertel des Nvidia-Umsatzes.",
+        "quelle": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+        "zeit": "07.12., 02:31",
+        "medien": [
+          "Bloomberg",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Konjunktur",
+        "titel": "Industrieaufträge brechen im Oktober um 3,1 % ein – erwartet waren +1,0 %",
+        "warum": "Inlandsaufträge −10,5 %, Maschinenbau −8,6 %, Autobau −7,9 %: Das Fiskalpaket kommt in der Industrie bisher nicht an, der DAX startet schwächer.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/unternehmen/industrie/konjunktur-industrie-mit-unerwartetem-auftragsminus/100275581.html",
+        "zeit": "07.12., 09:02",
+        "medien": [
+          "Handelsblatt",
+          "Reuters"
+        ]
+      },
       {
         "tag": "Geldpolitik",
         "titel": "Fed-Woche: Erhöhung auf 4,00–4,25 % gilt als nahezu sicher – Dot-Plot soll zwei Schritte 2027 zeigen",
@@ -47,32 +71,6 @@
         "zeit": "07.12., 03:51",
         "medien": [
           "Reuters"
-        ]
-      },
-      {
-        "tag": "KI",
-        "titel": "Nvidia verpasst Frist für Quartalsbericht – Untersuchung gegen Huang, Schwächen in der Finanzkontrolle",
-        "warum": "Erste verspätete Pflichtveröffentlichung seit 2006: Der Aufsichtsrat prüft Huangs Beziehungen und mögliche Exportverstöße – die Aktie fällt um rund 8 %, nachbörslich um ein weiteres Prozent.",
-        "quelle": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-        "zeit": "04.12.",
-        "medien": [
-          "CNBC",
-          "Reuters",
-          "Wall Street Journal"
-        ]
-      },
-      {
-        "tag": "Börse",
-        "titel": "Wall Street schließt tief im Minus: S&P 500 −1,5 %, Nasdaq −2,4 %, Dow −0,8 % – Halbleiterindex −5,7 %",
-        "warum": "Nvidia-Schock und OpenAI-Zweifel treffen den KI-Komplex, Oracle fällt auf ein Dreijahrestief; Gesundheitswerte (+1,9 %) sind der einzige starke Sektor, der VIX steigt auf rund 21,7.",
-        "quelle": "Reuters",
-        "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624",
-        "zeit": "04.12.",
-        "medien": [
-          "Reuters",
-          "CNBC",
-          "AP"
         ]
       },
       {
@@ -382,16 +380,18 @@
       ]
     },
     "kalender": {
-      "stand": "07.12., 05:15 Uhr",
+      "stand": "07.12., 09:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-07T08:00:00+01:00",
           "land": "DE",
           "wichtig": 2,
           "was": "Auftragseingang Industrie Okt. (M/M)",
-          "prognose": null,
-          "vorher": null,
-          "ist": null
+          "prognose": "+1,0 %",
+          "vorher": "+4,9 % (rev.)",
+          "ist": "−3,1 %",
+          "abweichung": "tiefer",
+          "lesart": "Deutlicher Rückschlag statt Zuwachs, Inland −10,5 %, ohne Großaufträge −5,9 % – dämpft Hoffnungen auf eine Industrie-Erholung und stützt Bunds."
         },
         {
           "zeit": "2026-12-07T10:30:00+01:00",
@@ -4055,6 +4055,32 @@
       "lage": "Die Woche steht im Zeichen der Fed (Mittwoch, 20:00 Uhr) und der US-Inflation (Donnerstag, 14:30 Uhr). Nvidias 10-Q-Frist und die Broadcom-Zahlen am Mittwochabend entscheiden über die KI-Stimmung, Bitcoin hat sich am Wochenende auf rund 47.000 $ erholt.",
       "meldungen": [
         {
+          "tag": "KI",
+          "titel": "Nvidia verpasst Frist für Quartalsbericht – Untersuchung gegen Huang, Schwächen in der Finanzkontrolle",
+          "warum": "Erste verspätete Pflichtveröffentlichung seit 2006: Der Aufsichtsrat prüft Huangs Beziehungen und mögliche Exportverstöße – die Aktie fällt um rund 8 %, nachbörslich um ein weiteres Prozent.",
+          "quelle": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+          "zeit": "04.12.",
+          "medien": [
+            "CNBC",
+            "Reuters",
+            "Wall Street Journal"
+          ]
+        },
+        {
+          "tag": "Börse",
+          "titel": "Wall Street schließt tief im Minus: S&P 500 −1,5 %, Nasdaq −2,4 %, Dow −0,8 % – Halbleiterindex −5,7 %",
+          "warum": "Nvidia-Schock und OpenAI-Zweifel treffen den KI-Komplex, Oracle fällt auf ein Dreijahrestief; Gesundheitswerte (+1,9 %) sind der einzige starke Sektor, der VIX steigt auf rund 21,7.",
+          "quelle": "Reuters",
+          "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624",
+          "zeit": "04.12.",
+          "medien": [
+            "Reuters",
+            "CNBC",
+            "AP"
+          ]
+        },
+        {
           "tag": "Krypto",
           "titel": "Bitcoin fällt unter 42.000 $ – tiefster Stand seit Januar 2024, zwei Drittel unter dem Rekord",
           "warum": "Warnungen von NSA und KI-Firmen vor Angriffen auf Verschlüsselung lösen eine Liquidationswelle aus; Krypto-Aktien wie Coinbase und Strategy dürften am Montag reagieren.",
@@ -4124,30 +4150,6 @@
           "zeit": "04.12.",
           "medien": [
             "Bloomberg",
-            "Reuters"
-          ]
-        },
-        {
-          "tag": "KI",
-          "titel": "Nvidia stürzt um 8,3 % ab – Nasdaq −2,1 %, S&P 500 −1,1 %, Dow kaum verändert",
-          "warum": "Der WSJ-Bericht zu OpenAIs verfehltem Umsatzziel und Huangs Senatsanhörung lösen den schärfsten KI-Ausverkauf seit Wochen aus; AMD, Broadcom und CoreWeave verlieren 8 bis 12 %, die Mehrheit der US-Aktien steigt aber.",
-          "quelle": "AP",
-          "url": "https://www.huffpost.com/entry/financial-markets-nvidia_n_6b12daa9e4b0113c43a9bf64",
-          "zeit": "04.12., 17:48",
-          "medien": [
-            "AP",
-            "Reuters"
-          ]
-        },
-        {
-          "tag": "Aktien",
-          "titel": "Wall Street gemischt: Dow beendet Gewinnserie, Palo Alto +14 %, C3.ai −34 %",
-          "warum": "Nach der NSA-Warnung schichten Anleger in Cybersecurity und Chips um, während KI-Software mit schwachem Ausblick abgestraft wird.",
-          "quelle": "Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
-          "zeit": "03.12., 22:45",
-          "medien": [
-            "CNBC",
             "Reuters"
           ]
         }
@@ -7290,7 +7292,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "07.12., 08:03 Uhr",
+    "stand": "07.12., 09:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7306,9 +7308,9 @@
       },
       {
         "tag": "Märkte",
-        "text": "Nvidia muss den verspäteten Quartalsbericht bis Mittwoch nachreichen, CEO Huang sagt am Donnerstag vor dem Geheimdienstausschuss aus; am Mittwochabend kommen Broadcom und Adobe – vorbörslich zeigen DAX-Future (−0,5 %) und Nasdaq-Future (−0,5 %) einen schwachen Wochenstart.",
-        "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40452403/asia-shares-edge-down-with-wary-eye-on-nvidia"
+        "text": "Nvidia prüft Chip-Lieferungen an Taiwan-Kunden auf Verstöße gegen US-Exportregeln – Taiwans Börse fiel bis zu 5 %, TSMC über 4 %; der verspätete Quartalsbericht muss bis Mittwoch kommen, Huang sagt am Donnerstag vor dem Geheimdienstausschuss aus, IG taxiert den DAX vorbörslich 0,7 % tiefer bei 25.730 Punkten.",
+        "quelle": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments"
       },
       {
         "tag": "Deutschland",
@@ -7317,10 +7319,10 @@
         "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101563886/sachsen-anhalt-cdu-koennte-mit-eigenem-kandidaten-in-siegmund-wahl-gehen.html"
       },
       {
-        "tag": "Krypto",
-        "text": "Bitcoin hat sich nach dem Tief bei rund 40.880 $ am Samstag erholt, fällt am Montagmorgen aber wieder auf etwa 46.000 $ (Vorwoche −22 %); Anthropic und OpenAI nennen die von KI gefundenen Kryptoschwächen keine akute Gefahr, ETF-Abflüsse von 1,8 Mrd. $ bleiben ein Warnsignal.",
-        "quelle": "Bitcoin Magazine",
-        "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000"
+        "tag": "Daten",
+        "text": "Die deutschen Industrieaufträge sind im Oktober um 3,1 % eingebrochen statt um 1,0 % zu steigen – Inlandsaufträge −10,5 %, Maschinenbau −8,6 %; um 11:00 Uhr folgt die dritte Schätzung zum Euroraum-BIP, um 10:30 Uhr Sentix.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/unternehmen/industrie/konjunktur-industrie-mit-unerwartetem-auftragsminus/100275581.html"
       }
     ],
     "details": [
@@ -7356,28 +7358,33 @@
       },
       {
         "tag": "Märkte",
-        "titel": "Nvidia: Nachfrist für den 10-Q endet am 9.12. – Huang am 10.12. vor dem Geheimdienstausschuss",
-        "text": "Nvidia hat am Freitag mitgeteilt, dass es seinen Quartalsbericht (10-Q) für das am 25. Oktober beendete Quartal nicht fristgerecht einreicht, und „wesentliche Schwächen“ in den internen Kontrollen eingeräumt. Der Prüfbericht von PwC zu den Kontrollen soll nicht mehr herangezogen werden; die bereits veröffentlichten Zahlen seien aber nicht falsch. Mit dem Formular 12b-25 hat Nvidia fünf Tage Aufschub, also bis Mittwoch, 9.12.\n\nHintergrund ist die interne Untersuchung zu CEO Jensen Huangs Beziehung zu einer früheren Megaspeed-Managerin, die US-Geheimdienste für eine chinesische Spionin halten, sowie zu möglichen Exportkontrollverstößen. Huang soll am Donnerstag, 10.12., in einer geheimen Sitzung vor dem Geheimdienstausschuss des Repräsentantenhauses aussagen. Die Aktie fiel am Freitag um 8 % und nachbörslich um weitere 3,5 %.\n\nAm Mittwochabend, nach der Fed, legen Adobe (22:05 Uhr) und Broadcom (22:15 Uhr) Zahlen vor – Broadcom gilt als wichtigster Test für die KI-Stimmung der Woche. Der Nikkei verlor zum Wochenstart 0,7 %, angeführt von Finanz- und Technologiewerten.",
+        "titel": "Nvidia: Taiwan-Lieferungen unter Prüfung, Taiex −5 % – 10-Q-Frist am 9.12., Huang am 10.12. vor dem Ausschuss",
+        "text": "Nvidia hat in einer Pflichtmitteilung erklärt, „bestimmte Lieferungen kontrollierter Produkte in Taiwan“ auf die Einhaltung von US-Exportregeln zu überprüfen und die Folgen für Bilanzierung und Kontrollen zu bewerten. Hintergrund sind Berichte, wonach Blackwell-Server über Umwege in ein Shanghaier Rechenzentrum gelangten. Kunden mit Sitz in Taiwan standen im letzten Quartal für 30,3 Mrd. $ Umsatz, mehr als ein Viertel des Gesamtumsatzes von 115,8 Mrd. $. Taiwans Leitindex fiel am Montag bis zu 5 %, TSMC über 4 %; Taiwan erwägt schärfere Exportkontrollen.\n\nDen Quartalsbericht (10-Q) hatte Nvidia am Freitag wegen „wesentlicher Schwächen“ in den internen Kontrollen nicht fristgerecht eingereicht; die Nachfrist endet am Mittwoch, 9.12. CEO Jensen Huang soll am Donnerstag, 10.12., in geheimer Sitzung vor dem Geheimdienstausschuss des Repräsentantenhauses aussagen. Die Aktie fiel am Freitag um 8 %.\n\nAm Mittwochabend, nach der Fed, legen Adobe (22:05 Uhr) und Broadcom (22:15 Uhr) Zahlen vor – Broadcom gilt als wichtigster Test für die KI-Stimmung der Woche. Der DAX wird vorbörslich 0,7 % tiefer bei 25.730 Punkten erwartet.",
         "wirkung": [
           {
             "markt": "Nvidia",
             "richtung": "unsicher",
-            "warum": "Fristgerechter 10-Q ohne neue Belastungen: Erholung möglich. Weitere Verzögerung oder neue Details aus der Untersuchung: weiterer Druck."
+            "warum": "Fristgerechter 10-Q ohne neue Belastungen: Erholung möglich. Weitere Verzögerung oder Exportverstöße bestätigt: weiterer Druck."
+          },
+          {
+            "markt": "TSMC, Taiwan-Zulieferer",
+            "richtung": "faellt",
+            "warum": "Schärfere Prüfungen und mögliche Exportkontrollen Taiwans bedrohen Lieferungen an Nvidia-Kunden."
           },
           {
             "markt": "Nasdaq 100",
             "richtung": "unsicher",
-            "warum": "Nvidia ist das größte Indexgewicht; die Kombination aus 10-Q-Frist, Fed und Broadcom-Zahlen macht Mittwoch zum Schlüsseltag."
+            "warum": "Nvidia ist das größte Indexgewicht; 10-Q-Frist, Fed und Broadcom machen Mittwoch zum Schlüsseltag."
           },
           {
             "markt": "Halbleiter Europa (ASML, Infineon)",
             "richtung": "faellt",
-            "warum": "Nach dem Ausverkauf vom Freitag bleiben Chipwerte bis zur Klärung bei Nvidia anfällig."
+            "warum": "Das Lieferkettenrisiko trifft die ganze KI-Chipkette, bis zur Klärung bleiben Chipwerte anfällig."
           }
         ],
-        "quelle": "Reuters",
-        "url": "https://brecorder.com/news/40452196/nvidia-delays-10-q-admits-management-failings-as-scrutiny-over-huang-mounts",
-        "zeit": "05.12., 05:25"
+        "quelle": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+        "zeit": "07.12., 02:31"
       },
       {
         "tag": "Konflikte",
@@ -7425,24 +7432,34 @@
         "zeit": "06.12., 14:39"
       },
       {
-        "tag": "Krypto",
-        "titel": "Bitcoin erholt sich auf 47.000 $ – nach dem Absturz bis knapp über 40.000 $",
-        "text": "Bitcoin stieg am Sonntag wieder über 47.000 $, rund 13 % über dem Samstagstief bei etwa 40.880 $, dem schwächsten Stand seit Januar 2024. Auslöser der Erholung waren Erklärungen von Anthropic und OpenAI, die von KI gefundenen Schwächen in Verschlüsselungsverfahren seien keine akute Bedrohung; beide wollen im ersten Halbjahr 2027 auf Post-Quanten-Kryptografie umstellen. Am Montagmorgen notierte Bitcoin bei rund 47.000 $.\n\nDie Lage bleibt fragil: Auf Wochensicht liegt Bitcoin rund 23 % im Minus, auf Monatssicht 39 %, rund 63 % unter dem Rekord vom Oktober 2025. US-Spot-ETFs verloren in der Vorwoche netto rund 1,8 Mrd. $, in 24 Stunden bis Samstag wurden über 4 Mrd. $ gehebelte Positionen liquidiert. Standard Chartered senkte das Jahresendziel auf 60.000 $.",
+        "tag": "Daten",
+        "titel": "Industrieaufträge Oktober −3,1 % statt +1,0 % – Inland bricht um 10,5 % ein",
+        "text": "Der Auftragseingang im Verarbeitenden Gewerbe ist im Oktober laut Statistischem Bundesamt um 3,1 % zum Vormonat gefallen; Ökonomen hatten ein Plus von 1,0 % erwartet. Der September wurde auf +4,9 % nach oben revidiert. Ohne Großaufträge lag das Minus sogar bei 5,9 %. Die Inlandsaufträge sanken um 10,5 %, die Auslandsaufträge stiegen um 2,1 % (Euroraum −4,3 %, Rest der Welt +6,6 %). Maschinenbau (−8,6 %) und Autoindustrie (−7,9 %) verloren deutlich, Metallerzeugnisse legten um 30,6 % zu; der reale Umsatz fiel um 1,0 %.\n\nCommerzbank-Chefvolkswirt Jörg Krämer: „Die gebeutelte Industrie kommt nicht in Schwung.“ Er nennt fehlende Reformen, Chinas Konkurrenz und US-Zölle. Bethmann-HAL-Ökonom Alexander Krüger erwartet durch das Fiskalpaket zwar mehr Aufträge, sieht aber Probleme bei der Umsetzung in Produktion. Morgen um 8:00 Uhr folgt die Industrieproduktion für Oktober.",
         "wirkung": [
           {
-            "markt": "Krypto-Aktien (Coinbase, Strategy)",
-            "richtung": "steigt",
-            "warum": "Die Wochenenderholung dürfte zum US-Start nachgeholt werden – solange die ETF-Abflüsse am Montag nicht weiter steigen."
+            "markt": "Bund-Renditen 10 J.",
+            "richtung": "faellt",
+            "warum": "Schwache Industriedaten dämpfen Wachstumserwartungen und stützen Anleihen."
           },
           {
-            "markt": "Bitcoin",
+            "markt": "DAX-Zykliker (Maschinenbau, Autos)",
+            "richtung": "faellt",
+            "warum": "Der Einbruch bei Maschinenbau und Autobau trifft genau diese Branchen."
+          },
+          {
+            "markt": "EZB-Erhöhung 17.12.",
+            "richtung": "seitwaerts",
+            "warum": "Ein Monatswert ändert wenig an der hohen Erhöhungswahrscheinlichkeit, die von der Inflation getrieben wird."
+          },
+          {
+            "markt": "Industrieproduktion Okt. (8.12.)",
             "richtung": "unsicher",
-            "warum": "Drehen die ETF-Flüsse ins Plus, kann sich die Erholung festigen; eine harte Fed am Mittwoch würde Risikoanlagen erneut belasten."
+            "warum": "Der reale Umsatz fiel um 1,0 %: Das spricht eher für eine schwache Produktionszahl morgen."
           }
         ],
-        "quelle": "Bitcoin Magazine",
-        "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
-        "zeit": "06.12., 17:09"
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/unternehmen/industrie/konjunktur-industrie-mit-unerwartetem-auftragsminus/100275581.html",
+        "zeit": "07.12., 09:02"
       },
       {
         "tag": "Energie",
