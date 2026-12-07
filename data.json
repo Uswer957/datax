@@ -1,7 +1,21 @@
 {
-  "aktualisiert": "07.12.2026, 12:03 Uhr",
+  "aktualisiert": "07.12.2026, 15:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Unternehmen",
+        "titel": "Tesla und SpaceX beenden Fusionsgespräche – Tesla vorbörslich mehr als 9 % im Minus",
+        "warum": "Der größte Deal der Geschichte (rund 3,4 Bio. $ Börsenwert zusammen) scheitert an der Bewertung; der Abschlag trifft den Nasdaq zusätzlich zu den Nvidia-Sorgen.",
+        "quelle": "NBC News",
+        "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
+        "zeit": "07.12.",
+        "medien": [
+          "NBC News",
+          "Reuters",
+          "CNBC",
+          "Wall Street Journal"
+        ]
+      },
       {
         "tag": "Unternehmen",
         "titel": "Nvidia prüft Chip-Lieferungen nach Taiwan auf US-Exportregeln – Taiex fällt bis zu 5 %, TSMC über −4 %",
@@ -63,20 +77,8 @@
         ]
       },
       {
-        "tag": "Krypto",
-        "titel": "Bitcoin erholt sich auf über 47.000 $ – nach Tief bei 40.880 $",
-        "warum": "Anthropic und OpenAI geben bei der Verschlüsselung Entwarnung; ETF-Abflüsse von 1,8 Mrd. $ in der Vorwoche bleiben ein Risiko.",
-        "quelle": "Bitcoin Magazine",
-        "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
-        "zeit": "06.12., 17:09",
-        "medien": [
-          "Bitcoin Magazine",
-          "Bloomberg"
-        ]
-      },
-      {
         "tag": "Märkte",
-        "titel": "DAX startet 0,5 % tiefer bei rund 25.800 Punkten – Nvidia-Sorgen bremsen, Mercedes +1,5 % nach Standort-Einigung",
+        "titel": "DAX pendelt um 25.800 Punkte (−0,4 %) – Nvidia- und Tesla-Sorgen bremsen, Mercedes +1 % nach Standort-Einigung",
         "warum": "Die viertägige Gewinnserie dürfte reißen; der geringe Tech-Anteil im DAX begrenzt die Verluste, Mercedes verzichtet nach Zugeständnissen der Belegschaft auf angedrohte Werksschließungen in Deutschland.",
         "quelle": "Reuters",
         "url": "https://www.onvista.de/news/2026/12-07-nvidia-sorgen-druecken-weiter-auf-dax-mercedes-gefragt-0-20-26587915",
@@ -204,7 +206,7 @@
     ],
     "renditen_stand": "Stand 04.12.: USA Schluss 04.12. (5,02 %), Deutschland 04.12. mittags (Reuters); Japan 01.12. (The Private Banker); Frankreich 30.11. (dpa-AFX, Trading Economics); UK, Italien, China 24./25.11. (Trading Economics)",
     "watchlist": {
-      "stand": "Stand 07.12., 05:15 Uhr",
+      "stand": "Stand 07.12., 15:03 Uhr",
       "maerkte": [
         {
           "markt": "USA",
@@ -231,9 +233,9 @@
               "grund": "Zahlen am Mittwoch, 22:05 Uhr; Software-Werte schwanken zwischen KI-Sorgen und soliden Ergebnissen."
             },
             {
-              "name": "Coinbase",
-              "symbol": "NASDAQ:COIN",
-              "grund": "Bitcoin erholte sich am Wochenende von 40.880 $ auf über 47.000 $ – Krypto-Aktien holen das zum US-Start nach."
+              "name": "Tesla",
+              "symbol": "NASDAQ:TSLA",
+              "grund": "Fusionsgespräche mit SpaceX laut SEC-Mitteilung an der Bewertung gescheitert – Aktie vorbörslich mehr als −9 %."
             },
             {
               "name": "Toll Brothers",
@@ -742,25 +744,25 @@
       ]
     },
     "deals": {
-      "stand": "Stand 07.12., 05:15 Uhr",
+      "stand": "Stand 07.12., 15:03 Uhr",
       "deals": [
         {
           "art": "Fusion",
-          "status": "verhandlung",
-          "datum": "03.12.",
+          "status": "geplatzt",
+          "datum": "07.12.",
           "kaeufer": "Tesla",
           "ziel": "SpaceX",
           "volumen": "rund 3,5 Bio. $ (kombinierter Wert)",
-          "konditionen": "Gespräche über Sonderausschüsse beider Firmen, im Raum steht ein reiner Aktientausch; Zustimmung von mehr als der Hälfte aller ausstehenden Tesla-Aktien nötig. Denholm am 3.12.: „noch keine Einigung“. Laut CNBC wollen beide Seiten die Bedingungen noch vor Weihnachten festzurren; Knackpunkt ist das Tauschverhältnis (aktuell rund 3,05 SpaceX- je Tesla-Aktie, Tesla-Aktionäre fordern einen Aufschlag).",
-          "wirkung": "Tesla seit Bestätigung der Gespräche fast +14 %; ein Deal würde den größten Börsenkonzern der Welt im Raumfahrt- und KI-Bereich schaffen.",
+          "konditionen": "Tesla meldete am 7.12. bei der SEC, die Sonderausschüsse beider Firmen hätten sich nicht auf die Bedingungen einigen können, auch nicht über die Bewertung; geplant war ein reiner Aktientausch. Tesla löst seinen Sonderausschuss auf und beendet die Mandate der Berater, ob die Gespräche wieder aufgenommen werden, bleibt offen.",
+          "wirkung": "Tesla vorbörslich mehr als −9 % (zuvor seit Bestätigung der Gespräche fast +14 %), SpaceX über +2 %; der Abschlag belastet den Nasdaq vor der Fed-Entscheidung.",
           "aktien": [
             {
               "name": "Tesla",
               "symbol": "NASDAQ:TSLA"
             }
           ],
-          "quelle": "Reuters",
-          "url": "https://www.marketscreener.com/news/tesla-spacex-yet-to-agree-on-mega-merger-ce7851ddd18bfe21"
+          "quelle": "NBC News",
+          "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248"
         },
         {
           "art": "Beteiligung",
@@ -4061,6 +4063,18 @@
       "lage": "Die Woche steht im Zeichen der Fed (Mittwoch, 20:00 Uhr) und der US-Inflation (Donnerstag, 14:30 Uhr). Nvidias 10-Q-Frist und die Broadcom-Zahlen am Mittwochabend entscheiden über die KI-Stimmung, Bitcoin hat sich am Wochenende auf rund 47.000 $ erholt.",
       "meldungen": [
         {
+          "tag": "Krypto",
+          "titel": "Bitcoin erholt sich auf über 47.000 $ – nach Tief bei 40.880 $",
+          "warum": "Anthropic und OpenAI geben bei der Verschlüsselung Entwarnung; ETF-Abflüsse von 1,8 Mrd. $ in der Vorwoche bleiben ein Risiko.",
+          "quelle": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
+          "zeit": "06.12., 17:09",
+          "medien": [
+            "Bitcoin Magazine",
+            "Bloomberg"
+          ]
+        },
+        {
           "tag": "KI",
           "titel": "Nvidia verpasst Frist für Quartalsbericht – Untersuchung gegen Huang, Schwächen in der Finanzkontrolle",
           "warum": "Erste verspätete Pflichtveröffentlichung seit 2006: Der Aufsichtsrat prüft Huangs Beziehungen und mögliche Exportverstöße – die Aktie fällt um rund 8 %, nachbörslich um ein weiteres Prozent.",
@@ -4145,18 +4159,6 @@
           "medien": [
             "Reuters",
             "Bloomberg"
-          ]
-        },
-        {
-          "tag": "Konjunktur",
-          "titel": "Uni Michigan: Verbraucherstimmung steigt im Dezember auf 55,7 – höchster Wert seit zehn Monaten",
-          "warum": "Trotz schwachem Arbeitsmarkt blicken US-Verbraucher optimistischer nach vorn, die Inflationserwartung (1 Jahr) sinkt auf 3,5 % – gut für den Konsum im Weihnachtsgeschäft.",
-          "quelle": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/us-consumer-sentiment-rises-to-10-month-high-on-economic-outlook",
-          "zeit": "04.12.",
-          "medien": [
-            "Bloomberg",
-            "Reuters"
           ]
         }
       ]
@@ -7297,7 +7299,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "07.12., 12:03 Uhr",
+    "stand": "07.12., 15:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7313,9 +7315,9 @@
       },
       {
         "tag": "Märkte",
-        "text": "Nvidia prüft Chip-Lieferungen an Taiwan-Kunden auf Verstöße gegen US-Exportregeln – Taiwans Börse fiel bis zu 5 %, TSMC über 4 %; der verspätete Quartalsbericht muss bis Mittwoch kommen, der DAX startete 0,5 % tiefer bei rund 25.800 Punkten, Mercedes steigt nach der Standort-Einigung mit der IG Metall um 1,5 %.",
-        "quelle": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments"
+        "text": "Tesla und SpaceX haben ihre Fusionsgespräche an der Bewertung abgebrochen – Tesla fällt vorbörslich über 9 %; dazu drückt Nvidias Prüfung der Taiwan-Lieferungen (10-Q-Frist Mittwoch) die Chipwerte, der DAX liegt am Nachmittag 0,4 % tiefer bei rund 25.810 Punkten.",
+        "quelle": "NBC News",
+        "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248"
       },
       {
         "tag": "Deutschland",
@@ -7363,8 +7365,8 @@
       },
       {
         "tag": "Märkte",
-        "titel": "Nvidia: Taiwan-Lieferungen unter Prüfung, Taiex −5 % – 10-Q-Frist am 9.12., Huang am 10.12. vor dem Ausschuss",
-        "text": "Nvidia hat in einer Pflichtmitteilung erklärt, „bestimmte Lieferungen kontrollierter Produkte in Taiwan“ auf die Einhaltung von US-Exportregeln zu überprüfen und die Folgen für Bilanzierung und Kontrollen zu bewerten. Hintergrund sind Berichte, wonach Blackwell-Server über Umwege in ein Shanghaier Rechenzentrum gelangten. Kunden mit Sitz in Taiwan standen im letzten Quartal für 30,3 Mrd. $ Umsatz, mehr als ein Viertel des Gesamtumsatzes von 115,8 Mrd. $. Taiwans Leitindex fiel am Montag bis zu 5 %, TSMC über 4 %; Taiwan erwägt schärfere Exportkontrollen.\n\nDen Quartalsbericht (10-Q) hatte Nvidia am Freitag wegen „wesentlicher Schwächen“ in den internen Kontrollen nicht fristgerecht eingereicht; die Nachfrist endet am Mittwoch, 9.12. CEO Jensen Huang soll am Donnerstag, 10.12., in geheimer Sitzung vor dem Geheimdienstausschuss des Repräsentantenhauses aussagen. Die Aktie fiel am Freitag um 8 %.\n\nAm Mittwochabend, nach der Fed, legen Adobe (22:05 Uhr) und Broadcom (22:15 Uhr) Zahlen vor – Broadcom gilt als wichtigster Test für die KI-Stimmung der Woche. Der DAX wird vorbörslich 0,7 % tiefer bei 25.730 Punkten erwartet.",
+        "titel": "Tesla/SpaceX geplatzt, Nvidia unter Prüfung – Tech-Werte starten schwach in die Fed-Woche",
+        "text": "Tesla hat am Montag in einer SEC-Mitteilung bekannt gegeben, dass die Fusionsgespräche mit SpaceX beendet sind: Die Sonderausschüsse beider Firmen konnten sich nicht auf die Bedingungen einigen, auch nicht über die Bewertung. Der Zusammenschluss per Aktientausch hätte einen Konzern mit rund 3,4 Bio. $ Börsenwert geschaffen. Tesla löst den Sonderausschuss auf; die Aktie fiel vorbörslich um mehr als 9 %, SpaceX stieg leicht.\n\nNvidia hat in einer Pflichtmitteilung erklärt, „bestimmte Lieferungen kontrollierter Produkte in Taiwan“ auf die Einhaltung von US-Exportregeln zu überprüfen und die Folgen für Bilanzierung und Kontrollen zu bewerten. Hintergrund sind Berichte, wonach Blackwell-Server über Umwege in ein Shanghaier Rechenzentrum gelangten. Kunden mit Sitz in Taiwan standen im letzten Quartal für 30,3 Mrd. $ Umsatz, mehr als ein Viertel des Gesamtumsatzes von 115,8 Mrd. $. Taiwans Leitindex fiel am Montag bis zu 5 %, TSMC über 4 %; Taiwan erwägt schärfere Exportkontrollen.\n\nDen Quartalsbericht (10-Q) hatte Nvidia am Freitag wegen „wesentlicher Schwächen“ in den internen Kontrollen nicht fristgerecht eingereicht; die Nachfrist endet am Mittwoch, 9.12. CEO Jensen Huang soll am Donnerstag, 10.12., in geheimer Sitzung vor dem Geheimdienstausschuss des Repräsentantenhauses aussagen. Die Aktie fiel am Freitag um 8 %.\n\nAm Mittwochabend, nach der Fed, legen Adobe (22:05 Uhr) und Broadcom (22:15 Uhr) Zahlen vor – Broadcom gilt als wichtigster Test für die KI-Stimmung der Woche. Der DAX notiert am Nachmittag rund 0,4 % tiefer bei 25.810 Punkten, die US-Futures auf den Nasdaq 100 liegen etwa 1 % im Minus.",
         "wirkung": [
           {
             "markt": "Nvidia",
@@ -7382,14 +7384,14 @@
             "warum": "Nvidia ist das größte Indexgewicht; 10-Q-Frist, Fed und Broadcom machen Mittwoch zum Schlüsseltag."
           },
           {
-            "markt": "Halbleiter Europa (ASML, Infineon)",
+            "markt": "Tesla",
             "richtung": "faellt",
-            "warum": "Das Lieferkettenrisiko trifft die ganze KI-Chipkette, bis zur Klärung bleiben Chipwerte anfällig."
+            "warum": "Die Fusionsfantasie, die die Aktie seit Anfang Dezember um fast 14 % trieb, entfällt; offen ist nur, ob Gespräche später wieder aufgenommen werden."
           }
         ],
-        "quelle": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
-        "zeit": "07.12., 02:31"
+        "quelle": "NBC News",
+        "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
+        "zeit": "07.12."
       },
       {
         "tag": "Konflikte",
