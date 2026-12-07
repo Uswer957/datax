@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "07.12.2026, 10:03 Uhr",
+  "aktualisiert": "07.12.2026, 12:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -24,6 +24,18 @@
         "medien": [
           "Handelsblatt",
           "Reuters"
+        ]
+      },
+      {
+        "tag": "Konjunktur",
+        "titel": "Sentix fällt zum dritten Mal in Folge auf 0,7 Punkte – Deutschland-Index bei −7,3",
+        "warum": "Nach dem Auftragseinbruch dämpft auch die Anlegerstimmung die Hoffnung auf eine Erholung im Euroraum – Rückenwind für Bunds vor der EZB-Sitzung.",
+        "quelle": "dpa",
+        "url": "https://www.ariva.de/news/eurozone-sentix-konjunkturindex-erneut-gesunken-12232526",
+        "zeit": "07.12., 10:35",
+        "medien": [
+          "dpa",
+          "Finanz und Wirtschaft"
         ]
       },
       {
@@ -85,18 +97,6 @@
           "Handelsblatt",
           "Reuters",
           "Bloomberg"
-        ]
-      },
-      {
-        "tag": "KI",
-        "titel": "WSJ: OpenAI liegt fast 20 % unter internem Q4-Umsatzziel – SoftBank −8,2 %, Nikkei rund −3 %",
-        "warum": "Der Bericht nährt Zweifel an den Erlösen hinter dem KI-Investitionsboom und trifft Chip- und Infrastrukturwerte weltweit.",
-        "quelle": "Reuters",
-        "url": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184",
-        "zeit": "04.12.",
-        "medien": [
-          "Reuters",
-          "Wall Street Journal"
         ]
       }
     ],
@@ -381,7 +381,7 @@
       ]
     },
     "kalender": {
-      "stand": "07.12., 09:03 Uhr",
+      "stand": "07.12., 12:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-07T08:00:00+01:00",
@@ -399,18 +399,22 @@
           "land": "EZ",
           "wichtig": 1,
           "was": "Sentix-Konjunkturindex Dez.",
-          "prognose": null,
-          "vorher": null,
-          "ist": null
+          "prognose": "1,9",
+          "vorher": "2,4",
+          "ist": "0,7",
+          "abweichung": "tiefer",
+          "lesart": "Dritter Rückgang in Folge, Deutschland-Index fällt auf −7,3 – Anleger bleiben skeptisch, stützt Bunds leicht."
         },
         {
           "zeit": "2026-12-07T11:00:00+01:00",
           "land": "EZ",
           "wichtig": 1,
           "was": "BIP Q3, 3. Schätzung (Q/Q)",
-          "prognose": null,
-          "vorher": null,
-          "ist": null
+          "prognose": "+0,4 %",
+          "vorher": "+0,4 %",
+          "ist": "+0,4 %",
+          "abweichung": "gleich",
+          "lesart": "Wachstum bestätigt (J/J +1,3 %) – keine Überraschung, ändert nichts an der Erhöhungserwartung für die EZB am 17.12."
         },
         {
           "zeit": "2026-12-08T00:50:00+01:00",
@@ -561,7 +565,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "07.12., 08:03 Uhr",
+      "stand": "07.12., 12:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-07T07:00:00+01:00",
@@ -572,7 +576,7 @@
           "prognose": null,
           "vorher": null,
           "ist": "erledigt",
-          "lesart": "Umsatz +24 % auf 2,7 Mrd. €, bereinigte EBIT-Marge 6,5 %, Rekord-Auftragsbestand 24,6 Mrd. €, erste Dividende 0,70 €; Ausblick 2026/27: Umsatz +2–5 %, Marge über 7 % – Aktie vorbörslich leicht im Minus."
+          "lesart": "Umsatz +24 % auf 2,7 Mrd. €, bereinigte EBIT-Marge 6,5 %, Rekord-Auftragsbestand 24,6 Mrd. €, erste Dividende 0,70 €; Ausblick 2026/27: Umsatz +2–5 %, Marge über 7 % – Aktie fällt im Handel um rund 5 %, schwächster MDax-Wert – der Ausblick enttäuscht."
         },
         {
           "zeit": "2026-12-07T12:00:00+01:00",
@@ -1098,15 +1102,16 @@
     "deutschland": [
       {
         "tag": "Sachsen-Anhalt",
-        "titel": "CDU könnte bei der Ministerpräsidentenwahl doch mit eigenem Kandidaten antreten",
-        "warum": "Landeschef Müller wirft Siegmund Wortbruch vor; ein eigener CDU-Kandidat würde die Rechnung im dritten Wahlgang verändern, die Fraktion entscheidet am Dienstagmorgen.",
-        "quelle": "t-online",
-        "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101563886/sachsen-anhalt-cdu-koennte-mit-eigenem-kandidaten-in-siegmund-wahl-gehen.html",
-        "zeit": "06.12., 14:39",
+        "titel": "CDU will Innenministerin Zieschang gegen AfD-Kandidat Siegmund aufstellen – bis zu vier Bewerber",
+        "warum": "Ein eigener CDU-Kandidat soll alle 15 CDU-Stimmen binden und Abweichler-Verdacht entkräften; eine Mehrheit hätte Zieschang aber nur, wenn das BSW nicht geschlossen enthält – die Fraktion entscheidet am Dienstag vor der Wahl.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/deutschland/wahl-des-regierungschefs-sachsen-anhalt-auch-cdu-kandidatin-tritt-gegen-siegmund-an/100275523.html",
+        "zeit": "07.12., 04:30",
         "medien": [
+          "Handelsblatt",
+          "Tagesspiegel",
           "t-online",
-          "dpa",
-          "Handelsblatt"
+          "taz"
         ]
       },
       {
@@ -5036,6 +5041,19 @@
       "lage": "Alle Blicke richten sich auf Magdeburg: Am Dienstag könnte mit Ulrich Siegmund erstmals ein AfD-Politiker Ministerpräsident werden, die CDU erwägt kurzfristig einen eigenen Kandidaten. In Berlin arbeitet die Koalition am Rentenpaket, das am 9. oder 16.12. ins Kabinett soll.",
       "meldungen": [
         {
+          "tag": "Sachsen-Anhalt",
+          "titel": "CDU könnte bei der Ministerpräsidentenwahl doch mit eigenem Kandidaten antreten",
+          "warum": "Landeschef Müller wirft Siegmund Wortbruch vor; ein eigener CDU-Kandidat würde die Rechnung im dritten Wahlgang verändern, die Fraktion entscheidet am Dienstagmorgen.",
+          "quelle": "t-online",
+          "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101563886/sachsen-anhalt-cdu-koennte-mit-eigenem-kandidaten-in-siegmund-wahl-gehen.html",
+          "zeit": "06.12., 14:39",
+          "medien": [
+            "t-online",
+            "dpa",
+            "Handelsblatt"
+          ]
+        },
+        {
           "tag": "Außenpolitik",
           "titel": "Russische Drohne schlägt 30 Meter vor deutscher Botschaft in Kyjiw ein – Auswärtiges Amt bestellt Russlands Botschafter ein",
           "warum": "Wadephul nennt das Verhalten Moskaus inakzeptabel und hält den Einschlag für keinen Zufall; Pistorius kündigt schnellere IRIS-T-Lieferungen an – Berlin rückt sichtbar näher an die Front des Luftkriegs.",
@@ -5120,19 +5138,6 @@
           "medien": [
             "ZDFheute",
             "Handelsblatt"
-          ]
-        },
-        {
-          "tag": "Rente",
-          "titel": "SPD-Sozialpolitikerin Klose stellt Merz' Renten-Fahrplan bis Weihnachten infrage",
-          "warum": "Auch aus der SPD kommt nun Widerstand gegen einen Kabinettsbeschluss vor Weihnachten – die Reform droht sich ins neue Jahr zu verschieben.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/rentenstreit-spd-fachpolitikerin-stellt-merz-renten-fahrplan-infrage/100273612.html",
-          "zeit": "30.11., 08:55",
-          "medien": [
-            "Handelsblatt",
-            "dpa",
-            "Tagesspiegel"
           ]
         }
       ]
@@ -7292,7 +7297,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "07.12., 10:03 Uhr",
+    "stand": "07.12., 12:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7314,13 +7319,13 @@
       },
       {
         "tag": "Deutschland",
-        "text": "Morgen, 9:30 Uhr, wählt der Landtag in Magdeburg den Ministerpräsidenten: AfD-Kandidat Siegmund fehlen drei Stimmen, die CDU erwägt nun doch einen eigenen Kandidaten – die Fraktion entscheidet erst am Wahlmorgen.",
-        "quelle": "t-online",
-        "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101563886/sachsen-anhalt-cdu-koennte-mit-eigenem-kandidaten-in-siegmund-wahl-gehen.html"
+        "text": "Morgen, 9:30 Uhr, wählt der Landtag in Magdeburg den Ministerpräsidenten: AfD-Kandidat Siegmund fehlen drei Stimmen, die CDU will nun Innenministerin Tamara Zieschang aufstellen – damit könnten vier Kandidaten antreten, die Fraktion entscheidet am Wahlmorgen.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/deutschland/wahl-des-regierungschefs-sachsen-anhalt-auch-cdu-kandidatin-tritt-gegen-siegmund-an/100275523.html"
       },
       {
         "tag": "Daten",
-        "text": "Die deutschen Industrieaufträge sind im Oktober um 3,1 % eingebrochen statt um 1,0 % zu steigen – Inlandsaufträge −10,5 %, Maschinenbau −8,6 %; um 11:00 Uhr folgt die dritte Schätzung zum Euroraum-BIP, um 10:30 Uhr Sentix.",
+        "text": "Die deutschen Industrieaufträge sind im Oktober um 3,1 % eingebrochen statt um 1,0 % zu steigen (Inland −10,5 %); der Sentix fiel zum dritten Mal in Folge auf 0,7 Punkte (erwartet 1,9), das Euroraum-BIP für Q3 wurde mit +0,4 % bestätigt.",
         "quelle": "Handelsblatt",
         "url": "https://www.handelsblatt.com/unternehmen/industrie/konjunktur-industrie-mit-unerwartetem-auftragsminus/100275581.html"
       }
@@ -7413,8 +7418,8 @@
       },
       {
         "tag": "Deutschland",
-        "titel": "Sachsen-Anhalt: CDU erwägt eigenen Kandidaten gegen Siegmund – Wahl am Dienstag",
-        "text": "Der Landtag in Magdeburg wählt am Dienstag, 8.12., ab 9:30 Uhr den Ministerpräsidenten. Die AfD hat 39 der 83 Sitze, ihr Kandidat Ulrich Siegmund braucht in den ersten beiden Wahlgängen 42 Stimmen; im dritten reicht die einfache Mehrheit. Gegenkandidaten sind Eva von Angern (Linke) und Petra Grimm-Benne (SPD, unterstützt von den Grünen); das BSW will sich enthalten.\n\nDie CDU (15 Sitze) hatte beschlossen, in den ersten beiden Wahlgängen den Saal zu verlassen. Der neue Landeschef Sepp Müller schrieb den Mitgliedern nun, die Partei könne mit einem eigenen Kandidaten antreten – Siegmund habe Zusagen gebrochen, nur im ersten Wahlgang und nur mit absoluter Mehrheit anzutreten. Die Fraktion entscheidet am Wahlmorgen; die geheime Wahl macht Abweichler unsichtbar.\n\nEin ergebnisloser Verlauf könnte zur Vertagung auf den 15.12. führen. Der erste AfD-Regierungschef eines Landes wäre ein politisches Signal mit Wirkung auf Berlin.",
+        "titel": "Sachsen-Anhalt: CDU will Zieschang gegen Siegmund aufstellen – Wahl am Dienstag",
+        "text": "Der Landtag in Magdeburg wählt am Dienstag, 8.12., ab 9:30 Uhr den Ministerpräsidenten. Die AfD hat 39 der 83 Sitze, ihr Kandidat Ulrich Siegmund braucht in den ersten beiden Wahlgängen 42 Stimmen; im dritten reicht die einfache Mehrheit. Gegenkandidaten sind Eva von Angern (Linke) und Petra Grimm-Benne (SPD, unterstützt von den Grünen); das BSW will sich enthalten.\n\nDie CDU (15 Sitze) will laut dpa nun Innenministerin Tamara Zieschang (56) aufstellen; formell beschlossen ist das noch nicht, die Fraktion trifft sich am Dienstag vor der Wahl. Landeschef Sepp Müller wirft Siegmund vor, Zusagen gebrochen zu haben. Selbst mit SPD, Grünen und Linken käme Zieschang nur auf 39 Stimmen – so viele wie die AfD; enthält sich das BSW, fehlt ihr die Mehrheit. Ein eigener Kandidat mit allen 15 CDU-Stimmen soll vor allem Verdacht auf Abweichler entkräften, die AfD behauptet Gespräche mit einzelnen CDU-Abgeordneten. Grimm-Benne will bei einem gemeinsamen Kandidaten zurückziehen.\n\nEin ergebnisloser Verlauf könnte zur Vertagung auf den 15.12. führen. Der erste AfD-Regierungschef eines Landes wäre ein politisches Signal mit Wirkung auf Berlin.",
         "wirkung": [
           {
             "markt": "Investitionsklima Ostdeutschland",
@@ -7427,14 +7432,14 @@
             "warum": "Landespolitik bewegt Bundesanleihen kaum, solange die Bundesregierung nicht unter Druck gerät."
           }
         ],
-        "quelle": "t-online",
-        "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101563886/sachsen-anhalt-cdu-koennte-mit-eigenem-kandidaten-in-siegmund-wahl-gehen.html",
-        "zeit": "06.12., 14:39"
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/deutschland/wahl-des-regierungschefs-sachsen-anhalt-auch-cdu-kandidatin-tritt-gegen-siegmund-an/100275523.html",
+        "zeit": "07.12., 04:30"
       },
       {
         "tag": "Daten",
         "titel": "Industrieaufträge Oktober −3,1 % statt +1,0 % – Inland bricht um 10,5 % ein",
-        "text": "Der Auftragseingang im Verarbeitenden Gewerbe ist im Oktober laut Statistischem Bundesamt um 3,1 % zum Vormonat gefallen; Ökonomen hatten ein Plus von 1,0 % erwartet. Der September wurde auf +4,9 % nach oben revidiert. Ohne Großaufträge lag das Minus sogar bei 5,9 %. Die Inlandsaufträge sanken um 10,5 %, die Auslandsaufträge stiegen um 2,1 % (Euroraum −4,3 %, Rest der Welt +6,6 %). Maschinenbau (−8,6 %) und Autoindustrie (−7,9 %) verloren deutlich, Metallerzeugnisse legten um 30,6 % zu; der reale Umsatz fiel um 1,0 %.\n\nCommerzbank-Chefvolkswirt Jörg Krämer: „Die gebeutelte Industrie kommt nicht in Schwung.“ Er nennt fehlende Reformen, Chinas Konkurrenz und US-Zölle. Bethmann-HAL-Ökonom Alexander Krüger erwartet durch das Fiskalpaket zwar mehr Aufträge, sieht aber Probleme bei der Umsetzung in Produktion. Morgen um 8:00 Uhr folgt die Industrieproduktion für Oktober.",
+        "text": "Der Auftragseingang im Verarbeitenden Gewerbe ist im Oktober laut Statistischem Bundesamt um 3,1 % zum Vormonat gefallen; Ökonomen hatten ein Plus von 1,0 % erwartet. Der September wurde auf +4,9 % nach oben revidiert. Ohne Großaufträge lag das Minus sogar bei 5,9 %. Die Inlandsaufträge sanken um 10,5 %, die Auslandsaufträge stiegen um 2,1 % (Euroraum −4,3 %, Rest der Welt +6,6 %). Maschinenbau (−8,6 %) und Autoindustrie (−7,9 %) verloren deutlich, Metallerzeugnisse legten um 30,6 % zu; der reale Umsatz fiel um 1,0 %.\n\nCommerzbank-Chefvolkswirt Jörg Krämer: „Die gebeutelte Industrie kommt nicht in Schwung.“ Er nennt fehlende Reformen, Chinas Konkurrenz und US-Zölle. Bethmann-HAL-Ökonom Alexander Krüger erwartet durch das Fiskalpaket zwar mehr Aufträge, sieht aber Probleme bei der Umsetzung in Produktion. Morgen um 8:00 Uhr folgt die Industrieproduktion für Oktober.\n\nDie übrigen Daten des Vormittags passen ins Bild: Der Sentix-Konjunkturindex für den Euroraum fiel im Dezember auf 0,7 Punkte (Vormonat 2,4, erwartet 1,9), das dritte Minus in Folge. Eurostat bestätigte das Euroraum-Wachstum im dritten Quartal mit +0,4 % zum Vorquartal.",
         "wirkung": [
           {
             "markt": "Bund-Renditen 10 J.",
