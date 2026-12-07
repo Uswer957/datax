@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "07.12.2026, 05:15 Uhr",
+  "aktualisiert": "07.12.2026, 06:20 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -40,13 +40,13 @@
       },
       {
         "tag": "Märkte",
-        "titel": "Nikkei startet 0,7 % schwächer bei 59.518 Punkten – Finanz- und Techwerte unter Druck",
-        "warum": "Tokio holt die Verluste der Wall Street vom Freitag nach; der Dollar notiert bei über 160 Yen.",
-        "quelle": "RTTNews",
-        "url": "https://www.pantheregroup.com/2026/12/07/japanese-market-notably-lower-80/",
-        "zeit": "07.12., 02:46",
+        "titel": "Asien und Futures zum Wochenstart im Minus: DAX-Future −0,5 %, Nasdaq-Future −0,5 %, Kospi −1,4 %",
+        "warum": "Die Nvidia-Frist am Mittwoch und fünf Notenbank-Sitzungen bremsen; die 10-jährige US-Rendite liegt bei 5,02 %, der Dollar bei 160,8 Yen – US-Aktien werden ab heute 23 Stunden am Tag gehandelt.",
+        "quelle": "Reuters",
+        "url": "https://www.brecorder.com/news/40452403/asia-shares-edge-down-with-wary-eye-on-nvidia",
+        "zeit": "07.12., 03:51",
         "medien": [
-          "RTTNews"
+          "Reuters"
         ]
       },
       {
@@ -304,7 +304,7 @@
       ]
     },
     "notenbanken": {
-      "stand": "Markterwartung 07.12., 05:00 Uhr",
+      "stand": "Markterwartung 07.12., 06:20 Uhr",
       "banken": [
         {
           "kuerzel": "Fed",
@@ -314,16 +314,12 @@
           "szenarien": [
             {
               "was": "+25 bp",
-              "p": 95
-            },
-            {
-              "was": "+50 bp",
-              "p": 5
+              "p": 100
             }
           ],
-          "notiz": "Laut CME FedWatch (Stand Donnerstag) ist die Erhöhung um 25 bp am 9.12. nahezu sicher, 50 bp haben nur eine kleine Chance. Der Markt erwartet im Dot-Plot rund zwei weitere Schritte 2027 – mehr wären eine falkenhafte Überraschung.",
-          "quelle": "CME FedWatch laut Reuters, 07.12.",
-          "url": "https://www.brecorder.com/news/40452392/wall-street-week-ahead-fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound"
+          "notiz": "Futures preisen die Erhöhung um 25 bp am 9.12. laut Reuters zu 100 % ein und bis Juli insgesamt 89 bp Straffung. Der Dot-Plot dürfte rund zwei weitere Schritte 2027 zeigen – mehr wäre eine falkenhafte Überraschung.",
+          "quelle": "Fed-Funds-Futures laut Reuters, 07.12.",
+          "url": "https://www.business-standard.com/amp/markets/news/asian-stocks-slip-as-nvidia-selloff-and-rate-decisions-weigh-on-sentiment-126120700054_1.html"
         },
         {
           "kuerzel": "EZB",
@@ -2479,7 +2475,64 @@
         ],
         "stand": "06.12.2026, nach dem 14. Spieltag (Basis: Sky-Sports-Tabelle 3.12. plus Ergebnisse vom 5./6.12.)",
         "spiele": {
-          "naechste": [],
+          "naechste": [
+            {
+              "datum": "Sa 12.12.",
+              "zeit": "16:00",
+              "heim": "Fulham",
+              "gast": "Brentford",
+              "info": "15. Spieltag"
+            },
+            {
+              "datum": "Sa 12.12.",
+              "zeit": "16:00",
+              "heim": "Ipswich Town",
+              "gast": "Newcastle United",
+              "info": "15. Spieltag"
+            },
+            {
+              "datum": "Sa 12.12.",
+              "zeit": "16:00",
+              "heim": "Liverpool",
+              "gast": "Leeds United",
+              "info": "15. Spieltag"
+            },
+            {
+              "datum": "Sa 12.12.",
+              "zeit": "18:30",
+              "heim": "Manchester City",
+              "gast": "Chelsea",
+              "info": "15. Spieltag"
+            },
+            {
+              "datum": "So 13.12.",
+              "zeit": "15:00",
+              "heim": "Sunderland",
+              "gast": "Nottingham Forest",
+              "info": "15. Spieltag"
+            },
+            {
+              "datum": "So 13.12.",
+              "zeit": "15:00",
+              "heim": "FC Arsenal",
+              "gast": "Bournemouth",
+              "info": "15. Spieltag"
+            },
+            {
+              "datum": "So 13.12.",
+              "zeit": "15:00",
+              "heim": "Brighton & Hove Albion",
+              "gast": "Everton",
+              "info": "15. Spieltag"
+            },
+            {
+              "datum": "So 13.12.",
+              "zeit": "17:30",
+              "heim": "Coventry City",
+              "gast": "Aston Villa",
+              "info": "15. Spieltag"
+            }
+          ],
           "letzte": [
             {
               "datum": "So 06.12.",
@@ -2536,8 +2589,7 @@
               "gast": "Crystal Palace",
               "ergebnis": "3:3"
             }
-          ],
-          "hinweis": "Ansetzungen des 15. Spieltags werden im nächsten Lauf ergänzt."
+          ]
         }
       },
       {
@@ -3212,62 +3264,61 @@
           "letzte": [
             {
               "datum": "So 06.12.",
-              "heim": "Denver Broncos",
-              "gast": "Miami Dolphins",
-              "ergebnis": "41:10",
+              "heim": "Pittsburgh Steelers",
+              "gast": "Houston Texans",
+              "ergebnis": "13:10",
+              "info": "Week 13, Sunday Night"
+            },
+            {
+              "datum": "So 06.12.",
+              "heim": "New England Patriots",
+              "gast": "Buffalo Bills",
+              "ergebnis": "26:24",
               "info": "Week 13"
             },
             {
               "datum": "So 06.12.",
-              "heim": "New Orleans Saints",
-              "gast": "Green Bay Packers",
-              "ergebnis": "20:33",
+              "heim": "Arizona Cardinals",
+              "gast": "Philadelphia Eagles",
+              "ergebnis": "39:38",
               "info": "Week 13"
             },
             {
               "datum": "So 06.12.",
-              "heim": "Minnesota Vikings",
-              "gast": "Carolina Panthers",
-              "ergebnis": "30:17",
+              "heim": "New York Giants",
+              "gast": "San Francisco 49ers",
+              "ergebnis": "23:33",
               "info": "Week 13"
             },
             {
               "datum": "So 06.12.",
-              "heim": "Atlanta Falcons",
-              "gast": "Detroit Lions",
-              "ergebnis": "12:20",
-              "info": "Week 13"
-            },
-            {
-              "datum": "Fr 04.12.",
-              "heim": "Los Angeles Rams",
-              "gast": "Kansas City Chiefs",
-              "ergebnis": "10:17",
-              "info": "Week 13, TNF"
-            },
-            {
-              "datum": "Mo 30.11.",
               "heim": "Tampa Bay Buccaneers",
-              "gast": "Carolina Panthers",
-              "ergebnis": "20:38",
-              "info": "MNF"
+              "gast": "Los Angeles Chargers",
+              "ergebnis": "20:12",
+              "info": "Week 13"
             },
             {
-              "datum": "So 29.11.",
-              "heim": "San Francisco 49ers",
-              "gast": "Seattle Seahawks",
-              "ergebnis": "20:17",
-              "info": "Week 12, Sunday Night"
+              "datum": "So 06.12.",
+              "heim": "Cleveland Browns",
+              "gast": "Cincinnati Bengals",
+              "ergebnis": "27:10",
+              "info": "Week 13"
             },
             {
-              "datum": "So 29.11.",
-              "heim": "Los Angeles Chargers",
-              "gast": "New England Patriots",
-              "ergebnis": "10:35",
-              "info": "Week 12"
+              "datum": "So 06.12.",
+              "heim": "Chicago Bears",
+              "gast": "Jacksonville Jaguars",
+              "ergebnis": "27:9",
+              "info": "Week 13"
+            },
+            {
+              "datum": "So 06.12.",
+              "heim": "Tennessee Titans",
+              "gast": "Washington Commanders",
+              "ergebnis": "27:20",
+              "info": "Week 13"
             }
-          ],
-          "hinweis": "Übrige Sonntagsergebnisse von Week 13 werden im nächsten Lauf ergänzt."
+          ]
         }
       },
       {
@@ -3442,11 +3493,72 @@
           "naechste": [
             {
               "datum": "Di 08.12.",
+              "zeit": "01:00",
               "heim": "Pacers",
               "gast": "Heat"
+            },
+            {
+              "datum": "Di 08.12.",
+              "zeit": "01:30",
+              "heim": "Raptors",
+              "gast": "Hornets"
+            },
+            {
+              "datum": "Di 08.12.",
+              "zeit": "02:00",
+              "heim": "Bulls",
+              "gast": "Nets"
+            },
+            {
+              "datum": "Di 08.12.",
+              "zeit": "02:00",
+              "heim": "Pelicans",
+              "gast": "Warriors"
             }
           ],
           "letzte": [
+            {
+              "datum": "So 06.12.",
+              "heim": "Rockets",
+              "gast": "Suns",
+              "ergebnis": "121:110",
+              "info": "Ortszeit"
+            },
+            {
+              "datum": "So 06.12.",
+              "heim": "Jazz",
+              "gast": "Bucks",
+              "ergebnis": "136:109",
+              "info": "Ortszeit"
+            },
+            {
+              "datum": "So 06.12.",
+              "heim": "Cavaliers",
+              "gast": "Magic",
+              "ergebnis": "105:118",
+              "info": "Ortszeit"
+            },
+            {
+              "datum": "So 06.12.",
+              "heim": "Knicks",
+              "gast": "Wizards",
+              "ergebnis": "112:115",
+              "info": "Ortszeit"
+            },
+            {
+              "datum": "So 06.12.",
+              "heim": "Thunder",
+              "gast": "Lakers",
+              "ergebnis": "113:117",
+              "info": "Ortszeit"
+            },
+            {
+              "datum": "So 06.12.",
+              "heim": "Timberwolves",
+              "gast": "Clippers",
+              "ergebnis": "105:104",
+              "info": "Ortszeit"
+            },
             {
               "datum": "So 06.12.",
               "heim": "Pistons",
@@ -3460,45 +3572,8 @@
               "gast": "76ers",
               "ergebnis": "107:98",
               "info": "NBA Cup, Viertelfinale"
-            },
-            {
-              "datum": "Do 03.12.",
-              "heim": "Hawks",
-              "gast": "Pacers",
-              "ergebnis": "119:127"
-            },
-            {
-              "datum": "Do 03.12.",
-              "heim": "Spurs",
-              "gast": "Raptors",
-              "ergebnis": "120:109"
-            },
-            {
-              "datum": "Do 03.12.",
-              "heim": "Suns",
-              "gast": "Kings",
-              "ergebnis": "116:101"
-            },
-            {
-              "datum": "Mi 02.12.",
-              "heim": "Thunder",
-              "gast": "Nets",
-              "ergebnis": "111:119"
-            },
-            {
-              "datum": "Mi 02.12.",
-              "heim": "Pistons",
-              "gast": "Grizzlies",
-              "ergebnis": "97:89"
-            },
-            {
-              "datum": "Mi 02.12.",
-              "heim": "76ers",
-              "gast": "Nuggets",
-              "ergebnis": "119:103"
             }
-          ],
-          "hinweis": "Ergebnisse der Nacht und neue Ansetzungen folgen im nächsten Lauf."
+          ]
         }
       },
       {
@@ -3652,8 +3727,71 @@
         ],
         "stand": "Osten 28.11.2026 (ESPN), Westen 23.11.2026",
         "spiele": {
-          "naechste": [],
+          "naechste": [
+            {
+              "datum": "Mo 07.12.",
+              "zeit": "19:00",
+              "heim": "Islanders",
+              "gast": "Avalanche"
+            },
+            {
+              "datum": "Di 08.12.",
+              "zeit": "01:00",
+              "heim": "Lightning",
+              "gast": "Blue Jackets"
+            },
+            {
+              "datum": "Di 08.12.",
+              "zeit": "01:00",
+              "heim": "Rangers",
+              "gast": "Devils"
+            },
+            {
+              "datum": "Di 08.12.",
+              "zeit": "03:00",
+              "heim": "Canucks",
+              "gast": "Capitals"
+            }
+          ],
           "letzte": [
+            {
+              "datum": "So 06.12.",
+              "heim": "Kraken",
+              "gast": "Sabres",
+              "ergebnis": "5:3"
+            },
+            {
+              "datum": "So 06.12.",
+              "heim": "Ducks",
+              "gast": "Jets",
+              "ergebnis": "4:3"
+            },
+            {
+              "datum": "So 06.12.",
+              "heim": "Blackhawks",
+              "gast": "Oilers",
+              "ergebnis": "2:4"
+            },
+            {
+              "datum": "So 06.12.",
+              "heim": "Canadiens",
+              "gast": "Senators",
+              "ergebnis": "1:2"
+            },
+            {
+              "datum": "So 06.12.",
+              "heim": "Blues",
+              "gast": "Predators",
+              "ergebnis": "5:4",
+              "info": "OT"
+            },
+            {
+              "datum": "So 06.12.",
+              "heim": "Penguins",
+              "gast": "Sharks",
+              "ergebnis": "3:2",
+              "info": "OT"
+            },
             {
               "datum": "So 06.12.",
               "heim": "Penguins",
@@ -3665,45 +3803,8 @@
               "heim": "Canadiens",
               "gast": "Panthers",
               "ergebnis": "4:2"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "Islanders",
-              "gast": "Sharks",
-              "ergebnis": "2:3"
-            },
-            {
-              "datum": "Do 03.12.",
-              "heim": "Maple Leafs",
-              "gast": "Panthers",
-              "ergebnis": "1:2"
-            },
-            {
-              "datum": "Do 03.12.",
-              "heim": "Rangers",
-              "gast": "Sharks",
-              "ergebnis": "10:3"
-            },
-            {
-              "datum": "Mi 02.12.",
-              "heim": "Canadiens",
-              "gast": "Lightning",
-              "ergebnis": "1:2"
-            },
-            {
-              "datum": "Mi 02.12.",
-              "heim": "Blues",
-              "gast": "Penguins",
-              "ergebnis": "2:3"
-            },
-            {
-              "datum": "Di 01.12.",
-              "heim": "Capitals",
-              "gast": "Canucks",
-              "ergebnis": "3:0"
             }
-          ],
-          "hinweis": "Ergebnisse der Nacht und neue Ansetzungen folgen im nächsten Lauf."
+          ]
         }
       },
       {
@@ -7189,11 +7290,11 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "07.12., 05:15 Uhr",
+    "stand": "07.12., 06:20 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
-        "text": "Die Fed-Woche beginnt: Am Mittwoch, 20:00 Uhr, gilt eine Erhöhung um 25 bp auf 4,00–4,25 % als nahezu sicher (Futures rund 95 %), der Dot-Plot dürfte zwei weitere Schritte 2027 zeigen – am Donnerstag, 14:30 Uhr, folgen die US-Verbraucherpreise (Konsens −0,1 % zum Vormonat, Kern +0,2 %).",
+        "text": "Die Fed-Woche beginnt: Am Mittwoch, 20:00 Uhr, gilt eine Erhöhung um 25 bp auf 4,00–4,25 % als nahezu sicher (Futures preisen sie laut Reuters zu 100 % ein), der Dot-Plot dürfte zwei weitere Schritte 2027 zeigen – am Donnerstag, 14:30 Uhr, folgen die US-Verbraucherpreise (Konsens −0,1 % zum Vormonat, Kern +0,2 %).",
         "quelle": "Reuters",
         "url": "https://www.brecorder.com/news/40452392/wall-street-week-ahead-fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound"
       },
@@ -7205,9 +7306,9 @@
       },
       {
         "tag": "Märkte",
-        "text": "Nvidia muss den verspäteten Quartalsbericht bis Mittwoch nachreichen, CEO Huang sagt am Donnerstag vor dem Geheimdienstausschuss aus; am Mittwochabend kommen Broadcom und Adobe – der Nikkei fällt zum Wochenstart um 0,7 %.",
+        "text": "Nvidia muss den verspäteten Quartalsbericht bis Mittwoch nachreichen, CEO Huang sagt am Donnerstag vor dem Geheimdienstausschuss aus; am Mittwochabend kommen Broadcom und Adobe – vorbörslich zeigen DAX-Future (−0,5 %) und Nasdaq-Future (−0,5 %) einen schwachen Wochenstart.",
         "quelle": "Reuters",
-        "url": "https://brecorder.com/news/40452196/nvidia-delays-10-q-admits-management-failings-as-scrutiny-over-huang-mounts"
+        "url": "https://www.brecorder.com/news/40452403/asia-shares-edge-down-with-wary-eye-on-nvidia"
       },
       {
         "tag": "Deutschland",
@@ -7217,7 +7318,7 @@
       },
       {
         "tag": "Krypto",
-        "text": "Bitcoin hat sich nach dem Tief bei rund 40.880 $ am Samstag auf etwa 47.000 $ erholt (+13 %), nachdem Anthropic und OpenAI erklärten, die von KI gefundenen Kryptoschwächen seien keine akute Gefahr; ETF-Abflüsse von 1,8 Mrd. $ in der Vorwoche bleiben ein Warnsignal.",
+        "text": "Bitcoin hat sich nach dem Tief bei rund 40.880 $ am Samstag erholt, fällt am Montagmorgen aber wieder auf etwa 46.000 $ (Vorwoche −22 %); Anthropic und OpenAI nennen die von KI gefundenen Kryptoschwächen keine akute Gefahr, ETF-Abflüsse von 1,8 Mrd. $ bleiben ein Warnsignal.",
         "quelle": "Bitcoin Magazine",
         "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000"
       }
