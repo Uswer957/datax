@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "07.12.2026, 06:20 Uhr",
+  "aktualisiert": "07.12.2026, 07:15 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -1015,6 +1015,19 @@
         ]
       },
       {
+        "tag": "Nahost",
+        "titel": "Israel tötet Hamas-Militärchef Nafez Sabih bei Luftangriff in Gaza-Stadt",
+        "warum": "Sabih war der fünfte Chef der Kassam-Brigaden seit Oktober 2023; Israel wirft ihm den Wiederaufbau der Truppe vor, der Schlag belastet die Waffenruhe und die geplante Entwaffnung der Hamas.",
+        "quelle": "Times of Israel",
+        "url": "https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/",
+        "zeit": "06.12., 10:15",
+        "medien": [
+          "Times of Israel",
+          "The Hill",
+          "Jerusalem Post"
+        ]
+      },
+      {
         "tag": "Iran",
         "titel": "Revolutionsgarden: Fünf Tanker in der Straße von Hormus nach Explosionen in Brand",
         "warum": "Iran meldet Treffer auf fünf Tanker, die beim Umladen auf größere Schiffe einen nicht genehmigten Südkurs mit abgeschaltetem Ortungssystem genutzt hätten – die bislang größte Einzelaktion gegen die Schifffahrt, die das Ölrisiko vor der neuen Handelswoche erhöht.",
@@ -1025,19 +1038,6 @@
           "AFP",
           "Arab News",
           "Gulf News"
-        ]
-      },
-      {
-        "tag": "Iran",
-        "titel": "Pakistan lädt Iran und die USA zu neuen Gesprächen nach Islamabad ein – Peseschkian begrüßt das Angebot",
-        "warum": "Premier Sharif erneuerte das Angebot am Rande des ECO-Gipfels; Trump zweifelt, ob Teherans Unterhändler überhaupt Abschlussvollmacht haben.",
-        "quelle": "Pakistan Today",
-        "url": "https://www.pakistantoday.com.pk/2026/12/05/at-eco-summit-pm-renews-offer-to-host-us-iran-peace-talks-urges-regional-diplomacy",
-        "zeit": "05.12.",
-        "medien": [
-          "Iran International",
-          "Arab News",
-          "Xinhua"
         ]
       }
     ],
@@ -4827,6 +4827,19 @@
       "lage": "Am Golf greift der Krieg weiter auf Saudi-Arabien über: Die Houthis trafen Riads Faisaliah-Turm, Iran meldet zwei weitere Tanker auf Minen. Diplomatisch werben Pakistan und Deutschland für Iran-US-Gespräche, für die Ukraine haben die Europäer einen Rahmen für Friedensgespräche mit Sanktions-Snapback vereinbart.",
       "meldungen": [
         {
+          "tag": "Iran",
+          "titel": "Pakistan lädt Iran und die USA zu neuen Gesprächen nach Islamabad ein – Peseschkian begrüßt das Angebot",
+          "warum": "Premier Sharif erneuerte das Angebot am Rande des ECO-Gipfels; Trump zweifelt, ob Teherans Unterhändler überhaupt Abschlussvollmacht haben.",
+          "quelle": "Pakistan Today",
+          "url": "https://www.pakistantoday.com.pk/2026/12/05/at-eco-summit-pm-renews-offer-to-host-us-iran-peace-talks-urges-regional-diplomacy",
+          "zeit": "05.12.",
+          "medien": [
+            "Iran International",
+            "Arab News",
+            "Xinhua"
+          ]
+        },
+        {
           "tag": "Ukraine",
           "titel": "MI6-Chefin Metreweli: Mehr als 600.000 russische Soldaten im Krieg gegen die Ukraine getötet",
           "warum": "Die britische Geheimdienstchefin hob die Schätzung deutlich an (Mai: knapp 500.000) und warnte vor Russlands hybriden Angriffen auf Europa.",
@@ -4855,7 +4868,7 @@
         {
           "tag": "Iran",
           "titel": "Pentagon behandelt F-16-Absturz bei Hormus als wahrscheinlichen iranischen Raketenabschuss – Trump droht mit neuen Angriffen",
-          "warum": "Bestätigt sich der Abschuss, steigt das Risiko eines neuen US-Schlags gegen Iran; Teheran spricht weiter von „Friendly Fire“ und hält die Meerenge geschlossen.",
+          "warum": "Inzwischen überholt: CENTCOM bestätigte am 6.12., dass ein anderes US-Flugzeug die F-16 durch falsche Zielzuweisung abschoss; Teheran hält die Meerenge weiter geschlossen.",
           "quelle": "Washington Post",
           "url": "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/",
           "zeit": "04.12.",
@@ -4913,19 +4926,6 @@
             "Al Jazeera",
             "Bloomberg",
             "Washington Post"
-          ]
-        },
-        {
-          "tag": "Golf",
-          "titel": "Iran: Drei Tanker laufen in Hormus auf Minen – Trump: „Wir brauchen kein Abkommen mehr“",
-          "warum": "Mit dem Ende der Verhandlungsperspektive drohen weitere Angriffe auf die Schifffahrt; Iran will Hormus erst nach Ende der US-Blockade öffnen.",
-          "quelle": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
-          "zeit": "01.12., 19:45",
-          "medien": [
-            "CBS News",
-            "Reuters",
-            "Washington Times"
           ]
         }
       ]
@@ -6514,7 +6514,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 07.12., 05:15 Uhr",
+    "stand": "Stand 07.12., 07:15 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -6722,8 +6722,20 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Iran hält die Straße von Hormus für nicht genehmigte Routen gesperrt; am Sonntag liefen laut Revolutionsgarden und Armee zwei weitere Tanker auf Minen, nach fünf brennenden Tankern am Samstag. Die Houthis trafen erstmals Riads Faisaliah-Turm und ein Kraftwerk auf Farasan. Pakistan und Deutschland werben für neue Gespräche zwischen Iran und den USA, die Vermittlung stockt aber.",
+        "lage": "Iran hält die Straße von Hormus für nicht genehmigte Routen gesperrt; am Sonntag liefen laut Revolutionsgarden und Armee zwei weitere Tanker auf Minen, nach fünf brennenden Tankern am Samstag. Das am 4.12. abgestürzte F-16 wurde laut CENTCOM versehentlich von einem anderen US-Flugzeug abgeschossen. Die Houthis trafen erstmals Riads Faisaliah-Turm und ein Kraftwerk auf Farasan. Pakistan und Deutschland werben für neue Gespräche zwischen Iran und den USA, die Vermittlung stockt aber.",
         "meldungen": [
+          {
+            "titel": "CENTCOM: F-16 bei Hormus wurde von eigenem US-Flugzeug abgeschossen – „falsche Zielzuweisung“",
+            "warum": "Die Version eines iranischen Abschusses ist damit vom Tisch, was den Druck für einen US-Vergeltungsschlag senkt; der Vorfall zeigt aber, wie unübersichtlich die Lage über der Meerenge mit iranischen Drohnen- und Raketenangriffen ist.",
+            "quelle": "CBS News",
+            "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/",
+            "zeit": "06.12., 21:45",
+            "medien": [
+              "CBS News",
+              "Fox News",
+              "Al Jazeera"
+            ]
+          },
           {
             "tag": "Hormus",
             "titel": "Zwei Tanker laufen auf Minen und brennen – Iran: Schiffe nutzten nicht genehmigte Routen",
@@ -6772,18 +6784,6 @@
               "Reuters",
               "Iran International",
               "Times of Israel"
-            ]
-          },
-          {
-            "tag": "Iran",
-            "titel": "Revolutionsgarden behaupten, ein unbemanntes US-Militärboot gekapert zu haben",
-            "warum": "Unabhängig nicht bestätigt; zusammen mit dem F-16-Absturz und den Minen in Hormus wächst das Risiko eines direkten Schlagabtauschs mit der US-Marine.",
-            "quelle": "Times of Israel",
-            "url": "https://www.timesofisrael.com/liveblog_entry/irans-revolutionary-guard-navy-claims-it-captured-unmanned-us-vessel/",
-            "zeit": "05.12., 08:52",
-            "medien": [
-              "Times of Israel",
-              "Iran International"
             ]
           }
         ]
