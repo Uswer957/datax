@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "08.12.2026, 07:03 Uhr",
+  "aktualisiert": "08.12.2026, 08:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -36,6 +36,18 @@
         "medien": [
           "Reuters",
           "AP"
+        ]
+      },
+      {
+        "tag": "Unternehmen",
+        "titel": "Thyssenkrupp: Ausblick 2026/27 mit 0,6–1,0 Mrd. € bereinigtem EBIT enttäuscht – Analysten erwarteten gut 1,1 Mrd. €",
+        "warum": "Der operative Gewinn stieg 2025/26 zwar auf 804 Mio. €, doch der schwache Ausblick zeigt, wie stark Stahl-Umbau und Autoflaute den Konzern weiter belasten.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.finanzen.net/nachricht/aktien/prognose-thyssenkrupp-aktie-konzern-erwartet-schwierigeres-geschaeftsjahr-als-analysten-00-16106962",
+        "zeit": "08.12., 07:23",
+        "medien": [
+          "dpa",
+          "AWP"
         ]
       },
       {
@@ -85,18 +97,6 @@
         "medien": [
           "Bloomberg",
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "Toll Brothers verfehlt Gewinnerwartung deutlich: 4,11 $ je Aktie statt 4,87 $",
-        "warum": "Abschreibungen von 119,5 Mio. $ auf Grundstücke und Bestände zeigen, wie hohe Zinsen den US-Luxuswohnungsbau bremsen.",
-        "quelle": "24/7 Wall St.",
-        "url": "https://247wallst.com/cards/toll-brothers-q4-2026-earnings-tol-01m997cm7xyd0tvjwx25tyk0p7",
-        "zeit": "07.12.",
-        "medien": [
-          "24/7 Wall St.",
-          "Benzinga"
         ]
       }
     ],
@@ -589,7 +589,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "08.12., 05:03 Uhr",
+      "stand": "08.12., 08:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-07T07:00:00+01:00",
@@ -621,10 +621,11 @@
           "land": "DE",
           "wichtig": 2,
           "was": "Thyssenkrupp: Jahreszahlen GJ 2025/26",
-          "prognose": null,
+          "prognose": "ber. EBIT ca. 0,8 Mrd. €",
           "vorher": null,
-          "ist": null,
-          "lesart": "Prognose bereinigtes EBIT 600–900 Mio. €, Nettoverlust angekündigt; Pressekonferenz 10:00 Uhr, im Fokus Stahl-Umbau und Ausblick."
+          "ist": "ber. EBIT 804 Mio. €",
+          "lesart": "Umsatz stabil bei 32,8 Mrd. €, ber. EBIT +gut 25 %, Nettoergebnis wegen Restrukturierung und rund 400 Mio. € HKM-Belastung deutlich tiefer; Dividende 15 Cent. Ausblick 2026/27 (ber. EBIT 0,6–1,0 Mrd. €) bleibt unter Konsens von gut 1,1 Mrd. €.",
+          "abweichung": "gleich"
         },
         {
           "zeit": "2026-12-08T12:00:00+01:00",
@@ -3400,13 +3401,70 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Mo 07.12.",
+              "datum": "Fr 11.12.",
+              "zeit": "02:15",
+              "heim": "New England Patriots",
+              "gast": "Minnesota Vikings",
+              "info": "Week 14, Thursday Night"
+            },
+            {
+              "datum": "So 13.12.",
+              "zeit": "19:00",
+              "heim": "Miami Dolphins",
+              "gast": "Chicago Bears",
+              "info": "Week 14"
+            },
+            {
+              "datum": "So 13.12.",
+              "zeit": "19:00",
+              "heim": "Philadelphia Eagles",
+              "gast": "Indianapolis Colts",
+              "info": "Week 14"
+            },
+            {
+              "datum": "So 13.12.",
+              "zeit": "19:00",
+              "heim": "Cincinnati Bengals",
+              "gast": "Kansas City Chiefs",
+              "info": "Week 14"
+            },
+            {
+              "datum": "So 13.12.",
+              "zeit": "19:00",
+              "heim": "Baltimore Ravens",
+              "gast": "Tampa Bay Buccaneers",
+              "info": "Week 14"
+            },
+            {
+              "datum": "So 13.12.",
+              "zeit": "22:25",
+              "heim": "San Francisco 49ers",
+              "gast": "Los Angeles Rams",
+              "info": "Week 14"
+            },
+            {
+              "datum": "So 13.12.",
+              "zeit": "22:25",
               "heim": "Seattle Seahawks",
-              "gast": "Dallas Cowboys",
-              "info": "Monday Night (Ortszeit), Week 13"
+              "gast": "New York Giants",
+              "info": "Week 14"
+            },
+            {
+              "datum": "Mo 14.12.",
+              "zeit": "02:20",
+              "heim": "Green Bay Packers",
+              "gast": "Buffalo Bills",
+              "info": "Week 14, Sunday Night"
             }
           ],
           "letzte": [
+            {
+              "datum": "Mo 07.12.",
+              "heim": "Seattle Seahawks",
+              "gast": "Dallas Cowboys",
+              "ergebnis": "36:10",
+              "info": "Week 13, Monday Night"
+            },
             {
               "datum": "So 06.12.",
               "heim": "Pittsburgh Steelers",
@@ -3454,13 +3512,6 @@
               "heim": "Chicago Bears",
               "gast": "Jacksonville Jaguars",
               "ergebnis": "27:9",
-              "info": "Week 13"
-            },
-            {
-              "datum": "So 06.12.",
-              "heim": "Tennessee Titans",
-              "gast": "Washington Commanders",
-              "ergebnis": "27:20",
               "info": "Week 13"
             }
           ]
@@ -3637,25 +3688,40 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Di 08.12.",
-              "zeit": "01:30",
-              "heim": "Raptors",
-              "gast": "Hornets"
+              "datum": "Mi 09.12.",
+              "zeit": "01:00",
+              "heim": "Hawks",
+              "gast": "Celtics"
             },
             {
-              "datum": "Di 08.12.",
-              "zeit": "02:00",
-              "heim": "Bulls",
-              "gast": "Nets"
-            },
-            {
-              "datum": "Di 08.12.",
-              "zeit": "02:00",
-              "heim": "Pelicans",
-              "gast": "Warriors"
+              "datum": "Mi 09.12.",
+              "zeit": "03:30",
+              "heim": "Grizzlies",
+              "gast": "Spurs"
             }
           ],
           "letzte": [
+            {
+              "datum": "Mo 07.12.",
+              "heim": "Raptors",
+              "gast": "Hornets",
+              "ergebnis": "117:111",
+              "info": "Ortszeit"
+            },
+            {
+              "datum": "Mo 07.12.",
+              "heim": "Bulls",
+              "gast": "Nets",
+              "ergebnis": "91:118",
+              "info": "Ortszeit"
+            },
+            {
+              "datum": "Mo 07.12.",
+              "heim": "Pelicans",
+              "gast": "Warriors",
+              "ergebnis": "119:120",
+              "info": "Ortszeit"
+            },
             {
               "datum": "Mo 07.12.",
               "heim": "Pacers",
@@ -3689,27 +3755,6 @@
               "gast": "Wizards",
               "ergebnis": "112:115",
               "info": "Ortszeit"
-            },
-            {
-              "datum": "So 06.12.",
-              "heim": "Thunder",
-              "gast": "Lakers",
-              "ergebnis": "113:117",
-              "info": "Ortszeit"
-            },
-            {
-              "datum": "So 06.12.",
-              "heim": "Timberwolves",
-              "gast": "Clippers",
-              "ergebnis": "105:104",
-              "info": "Ortszeit"
-            },
-            {
-              "datum": "So 06.12.",
-              "heim": "Pistons",
-              "gast": "Celtics",
-              "ergebnis": "103:117",
-              "info": "NBA Cup, Viertelfinale"
             }
           ]
         }
@@ -3867,25 +3912,75 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Mo 07.12.",
-              "zeit": "19:00",
-              "heim": "Islanders",
-              "gast": "Avalanche"
-            },
-            {
-              "datum": "Di 08.12.",
+              "datum": "Mi 09.12.",
               "zeit": "01:00",
-              "heim": "Lightning",
-              "gast": "Blue Jackets"
+              "heim": "Panthers",
+              "gast": "Bruins"
             },
             {
-              "datum": "Di 08.12.",
-              "zeit": "03:00",
-              "heim": "Canucks",
-              "gast": "Capitals"
+              "datum": "Mi 09.12.",
+              "zeit": "01:00",
+              "heim": "Hurricanes",
+              "gast": "Rangers"
+            },
+            {
+              "datum": "Mi 09.12.",
+              "zeit": "01:00",
+              "heim": "Senators",
+              "gast": "Ducks"
+            },
+            {
+              "datum": "Mi 09.12.",
+              "zeit": "01:00",
+              "heim": "Canadiens",
+              "gast": "Golden Knights"
+            },
+            {
+              "datum": "Mi 09.12.",
+              "zeit": "01:00",
+              "heim": "Jets",
+              "gast": "Flyers"
+            },
+            {
+              "datum": "Mi 09.12.",
+              "zeit": "01:30",
+              "heim": "Penguins",
+              "gast": "Blackhawks"
+            },
+            {
+              "datum": "Mi 09.12.",
+              "zeit": "02:00",
+              "heim": "Wild",
+              "gast": "Oilers"
+            },
+            {
+              "datum": "Mi 09.12.",
+              "zeit": "02:00",
+              "heim": "Blues",
+              "gast": "Avalanche"
             }
           ],
           "letzte": [
+            {
+              "datum": "Mo 07.12.",
+              "heim": "Islanders",
+              "gast": "Avalanche",
+              "ergebnis": "1:2",
+              "info": "SO"
+            },
+            {
+              "datum": "Mo 07.12.",
+              "heim": "Lightning",
+              "gast": "Blue Jackets",
+              "ergebnis": "2:3",
+              "info": "SO"
+            },
+            {
+              "datum": "Mo 07.12.",
+              "heim": "Canucks",
+              "gast": "Capitals",
+              "ergebnis": "2:4"
+            },
             {
               "datum": "Mo 07.12.",
               "heim": "Rangers",
@@ -3915,26 +4010,6 @@
               "heim": "Canadiens",
               "gast": "Senators",
               "ergebnis": "1:2"
-            },
-            {
-              "datum": "So 06.12.",
-              "heim": "Blues",
-              "gast": "Predators",
-              "ergebnis": "5:4",
-              "info": "OT"
-            },
-            {
-              "datum": "So 06.12.",
-              "heim": "Penguins",
-              "gast": "Sharks",
-              "ergebnis": "3:2",
-              "info": "OT"
-            },
-            {
-              "datum": "So 06.12.",
-              "heim": "Penguins",
-              "gast": "Devils",
-              "ergebnis": "4:7"
             }
           ]
         }
@@ -4861,6 +4936,18 @@
       "lage": "Nach dem Nvidia-Schock blicken Anleger auf Broadcom (Mittwoch, 22:15 Uhr), Adobe, Lululemon und Costco; in Deutschland legen TKMS, Thyssenkrupp und TUI Jahreszahlen vor, Munich Re nennt am Donnerstag das Gewinnziel 2027.",
       "meldungen": [
         {
+          "tag": "Unternehmen",
+          "titel": "Toll Brothers verfehlt Gewinnerwartung deutlich: 4,11 $ je Aktie statt 4,87 $",
+          "warum": "Abschreibungen von 119,5 Mio. $ auf Grundstücke und Bestände zeigen, wie hohe Zinsen den US-Luxuswohnungsbau bremsen.",
+          "quelle": "24/7 Wall St.",
+          "url": "https://247wallst.com/cards/toll-brothers-q4-2026-earnings-tol-01m997cm7xyd0tvjwx25tyk0p7",
+          "zeit": "07.12.",
+          "medien": [
+            "24/7 Wall St.",
+            "Benzinga"
+          ]
+        },
+        {
           "tag": "Nvidia",
           "titel": "Nvidia: Kontrollschwächen, verschobener 10-Q – Prüfervermerk zur internen Kontrolle nicht mehr verlässlich",
           "warum": "Frist bis 9.12.; eine falsche Darstellung früherer Abschlüsse gebe es laut Nvidia nicht.",
@@ -4940,18 +5027,6 @@
           "medien": [
             "Earnings Whispers",
             "Tickeron"
-          ]
-        },
-        {
-          "tag": "Unternehmen",
-          "titel": "Rheinmetall senkt Umsatzziel 2030 auf 33 bis 37 Mrd. € – Aktie trotzdem rund 3 % im Plus",
-          "warum": "Die Kürzung vom bisherigen 50-Mrd.-Ziel war erwartet, die Bestätigung der Prognose 2026 beruhigt Anleger nach dem Kurssturz Anfang November.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/unternehmen/industrie/rheinmetall-umsatzziel-fuer-2030-sinkt-auf-33-bis-37-milliarden-euro/100273257.html",
-          "zeit": "27.11.",
-          "medien": [
-            "Handelsblatt",
-            "dpa"
           ]
         }
       ]
@@ -7508,7 +7583,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "08.12., 07:03 Uhr",
+    "stand": "08.12., 08:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
