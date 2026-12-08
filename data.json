@@ -1,7 +1,19 @@
 {
-  "aktualisiert": "08.12.2026, 17:03 Uhr",
+  "aktualisiert": "08.12.2026, 18:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Märkte",
+        "titel": "DAX schließt 0,2 % tiefer bei 25.759 Punkten – Thyssenkrupp −11 %, Dürr −16 %, Schott Pharma −13 %",
+        "warum": "Der Index scheitert erneut an 26.000; vor der Fed-Entscheidung morgen und Broadcoms Zahlen bleibt die Erholung brüchig, HSBC sieht seit dem Rekord nahe 27.000 kaum noch Aufwärtsdynamik.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-schwachelt-vor-zinsentscheidung-in-den-usa-1036833538",
+        "zeit": "08.12., 18:00",
+        "medien": [
+          "dpa",
+          "AWP"
+        ]
+      },
       {
         "tag": "Märkte",
         "titel": "Wall Street eröffnet nach zwei Verlusttagen leicht im Plus – Nvidia erholt sich, Tesla gibt weiter nach",
@@ -60,18 +72,6 @@
         "medien": [
           "Reuters",
           "AP"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "Thyssenkrupp fällt rund 10 %: Ausblick 2026/27 mit 0,6–1,0 Mrd. € bereinigtem EBIT enttäuscht – Dürr −13 %",
-        "warum": "Analysten erwarteten gut 1,1 Mrd. €; die Mitte der Spanne bedeutet Stagnation, obwohl das bereinigte EBIT 2025/26 auf 804 Mio. € stieg – Stahl-Umbau und Autoflaute belasten weiter.",
-        "quelle": "dpa-AFX",
-        "url": "https://finanzen.net/nachricht/aktien/aktie-im-fokus-thyssenkrupp-vorboerslich-unter-druck-ausblick-enttaeuscht-00-16107070",
-        "zeit": "08.12., 08:35",
-        "medien": [
-          "dpa",
-          "AWP"
         ]
       },
       {
@@ -595,7 +595,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "08.12., 09:03 Uhr",
+      "stand": "08.12., 18:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-07T07:00:00+01:00",
@@ -640,13 +640,14 @@
           "land": "US",
           "wichtig": 1,
           "was": "AutoZone: Zahlen Q1 GJ 2027",
-          "prognose": null,
-          "vorher": null,
-          "ist": null
+          "prognose": "EPS 35,11 $",
+          "vorher": "EPS 31,04 $",
+          "ist": "EPS 37,51 $",
+          "abweichung": "hoeher",
+          "lesart": "Umsatz +7,2 % auf 4,96 Mrd. $ (leicht über Konsens), vergleichbare Filialumsätze +4,1 % – solides Werkstatt- und Teilegeschäft trotz Autoflaute."
         },
         {
-          "zeit": "2026-12-08T12:00:00+01:00",
-          "ohne_zeit": true,
+          "zeit": "2026-12-08T22:05:00+01:00",
           "zeit_text": "nb.",
           "land": "US",
           "wichtig": 2,
@@ -4946,6 +4947,18 @@
       "meldungen": [
         {
           "tag": "Unternehmen",
+          "titel": "Thyssenkrupp fällt rund 10 %: Ausblick 2026/27 mit 0,6–1,0 Mrd. € bereinigtem EBIT enttäuscht – Dürr −13 %",
+          "warum": "Analysten erwarteten gut 1,1 Mrd. €; die Mitte der Spanne bedeutet Stagnation, obwohl das bereinigte EBIT 2025/26 auf 804 Mio. € stieg – Stahl-Umbau und Autoflaute belasten weiter.",
+          "quelle": "dpa-AFX",
+          "url": "https://finanzen.net/nachricht/aktien/aktie-im-fokus-thyssenkrupp-vorboerslich-unter-druck-ausblick-enttaeuscht-00-16107070",
+          "zeit": "08.12., 08:35",
+          "medien": [
+            "dpa",
+            "AWP"
+          ]
+        },
+        {
+          "tag": "Unternehmen",
           "titel": "Toll Brothers verfehlt Gewinnerwartung deutlich: 4,11 $ je Aktie statt 4,87 $",
           "warum": "Abschreibungen von 119,5 Mio. $ auf Grundstücke und Bestände zeigen, wie hohe Zinsen den US-Luxuswohnungsbau bremsen.",
           "quelle": "24/7 Wall St.",
@@ -5024,18 +5037,6 @@
           "medien": [
             "Reuters",
             "CNBC"
-          ]
-        },
-        {
-          "tag": "Termine",
-          "titel": "Marvell, MongoDB, Okta (Di), Salesforce, Snowflake (Mi), DocuSign (Do): die KI- und Software-Zahlen der Woche",
-          "warum": "Konsens EPS: Marvell 1,10 $, Salesforce 3,43 $, Snowflake 0,60 $.",
-          "quelle": "Earnings Whispers",
-          "url": "https://www.earningswhispers.com/thedrift/356/tech-and-retail-take-center-stage-as-earnings-parade-rolls-on",
-          "zeit": "28.11., 10:55",
-          "medien": [
-            "Earnings Whispers",
-            "Tickeron"
           ]
         }
       ]
@@ -7592,7 +7593,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "08.12., 17:03 Uhr",
+    "stand": "08.12., 18:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7602,9 +7603,9 @@
       },
       {
         "tag": "Märkte",
-        "text": "Die deutsche Industrieproduktion brach im Oktober um 2,8 % ein (Konsens −0,1 %, Autoindustrie −12,3 %) – der DAX gab seinen Startgewinn wieder ab und pendelt um 25.800 Punkte; Thyssenkrupp verliert rund 10 % nach schwachem Ausblick, Dürr 13 % auf den tiefsten Stand seit 2012, Chipwerte wie Infineon erholen sich, Wall Street startet nach zwei Verlusttagen leicht im Plus.",
-        "quelle": "Handelsblatt",
-        "url": "https://handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-legt-leicht-zu-aber-erneut-geben-die-usa-den-takt-vor/100275896.html"
+        "text": "Die deutsche Industrieproduktion brach im Oktober um 2,8 % ein (Konsens −0,1 %, Autoindustrie −12,3 %) – der DAX schloss 0,2 % tiefer bei 25.759 Punkten und scheiterte erneut an 26.000, der MDAX fiel 0,9 %; Thyssenkrupp verlor fast 11 % nach schwachem Ausblick, Dürr über 16 % auf ein 14-Jahres-Tief, Wall Street tritt vor der Fed auf der Stelle.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-schwachelt-vor-zinsentscheidung-in-den-usa-1036833538"
       },
       {
         "tag": "Deutschland",
@@ -7855,7 +7856,7 @@
     ]
   },
   "energie": {
-    "stand": "08.12. 17:03",
+    "stand": "08.12. 18:03",
     "oel": {
       "lage": "Brent fiel in der Nacht zum vierten Mal in Folge auf 89,34 $ (tiefster Stand seit 24. November), erholte sich bis zum Nachmittag aber auf rund 90,50 $ (WTI 82,25 $). Signale eines Überangebots, Aramcos Asienpreise auf Jahrzehntetief und OPEC+-Quoten bis 2027 stehen gegen neue Minentreffer bei Hormus und die tiefsten US-Ölreserven (SPR) seit 1982.",
       "foerderung": [
