@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "08.12.2026, 09:03 Uhr",
+  "aktualisiert": "08.12.2026, 10:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -1092,6 +1092,20 @@
     ],
     "usa": [
       {
+        "tag": "Shutdown",
+        "titel": "Trump droht bei Shutdown mit Truppenabzug aus Europa und Stopp der Ukraine-Hilfe – Pentagon-Memo liegt bereit",
+        "warum": "Die Haushaltsfrist am Freitag wird zum Sicherheitsrisiko für Europa: Laut WSJ und Reuters hat Hegseth den Abzug und den Hilfe-Stopp schon vorbereitet.",
+        "quelle": "Stuttgarter Zeitung",
+        "url": "https://www.stuttgarter-zeitung.de/politik/verhandlungen-unter-zeitdruck-us-haushaltskrach-trump-droht-mit-truppenabzug-aus-europa-79829834.html",
+        "zeit": "07.12., 22:08",
+        "medien": [
+          "Stuttgarter Zeitung",
+          "Reuters",
+          "Wall Street Journal",
+          "dpa"
+        ]
+      },
+      {
         "tag": "Kongress",
         "titel": "Schumer kandidiert 2028 nicht mehr – Ende einer fast fünf Jahrzehnte langen Karriere",
         "warum": "Der Rückzug des Senats-Demokratenchefs öffnet in New York das Feld, etwa für Alexandria Ocasio-Cortez, mitten im Shutdown-Streit.",
@@ -1140,19 +1154,6 @@
         "zeit": "04.12.",
         "medien": [
           "New York Times"
-        ]
-      },
-      {
-        "tag": "Justiz",
-        "titel": "John Bolton zu sechs Monaten Haft verurteilt – Ex-Sicherheitsberater hatte Geheimnisse für ein Buch behalten",
-        "warum": "Der Trump-Kritiker hatte sich im Juni schuldig bekannt; die Anklage hatte fünf Jahre gefordert, die Verteidigung Bewährung.",
-        "quelle": "Axios",
-        "url": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information",
-        "zeit": "04.12.",
-        "medien": [
-          "Axios",
-          "CBS News",
-          "NBC News"
         ]
       }
     ],
@@ -5145,6 +5146,19 @@
       "lage": "Washington steuert auf die Shutdown-Frist am Freitag, 11.12., zu: Der Senat will Übergangshaushalt, Verteidigungs- und Agrargesetz bündeln, das Repräsentantenhaus bevorzugt ein reines Haushaltsgesetz. Streitpunkt sind Mittel für Einsätze gegen Iran; am Mittwoch entscheidet die Fed.",
       "meldungen": [
         {
+          "tag": "Justiz",
+          "titel": "John Bolton zu sechs Monaten Haft verurteilt – Ex-Sicherheitsberater hatte Geheimnisse für ein Buch behalten",
+          "warum": "Der Trump-Kritiker hatte sich im Juni schuldig bekannt; die Anklage hatte fünf Jahre gefordert, die Verteidigung Bewährung.",
+          "quelle": "Axios",
+          "url": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information",
+          "zeit": "04.12.",
+          "medien": [
+            "Axios",
+            "CBS News",
+            "NBC News"
+          ]
+        },
+        {
           "tag": "Iran",
           "titel": "Trump: USA suchen kein Abkommen mehr mit Iran – Blockade bleibt",
           "warum": "Er wäre auch „okay“, wenn der Kongress weitere Kriegsmittel verweigert; Demokraten wollen Offensivmittel ohne Zustimmung sperren.",
@@ -5229,18 +5243,6 @@
           "zeit": "28.11., 13:51",
           "medien": [
             "AP"
-          ]
-        },
-        {
-          "tag": "Iran",
-          "titel": "Trump spielt Unterstützung Russlands und Chinas für Iran herunter",
-          "warum": "Vor US-Soldaten in Mar-a-Lago betonte Trump an Thanksgiving, die Hilfe aus Moskau und Peking ändere am Kriegsverlauf nichts.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/27/trump-downplays-russia-china-support-for-iran-during-talks-with-us-troops",
-          "zeit": "27.11.",
-          "medien": [
-            "Al Jazeera",
-            "Khaleej Times"
           ]
         }
       ]
@@ -7585,7 +7587,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "08.12., 09:03 Uhr",
+    "stand": "08.12., 10:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7595,13 +7597,13 @@
       },
       {
         "tag": "Märkte",
-        "text": "Die deutsche Industrieproduktion brach im Oktober um 2,8 % ein (Konsens −0,1 %, Autoindustrie −12,3 %) – der DAX (Montag −0,5 % auf 25.799) wird nach schwacher Wall Street (S&P 500 −1,0 %, Tesla −10,4 %, Nvidia −5,6 %) trotzdem rund 0,6 % fester bei 25.957 Punkten erwartet, Thyssenkrupp fällt vorbörslich bis zu 8 % nach enttäuschendem Ausblick.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/aktien-frankfurt-ausblick-dax-winken-nach-erholungspause-12233769"
+        "text": "Die deutsche Industrieproduktion brach im Oktober um 2,8 % ein (Konsens −0,1 %, Autoindustrie −12,3 %) – der DAX startete trotzdem 0,5 % fester bei 25.912 Punkten und scheitert erneut knapp an der 26.000er-Marke; Thyssenkrupp verliert rund 6 % nach schwachem Ausblick, Dürr in der Spitze über 12 % nach gesenkten Zielen.",
+        "quelle": "Handelsblatt",
+        "url": "https://handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-legt-leicht-zu-aber-erneut-geben-die-usa-den-takt-vor/100275896.html"
       },
       {
         "tag": "Deutschland",
-        "text": "Heute, 9:30 Uhr, wählt der Landtag in Magdeburg den Ministerpräsidenten: CDU-Kandidatin Zieschang, für die SPD und Grüne stimmen wollen, tritt gegen AfD-Mann Siegmund an, dessen Fraktion 39 von 83 Sitzen hat (nötig in den ersten zwei Runden: 42) – in Berlin verschiebt die Koalition das Rentenpaket auf 2027.",
+        "text": "Seit 9:30 Uhr wählt der Landtag in Magdeburg den Ministerpräsidenten: CDU-Kandidatin Zieschang, für die SPD und Grüne stimmen wollen, tritt gegen AfD-Mann Siegmund an, dessen Fraktion 39 von 83 Sitzen hat (nötig in den ersten zwei Runden: 42, im dritten reicht die einfache Mehrheit) – in Berlin verschiebt die Koalition das Rentenpaket auf 2027.",
         "quelle": "taz",
         "url": "https://taz.de/Ministerpraesidentenwahl-Sachsen-Anhalt/!6236936/"
       },
@@ -7613,9 +7615,9 @@
       },
       {
         "tag": "Politik",
-        "text": "In Israel hat Gadi Eisenkot eine Minderheitsregierung ohne Netanjahu gebildet (46 Abgeordnete, Vertrauensvotum bis Sonntag), in den USA läuft am Freitag um Mitternacht die Finanzierung der Bundesbehörden aus – der Streit um Geld für den Iran-Krieg blockiert eine Einigung.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+        "text": "Trump droht für den Fall eines Shutdowns ab Samstag mit Truppenabzug aus Europa, Asien und Afrika und einem Stopp der Ukraine-Hilfe – laut WSJ und Reuters liegt im Pentagon ein Memo-Entwurf Hegseths dafür bereit (rund 80.000 US-Soldaten in Europa); in Israel bildete Eisenkot eine Minderheitsregierung ohne Netanjahu.",
+        "quelle": "Stuttgarter Zeitung",
+        "url": "https://www.stuttgarter-zeitung.de/politik/verhandlungen-unter-zeitdruck-us-haushaltskrach-trump-droht-mit-truppenabzug-aus-europa-79829834.html"
       }
     ],
     "details": [
@@ -7652,12 +7654,12 @@
       {
         "tag": "Märkte",
         "titel": "S&P 500 −1 %, Nasdaq −1,5 %: Tesla und Nvidia ziehen Wall Street vor der Fed nach unten",
-        "text": "Der S&P 500 verlor am Montag 1,0 % auf 7.222,54 Punkte, der Dow 0,7 % auf 50.420,61 und der Nasdaq 1,5 % auf 23.826,04. Tesla fiel um 10,4 %, nachdem die Fusionsgespräche mit SpaceX an der Bewertung gescheitert waren; Nvidia verlor 5,7 % auf 130,87 $. Der Konzern hat seinen Quartalsbericht (10-Q) verschoben und „wesentliche Schwächen“ in der internen Kontrolle eingeräumt, weil das Top-Management Beziehungen nicht wie vorgeschrieben gemeldet hatte; die Nachfrist endet am Mittwoch, 9.12. Der Halbleiterindex SOX lag zeitweise 5 % im Minus, Micron verlor 6,8 %.\n\nGegen den Trend stiegen Meta (+2,9 %, KI-Agent Muse in Europa) und Modexus Solutions (+37 %) nach Berichten über Übernahmegespräche mit Samsung für rund 15 Mrd. $. In Europa brach Vestas um rund 15 % ein, weil erneut ein Rotorblatt einer V236-Turbine auf See gebrochen ist. Der DAX hatte 0,45 % tiefer bei 25.799 Punkten geschlossen.\n\nAsien folgt heute früh: Der Nikkei fiel zum Start rund 1 % auf etwa 59.060 Punkte, der Kospi 0,7 %, US-Futures notieren etwa 0,25 % tiefer. Bitcoin erholte sich auf rund 47.500 $, nachdem er am Wochenende fast auf 40.000 $ gefallen war.\n\nUpdate 9 Uhr: Die deutsche Industrieproduktion fiel im Oktober um 2,8 % zum Vormonat (Konsens −0,1 %, J/J −2,4 %), vor allem weil die Autoindustrie nach dem September-Sprung um 12,3 % zurückfiel; der September wurde auf +1,2 % angehoben. Der X-DAX signalisierte vor Handelsbeginn trotzdem +0,6 % auf 25.957 Punkte, Thyssenkrupp gab vorbörslich nach dem schwachen Ausblick bis zu 8 % nach.",
+        "text": "Der S&P 500 verlor am Montag 1,0 % auf 7.222,54 Punkte, der Dow 0,7 % auf 50.420,61 und der Nasdaq 1,5 % auf 23.826,04. Tesla fiel um 10,4 %, nachdem die Fusionsgespräche mit SpaceX an der Bewertung gescheitert waren; Nvidia verlor 5,7 % auf 130,87 $. Der Konzern hat seinen Quartalsbericht (10-Q) verschoben und „wesentliche Schwächen“ in der internen Kontrolle eingeräumt, weil das Top-Management Beziehungen nicht wie vorgeschrieben gemeldet hatte; die Nachfrist endet am Mittwoch, 9.12. Der Halbleiterindex SOX lag zeitweise 5 % im Minus, Micron verlor 6,8 %.\n\nGegen den Trend stiegen Meta (+2,9 %, KI-Agent Muse in Europa) und Modexus Solutions (+37 %) nach Berichten über Übernahmegespräche mit Samsung für rund 15 Mrd. $. In Europa brach Vestas um rund 15 % ein, weil erneut ein Rotorblatt einer V236-Turbine auf See gebrochen ist. Der DAX hatte 0,45 % tiefer bei 25.799 Punkten geschlossen.\n\nAsien folgt heute früh: Der Nikkei fiel zum Start rund 1 % auf etwa 59.060 Punkte, der Kospi 0,7 %, US-Futures notieren etwa 0,25 % tiefer. Bitcoin erholte sich auf rund 47.500 $, nachdem er am Wochenende fast auf 40.000 $ gefallen war.\n\nUpdate 9 Uhr: Die deutsche Industrieproduktion fiel im Oktober um 2,8 % zum Vormonat (Konsens −0,1 %, J/J −2,4 %), vor allem weil die Autoindustrie nach dem September-Sprung um 12,3 % zurückfiel; der September wurde auf +1,2 % angehoben. Der X-DAX signalisierte vor Handelsbeginn trotzdem +0,6 % auf 25.957 Punkte, Thyssenkrupp gab vorbörslich nach dem schwachen Ausblick bis zu 8 % nach.\n\nUpdate 10 Uhr: Der DAX eröffnete 0,5 % höher bei 25.912 Punkten; die 26.000er-Marke, zuletzt am 18. November überschritten, bleibt der Widerstand, die Umsätze sind dünn. Thyssenkrupp fiel zum Auftakt rund 6 %, Dürr in der Spitze mehr als 12 %, nachdem der Anlagenbauer seine Ziele für 2026 und 2030 gesenkt hat.",
         "wirkung": [
           {
-            "markt": "DAX-Eröffnung",
-            "richtung": "steigt",
-            "warum": "Erholung nach dem Montagsminus erwartet (X-DAX +0,6 %), die schwache Industrieproduktion bremst aber Zykliker wie Autos und Stahl."
+            "markt": "DAX 26.000",
+            "richtung": "seitwaerts",
+            "warum": "Leichte Erholung (+0,5 %) bei dünnen Umsätzen – vor Fed und US-Inflation fehlt der Anstoß für einen Ausbruch über 26.000."
           },
           {
             "markt": "Chipwerte (Nvidia, TSMC, Infineon)",
@@ -7731,13 +7733,18 @@
       },
       {
         "tag": "Politik",
-        "titel": "Israel: Eisenkot bildet Minderheitsregierung – USA: Shutdown droht am Freitag",
-        "text": "Gadi Eisenkot hat Präsident Herzog mitgeteilt, dass er eine Regierung gebildet hat, die Benjamin Netanjahu ablösen soll. Beteiligt sind seine Partei Jaschar, Lapids Jesch Atid, Liebermans Jisrael Beitenu und Golans Demokraten; die Notregierung stützt sich auf 46 Abgeordnete, braucht also Enthaltungen. Das Vertrauensvotum muss bis Sonntag stattfinden. Netanjahu bleibt bis dahin geschäftsführend im Amt und rief zu Protesten auf; Smotrich wirft Eisenkot vor, sich auf „Feinde Israels“ zu stützen.\n\nIn Washington muss der Kongress bis Freitag um Mitternacht (Samstag, 6:00 Uhr MEZ) einen Haushalt beschließen. Progressive Demokraten wollen Mittel für den Iran-Krieg sperren, der Senat arbeitet an einem großen Paket mit Verteidigungs- und Agrargesetz, das Repräsentantenhaus an einem kleineren Gesetz. Es wäre der vierte Shutdown in Trumps zweiter Amtszeit. Senats-Demokratenchef Chuck Schumer kündigte zudem an, 2028 nicht erneut zu kandidieren.",
+        "titel": "Trump droht bei Shutdown mit Truppenabzug aus Europa – Israel: Eisenkot bildet Minderheitsregierung",
+        "text": "Im Haushaltsstreit kündigte Trump auf Truth Social an: Erzwingen die Demokraten einen Shutdown, würden US-Truppen aus Asien, Europa (einschließlich Ukraine und Nato) und Afrika abgezogen und weitere Auslandshilfen, auch für die Ukraine, gestrichen. Laut Wall Street Journal und Reuters liegt ein unsignierter Memo-Entwurf von Verteidigungsminister Hegseth vor, der mit „unzureichender Finanzierung der Streitkräfte“ den Stopp von Aufklärung, Logistik und Munition für die Ukraine und den Beginn eines Abzugs aus Europa vorsieht; dort sind rund 80.000 US-Soldaten stationiert. Trump will 1,5 Bio. $ für das Pentagon 2027 statt 901 Mrd. $, die Demokraten lehnen das ab und wollen Mittel für den Iran-Krieg auf Verteidigung begrenzen. Die Finanzierung läuft Freitag um Mitternacht (Samstag, 6:00 Uhr MEZ) aus; im Repräsentantenhaus liegt ein Übergangsgesetz bis 19. März bereit.\n\nGadi Eisenkot hat Präsident Herzog mitgeteilt, dass er eine Regierung gebildet hat, die Benjamin Netanjahu ablösen soll (Jaschar, Jesch Atid, Jisrael Beitenu, Demokraten). Die Notregierung stützt sich auf 46 Abgeordnete und braucht Enthaltungen; das Vertrauensvotum muss bis Sonntag stattfinden.",
         "wirkung": [
           {
-            "markt": "Schekel / israelische Anleihen",
+            "markt": "Rüstungswerte Europa (Rheinmetall, Hensoldt)",
+            "richtung": "steigt",
+            "warum": "Ein drohender US-Abzug erhöht den Druck auf Europa, selbst mehr Waffen für sich und die Ukraine zu kaufen."
+          },
+          {
+            "markt": "EUR/USD",
             "richtung": "unsicher",
-            "warum": "Ein erfolgreiches Vertrauensvotum könnte Stabilität bringen; scheitert es, drohen weitere Monate ohne handlungsfähige Regierung."
+            "warum": "Einigt sich der Kongress bis Freitag, verpufft die Drohung. Shutdown mit echtem Abzug: Sicherheitsrisiko belastet den Euro."
           },
           {
             "markt": "US-Staatsanleihen",
@@ -7745,14 +7752,14 @@
             "warum": "Ein Shutdown verzögert Konjunkturdaten und erhöht die politische Risikoprämie; kurze Shutdowns bewegten Märkte bisher kaum."
           },
           {
-            "markt": "Rüstungswerte",
+            "markt": "Schekel / israelische Anleihen",
             "richtung": "unsicher",
-            "warum": "Eine Sperre der Iran-Kriegsmittel würde Aufträge verzögern; das Verteidigungsgesetz im Senatspaket stützt dagegen."
+            "warum": "Ein erfolgreiches Vertrauensvotum könnte Stabilität bringen; scheitert es, drohen weitere Monate ohne handlungsfähige Regierung."
           }
         ],
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
-        "zeit": "07.12."
+        "quelle": "Stuttgarter Zeitung",
+        "url": "https://www.stuttgarter-zeitung.de/politik/verhandlungen-unter-zeitdruck-us-haushaltskrach-trump-droht-mit-truppenabzug-aus-europa-79829834.html",
+        "zeit": "07.12., 22:08"
       },
       {
         "tag": "Daten",
