@@ -1,7 +1,19 @@
 {
-  "aktualisiert": "08.12.2026, 15:03 Uhr",
+  "aktualisiert": "08.12.2026, 17:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Märkte",
+        "titel": "Wall Street eröffnet nach zwei Verlusttagen leicht im Plus – Nvidia erholt sich, Tesla gibt weiter nach",
+        "warum": "Vor der Fed-Entscheidung morgen stabilisieren sich die KI-Werte; die 10-jährige US-Rendite hält sich bei rund 5 %, der Ausverkauf ist aber nicht beendet.",
+        "quelle": "AP",
+        "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-8-2026-ESMD77QWMYIIWTJ7MT7QYUKQP4/",
+        "zeit": "08.12., 16:09",
+        "medien": [
+          "AP",
+          "Reuters"
+        ]
+      },
       {
         "tag": "Märkte",
         "titel": "Tesla −10,4 %, Nvidia −5,7 %: S&P 500 fällt 1 % auf 7.222 Punkte, Nasdaq −1,5 %",
@@ -52,7 +64,7 @@
       },
       {
         "tag": "Unternehmen",
-        "titel": "Thyssenkrupp vorbörslich bis zu 8 % im Minus: Ausblick 2026/27 mit 0,6–1,0 Mrd. € bereinigtem EBIT enttäuscht",
+        "titel": "Thyssenkrupp fällt rund 10 %: Ausblick 2026/27 mit 0,6–1,0 Mrd. € bereinigtem EBIT enttäuscht – Dürr −13 %",
         "warum": "Analysten erwarteten gut 1,1 Mrd. €; die Mitte der Spanne bedeutet Stagnation, obwohl das bereinigte EBIT 2025/26 auf 804 Mio. € stieg – Stahl-Umbau und Autoflaute belasten weiter.",
         "quelle": "dpa-AFX",
         "url": "https://finanzen.net/nachricht/aktien/aktie-im-fokus-thyssenkrupp-vorboerslich-unter-druck-ausblick-enttaeuscht-00-16107070",
@@ -73,18 +85,6 @@
           "CFO Dive",
           "AP",
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Konjunktur",
-        "titel": "Japans BIP schrumpft im dritten Quartal um 0,8 % annualisiert – erwartet war Stagnation",
-        "warum": "Die BoJ dürfte nächste Woche trotzdem auf 1,5 % erhöhen; schwache Daten stützen aber die Tauben.",
-        "quelle": "Reuters",
-        "url": "https://www.investing.com/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction-5072194",
-        "zeit": "08.12.",
-        "medien": [
-          "Reuters",
-          "Nikkei Asia"
         ]
       },
       {
@@ -381,7 +381,7 @@
       ]
     },
     "kalender": {
-      "stand": "08.12., 15:03 Uhr",
+      "stand": "08.12., 17:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-07T08:00:00+01:00",
@@ -477,8 +477,10 @@
           "wichtig": 1,
           "was": "Produktivität Q3, 2. Schätzung",
           "prognose": null,
-          "vorher": null,
-          "ist": null
+          "vorher": "+3,6 % (1. Schätzung)",
+          "ist": "+4,9 %",
+          "abweichung": "hoeher",
+          "lesart": "Deutlich nach oben revidiert, Lohnstückkosten −2,0 % – nimmt etwas Lohn-Inflationsdruck heraus, ändert an der erwarteten Fed-Erhöhung morgen aber nichts."
         },
         {
           "zeit": "2026-12-09T02:30:00+01:00",
@@ -7590,7 +7592,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "08.12., 15:03 Uhr",
+    "stand": "08.12., 17:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7600,7 +7602,7 @@
       },
       {
         "tag": "Märkte",
-        "text": "Die deutsche Industrieproduktion brach im Oktober um 2,8 % ein (Konsens −0,1 %, Autoindustrie −12,3 %) – der DAX startete trotzdem 0,5 % fester bei 25.912 Punkten und scheitert erneut knapp an der 26.000er-Marke; Thyssenkrupp verliert rund 6 % nach schwachem Ausblick, Dürr in der Spitze über 12 % nach gesenkten Zielen.",
+        "text": "Die deutsche Industrieproduktion brach im Oktober um 2,8 % ein (Konsens −0,1 %, Autoindustrie −12,3 %) – der DAX gab seinen Startgewinn wieder ab und pendelt um 25.800 Punkte; Thyssenkrupp verliert rund 10 % nach schwachem Ausblick, Dürr 13 % auf den tiefsten Stand seit 2012, Chipwerte wie Infineon erholen sich, Wall Street startet nach zwei Verlusttagen leicht im Plus.",
         "quelle": "Handelsblatt",
         "url": "https://handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-legt-leicht-zu-aber-erneut-geben-die-usa-den-takt-vor/100275896.html"
       },
@@ -7612,7 +7614,7 @@
       },
       {
         "tag": "Energie",
-        "text": "Iran meldet drei weitere Tanker auf Minen in der Straße von Hormus, nordöstlich von Khasab brennt ein LNG-Tanker – trotzdem fällt Brent zum vierten Mal in Folge auf 89,34 $, den tiefsten Stand seit 24. November, weil das Überangebot schwerer wiegt; OPEC+ lässt die Quoten bis ins Jahr 2027 unverändert.",
+        "text": "Iran meldet drei weitere Tanker auf Minen in der Straße von Hormus, nordöstlich von Khasab brennt ein LNG-Tanker – Brent fiel in der Nacht zum vierten Mal in Folge auf 89,34 $ (tiefster Stand seit 24. November), erholt sich am Nachmittag aber auf rund 90,50 $; OPEC+ lässt die Quoten bis ins Jahr 2027 unverändert.",
         "quelle": "Reuters",
         "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314"
       },
@@ -7657,12 +7659,12 @@
       {
         "tag": "Märkte",
         "titel": "S&P 500 −1 %, Nasdaq −1,5 %: Tesla und Nvidia ziehen Wall Street vor der Fed nach unten",
-        "text": "Der S&P 500 verlor am Montag 1,0 % auf 7.222,54 Punkte, der Dow 0,7 % auf 50.420,61 und der Nasdaq 1,5 % auf 23.826,04. Tesla fiel um 10,4 %, nachdem die Fusionsgespräche mit SpaceX an der Bewertung gescheitert waren; Nvidia verlor 5,7 % auf 130,87 $. Der Konzern hat seinen Quartalsbericht (10-Q) verschoben und „wesentliche Schwächen“ in der internen Kontrolle eingeräumt, weil das Top-Management Beziehungen nicht wie vorgeschrieben gemeldet hatte; die Nachfrist endet am Mittwoch, 9.12. Der Halbleiterindex SOX lag zeitweise 5 % im Minus, Micron verlor 6,8 %.\n\nGegen den Trend stiegen Meta (+2,9 %, KI-Agent Muse in Europa) und Modexus Solutions (+37 %) nach Berichten über Übernahmegespräche mit Samsung für rund 15 Mrd. $. In Europa brach Vestas um rund 15 % ein, weil erneut ein Rotorblatt einer V236-Turbine auf See gebrochen ist. Der DAX hatte 0,45 % tiefer bei 25.799 Punkten geschlossen.\n\nAsien folgt heute früh: Der Nikkei fiel zum Start rund 1 % auf etwa 59.060 Punkte, der Kospi 0,7 %, US-Futures notieren etwa 0,25 % tiefer. Bitcoin erholte sich auf rund 47.500 $, nachdem er am Wochenende fast auf 40.000 $ gefallen war.\n\nUpdate 9 Uhr: Die deutsche Industrieproduktion fiel im Oktober um 2,8 % zum Vormonat (Konsens −0,1 %, J/J −2,4 %), vor allem weil die Autoindustrie nach dem September-Sprung um 12,3 % zurückfiel; der September wurde auf +1,2 % angehoben. Der X-DAX signalisierte vor Handelsbeginn trotzdem +0,6 % auf 25.957 Punkte, Thyssenkrupp gab vorbörslich nach dem schwachen Ausblick bis zu 8 % nach.\n\nUpdate 10 Uhr: Der DAX eröffnete 0,5 % höher bei 25.912 Punkten; die 26.000er-Marke, zuletzt am 18. November überschritten, bleibt der Widerstand, die Umsätze sind dünn. Thyssenkrupp fiel zum Auftakt rund 6 %, Dürr in der Spitze mehr als 12 %, nachdem der Anlagenbauer seine Ziele für 2026 und 2030 gesenkt hat.",
+        "text": "Der S&P 500 verlor am Montag 1,0 % auf 7.222,54 Punkte, der Dow 0,7 % auf 50.420,61 und der Nasdaq 1,5 % auf 23.826,04. Tesla fiel um 10,4 %, nachdem die Fusionsgespräche mit SpaceX an der Bewertung gescheitert waren; Nvidia verlor 5,7 % auf 130,87 $. Der Konzern hat seinen Quartalsbericht (10-Q) verschoben und „wesentliche Schwächen“ in der internen Kontrolle eingeräumt, weil das Top-Management Beziehungen nicht wie vorgeschrieben gemeldet hatte; die Nachfrist endet am Mittwoch, 9.12. Der Halbleiterindex SOX lag zeitweise 5 % im Minus, Micron verlor 6,8 %.\n\nGegen den Trend stiegen Meta (+2,9 %, KI-Agent Muse in Europa) und Modexus Solutions (+37 %) nach Berichten über Übernahmegespräche mit Samsung für rund 15 Mrd. $. In Europa brach Vestas um rund 15 % ein, weil erneut ein Rotorblatt einer V236-Turbine auf See gebrochen ist. Der DAX hatte 0,45 % tiefer bei 25.799 Punkten geschlossen.\n\nAsien folgt heute früh: Der Nikkei fiel zum Start rund 1 % auf etwa 59.060 Punkte, der Kospi 0,7 %, US-Futures notieren etwa 0,25 % tiefer. Bitcoin erholte sich auf rund 47.500 $, nachdem er am Wochenende fast auf 40.000 $ gefallen war.\n\nUpdate 9 Uhr: Die deutsche Industrieproduktion fiel im Oktober um 2,8 % zum Vormonat (Konsens −0,1 %, J/J −2,4 %), vor allem weil die Autoindustrie nach dem September-Sprung um 12,3 % zurückfiel; der September wurde auf +1,2 % angehoben. Der X-DAX signalisierte vor Handelsbeginn trotzdem +0,6 % auf 25.957 Punkte, Thyssenkrupp gab vorbörslich nach dem schwachen Ausblick bis zu 8 % nach.\n\nUpdate 10 Uhr: Der DAX eröffnete 0,5 % höher bei 25.912 Punkten; die 26.000er-Marke, zuletzt am 18. November überschritten, bleibt der Widerstand, die Umsätze sind dünn. Thyssenkrupp fiel zum Auftakt rund 6 %, Dürr in der Spitze mehr als 12 %, nachdem der Anlagenbauer seine Ziele für 2026 und 2030 gesenkt hat.\n\nUpdate 17 Uhr: Der DAX hat seinen Startgewinn bis zum Mittag wieder abgegeben und tritt um 25.800 Punkte auf der Stelle; Thyssenkrupp fiel rund 10 %, Dürr 13,5 % auf den tiefsten Stand seit 2012, Infineon war mit +1,6 % stärkster DAX-Wert. In New York eröffneten S&P 500, Dow und Nasdaq nach dem zweitägigen Ausverkauf leicht im Plus; Nvidia erholte sich, Tesla gab weitere 1,5 % nach, Toll Brothers fiel nach schwachen Zahlen rund 7 %. Die US-Produktivität im dritten Quartal wurde auf +4,9 % revidiert (Lohnstückkosten −2 %), die 10-jährige US-Rendite liegt bei rund 5,0 %.",
         "wirkung": [
           {
             "markt": "DAX 26.000",
             "richtung": "seitwaerts",
-            "warum": "Leichte Erholung (+0,5 %) bei dünnen Umsätzen – vor Fed und US-Inflation fehlt der Anstoß für einen Ausbruch über 26.000."
+            "warum": "Startgewinn (+0,5 %) bis Mittag wieder abgegeben – vor Fed und US-Inflation fehlt der Anstoß für einen Ausbruch über 26.000."
           },
           {
             "markt": "Chipwerte (Nvidia, TSMC, Infineon)",
@@ -7853,9 +7855,9 @@
     ]
   },
   "energie": {
-    "stand": "08.12. 05:03",
+    "stand": "08.12. 17:03",
     "oel": {
-      "lage": "Brent fiel heute früh zum vierten Mal in Folge auf 89,34 $ (WTI 81,01 $), den tiefsten Stand seit 24. November, nachdem es am Montag 1,9 % verloren hatte. Signale eines Überangebots, Aramcos Asienpreise auf Jahrzehntetief und die Zusage von OPEC+, die Quoten bis 2027 zu halten, wiegen schwerer als neue Minentreffer bei Hormus.",
+      "lage": "Brent fiel in der Nacht zum vierten Mal in Folge auf 89,34 $ (tiefster Stand seit 24. November), erholte sich bis zum Nachmittag aber auf rund 90,50 $ (WTI 82,25 $). Signale eines Überangebots, Aramcos Asienpreise auf Jahrzehntetief und OPEC+-Quoten bis 2027 stehen gegen neue Minentreffer bei Hormus und die tiefsten US-Ölreserven (SPR) seit 1982.",
       "foerderung": [
         {
           "land": "USA",
