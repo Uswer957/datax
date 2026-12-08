@@ -1,105 +1,102 @@
 {
-  "aktualisiert": "07.12.2026, 18:03 Uhr",
+  "aktualisiert": "08.12.2026, 05:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
-        "tag": "Unternehmen",
-        "titel": "Tesla und SpaceX beenden Fusionsgespräche – Tesla bricht zum Handelsstart um 12 % ein",
-        "warum": "Der größte Deal der Geschichte (rund 3,4 Bio. $ Börsenwert zusammen) scheitert an der Bewertung; mit Nvidia (−6 %) zieht Tesla den Nasdaq zum Start um 1,2 % ins Minus.",
-        "quelle": "NBC News",
-        "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
+        "tag": "Märkte",
+        "titel": "Tesla −10,4 %, Nvidia −5,7 %: S&P 500 fällt 1 % auf 7.222 Punkte, Nasdaq −1,5 %",
+        "warum": "Das Aus der Tesla-SpaceX-Gespräche, Nvidias verschobener Quartalsbericht und KI-Zweifel belasten Wall Street zwei Tage vor der Fed.",
+        "quelle": "AP",
+        "url": "https://lancasteronline.com/business/stock_market/nvidia-and-other-ai-stocks-drag-wall-street-lower-as-tesla-tumbles-10/article_5e9a8076-a3a2-56d6-8fb2-e25b847c0492.html",
         "zeit": "07.12.",
         "medien": [
-          "NBC News",
+          "AP",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Geldpolitik",
+        "titel": "Fed entscheidet morgen um 20:00 Uhr – Erhöhung auf 4,00–4,25 % laut LSEG weitgehend erwartet",
+        "warum": "Dot-Plot und Warshs Ausblick entscheiden, ob der Markt mit zwei oder mehr Schritten 2027 rechnen muss.",
+        "quelle": "Reuters",
+        "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-slip-as-ai-growth-worries-mount-tesla-tumbles-ce7851d3dd8ff32d",
+        "zeit": "07.12., 16:09",
+        "medien": [
           "Reuters",
-          "CNBC",
-          "Wall Street Journal",
+          "AP"
+        ]
+      },
+      {
+        "tag": "Energie",
+        "titel": "Brent fällt zum vierten Mal in Folge auf 89,34 $ – Überangebot wiegt schwerer als neue Minentreffer bei Hormus",
+        "warum": "OPEC+ hält die Quoten bis 2027, Aramco senkt Asienpreise; die US-Ölreserve ist so klein wie seit 1982 nicht.",
+        "quelle": "Reuters",
+        "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
+        "zeit": "08.12.",
+        "medien": [
+          "Reuters",
           "AP"
         ]
       },
       {
         "tag": "Unternehmen",
-        "titel": "Nvidia prüft Chip-Lieferungen nach Taiwan auf US-Exportregeln – Taiex fällt bis zu 5 %, TSMC über −4 %",
-        "warum": "Aus dem Governance-Problem bei Nvidia wird ein Lieferkettenrisiko: Taiwan-Kunden stehen für 30,3 Mrd. $ und mehr als ein Viertel des Nvidia-Umsatzes.",
+        "titel": "Nvidia räumt „wesentliche Schwächen“ der internen Kontrolle ein – Frist für den 10-Q endet am Mittwoch",
+        "warum": "Der Prüfervermerk zur internen Kontrolle im Jahresbericht gilt nicht mehr; Huang sagt am 10.12. vor dem Geheimdienstausschuss aus.",
+        "quelle": "CFO Dive",
+        "url": "https://www.cfodive.com/news/nvidia-discloses-material-weaknesses-delays-10-q-Jensen-Huang/876614/",
+        "zeit": "07.12.",
+        "medien": [
+          "CFO Dive",
+          "AP",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Konjunktur",
+        "titel": "Japans BIP schrumpft im dritten Quartal um 0,8 % annualisiert – erwartet war Stagnation",
+        "warum": "Die BoJ dürfte nächste Woche trotzdem auf 1,5 % erhöhen; schwache Daten stützen aber die Tauben.",
+        "quelle": "Reuters",
+        "url": "https://www.investing.com/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction-5072194",
+        "zeit": "08.12.",
+        "medien": [
+          "Reuters",
+          "Nikkei Asia"
+        ]
+      },
+      {
+        "tag": "Konjunktur",
+        "titel": "Chinas Exporte steigen im November um 30,2 % – Überschuss seit Januar bei 1,16 Bio. $",
+        "warum": "Der Rekord des Vorjahres ist in Reichweite; Importe +41,8 % deuten auf eine kräftigere Binnennachfrage.",
+        "quelle": "AP",
+        "url": "https://abcnews.com/Business/wireStory/chinas-trade-surplus-edges-closer-years-record-november-138743614",
+        "zeit": "08.12.",
+        "medien": [
+          "AP",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Unternehmen",
+        "titel": "Vestas bricht um rund 15 % ein – erneut bricht ein Rotorblatt einer V236-Turbine auf See",
+        "warum": "Zweiter Vorfall binnen fünf Monaten (Hollandse Kust West, zuvor He Dreiht); Fragen zu Gewährleistung und Lieferungen belasten die Windbranche.",
         "quelle": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
-        "zeit": "07.12., 02:31",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-07/vestas-shares-plunge-after-another-wind-turbine-blade-breaks",
+        "zeit": "07.12.",
         "medien": [
           "Bloomberg",
           "Reuters"
         ]
       },
       {
-        "tag": "Konjunktur",
-        "titel": "Industrieaufträge brechen im Oktober um 3,1 % ein – erwartet waren +1,0 %",
-        "warum": "Inlandsaufträge −10,5 %, Maschinenbau −8,6 %, Autobau −7,9 %: Das Fiskalpaket kommt in der Industrie bisher nicht an, der DAX startet schwächer.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/unternehmen/industrie/konjunktur-industrie-mit-unerwartetem-auftragsminus/100275581.html",
-        "zeit": "07.12., 09:02",
-        "medien": [
-          "Handelsblatt",
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Konjunktur",
-        "titel": "Sentix fällt zum dritten Mal in Folge auf 0,7 Punkte – Deutschland-Index bei −7,3",
-        "warum": "Nach dem Auftragseinbruch dämpft auch die Anlegerstimmung die Hoffnung auf eine Erholung im Euroraum – Rückenwind für Bunds vor der EZB-Sitzung.",
-        "quelle": "dpa",
-        "url": "https://www.ariva.de/news/eurozone-sentix-konjunkturindex-erneut-gesunken-12232526",
-        "zeit": "07.12., 10:35",
-        "medien": [
-          "dpa",
-          "Finanz und Wirtschaft"
-        ]
-      },
-      {
-        "tag": "Geldpolitik",
-        "titel": "Fed-Woche: Erhöhung auf 4,00–4,25 % gilt als nahezu sicher – Dot-Plot soll zwei Schritte 2027 zeigen",
-        "warum": "Mehr als zwei Erhöhungen im Dot-Plot wären eine falkenhafte Überraschung für einen Markt, der rund 5 % unter dem Rekord liegt und als „sehr fragil“ gilt.",
-        "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40452392/wall-street-week-ahead-fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound",
-        "zeit": "07.12., 00:43",
-        "medien": [
-          "Reuters",
-          "Bloomberg"
-        ]
-      },
-      {
-        "tag": "Energie",
-        "titel": "Öl dreht ins Plus: Brent +1,5 % auf 93,05 $ – Tankerangriffe und Houthi-Treffer schüren Angebotssorgen",
-        "warum": "Nach drei Verlusttagen überwiegen wieder die Risiken am Golf, obwohl Aramco die Asien-Preise auf ein Jahrzehntetief senkt.",
-        "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40452406/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks",
-        "zeit": "07.12., 06:56",
-        "medien": [
-          "Reuters",
-          "Bloomberg"
-        ]
-      },
-      {
-        "tag": "Märkte",
-        "titel": "DAX schließt 0,45 % tiefer bei 25.799 Punkten – 26.000 erneut verfehlt, MDax −0,5 %",
-        "warum": "Die Nvidia-Unsicherheit belastet KI- und Chipwerte; vor der Fed am Mittwoch achten Anleger laut CMC Markets mehr auf den Ausblick für 2027 als auf den eingepreisten Zinsschritt.",
-        "quelle": "dpa",
-        "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-kann-starken-lauf-nicht-fortsetzen-16106288",
+        "tag": "Unternehmen",
+        "titel": "Toll Brothers verfehlt Gewinnerwartung deutlich: 4,11 $ je Aktie statt 4,87 $",
+        "warum": "Abschreibungen von 119,5 Mio. $ auf Grundstücke und Bestände zeigen, wie hohe Zinsen den US-Luxuswohnungsbau bremsen.",
+        "quelle": "24/7 Wall St.",
+        "url": "https://247wallst.com/cards/toll-brothers-q4-2026-earnings-tol-01m997cm7xyd0tvjwx25tyk0p7",
         "zeit": "07.12.",
         "medien": [
-          "dpa",
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Konjunktur",
-        "titel": "US-Arbeitsmarkt: 6.000 Stellen weniger im November statt +90.000 – Quote 4,0 %, Vormonate um 78.000 gesenkt",
-        "warum": "Der letzte große Datenpunkt vor der Fed am 9.12. fällt klar schwach aus: Renditen und Dollar geben nach, die Wette auf eine Erhöhung um 50 bp ist vorerst vom Tisch.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/international/usa-schwache-us-arbeitsmarktdaten-daempfen-zinserwartungen/100275150.html",
-        "zeit": "04.12., 14:56",
-        "medien": [
-          "Handelsblatt",
-          "Reuters",
-          "Bloomberg"
+          "24/7 Wall St.",
+          "Benzinga"
         ]
       }
     ],
@@ -143,24 +140,20 @@
     "verschuldung_quelle": "Quote: IWF Fiscal Monitor April 2026 (Stand 2025), via Analysis Atlas. Absolut: Destatis (DE, Q1 2026), US-Treasury (Sept. 2026), Japan Zentralregierung (Juni 2026), INSEE (März 2026).",
     "termine": [
       {
-        "datum": "07.12.",
-        "was": "TKMS: Jahreszahlen; Toll Brothers: Quartalszahlen (nachbörslich)"
+        "datum": "08.12.",
+        "was": "Thyssenkrupp: Jahreszahlen (7:00 Uhr); AutoZone, Synopsys: Quartalszahlen"
       },
       {
         "datum": "08.12.",
-        "was": "Thyssenkrupp: Jahreszahlen; Lululemon, AutoZone, Synopsys: Quartalszahlen"
-      },
-      {
-        "datum": "08.12.",
-        "was": "Microsoft: Hauptversammlung (17:30 Uhr)"
+        "was": "Microsoft: Hauptversammlung (17:30 Uhr); Lululemon: Zahlen (nachbörslich)"
       },
       {
         "datum": "09.12.",
-        "was": "Broadcom und Adobe: Quartalszahlen; Nvidia: Ende der 10-Q-Nachfrist"
+        "was": "TUI: Jahreszahlen; Broadcom und Adobe: Quartalszahlen; Nvidia: Ende der 10-Q-Nachfrist"
       },
       {
         "datum": "10.12.",
-        "was": "Costco: Quartalszahlen; Munich Re: Ausblick 2027"
+        "was": "Costco: Quartalszahlen; Munich Re: Ausblick 2027; Huang vor dem Geheimdienstausschuss"
       },
       {
         "datum": "14.12.",
@@ -173,6 +166,10 @@
       {
         "datum": "18.12.",
         "was": "Großer Verfall an den Terminbörsen"
+      },
+      {
+        "datum": "Jan.",
+        "was": "Start der Berichtssaison Q4 mit den US-Großbanken"
       }
     ],
     "renditen": [
@@ -182,7 +179,7 @@
       },
       {
         "land": "USA",
-        "rendite": "5,02 %"
+        "rendite": "5,00 %"
       },
       {
         "land": "UK",
@@ -198,16 +195,16 @@
       },
       {
         "land": "Japan",
-        "rendite": "2,65 %"
+        "rendite": "2,69 %"
       },
       {
         "land": "China",
         "rendite": "1,60 %"
       }
     ],
-    "renditen_stand": "Stand 04.12.: USA Schluss 04.12. (5,02 %), Deutschland 04.12. mittags (Reuters); Japan 01.12. (The Private Banker); Frankreich 30.11. (dpa-AFX, Trading Economics); UK, Italien, China 24./25.11. (Trading Economics)",
+    "renditen_stand": "Stand 08.12.: USA Schluss 07.12. (5,00 %, AP), Japan 08.12. früh (2,69 %, investingLive); Deutschland 04.12. mittags (Reuters); Frankreich 30.11. (dpa-AFX); UK, Italien, China 24./25.11. (Trading Economics)",
     "watchlist": {
-      "stand": "Stand 07.12., 15:03 Uhr",
+      "stand": "Stand 08.12., 05:03 Uhr",
       "maerkte": [
         {
           "markt": "USA",
@@ -216,32 +213,32 @@
             {
               "name": "Nvidia",
               "symbol": "NASDAQ:NVDA",
-              "grund": "Nachfrist für den 10-Q endet am Mittwoch, Huang sagt am Donnerstag vor dem Geheimdienstausschuss aus – nach −8 % am Freitag und −3,5 % nachbörslich."
-            },
-            {
-              "name": "Broadcom",
-              "symbol": "NASDAQ:AVGO",
-              "grund": "Zahlen am Mittwoch, 22:15 Uhr – laut Reuters der wichtigste Test der Woche für die KI-Stimmung."
-            },
-            {
-              "name": "Microsoft",
-              "symbol": "NASDAQ:MSFT",
-              "grund": "Hauptversammlung am Dienstag, 17:30 Uhr; als OpenAI-Partner im Fokus nach den Berichten über OpenAIs verfehltes Umsatzziel."
-            },
-            {
-              "name": "Adobe",
-              "symbol": "NASDAQ:ADBE",
-              "grund": "Zahlen am Mittwoch, 22:05 Uhr; Software-Werte schwanken zwischen KI-Sorgen und soliden Ergebnissen."
+              "grund": "−5,7 % auf 130,87 $ nach dem Eingeständnis von Kontrollschwächen; die Nachfrist für den 10-Q endet am Mittwoch."
             },
             {
               "name": "Tesla",
               "symbol": "NASDAQ:TSLA",
-              "grund": "Fusionsgespräche mit SpaceX laut SEC-Mitteilung an der Bewertung gescheitert – Aktie vorbörslich mehr als −9 %."
+              "grund": "−10,4 % nach dem Aus der Fusionsgespräche mit SpaceX – zeigt sich heute eine Stabilisierung?"
+            },
+            {
+              "name": "Broadcom",
+              "symbol": "NASDAQ:AVGO",
+              "grund": "Zahlen am Mittwoch, 22:15 Uhr – wichtigster KI-Test der Woche nach dem Chip-Ausverkauf (Montag −2,2 %)."
+            },
+            {
+              "name": "Microsoft",
+              "symbol": "NASDAQ:MSFT",
+              "grund": "Hauptversammlung heute um 17:30 Uhr; Anleger achten auf Aussagen zu KI-Investitionen und OpenAI."
+            },
+            {
+              "name": "Modexus Solutions",
+              "symbol": "NYSE:MOD",
+              "grund": "+37 % nach Berichten über fortgeschrittene Übernahmegespräche mit Samsung über rund 15 Mrd. $ (Kühlung für Rechenzentren)."
             },
             {
               "name": "Toll Brothers",
               "symbol": "NYSE:TOL",
-              "grund": "Quartalszahlen heute nach US-Börsenschluss – Gradmesser für den US-Häusermarkt vor der Fed-Erhöhung."
+              "grund": "Gewinn je Aktie 4,11 $ statt 4,87 $ wegen Abschreibungen – Signal für den US-Häusermarkt vor der Fed."
             }
           ]
         },
@@ -250,24 +247,24 @@
           "gewicht": "ca. 13 %",
           "titel": [
             {
-              "name": "TKMS",
-              "symbol": "XETR:TKMS",
-              "grund": "Legt heute um 7:00 Uhr Jahreszahlen vor; Marinewerte profitieren von hohen Verteidigungsbudgets."
-            },
-            {
               "name": "Thyssenkrupp",
               "symbol": "XETR:TKA",
-              "grund": "Jahreszahlen am Dienstag, 7:00 Uhr – Stahl-Umbau und Ausblick im Fokus."
+              "grund": "Jahreszahlen heute um 7:00 Uhr, Bilanzpressekonferenz um 10:00 Uhr – Stahl-Umbau und Ausblick im Fokus."
             },
             {
-              "name": "Rheinmetall",
-              "symbol": "XETR:RHM",
-              "grund": "Bester DAX-Wert am Freitag; Polens Ruf nach mehr NATO-Luftabwehr und neue Angriffe am Golf halten Rüstungswerte gefragt."
+              "name": "Vestas",
+              "symbol": "OMXCOP:VWS",
+              "grund": "Am Montag rund −15 %, weil erneut ein Rotorblatt einer V236-Turbine auf See brach; Ursachenanalyse läuft."
+            },
+            {
+              "name": "Renk",
+              "symbol": "XETR:R3NK",
+              "grund": "JPMorgan stufte am Montag auf „Neutral“ ab, die Aktie fiel zeitweise 4,5 %."
             },
             {
               "name": "Infineon",
               "symbol": "XETR:IFX",
-              "grund": "Chip-Ausverkauf nach dem Nvidia-Schock belastet; Broadcom am Mittwoch ist der nächste Test."
+              "grund": "Chip-Ausverkauf in den USA (SOX zeitweise −5 %) dürfte nachwirken; Broadcom am Mittwoch ist der nächste Test."
             }
           ]
         },
@@ -278,12 +275,12 @@
             {
               "name": "SoftBank",
               "symbol": "OTC:SFTBY",
-              "grund": "Als großer OpenAI-Investor am Freitag −8,2 %; Tokio startet mit −0,7 % schwach in die Woche."
+              "grund": "Als großer KI- und OpenAI-Investor besonders anfällig für den Tech-Abverkauf; Nikkei startet rund 1 % tiefer."
             },
             {
               "name": "Toyota",
               "symbol": "NYSE:TM",
-              "grund": "Größter Exporteur; Dollar über 160 Yen stützt, am Dienstag kommt die zweite BIP-Schätzung für Q3."
+              "grund": "Schwächere Exporte drückten Japans BIP; der Dollar über 160 Yen stützt dagegen die Gewinne des größten Exporteurs."
             }
           ]
         },
@@ -294,19 +291,19 @@
             {
               "name": "TSMC",
               "symbol": "NYSE:TSM",
-              "grund": "Fertigt Nvidias Chips – hängt an der 10-Q-Frist und den Broadcom-Zahlen am Mittwoch."
+              "grund": "Fertigt Nvidias Chips – hängt am 10-Q, an den Broadcom-Zahlen und am Chip-Ausverkauf vom Montag."
             },
             {
               "name": "Alibaba",
               "symbol": "NYSE:BABA",
-              "grund": "Schwergewicht im China-Index; Dienstag Handelsbilanz, Mittwoch Verbraucherpreise für November."
+              "grund": "Chinas Importe +41,8 % im November; am Mittwoch folgen die Verbraucherpreise."
             }
           ]
         }
       ]
     },
     "notenbanken": {
-      "stand": "Markterwartung 07.12., 06:20 Uhr",
+      "stand": "Markterwartung 08.12., 05:00 Uhr",
       "banken": [
         {
           "kuerzel": "Fed",
@@ -319,9 +316,9 @@
               "p": 100
             }
           ],
-          "notiz": "Futures preisen die Erhöhung um 25 bp am 9.12. laut Reuters zu 100 % ein und bis Juli insgesamt 89 bp Straffung. Der Dot-Plot dürfte rund zwei weitere Schritte 2027 zeigen – mehr wäre eine falkenhafte Überraschung.",
-          "quelle": "Fed-Funds-Futures laut Reuters, 07.12.",
-          "url": "https://www.business-standard.com/amp/markets/news/asian-stocks-slip-as-nvidia-selloff-and-rate-decisions-weigh-on-sentiment-126120700054_1.html"
+          "notiz": "Laut LSEG-Daten ist eine Erhöhung um 25 bp am 9.12. das weitgehend erwartete Ergebnis; Futures preisen bis Juli rund 89 bp Straffung ein. Der Dot-Plot (Median im September: 4,1 %) dürfte rund zwei weitere Schritte 2027 zeigen – mehr wäre eine falkenhafte Überraschung.",
+          "quelle": "LSEG-Daten laut Reuters, 07.12.",
+          "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-slip-as-ai-growth-worries-mount-tesla-tumbles-ce7851d3dd8ff32d"
         },
         {
           "kuerzel": "EZB",
@@ -377,14 +374,14 @@
               "p": 14
             }
           ],
-          "notiz": "Ueda stellte am 30.11. eine Erhöhung „einschließlich der nächsten Sitzung“ in Aussicht; OIS-Swaps sahen am 30.11. rund 86 %, Central Bank Watch am 2.12. nur rund 61 %. Nach dem Gespräch Katayama–Bessent rechnen Händler eher mit einer Yen-Intervention; der Dollar lag am 3.12. bei rund 160,8 Yen.",
-          "quelle": "OIS laut FinancialMarkets.com, 30.11.",
-          "url": "https://www.financialmarkets.com/article/ueda-came-close-to-promising-a-december-hike-the-yen-ended-up-weaker-anyway"
+          "notiz": "Trotz der Abwärtsrevision des BIP (Q3 annualisiert −0,8 %) gilt eine Erhöhung auf 1,5 % am 18.12. laut Reuters als weithin erwartet; Analysten sehen bis Juni 1,75 bis 2,0 %. Der Dollar steht bei rund 160,2 Yen.",
+          "quelle": "Reuters, 08.12.",
+          "url": "https://www.investing.com/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction-5072194"
         }
       ]
     },
     "kalender": {
-      "stand": "07.12., 12:03 Uhr",
+      "stand": "08.12., 05:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-07T08:00:00+01:00",
@@ -424,18 +421,33 @@
           "land": "JP",
           "wichtig": 2,
           "was": "BIP Q3, 2. Schätzung (Q/Q)",
+          "prognose": "0,0 %",
+          "vorher": "0,0 % (1. Schätzung)",
+          "ist": "−0,2 %",
+          "abweichung": "tiefer",
+          "lesart": "Annualisiert −0,8 % statt −0,1 %; dämpft die BoJ-Erwartung kaum, Erhöhung auf 1,5 % am 18.12. bleibt Basisszenario."
+        },
+        {
+          "zeit": "2026-12-08T04:00:00+01:00",
+          "land": "CN",
+          "wichtig": 2,
+          "was": "Exporte Nov. (J/J)",
           "prognose": null,
-          "vorher": "−0,3 %",
-          "ist": null
+          "vorher": "+35,2 %",
+          "ist": "+30,2 %",
+          "abweichung": "tiefer",
+          "lesart": "Etwas schwächer als erwartet, Importe +41,8 %, Überschuss 117,5 Mrd. $."
         },
         {
           "zeit": "2026-12-08T04:30:00+01:00",
           "land": "AU",
           "wichtig": 1,
           "was": "RBA-Zinsentscheid",
-          "prognose": "Halten",
+          "prognose": "Halten bei 4,85 %",
           "vorher": null,
-          "ist": null
+          "ist": "Halten bei 4,85 %",
+          "abweichung": "gleich",
+          "lesart": "Einstimmig; nächste Sitzung am 9.2.2027."
         },
         {
           "zeit": "2026-12-08T08:00:00+01:00",
@@ -534,7 +546,7 @@
           "land": "US",
           "wichtig": 2,
           "was": "Erstanträge Arbeitslosenhilfe",
-          "prognose": null,
+          "prognose": "193 Tsd.",
           "vorher": "181 Tsd.",
           "ist": null
         },
@@ -557,6 +569,15 @@
           "ist": null
         },
         {
+          "zeit": "2026-12-10T14:30:00+01:00",
+          "land": "US",
+          "wichtig": 3,
+          "was": "Kern-Verbraucherpreise Nov. (J/J)",
+          "prognose": "2,9 %",
+          "vorher": null,
+          "ist": null
+        },
+        {
           "zeit": "2026-12-11T08:00:00+01:00",
           "land": "UK",
           "wichtig": 2,
@@ -568,7 +589,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "07.12., 12:03 Uhr",
+      "stand": "08.12., 05:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-07T07:00:00+01:00",
@@ -588,10 +609,11 @@
           "land": "US",
           "wichtig": 1,
           "was": "Toll Brothers: Zahlen Q4 GJ 2026",
-          "prognose": null,
+          "prognose": "EPS 4,87 $",
           "vorher": null,
-          "ist": null,
-          "lesart": "Telefonkonferenz am 8.12., 14:30 Uhr; Fokus auf Auftragseingang im Luxussegment."
+          "ist": "EPS 4,11 $",
+          "lesart": "Umsatz 3,63 Mrd. $ über Erwartung (3,52), aber 119,5 Mio. $ Abschreibungen; Ausblick 2027: 8.500–9.500 Übergaben. Aktie nachbörslich tiefer.",
+          "abweichung": "tiefer"
         },
         {
           "zeit": "2026-12-08T07:00:00+01:00",
@@ -745,7 +767,7 @@
       ]
     },
     "deals": {
-      "stand": "Stand 07.12., 17:03 Uhr",
+      "stand": "Stand 08.12., 05:03 Uhr",
       "deals": [
         {
           "art": "Fusion",
@@ -764,6 +786,24 @@
           ],
           "quelle": "NBC News",
           "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248"
+        },
+        {
+          "art": "Übernahme",
+          "status": "verhandlung",
+          "datum": "07.12.",
+          "kaeufer": "Samsung Electronics",
+          "ziel": "Modexus Solutions",
+          "volumen": "rund 15 Mrd. $",
+          "konditionen": "Laut Berichten führt Samsung fortgeschrittene Gespräche über eine Barübernahme des US-Spezialisten für Kühlung von Rechenzentren; das wäre etwa das Doppelte des bisherigen Börsenwerts. Eine Einigung ist noch nicht verkündet.",
+          "wirkung": "Modexus stieg am Montag um 37 % – ein Signal, dass Kühltechnik für KI-Rechenzentren zum Übernahmeziel wird (Vertiv, Schneider Electric im Blick).",
+          "aktien": [
+            {
+              "name": "Modexus Solutions",
+              "symbol": "NYSE:MOD"
+            }
+          ],
+          "quelle": "Reuters",
+          "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-slip-as-ai-growth-worries-mount-tesla-tumbles-ce7851d3dd8ff32d"
         },
         {
           "art": "Beteiligung",
@@ -987,15 +1027,39 @@
   "politik": {
     "welt": [
       {
-        "tag": "Iran",
-        "titel": "Iran: Zwei weitere Tanker laufen in der Straße von Hormus auf Minen und geraten in Brand",
-        "warum": "Revolutionsgarden und Armee melden die Treffer getrennt; die USA hatten die Hauptrouten für minenfrei erklärt – das Risiko für die Schifffahrt steigt.",
-        "quelle": "AFP",
-        "url": "https://www.gmanetwork.com/news/topstories/world/1011856/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz/story/",
-        "zeit": "06.12., 22:07",
+        "tag": "Israel",
+        "titel": "Eisenkot bildet Regierung ohne Netanjahu – Minderheitskabinett mit 46 Abgeordneten, Vertrauensvotum bis Sonntag",
+        "warum": "Jaschar, Jesch Atid, Jisrael Beitenu und Demokraten wollen die 19-jährige Ära Netanjahu beenden; die Mehrheit hängt an Enthaltungen.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
+        "zeit": "07.12.",
         "medien": [
-          "AFP",
-          "Al Arabiya"
+          "Al Jazeera",
+          "NBC News",
+          "Wall Street Journal"
+        ]
+      },
+      {
+        "tag": "Iran",
+        "titel": "Revolutionsgarden: Drei weitere Tanker laufen in der Straße von Hormus auf Minen – LNG-Tanker vor Khasab getroffen",
+        "warum": "Iran will die Kontrolle über die Meerenge durchsetzen und Druck auf die USA machen; Reuters konnte die Angaben nicht prüfen.",
+        "quelle": "Reuters",
+        "url": "https://theprint.in/world/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz/3120354/",
+        "zeit": "07.12., 19:30",
+        "medien": [
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Ukraine",
+        "titel": "Kreml: Keine neuen Dreiergespräche mit USA und Ukraine vor Jahresende",
+        "warum": "Peskow sieht „keine konkreten Vereinbarungen vor Neujahr“ und warnt Deutschland vor Hilfe bei der Zielauswahl in Russland.",
+        "quelle": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92289",
+        "zeit": "07.12.",
+        "medien": [
+          "Kyiv Post",
+          "Reuters"
         ]
       },
       {
@@ -1021,35 +1085,24 @@
           "Kyiv Independent",
           "Politico"
         ]
-      },
-      {
-        "tag": "Nahost",
-        "titel": "Israel tötet Hamas-Militärchef Nafez Sabih bei Luftangriff in Gaza-Stadt",
-        "warum": "Sabih war der fünfte Chef der Kassam-Brigaden seit Oktober 2023; Israel wirft ihm den Wiederaufbau der Truppe vor, der Schlag belastet die Waffenruhe und die geplante Entwaffnung der Hamas.",
-        "quelle": "Times of Israel",
-        "url": "https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/",
-        "zeit": "06.12., 10:15",
-        "medien": [
-          "Times of Israel",
-          "The Hill",
-          "Jerusalem Post"
-        ]
-      },
-      {
-        "tag": "Iran",
-        "titel": "Revolutionsgarden: Fünf Tanker in der Straße von Hormus nach Explosionen in Brand",
-        "warum": "Iran meldet Treffer auf fünf Tanker, die beim Umladen auf größere Schiffe einen nicht genehmigten Südkurs mit abgeschaltetem Ortungssystem genutzt hätten – die bislang größte Einzelaktion gegen die Schifffahrt, die das Ölrisiko vor der neuen Handelswoche erhöht.",
-        "quelle": "Gulf News",
-        "url": "https://gulfnews.com/world/mena/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-1.500772686",
-        "zeit": "06.12.",
-        "medien": [
-          "AFP",
-          "Arab News",
-          "Gulf News"
-        ]
       }
     ],
     "usa": [
+      {
+        "tag": "Kongress",
+        "titel": "Schumer kandidiert 2028 nicht mehr – Ende einer fast fünf Jahrzehnte langen Karriere",
+        "warum": "Der Rückzug des Senats-Demokratenchefs öffnet in New York das Feld, etwa für Alexandria Ocasio-Cortez, mitten im Shutdown-Streit.",
+        "quelle": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+        "zeit": "06.12.",
+        "medien": [
+          "CNBC",
+          "NPR",
+          "Washington Post",
+          "Axios",
+          "Time"
+        ]
+      },
       {
         "tag": "Kongress",
         "titel": "Shutdown-Frist am 11.12.: Senat plant Paket aus Übergangshaushalt, NDAA und Agrargesetz – Repräsentantenhaus will nur Haushalt",
@@ -1060,6 +1113,30 @@
         "medien": [
           "Washington Examiner",
           "The Hill"
+        ]
+      },
+      {
+        "tag": "Supreme Court",
+        "titel": "Supreme Court verhandelt heute über Arizonas Nachweis der Staatsbürgerschaft bei der Wählerregistrierung",
+        "warum": "Es geht auch darum, ob Staaten mutmaßliche Nicht-Staatsbürger in den 90 Tagen vor einer Bundeswahl aus den Listen streichen dürfen – wichtig für 2028.",
+        "quelle": "SCOTUSblog",
+        "url": "https://scotusblog.com/2026/12/justices-to-consider-voting-requirements-in-arizona/",
+        "zeit": "04.12.",
+        "medien": [
+          "Fox News",
+          "Bloomberg",
+          "PBS"
+        ]
+      },
+      {
+        "tag": "Iran",
+        "titel": "Trump nennt Verluste bei den Midterms einen „kleinen Preis“ für den Iran-Krieg – neue Großangriffe möglich",
+        "warum": "Die Aussage verhärtet den Haushaltsstreit, in dem Demokraten Mittel für den Krieg sperren wollen.",
+        "quelle": "New York Times",
+        "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
+        "zeit": "04.12.",
+        "medien": [
+          "New York Times"
         ]
       },
       {
@@ -1074,47 +1151,32 @@
           "CBS News",
           "NBC News"
         ]
-      },
-      {
-        "tag": "Iran",
-        "titel": "Trump: USA suchen kein Abkommen mehr mit Iran – Blockade bleibt",
-        "warum": "Er wäre auch „okay“, wenn der Kongress weitere Kriegsmittel verweigert; Demokraten wollen Offensivmittel ohne Zustimmung sperren.",
-        "quelle": "Washington Times",
-        "url": "https://www.washingtontimes.com/news/2026/dec/2/donald-trump-says-us-not-looking-peace-deal-iran/",
-        "zeit": "02.12.",
-        "medien": [
-          "Washington Times",
-          "CBS News",
-          "CNBC"
-        ]
-      },
-      {
-        "tag": "Supreme Court",
-        "titel": "Supreme Court neigt dazu, Verbote von AR-15-Gewehren zu kippen",
-        "warum": "Nach über zwei Stunden Anhörung scheint eine Mehrheit pauschale Verbote halbautomatischer Gewehre für verfassungswidrig zu halten.",
-        "quelle": "ABC News",
-        "url": "https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992",
-        "zeit": "02.12., 19:10",
-        "medien": [
-          "ABC News",
-          "Washington Post",
-          "CBS News"
-        ]
       }
     ],
     "deutschland": [
       {
         "tag": "Sachsen-Anhalt",
-        "titel": "CDU will Innenministerin Zieschang gegen AfD-Kandidat Siegmund aufstellen – bis zu vier Bewerber",
-        "warum": "Ein eigener CDU-Kandidat soll alle 15 CDU-Stimmen binden und Abweichler-Verdacht entkräften; eine Mehrheit hätte Zieschang aber nur, wenn das BSW nicht geschlossen enthält – die Fraktion entscheidet am Dienstag vor der Wahl.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/deutschland/wahl-des-regierungschefs-sachsen-anhalt-auch-cdu-kandidatin-tritt-gegen-siegmund-an/100275523.html",
-        "zeit": "07.12., 04:30",
+        "titel": "Grimm-Benne zieht zurück: SPD und Grüne wählen CDU-Kandidatin Zieschang gegen AfD-Mann Siegmund",
+        "warum": "So sollen die Stimmen gegen die AfD gebündelt werden, die mit 39 von 83 Sitzen drei Stimmen von der Mehrheit entfernt ist; Wahl heute um 9:30 Uhr.",
+        "quelle": "taz",
+        "url": "https://taz.de/Ministerpraesidentenwahl-Sachsen-Anhalt/!6236936/",
+        "zeit": "07.12., 19:29",
         "medien": [
-          "Handelsblatt",
-          "Tagesspiegel",
-          "t-online",
-          "taz"
+          "taz",
+          "ZDFheute",
+          "Stuttgarter Zeitung"
+        ]
+      },
+      {
+        "tag": "Rente",
+        "titel": "Koalition verschiebt Rentenpaket auf 2027 – Niederlage für Merz",
+        "warum": "Die Union streitet über die abschlagsfreie Frührente, die Junge Gruppe will die Kapitalrente im selben Paket; deren Start 2028 soll gesichert sein.",
+        "quelle": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/deutschland/rente-reform-verschoben-schwarz-rote-koalition-100.html",
+        "zeit": "08.12., 03:07",
+        "medien": [
+          "ZDFheute",
+          "t-online"
         ]
       },
       {
@@ -1129,6 +1191,17 @@
         ]
       },
       {
+        "tag": "Ukraine",
+        "titel": "Kreml droht Berlin: Deutsche Hilfe bei Zielkoordinaten würde „die Lage erheblich ändern“",
+        "warum": "Peskow reagiert auf Berichte, Deutschland könnte der Ukraine Ziele in Russland übermitteln; noch wolle Moskau nicht reagieren.",
+        "quelle": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92289",
+        "zeit": "07.12.",
+        "medien": [
+          "Kyiv Post"
+        ]
+      },
+      {
         "tag": "Außenpolitik",
         "titel": "Wadephul in Islamabad: Pakistan soll im Iran-Krieg und bei der Ukraine vermitteln",
         "warum": "Der Außenminister lobt Pakistans Kanal zwischen Washington und Teheran und fordert ein Ende der Hormus-Blockade, die ganz Europa trifft; Folgetreffen in Berlin am 18.12.",
@@ -1139,57 +1212,33 @@
           "t-online",
           "dpa"
         ]
-      },
-      {
-        "tag": "Sachsen-Anhalt",
-        "titel": "Sepp Müller neuer CDU-Landeschef – drei Tage vor der Wahl, bei der die AfD den Ministerpräsidenten stellen könnte",
-        "warum": "Müller setzte sich mit 53,1 % knapp gegen Artjom Pusch durch; Siegmund fehlen für die ersten beiden Wahlgänge drei Stimmen, die CDU will dann den Saal verlassen.",
-        "quelle": "ZDFheute",
-        "url": "https://www.zdfheute.de/politik/deutschland/sepp-mueller-cdu-vorsitz-sachsen-anhalt-100.html",
-        "zeit": "05.12., 14:21",
-        "medien": [
-          "ZDFheute",
-          "Volksstimme"
-        ]
-      },
-      {
-        "tag": "Ukraine",
-        "titel": "Nach Drohnenschaden an Botschaft: Deutschland liefert IRIS-T-Abfangraketen schneller an die Ukraine",
-        "warum": "Pistorius kündigt eine erste Tranche aus Bundeswehr-Beständen an; Kyjiw bittet um schnellstmögliche Lieferung und bietet an, die Bestände später aufzufüllen.",
-        "quelle": "Kyiv Independent",
-        "url": "https://kyivindependent.com/germany-to-expedite-missile-deliveries-to-ukraine-after-russian-drones-damage-embassy/",
-        "zeit": "03.12., 23:19",
-        "medien": [
-          "Kyiv Independent",
-          "Handelsblatt"
-        ]
       }
     ],
     "termine": [
       {
-        "datum": "07.12.",
-        "was": "Alaska: neuer Gouverneur tritt sein Amt an (Parteiwechsel)",
-        "art": "Amtsantritt"
-      },
-      {
         "datum": "08.12.",
-        "was": "Sachsen-Anhalt: Landtag wählt den Ministerpräsidenten (9:30 Uhr; Siegmund/AfD, von Angern/Linke, Grimm-Benne/SPD, ggf. CDU-Kandidat)",
+        "was": "Sachsen-Anhalt: Landtag wählt den Ministerpräsidenten (9:30 Uhr; Zieschang/CDU, Siegmund/AfD, von Angern/Linke)",
         "art": "Wahl"
       },
       {
-        "datum": "09.12.",
-        "was": "Kabinett: möglicher Beschluss des Rentenpakets (sonst 16.12.)",
-        "art": "Gesetzgebung"
+        "datum": "08.12.",
+        "was": "Supreme Court: Anhörung zu Arizonas Staatsbürgerschaftsnachweis (RNC v. Mi Familia Vota)",
+        "art": "Gericht"
       },
       {
         "datum": "11.12.",
-        "was": "USA: Finanzierung der Bundesbehörden läuft aus – Shutdown droht",
+        "was": "USA: Finanzierung der Bundesbehörden läuft um Mitternacht aus – Shutdown droht",
         "art": "Haushalt"
       },
       {
         "datum": "12.12.",
         "was": "Louisiana: Stichwahlen um zwei Sitze im US-Repräsentantenhaus",
         "art": "Wahl"
+      },
+      {
+        "datum": "13.12.",
+        "was": "Israel: spätester Termin für das Vertrauensvotum über die Regierung Eisenkot",
+        "art": "Abstimmung"
       },
       {
         "datum": "14.12.",
@@ -1208,6 +1257,18 @@
       }
     ],
     "recht": [
+      {
+        "tag": "Kabinett",
+        "titel": "Rentenpaket kommt erst 2027 ins Kabinett – Kapitalrente soll trotzdem 2028 starten",
+        "warum": "Der geplante Beschluss vor Weihnachten ist gekippt; Streitpunkt ist die abschlagsfreie Frührente.",
+        "quelle": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/deutschland/rente-reform-verschoben-schwarz-rote-koalition-100.html",
+        "zeit": "08.12., 03:07",
+        "medien": [
+          "ZDFheute",
+          "t-online"
+        ]
+      },
       {
         "tag": "Landesverfassungsgericht",
         "titel": "Sachsen-Anhalt: Dritter Wahlgang der MP-Wahl nur mit Nein-Option auf dem Stimmzettel",
@@ -1234,17 +1295,6 @@
         "tag": "BVerfG",
         "titel": "Wahlprüfungsbeschwerde des BSW gegen die Bundestagswahl 2025 unzulässig",
         "warum": "Karlsruhe sah keinen konkreten, mandatsrelevanten Wahlfehler dargelegt; Nachzählungsstatistiken und Auffälligkeiten reichten nicht (2 BvC 4/26).",
-        "quelle": "LTO",
-        "url": "https://www.lto.de/recht/presseschau/p/2026-11-19-bverfg-bsw-wahlpruefung-kindschaftsrecht-gewalt-dazn-preiserhoehung",
-        "zeit": "19.11.",
-        "medien": [
-          "LTO"
-        ]
-      },
-      {
-        "tag": "Gesetzgebung",
-        "titel": "Kabinett beschließt Reform des Kindschaftsrechts",
-        "warum": "Häusliche Gewalt wird erstmals im BGB definiert, Umgang gewalttätiger Eltern kann ausgeschlossen werden; automatisches gemeinsames Sorgerecht für Unverheiratete gestrichen.",
         "quelle": "LTO",
         "url": "https://www.lto.de/recht/presseschau/p/2026-11-19-bverfg-bsw-wahlpruefung-kindschaftsrecht-gewalt-dazn-preiserhoehung",
         "zeit": "19.11.",
@@ -1383,7 +1433,7 @@
             "regierungschef": "Sven Schulze",
             "partei": "CDU",
             "koalition": "CDU–SPD–FDP",
-            "hinweis": "geschäftsführend; Wahl des Ministerpräsidenten am 08.12. (Kandidaten: Ulrich Siegmund/AfD, Eva von Angern/Linke, Petra Grimm-Benne/SPD; CDU erwägt eigenen Kandidaten)"
+            "hinweis": "geschäftsführend; Wahl des Ministerpräsidenten am 08.12., 9:30 Uhr (Kandidaten: Tamara Zieschang/CDU mit Unterstützung von SPD und Grünen, Ulrich Siegmund/AfD, Eva von Angern/Linke; Grimm-Benne/SPD zurückgezogen)"
           },
           {
             "code": "SH",
@@ -1403,7 +1453,7 @@
         "quelle": "Quellen: bundestagwahlumfrage.de (Sitzverteilung 21. Bundestag und Koalitionen in den Ländern, Stand 23.11.2026), news-7.de (Landtagswahlen 2026). Farbe = Partei des Regierungschefs."
       },
       "usa": {
-        "stand": "Stand 07.12.2026",
+        "stand": "Stand 08.12.2026",
         "repraesentantenhaus": {
           "sitze": [
             {
@@ -1459,7 +1509,7 @@
           "WA": "D",
           "WI": "D",
           "AL": "R",
-          "AK": "R",
+          "AK": "D",
           "AR": "R",
           "FL": "R",
           "GA": "R",
@@ -1490,11 +1540,10 @@
           "TX": "D",
           "OH": "D",
           "NV": "D",
-          "GA": "D",
-          "AK": "D"
+          "GA": "D"
         },
         "wechsel_ab": "Dez. 2026/Jan. 2027",
-        "gouverneure_hinweis": "Farbe = amtierender Gouverneur. Gestrichelt: bei der Wahl am 3.11. an die Demokraten gewechselt (Alaska: Amtsantritt heute, 7.12.2026; übrige ab Januar 2027). Ab Januar: 30 Demokraten, 20 Republikaner.",
+        "gouverneure_hinweis": "Farbe = amtierender Gouverneur. Gestrichelt: bei der Wahl am 3.11. an die Demokraten gewechselt, Amtsantritt im Januar 2027 (Alaska bereits seit 7.12.2026 demokratisch regiert). Ab Januar: 30 Demokraten, 20 Republikaner.",
         "quelle": "Quellen: Wikipedia (List of current United States governors), Governing.com, Yahoo News (Endergebnisse Midterms 2026, Stand 22.11.2026)."
       }
     },
@@ -1552,6 +1601,19 @@
     "recht_usa": [
       {
         "tag": "Supreme Court",
+        "titel": "Anhörung heute: Darf Arizona für Bundeswahlen einen Staatsbürgerschaftsnachweis verlangen?",
+        "warum": "RNC v. Mi Familia Vota (Nr. 25-1017) betrifft auch Streichungen aus Wählerlisten kurz vor Wahlen; Vorinstanz hatte beides untersagt.",
+        "quelle": "SCOTUSblog",
+        "url": "https://scotusblog.com/2026/12/justices-to-consider-voting-requirements-in-arizona/",
+        "zeit": "04.12.",
+        "medien": [
+          "Fox News",
+          "Bloomberg",
+          "PBS"
+        ]
+      },
+      {
+        "tag": "Supreme Court",
         "titel": "Anhörung zu AR-15-Verboten: Konservative Mehrheit deutet Aufhebung an",
         "warum": "Ein Urteil gegen pauschale Verbote würde Gesetze in rund zehn Bundesstaaten treffen; Entscheidung bis Ende Juni 2027 erwartet.",
         "quelle": "ABC News",
@@ -1581,17 +1643,6 @@
         "quelle": "SCOTUSblog",
         "url": "https://www.scotusblog.com/2026/11/trump-administration-brings-climate-grant-dispute-to-scotus/",
         "zeit": "20.11.",
-        "medien": [
-          "SCOTUSblog"
-        ]
-      },
-      {
-        "tag": "Supreme Court",
-        "titel": "Supreme Court nimmt Fall zum Asylstopp an der Grenze an",
-        "warum": "Das Gericht prüft, ob der Präsident Asylanträge an der Südgrenze per Proklamation aussetzen darf – ein Kernstück der Migrationspolitik.",
-        "quelle": "SCOTUSblog",
-        "url": "https://www.scotusblog.com/2026/11/scotus-grants-asylum-ban-case/",
-        "zeit": "16.11.",
         "medien": [
           "SCOTUSblog"
         ]
@@ -2603,6 +2654,12 @@
         "name": "LaLiga",
         "schlagzeilen": [
           {
+            "titel": "Vargas trifft doppelt: Sevilla schießt Schlusslicht Málaga mit 6:1 ab und ist Fünfter",
+            "quelle": "La Nación",
+            "url": "https://www.lanacion.com.ar/deportes/canchallena/sevilla-vencio-6-1-a-malaga-por-la-liga-de-espana-2026-nid07122026/",
+            "zeit": "07.12."
+          },
+          {
             "titel": "Elf-Tore-Spektakel: Betis gewinnt 6:5 bei Atlético – Real Madrid nur 1:1 in Bilbao",
             "quelle": "ESPN",
             "url": "https://www.espn.com/soccer/report/_/gameId/401882784",
@@ -2612,12 +2669,6 @@
             "titel": "Barcelona schlägt Celta 4:1 und baut den Vorsprung auf acht Punkte aus",
             "quelle": "ESPN",
             "url": "https://www.espn.com/soccer/report/_/gameId/401882783",
-            "zeit": "05.12."
-          },
-          {
-            "titel": "Villarreal besiegt Real Sociedad 3:1",
-            "quelle": "Actualidad Valencia",
-            "url": "https://actualidadvalencia.com/villarreal-real-sociedad-victoria-3-1/",
             "zeit": "05.12."
           }
         ],
@@ -2776,16 +2827,14 @@
         ],
         "stand": "06.12.2026, nach den Sonntagsspielen des 15. Spieltags (eigene Fortschreibung der ESPN-Tabelle vom 30.11.; Málaga – Athletic noch nicht eingerechnet)",
         "spiele": {
-          "naechste": [
+          "naechste": [],
+          "letzte": [
             {
               "datum": "Mo 07.12.",
-              "zeit": "21:00",
               "heim": "FC Sevilla",
               "gast": "Málaga CF",
-              "info": "15. Spieltag"
-            }
-          ],
-          "letzte": [
+              "ergebnis": "6:1"
+            },
             {
               "datum": "So 06.12.",
               "heim": "Atlético Madrid",
@@ -2831,13 +2880,6 @@
               "gast": "Levante UD",
               "ergebnis": "2:1",
               "info": "15. Spieltag"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "Racing Santander",
-              "gast": "Deportivo La Coruña",
-              "ergebnis": "1:2",
-              "info": "15. Spieltag"
             }
           ],
           "hinweis": "Ergebnis Málaga – Athletic Bilbao noch nachzutragen."
@@ -2847,6 +2889,12 @@
         "kurz": "Serie A",
         "name": "Serie A",
         "schlagzeilen": [
+          {
+            "titel": "Pellegrino doppelt: Florenz schlägt Cagliari 3:1, Venezia gewinnt 2:1 gegen Sassuolo – Parma jetzt Letzter",
+            "quelle": "AGI",
+            "url": "https://www.agi.it/sport/news/2026-12-07/fiorentina-cagliari-serie-a-calcio-40341982/",
+            "zeit": "07.12."
+          },
           {
             "titel": "Jashari trifft spät: Milan schlägt Parma 1:0 und schließt zu Roma und Inter auf – Juve siegt 4:0",
             "quelle": "ANSA",
@@ -2858,12 +2906,6 @@
             "quelle": "Reuters",
             "url": "https://sports.yahoo.com/soccer/articles/esposito-saves-inter-4-4-215258400.html",
             "zeit": "05.12."
-          },
-          {
-            "titel": "Bologna schlägt Roma 1:0 – Pobega trifft, Malen verschießt Elfmeter, Gasperinis Serie reißt",
-            "quelle": "Football Italia",
-            "url": "https://football-italia.net/serie-a-bologna-1-0-roma-unbeaten-run-over/",
-            "zeit": "04.12."
           }
         ],
         "tabellen": [
@@ -3021,23 +3063,20 @@
         ],
         "stand": "06.12.2026, nach den Sonntagsspielen des 14. Spieltags (eigene Fortschreibung; Punkte Milan laut giallorossi.net)",
         "spiele": {
-          "naechste": [
+          "naechste": [],
+          "letzte": [
             {
               "datum": "Mo 07.12.",
-              "zeit": "18:30",
-              "heim": "Venezia",
-              "gast": "Sassuolo",
-              "info": "14. Spieltag"
+              "heim": "AC Florenz",
+              "gast": "Cagliari",
+              "ergebnis": "3:1"
             },
             {
               "datum": "Mo 07.12.",
-              "zeit": "20:45",
-              "heim": "AC Florenz",
-              "gast": "Cagliari",
-              "info": "14. Spieltag"
-            }
-          ],
-          "letzte": [
+              "heim": "Venezia",
+              "gast": "Sassuolo",
+              "ergebnis": "2:1"
+            },
             {
               "datum": "So 06.12.",
               "heim": "AC Mailand",
@@ -3076,20 +3115,6 @@
               "heim": "Frosinone",
               "gast": "Inter Mailand",
               "ergebnis": "4:4",
-              "info": "14. Spieltag"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "Monza",
-              "gast": "Como",
-              "ergebnis": "2:0",
-              "info": "14. Spieltag"
-            },
-            {
-              "datum": "Fr 04.12.",
-              "heim": "FC Bologna",
-              "gast": "AS Rom",
-              "ergebnis": "1:0",
               "info": "14. Spieltag"
             }
           ]
@@ -3499,12 +3524,6 @@
           "naechste": [
             {
               "datum": "Di 08.12.",
-              "zeit": "01:00",
-              "heim": "Pacers",
-              "gast": "Heat"
-            },
-            {
-              "datum": "Di 08.12.",
               "zeit": "01:30",
               "heim": "Raptors",
               "gast": "Hornets"
@@ -3523,6 +3542,12 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "Mo 07.12.",
+              "heim": "Pacers",
+              "gast": "Heat",
+              "ergebnis": "138:110"
+            },
             {
               "datum": "So 06.12.",
               "heim": "Rockets",
@@ -3570,13 +3595,6 @@
               "heim": "Pistons",
               "gast": "Celtics",
               "ergebnis": "103:117",
-              "info": "NBA Cup, Viertelfinale"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "Hawks",
-              "gast": "76ers",
-              "ergebnis": "107:98",
               "info": "NBA Cup, Viertelfinale"
             }
           ]
@@ -3748,18 +3766,18 @@
             },
             {
               "datum": "Di 08.12.",
-              "zeit": "01:00",
-              "heim": "Rangers",
-              "gast": "Devils"
-            },
-            {
-              "datum": "Di 08.12.",
               "zeit": "03:00",
               "heim": "Canucks",
               "gast": "Capitals"
             }
           ],
           "letzte": [
+            {
+              "datum": "Mo 07.12.",
+              "heim": "Rangers",
+              "gast": "Devils",
+              "ergebnis": "2:9"
+            },
             {
               "datum": "So 06.12.",
               "heim": "Kraken",
@@ -3803,12 +3821,6 @@
               "heim": "Penguins",
               "gast": "Devils",
               "ergebnis": "4:7"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "Canadiens",
-              "gast": "Panthers",
-              "ergebnis": "4:2"
             }
           ]
         }
@@ -4022,44 +4034,66 @@
   },
   "sonstiges": {
     "englisch": {
-      "wort": "vertiginous",
-      "aussprache": "/vɜːˈtɪdʒ.ɪ.nəs/",
-      "wortart": "Adjektiv",
-      "bedeutung": "Schwindelerregend: so steil oder rasant, dass einem schwindlig wird – oft für extreme Höhen oder dramatische Kursbewegungen.",
-      "beispiel": "After a vertiginous slide to almost $40,000, bitcoin clawed back 13 percent in a single day."
+      "wort": "imbroglio",
+      "aussprache": "/ɪmˈbrəʊ.li.əʊ/",
+      "wortart": "Substantiv",
+      "bedeutung": "Verworrene, peinlich verfahrene Lage – besonders in Politik oder Diplomatie, aus der kaum jemand ohne Gesichtsverlust herauskommt.",
+      "beispiel": "The parliamentary imbroglio in Magdeburg could drag on for weeks if no candidate wins a majority."
     },
     "chinesisch": {
-      "zeichen": "触底反弹",
-      "pinyin": "chù dǐ fǎn tán",
-      "wortart": "Redewendung (Finanzsprache)",
-      "bedeutung": "Den Boden berühren und zurückprallen: nach einem Tiefpunkt kräftig wieder steigen.",
-      "beispiel": "比特币周六跌至四万美元附近后触底反弹，周日重回四万七千美元。 (Bitcoin fiel am Samstag bis nahe 40.000 Dollar und prallte dann ab – am Sonntag stand er wieder bei 47.000 Dollar.)"
+      "zeichen": "悬而未决",
+      "pinyin": "xuán ér wèi jué",
+      "wortart": "Redewendung (Chengyu)",
+      "bedeutung": "In der Schwebe hängen und noch nicht entschieden sein – für offene Verhandlungen, Wahlen oder Streitfragen.",
+      "beispiel": "以色列新政府能否通过信任投票，至今仍悬而未决。 (Ob Israels neue Regierung das Vertrauensvotum übersteht, ist noch offen.)"
     },
-    "funfact": "Der Faisaliah-Turm in Riad, den die Houthis am Sonntag trafen, war bei seiner Fertigstellung im Jahr 2000 das erste Hochhaus Saudi-Arabiens. Der 267 Meter hohe Turm wurde von Foster + Partners entworfen; die markante Glaskugel nahe der Spitze beherbergt ein Restaurant.",
+    "funfact": "Die Knesset hat genau 120 Sitze, weil sie sich an der „Großen Versammlung“ (Knesset HaGedola) orientiert – einem jüdischen Gremium von 120 Gelehrten zur Zeit des Zweiten Tempels. Auch der Name „Knesset“ (Versammlung) geht darauf zurück.",
     "wissen": [
       {
         "bereich": "Geschichte",
-        "fakt": "Heute vor 56 Jahren, am 7. Dezember 1970, kniete Bundeskanzler Willy Brandt in Warschau vor dem Denkmal für die Helden des Ghettos nieder – der „Kniefall von Warschau“ wurde zum Symbol der deutschen Versöhnungspolitik mit Osteuropa."
+        "fakt": "Am 8. Dezember 1991 unterzeichneten die Staatschefs Russlands, der Ukraine und Belarus im Belowescher Wald das Abkommen, das die Sowjetunion für aufgelöst erklärte und die Gemeinschaft Unabhängiger Staaten gründete. Gorbatschow trat am 25. Dezember zurück."
       },
       {
         "bereich": "Wirtschaft",
-        "fakt": "Große US-Unternehmen müssen ihren Quartalsbericht (10-Q) innerhalb von 40 Tagen nach Quartalsende bei der SEC einreichen. Mit dem Formular 12b-25 gibt es fünf Tage Aufschub – eine Seltenheit bei Konzernen in Nvidias Größe."
+        "fakt": "Ein Shutdown der US-Bundesregierung kostet laut Congressional Budget Office reale Wirtschaftsleistung: Der 35-tägige Shutdown 2018/19 verringerte das BIP um rund 11 Mrd. $, davon gingen etwa 3 Mrd. $ dauerhaft verloren."
       },
       {
         "bereich": "Allgemeinwissen",
-        "fakt": "Am 7. Dezember 1941 griff Japan den US-Flottenstützpunkt Pearl Harbor auf Hawaii an; mehr als 2.400 Amerikaner starben. Tags darauf erklärten die USA Japan den Krieg."
+        "fakt": "Am 8. Dezember 1980 wurde John Lennon vor seinem Wohnhaus, dem Dakota Building in New York, von Mark David Chapman erschossen. Er wurde 40 Jahre alt."
       }
     ],
     "steuerrecht": {
-      "frage": "Kann man Verluste aus Aktienverkäufen mit Zinsen oder Gewinnen aus ETFs verrechnen?",
-      "antwort": "Nein, nicht vollständig. Verluste aus der Veräußerung von Aktien dürfen nur mit Gewinnen aus Aktienverkäufen verrechnet werden; die Bank führt dafür einen eigenen Aktienverlusttopf. Verluste aus ETFs, Anleihen oder Zertifikaten landen dagegen im allgemeinen Verlusttopf und mindern auch Zinsen, Dividenden und andere Kapitalerträge. Nicht genutzte Verluste werden ins nächste Jahr vorgetragen; wer bei mehreren Banken Depots hat, kann bis zum 15. Dezember eine Verlustbescheinigung beantragen, um sie in der Steuererklärung bankübergreifend zu verrechnen.",
-      "norm": "§ 20 Abs. 6 S. 4 EStG, § 43a Abs. 3 S. 4 EStG"
+      "frage": "Kann man die Kosten eines Studiums von der Steuer absetzen?",
+      "antwort": "Es kommt darauf an. Ein Erststudium direkt nach der Schule, das nicht im Rahmen eines Dienstverhältnisses stattfindet, zählt nur als Sonderausgabe bis 6.000 € im Jahr; das wirkt nur bei eigenen Einkünften im selben Jahr und erzeugt keinen Verlustvortrag. Ein Zweitstudium (etwa der Master nach dem Bachelor) oder ein Studium, das Teil eines Dienstverhältnisses ist (z. B. ein duales Studium), führt dagegen zu Werbungskosten in voller Höhe; nicht ausgeglichene Kosten können als Verlust vorgetragen werden. Das Bundesverfassungsgericht hat diese Unterscheidung 2019 gebilligt.",
+      "norm": "§ 9 Abs. 6, § 10 Abs. 1 Nr. 7 EStG; BVerfG, Beschl. v. 19.11.2019 – 2 BvL 22/14"
     }
   },
   "mehr": {
     "schlagzeilen": {
-      "lage": "Die Woche steht im Zeichen der Fed (Mittwoch, 20:00 Uhr) und der US-Inflation (Donnerstag, 14:30 Uhr). Nvidias 10-Q-Frist und die Broadcom-Zahlen am Mittwochabend entscheiden über die KI-Stimmung, Bitcoin hat sich am Wochenende auf rund 47.000 $ erholt.",
+      "lage": "Die Fed-Woche beginnt mit einem Tech-Ausverkauf: Tesla, Nvidia und Chipwerte belasten, während Öl und Gas trotz neuer Angriffe am Golf billiger werden. Entscheidend sind die Fed am Mittwoch, die US-Inflation am Donnerstag und der drohende Shutdown am Freitag.",
       "meldungen": [
+        {
+          "tag": "Märkte",
+          "titel": "Meta steigt um 2,9 % nach Start des KI-Agenten Muse in Europa – Kommunikationswerte gegen den Trend fester",
+          "warum": "Zeigt, dass Anleger bei KI zwischen Anbietern mit Erlösen und Infrastruktur-Wetten unterscheiden.",
+          "quelle": "Reuters",
+          "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-slip-as-ai-growth-worries-mount-tesla-tumbles-ce7851d3dd8ff32d",
+          "zeit": "07.12., 16:09",
+          "medien": [
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "Anleihen",
+          "titel": "US-Ölreserve auf tiefstem Stand seit 1982 – 267,1 Mio. Barrel",
+          "warum": "Weniger Puffer für die Regierung, falls der Golfkonflikt weiter eskaliert.",
+          "quelle": "Reuters",
+          "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
+          "zeit": "08.12.",
+          "medien": [
+            "Reuters"
+          ]
+        },
         {
           "tag": "Märkte",
           "titel": "DAX pendelt um 25.800 Punkte (−0,4 %) – Nvidia- und Tesla-Sorgen bremsen, Mercedes +1 % nach Standort-Einigung",
@@ -4134,36 +4168,24 @@
             "Bloomberg",
             "Reuters"
           ]
-        },
-        {
-          "tag": "Energie",
-          "titel": "Öl mit Wochenverlust: Brent 91,63 $, WTI 83,15 $ – Macquarie sieht 2027 Überschuss von 3 Mio. b/d",
-          "warum": "Schwache US-Jobdaten und Überschussprognosen wiegen schwerer als die gemeldeten Minentreffer in Hormus – das dämpft den Inflationsdruck vor Fed und CPI.",
-          "quelle": "Bloomberg (via Rigzone)",
-          "url": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/",
-          "zeit": "04.12., 21:43",
-          "medien": [
-            "Bloomberg",
-            "Reuters"
-          ]
-        },
-        {
-          "tag": "Börse",
-          "titel": "DAX schließt 0,4 % höher bei 25.917 Punkten – Rheinmetall vorn, Infineon und Siemens Energy schwach",
-          "warum": "Der Leitindex dreht nach schwachem Start ins Plus: Der schwache US-Arbeitsmarktbericht dämpft Zinssorgen, Rüstungswerte stützen, Chipwerte leiden unter gesenkten Kurszielen der Deutschen Bank.",
-          "quelle": "Dow Jones Newswires",
-          "url": "https://www.finanzen.at/nachrichten/aktien/xetra-schluss-dax-legt-zum-wochenausklang-zu-schwacher-us-arbeitsmarktbericht-1036825517",
-          "zeit": "04.12., 17:50",
-          "medien": [
-            "Wall Street Journal",
-            "dpa"
-          ]
         }
       ]
     },
     "watch": {
       "lage": "Im Fokus stehen Nvidia vor dem Ende der 10-Q-Nachfrist am Mittwoch, Broadcom und Adobe mit Zahlen am Mittwochabend sowie in Deutschland TKMS (heute) und Thyssenkrupp (Dienstag) mit Jahreszahlen.",
       "meldungen": [
+        {
+          "tag": "Vestas",
+          "titel": "Vestas: Zweiter V236-Blattbruch in fünf Monaten – Ursachenanalyse und Neustart des Windparks",
+          "warum": "Alle Mitarbeiter unverletzt; der Hersteller prüft Umweltfolgen am Standort.",
+          "quelle": "OilPrice",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Vestas-Shares-Plunge-15-as-Another-V236-Blade-Breaks-at-Sea.html",
+          "zeit": "07.12.",
+          "medien": [
+            "OilPrice",
+            "Bloomberg"
+          ]
+        },
         {
           "tag": "Nvidia",
           "titel": "Warum Nvidia die 10-Q-Frist verpasst: Streit um Risikoangaben zur Untersuchung gegen Huang",
@@ -4246,24 +4268,23 @@
             "Reuters",
             "CNBC"
           ]
-        },
-        {
-          "tag": "Hardware",
-          "titel": "Nutanix und Urban Outfitters nachbörslich zweistellig unter Druck",
-          "warum": "Nutanix −9 % nach vorsichtiger Prognose, Urban Outfitters −11 % trotz erfüllter Erwartungen.",
-          "quelle": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-dell-hpq-adsk-wday-ntnx-urbn-clsk-432SI-5049079",
-          "zeit": "24.11.",
-          "medien": [
-            "Investing.com",
-            "CNBC"
-          ]
         }
       ]
     },
     "devisen": {
       "lage": "Der Yen steht im Mittelpunkt: Nach dem Viermonatshoch des Dollars bei 161,47 sprechen Katayama und Bessent heute über den Kurs, eine abgestimmte Intervention wie am 31. Juli ist möglich. Der Dollar bleibt durch die erwartete Fed-Erhöhung am 9.12. gestützt, der Euro notiert um 1,086 $.",
       "meldungen": [
+        {
+          "tag": "Yen",
+          "titel": "Dollar bei 160,2 Yen – schwaches BIP, aber BoJ-Erhöhung nächste Woche erwartet",
+          "warum": "Über 160 wächst die Gefahr einer Intervention des Finanzministeriums.",
+          "quelle": "Reuters",
+          "url": "https://www.investing.com/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction-5072194",
+          "zeit": "08.12.",
+          "medien": [
+            "Reuters"
+          ]
+        },
         {
           "tag": "Dollar",
           "titel": "Dollar auf 21-Monats-Hoch: Euro bei 1,0823 $, Pfund unter 1,30 $",
@@ -4340,22 +4361,24 @@
           "medien": [
             "Reuters"
           ]
-        },
-        {
-          "titel": "Takaichi warnt vor Spekulation gegen den Yen",
-          "warum": "Premierministerin droht mit Eingriffen am Devisenmarkt.",
-          "quelle": "TMGM",
-          "url": "https://www.tmgm.com/en-in/analysis/market-news/article/japanese-yen-ticks-up-from-16000-as-pm-takaichi-warns-of-intervention-202611130736",
-          "zeit": "13.11.",
-          "medien": [
-            "TMGM"
-          ]
         }
       ]
     },
     "rohstoffe": {
-      "lage": "Brent startet nahezu unverändert bei 91,60 $ in die Woche: Überschussprognosen der IEA und Aramcos Preissenkungen für Asien wiegen die neuen Angriffe auf Tanker am Golf auf. Gold liegt nach +5 % in der Vorwoche bei rund 3.820 $, TTF-Gas auf einem Zweimonatstief um 78,5 €/MWh.",
+      "lage": "Öl fällt trotz der Angriffe am Golf auf rund 89 $, weil Überangebot und OPEC+-Quoten dominieren; TTF-Gas liegt erstmals seit Oktober unter 80 €. Gold pendelt vor der Fed um 3.760 bis 3.780 $.",
       "meldungen": [
+        {
+          "tag": "Gold",
+          "titel": "Gold gibt nach zweiwöchigem Hoch rund 1 % nach – Fokus auf die Fed",
+          "warum": "Ein fester Dollar und Zinsangst bremsen; Februar-Futures lagen bei 3.816 $.",
+          "quelle": "Anadolu",
+          "url": "https://world-today-journal.com/gold-retreats-over-1-percent-from-two-week-highs-ahead-of-fed-decision/",
+          "zeit": "07.12.",
+          "medien": [
+            "Anadolu",
+            "CNBC"
+          ]
+        },
         {
           "tag": "Öl",
           "titel": "US-Ölförderung auf Rekord von 14,09 Mio. b/d – Notreserve auf tiefstem Stand seit 1982",
@@ -4439,23 +4462,23 @@
             "CBS News",
             "Reuters"
           ]
-        },
-        {
-          "titel": "Brent auf Drei-Monats-Tief bei 88,62 Dollar",
-          "warum": "Deutsche Bank schätzt das Überangebot im Oktober auf 1,7 Mio. Barrel pro Tag.",
-          "quelle": "Reuters (Business Recorder)",
-          "url": "https://www.brecorder.com/news/40450477/oil-touches-three-month-lows-as-rising-supply-offsets-hormuz-threat",
-          "zeit": "24.11., 04:04",
-          "medien": [
-            "Reuters",
-            "Wall Street Journal"
-          ]
         }
       ]
     },
     "anleihen": {
       "lage": "Die 10-jährige US-Rendite liegt wieder über 5 % (rund 5,05 %), die 2-jährige bei rund 4,84 %, weil starke ISM- und JOLTS-Daten die Fed-Erhöhung am 9.12. bestätigen. Japans 10-Jährige notiert bei rund 2,65 %; in Europa drückt die niedrigere Inflation leicht auf die Renditen.",
       "meldungen": [
+        {
+          "tag": "Japan",
+          "titel": "Zehnjährige JGB-Rendite fällt um 4,5 bp auf rund 2,69 %",
+          "warum": "Die BIP-Revision dämpft kurzfristig, die BoJ bleibt auf Erhöhungskurs.",
+          "quelle": "investingLive",
+          "url": "https://investinglive.com/stock-market-update/nikkei-and-kospi-open-lower-as-wall-street-s-tech-slide-follows-through-into-asia/",
+          "zeit": "08.12., 01:17",
+          "medien": [
+            "investingLive"
+          ]
+        },
         {
           "tag": "USA",
           "titel": "10-jährige US-Rendite bei 5,10 % – rund 17 bp Plus in dieser Woche",
@@ -4537,22 +4560,35 @@
           "medien": [
             "Axios"
           ]
-        },
-        {
-          "titel": "Rendite der 10-jährigen US-Anleihe fällt auf 5,051 %",
-          "warum": "Die Fünf-Prozent-Marke bleibt umkämpft.",
-          "quelle": "Dow Jones (Morningstar)",
-          "url": "https://www.morningstar.com/news/dow-jones/202611198503/10-year-treasury-yield-falls-to-5051-data-talk",
-          "zeit": "19.11.",
-          "medien": [
-            "Wall Street Journal"
-          ]
         }
       ]
     },
     "indizes": {
-      "lage": "Der S&P 500 lag am Donnerstag rund 5 % unter seinem Rekord vom 6. Oktober, nach −1,5 % am Freitag; der Nasdaq verlor 2,4 %. Der Nikkei startet mit −0,7 % bei rund 59.500 Punkten in die Woche, der DAX schloss am Freitag bei 25.917 Punkten. Bitcoin erholte sich auf rund 47.000 $.",
+      "lage": "Die Indizes geben vor der Fed nach: Der S&P 500 fiel am Montag auf 7.222 Punkte, der DAX scheitert weiter an 26.000 Punkten. Chipwerte bleiben der Schwachpunkt, bis Nvidia den Quartalsbericht vorlegt.",
       "meldungen": [
+        {
+          "tag": "USA",
+          "titel": "S&P 500 −1 % auf 7.222,54, Nasdaq −1,5 % auf 23.826 – Dow −0,7 %",
+          "warum": "Vor der Fed ziehen KI-Zweifel und Einzelwerte die Indizes nach unten; Bitcoin erholt sich auf rund 47.000 $.",
+          "quelle": "AP",
+          "url": "https://lancasteronline.com/business/stock_market/nvidia-and-other-ai-stocks-drag-wall-street-lower-as-tesla-tumbles-10/article_5e9a8076-a3a2-56d6-8fb2-e25b847c0492.html",
+          "zeit": "07.12.",
+          "medien": [
+            "AP",
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "Asien",
+          "titel": "Nikkei startet rund 1 % tiefer bei etwa 59.060 Punkten, Kospi −0,7 %",
+          "warum": "Der Tech-Abverkauf von der Wall Street schwappt nach Asien, US-Futures leicht im Minus.",
+          "quelle": "investingLive",
+          "url": "https://investinglive.com/stock-market-update/nikkei-and-kospi-open-lower-as-wall-street-s-tech-slide-follows-through-into-asia/",
+          "zeit": "08.12., 01:17",
+          "medien": [
+            "investingLive"
+          ]
+        },
         {
           "tag": "Märkte",
           "titel": "Asien und Futures zum Wochenstart im Minus: DAX-Future −0,5 %, Nasdaq-Future −0,5 %, Kospi −1,4 %",
@@ -4620,29 +4656,6 @@
           "medien": [
             "Reuters",
             "JBizNews"
-          ]
-        },
-        {
-          "tag": "Unternehmen",
-          "titel": "Chipwerte haussieren: Halbleiterindex SOX +4,7 %, SanDisk +16 %, Micron +7,6 % – Anthropic-Aktie +11 %",
-          "warum": "Speicherhersteller profitieren von knappen Kapazitäten; Anthropic legte nach Angaben zu deutlich effizienterer Claude-Infrastruktur zu.",
-          "quelle": "TradingKey",
-          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey",
-          "zeit": "27.11.",
-          "medien": [
-            "TradingKey"
-          ]
-        },
-        {
-          "tag": "Indizes",
-          "titel": "DAX 24.702 (−1,26 %), EuroStoxx 50 auf Tief seit Mai",
-          "warum": "TecDAX −1,9 %, MDAX −0,7 %; abends erholte sich der DAX außerbörslich auf rund 25.080 Punkte.",
-          "quelle": "Goldesel",
-          "url": "https://goldesel.de/artikel/abendupdate-25-11-dax-schliesst-auf-tief-seit-juli-wall-street-dreht-nach-burry-ausstieg-kraeftig-nach-oben",
-          "zeit": "25.11., 19:44",
-          "medien": [
-            "Goldesel",
-            "Dow Jones"
           ]
         }
       ]
@@ -4734,6 +4747,29 @@
       "lage": "Nach dem Nvidia-Schock blicken Anleger auf Broadcom (Mittwoch, 22:15 Uhr), Adobe, Lululemon und Costco; in Deutschland legen TKMS, Thyssenkrupp und TUI Jahreszahlen vor, Munich Re nennt am Donnerstag das Gewinnziel 2027.",
       "meldungen": [
         {
+          "tag": "Nvidia",
+          "titel": "Nvidia: Kontrollschwächen, verschobener 10-Q – Prüfervermerk zur internen Kontrolle nicht mehr verlässlich",
+          "warum": "Frist bis 9.12.; eine falsche Darstellung früherer Abschlüsse gebe es laut Nvidia nicht.",
+          "quelle": "CFO Dive",
+          "url": "https://www.cfodive.com/news/nvidia-discloses-material-weaknesses-delays-10-q-Jensen-Huang/876614/",
+          "zeit": "07.12.",
+          "medien": [
+            "CFO Dive",
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "Toll Brothers",
+          "titel": "Toll Brothers: Umsatz 3,63 Mrd. $ über Erwartung, Gewinn wegen Abschreibungen deutlich darunter",
+          "warum": "Ausblick 2027: 8.500 bis 9.500 Übergaben und 25 % Bruttomarge.",
+          "quelle": "24/7 Wall St.",
+          "url": "https://247wallst.com/cards/toll-brothers-q4-2026-earnings-tol-01m997cm7xyd0tvjwx25tyk0p7",
+          "zeit": "07.12.",
+          "medien": [
+            "24/7 Wall St."
+          ]
+        },
+        {
           "tag": "Software",
           "titel": "DocuSign: Rekordmarge und KI-Plattform treiben die Prognose",
           "warum": "Zeigt, dass nicht alle Software-Anbieter unter KI-Konkurrenz leiden.",
@@ -4803,36 +4839,38 @@
             "Handelsblatt",
             "dpa"
           ]
-        },
-        {
-          "tag": "Unternehmen",
-          "titel": "Deere verfehlt beim Gewinn, Aktie schließt dennoch +4,4 %",
-          "warum": "Umsatz 12,1 Mrd. $ über Erwartung; Ausblick 2027 von 4,5–5,25 Mrd. $ Nettogewinn.",
-          "quelle": "StockTitan",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-25-2026",
-          "zeit": "25.11., 12:15",
-          "medien": [
-            "StockTitan",
-            "Seeking Alpha"
-          ]
-        },
-        {
-          "tag": "Zahlen",
-          "titel": "Autodesk −4 % trotz Beat, CleanSpark +3 %",
-          "warum": "Autodesk mit EPS 3,20 $ (erwartet 3,07); CleanSpark überraschend mit Gewinn.",
-          "quelle": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-dell-hpq-adsk-wday-ntnx-urbn-clsk-432SI-5049079",
-          "zeit": "24.11.",
-          "medien": [
-            "Investing.com",
-            "CNBC"
-          ]
         }
       ]
     },
     "welt": {
       "lage": "Am Golf greift der Krieg weiter auf Saudi-Arabien über: Die Houthis trafen Riads Faisaliah-Turm, Iran meldet zwei weitere Tanker auf Minen. Diplomatisch werben Pakistan und Deutschland für Iran-US-Gespräche, für die Ukraine haben die Europäer einen Rahmen für Friedensgespräche mit Sanktions-Snapback vereinbart.",
       "meldungen": [
+        {
+          "tag": "Nahost",
+          "titel": "Israel tötet Hamas-Militärchef Nafez Sabih bei Luftangriff in Gaza-Stadt",
+          "warum": "Sabih war der fünfte Chef der Kassam-Brigaden seit Oktober 2023; Israel wirft ihm den Wiederaufbau der Truppe vor, der Schlag belastet die Waffenruhe und die geplante Entwaffnung der Hamas.",
+          "quelle": "Times of Israel",
+          "url": "https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/",
+          "zeit": "06.12., 10:15",
+          "medien": [
+            "Times of Israel",
+            "The Hill",
+            "Jerusalem Post"
+          ]
+        },
+        {
+          "tag": "Iran",
+          "titel": "Revolutionsgarden: Fünf Tanker in der Straße von Hormus nach Explosionen in Brand",
+          "warum": "Iran meldet Treffer auf fünf Tanker, die beim Umladen auf größere Schiffe einen nicht genehmigten Südkurs mit abgeschaltetem Ortungssystem genutzt hätten – die bislang größte Einzelaktion gegen die Schifffahrt, die das Ölrisiko vor der neuen Handelswoche erhöht.",
+          "quelle": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-1.500772686",
+          "zeit": "06.12.",
+          "medien": [
+            "AFP",
+            "Arab News",
+            "Gulf News"
+          ]
+        },
         {
           "tag": "Iran",
           "titel": "Pakistan lädt Iran und die USA zu neuen Gesprächen nach Islamabad ein – Peseschkian begrüßt das Angebot",
@@ -4909,37 +4947,38 @@
             "Kyiv Independent",
             "Reuters"
           ]
-        },
-        {
-          "tag": "Israel",
-          "titel": "Eisenkot verhandelt mit Ultraorthodoxen – Netanjahu bietet Untersuchung zum 7. Oktober an",
-          "warum": "Zwei Tage vor Ablauf der Frist (6.12.) ringt Eisenkot um eine Koalition; Netanjahu signalisiert für eine Einheitsregierung eine staatliche Untersuchungskommission und den Stopp der Justizreform.",
-          "quelle": "Times of Israel",
-          "url": "https://www.timesofisrael.com/liveblog-december-04-2026/",
-          "zeit": "04.12., 20:02",
-          "medien": [
-            "Times of Israel",
-            "Al Jazeera"
-          ]
-        },
-        {
-          "tag": "Israel",
-          "titel": "Sechs Abgeordnete verlassen Bennetts Lager und verhandeln direkt mit Eisenkot",
-          "warum": "Eisenkots Block käme damit auf 48 der 120 Sitze; bei Enthaltung der arabischen Parteien reicht es für eine Minderheitsregierung – Frist am 6.12.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot",
-          "zeit": "03.12.",
-          "medien": [
-            "Al Jazeera",
-            "Bloomberg",
-            "Washington Post"
-          ]
         }
       ]
     },
     "usa": {
       "lage": "Washington steuert auf die Shutdown-Frist am Freitag, 11.12., zu: Der Senat will Übergangshaushalt, Verteidigungs- und Agrargesetz bündeln, das Repräsentantenhaus bevorzugt ein reines Haushaltsgesetz. Streitpunkt sind Mittel für Einsätze gegen Iran; am Mittwoch entscheidet die Fed.",
       "meldungen": [
+        {
+          "tag": "Iran",
+          "titel": "Trump: USA suchen kein Abkommen mehr mit Iran – Blockade bleibt",
+          "warum": "Er wäre auch „okay“, wenn der Kongress weitere Kriegsmittel verweigert; Demokraten wollen Offensivmittel ohne Zustimmung sperren.",
+          "quelle": "Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/2/donald-trump-says-us-not-looking-peace-deal-iran/",
+          "zeit": "02.12.",
+          "medien": [
+            "Washington Times",
+            "CBS News",
+            "CNBC"
+          ]
+        },
+        {
+          "tag": "Supreme Court",
+          "titel": "Supreme Court neigt dazu, Verbote von AR-15-Gewehren zu kippen",
+          "warum": "Nach über zwei Stunden Anhörung scheint eine Mehrheit pauschale Verbote halbautomatischer Gewehre für verfassungswidrig zu halten.",
+          "quelle": "ABC News",
+          "url": "https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992",
+          "zeit": "02.12., 19:10",
+          "medien": [
+            "ABC News",
+            "Washington Post",
+            "CBS News"
+          ]
+        },
         {
           "tag": "Kongress",
           "titel": "Acht Tage vor der Shutdown-Frist sehen Senatoren einen Weg zur Einigung – Streit um Iran-Einsätze",
@@ -5012,34 +5051,36 @@
             "Al Jazeera",
             "Khaleej Times"
           ]
-        },
-        {
-          "tag": "Justiz",
-          "titel": "Trump will 548 Todeskandidaten begnadigen – Streit mit Newsom über Begnadigungspraxis",
-          "warum": "Kaliforniens Gouverneur wirft Trump vor, Begnadigungen zu „verkaufen“; die Republikaner werfen ihm Doppelmoral vor.",
-          "quelle": "Fox News",
-          "url": "https://www.foxnews.com/politics/newsom-shredded-hypocritical-claim-trump-sells-pardons-after-moving-spare-548-death-row-inmates",
-          "zeit": "27.11.",
-          "medien": [
-            "Fox News"
-          ]
-        },
-        {
-          "tag": "Migration",
-          "titel": "Justizministerium muss rund 97.000 Klagen von ICE-Häftlingen bearbeiten",
-          "warum": "Die Klagewelle bindet Anwälte des Ministeriums und zeigt das Ausmaß der Abschiebehaft unter Trump.",
-          "quelle": "Fox News",
-          "url": "https://www.foxnews.com/politics/doj-lawyers-ordered-swarm-frivolous-97000-lawsuit-wave-ice-detainees",
-          "zeit": "27.11.",
-          "medien": [
-            "Fox News"
-          ]
         }
       ]
     },
     "deutschland": {
       "lage": "Alle Blicke richten sich auf Magdeburg: Am Dienstag könnte mit Ulrich Siegmund erstmals ein AfD-Politiker Ministerpräsident werden, die CDU erwägt kurzfristig einen eigenen Kandidaten. In Berlin arbeitet die Koalition am Rentenpaket, das am 9. oder 16.12. ins Kabinett soll.",
       "meldungen": [
+        {
+          "tag": "Sachsen-Anhalt",
+          "titel": "Sepp Müller neuer CDU-Landeschef – drei Tage vor der Wahl, bei der die AfD den Ministerpräsidenten stellen könnte",
+          "warum": "Müller setzte sich mit 53,1 % knapp gegen Artjom Pusch durch; Siegmund fehlen für die ersten beiden Wahlgänge drei Stimmen, die CDU will dann den Saal verlassen.",
+          "quelle": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/sepp-mueller-cdu-vorsitz-sachsen-anhalt-100.html",
+          "zeit": "05.12., 14:21",
+          "medien": [
+            "ZDFheute",
+            "Volksstimme"
+          ]
+        },
+        {
+          "tag": "Ukraine",
+          "titel": "Nach Drohnenschaden an Botschaft: Deutschland liefert IRIS-T-Abfangraketen schneller an die Ukraine",
+          "warum": "Pistorius kündigt eine erste Tranche aus Bundeswehr-Beständen an; Kyjiw bittet um schnellstmögliche Lieferung und bietet an, die Bestände später aufzufüllen.",
+          "quelle": "Kyiv Independent",
+          "url": "https://kyivindependent.com/germany-to-expedite-missile-deliveries-to-ukraine-after-russian-drones-damage-embassy/",
+          "zeit": "03.12., 23:19",
+          "medien": [
+            "Kyiv Independent",
+            "Handelsblatt"
+          ]
+        },
         {
           "tag": "Sachsen-Anhalt",
           "titel": "CDU könnte bei der Ministerpräsidentenwahl doch mit eigenem Kandidaten antreten",
@@ -5115,36 +5156,24 @@
             "dpa",
             "Handelsblatt"
           ]
-        },
-        {
-          "tag": "Energie",
-          "titel": "Spritpreisdeckel 2.0: Reiches Entwurf mit Margen von 15 bis 20 Cent wäre laut Analyse weitgehend wirkungslos",
-          "warum": "Der Deckel soll ab Januar für drei Monate gelten; Finanzministerium und SPD fordern Nachbesserungen.",
-          "quelle": "Tagesspiegel",
-          "url": "https://www.tagesspiegel.de/politik/spritpreisdeckel-20-auch-reiches-neuer-entwurf-ware-wohl-weitgehend-wirkungslos-16319544.html",
-          "zeit": "25.11., 12:06",
-          "medien": [
-            "Tagesspiegel",
-            "Handelsblatt"
-          ]
-        },
-        {
-          "tag": "Kanzler",
-          "titel": "Merz zwischen Papstaudienz und Rentenstreit – Koalition hat nur zwölf Sitze Mehrheit",
-          "warum": "Junge-Union-Chef Winkel nennt Schweitzers Entwurf unzureichend, Klingbeil einen klugen Kompromiss.",
-          "quelle": "ZDFheute",
-          "url": "https://www.zdfheute.de/briefing/merz-papst-rente-ferber-zdfheute-update-100.html",
-          "zeit": "30.11., 06:57",
-          "medien": [
-            "ZDFheute",
-            "Handelsblatt"
-          ]
         }
       ]
     },
     "termine": {
       "lage": "Wichtigste Termine der Woche: Sachsen-Anhalt wählt am Dienstag den Ministerpräsidenten, am Freitag droht in den USA ein Shutdown, am Samstag entscheiden Stichwahlen in Louisiana über zwei offene Sitze im Repräsentantenhaus. Am 14./15.12. folgt der G20-Gipfel in Miami – ohne Putin.",
       "meldungen": [
+        {
+          "tag": "Sachsen-Anhalt",
+          "titel": "So läuft die Wahl in Magdeburg: absolute Mehrheit in den ersten zwei Runden, danach einfache Mehrheit",
+          "warum": "Scheitert die Wahl, kann der Landtag sich auflösen; bis dahin regiert Schulze geschäftsführend.",
+          "quelle": "Stuttgarter Zeitung",
+          "url": "https://www.stuttgarter-zeitung.de/politik/ministerpraesidentenwahl-in-sachsen-anhalt-termin-und-uhrzeit-der-wahl-79825081.html",
+          "zeit": "07.12., 06:42",
+          "medien": [
+            "Stuttgarter Zeitung",
+            "ZDFheute"
+          ]
+        },
         {
           "tag": "Wahl",
           "titel": "Spaniens Wahl in Karten und Grafiken: Was man wissen muss",
@@ -5221,23 +5250,24 @@
           "medien": [
             "dpa"
           ]
-        },
-        {
-          "titel": "Estland schließt Grenzübergänge zu Russland ab 1. Dezember",
-          "warum": "Tallinn reagiert auf einen mutmaßlichen GRU-Sabotageplan.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/15/estonia-to-close-border-crossings-with-russia-after-attack-on-drone-maker",
-          "zeit": "15.11.",
-          "medien": [
-            "Al Jazeera",
-            "Reuters"
-          ]
         }
       ]
     },
     "recht": {
       "lage": "In den USA dominiert Trumps Versuch, die Schweigegeld-Verurteilung loszuwerden; die Ermittlungen gegen Ilhan Omar sorgen für Debatten. In Deutschland stehen in Karlsruhe noch Entscheidungen zur Erbschaftsteuer und zum Klimaschutzgesetz aus.",
       "meldungen": [
+        {
+          "tag": "Supreme Court",
+          "titel": "Supreme Court verhandelt über Arizonas Staatsbürgerschaftsnachweis und Streichungen aus Wählerlisten",
+          "warum": "Vorinstanz hatte beides als Verstoß gegen den National Voter Registration Act gewertet.",
+          "quelle": "SCOTUSblog",
+          "url": "https://scotusblog.com/2026/12/justices-to-consider-voting-requirements-in-arizona/",
+          "zeit": "04.12.",
+          "medien": [
+            "Fox News",
+            "Bloomberg"
+          ]
+        },
         {
           "tag": "EU-Parlament",
           "titel": "EU-Parlament stimmt für schnellere Umweltprüfungen (367:268)",
@@ -5308,6 +5338,17 @@
     "konflikte": {
       "lage": "Am Golf weitet sich die Konfrontation aus: neue Minentreffer auf Tanker in Hormus, Houthi-Angriffe auf Riad und Farasan. In der Ukraine greift Russland weiter das Energienetz an, während Europa einen Rahmen für Friedensgespräche vorlegt; im Sudan gewinnt die Armee in Kordofan an Boden.",
       "meldungen": [
+        {
+          "tag": "Sudan",
+          "titel": "Burhan stellt Bedingungen: RSF entwaffnen, VAE-Unterstützung beenden",
+          "warum": "Die Fronten bleiben verhärtet, während die Armee in Kordofan vorrückt.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/sudans-army-chief-demands-rsf-disarm-and-uae-end-its-support",
+          "zeit": "07.12.",
+          "medien": [
+            "Al Jazeera"
+          ]
+        },
         {
           "titel": "Explosionen im russischen Hafen Temryuk nach mutmaßlichem ukrainischem Drohnenangriff – Frachtschiff offenbar beschädigt",
           "warum": "Temryuk ist Umschlagplatz für Flüssiggas und Schüttgut und seit dem Teileinsturz der Kertsch-Brücke wichtiger für die Versorgung der Krim.",
@@ -5387,17 +5428,6 @@
           "medien": [
             "Fox News"
           ]
-        },
-        {
-          "titel": "Houthi-Angriff auf Hochhaus im Finanzviertel von Riad, 11 Verletzte",
-          "warum": "Der Krieg greift auf Saudi-Arabien über; die saudische Koalition reagiert mit Angriffen auf Hodeida, Rubio verurteilt die Houthi-Attacken.",
-          "quelle": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-blockade-strait-of-hormuz-ship-attacks/",
-          "zeit": "24.11., 16:55",
-          "medien": [
-            "CBS News",
-            "Reuters"
-          ]
         }
       ]
     },
@@ -5468,8 +5498,19 @@
       ]
     },
     "front": {
-      "lage": "Die Front bleibt im Winter weitgehend stabil: Das ISW meldet ukrainische Gewinne nördlich von Charkiw und in Kostjantyniwka, Russland setzt auf Infiltration kleiner Gruppen und Angriffe auf Nachschublinien. Ein russischer Kommandeur verlor laut ISW seinen Posten wegen gefälschter KI-Erfolgsvideos.",
+      "lage": "Die Front ist im Winter weitgehend erstarrt; das ISW sieht in den meisten Abschnitten keine russischen Vorstöße und ukrainische Gewinne bei Sumy und Kostjantyniwka. Beide Seiten konzentrieren sich auf Angriffe gegen Nachschub und Energie.",
       "meldungen": [
+        {
+          "tag": "ISW",
+          "titel": "ISW: Keine russischen Vorstöße in den meisten Abschnitten am 6./7.12.",
+          "warum": "Ukraine hält Nord-Kostjantyniwka; Operationen „Vivaldi“, „Whale“ und „Bear Trap“ brachten in den Vormonaten Geländegewinne.",
+          "quelle": "ISW",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-7-2026",
+          "zeit": "07.12.",
+          "medien": [
+            "ISW"
+          ]
+        },
         {
           "tag": "RU-Vorstoß",
           "titel": "Kupjansk: russischer Vorstoß südöstlich der Stadt bei Nowoosynowe",
@@ -5552,23 +5593,24 @@
           "medien": [
             "Kyiv Independent"
           ]
-        },
-        {
-          "tag": "UA-Gegenangriff",
-          "titel": "Dnipropetrowsk: Azow-Korps meldet Rückeroberung von Filija nach dreiwöchiger Operation",
-          "warum": "Hält russische Vorstöße an der Grenze zum Gebiet Dnipropetrowsk auf.",
-          "quelle": "Kyiv Post",
-          "url": "https://www.kyivpost.com/thread/91548",
-          "zeit": "30.11.",
-          "medien": [
-            "Kyiv Post"
-          ]
         }
       ]
     },
     "diplomatie": {
       "lage": "Europa hat einen Rahmen für Friedensgespräche mit Russland vereinbart: schrittweise Sanktionslockerung nur gegen Einhaltung, abgesichert durch einen Snapback; Russland hat noch nicht zugestimmt. Am Golf werben Pakistan und Deutschland für neue Iran-US-Gespräche, Wadephul und Dar treffen sich am 18.12. in Berlin.",
       "meldungen": [
+        {
+          "tag": "Ukraine",
+          "titel": "Europäer vereinbaren Rahmen für Gespräche mit Russland – Sanktions-Snapback geplant",
+          "warum": "Die EU will Druck auf Moskau halten, während die USA einige Beschränkungen für russische Energie gelockert haben.",
+          "quelle": "Kyiv Independent",
+          "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/",
+          "zeit": "07.12., 02:51",
+          "medien": [
+            "Kyiv Independent",
+            "Politico"
+          ]
+        },
         {
           "tag": "Ukraine",
           "titel": "NATO-Außenminister: Rubio offen für Abfangen russischer Raketen über der Ukraine",
@@ -5651,24 +5693,23 @@
             "Khaleej Times",
             "AFP"
           ]
-        },
-        {
-          "tag": "Ukraine",
-          "titel": "ISW: Sicherheitsgarantien hängen am US-Kongress – Russland verlangt Donbas-Abzug",
-          "warum": "Kushner will Artikel-5-ähnliche Garantien, Trump muss sie aber über den Kongress absichern; Rutte schließt einen NATO-Rückzug auf 1997 aus.",
-          "quelle": "ISW",
-          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-25-2026",
-          "zeit": "26.11., 00:00",
-          "medien": [
-            "ISW",
-            "Wall Street Journal"
-          ]
         }
       ]
     },
     "ruestung": {
       "lage": "Die Ukraine wartet auf zugesagte Patriot-Raketen, testet erstmals Laserabwehr und trifft russische Flugplätze tief im Hinterland. In Deutschland stellt Rheinmetall nach dem Kurssturz neue Ziele vor.",
       "meldungen": [
+        {
+          "tag": "Ukraine",
+          "titel": "Ukraine meldet um 25 % geringere Gefechtsverluste in vier Monaten",
+          "warum": "Oberbefehlshaber Drapatyj schließt eine Waffenruhe auf heutiger Linie aus.",
+          "quelle": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+          "zeit": "07.12., 20:04",
+          "medien": [
+            "Kyiv Independent"
+          ]
+        },
         {
           "tag": "Deutschland",
           "titel": "Rheinmetall kappt Umsatzziel 2030 auf 33 bis 37 Mrd. €",
@@ -5748,18 +5789,6 @@
           "medien": [
             "ISW",
             "Kyiv Post"
-          ]
-        },
-        {
-          "tag": "Industrie",
-          "titel": "Rumänien bestellt bei Rheinmetall für 5,7 Mrd. € Lynx, Skyranger und Schiffe",
-          "warum": "Größter Auftrag aus dem EU-Programm SAFE; über die Hälfte soll in Rumänien gefertigt werden.",
-          "quelle": "Asia Pacific Defence Reporter",
-          "url": "https://asiapacificdefencereporter.com/rheinmetall-wins-5-7-billion-euro-order-for-multiple-defence-systems/",
-          "zeit": "08.06.",
-          "medien": [
-            "Asia Pacific Defence Reporter",
-            "Reuters"
           ]
         }
       ]
@@ -5918,6 +5947,17 @@
       "lage": "Der Ölmarkt schwankt zwischen Kriegsrisiko und Überangebot: Brent fiel drei Tage in Folge auf 91,60 $, weil die IEA ab dem vierten Quartal einen Überschuss erwartet und Saudi Aramco die Asien-Preise kräftig senkte. Am Freitag folgt der IEA-Monatsbericht.",
       "meldungen": [
         {
+          "tag": "OPEC+",
+          "titel": "Nowak: OPEC+ hält die Förderquoten bis ins Jahr 2027",
+          "warum": "Die Uneinigkeit über die Kapazitätsprüfung bleibt; Basismengen für 2027 offen.",
+          "quelle": "Reuters",
+          "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
+          "zeit": "08.12.",
+          "medien": [
+            "Reuters"
+          ]
+        },
+        {
           "tag": "Öl",
           "titel": "Brent fällt am Freitag auf rund 92,5 $ – Wochenminus über 3 %, Hormus nur bei 53 % der Vorkriegsmenge",
           "warum": "Das Überangebot aus den USA und steigende Lager drücken stärker als die anhaltenden Angriffe auf Tanker im Golf.",
@@ -5991,6 +6031,17 @@
       "meldungen": [
         {
           "tag": "OPEC+",
+          "titel": "OPEC+ ohne Einigung über Kapazitätsprüfung – Quoten bleiben unverändert",
+          "warum": "Irak blockiert; der Markt sieht dennoch ein Überangebot.",
+          "quelle": "Reuters",
+          "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
+          "zeit": "08.12.",
+          "medien": [
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "OPEC+",
           "titel": "OPEC+ einigt sich nicht auf Förderziele für 2027 – Streit über Quoten",
           "warum": "Quoten für das erste Quartal 2027 bleiben unverändert, die Kapazitätsprüfung wird vertagt.",
           "quelle": "Washington Post",
@@ -6053,6 +6104,17 @@
     "energie_gas": {
       "lage": "Die EU-Speicher sind mit rund 65 % so leer wie seit über zehn Jahren nicht zu dieser Jahreszeit; TTF liegt bei rund 83 €/MWh, etwa dreimal so hoch wie vor einem Jahr. US-Spot-LNG fließt wegen des hohen Preisabstands zu Asien nach Europa, Katar liefert weiter nur eingeschränkt. Ab Januar gilt das EU-Importverbot für russisches Gas.",
       "meldungen": [
+        {
+          "tag": "LNG",
+          "titel": "LNG-Tanker vor Khasab getroffen und in Brand – Gefahr für Katar- und VAE-Exporte",
+          "warum": "Neue Angriffe auf LNG-Schiffe könnten die Entspannung beim TTF schnell beenden.",
+          "quelle": "Reuters",
+          "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
+          "zeit": "08.12.",
+          "medien": [
+            "Reuters"
+          ]
+        },
         {
           "tag": "TTF",
           "titel": "Europäischer Gaspreis fällt auf Zweimonatstief – LNG-Importe im November gestiegen",
@@ -6206,12 +6268,36 @@
           "quelle": "Energy News Beat",
           "url": "https://energynewsbeat.co/climate-crisis-op-ed/cop31-in-antalya-ended-without-a-major-deal-after-the-longest-climate-summit-on-record/",
           "zeit": "Nov."
+        },
+        {
+          "tag": "EU",
+          "titel": "EU beschließt Klimaziel 2040: −90 % gegenüber 1990, ETS2 startet erst 2028",
+          "warum": "Ab 2036 dürfen begrenzt internationale Zertifikate (max. 5 %) angerechnet werden; ETS2-Auktionen beginnen schon 2027.",
+          "quelle": "ICAP",
+          "url": "https://icapcarbonaction.com/en/news/eu-officially-adopts-2040-climate-target-postpones-ets-2-one-year",
+          "zeit": "10.03.",
+          "medien": [
+            "ICAP",
+            "Argus"
+          ]
         }
       ]
     },
     "energie_strom": {
       "lage": "Erneuerbare deckten im ersten Halbjahr 2026 einen Rekordanteil von 58 % des deutschen Stromverbrauchs, getrieben vom Offshore-Wind. Die Debatte dreht sich nun um Netzausbau und dessen Kosten.",
       "meldungen": [
+        {
+          "tag": "Wind",
+          "titel": "Vestas-Blattbruch in Hollandse Kust West – Fragen zur Zuverlässigkeit großer Offshore-Turbinen",
+          "warum": "Für den deutschen Offshore-Ausbau mit V236-Anlagen ein Risiko für Zeitpläne.",
+          "quelle": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/vestas-shares-plunge-after-another-wind-turbine-blade-breaks",
+          "zeit": "07.12.",
+          "medien": [
+            "Bloomberg",
+            "OilPrice"
+          ]
+        },
         {
           "tag": "Speicher",
           "titel": "Fraunhofer ISE: 2 GW Batteriespeicher hätten die Rekord-Strompreisspitze in Deutschland deutlich gedämpft",
@@ -6450,12 +6536,36 @@
           "medien": [
             "Severint"
           ]
+        },
+        {
+          "tag": "Netzentgelte",
+          "titel": "Bundeszuschuss zu den Übertragungsnetzentgelten sinkt 2027 auf rund 5,5 Mrd. € (2026: 6,5 Mrd.)",
+          "warum": "Laut Verivox bedeutet das etwa 3 % höhere Netzentgelte und rund 1 % höhere Strompreise für Haushalte.",
+          "quelle": "dpa",
+          "url": "https://www.nordkurier.de/wirtschaft/womit-stromkunden-2027-bei-den-netzentgelten-rechnen-muessen-4743992",
+          "zeit": "26.07., 05:30",
+          "medien": [
+            "dpa",
+            "Nordkurier"
+          ]
         }
       ]
     },
     "deals": {
       "lage": "Die Deal-Welle hält an: Neben der möglichen Tesla-SpaceX-Fusion (Einigung angeblich vor Weihnachten angestrebt) prägen CrowdStrike/Zscaler, DoorDash/Instacart und Targa/Kinetik das Bild. Kartellbehörden schauen genauer hin, wie die Klage gegen Cintas/UniFirst zeigt.",
       "meldungen": [
+        {
+          "tag": "KI-Infrastruktur",
+          "titel": "Samsung verhandelt über Übernahme von Modexus für rund 15 Mrd. $ – Aktie +37 %",
+          "warum": "Kühltechnik für Rechenzentren wird zum strategischen Engpass im KI-Ausbau.",
+          "quelle": "Reuters",
+          "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-slip-as-ai-growth-worries-mount-tesla-tumbles-ce7851d3dd8ff32d",
+          "zeit": "07.12., 16:09",
+          "medien": [
+            "Reuters",
+            "Bloomberg"
+          ]
+        },
         {
           "tag": "Tesla/SpaceX",
           "titel": "Tesla und SpaceX haben sich noch nicht auf eine Fusion geeinigt",
@@ -6521,7 +6631,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 07.12., 07:15 Uhr",
+    "stand": "Stand 08.12., 05:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -6657,8 +6767,32 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Russland greift Kyjiw, das Energienetz und zivile Ziele an; am 5./6.12. starben binnen eines Tages 13 Menschen, in Saporischschja traf eine Drohne Menschen am Weihnachtsbaum. An der Front meldet das ISW ukrainische Geländegewinne nördlich von Charkiw und im Nordosten von Kostjantyniwka. Die Europäer haben einen Rahmen für Friedensgespräche mit schrittweiser Sanktionslockerung und Snapback vereinbart.",
+        "lage": "Russland greift weiter vor allem das Energienetz an – laut Energieministerium fast 150 gezielte Angriffe binnen einer Woche, in Charkiw gibt es Notabschaltungen. An der Front meldet das ISW für den 6./7.12. in den meisten Abschnitten keine russischen Vorstöße; Kostjantyniwka wird im Norden weiter gehalten. Der Kreml schließt neue Dreiergespräche vor Jahresende aus.",
         "meldungen": [
+          {
+            "tag": "Diplomatie",
+            "titel": "Kreml: Keine neuen Dreiergespräche vor Neujahr – Warnung an Deutschland wegen Zielkoordinaten",
+            "warum": "Peskow nennt es aber zu früh, von einem Stillstand zu sprechen.",
+            "quelle": "Kyiv Post",
+            "url": "https://www.kyivpost.com/post/92289",
+            "zeit": "07.12.",
+            "medien": [
+              "Kyiv Post",
+              "Reuters"
+            ]
+          },
+          {
+            "tag": "Waffen",
+            "titel": "Großbritannien liefert ab Januar neue Storm-Shadow-Marschflugkörper",
+            "warum": "Premier Burnham nennt ein „bedeutendes Paket“; Kyjiw fehlen zugleich US-Patriot-Abfangraketen.",
+            "quelle": "Kyiv Independent",
+            "url": "https://kyivindependent.com/ukraine-war-latest-uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+            "zeit": "07.12., 20:04",
+            "medien": [
+              "Kyiv Independent",
+              "The Telegraph"
+            ]
+          },
           {
             "tag": "Diplomatie",
             "titel": "Europa legt Rahmen für Friedensgespräche fest – Sanktionslockerung nur gegen Einhaltung, mit Snapback",
@@ -6695,31 +6829,6 @@
               "Ukrinform",
               "Reuters"
             ]
-          },
-          {
-            "tag": "Ukraine",
-            "titel": "MI6-Chefin Metreweli: Mehr als 600.000 russische Soldaten im Krieg gegen die Ukraine getötet",
-            "warum": "Die britische Geheimdienstchefin hob die Schätzung deutlich an (Mai: knapp 500.000) und warnte vor Russlands hybriden Angriffen auf Europa.",
-            "quelle": "LB.ua",
-            "url": "https://en.lb.ua/news/2026/12/05/53038_mi6_chief_more_than_600000.html",
-            "zeit": "05.12.",
-            "medien": [
-              "CNN",
-              "ZDFheute",
-              "LB.ua"
-            ]
-          },
-          {
-            "tag": "Ukraine",
-            "titel": "Ballistische Raketen treffen Wohnhäuser in Kyjiw – mindestens zwei Tote, Polen lässt Kampfjets aufsteigen",
-            "warum": "Die Ukraine fing 25 Kh-101-Marschflugkörper und 92 Drohnen ab; Flughäfen in Lublin und Rzeszów stellten zeitweise den Betrieb ein.",
-            "quelle": "Kyiv Independent",
-            "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/",
-            "zeit": "04.12., 20:37",
-            "medien": [
-              "Kyiv Independent",
-              "Reuters"
-            ]
           }
         ]
       },
@@ -6729,8 +6838,31 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Iran hält die Straße von Hormus für nicht genehmigte Routen gesperrt; am Sonntag liefen laut Revolutionsgarden und Armee zwei weitere Tanker auf Minen, nach fünf brennenden Tankern am Samstag. Das am 4.12. abgestürzte F-16 wurde laut CENTCOM versehentlich von einem anderen US-Flugzeug abgeschossen. Die Houthis trafen erstmals Riads Faisaliah-Turm und ein Kraftwerk auf Farasan. Pakistan und Deutschland werben für neue Gespräche zwischen Iran und den USA, die Vermittlung stockt aber.",
+        "lage": "Iran hält die Straße von Hormus für nicht genehmigte Routen gesperrt; am Montag liefen laut Revolutionsgarden drei weitere Tanker auf Minen, ein auslaufender LNG-Tanker wurde vor Khasab getroffen. Die Houthis greifen Saudi-Arabien an, die USA halten die Seeblockade iranischer Häfen aufrecht. Trump schließt neue Großangriffe nicht aus, Teheran signalisiert Gesprächsbereitschaft über Pakistan.",
         "meldungen": [
+          {
+            "tag": "Hormus",
+            "titel": "Revolutionsgarden: Drei Tanker auf „nicht genehmigten“ Routen auf Minen gelaufen und in Brand",
+            "warum": "Zusammen mit einer Meldung der Marine wären es vier Treffer an einem Tag; unabhängig bestätigt ist das nicht.",
+            "quelle": "Reuters",
+            "url": "https://theprint.in/world/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz/3120354/",
+            "zeit": "07.12., 19:30",
+            "medien": [
+              "Reuters"
+            ]
+          },
+          {
+            "tag": "Hormus",
+            "titel": "Brent fällt trotz Angriffen auf 89,34 $ – UKMTO meldet brennenden LNG-Tanker nordöstlich von Khasab",
+            "warum": "Der Markt sieht das Überangebot stärker als das Schifffahrtsrisiko.",
+            "quelle": "Reuters",
+            "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
+            "zeit": "08.12.",
+            "medien": [
+              "Reuters",
+              "AP"
+            ]
+          },
           {
             "titel": "CENTCOM: F-16 bei Hormus wurde von eigenem US-Flugzeug abgeschossen – „falsche Zielzuweisung“",
             "warum": "Die Version eines iranischen Abschusses ist damit vom Tisch, was den Druck für einen US-Vergeltungsschlag senkt; der Vorfall zeigt aber, wie unübersichtlich die Lage über der Meerenge mit iranischen Drohnen- und Raketenangriffen ist.",
@@ -6766,32 +6898,6 @@
               "AFP",
               "Middle East Eye"
             ]
-          },
-          {
-            "tag": "Golf",
-            "titel": "Revolutionsgarden: Fünf Tanker in der Straße von Hormus nach Explosionen in Brand",
-            "warum": "Iran meldet Treffer auf fünf Tanker, die beim Umladen auf größere Schiffe einen nicht genehmigten Südkurs mit abgeschaltetem Ortungssystem genutzt hätten – die bislang größte Einzelaktion gegen die Schifffahrt, die das Ölrisiko vor der neuen Handelswoche erhöht.",
-            "quelle": "Gulf News",
-            "url": "https://gulfnews.com/world/mena/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-1.500772686",
-            "zeit": "06.12.",
-            "medien": [
-              "AFP",
-              "Arab News",
-              "Gulf News"
-            ]
-          },
-          {
-            "tag": "Golf",
-            "titel": "Geschoss trifft Tanker östlich von Fudschaira – zweiter Treffer vor den VAE binnen eines Tages",
-            "warum": "Die Angriffe reichen nun über die Straße von Hormus hinaus bis vor den wichtigsten Ölhafen der Emirate; Besatzung laut UKMTO unverletzt, am Freitag war dort bereits der indische Tanker Desh Viraat getroffen worden.",
-            "quelle": "Times of Israel",
-            "url": "https://www.timesofisrael.com/liveblog_entry/tanker-hit-east-of-uaes-dibba-condition-of-vessel-and-crew-unclear-uk-maritime-agency-says/",
-            "zeit": "05.12., 11:04",
-            "medien": [
-              "Reuters",
-              "Iran International",
-              "Times of Israel"
-            ]
           }
         ]
       },
@@ -6803,6 +6909,29 @@
         "seit": "15.04.2023",
         "lage": "Die Armee gewinnt in Kordofan an Boden und hat die Belagerung von al-Obeid gebrochen, mehrere RSF-Kommandeure sind übergelaufen. Die RSF hält Darfur und greift Khartum mit Drohnen an. Rund 19,5 Mio. Menschen hungern, das WFP muss Hilfe kürzen.",
         "meldungen": [
+          {
+            "tag": "Darfur",
+            "titel": "Armee meldet Zerstörung eines Frachtflugzeugs mit RSF-Nachschub am Flughafen Nyala",
+            "warum": "Nyala ist das wichtigste RSF-Zentrum in Darfur; die Angabe ist nicht unabhängig überprüft.",
+            "quelle": "The Defense Post",
+            "url": "https://thedefensepost.com/2026/12/06/sudan-army-says-it-destroyed-cargo-plane-carrying-rsf-supplies-at-nyala-airport/",
+            "zeit": "06.12., 15:23",
+            "medien": [
+              "The Defense Post",
+              "Sudan Tribune"
+            ]
+          },
+          {
+            "tag": "Politik",
+            "titel": "Armeechef Burhan fordert Entwaffnung der RSF und ein Ende der Unterstützung durch die VAE",
+            "warum": "Die Bedingungen machen eine baldige Waffenruhe unwahrscheinlich.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/sudans-army-chief-demands-rsf-disarm-and-uae-end-its-support",
+            "zeit": "07.12.",
+            "medien": [
+              "Al Jazeera"
+            ]
+          },
           {
             "tag": "Hunger",
             "titel": "UN warnt: Hungersnöte nehmen durch Konflikte und El Niño weiter zu",
@@ -6836,28 +6965,6 @@
             "zeit": "23.11., 01:46",
             "medien": [
               "ABC Australia",
-              "Al Jazeera"
-            ]
-          },
-          {
-            "tag": "Sudan",
-            "titel": "RSF-Generalmajor läuft mit acht Kommandeuren zur Armee über",
-            "warum": "Es ist bereits der vierte große Überläufer in diesem Monat – ein Zeichen, dass die RSF in Kordofan unter Druck gerät.",
-            "quelle": "The New Arab",
-            "url": "https://www.newarab.com/news/sudan-rsf-commander-defects-says-israelis-training-militia",
-            "zeit": "24.11., 15:54",
-            "medien": [
-              "The New Arab"
-            ]
-          },
-          {
-            "tag": "Sudan",
-            "titel": "Armee durchbricht Belagerung von al-Obeid und nimmt al-Khuwai ein",
-            "warum": "Die Erfolge in Kordofan könnten den Krieg wenden; die RSF hält aber Darfur und Teile Süd-Kordofans, wo 90 % des Öls gefördert werden.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/11/14/how-saf-successes-in-sudans-kordofan-could-turn-tide-against-the-rsf",
-            "zeit": "14.11.",
-            "medien": [
               "Al Jazeera"
             ]
           }
@@ -6990,65 +7097,53 @@
       }
     ],
     "front": {
-      "stand": "ISW-Bewertung vom 05.12.",
-      "lage": "Das ISW meldet für den 5.12. ukrainische Geländegewinne nördlich von Charkiw und im Nordosten von Kostjantyniwka; verifizierte russische Vorstöße nennt es nicht. Ein russischer Regimentskommandeur wurde laut ISW abgesetzt, weil er KI-veränderte Videos mit vorgetäuschten Eroberungen verbreitete. Insgesamt bleibt die Front im Winter weitgehend stabil, beide Seiten greifen vor allem Nachschublinien an.",
+      "stand": "ISW-Bewertung vom 07.12.",
+      "lage": "Das ISW meldet für den 6./7.12. in den meisten Abschnitten keine russischen Vorstöße, unter anderem bei Kupjansk, Borowa, Nowopawliwka und Cherson. Die Ukraine hält den Norden von Kostjantyniwka und laut ISW auch Wesele und Nowochazke, die Moskau für erobert erklärt, und rückte im Norden der Region Sumy vor. Beide Seiten greifen im Winter vor allem Nachschub und Energie an; Fernschläge auf russische Raffinerien führen zu Tankbeschränkungen etwa bei Tatneft.",
       "punkte": [
         {
           "tag": "UA-Gegenangriff",
-          "titel": "Charkiw: ukrainische Geländegewinne nördlich der Stadt",
-          "warum": "Die Ukraine drängt Russland weiter von der Grenze zurück und entlastet die Stadt.",
-          "quelle": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/92168",
-          "zeit": "06.12.",
+          "titel": "Sumy: ukrainische Kräfte halten Stellungen und rücken im Norden der Region vor",
+          "warum": "Drängt Russland weiter von der Grenze zurück.",
+          "quelle": "ISW",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-7-2026",
+          "zeit": "07.12.",
           "medien": [
-            "Kyiv Post"
+            "ISW"
           ]
         },
         {
-          "tag": "UA-Gegenangriff",
-          "titel": "Kostjantyniwka: ukrainische Gewinne im Nordosten der Stadt",
-          "warum": "Stabilisiert einen der am stärksten umkämpften Abschnitte im Donbas.",
-          "quelle": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/92168",
-          "zeit": "06.12.",
+          "tag": "Stellungskampf",
+          "titel": "Kostjantyniwka: Ukraine hält den Nordteil, russische Eroberungsmeldungen für Wesele und Nowochazke laut ISW falsch",
+          "warum": "Der Abschnitt bleibt der am heftigsten umkämpfte im Donbas.",
+          "quelle": "ISW",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-7-2026",
+          "zeit": "07.12.",
           "medien": [
-            "Kyiv Post"
+            "ISW",
+            "Kyiv Independent"
           ]
         },
         {
           "tag": "Luftkrieg",
-          "titel": "123 Drohnen, 25 Marschflugkörper und ballistische Raketen gegen Energie- und Zivilziele",
-          "warum": "Treffer in Kyjiw und am Wasserkraftwerk Kaniw; mindestens zwölf Tote landesweit.",
-          "quelle": "RTÉ",
-          "url": "https://www.rte.ie/news/world/2026/1205/1601776-ukraine-russia-talks/",
-          "zeit": "05.12., 20:02",
+          "titel": "Russland schickt 114 Drohnen in der Nacht – Angriffe auf Wärmeversorgung fünfmal so intensiv wie im Vorjahr",
+          "warum": "Fast 150 gezielte Angriffe auf das Energienetz binnen einer Woche, Notabschaltungen in Charkiw.",
+          "quelle": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+          "zeit": "07.12., 20:04",
           "medien": [
-            "RTÉ",
-            "Kyiv Independent"
+            "Kyiv Independent",
+            "ISW"
           ]
         },
         {
-          "tag": "UA-Gegenangriff",
-          "titel": "Dobropillja: Ukrainische Kräfte säubern die Stadt von russischen Infiltratoren",
-          "warum": "Russland meldet zugleich die Einnahme von Petriwske südwestlich der Stadt – unabhängig nicht bestätigt.",
+          "tag": "Fernschlag",
+          "titel": "Ukraine trifft Buk-M3-Flugabwehr bei Kuroschany und 13 von rund 70 Iskander- und S-400-Werfern auf der Krim",
+          "warum": "Schwächt die russische Luftabwehr im Süden.",
           "quelle": "ISW",
-          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-4-2026",
-          "zeit": "04.12.",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-7-2026",
+          "zeit": "07.12.",
           "medien": [
-            "ISW",
-            "Kyiv Independent"
-          ]
-        },
-        {
-          "tag": "UA-Gegenangriff",
-          "titel": "Kramatorsk: ukrainischer Vorstoß südöstlich der Stadt bei Fedoriwka",
-          "warum": "Entlastet die Verteidigung des Ballungsraums Slowjansk–Kramatorsk.",
-          "quelle": "ISW",
-          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-4-2026",
-          "zeit": "04.12.",
-          "medien": [
-            "ISW",
-            "Kyiv Independent"
+            "ISW"
           ]
         }
       ],
@@ -7064,6 +7159,31 @@
       ]
     },
     "diplomatie": [
+      {
+        "tag": "Ukraine",
+        "titel": "Peskow: Keine neue Verhandlungsrunde mit USA und Ukraine vor Jahresende geplant",
+        "warum": "Damit verschiebt sich jede Waffenruhe-Diskussion ins Jahr 2027; Europas Rahmenplan bleibt vorerst Papier.",
+        "quelle": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/92289",
+        "zeit": "07.12.",
+        "medien": [
+          "Kyiv Post",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Israel",
+        "titel": "Eisenkot meldet Regierungsbildung – neue Regierung könnte Gaza- und Iran-Kurs neu ausrichten",
+        "warum": "Vertrauensvotum bis Sonntag; Netanjahu bleibt bis dahin geschäftsführend.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
+        "zeit": "07.12.",
+        "medien": [
+          "Al Jazeera",
+          "NBC News",
+          "Wall Street Journal"
+        ]
+      },
       {
         "tag": "Ukraine",
         "titel": "Europäer vereinbaren Rahmen für Gespräche mit Russland – Sanktions-Snapback geplant",
@@ -7100,33 +7220,21 @@
           "Arab News",
           "Xinhua"
         ]
-      },
-      {
-        "tag": "Ukraine",
-        "titel": "USA, Europa und Ukraine stimmen sich vor neuen Gesprächen mit Russland ab – Termin weiter offen",
-        "warum": "An der Videokonferenz nahmen Kushner, Witkoff und die Sicherheitsberater der E5 teil; die EU fordert Moskau auf, endlich einen Termin zu nennen.",
-        "quelle": "Kyiv Independent",
-        "url": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/",
-        "zeit": "05.12., 00:38",
-        "medien": [
-          "Kyiv Independent",
-          "ZDFheute"
-        ]
-      },
-      {
-        "titel": "Peseschkian: Teheran ist zum Dialog mit den USA bereit",
-        "warum": "Das Signal kommt, während Washington auf die Blockade setzt und Vance laut Berichten Kanäle über die Golfstaaten sucht.",
-        "quelle": "Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog-december-04-2026/#liveblog-entry-3945842",
-        "zeit": "04.12., 18:30",
-        "medien": [
-          "Times of Israel",
-          "Al Jazeera"
-        ],
-        "tag": "Iran"
       }
     ],
     "ruestung": [
+      {
+        "tag": "Ukraine",
+        "titel": "Großbritannien sagt neue Storm-Shadow-Marschflugkörper ab Januar zu",
+        "warum": "Ergänzt Kyjiws Fernschläge auf russische Infrastruktur; Stückzahl nicht genannt.",
+        "quelle": "Kyiv Independent",
+        "url": "https://kyivindependent.com/ukraine-war-latest-uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+        "zeit": "07.12., 20:04",
+        "medien": [
+          "Kyiv Independent",
+          "The Telegraph"
+        ]
+      },
       {
         "tag": "Deutschland",
         "titel": "Bundeswehr stellt die 2012 aufgelöste Heeresflugabwehrtruppe in Lüneburg neu auf",
@@ -7174,26 +7282,14 @@
           "Kyiv Independent",
           "Reuters"
         ]
-      },
-      {
-        "tag": "Ukraine",
-        "titel": "Ukraine trifft Rostec-Werk für Iskander-Sprengstoff über 900 km hinter der Grenze",
-        "warum": "Langstreckenschläge auf die Rüstungsindustrie sollen Russlands Raketenproduktion bremsen.",
-        "quelle": "Kyiv Independent",
-        "url": "https://kyivindependent.com/ukraine-strikes-russian-plant-producing-iskander-missile-parts-military-says/",
-        "zeit": "01.12., 15:13",
-        "medien": [
-          "Kyiv Independent",
-          "Reuters"
-        ]
       }
     ],
     "markt": {
-      "lage": "Brent startet nahezu unverändert bei 91,60 $ in die Woche, weil Überschussprognosen für 2027 und Aramcos Preissenkungen für Asien die neuen Minen- und Raketentreffer auf Tanker überlagern. Gold stieg am Freitag um 1,3 % auf rund 3.820 $ (Woche +5 %), Rüstungswerte bleiben gefragt, die Kriegsrisikoprämien am Golf hoch.",
+      "lage": "Brent fiel am Montag um 1,9 % auf 89,89 $ und heute früh weiter auf 89,34 $, weil das Überangebot die neuen Minen- und Raketentreffer bei Hormus überlagert. Gold gab nach dem Wochenplus auf rund 3.760–3.780 $ nach, Rüstungswerte schwankten (Renk −4,5 % nach Abstufung), die Kriegsrisikoprämien am Golf bleiben hoch.",
       "routen": [
         {
           "route": "Straße von Hormus",
-          "status": "stark eingeschränkt (ca. 53 % der Vorkriegsmenge laut Kpler), US-Blockade iranischer Häfen; laut Iran zwei Tanker am 6.12. auf Minen gelaufen, sechs Tankerangriffe vor den VAE binnen 48 Stunden (Marisks)"
+          "status": "stark eingeschränkt (ca. 53 % der Vorkriegsmenge laut Kpler), US-Blockade iranischer Häfen; laut Iran am 7.12. drei bis vier Tanker auf Minen, UKMTO: LNG-Tanker nordöstlich von Khasab getroffen"
         },
         {
           "route": "Rotes Meer / Bab al-Mandab",
@@ -7298,44 +7394,44 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "07.12., 18:03 Uhr",
+    "stand": "08.12., 05:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
-        "text": "Die Fed-Woche beginnt: Am Mittwoch, 20:00 Uhr, gilt eine Erhöhung um 25 bp auf 4,00–4,25 % als nahezu sicher (Futures preisen sie laut Reuters zu 100 % ein), der Dot-Plot dürfte zwei weitere Schritte 2027 zeigen – am Donnerstag, 14:30 Uhr, folgen die US-Verbraucherpreise (Konsens −0,1 % zum Vormonat, Kern +0,2 %).",
+        "text": "Morgen, 20:00 Uhr, dürfte die Fed laut LSEG-Daten um 25 bp auf 4,00–4,25 % erhöhen – entscheidend sind Dot-Plot und Warshs Pressekonferenz um 20:30 Uhr; am Donnerstag, 14:30 Uhr, folgen die US-Verbraucherpreise (Konsens −0,1 % zum Vormonat, Kern +0,2 %).",
         "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40452392/wall-street-week-ahead-fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound"
-      },
-      {
-        "tag": "Konflikte",
-        "text": "Iran meldet zwei weitere Tanker, die am Sonntag in der Straße von Hormus auf Minen liefen und brennen, die Houthis trafen den Faisaliah-Turm in Riad und ein Kraftwerk auf Farasan – Brent dreht am Montagmorgen nach drei Verlusttagen ins Plus und steigt um 1,5 % auf 93,05 $.",
-        "quelle": "AFP",
-        "url": "https://www.gmanetwork.com/news/topstories/world/1011856/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz/story/"
+        "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-slip-as-ai-growth-worries-mount-tesla-tumbles-ce7851d3dd8ff32d"
       },
       {
         "tag": "Märkte",
-        "text": "Tesla bricht nach dem Aus der SpaceX-Fusionsgespräche zum US-Handelsstart um 12 % ein, Nvidia verliert 6 % – der Nasdaq fällt 1,2 %, der S&P 500 0,5 %; der DAX schließt 0,45 % tiefer bei 25.799 Punkten, der MDax verliert 0,5 %.",
+        "text": "Wall Street schloss am Montag deutlich tiefer: S&P 500 −1,0 % auf 7.222 Punkte, Nasdaq −1,5 %, Tesla −10,4 % nach dem Aus der SpaceX-Gespräche, Nvidia −5,7 % – heute früh fällt der Nikkei rund 1 %, der Dollar steht bei 160,2 Yen.",
         "quelle": "AP",
-        "url": "https://www.baltimoresun.com/2026/12/07/financial-markets-tesla-spacex/"
+        "url": "https://lancasteronline.com/business/stock_market/nvidia-and-other-ai-stocks-drag-wall-street-lower-as-tesla-tumbles-10/article_5e9a8076-a3a2-56d6-8fb2-e25b847c0492.html"
       },
       {
         "tag": "Deutschland",
-        "text": "Morgen, 9:30 Uhr, wählt der Landtag in Magdeburg den Ministerpräsidenten: AfD-Kandidat Siegmund fehlen drei Stimmen, die CDU will Innenministerin Zieschang aufstellen – und laut Landesverfassungsgericht darf ein dritter Wahlgang nur stattfinden, wenn die Abgeordneten auch mit „Nein“ stimmen können.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/deutschland/wahl-des-regierungschefs-sachsen-anhalt-auch-cdu-kandidatin-tritt-gegen-siegmund-an/100275523.html"
+        "text": "Heute, 9:30 Uhr, wählt der Landtag in Magdeburg den Ministerpräsidenten: CDU-Kandidatin Zieschang, für die SPD und Grüne stimmen wollen, tritt gegen AfD-Mann Siegmund an, dessen Fraktion 39 von 83 Sitzen hat (nötig in den ersten zwei Runden: 42) – in Berlin verschiebt die Koalition das Rentenpaket auf 2027.",
+        "quelle": "taz",
+        "url": "https://taz.de/Ministerpraesidentenwahl-Sachsen-Anhalt/!6236936/"
       },
       {
-        "tag": "Daten",
-        "text": "Die deutschen Industrieaufträge sind im Oktober um 3,1 % eingebrochen statt um 1,0 % zu steigen (Inland −10,5 %); der Sentix fiel zum dritten Mal in Folge auf 0,7 Punkte (erwartet 1,9), das Euroraum-BIP für Q3 wurde mit +0,4 % bestätigt.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/unternehmen/industrie/konjunktur-industrie-mit-unerwartetem-auftragsminus/100275581.html"
+        "tag": "Energie",
+        "text": "Iran meldet drei weitere Tanker auf Minen in der Straße von Hormus, nordöstlich von Khasab brennt ein LNG-Tanker – trotzdem fällt Brent zum vierten Mal in Folge auf 89,34 $, den tiefsten Stand seit 24. November, weil das Überangebot schwerer wiegt; OPEC+ lässt die Quoten bis ins Jahr 2027 unverändert.",
+        "quelle": "Reuters",
+        "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314"
+      },
+      {
+        "tag": "Politik",
+        "text": "In Israel hat Gadi Eisenkot eine Minderheitsregierung ohne Netanjahu gebildet (46 Abgeordnete, Vertrauensvotum bis Sonntag), in den USA läuft am Freitag um Mitternacht die Finanzierung der Bundesbehörden aus – der Streit um Geld für den Iran-Krieg blockiert eine Einigung.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
       }
     ],
     "details": [
       {
         "tag": "Zinsen",
-        "titel": "Fed-Woche: Erhöhung am 9.12. gilt als sicher – Dot-Plot und CPI entscheiden über 2027",
-        "text": "Die Fed entscheidet am Mittwoch, 9.12., 20:00 Uhr, zum letzten Mal in diesem Jahr; um 20:30 Uhr spricht Fed-Chef Kevin Warsh. Laut CME FedWatch ist eine Erhöhung um 25 bp auf 4,00–4,25 % nahezu sicher, ein halber Prozentpunkt hat nur eine kleine Wahrscheinlichkeit. Es wäre nach September der zweite Schritt nach oben; die Kern-PCE-Rate lag im Oktober bei 3,3 % und damit weit über dem Ziel von 2 %.\n\nDer Markt erwartet, dass der Dot-Plot für 2027 rund zwei weitere Erhöhungen zeigt – mehr als zwei wären eine falkenhafte Überraschung. Das ist heikel, weil die US-Wirtschaft im November 6.000 Stellen verloren hat. Am Donnerstag, 14:30 Uhr, folgen die Verbraucherpreise für November (Bloomberg-Konsens −0,1 % zum Vormonat, Kern +0,2 %), also erst nach der Entscheidung.\n\nDer S&P 500 lag am Donnerstag noch rund 5 % unter seinem Rekord vom 6. Oktober; Analysten nennen den Markt „sehr fragil“. Am Freitag, 11.12., läuft zudem die Finanzierung der US-Behörden aus – im Senat wird ein Paket aus Übergangshaushalt, Verteidigungs- und Agrargesetz diskutiert.",
+        "titel": "Fed am Mittwoch: Erhöhung auf 4,00–4,25 % gilt als sicher – Dot-Plot und CPI entscheiden über 2027",
+        "text": "Die Fed entscheidet morgen, 9.12., um 20:00 Uhr zum letzten Mal in diesem Jahr, um 20:30 Uhr spricht Fed-Chef Kevin Warsh. Laut LSEG-Daten ist eine Erhöhung um 25 bp auf 4,00–4,25 % das weitgehend erwartete Ergebnis; Fed-Funds-Futures preisen bis Juli rund 89 bp Straffung ein. Der Median im Dot-Plot lag im September bei 4,1 % – zeigt er nun mehr als zwei weitere Schritte für 2027, wäre das eine falkenhafte Überraschung.\n\nHeikel ist die Lage, weil der US-Arbeitsmarkt im November 6.000 Stellen verloren hat, die Inflation aber hoch bleibt. Am Donnerstag, 14:30 Uhr, folgen die Verbraucherpreise für November: Konsens −0,1 % zum Vormonat und 3,7 % zum Vorjahr, Kernrate +0,2 % zum Vormonat und 2,9 % zum Vorjahr; dazu die Erstanträge (Konsens 193.000).\n\nDie US-Rendite für zehn Jahre liegt mit knapp 5,0 % nahe ihrem Hoch. Heute steht noch eine Auktion zehnjähriger Anleihen an (19:00 Uhr), am Donnerstag eine 30-jährige – schwache Nachfrage würde die Renditen zusätzlich treiben.",
         "wirkung": [
           {
             "markt": "Fed-Erhöhung 9.12.",
@@ -7350,7 +7446,7 @@
           {
             "markt": "US-CPI 10.12.",
             "richtung": "unsicher",
-            "warum": "Kernrate über 0,2 %: Renditen und Dollar steigen. Darunter: Entlastung für Aktien und Anleihen."
+            "warum": "Kernrate über 0,2 % zum Vormonat: Renditen und Dollar steigen. Darunter: Entlastung für Aktien und Anleihen."
           },
           {
             "markt": "EUR/USD",
@@ -7358,139 +7454,139 @@
             "warum": "Eine harte Fed stützt den Dollar; ein vorsichtiger Ausblick und schwache Inflationsdaten würden dem Euro helfen."
           }
         ],
-        "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40452392/wall-street-week-ahead-fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound",
-        "zeit": "07.12., 00:43"
+        "quelle": "Investing.com",
+        "url": "https://uk.investing.com/news/stock-market-news/fed-decision-and-cpi-key-economic-events-for-the-week-of-dec-811-2026-93CH-5023048",
+        "zeit": "07.12."
       },
       {
         "tag": "Märkte",
-        "titel": "Tesla −12 %, Nvidia −6 %: Tech-Werte ziehen Wall Street zum Start der Fed-Woche nach unten",
-        "text": "Tesla hat am Montag in einer SEC-Mitteilung bekannt gegeben, dass die Fusionsgespräche mit SpaceX beendet sind: Die Sonderausschüsse beider Firmen konnten sich nicht auf die Bedingungen einigen, auch nicht über die Bewertung. Der Zusammenschluss per Aktientausch hätte einen Konzern mit rund 3,4 Bio. $ Börsenwert geschaffen. Tesla löst den Sonderausschuss auf; die Aktie fiel vorbörslich um mehr als 9 % und zum Handelsstart um 12 %, SpaceX gab 3 % nach.\n\nNvidia hat in einer Pflichtmitteilung erklärt, „bestimmte Lieferungen kontrollierter Produkte in Taiwan“ auf die Einhaltung von US-Exportregeln zu überprüfen und die Folgen für Bilanzierung und Kontrollen zu bewerten. Hintergrund sind Berichte, wonach Blackwell-Server über Umwege in ein Shanghaier Rechenzentrum gelangten. Kunden mit Sitz in Taiwan standen im letzten Quartal für 30,3 Mrd. $ Umsatz, mehr als ein Viertel des Gesamtumsatzes von 115,8 Mrd. $. Taiwans Leitindex fiel am Montag bis zu 5 %, TSMC über 4 %; Taiwan erwägt schärfere Exportkontrollen.\n\nDen Quartalsbericht (10-Q) hatte Nvidia am Freitag wegen „wesentlicher Schwächen“ in den internen Kontrollen nicht fristgerecht eingereicht; die Nachfrist endet am Mittwoch, 9.12. CEO Jensen Huang soll am Donnerstag, 10.12., in geheimer Sitzung vor dem Geheimdienstausschuss des Repräsentantenhauses aussagen. Die Aktie fiel am Freitag um 8 %.\n\nAm Mittwochabend, nach der Fed, legen Adobe (22:05 Uhr) und Broadcom (22:15 Uhr) Zahlen vor – Broadcom gilt als wichtigster Test für die KI-Stimmung der Woche. Zum US-Handelsstart fiel der Nasdaq um 1,2 % und der S&P 500 um 0,5 %, der Dow lag knapp im Plus: Außerhalb der Technologie stiegen die meisten Werte. CoreWeave verlor 4 % nach Anmeldung einer Kapitalerhöhung. Der DAX schloss 0,45 % tiefer bei 25.799 Punkten und scheiterte erneut an der Marke von 26.000; der MDax verlor 0,5 %. Infineon fiel um 4 %, Stabilus stieg nach seinem Ausblick um 12,5 %.",
+        "titel": "S&P 500 −1 %, Nasdaq −1,5 %: Tesla und Nvidia ziehen Wall Street vor der Fed nach unten",
+        "text": "Der S&P 500 verlor am Montag 1,0 % auf 7.222,54 Punkte, der Dow 0,7 % auf 50.420,61 und der Nasdaq 1,5 % auf 23.826,04. Tesla fiel um 10,4 %, nachdem die Fusionsgespräche mit SpaceX an der Bewertung gescheitert waren; Nvidia verlor 5,7 % auf 130,87 $. Der Konzern hat seinen Quartalsbericht (10-Q) verschoben und „wesentliche Schwächen“ in der internen Kontrolle eingeräumt, weil das Top-Management Beziehungen nicht wie vorgeschrieben gemeldet hatte; die Nachfrist endet am Mittwoch, 9.12. Der Halbleiterindex SOX lag zeitweise 5 % im Minus, Micron verlor 6,8 %.\n\nGegen den Trend stiegen Meta (+2,9 %, KI-Agent Muse in Europa) und Modexus Solutions (+37 %) nach Berichten über Übernahmegespräche mit Samsung für rund 15 Mrd. $. In Europa brach Vestas um rund 15 % ein, weil erneut ein Rotorblatt einer V236-Turbine auf See gebrochen ist. Der DAX hatte 0,45 % tiefer bei 25.799 Punkten geschlossen.\n\nAsien folgt heute früh: Der Nikkei fiel zum Start rund 1 % auf etwa 59.060 Punkte, der Kospi 0,7 %, US-Futures notieren etwa 0,25 % tiefer. Bitcoin erholte sich auf rund 47.500 $, nachdem er am Wochenende fast auf 40.000 $ gefallen war.",
         "wirkung": [
           {
-            "markt": "Nvidia",
-            "richtung": "unsicher",
-            "warum": "Fristgerechter 10-Q ohne neue Belastungen: Erholung möglich. Weitere Verzögerung oder Exportverstöße bestätigt: weiterer Druck."
-          },
-          {
-            "markt": "TSMC, Taiwan-Zulieferer",
+            "markt": "DAX-Eröffnung",
             "richtung": "faellt",
-            "warum": "Schärfere Prüfungen und mögliche Exportkontrollen Taiwans bedrohen Lieferungen an Nvidia-Kunden."
+            "warum": "Die schwachen Vorgaben aus New York und Tokio und der Chip-Ausverkauf dürften auf Infineon und Co. drücken."
           },
           {
-            "markt": "Nasdaq 100",
+            "markt": "Chipwerte (Nvidia, TSMC, Infineon)",
             "richtung": "unsicher",
-            "warum": "Nvidia ist das größte Indexgewicht; 10-Q-Frist, Fed und Broadcom machen Mittwoch zum Schlüsseltag."
+            "warum": "Reicht Nvidia den 10-Q bis Mittwoch ohne neue Belastungen ein: Erholung möglich. Weitere Verzögerung: neuer Druck. Broadcom-Zahlen am Mittwochabend sind der zweite Test."
           },
           {
             "markt": "Tesla",
-            "richtung": "faellt",
-            "warum": "Die Fusionsfantasie, die die Aktie seit Anfang Dezember um fast 14 % trieb, ist mit −12 % zum Handelsstart fast vollständig ausgepreist; offen ist nur, ob Gespräche später wieder aufgenommen werden."
+            "richtung": "seitwaerts",
+            "warum": "Der Fusionsaufschlag ist ausgepreist; nun zählen Absatz und Robotaxi-Pläne."
+          },
+          {
+            "markt": "Bitcoin",
+            "richtung": "unsicher",
+            "warum": "Die Erholung auf 47.500 $ ist fragil – eine harte Fed würde riskante Anlagen erneut belasten."
           }
         ],
         "quelle": "AP",
-        "url": "https://www.baltimoresun.com/2026/12/07/financial-markets-tesla-spacex/",
-        "zeit": "07.12., 16:35"
-      },
-      {
-        "tag": "Konflikte",
-        "titel": "Golf: Zwei Tanker laufen auf Minen, Houthis treffen Riads Faisaliah-Turm – Öl bleibt trotzdem ruhig",
-        "text": "Irans Revolutionsgarden und Armee meldeten am Sonntag in getrennten Erklärungen, zwei Tanker seien in der Straße von Hormus bzw. im westlichen Golf von Oman auf Minen gelaufen und in Brand geraten; sie hätten nicht genehmigte Routen mit abgeschalteten Ortungssystemen genutzt. Unabhängige Bestätigungen fehlen; das US-Militär hatte erklärt, die Hauptrouten minenfrei gemacht zu haben. Laut Marisks gab es binnen 48 Stunden sechs Angriffe auf Tanker vor der Ostküste der VAE.\n\nDie Houthis trafen am Sonntag erstmals direkt den Faisaliah-Turm in Riad, das erste Hochhaus des Landes, und ein Kraftwerk auf der Rotmeerinsel Farasan; Verletzte gab es laut saudischer Seite nicht. Diplomatisch bemüht sich Pakistan um neue Gespräche: Außenminister Wadephul warb in Islamabad für ein Ende der Hormus-Blockade, am 18.12. trifft er seinen Kollegen Dar in Berlin.\n\nDer Ölmarkt reagiert kaum: Brent notierte am frühen Montag bei 91,60 $ (−3 Cent), WTI bei 83,10 $. Die Verladungen aus Nahost lagen im November über 80 % des Vorkriegsniveaus, die IEA erwartet ab dem vierten Quartal einen Überschuss, und Saudi Aramco senkte die Januarpreise für Asien auf den tiefsten Stand seit Jahrzehnten.",
-        "wirkung": [
-          {
-            "markt": "Brent",
-            "richtung": "seitwaerts",
-            "warum": "Angriffe und Überangebot halten sich die Waage; erst eine Blockade der Hauptrouten oder Treffer auf saudische Ölanlagen würden den Preis deutlich treiben."
-          },
-          {
-            "markt": "Tankerfrachten und Versicherungen",
-            "richtung": "steigt",
-            "warum": "Neue Minen- und Raketentreffer vor den VAE erhöhen die Kriegsrisikoprämien für Golfrouten."
-          },
-          {
-            "markt": "Gold",
-            "richtung": "steigt",
-            "warum": "Eskalation auf saudischem Boden und Unsicherheit vor der Fed stützen die Nachfrage nach sicheren Häfen."
-          }
-        ],
-        "quelle": "AFP",
-        "url": "https://www.gmanetwork.com/news/topstories/world/1011856/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz/story/",
-        "zeit": "06.12., 22:07"
+        "url": "https://lancasteronline.com/business/stock_market/nvidia-and-other-ai-stocks-drag-wall-street-lower-as-tesla-tumbles-10/article_5e9a8076-a3a2-56d6-8fb2-e25b847c0492.html",
+        "zeit": "07.12."
       },
       {
         "tag": "Deutschland",
-        "titel": "Sachsen-Anhalt: CDU will Zieschang gegen Siegmund aufstellen – Wahl am Dienstag",
-        "text": "Der Landtag in Magdeburg wählt am Dienstag, 8.12., ab 9:30 Uhr den Ministerpräsidenten. Die AfD hat 39 der 83 Sitze, ihr Kandidat Ulrich Siegmund braucht in den ersten beiden Wahlgängen 42 Stimmen; im dritten reicht die einfache Mehrheit. Gegenkandidaten sind Eva von Angern (Linke) und Petra Grimm-Benne (SPD, unterstützt von den Grünen); das BSW will sich enthalten.\n\nDie CDU (15 Sitze) will laut dpa nun Innenministerin Tamara Zieschang (56) aufstellen; formell beschlossen ist das noch nicht, die Fraktion trifft sich am Dienstag vor der Wahl. Landeschef Sepp Müller wirft Siegmund vor, Zusagen gebrochen zu haben. Selbst mit SPD, Grünen und Linken käme Zieschang nur auf 39 Stimmen – so viele wie die AfD; enthält sich das BSW, fehlt ihr die Mehrheit. Ein eigener Kandidat mit allen 15 CDU-Stimmen soll vor allem Verdacht auf Abweichler entkräften, die AfD behauptet Gespräche mit einzelnen CDU-Abgeordneten. Grimm-Benne will bei einem gemeinsamen Kandidaten zurückziehen.\n\nDas Landesverfassungsgericht in Dessau-Roßlau hat am Sonntagabend auf Antrag von acht Grünen-Abgeordneten per einstweiliger Anordnung entschieden: Ein dritter Wahlgang mit mehreren Kandidaten ist nur zulässig, wenn auf dem Stimmzettel auch „Nein“ angekreuzt werden kann – sonst könnte im Extremfall eine einzige Stimme reichen. Andernfalls muss die Hauptsache abgewartet werden.\n\nEin ergebnisloser Verlauf könnte zur Vertagung auf den 15.12. führen. Der erste AfD-Regierungschef eines Landes wäre ein politisches Signal mit Wirkung auf Berlin.",
+        "titel": "Magdeburg: Zieschang gegen Siegmund – SPD und Grüne stellen sich hinter die CDU-Kandidatin",
+        "text": "Um 9:30 Uhr wählt der Landtag von Sachsen-Anhalt in einer Sondersitzung den Ministerpräsidenten. Nachdem die CDU die geschäftsführende Innenministerin Tamara Zieschang nominiert hatte, zog SPD-Kandidatin Petra Grimm-Benne zurück; SPD und Grüne wollen nun Zieschang wählen, um die Stimmen gegen AfD-Spitzenkandidat Ulrich Siegmund zu bündeln. Dritte Bewerberin ist Linken-Fraktionschefin Eva von Angern.\n\nDie AfD hat 39 der 83 Sitze und damit so viele wie CDU, SPD, Grüne und Linke zusammen. In den ersten beiden Wahlgängen sind 42 Stimmen nötig – Siegmund fehlen drei. Das BSW (5 Sitze) will sich enthalten. Ein dritter Wahlgang, in dem die einfache Mehrheit reicht, darf laut Landesverfassungsgericht nur stattfinden, wenn die Abgeordneten auch mit „Nein“ stimmen können. Bis zu einer Wahl bleibt die Regierung Schulze geschäftsführend im Amt.\n\nIn Berlin verschiebt die schwarz-rote Koalition den Kabinettsbeschluss zum Rentenpaket auf 2027 – gegen den Wunsch von Kanzler Merz. Teile der Union lehnen die Regeln zur abschlagsfreien Frührente ab, die Junge Gruppe will die Kapitalrente im selben Paket. Deren Start am 1. Januar 2028 bleibe gesichert, so die Regierung.",
         "wirkung": [
           {
-            "markt": "Investitionsklima Ostdeutschland",
-            "richtung": "unsicher",
-            "warum": "Ein AfD-Ministerpräsident dürfte Debatten über Fachkräfte und Ansiedlungen (z. B. Chip- und Batteriewerke) anheizen; eine Mitte-Lösung würde beruhigen."
+            "markt": "Bund-Renditen",
+            "richtung": "seitwaerts",
+            "warum": "Die Rentenverschiebung ändert kurzfristig nichts an der Haushaltslage; Fed und EZB-Erwartungen bestimmen die Richtung."
           },
           {
-            "markt": "Bundesanleihen",
-            "richtung": "seitwaerts",
-            "warum": "Landespolitik bewegt Bundesanleihen kaum, solange die Bundesregierung nicht unter Druck gerät."
+            "markt": "Ostdeutsche Standortaktien",
+            "richtung": "unsicher",
+            "warum": "Ein AfD-Ministerpräsident würde die Debatte über Investitionen und Fachkräfte im Osten verschärfen; ein Sieg Zieschangs hielte den Status quo."
+          },
+          {
+            "markt": "Versicherer / Fondsanbieter",
+            "richtung": "unsicher",
+            "warum": "Die Kapitalrente ab 2028 ist ein Geschäftsfeld – ihre Ausgestaltung bleibt bis 2027 offen."
           }
         ],
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/deutschland/wahl-des-regierungschefs-sachsen-anhalt-auch-cdu-kandidatin-tritt-gegen-siegmund-an/100275523.html",
-        "zeit": "07.12., 04:30"
-      },
-      {
-        "tag": "Daten",
-        "titel": "Industrieaufträge Oktober −3,1 % statt +1,0 % – Inland bricht um 10,5 % ein",
-        "text": "Der Auftragseingang im Verarbeitenden Gewerbe ist im Oktober laut Statistischem Bundesamt um 3,1 % zum Vormonat gefallen; Ökonomen hatten ein Plus von 1,0 % erwartet. Der September wurde auf +4,9 % nach oben revidiert. Ohne Großaufträge lag das Minus sogar bei 5,9 %. Die Inlandsaufträge sanken um 10,5 %, die Auslandsaufträge stiegen um 2,1 % (Euroraum −4,3 %, Rest der Welt +6,6 %). Maschinenbau (−8,6 %) und Autoindustrie (−7,9 %) verloren deutlich, Metallerzeugnisse legten um 30,6 % zu; der reale Umsatz fiel um 1,0 %.\n\nCommerzbank-Chefvolkswirt Jörg Krämer: „Die gebeutelte Industrie kommt nicht in Schwung.“ Er nennt fehlende Reformen, Chinas Konkurrenz und US-Zölle. Bethmann-HAL-Ökonom Alexander Krüger erwartet durch das Fiskalpaket zwar mehr Aufträge, sieht aber Probleme bei der Umsetzung in Produktion. Morgen um 8:00 Uhr folgt die Industrieproduktion für Oktober.\n\nDie übrigen Daten des Vormittags passen ins Bild: Der Sentix-Konjunkturindex für den Euroraum fiel im Dezember auf 0,7 Punkte (Vormonat 2,4, erwartet 1,9), das dritte Minus in Folge. Eurostat bestätigte das Euroraum-Wachstum im dritten Quartal mit +0,4 % zum Vorquartal.",
-        "wirkung": [
-          {
-            "markt": "Bund-Renditen 10 J.",
-            "richtung": "faellt",
-            "warum": "Schwache Industriedaten dämpfen Wachstumserwartungen und stützen Anleihen."
-          },
-          {
-            "markt": "DAX-Zykliker (Maschinenbau, Autos)",
-            "richtung": "faellt",
-            "warum": "Der Einbruch bei Maschinenbau und Autobau trifft genau diese Branchen."
-          },
-          {
-            "markt": "EZB-Erhöhung 17.12.",
-            "richtung": "seitwaerts",
-            "warum": "Ein Monatswert ändert wenig an der hohen Erhöhungswahrscheinlichkeit, die von der Inflation getrieben wird."
-          },
-          {
-            "markt": "Industrieproduktion Okt. (8.12.)",
-            "richtung": "unsicher",
-            "warum": "Der reale Umsatz fiel um 1,0 %: Das spricht eher für eine schwache Produktionszahl morgen."
-          }
-        ],
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/unternehmen/industrie/konjunktur-industrie-mit-unerwartetem-auftragsminus/100275581.html",
-        "zeit": "07.12., 09:02"
+        "quelle": "taz",
+        "url": "https://taz.de/Ministerpraesidentenwahl-Sachsen-Anhalt/!6236936/",
+        "zeit": "07.12., 19:29"
       },
       {
         "tag": "Energie",
-        "titel": "Öl dreht ins Plus: Brent steigt auf 93 $ – Aramco senkt trotzdem Asien-Preise auf Jahrzehntetief",
-        "text": "Nach drei Verlusttagen dreht Öl am Montagmorgen ins Plus: Brent stieg bis 6:13 Uhr um 1,42 $ (+1,5 %) auf 93,05 $, WTI um 1,5 % auf 84,42 $. Treiber sind die Houthi-Angriffe auf ein saudisches Kraftwerk, die Serie von Tankerangriffen vor den VAE und Staus an den türkischen Meerengen, die russische Exporte über das Mittelmeer verteuern. Händler betonen aber, dass viel Kriegsrisiko eingepreist ist; die IEA erwartet ab dem vierten Quartal wieder einen Überschuss, und der überraschende US-Stellenabbau dämpft die Nachfrageerwartung.\n\nSaudi Aramco senkte die offiziellen Verkaufspreise für Januar-Lieferungen nach Asien auf den tiefsten Stand seit Jahrzehnten – ein Zeichen, dass Riad Marktanteile verteidigt. Gegen den Preisdruck stehen die Angriffe am Golf: neue Minen- und Raketentreffer auf Tanker vor den VAE und Houthi-Angriffe auf saudische Infrastruktur.\n\nTTF-Gas fiel am Freitag auf ein Zweimonatstief von rund 78,5 €/MWh, weil mehr LNG nach Europa kommt; die niedrigen EU-Speicher (rund 64 %) bleiben bei Kälte das größte Risiko.",
+        "titel": "Neue Minentreffer bei Hormus, LNG-Tanker brennt – Brent fällt trotzdem auf 89 $",
+        "text": "Die Marine der Revolutionsgarden meldete am Montag, drei Öltanker seien auf „nicht genehmigten“ Routen in der Straße von Hormus auf Minen gelaufen und in Brand geraten; zuvor hatte Irans Marine einen vierten Treffer gemeldet. Reuters konnte das nicht unabhängig prüfen. Laut der britischen UKMTO wurde zudem ein auslaufender LNG-Tanker nordöstlich von Khasab (Oman) von einem Geschoss getroffen und fing Feuer.\n\nDer Ölmarkt reagiert kaum: Brent schloss am Montag 1,9 % tiefer bei 89,89 $ und fiel heute früh weiter auf 89,34 $, WTI auf 81,01 $ – der vierte Verlusttag in Folge. Händler sehen das Angebot in einigen Regionen inzwischen über der Nachfrage; Saudi Aramco hat die Januarpreise für Asien auf ein Jahrzehntetief gesenkt. OPEC+ behält laut Russlands Vizepremier Nowak die Förderquoten bis ins Jahr 2027 bei, konnte sich aber nicht auf die Kapazitätsprüfung einigen.\n\nDie strategische US-Ölreserve sank um 3,4 Mio. auf 267,1 Mio. Barrel, den niedrigsten Stand seit 1982. Der Gaspreis TTF lag am Montag mit 79,3 €/MWh erstmals seit Oktober unter 80 €, weil mehr US-LNG nach Europa fließt.",
         "wirkung": [
           {
             "markt": "Brent",
             "richtung": "unsicher",
-            "warum": "Weitere Treffer auf Tanker oder saudische Anlagen: Anstieg über 95 $. Bleibt es ruhig: Überangebot und Aramco-Rabatte drücken den Preis zurück Richtung 90 $."
-          },
-          {
-            "markt": "Inflationserwartungen Euroraum",
-            "richtung": "faellt",
-            "warum": "Fallende Öl- und Gaspreise dämpfen die Energiekomponente vor der EZB-Sitzung am 17.12."
+            "warum": "Überangebot drückt; ein Treffer mit Toten oder eine Sperrung weiterer Routen würde die Risikoprämie aber schnell zurückbringen."
           },
           {
             "markt": "TTF-Gas",
             "richtung": "unsicher",
-            "warum": "Mildes Wetter und mehr LNG: weiter fallend. Kälteeinbruch bei leeren Speichern: schneller Anstieg."
+            "warum": "US-LNG entlastet; Angriffe auf LNG-Tanker bei Hormus und niedrige EU-Speicher (rund 61 %) halten das Risiko hoch."
+          },
+          {
+            "markt": "Tanker-Frachtraten / Versicherung",
+            "richtung": "steigt",
+            "warum": "Neue Minen- und Raketentreffer erhöhen Kriegsrisikoprämien am Golf."
           }
         ],
         "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40452406/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks",
-        "zeit": "07.12., 06:56"
+        "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
+        "zeit": "08.12."
+      },
+      {
+        "tag": "Politik",
+        "titel": "Israel: Eisenkot bildet Minderheitsregierung – USA: Shutdown droht am Freitag",
+        "text": "Gadi Eisenkot hat Präsident Herzog mitgeteilt, dass er eine Regierung gebildet hat, die Benjamin Netanjahu ablösen soll. Beteiligt sind seine Partei Jaschar, Lapids Jesch Atid, Liebermans Jisrael Beitenu und Golans Demokraten; die Notregierung stützt sich auf 46 Abgeordnete, braucht also Enthaltungen. Das Vertrauensvotum muss bis Sonntag stattfinden. Netanjahu bleibt bis dahin geschäftsführend im Amt und rief zu Protesten auf; Smotrich wirft Eisenkot vor, sich auf „Feinde Israels“ zu stützen.\n\nIn Washington muss der Kongress bis Freitag um Mitternacht (Samstag, 6:00 Uhr MEZ) einen Haushalt beschließen. Progressive Demokraten wollen Mittel für den Iran-Krieg sperren, der Senat arbeitet an einem großen Paket mit Verteidigungs- und Agrargesetz, das Repräsentantenhaus an einem kleineren Gesetz. Es wäre der vierte Shutdown in Trumps zweiter Amtszeit. Senats-Demokratenchef Chuck Schumer kündigte zudem an, 2028 nicht erneut zu kandidieren.",
+        "wirkung": [
+          {
+            "markt": "Schekel / israelische Anleihen",
+            "richtung": "unsicher",
+            "warum": "Ein erfolgreiches Vertrauensvotum könnte Stabilität bringen; scheitert es, drohen weitere Monate ohne handlungsfähige Regierung."
+          },
+          {
+            "markt": "US-Staatsanleihen",
+            "richtung": "unsicher",
+            "warum": "Ein Shutdown verzögert Konjunkturdaten und erhöht die politische Risikoprämie; kurze Shutdowns bewegten Märkte bisher kaum."
+          },
+          {
+            "markt": "Rüstungswerte",
+            "richtung": "unsicher",
+            "warum": "Eine Sperre der Iran-Kriegsmittel würde Aufträge verzögern; das Verteidigungsgesetz im Senatspaket stützt dagegen."
+          }
+        ],
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
+        "zeit": "07.12."
+      },
+      {
+        "tag": "Daten",
+        "titel": "Japans Wirtschaft schrumpft stärker, Chinas Exporte +30 %, Australien hält Zinsen",
+        "text": "Japans Bruttoinlandsprodukt schrumpfte im dritten Quartal laut zweiter Schätzung um 0,2 % zum Vorquartal (annualisiert −0,8 %), erwartet war Stagnation; die erste Schätzung lag bei −0,1 % annualisiert. Ursache sind vor allem technische Revisionen, schwächere Exporte und Lagerabbau, die Unternehmensinvestitionen stiegen dagegen um 1,8 %. Ökonomen erwarten trotzdem, dass die Bank of Japan nächste Woche auf 1,5 % erhöht.\n\nChinas Exporte stiegen im November um 30,2 % zum Vorjahr und damit etwas schwächer als erwartet (Oktober +35,2 %), die Importe um 41,8 %. Der Handelsüberschuss lag bei 117,5 Mrd. $, von Januar bis November bei rund 1,16 Bio. $ – der Rekord des Vorjahres ist in Reichweite.\n\nDie Reserve Bank of Australia ließ den Leitzins einstimmig bei 4,85 % (18-Jahres-Hoch nach fünf Erhöhungen in diesem Jahr); nächste Entscheidung am 9. Februar. Um 8:00 Uhr folgt die deutsche Industrieproduktion für Oktober, nachdem die Aufträge um 3,1 % eingebrochen waren.",
+        "wirkung": [
+          {
+            "markt": "Yen",
+            "richtung": "unsicher",
+            "warum": "Schwaches Wachstum spricht gegen Tempo bei der BoJ; die erwartete Erhöhung am 18.12. und Interventionsgefahr über 160 stützen."
+          },
+          {
+            "markt": "DAX-Exporteure",
+            "richtung": "unsicher",
+            "warum": "Chinas Importe +41,8 % sind ein positives Signal, der Exportdruck aus China auf europäische Industrie bleibt aber hoch."
+          },
+          {
+            "markt": "Industrieproduktion DE (8:00 Uhr)",
+            "richtung": "unsicher",
+            "warum": "Nach dem Auftragseinbruch wäre ein weiteres Minus ein Signal für ein schwaches viertes Quartal."
+          }
+        ],
+        "quelle": "Reuters",
+        "url": "https://www.investing.com/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction-5072194",
+        "zeit": "08.12."
       }
     ],
     "begriffe": [
@@ -7499,28 +7595,28 @@
         "erklaerung": "Grafik in den vierteljährlichen Projektionen der Fed, in der jedes FOMC-Mitglied anonym seinen erwarteten Leitzins zum Jahresende einträgt. Der Median gilt als Signal für den künftigen Zinspfad – Änderungen bewegen oft stärker als der Zinsschritt selbst."
       },
       {
-        "begriff": "Kernrate (Core CPI)",
-        "erklaerung": "Inflationsrate ohne die schwankungsanfälligen Preise für Energie und Nahrungsmittel. Notenbanken schauen vor allem auf sie, weil sie den zugrunde liegenden Preisdruck besser zeigt als die Gesamtrate."
-      },
-      {
-        "begriff": "10-Q und Form 12b-25",
-        "erklaerung": "Der 10-Q ist der Quartalsbericht börsennotierter US-Unternehmen an die SEC. Wer die Frist nicht schafft, reicht das Formular 12b-25 ein und erhält beim Quartalsbericht fünf Kalendertage Aufschub; ein weiteres Verfehlen kann Börsenregeln und Kreditverträge berühren."
-      },
-      {
         "begriff": "Wesentliche Schwäche (Material Weakness)",
-        "erklaerung": "Mangel im internen Kontrollsystem der Finanzberichterstattung, bei dem eine vernünftige Möglichkeit besteht, dass eine wesentliche Falschdarstellung nicht rechtzeitig verhindert oder entdeckt wird. Unternehmen müssen sie nach dem Sarbanes-Oxley Act offenlegen."
+        "erklaerung": "Begriff aus dem US-Bilanzrecht (Sarbanes-Oxley): ein Mangel in der internen Kontrolle, bei dem eine wesentliche Fehldarstellung im Abschluss nicht mit hinreichender Wahrscheinlichkeit verhindert oder rechtzeitig entdeckt wird. Er muss offengelegt werden und belastet meist das Vertrauen der Anleger."
       },
       {
-        "begriff": "Offizieller Verkaufspreis (OSP)",
-        "erklaerung": "Monatlich festgelegter Auf- oder Abschlag, den staatliche Ölkonzerne wie Saudi Aramco gegenüber einem Referenzpreis (für Asien Oman/Dubai) verlangen. Eine Senkung gilt als Signal, dass der Produzent Marktanteile verteidigen will oder die Nachfrage schwach ist."
+        "begriff": "Annualisierte Wachstumsrate",
+        "erklaerung": "Hochrechnung einer Quartalsveränderung auf ein Jahr: (1 + Quartalsrate)^4 − 1. Japan und die USA melden ihr BIP so; −0,2 % im Quartal entsprechen rund −0,8 % annualisiert. Europa meldet dagegen meist die einfache Quartalsrate."
       },
       {
-        "begriff": "Snapback-Mechanismus",
-        "erklaerung": "Vertragsklausel, nach der aufgehobene Sanktionen automatisch und ohne neue Abstimmung wieder in Kraft treten, wenn die Gegenseite gegen eine Vereinbarung verstößt. Die EU will so eine schrittweise Lockerung der Russland-Sanktionen absichern."
+        "begriff": "Konstruktives Vertrauensvotum / Investitur",
+        "erklaerung": "In Israel muss eine neue Regierung von der Knesset per Vertrauensabstimmung bestätigt werden; dafür reicht eine einfache Mehrheit der Anwesenden. Eine Minderheitsregierung kann daher mit Enthaltungen anderer Fraktionen ins Amt kommen."
       },
       {
-        "begriff": "Short Squeeze",
-        "erklaerung": "Steigt ein Kurs, müssen Leerverkäufer ihre Positionen durch Käufe schließen, um Verluste zu begrenzen. Diese erzwungenen Käufe treiben den Kurs weiter – typisch für schnelle Erholungen nach Crashs wie bei Bitcoin am Wochenende."
+        "begriff": "Übergangshaushalt (Continuing Resolution)",
+        "erklaerung": "Gesetz, mit dem der US-Kongress die Behörden vorübergehend auf Vorjahresniveau weiterfinanziert, wenn die regulären Haushaltsgesetze fehlen. Läuft weder Haushalt noch Übergangshaushalt, müssen nicht unverzichtbare Bundesbehörden schließen (Shutdown)."
+      },
+      {
+        "begriff": "Kapitalgedeckte Rente",
+        "erklaerung": "Altersvorsorge, bei der Beiträge am Kapitalmarkt angelegt werden und die spätere Rente aus dem angesparten Vermögen samt Erträgen gezahlt wird – anders als im Umlageverfahren, in dem die aktuellen Beitragszahler die laufenden Renten finanzieren."
+      },
+      {
+        "begriff": "Strategische Ölreserve (SPR)",
+        "erklaerung": "Staatliche Notreserve der USA in Salzkavernen an der Golfküste, angelegt nach dem Ölschock 1973/74. Freigaben sollen Versorgungsausfälle überbrücken; ein niedriger Stand verringert den Spielraum der Regierung bei neuen Krisen."
       }
     ],
     "literatur": [
@@ -7533,27 +7629,32 @@
       {
         "titel": "Consumer Price Index – News Release",
         "autor": "U.S. Bureau of Labor Statistics, monatlich",
-        "url": "https://www.bls.gov/cpi/",
-        "warum": "Primärquelle für die Verbraucherpreise am 10.12. inklusive Kernrate und Detailkomponenten."
+        "url": "https://www.bls.gov/news.release/cpi.toc.htm",
+        "warum": "Primärquelle für die US-Inflationsdaten am Donnerstag, 14:30 Uhr."
       },
       {
-        "titel": "Form 12b-25: Notification of Late Filing",
-        "autor": "U.S. Securities and Exchange Commission",
-        "url": "https://www.sec.gov/files/form12b-25.pdf",
-        "warum": "Das Formular, mit dem Nvidia den Aufschub bis 9.12. erhalten hat – erklärt, was eine verspätete Pflichtmitteilung bedeutet."
+        "titel": "Quarterly Estimates of GDP (Sokuhō)",
+        "autor": "Cabinet Office, Government of Japan (ESRI), laufend",
+        "url": "https://www.esri.cao.go.jp/en/sna/sokuhou/sokuhou_top.html",
+        "warum": "Originaldaten zur heute revidierten BIP-Schätzung für das dritte Quartal."
       },
       {
         "titel": "Verfassung des Landes Sachsen-Anhalt, Art. 65 (Wahl des Ministerpräsidenten)",
-        "autor": "Landtag von Sachsen-Anhalt",
-        "url": "https://www.landtag.sachsen-anhalt.de/",
-        "warum": "Regelt die Mehrheiten in den drei Wahlgängen am Dienstag."
+        "autor": "Land Sachsen-Anhalt, 1992 (mit Änderungen)",
+        "url": "https://www.landesrecht.sachsen-anhalt.de/bsst/document/jlr-VerfSTpArt65",
+        "warum": "Regelt die Mehrheiten in den drei Wahlgängen der heutigen Wahl."
+      },
+      {
+        "titel": "Shutdown of the Federal Government: Causes, Processes, and Effects (RL34680)",
+        "autor": "Congressional Research Service, Clinton T. Brass, fortlaufend aktualisiert",
+        "warum": "Erklärt, was bei einem Shutdown schließt, wer weiterarbeitet und welche Folgen frühere Shutdowns hatten."
       }
     ]
   },
   "energie": {
-    "stand": "07.12. 18:03",
+    "stand": "08.12. 05:03",
     "oel": {
-      "lage": "Brent dreht am Montagmorgen nach drei Verlusttagen ins Plus und steigt um 1,5 % auf 93,05 $ (WTI 84,42 $), weil Houthi-Angriffe auf saudische Infrastruktur, Tankertreffer vor den VAE und Staus an den türkischen Meerengen die Angebotssorgen anheizen. Dagegen stehen die IEA-Prognose eines Überschusses ab Q4 und Aramcos Januarpreise für Asien auf dem tiefsten Stand seit Jahrzehnten.",
+      "lage": "Brent fiel heute früh zum vierten Mal in Folge auf 89,34 $ (WTI 81,01 $), den tiefsten Stand seit 24. November, nachdem es am Montag 1,9 % verloren hatte. Signale eines Überangebots, Aramcos Asienpreise auf Jahrzehntetief und die Zusage von OPEC+, die Quoten bis 2027 zu halten, wiegen schwerer als neue Minentreffer bei Hormus.",
       "foerderung": [
         {
           "land": "USA",
@@ -7626,7 +7727,7 @@
       "quelle": "Förderung: Rohöl 2025, Welt 84,4 Mio. b/d; Verbrauch: 2024 (EIA, Energy Institute Statistical Review 2026)",
       "opec": {
         "stand": "Treffen 29.11.",
-        "lage": "Die 42. Ministerkonferenz am 29.11. ließ die Quoten für das erste Quartal 2027 unverändert, konnte sich laut Reuters aber nicht auf zentrale Fragen einigen: Irak blockierte die Kapazitätsprüfung für neue Basismengen (Irak will 6 statt 4,43 Mio. b/d), die Förderpolitik für 2027 bleibt offen. Die VAE sind seit 1.5.2026 nicht mehr dabei.",
+        "lage": "Die 42. Ministerkonferenz am 29.11. ließ die Quoten für das erste Quartal 2027 unverändert; laut Russlands Vizepremier Nowak bleiben sie bis ins Jahr 2027 bestehen. Ungelöst ist die Kapazitätsprüfung für neue Basismengen, die der Irak blockiert (er will 6 statt 4,43 Mio. b/d). Die VAE sind seit 1.5.2026 nicht mehr dabei.",
         "quoten": [
           {
             "land": "Saudi-Arabien",
@@ -7858,14 +7959,50 @@
     "news": [
       {
         "tag": "Öl",
-        "titel": "Öl dreht ins Plus: Brent steigt um 1,5 % auf 93,05 $ – Aramco senkt dennoch Januarpreise für Asien",
-        "warum": "Angriffe am Golf und Engpässe an den türkischen Meerengen überwiegen vorerst die Überangebotssorgen.",
+        "titel": "Brent fällt zum vierten Mal in Folge auf 89,34 $ – Überangebot wiegt schwerer als Hormus-Risiko",
+        "warum": "OPEC+ hält die Quoten, Aramco senkt Asienpreise; die US-Ölreserve liegt mit 267,1 Mio. Barrel so tief wie seit 1982 nicht.",
         "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40452406/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks",
-        "zeit": "07.12., 06:56",
+        "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
+        "zeit": "08.12.",
         "medien": [
           "Reuters",
+          "AP"
+        ]
+      },
+      {
+        "tag": "Hormus",
+        "titel": "Iran: Drei weitere Tanker auf Minen gelaufen – UKMTO meldet getroffenen LNG-Tanker bei Khasab",
+        "warum": "Erstmals seit Tagen ist wieder ein LNG-Schiff betroffen, wichtig für Europas Gasversorgung.",
+        "quelle": "Reuters",
+        "url": "https://theprint.in/world/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz/3120354/",
+        "zeit": "07.12., 19:30",
+        "medien": [
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Gas",
+        "titel": "TTF fällt erstmals seit Oktober unter 80 €/MWh – US-LNG fließt nach Europa",
+        "warum": "Entlastet Industrie und Stromerzeuger, obwohl die EU-Speicher nur zu rund 61 % gefüllt sind.",
+        "quelle": "OilPrice",
+        "url": "https://finscans.com/news/2026/12/07/european-gas-prices-slip-below-80-for-first-time-since",
+        "zeit": "07.12.",
+        "medien": [
+          "OilPrice",
           "Bloomberg"
+        ]
+      },
+      {
+        "tag": "Wind",
+        "titel": "Vestas stürzt um rund 15 % ab – zweiter Rotorblattbruch einer V236-Turbine binnen fünf Monaten",
+        "warum": "Betroffen ist der niederländische Offshore-Park Hollandse Kust West; im Juli war es He Dreiht in Deutschland.",
+        "quelle": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-07/vestas-shares-plunge-after-another-wind-turbine-blade-breaks",
+        "zeit": "07.12.",
+        "medien": [
+          "Bloomberg",
+          "OilPrice",
+          "Reuters"
         ]
       },
       {
@@ -7903,44 +8040,6 @@
           "AFP",
           "Arab News",
           "Gulf News"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "Geschoss trifft Tanker östlich von Fudschaira – zweiter Treffer vor den VAE binnen eines Tages",
-        "warum": "Die Angriffe reichen nun über die Straße von Hormus hinaus bis vor den wichtigsten Ölhafen der Emirate; Besatzung laut UKMTO unverletzt, am Freitag war dort bereits der indische Tanker Desh Viraat getroffen worden.",
-        "quelle": "Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/tanker-hit-east-of-uaes-dibba-condition-of-vessel-and-crew-unclear-uk-maritime-agency-says/",
-        "zeit": "05.12., 11:04",
-        "medien": [
-          "Reuters",
-          "Iran International",
-          "Times of Israel"
-        ]
-      },
-      {
-        "tag": "Gas",
-        "titel": "Russland greift Naftogaz-Anlagen in drei Regionen an – Gasförderung in Dnipropetrowsk und Charkiw getroffen",
-        "warum": "Mitten im Winter zielt Moskau erneut auf die Gasförderung; Anlagen mussten notabgeschaltet werden, die Ukraine wird stärker auf Importe aus der EU angewiesen sein.",
-        "quelle": "LB.ua",
-        "url": "https://en.lb.ua/news/2026/12/05/52996_russia_launches_large-scale.html",
-        "zeit": "05.12., 12:50",
-        "medien": [
-          "LB.ua",
-          "Ukrinform",
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Klima",
-        "titel": "IMO-Verhandlungen über CO₂-Preis für die Schifffahrt enden ohne Einigung – Abgabe frühestens 2029",
-        "warum": "Die globale Seeschifffahrt bleibt vorerst ohne verbindlichen CO₂-Preis; für Europa gilt weiter nur der EU-Emissionshandel für Schiffe.",
-        "quelle": "Reuters",
-        "url": "https://www.reuters.com/sustainability/boards-policy-regulation/un-shipping-agency-talks-end-without-carbon-price-deal-2026-12-04/",
-        "zeit": "04.12.",
-        "medien": [
-          "Reuters",
-          "Bloomberg"
         ]
       }
     ]
