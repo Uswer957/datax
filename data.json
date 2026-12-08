@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "08.12.2026, 08:03 Uhr",
+  "aktualisiert": "08.12.2026, 09:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -12,6 +12,18 @@
         "medien": [
           "AP",
           "Reuters"
+        ]
+      },
+      {
+        "tag": "Konjunktur",
+        "titel": "Deutsche Industrieproduktion bricht im Oktober um 2,8 % ein – Autoindustrie −12,3 %",
+        "warum": "Erwartet war nur −0,1 %; zusammen mit dem Auftragsminus von 3,1 % deutet das auf ein schwaches viertes Quartal und belastet zyklische DAX-Werte.",
+        "quelle": "Destatis",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_426_421.html",
+        "zeit": "08.12., 08:00",
+        "medien": [
+          "dpa",
+          "Handelsblatt"
         ]
       },
       {
@@ -40,11 +52,11 @@
       },
       {
         "tag": "Unternehmen",
-        "titel": "Thyssenkrupp: Ausblick 2026/27 mit 0,6–1,0 Mrd. € bereinigtem EBIT enttäuscht – Analysten erwarteten gut 1,1 Mrd. €",
-        "warum": "Der operative Gewinn stieg 2025/26 zwar auf 804 Mio. €, doch der schwache Ausblick zeigt, wie stark Stahl-Umbau und Autoflaute den Konzern weiter belasten.",
+        "titel": "Thyssenkrupp vorbörslich bis zu 8 % im Minus: Ausblick 2026/27 mit 0,6–1,0 Mrd. € bereinigtem EBIT enttäuscht",
+        "warum": "Analysten erwarteten gut 1,1 Mrd. €; die Mitte der Spanne bedeutet Stagnation, obwohl das bereinigte EBIT 2025/26 auf 804 Mio. € stieg – Stahl-Umbau und Autoflaute belasten weiter.",
         "quelle": "dpa-AFX",
-        "url": "https://www.finanzen.net/nachricht/aktien/prognose-thyssenkrupp-aktie-konzern-erwartet-schwierigeres-geschaeftsjahr-als-analysten-00-16106962",
-        "zeit": "08.12., 07:23",
+        "url": "https://finanzen.net/nachricht/aktien/aktie-im-fokus-thyssenkrupp-vorboerslich-unter-druck-ausblick-enttaeuscht-00-16107070",
+        "zeit": "08.12., 08:35",
         "medien": [
           "dpa",
           "AWP"
@@ -84,18 +96,6 @@
         "zeit": "08.12.",
         "medien": [
           "AP",
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "Vestas bricht um rund 15 % ein – erneut bricht ein Rotorblatt einer V236-Turbine auf See",
-        "warum": "Zweiter Vorfall binnen fünf Monaten (Hollandse Kust West, zuvor He Dreiht); Fragen zu Gewährleistung und Lieferungen belasten die Windbranche.",
-        "quelle": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-07/vestas-shares-plunge-after-another-wind-turbine-blade-breaks",
-        "zeit": "07.12.",
-        "medien": [
-          "Bloomberg",
           "Reuters"
         ]
       }
@@ -381,7 +381,7 @@
       ]
     },
     "kalender": {
-      "stand": "08.12., 07:03 Uhr",
+      "stand": "08.12., 09:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-07T08:00:00+01:00",
@@ -455,8 +455,10 @@
           "wichtig": 2,
           "was": "Industrieproduktion Okt. (M/M)",
           "prognose": "−0,1 %",
-          "vorher": "+0,7 %",
-          "ist": null
+          "vorher": "+1,2 % (rev.)",
+          "ist": "−2,8 %",
+          "abweichung": "tiefer",
+          "lesart": "Kräftiger Einbruch statt Stagnation, getrieben von der Autoindustrie (−12,3 %); J/J −2,4 % – nach dem Auftragsminus vom Montag ein klares Schwächesignal für das vierte Quartal, stützt Bunds und dämpft EZB-Erhöhungserwartungen leicht."
         },
         {
           "zeit": "2026-12-08T14:30:00+01:00",
@@ -589,7 +591,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "08.12., 08:03 Uhr",
+      "stand": "08.12., 09:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-07T07:00:00+01:00",
@@ -624,7 +626,7 @@
           "prognose": "ber. EBIT ca. 0,8 Mrd. €",
           "vorher": null,
           "ist": "ber. EBIT 804 Mio. €",
-          "lesart": "Umsatz stabil bei 32,8 Mrd. €, ber. EBIT +gut 25 %, Nettoergebnis wegen Restrukturierung und rund 400 Mio. € HKM-Belastung deutlich tiefer; Dividende 15 Cent. Ausblick 2026/27 (ber. EBIT 0,6–1,0 Mrd. €) bleibt unter Konsens von gut 1,1 Mrd. €.",
+          "lesart": "Umsatz stabil bei 32,8 Mrd. €, ber. EBIT +gut 25 %, Nettoergebnis wegen Restrukturierung und rund 400 Mio. € HKM-Belastung deutlich tiefer; Dividende 15 Cent. Ausblick 2026/27 (ber. EBIT 0,6–1,0 Mrd. €) bleibt unter Konsens von gut 1,1 Mrd. €; Aktie vorbörslich rund 5 % im Minus, zeitweise mehr als 8 %.",
           "abweichung": "gleich"
         },
         {
@@ -4262,6 +4264,18 @@
       "lage": "Die Fed-Woche beginnt mit einem Tech-Ausverkauf: Tesla, Nvidia und Chipwerte belasten, während Öl und Gas trotz neuer Angriffe am Golf billiger werden. Entscheidend sind die Fed am Mittwoch, die US-Inflation am Donnerstag und der drohende Shutdown am Freitag.",
       "meldungen": [
         {
+          "tag": "Unternehmen",
+          "titel": "Vestas bricht um rund 15 % ein – erneut bricht ein Rotorblatt einer V236-Turbine auf See",
+          "warum": "Zweiter Vorfall binnen fünf Monaten (Hollandse Kust West, zuvor He Dreiht); Fragen zu Gewährleistung und Lieferungen belasten die Windbranche.",
+          "quelle": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/vestas-shares-plunge-after-another-wind-turbine-blade-breaks",
+          "zeit": "07.12.",
+          "medien": [
+            "Bloomberg",
+            "Reuters"
+          ]
+        },
+        {
           "tag": "Märkte",
           "titel": "Meta steigt um 2,9 % nach Start des KI-Agenten Muse in Europa – Kommunikationswerte gegen den Trend fester",
           "warum": "Zeigt, dass Anleger bei KI zwischen Anbietern mit Erlösen und Infrastruktur-Wetten unterscheiden.",
@@ -4344,18 +4358,6 @@
             "ZDFheute",
             "Reuters",
             "Bloomberg"
-          ]
-        },
-        {
-          "tag": "Geldpolitik",
-          "titel": "Wochenausblick: Fed erhöht am Mittwoch wohl auf 4,00–4,25 %, CPI am Donnerstag mit Konsens −0,1 %",
-          "warum": "Futures sehen die Erhöhung zu 92–97 %; der neue Dot-Plot für 2027 und die Kernrate (+0,2 % erwartet) entscheiden über Renditen und Dollar.",
-          "quelle": "Marc to Market",
-          "url": "https://www.marctomarket.com/2026/12/week-ahead-fed-to-hike-after-economy.html",
-          "zeit": "05.12.",
-          "medien": [
-            "Bloomberg",
-            "Reuters"
           ]
         }
       ]
@@ -7583,7 +7585,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "08.12., 08:03 Uhr",
+    "stand": "08.12., 09:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7593,9 +7595,9 @@
       },
       {
         "tag": "Märkte",
-        "text": "Wall Street schloss am Montag deutlich tiefer: S&P 500 −1,0 % auf 7.223 Punkte, Nasdaq 100 −1,6 %, Tesla −10,4 % nach dem Aus der SpaceX-Gespräche, Nvidia −5,6 % – der DAX (Montag −0,5 % auf 25.799) wird vorbörslich rund 0,5 % fester erwartet, um 8:00 Uhr kommt die deutsche Industrieproduktion (Konsens −0,1 %).",
-        "quelle": "Der Aktionär",
-        "url": "https://deraktionaer.de/artikel/aktien/dax-staerker-erwartet-infineon-munich-re-thyssenkrupp-rheinmetall-und-siemens-energy-im-fokus-20463555.html"
+        "text": "Die deutsche Industrieproduktion brach im Oktober um 2,8 % ein (Konsens −0,1 %, Autoindustrie −12,3 %) – der DAX (Montag −0,5 % auf 25.799) wird nach schwacher Wall Street (S&P 500 −1,0 %, Tesla −10,4 %, Nvidia −5,6 %) trotzdem rund 0,6 % fester bei 25.957 Punkten erwartet, Thyssenkrupp fällt vorbörslich bis zu 8 % nach enttäuschendem Ausblick.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/aktien-frankfurt-ausblick-dax-winken-nach-erholungspause-12233769"
       },
       {
         "tag": "Deutschland",
@@ -7650,12 +7652,12 @@
       {
         "tag": "Märkte",
         "titel": "S&P 500 −1 %, Nasdaq −1,5 %: Tesla und Nvidia ziehen Wall Street vor der Fed nach unten",
-        "text": "Der S&P 500 verlor am Montag 1,0 % auf 7.222,54 Punkte, der Dow 0,7 % auf 50.420,61 und der Nasdaq 1,5 % auf 23.826,04. Tesla fiel um 10,4 %, nachdem die Fusionsgespräche mit SpaceX an der Bewertung gescheitert waren; Nvidia verlor 5,7 % auf 130,87 $. Der Konzern hat seinen Quartalsbericht (10-Q) verschoben und „wesentliche Schwächen“ in der internen Kontrolle eingeräumt, weil das Top-Management Beziehungen nicht wie vorgeschrieben gemeldet hatte; die Nachfrist endet am Mittwoch, 9.12. Der Halbleiterindex SOX lag zeitweise 5 % im Minus, Micron verlor 6,8 %.\n\nGegen den Trend stiegen Meta (+2,9 %, KI-Agent Muse in Europa) und Modexus Solutions (+37 %) nach Berichten über Übernahmegespräche mit Samsung für rund 15 Mrd. $. In Europa brach Vestas um rund 15 % ein, weil erneut ein Rotorblatt einer V236-Turbine auf See gebrochen ist. Der DAX hatte 0,45 % tiefer bei 25.799 Punkten geschlossen.\n\nAsien folgt heute früh: Der Nikkei fiel zum Start rund 1 % auf etwa 59.060 Punkte, der Kospi 0,7 %, US-Futures notieren etwa 0,25 % tiefer. Bitcoin erholte sich auf rund 47.500 $, nachdem er am Wochenende fast auf 40.000 $ gefallen war.",
+        "text": "Der S&P 500 verlor am Montag 1,0 % auf 7.222,54 Punkte, der Dow 0,7 % auf 50.420,61 und der Nasdaq 1,5 % auf 23.826,04. Tesla fiel um 10,4 %, nachdem die Fusionsgespräche mit SpaceX an der Bewertung gescheitert waren; Nvidia verlor 5,7 % auf 130,87 $. Der Konzern hat seinen Quartalsbericht (10-Q) verschoben und „wesentliche Schwächen“ in der internen Kontrolle eingeräumt, weil das Top-Management Beziehungen nicht wie vorgeschrieben gemeldet hatte; die Nachfrist endet am Mittwoch, 9.12. Der Halbleiterindex SOX lag zeitweise 5 % im Minus, Micron verlor 6,8 %.\n\nGegen den Trend stiegen Meta (+2,9 %, KI-Agent Muse in Europa) und Modexus Solutions (+37 %) nach Berichten über Übernahmegespräche mit Samsung für rund 15 Mrd. $. In Europa brach Vestas um rund 15 % ein, weil erneut ein Rotorblatt einer V236-Turbine auf See gebrochen ist. Der DAX hatte 0,45 % tiefer bei 25.799 Punkten geschlossen.\n\nAsien folgt heute früh: Der Nikkei fiel zum Start rund 1 % auf etwa 59.060 Punkte, der Kospi 0,7 %, US-Futures notieren etwa 0,25 % tiefer. Bitcoin erholte sich auf rund 47.500 $, nachdem er am Wochenende fast auf 40.000 $ gefallen war.\n\nUpdate 9 Uhr: Die deutsche Industrieproduktion fiel im Oktober um 2,8 % zum Vormonat (Konsens −0,1 %, J/J −2,4 %), vor allem weil die Autoindustrie nach dem September-Sprung um 12,3 % zurückfiel; der September wurde auf +1,2 % angehoben. Der X-DAX signalisierte vor Handelsbeginn trotzdem +0,6 % auf 25.957 Punkte, Thyssenkrupp gab vorbörslich nach dem schwachen Ausblick bis zu 8 % nach.",
         "wirkung": [
           {
             "markt": "DAX-Eröffnung",
-            "richtung": "faellt",
-            "warum": "Die schwachen Vorgaben aus New York und Tokio und der Chip-Ausverkauf dürften auf Infineon und Co. drücken."
+            "richtung": "steigt",
+            "warum": "Erholung nach dem Montagsminus erwartet (X-DAX +0,6 %), die schwache Industrieproduktion bremst aber Zykliker wie Autos und Stahl."
           },
           {
             "markt": "Chipwerte (Nvidia, TSMC, Infineon)",
@@ -7663,9 +7665,9 @@
             "warum": "Reicht Nvidia den 10-Q bis Mittwoch ohne neue Belastungen ein: Erholung möglich. Weitere Verzögerung: neuer Druck. Broadcom-Zahlen am Mittwochabend sind der zweite Test."
           },
           {
-            "markt": "Tesla",
-            "richtung": "seitwaerts",
-            "warum": "Der Fusionsaufschlag ist ausgepreist; nun zählen Absatz und Robotaxi-Pläne."
+            "markt": "Bund-Renditen 10 J.",
+            "richtung": "faellt",
+            "warum": "Auftrags- und Produktionseinbruch im Oktober dämpfen die Wachstumserwartung und stützen Bundesanleihen."
           },
           {
             "markt": "Bitcoin",
