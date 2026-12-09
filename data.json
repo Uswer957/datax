@@ -1,7 +1,18 @@
 {
-  "aktualisiert": "09.12.2026, 17:05 Uhr",
+  "aktualisiert": "09.12.2026, 18:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Märkte",
+        "titel": "DAX schließt vor US-Zinsentscheid 0,84 % höher bei 25.975 Punkten – MDax +1,6 %",
+        "warum": "Anleger setzen auf eine Fed-Erhöhung ohne Überraschung; die 26.000er-Marke bleibt vor dem Dot-Plot um 20 Uhr knapp unerreicht.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-schluss-dax-kratzt-vor-us-zinsentscheid-an-26-000-punkte-marke-1036835233",
+        "zeit": "09.12., 17:50",
+        "medien": [
+          "dpa"
+        ]
+      },
       {
         "tag": "Geldpolitik",
         "titel": "Bank of Canada erhöht zum zweiten Mal in Folge auf 2,75 % – Macklem: „Die Inflation ist zu hoch“",
@@ -86,20 +97,6 @@
         "medien": [
           "Investing.com",
           "Seeking Alpha"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "US-Justiz klagt drei Manager wegen Nvidia-Chipschmuggels nach China für Megaspeed an",
-        "warum": "Erstmals bringen US-Behörden Megaspeed offiziell mit Schmuggel in Verbindung; Nvidia selbst wird nichts vorgeworfen – doch die 10-Q-Frist endet heute, Huang sagt am Donnerstag erneut aus.",
-        "quelle": "Fortune",
-        "url": "https://fortune.com/2026/12/08/doj-charges-chinese-tech-executives-in-nvidia-chip-smuggling-scheme-involving-megaspeed/",
-        "zeit": "08.12., 20:14",
-        "medien": [
-          "Fortune",
-          "Washington Post",
-          "NBC News",
-          "Washington Times"
         ]
       }
     ],
@@ -6976,7 +6973,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 09.12., 17:05 Uhr",
+    "stand": "Stand 09.12., 18:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7751,7 +7748,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "09.12., 17:05 Uhr",
+    "stand": "09.12., 18:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7761,9 +7758,9 @@
       },
       {
         "tag": "Märkte",
-        "text": "Wall Street pendelt nach schwächerem Start vor der Fed leicht ins Plus (Dow rund +0,3 % bei 50.900, S&P 500 +0,3 %, Nasdaq +0,4 %, Stand 16 Uhr), Nvidia legt am Tag der 10-Q-Frist rund 2 % zu; der DAX notiert rund 0,4 % fester bei etwa 25.860 Punkten, TUI bleibt nach Zahlen gefragt – nach 22 Uhr folgen Broadcom und Adobe.",
-        "quelle": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+        "text": "Der DAX schließt vor der Fed 0,84 % fester bei 25.975 Punkten und kratzt an der 26.000er-Marke (MDax +1,6 %), TUI bleibt nach Zahlen gefragt; die Wall Street liegt leicht im Plus (S&P 500 und Nasdaq rund +0,3 bis 0,4 %), Nvidia legt am Tag der 10-Q-Frist rund 2 % zu – nach 22 Uhr folgen Broadcom und Adobe.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-schluss-dax-kratzt-vor-us-zinsentscheid-an-26-000-punkte-marke-1036835233"
       },
       {
         "tag": "Politik",
