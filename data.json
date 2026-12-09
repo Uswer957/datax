@@ -1,7 +1,32 @@
 {
-  "aktualisiert": "09.12.2026, 12:03 Uhr",
+  "aktualisiert": "09.12.2026, 15:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Märkte",
+        "titel": "US-Futures geben vor der Fed nach: Nasdaq-100 −1,1 %, S&P 500 −0,6 % – Lululemon −8,7 % nach Ausstieg aus dem Schuhgeschäft",
+        "warum": "Chipwerte (AMD, Micron, Broadcom) fallen vor Nvidias 10-Q-Frist und der Pressekonferenz von Fed-Chef Warsh – die Erholung nach der Korrektur bleibt fragil.",
+        "quelle": "Reuters",
+        "url": "https://www.investing.com/news/economy-news/us-stock-futures-edge-down-after-recovery-fed-in-focus-5075954",
+        "zeit": "09.12., 10:55",
+        "medien": [
+          "Reuters",
+          "Investing.com"
+        ]
+      },
+      {
+        "tag": "Regulierung",
+        "titel": "Meta verliert vor dem EuG: Verbot personalisierter Werbung ohne Einwilligung bleibt bestehen",
+        "warum": "Das Gericht der EU bestätigt die Anordnung des Datenschutzausschusses von 2023 (T-8/24); das trifft Metas Werbegeschäft in Europa, Meta kann noch zum EuGH gehen.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/unternehmen/it-medien/datenschutz-meta-verliert-vor-eu-gericht-im-streit-um-daten-fuer-werbung/100276323.html",
+        "zeit": "09.12.",
+        "medien": [
+          "Handelsblatt",
+          "Bloomberg",
+          "Der Standard"
+        ]
+      },
       {
         "tag": "Märkte",
         "titel": "Wall Street erholt sich vor der Fed: Dow +0,6 % auf 50.739, S&P 500 +0,5 %, Nasdaq +0,8 % – Microsoft +4 %",
@@ -74,29 +99,6 @@
           "Washington Post",
           "NBC News",
           "Washington Times"
-        ]
-      },
-      {
-        "tag": "Konjunktur",
-        "titel": "China: Erzeugerpreise +5,3 %, Verbraucherpreise +0,6 % im November",
-        "warum": "Die Erzeugerpreise steigen etwas stärker als erwartet (Prognose 5,2 %), aber langsamer als im Oktober (5,7 %); die Verbraucherinflation bleibt schwach – Spielraum für Pekings Nachfragestützung 2027.",
-        "quelle": "Reuters",
-        "url": "https://whbl.com/2026/12/08/chinas-producer-price-inflation-eases-in-november/",
-        "zeit": "09.12.",
-        "medien": [
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Märkte",
-        "titel": "DAX schließt 0,2 % tiefer bei 25.759 Punkten – Thyssenkrupp −11 %, Dürr −16 %, Schott Pharma −13 %",
-        "warum": "Der Index scheitert erneut an 26.000; vor der Fed-Entscheidung morgen und Broadcoms Zahlen bleibt die Erholung brüchig, HSBC sieht seit dem Rekord nahe 27.000 kaum noch Aufwärtsdynamik.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-schwachelt-vor-zinsentscheidung-in-den-usa-1036833538",
-        "zeit": "08.12., 18:00",
-        "medien": [
-          "dpa",
-          "AWP"
         ]
       }
     ],
@@ -1633,14 +1635,15 @@
     "recht_eu": [
       {
         "tag": "EuG",
-        "titel": "EuG urteilt heute um 9:30 Uhr über Metas Nutzung von Nutzerdaten für personalisierte Werbung",
-        "warum": "Das Urteil des Gerichts der EU betrifft das Geschäftsmodell „Bezahlen oder Zustimmen“ und kann die Werbeerlöse großer Plattformen in Europa berühren.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.boerse.de/nachrichten/TAGESVORSCHAU-Termine-am-9-Dezember-2026/38760380",
-        "zeit": "08.12.",
+        "titel": "EuG weist Metas Klage ab: Facebook- und Instagram-Daten nur mit Einwilligung für personalisierte Werbung",
+        "warum": "Das Gericht der EU (T-8/24) bestätigt die Anordnung des EU-Datenschutzausschusses von 2023 – weder Vertragserfüllung noch berechtigte Interessen rechtfertigen die Datennutzung; Meta prüft Rechtsmittel zum EuGH.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/unternehmen/it-medien/datenschutz-meta-verliert-vor-eu-gericht-im-streit-um-daten-fuer-werbung/100276323.html",
+        "zeit": "09.12.",
         "medien": [
-          "dpa",
-          "AWP"
+          "Handelsblatt",
+          "Bloomberg",
+          "Der Standard"
         ]
       },
       {
@@ -4389,6 +4392,29 @@
       "lage": "Die Fed-Woche beginnt mit einem Tech-Ausverkauf: Tesla, Nvidia und Chipwerte belasten, während Öl und Gas trotz neuer Angriffe am Golf billiger werden. Entscheidend sind die Fed am Mittwoch, die US-Inflation am Donnerstag und der drohende Shutdown am Freitag.",
       "meldungen": [
         {
+          "tag": "Konjunktur",
+          "titel": "China: Erzeugerpreise +5,3 %, Verbraucherpreise +0,6 % im November",
+          "warum": "Die Erzeugerpreise steigen etwas stärker als erwartet (Prognose 5,2 %), aber langsamer als im Oktober (5,7 %); die Verbraucherinflation bleibt schwach – Spielraum für Pekings Nachfragestützung 2027.",
+          "quelle": "Reuters",
+          "url": "https://whbl.com/2026/12/08/chinas-producer-price-inflation-eases-in-november/",
+          "zeit": "09.12.",
+          "medien": [
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "Märkte",
+          "titel": "DAX schließt 0,2 % tiefer bei 25.759 Punkten – Thyssenkrupp −11 %, Dürr −16 %, Schott Pharma −13 %",
+          "warum": "Der Index scheitert erneut an 26.000; vor der Fed-Entscheidung morgen und Broadcoms Zahlen bleibt die Erholung brüchig, HSBC sieht seit dem Rekord nahe 27.000 kaum noch Aufwärtsdynamik.",
+          "quelle": "dpa-AFX",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-schwachelt-vor-zinsentscheidung-in-den-usa-1036833538",
+          "zeit": "08.12., 18:00",
+          "medien": [
+            "dpa",
+            "AWP"
+          ]
+        },
+        {
           "tag": "Unternehmen",
           "titel": "Lululemon senkt Jahresprognose und steigt aus dem Schuhgeschäft aus – Aktie nachbörslich rund −6 %",
           "warum": "Umsatz −9 % auf 2,34 Mrd. $, vergleichbare Umsätze −13 % (Amerika −19 %); der Gewinn je Aktie von 1,74 $ ist durch Zollrückerstattungen geschönt.",
@@ -4459,31 +4485,6 @@
           "medien": [
             "Reuters",
             "AP"
-          ]
-        },
-        {
-          "tag": "Unternehmen",
-          "titel": "Nvidia räumt „wesentliche Schwächen“ der internen Kontrolle ein – Frist für den 10-Q endet am Mittwoch",
-          "warum": "Der Prüfervermerk zur internen Kontrolle im Jahresbericht gilt nicht mehr; Huang sagt am 10.12. vor dem Geheimdienstausschuss aus.",
-          "quelle": "CFO Dive",
-          "url": "https://www.cfodive.com/news/nvidia-discloses-material-weaknesses-delays-10-q-Jensen-Huang/876614/",
-          "zeit": "07.12.",
-          "medien": [
-            "CFO Dive",
-            "AP",
-            "Reuters"
-          ]
-        },
-        {
-          "tag": "Konjunktur",
-          "titel": "Chinas Exporte steigen im November um 30,2 % – Überschuss seit Januar bei 1,16 Bio. $",
-          "warum": "Der Rekord des Vorjahres ist in Reichweite; Importe +41,8 % deuten auf eine kräftigere Binnennachfrage.",
-          "quelle": "AP",
-          "url": "https://abcnews.com/Business/wireStory/chinas-trade-surplus-edges-closer-years-record-november-138743614",
-          "zeit": "08.12.",
-          "medien": [
-            "AP",
-            "Reuters"
           ]
         }
       ]
@@ -6974,7 +6975,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 09.12., 05:45 Uhr",
+    "stand": "Stand 09.12., 15:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7114,6 +7115,19 @@
         "meldungen": [
           {
             "tag": "Luftkrieg",
+            "titel": "Russland meldet „massiven“ Nachtangriff auf die Regionen Kiew und Saporischschja – Stahlwerk Saporischstal getroffen",
+            "warum": "Die Angriffe auf Industrie gehen weiter, während US-Vermittler einen großen Gefangenenaustausch bis Weihnachten anstreben; Moskau sieht keinen Termin für neue Gespräche.",
+            "quelle": "AP",
+            "url": "https://abcnews.com/International/wireStory/russia-hammers-2-ukrainian-regions-us-mediators-seek-138780210",
+            "zeit": "09.12., 11:43",
+            "medien": [
+              "AP",
+              "ABC News",
+              "Kyiv Post"
+            ]
+          },
+          {
+            "tag": "Luftkrieg",
             "titel": "Russland greift Kiew am Abend mit ballistischen Raketen an",
             "warum": "Mehrere Explosionen in der Hauptstadt; der Winterkrieg gegen Städte und Energie geht weiter.",
             "quelle": "LB.ua",
@@ -7158,18 +7172,6 @@
             "medien": [
               "Kyiv Post",
               "Reuters"
-            ]
-          },
-          {
-            "tag": "Waffen",
-            "titel": "Großbritannien liefert ab Januar neue Storm-Shadow-Marschflugkörper",
-            "warum": "Premier Burnham nennt ein „bedeutendes Paket“; Kyjiw fehlen zugleich US-Patriot-Abfangraketen.",
-            "quelle": "Kyiv Independent",
-            "url": "https://kyivindependent.com/ukraine-war-latest-uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
-            "zeit": "07.12., 20:04",
-            "medien": [
-              "Kyiv Independent",
-              "The Telegraph"
             ]
           }
         ]
@@ -7748,7 +7750,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "09.12., 12:03 Uhr",
+    "stand": "09.12., 15:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7758,7 +7760,7 @@
       },
       {
         "tag": "Märkte",
-        "text": "Der DAX ist 0,5 % fester bei 25.880 Punkten gestartet, TUI springt nach Zahlen und höherer Dividende um 13 % (größtes Tagesplus seit drei Jahren) – trotz Export-Einbruch im Oktober (−2,1 %) und VW-Prognosesenkung; US-Futures geben vor Fed und Nvidias 10-Q-Frist nach (Nasdaq 100 −1 %).",
+        "text": "Der DAX hält am Mittag rund 0,6 % Plus bei etwa 25.900 Punkten (MTU +2,8 %, Bayer +2,1 %, SAP +1,8 %), TUI springt nach Zahlen um 13 % – die US-Futures geben dagegen vor Fed, Nvidias 10-Q-Frist und den Zahlen von Broadcom und Adobe (nach 22 Uhr) nach, Nasdaq-100 rund −1,1 %, Lululemon vorbörslich −8,7 %.",
         "quelle": "Reuters",
         "url": "https://www.onvista.de/news/2026/12-09-dax-zieht-an-tui-punktet-bei-anlegern-0-20-26589242"
       },
@@ -7770,9 +7772,9 @@
       },
       {
         "tag": "Deutschland",
-        "text": "Nach der Wahl Siegmunds leitet die CDU den Parteiausschluss gegen Mike Mohring ein, der Staatssekretär in der AfD-Regierung werden soll; Merz räumt ein, die Regierung „muss besser werden“ – heute um 13 Uhr stellt er sich im Bundestag den Fragen, diese Woche soll die EEG-Novelle beschlossen werden.",
-        "quelle": "Volksstimme",
-        "url": "https://www.volksstimme.de/panorama/cdu-leitet-parteiausschluss-mohrings-ein-4370622"
+        "text": "Merz nennt die Wahl Siegmunds zum ersten AfD-Ministerpräsidenten eine „Zäsur“, bestreitet aber CDU-Stimmen für ihn und steht heute in der Regierungsbefragung im Bundestag unter Druck; die CDU leitet den Parteiausschluss gegen Mike Mohring ein, diese Woche soll die EEG-Novelle beschlossen werden.",
+        "quelle": "Hersfelder Zeitung",
+        "url": "https://www.hersfelder-zeitung.de/politik/regierungsbefragung-merz-nach-afd-wahl-von-siegmund-unter-druck-zr-94630657.html"
       },
       {
         "tag": "Energie",
