@@ -1,7 +1,20 @@
 {
-  "aktualisiert": "09.12.2026, 15:03 Uhr",
+  "aktualisiert": "09.12.2026, 17:05 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Geldpolitik",
+        "titel": "Bank of Canada erhöht zum zweiten Mal in Folge auf 2,75 % – Macklem: „Die Inflation ist zu hoch“",
+        "warum": "Nach dem Schritt im Oktober zieht Kanada erneut an, weil die Wirtschaft stärker läuft als erwartet; das stützt die Erwartung, dass die Fed heute Abend ebenfalls erhöht.",
+        "quelle": "CP24",
+        "url": "https://www.cp24.com/news/canada/2026/12/09/bank-of-canada-raises-key-interest-rate-for-second-time-in-a-row/",
+        "zeit": "09.12., 15:45",
+        "medien": [
+          "CP24",
+          "Investment Executive",
+          "Lethbridge Herald"
+        ]
+      },
       {
         "tag": "Märkte",
         "titel": "US-Futures geben vor der Fed nach: Nasdaq-100 −1,1 %, S&P 500 −0,6 % – Lululemon −8,7 % nach Ausstieg aus dem Schuhgeschäft",
@@ -25,18 +38,6 @@
           "Handelsblatt",
           "Bloomberg",
           "Der Standard"
-        ]
-      },
-      {
-        "tag": "Märkte",
-        "titel": "Wall Street erholt sich vor der Fed: Dow +0,6 % auf 50.739, S&P 500 +0,5 %, Nasdaq +0,8 % – Microsoft +4 %",
-        "warum": "Software-Werte ziehen den Markt nach zwei Verlusttagen; Nvidia schließt knapp im Minus, die 10-jährige US-Rendite verharrt bei 5,00 %.",
-        "quelle": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
-        "zeit": "08.12., 22:30",
-        "medien": [
-          "Yahoo Finance",
-          "Reuters"
         ]
       },
       {
@@ -387,7 +388,7 @@
       ]
     },
     "kalender": {
-      "stand": "09.12., 09:10 Uhr",
+      "stand": "09.12., 17:05 Uhr",
       "termine": [
         {
           "zeit": "2026-12-08T00:50:00+01:00",
@@ -503,8 +504,9 @@
           "was": "Bank of Canada: Zinsentscheid",
           "prognose": "+25 bp auf 2,75 %",
           "vorher": "2,50 %",
-          "ist": null,
-          "lesart": "Laut Reuters-Umfrage erwarten 24 von 30 Ökonomen +25 bp auf 2,75 %; die Hälfte rechnet mit einem weiteren Schritt im ersten Halbjahr 2027."
+          "ist": "+25 bp auf 2,75 %",
+          "lesart": "Zweite Erhöhung in Folge wie erwartet; Macklem: „Die Inflation ist zu hoch“, der Zins liege nun mitten in der neutralen Spanne – nächster Termin 27.01.2027.",
+          "abweichung": "gleich"
         },
         {
           "zeit": "2026-12-09T20:00:00+01:00",
@@ -1100,6 +1102,18 @@
   "politik": {
     "welt": [
       {
+        "tag": "Ukraine",
+        "titel": "Putin will ganz Saporischschja und den Rest von Donezk einnehmen – Gespräche USA, Europa und Ukraine ohne Russland",
+        "warum": "Generalstabschef Gerassimow meldet Truppen kurz vor der Stadt Saporischschja; parallel beraten Ukraine, USA und Europa laut Budanow heute über ein Kriegsende.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
+        "zeit": "09.12.",
+        "medien": [
+          "Al Jazeera",
+          "AP"
+        ]
+      },
+      {
         "tag": "Israel",
         "titel": "Eisenkot wirbt um Ultraorthodoxe – Vertrauensvotum über seine Minderheitsregierung bis Montag",
         "warum": "Eisenkot hat 47 der 120 Stimmen, Netanjahus Block 46; er braucht Enthaltungen oder Stimmen der arabischen Parteien und der UTJ – eine Abstimmung, die an einem Abgeordneten hängen könnte.",
@@ -1144,18 +1158,6 @@
         "url": "https://theprint.in/world/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz/3120354/",
         "zeit": "07.12., 19:30",
         "medien": [
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Ukraine",
-        "titel": "Kreml: Keine neuen Dreiergespräche mit USA und Ukraine vor Jahresende",
-        "warum": "Peskow sieht „keine konkreten Vereinbarungen vor Neujahr“ und warnt Deutschland vor Hilfe bei der Zielauswahl in Russland.",
-        "quelle": "Kyiv Post",
-        "url": "https://www.kyivpost.com/post/92289",
-        "zeit": "07.12.",
-        "medien": [
-          "Kyiv Post",
           "Reuters"
         ]
       }
@@ -1233,6 +1235,19 @@
     ],
     "deutschland": [
       {
+        "tag": "Bundestag",
+        "titel": "Tumulte bei Merz-Befragung: Kanzler nennt Vorwurf von CDU-Stimmen für Siegmund „infame Behauptung“",
+        "warum": "Merz sieht „keinerlei Beleg“ und verweist auf das BSW, räumt aber ein, Regierung und Bundestag müssten besser werden; Klöckner erteilt vier Ordnungsrufe, Söder schließt CDU-Stimmen nicht aus.",
+        "quelle": "Rhein-Neckar-Zeitung",
+        "url": "https://www.rnz.de/politik/nachrichten_artikel,-Nach-Siegmund-Wahl-Tumulte-im-Bundestag-bei-Merz-Befragung-_arid,2507263.html",
+        "zeit": "09.12.",
+        "medien": [
+          "Rhein-Neckar-Zeitung",
+          "dpa",
+          "Merkur"
+        ]
+      },
+      {
         "tag": "Sachsen-Anhalt",
         "titel": "CDU leitet Parteiausschluss gegen Mike Mohring ein – er soll Staatssekretär unter Siegmund werden",
         "warum": "Der Bundesvorstand entschied einstimmig; Siegmund stellte sein Kabinett mit AfD-Ministern für Inneres und Soziales vor. Am Abend protestierten Hunderte in Magdeburg.",
@@ -1282,18 +1297,6 @@
           "ZDFheute",
           "taz",
           "Volksstimme"
-        ]
-      },
-      {
-        "tag": "Rente",
-        "titel": "Koalition verschiebt Rentenpaket auf 2027 – Niederlage für Merz",
-        "warum": "Die Union streitet über die abschlagsfreie Frührente, die Junge Gruppe will die Kapitalrente im selben Paket; deren Start 2028 soll gesichert sein.",
-        "quelle": "ZDFheute",
-        "url": "https://www.zdfheute.de/politik/deutschland/rente-reform-verschoben-schwarz-rote-koalition-100.html",
-        "zeit": "08.12., 03:07",
-        "medien": [
-          "ZDFheute",
-          "t-online"
         ]
       }
     ],
@@ -4392,6 +4395,18 @@
       "lage": "Die Fed-Woche beginnt mit einem Tech-Ausverkauf: Tesla, Nvidia und Chipwerte belasten, während Öl und Gas trotz neuer Angriffe am Golf billiger werden. Entscheidend sind die Fed am Mittwoch, die US-Inflation am Donnerstag und der drohende Shutdown am Freitag.",
       "meldungen": [
         {
+          "tag": "Märkte",
+          "titel": "Wall Street erholt sich vor der Fed: Dow +0,6 % auf 50.739, S&P 500 +0,5 %, Nasdaq +0,8 % – Microsoft +4 %",
+          "warum": "Software-Werte ziehen den Markt nach zwei Verlusttagen; Nvidia schließt knapp im Minus, die 10-jährige US-Rendite verharrt bei 5,00 %.",
+          "quelle": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+          "zeit": "08.12., 22:30",
+          "medien": [
+            "Yahoo Finance",
+            "Reuters"
+          ]
+        },
+        {
           "tag": "Konjunktur",
           "titel": "China: Erzeugerpreise +5,3 %, Verbraucherpreise +0,6 % im November",
           "warum": "Die Erzeugerpreise steigen etwas stärker als erwartet (Prognose 5,2 %), aber langsamer als im Oktober (5,7 %); die Verbraucherinflation bleibt schwach – Spielraum für Pekings Nachfragestützung 2027.",
@@ -4470,18 +4485,6 @@
           "quelle": "Reuters",
           "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-slip-as-ai-growth-worries-mount-tesla-tumbles-ce7851d3dd8ff32d",
           "zeit": "07.12., 16:09",
-          "medien": [
-            "Reuters",
-            "AP"
-          ]
-        },
-        {
-          "tag": "Energie",
-          "titel": "Brent fällt zum vierten Mal in Folge auf 89,34 $ – Überangebot wiegt schwerer als neue Minentreffer bei Hormus",
-          "warum": "OPEC+ hält die Quoten bis 2027, Aramco senkt Asienpreise; die US-Ölreserve ist so klein wie seit 1982 nicht.",
-          "quelle": "Reuters",
-          "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
-          "zeit": "08.12.",
           "medien": [
             "Reuters",
             "AP"
@@ -5164,6 +5167,18 @@
       "lage": "Am Golf greift der Krieg weiter auf Saudi-Arabien über: Die Houthis trafen Riads Faisaliah-Turm, Iran meldet zwei weitere Tanker auf Minen. Diplomatisch werben Pakistan und Deutschland für Iran-US-Gespräche, für die Ukraine haben die Europäer einen Rahmen für Friedensgespräche mit Sanktions-Snapback vereinbart.",
       "meldungen": [
         {
+          "tag": "Ukraine",
+          "titel": "Kreml: Keine neuen Dreiergespräche mit USA und Ukraine vor Jahresende",
+          "warum": "Peskow sieht „keine konkreten Vereinbarungen vor Neujahr“ und warnt Deutschland vor Hilfe bei der Zielauswahl in Russland.",
+          "quelle": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/92289",
+          "zeit": "07.12.",
+          "medien": [
+            "Kyiv Post",
+            "Reuters"
+          ]
+        },
+        {
           "tag": "Israel",
           "titel": "Eisenkot bildet Regierung ohne Netanjahu – Minderheitskabinett mit 46 Abgeordneten, Vertrauensvotum bis Sonntag",
           "warum": "Jaschar, Jesch Atid, Jisrael Beitenu und Demokraten wollen die 19-jährige Ära Netanjahu beenden; die Mehrheit hängt an Enthaltungen.",
@@ -5250,19 +5265,6 @@
             "CNN",
             "ZDFheute",
             "LB.ua"
-          ]
-        },
-        {
-          "tag": "Golf",
-          "titel": "Geschoss trifft Tanker östlich von Fudschaira – zweiter Treffer vor den VAE binnen eines Tages",
-          "warum": "Die Angriffe reichen nun über die Straße von Hormus hinaus bis vor den wichtigsten Ölhafen der Emirate; Besatzung laut UKMTO unverletzt, am Freitag war dort bereits der indische Tanker Desh Viraat getroffen worden.",
-          "quelle": "Times of Israel",
-          "url": "https://www.timesofisrael.com/liveblog_entry/tanker-hit-east-of-uaes-dibba-condition-of-vessel-and-crew-unclear-uk-maritime-agency-says/",
-          "zeit": "05.12., 11:04",
-          "medien": [
-            "Reuters",
-            "Iran International",
-            "Times of Israel"
           ]
         }
       ]
@@ -5376,6 +5378,18 @@
       "lage": "Alle Blicke richten sich auf Magdeburg: Am Dienstag könnte mit Ulrich Siegmund erstmals ein AfD-Politiker Ministerpräsident werden, die CDU erwägt kurzfristig einen eigenen Kandidaten. In Berlin arbeitet die Koalition am Rentenpaket, das am 9. oder 16.12. ins Kabinett soll.",
       "meldungen": [
         {
+          "tag": "Rente",
+          "titel": "Koalition verschiebt Rentenpaket auf 2027 – Niederlage für Merz",
+          "warum": "Die Union streitet über die abschlagsfreie Frührente, die Junge Gruppe will die Kapitalrente im selben Paket; deren Start 2028 soll gesichert sein.",
+          "quelle": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/rente-reform-verschoben-schwarz-rote-koalition-100.html",
+          "zeit": "08.12., 03:07",
+          "medien": [
+            "ZDFheute",
+            "t-online"
+          ]
+        },
+        {
           "tag": "Sachsen-Anhalt",
           "titel": "Grimm-Benne zieht zurück: SPD und Grüne wählen CDU-Kandidatin Zieschang gegen AfD-Mann Siegmund",
           "warum": "So sollen die Stimmen gegen die AfD gebündelt werden, die mit 39 von 83 Sitzen drei Stimmen von der Mehrheit entfernt ist; Wahl heute um 9:30 Uhr.",
@@ -5457,19 +5471,6 @@
             "t-online",
             "dpa",
             "Handelsblatt"
-          ]
-        },
-        {
-          "tag": "Außenpolitik",
-          "titel": "Russische Drohne schlägt 30 Meter vor deutscher Botschaft in Kyjiw ein – Auswärtiges Amt bestellt Russlands Botschafter ein",
-          "warum": "Wadephul nennt das Verhalten Moskaus inakzeptabel und hält den Einschlag für keinen Zufall; Pistorius kündigt schnellere IRIS-T-Lieferungen an – Berlin rückt sichtbar näher an die Front des Luftkriegs.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-russischer-botschafter-nach-vorfall-in-kiew-einbestellt/100274701.html",
-          "zeit": "03.12., 13:05",
-          "medien": [
-            "Handelsblatt",
-            "ZDF",
-            "Reuters"
           ]
         }
       ]
@@ -6975,7 +6976,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 09.12., 15:03 Uhr",
+    "stand": "Stand 09.12., 17:05 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7114,6 +7115,18 @@
         "lage": "Russland setzt die Luftangriffe fort: In der Nacht zum 8.12. schickte es 129 Drohnen, davon 76 mit Strahltriebwerk, am Abend schlugen ballistische Raketen in Kiew ein. Am Boden meldet das ISW für den 8.12. weder russische noch ukrainische bestätigte Vorstöße. Der Kreml verlangt faktisch den Rückzug der NATO aus Mittel- und Osteuropa und schließt neue Gespräche vor Jahresende aus.",
         "meldungen": [
           {
+            "tag": "Ukraine",
+            "titel": "Putin will ganz Saporischschja und den Rest von Donezk einnehmen – Gespräche USA, Europa und Ukraine ohne Russland",
+            "warum": "Generalstabschef Gerassimow meldet Truppen kurz vor der Stadt Saporischschja; parallel beraten Ukraine, USA und Europa laut Budanow heute über ein Kriegsende.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
+            "zeit": "09.12.",
+            "medien": [
+              "Al Jazeera",
+              "AP"
+            ]
+          },
+          {
             "tag": "Luftkrieg",
             "titel": "Russland meldet „massiven“ Nachtangriff auf die Regionen Kiew und Saporischschja – Stahlwerk Saporischstal getroffen",
             "warum": "Die Angriffe auf Industrie gehen weiter, während US-Vermittler einen großen Gefangenenaustausch bis Weihnachten anstreben; Moskau sieht keinen Termin für neue Gespräche.",
@@ -7160,18 +7173,6 @@
             "medien": [
               "ISW",
               "Kyiv Independent"
-            ]
-          },
-          {
-            "tag": "Diplomatie",
-            "titel": "Kreml: Keine neuen Dreiergespräche vor Neujahr – Warnung an Deutschland wegen Zielkoordinaten",
-            "warum": "Peskow nennt es aber zu früh, von einem Stillstand zu sprechen.",
-            "quelle": "Kyiv Post",
-            "url": "https://www.kyivpost.com/post/92289",
-            "zeit": "07.12.",
-            "medien": [
-              "Kyiv Post",
-              "Reuters"
             ]
           }
         ]
@@ -7750,19 +7751,19 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "09.12., 15:03 Uhr",
+    "stand": "09.12., 17:05 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
-        "text": "Heute um 20:00 Uhr dürfte die Fed um 25 bp auf 4,00–4,25 % erhöhen (Futures: 95 %, 5 % für +50 bp) – entscheidend ist, ob der Dot-Plot eine (Konsens) oder zwei (Futures) weitere Erhöhungen 2027 zeigt; Trump drängte die Gouverneure laut AP per E-Mail zu Senkungen, Warsh spricht um 20:30 Uhr, um 15:45 Uhr dürfte Kanada auf 2,75 % anheben.",
+        "text": "Heute um 20:00 Uhr dürfte die Fed um 25 bp auf 4,00–4,25 % erhöhen (Futures: 95 %, 5 % für +50 bp) – entscheidend ist, ob der Dot-Plot eine (Konsens) oder zwei (Futures) weitere Erhöhungen 2027 zeigt; Warsh spricht um 20:30 Uhr. Kanada hat bereits vorgelegt: Die Bank of Canada hob um 15:45 Uhr zum zweiten Mal in Folge auf 2,75 % an („Inflation ist zu hoch“).",
         "quelle": "Kiplinger",
         "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
       },
       {
         "tag": "Märkte",
-        "text": "Der DAX hält am Mittag rund 0,6 % Plus bei etwa 25.900 Punkten (MTU +2,8 %, Bayer +2,1 %, SAP +1,8 %), TUI springt nach Zahlen um 13 % – die US-Futures geben dagegen vor Fed, Nvidias 10-Q-Frist und den Zahlen von Broadcom und Adobe (nach 22 Uhr) nach, Nasdaq-100 rund −1,1 %, Lululemon vorbörslich −8,7 %.",
-        "quelle": "Reuters",
-        "url": "https://www.onvista.de/news/2026/12-09-dax-zieht-an-tui-punktet-bei-anlegern-0-20-26589242"
+        "text": "Wall Street pendelt nach schwächerem Start vor der Fed leicht ins Plus (Dow rund +0,3 % bei 50.900, S&P 500 +0,3 %, Nasdaq +0,4 %, Stand 16 Uhr), Nvidia legt am Tag der 10-Q-Frist rund 2 % zu; der DAX notiert rund 0,4 % fester bei etwa 25.860 Punkten, TUI bleibt nach Zahlen gefragt – nach 22 Uhr folgen Broadcom und Adobe.",
+        "quelle": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
       },
       {
         "tag": "Politik",
@@ -7772,15 +7773,15 @@
       },
       {
         "tag": "Deutschland",
-        "text": "Merz nennt die Wahl Siegmunds zum ersten AfD-Ministerpräsidenten eine „Zäsur“, bestreitet aber CDU-Stimmen für ihn und steht heute in der Regierungsbefragung im Bundestag unter Druck; die CDU leitet den Parteiausschluss gegen Mike Mohring ein, diese Woche soll die EEG-Novelle beschlossen werden.",
-        "quelle": "Hersfelder Zeitung",
-        "url": "https://www.hersfelder-zeitung.de/politik/regierungsbefragung-merz-nach-afd-wahl-von-siegmund-unter-druck-zr-94630657.html"
+        "text": "Merz weist in einer tumultartigen Regierungsbefragung den Vorwurf von CDU-Stimmen für AfD-Ministerpräsident Siegmund als „infame Behauptung“ zurück („keinerlei Beleg“), räumt aber ein, die Regierung müsse „besser werden“ – Klöckner erteilt vier Ordnungsrufe; die CDU betreibt den Ausschluss Mike Mohrings.",
+        "quelle": "Rhein-Neckar-Zeitung",
+        "url": "https://www.rnz.de/politik/nachrichten_artikel,-Nach-Siegmund-Wahl-Tumulte-im-Bundestag-bei-Merz-Befragung-_arid,2507263.html"
       },
       {
         "tag": "Energie",
-        "text": "Brent hat sich nach vier Verlusttagen auf 90,8 $ erholt, weil neue Minentreffer und ein brennender LNG-Tanker bei Hormus das Überangebot überlagern; TTF-Gas notiert mit 78,6 €/MWh nahe dem Zweimonatstief – heute um 16:30 Uhr kommen die US-Öllager.",
+        "text": "Brent steigt am Nachmittag um 0,4 % auf 91,1 $ (WTI 83,0 $), weil Angriffe auf Schiffe bei Hormus und neue US-Sanktionen gegen iranische Öltransporte die höher als erwartet gestiegenen US-Lagerbestände überwiegen; TTF-Gas notiert mit 78,6 €/MWh nahe dem Zweimonatstief.",
         "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40452764/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+        "url": "https://www.brecorder.com/news/40452762/oil-climbs-on-hormuz-shipping-risks"
       }
     ],
     "details": [
@@ -7901,8 +7902,8 @@
       },
       {
         "tag": "Deutschland",
-        "titel": "Nach Siegmund-Wahl: CDU will Mohring ausschließen, Merz gesteht Schwächen ein",
-        "text": "Einen Tag nach der Wahl des ersten AfD-Ministerpräsidenten hat Ulrich Siegmund sein Kabinett vorgestellt – mit AfD-Ministern für Inneres sowie Gesundheit und Soziales. Als Staatssekretär für Effizienz und Umbau im Finanz- und Wirtschaftsministerium ist der frühere Thüringer CDU-Chef Mike Mohring vorgesehen; der CDU-Bundesvorstand beschloss einstimmig, ein Ausschlussverfahren einzuleiten. In Magdeburg protestierten am Abend Hunderte.\n\nKanzler Merz sagte in der ARD, er sei mit der Regierung nicht zufrieden, sie müsse besser werden; die große Rentenreform kommt nicht mehr vor Weihnachten ins Kabinett. Heute um 13 Uhr stellt er sich der Regierungsbefragung. Die Koalition einigte sich zudem auf die EEG-Novelle, die der Bundestag noch diese Woche beschließen soll.",
+        "titel": "Nach Siegmund-Wahl: Tumulte bei Merz-Befragung, CDU will Mohring ausschließen",
+        "text": "Einen Tag nach der Wahl Ulrich Siegmunds zum ersten AfD-Ministerpräsidenten Deutschlands geriet die Regierungsbefragung im Bundestag zum Schlagabtausch: Linke und Grüne vermuten CDU-Stimmen, weil Siegmund fünf Stimmen mehr erhielt, als die AfD Sitze hat. Merz nannte das eine „infame Behauptung“, es gebe „keinerlei Beleg“, und verwies auf das BSW; zugleich räumte er ein: „Da müssen wir besser werden.“ Bundestagspräsidentin Klöckner erteilte vier Ordnungsrufe, Linken-Chef Pantisano erhielt ein Ordnungsgeld.\n\nDie Spannungen in der Koalition wachsen: SPD-Politiker kritisierten die Reaktion der Union, CSU-Chef Söder sagte, niemand könne CDU-Stimmen ausschließen. Die CDU betreibt den Parteiausschluss von Mike Mohring, der Staatssekretär unter Siegmund werden soll. Für die Märkte zählt vor allem, ob die Koalition handlungsfähig bleibt: Rentenreform ist auf 2027 verschoben, EEG-Novelle und Netzpaket sollen noch diese Woche durch den Bundestag.",
         "wirkung": [
           {
             "markt": "Bundesanleihen",
@@ -7920,14 +7921,14 @@
             "warum": "Investoren beobachten, ob die AfD-Regierung Ansiedlungen und Fördermittel verändert."
           }
         ],
-        "quelle": "Volksstimme",
-        "url": "https://www.volksstimme.de/panorama/cdu-leitet-parteiausschluss-mohrings-ein-4370622",
-        "zeit": "08.12., 20:37"
+        "quelle": "Rhein-Neckar-Zeitung",
+        "url": "https://www.rnz.de/politik/nachrichten_artikel,-Nach-Siegmund-Wahl-Tumulte-im-Bundestag-bei-Merz-Befragung-_arid,2507263.html",
+        "zeit": "09.12."
       },
       {
         "tag": "Energie",
-        "titel": "Öl erholt sich auf 90,8 $ – Hormus bleibt gefährlich, Gas nahe Zweimonatstief",
-        "text": "Brent stieg am Dienstag nach vier Verlusttagen um rund 1 % und notiert heute früh bei 90,8 $, WTI bei 82,3 $. Seit dem Wochenende liefen laut Irans Revolutionsgarden mehrere Tanker in der Straße von Hormus auf Minen, ein katarischer LNG-Tanker brannte vor Khasab. Irans Führung hat Atomgespräche bisher nicht freigegeben, die USA verhängten neue Sanktionen gegen ein Netzwerk für iranisches Öl.\n\nTTF-Gas fiel trotzdem um rund 1 % auf etwa 78,6 €/MWh, weil zusätzliche LNG-Lieferungen den raschen Speicherabbau (EU rund 61 %) ausgleichen. Heute um 16:30 Uhr meldet die EIA die US-Ölvorräte, am Freitag folgt der IEA-Monatsbericht.",
+        "titel": "Öl steigt auf 91,1 $ – Hormus-Risiko schlägt höhere US-Lager",
+        "text": "Brent legte am Mittwochnachmittag um 0,4 % auf 91,10 $ je Barrel zu, WTI um 0,8 % auf 82,95 $, nach rund 1 % Plus am Dienstag. Treiber sind die Angriffe auf Handelsschiffe in der Straße von Hormus, Houthi-Angriffe in Saudi-Arabien und neue US-Sanktionen gegen iranische Öltransporte; laut Goldman Sachs lagen die Golf-Exporte im November nur bei 88 % des Durchschnitts von 2025.\n\nDagegen stehen höher als erwartete Zuwächse bei US-Rohöl-, Benzin- und Destillatbeständen sowie Überangebotssignale und OPEC+-Quoten bis 2027. Am Abend dürfte eine Fed-Erhöhung den Dollar stützen, was Öl in anderen Währungen verteuert; am Freitag folgt der IEA-Monatsbericht.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -7946,8 +7947,8 @@
           }
         ],
         "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40452764/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh",
-        "zeit": "09.12., 03:41"
+        "url": "https://www.brecorder.com/news/40452762/oil-climbs-on-hormuz-shipping-risks",
+        "zeit": "09.12., 15:10"
       }
     ],
     "begriffe": [
@@ -8010,9 +8011,9 @@
     ]
   },
   "energie": {
-    "stand": "09.12. 05:45",
+    "stand": "09.12. 17:05",
     "oel": {
-      "lage": "Brent stieg am Dienstag nach vier Verlusttagen um rund 1 % und notiert heute früh bei 90,8 $ (WTI 82,3 $), weil neue Minentreffer und ein brennender LNG-Tanker bei Hormus das Angebotsrisiko betonen. Dagegen stehen Signale eines Überangebots und OPEC+-Quoten bis 2027; heute folgen der EIA-Lagerbericht (16:30 Uhr) und die Fed, am Freitag der IEA-Monatsbericht.",
+      "lage": "Brent steigt am Mittwochnachmittag um 0,4 % auf 91,10 $ (WTI 82,95 $), weil Angriffe auf Schiffe bei Hormus, Houthi-Angriffe in Saudi-Arabien und neue US-Sanktionen gegen iranische Öltransporte die höher als erwartet gestiegenen US-Lagerbestände überwiegen. Dagegen stehen Überangebotssignale und OPEC+-Quoten bis 2027; heute Abend folgt die Fed, am Freitag der IEA-Monatsbericht.",
       "foerderung": [
         {
           "land": "USA",
