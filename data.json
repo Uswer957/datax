@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "09.12.2026, 08:10 Uhr",
+  "aktualisiert": "09.12.2026, 09:10 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -27,6 +27,18 @@
         ]
       },
       {
+        "tag": "Unternehmen",
+        "titel": "Volkswagen senkt Prognose 2026 (Umsatz ca. 310 Mrd. €, bereinigte Marge ca. 3,5 %) und baut kurzfristig 7.500 Stellen ab",
+        "warum": "Rund 3,5 Mrd. € Kosten für Abfindungen belasten 2026, der Everllence-Verkauf bringt im 4. Quartal ca. 5 Mrd. € Buchgewinn – Händler erwarten heute weitere Kursverluste bei VW.",
+        "quelle": "Handelsblatt",
+        "url": "https://handelsblatt.com/unternehmen/dienstleister/autobranche-volkswagen-senkt-umsatzprognose-fuer-2026/100276145.html",
+        "zeit": "08.12., 18:54",
+        "medien": [
+          "Handelsblatt",
+          "dpa"
+        ]
+      },
+      {
         "tag": "Geldpolitik",
         "titel": "Fed entscheidet heute um 20:00 Uhr – Futures sehen 95 % für +25 bp, 5 % für +50 bp",
         "warum": "Eine Erhöhung auf 4,00–4,25 % gilt als sicher; entscheidend ist, ob der Dot-Plot eine oder – wie die Futures – zwei weitere Erhöhungen 2027 zeigt.",
@@ -48,19 +60,6 @@
         "medien": [
           "Investing.com",
           "Seeking Alpha"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "Lululemon senkt Jahresprognose und steigt aus dem Schuhgeschäft aus – Aktie nachbörslich rund −6 %",
-        "warum": "Umsatz −9 % auf 2,34 Mrd. $, vergleichbare Umsätze −13 % (Amerika −19 %); der Gewinn je Aktie von 1,74 $ ist durch Zollrückerstattungen geschönt.",
-        "quelle": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-        "zeit": "08.12.",
-        "medien": [
-          "CNBC",
-          "Benzinga",
-          "MarketBeat"
         ]
       },
       {
@@ -386,7 +385,7 @@
       ]
     },
     "kalender": {
-      "stand": "09.12., 05:45 Uhr",
+      "stand": "09.12., 09:10 Uhr",
       "termine": [
         {
           "zeit": "2026-12-08T00:50:00+01:00",
@@ -492,7 +491,8 @@
           "was": "Handelsbilanz Okt.",
           "prognose": null,
           "vorher": null,
-          "ist": null
+          "ist": "11,9 Mrd. €",
+          "lesart": "Exporte −2,1 % zum Vormonat (Konsens −0,1 %), Importe +0,4 %; niedrigster Überschuss seit 2022 – der Außenhandel dürfte das BIP im 4. Quartal belasten."
         },
         {
           "zeit": "2026-12-09T15:45:00+01:00",
@@ -4388,6 +4388,19 @@
       "lage": "Die Fed-Woche beginnt mit einem Tech-Ausverkauf: Tesla, Nvidia und Chipwerte belasten, während Öl und Gas trotz neuer Angriffe am Golf billiger werden. Entscheidend sind die Fed am Mittwoch, die US-Inflation am Donnerstag und der drohende Shutdown am Freitag.",
       "meldungen": [
         {
+          "tag": "Unternehmen",
+          "titel": "Lululemon senkt Jahresprognose und steigt aus dem Schuhgeschäft aus – Aktie nachbörslich rund −6 %",
+          "warum": "Umsatz −9 % auf 2,34 Mrd. $, vergleichbare Umsätze −13 % (Amerika −19 %); der Gewinn je Aktie von 1,74 $ ist durch Zollrückerstattungen geschönt.",
+          "quelle": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+          "zeit": "08.12.",
+          "medien": [
+            "CNBC",
+            "Benzinga",
+            "MarketBeat"
+          ]
+        },
+        {
           "tag": "Märkte",
           "titel": "Wall Street eröffnet nach zwei Verlusttagen leicht im Plus – Nvidia erholt sich, Tesla gibt weiter nach",
           "warum": "Vor der Fed-Entscheidung morgen stabilisieren sich die KI-Werte; die 10-jährige US-Rendite hält sich bei rund 5 %, der Ausverkauf ist aber nicht beendet.",
@@ -4469,18 +4482,6 @@
           "zeit": "08.12.",
           "medien": [
             "AP",
-            "Reuters"
-          ]
-        },
-        {
-          "tag": "Unternehmen",
-          "titel": "Vestas bricht um rund 15 % ein – erneut bricht ein Rotorblatt einer V236-Turbine auf See",
-          "warum": "Zweiter Vorfall binnen fünf Monaten (Hollandse Kust West, zuvor He Dreiht); Fragen zu Gewährleistung und Lieferungen belasten die Windbranche.",
-          "quelle": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/vestas-shares-plunge-after-another-wind-turbine-blade-breaks",
-          "zeit": "07.12.",
-          "medien": [
-            "Bloomberg",
             "Reuters"
           ]
         }
@@ -7746,7 +7747,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "09.12., 05:45 Uhr",
+    "stand": "09.12., 09:10 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7756,9 +7757,9 @@
       },
       {
         "tag": "Märkte",
-        "text": "Wall Street erholte sich (S&P 500 +0,5 % auf 7.257, Nasdaq +0,8 %, Microsoft +4 %), nachbörslich steigt Synopsys um 7 %, Lululemon fällt um 6 % – Asien startet aber schwächer: Nikkei −1 %, Tokyo Electron −7 %, weil heute Nvidias 10-Q-Frist endet und die US-Justiz Megaspeed-Helfer wegen Chipschmuggels anklagte.",
-        "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40452764/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+        "text": "Der DAX soll nach 25.759 Punkten rund 0,5 % fester starten, obwohl die deutschen Exporte im Oktober um 2,1 % einbrachen (Konsens −0,1 %) und VW nach einer Prognosesenkung unter Druck steht; in den USA steigt Synopsys nachbörslich um 7 %, Asien fällt (Nikkei −1 %, Tokyo Electron −7 %) vor Nvidias 10-Q-Frist heute.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.onvista.de/news/2026/12-09-aktien-frankfurt-ausblick-dax-fester-erwartet-vor-us-zinsentscheid-und-broadcom-0-10-26589166"
       },
       {
         "tag": "Politik",
@@ -7812,8 +7813,8 @@
       },
       {
         "tag": "Märkte",
-        "titel": "Software-Erholung an der Wall Street – Synopsys hui, Lululemon pfui, Asien schwach",
-        "text": "Nach zwei Verlusttagen schloss die Wall Street am Dienstag fester: Dow +0,6 % auf 50.739 Punkte, S&P 500 +0,5 % auf 7.257, Nasdaq +0,8 % auf 24.026. Treiber waren Software-Werte, allen voran Microsoft mit rund +4 %; Nvidia schloss knapp im Minus, nachdem die Aktie in vier Handelstagen rund 16 % verloren hatte.\n\nNachbörslich stieg Synopsys um rund 7 %: Der bereinigte Gewinn je Aktie lag mit 4,42 $ klar über dem Konsens von 4,12 $, der Ausblick für 2027 übertrifft die Erwartungen. Lululemon fiel dagegen um rund 6 %, weil der Umsatz um 9 % schrumpfte, die Jahresprognose sank und das Unternehmen sich aus dem Schuhgeschäft zurückzieht.\n\nIn Asien überwiegt heute die Vorsicht: Nikkei und Kospi fallen um 1 %, Tokyo Electron um mehr als 7 %. Der DAX hatte am Dienstag 0,2 % tiefer bei 25.759 Punkten geschlossen.",
+        "titel": "DAX vor festem Start trotz Export-Einbruch und VW-Warnung – Synopsys hui, Asien schwach",
+        "text": "Nach zwei Verlusttagen schloss die Wall Street am Dienstag fester: Dow +0,6 % auf 50.739 Punkte, S&P 500 +0,5 % auf 7.257, Nasdaq +0,8 % auf 24.026. Treiber waren Software-Werte, allen voran Microsoft mit rund +4 %; Nvidia schloss knapp im Minus, nachdem die Aktie in vier Handelstagen rund 16 % verloren hatte.\n\nNachbörslich stieg Synopsys um rund 7 %: Der bereinigte Gewinn je Aktie lag mit 4,42 $ klar über dem Konsens von 4,12 $, der Ausblick für 2027 übertrifft die Erwartungen. Lululemon fiel dagegen um rund 6 %, weil der Umsatz um 9 % schrumpfte, die Jahresprognose sank und das Unternehmen sich aus dem Schuhgeschäft zurückzieht.\n\nIn Asien überwiegt heute die Vorsicht: Nikkei und Kospi fallen um 1 %, Tokyo Electron um mehr als 7 %. Der DAX hatte am Dienstag 0,2 % tiefer bei 25.759 Punkten geschlossen.\n\nAm Mittwochmorgen signalisiert der X-DAX rund 0,5 % Plus auf etwa 25.900 Punkte (dpa-AFX, 07:20 Uhr). Belastend: Die deutschen Exporte fielen im Oktober um 2,1 % zum Vormonat, erwartet war −0,1 %; der Handelsüberschuss sank auf 11,9 Mrd. €, den tiefsten Stand seit 2022. Volkswagen kappte am Vorabend die Prognose (Umsatz ca. 310 statt 315 Mrd. €, bereinigte Marge ca. 3,5 statt 4 %) und will kurzfristig 7.500 Stellen abbauen; TUI, Hornbach und Renk liefern dagegen solide Nachrichten.",
         "wirkung": [
           {
             "markt": "Nasdaq 100",
@@ -7826,9 +7827,9 @@
             "warum": "Synopsys und Microsoft zeigen, dass Anleger nach dem Ausverkauf wieder zugreifen."
           },
           {
-            "markt": "DAX",
-            "richtung": "seitwaerts",
-            "warum": "Schwache Vorgaben aus Asien und das Warten auf die Fed sprechen für Seitwärtshandel unter 26.000."
+            "markt": "DAX / Autowerte",
+            "richtung": "unsicher",
+            "warum": "Index startet fester, aber VW-Warnung und schwache Exporte drücken Auto- und Exportwerte. Falkenhafte Fed am Abend: Gewinne schmelzen. Sonst: Erholung über 26.000 möglich."
           },
           {
             "markt": "US-Einzelhandel",
@@ -7838,7 +7839,7 @@
         ],
         "quelle": "Yahoo Finance",
         "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
-        "zeit": "08.12., 22:30"
+        "zeit": "09.12., 08:07"
       },
       {
         "tag": "Unternehmen",
