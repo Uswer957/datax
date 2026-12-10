@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "10.12.2026, 07:03 Uhr",
+  "aktualisiert": "10.12.2026, 08:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -15,6 +15,18 @@
           "Axios",
           "Washington Post",
           "Fox News"
+        ]
+      },
+      {
+        "tag": "Unternehmen",
+        "titel": "Munich Re peilt für 2027 rund 6,4 Mrd. € Gewinn an – über Konsens, aber unter dem Ziel 2026",
+        "warum": "Analysten hatten im Schnitt 6,22 Mrd. € erwartet; sinkende Preise in der Rückversicherung sollen Leben/Gesundheit und Ergo ausgleichen, Versicherungsumsatz soll auf 65 Mrd. € steigen.",
+        "quelle": "Reuters",
+        "url": "https://www.onvista.de/news/2026/12-10-munich-re-erwartet-fuer-2027-rund-6-4-mrd-euro-gewinn-0-20-26589814",
+        "zeit": "10.12., 06:32",
+        "medien": [
+          "Reuters",
+          "dpa"
         ]
       },
       {
@@ -90,18 +102,6 @@
         "quelle": "Modexus (Unternehmensmitteilung)",
         "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm",
         "zeit": "08.12.",
-        "medien": [
-          "Reuters",
-          "Bloomberg"
-        ]
-      },
-      {
-        "tag": "Energie",
-        "titel": "US-Rohöllager steigen zum fünften Mal in Folge – Brent rund 1 $ tiefer bei etwa 90 $",
-        "warum": "Überangebot wiegt schwerer als Angriffe auf Tanker im Golf von Oman.",
-        "quelle": "BOE Report",
-        "url": "https://boereport.com/2026/12/09/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-says-2/",
-        "zeit": "09.12.",
         "medien": [
           "Reuters",
           "Bloomberg"
@@ -393,7 +393,7 @@
       ]
     },
     "kalender": {
-      "stand": "10.12., 05:40 Uhr",
+      "stand": "10.12., 08:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-09T02:00:00+01:00",
@@ -463,9 +463,11 @@
           "land": "DE",
           "wichtig": 1,
           "was": "Verbraucherpreise Nov., endgültig (J/J)",
-          "prognose": null,
+          "prognose": "2,6 %",
           "vorher": null,
-          "ist": null
+          "ist": "2,6 %",
+          "abweichung": "gleich",
+          "lesart": "Destatis bestätigt die Schnellschätzung (−0,5 % zum Vormonat) – keine neuen Impulse für die EZB vor dem 17.12."
         },
         {
           "zeit": "2026-12-10T09:30:00+01:00",
@@ -616,7 +618,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "10.12., 05:40 Uhr",
+      "stand": "10.12., 08:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-09T08:00:00+01:00",
@@ -660,10 +662,11 @@
           "land": "DE",
           "wichtig": 2,
           "was": "Munich Re: Ausblick 2027",
-          "prognose": null,
-          "vorher": null,
-          "ist": null,
-          "lesart": "Analystenkonferenz 9:00 Uhr; Gewinnziel 2027 im Fokus – Versicherer gelten als Gewinner höherer Zinsen."
+          "prognose": "Nettogewinn ca. 6,22 Mrd. € (Konsens Mitte Nov.)",
+          "vorher": "Ziel 2026: 6,6 Mrd. €",
+          "ist": "Ziel 6,4 Mrd. €",
+          "lesart": "Gewinnziel 2027 über Konsens, aber unter dem Ziel 2026 von 6,6 Mrd. €; Versicherungsumsatz soll auf 65 Mrd. € steigen, Preisdruck in der Schaden-Rückversicherung (Schaden-Kosten-Quote unter 84 % statt unter 80 %). Aktie vorbörslich kaum verändert.",
+          "abweichung": "hoeher"
         },
         {
           "zeit": "2026-12-10T22:15:00+01:00",
@@ -4283,6 +4286,18 @@
       "lage": "Die Fed hat erhöht und weitere Schritte für 2027 signalisiert, Trump greift die Notenbank offen an. Unternehmensseitig dominieren Broadcom, Adobe und Nvidias 10-Q; heute folgt die US-Inflation um 14:30 Uhr.",
       "meldungen": [
         {
+          "tag": "Energie",
+          "titel": "US-Rohöllager steigen zum fünften Mal in Folge – Brent rund 1 $ tiefer bei etwa 90 $",
+          "warum": "Überangebot wiegt schwerer als Angriffe auf Tanker im Golf von Oman.",
+          "quelle": "BOE Report",
+          "url": "https://boereport.com/2026/12/09/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-says-2/",
+          "zeit": "09.12.",
+          "medien": [
+            "Reuters",
+            "Bloomberg"
+          ]
+        },
+        {
           "tag": "Märkte",
           "titel": "DAX schließt vor US-Zinsentscheid 0,84 % höher bei 25.975 Punkten – MDax +1,6 %",
           "warum": "Anleger setzen auf eine Fed-Erhöhung ohne Überraschung; die 26.000er-Marke bleibt vor dem Dot-Plot um 20 Uhr knapp unerreicht.",
@@ -4364,17 +4379,6 @@
           "zeit": "08.12., 22:30",
           "medien": [
             "Yahoo Finance",
-            "Reuters"
-          ]
-        },
-        {
-          "tag": "Konjunktur",
-          "titel": "China: Erzeugerpreise +5,3 %, Verbraucherpreise +0,6 % im November",
-          "warum": "Die Erzeugerpreise steigen etwas stärker als erwartet (Prognose 5,2 %), aber langsamer als im Oktober (5,7 %); die Verbraucherinflation bleibt schwach – Spielraum für Pekings Nachfragestützung 2027.",
-          "quelle": "Reuters",
-          "url": "https://whbl.com/2026/12/08/chinas-producer-price-inflation-eases-in-november/",
-          "zeit": "09.12.",
-          "medien": [
             "Reuters"
           ]
         }
@@ -7686,7 +7690,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "10.12., 05:40 Uhr",
+    "stand": "10.12., 08:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7714,9 +7718,9 @@
       },
       {
         "tag": "Märkte",
-        "text": "Asien startet mit einer Erleichterungsrally (Nikkei +1,8 %, Kospi zeitweise +3,5 %, Taiwan +2,4 %), weil Nvidia seinen verspäteten 10-Q fristgerecht eingereicht hat; der DAX wird nach 25.975 Punkten knapp unter 26.000 erwartet, der Yen fällt auf 161,15 je Dollar.",
-        "quelle": "Reuters",
-        "url": "https://ca.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5005674"
+        "text": "Asien feiert die fristgerechte Nvidia-Pflichtmeldung (Nikkei +1,8 %, Kospi zeitweise +3,5 %), Europa nicht: IG taxiert den DAX nach dem gescheiterten Sprung über 26.000 bei 25.902 Punkten (−0,3 %), weil Fed-Chef Warsh weitere Erhöhungen betont und die US-Futures schwächeln; der Yen steht bei 161 je Dollar.",
+        "quelle": "dpa",
+        "url": "https://www.onvista.de/news/2026/12-10-dax-flash-verluste-wegen-zinssorgen-im-sog-der-us-indikationen-0-10-26589801"
       }
     ],
     "details": [
