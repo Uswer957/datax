@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "10.12.2026, 10:03 Uhr",
+  "aktualisiert": "10.12.2026, 12:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -27,6 +27,19 @@
         "medien": [
           "Reuters",
           "dpa"
+        ]
+      },
+      {
+        "tag": "Deals",
+        "titel": "TF1 und Bouygues wollen RTLs M6-Anteil für 1,9 Mrd. € kaufen – zweiter Anlauf für Frankreichs TV-Riesen",
+        "warum": "RTL steigt weitgehend aus dem französischen Fernsehen aus; M6 +4 %, RTL knapp +3 %, doch die Wettbewerbsbehörde hatte den ersten Versuch 2022 zu Fall gebracht – Abschluss frühestens Ende 2028.",
+        "quelle": "Investing.com",
+        "url": "https://uk.investing.com/news/stock-market-news/m6-jump-as-tf1-bouygues-agree-to-buy-rtls-stake-in-19-billion-euro-deal-5029100",
+        "zeit": "10.12., 08:32",
+        "medien": [
+          "Reuters",
+          "Le Monde",
+          "Handelsblatt"
         ]
       },
       {
@@ -90,18 +103,6 @@
         "quelle": "Reuters",
         "url": "https://ca.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5005674",
         "zeit": "10.12., 02:26",
-        "medien": [
-          "Reuters",
-          "Bloomberg"
-        ]
-      },
-      {
-        "tag": "Deals",
-        "titel": "Samsung kauft Modexus für 267,35 $ je Aktie in bar – rund 14,5 Mrd. $",
-        "warum": "Größte Wette eines Chipkonzerns auf Kühltechnik für KI-Rechenzentren; Abschluss Mitte 2027 nach CFIUS-Prüfung.",
-        "quelle": "Modexus (Unternehmensmitteilung)",
-        "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm",
-        "zeit": "08.12.",
         "medien": [
           "Reuters",
           "Bloomberg"
@@ -749,8 +750,38 @@
       ]
     },
     "deals": {
-      "stand": "Stand 10.12., 05:40 Uhr",
+      "stand": "Stand 10.12., 12:03 Uhr",
       "deals": [
+        {
+          "art": "Fusion",
+          "status": "verhandlung",
+          "datum": "09.12.",
+          "kaeufer": "TF1 / Bouygues",
+          "ziel": "M6 (Anteil von RTL Group)",
+          "volumen": "1,9 Mrd. €",
+          "konditionen": "Absichtserklärung und exklusive Verhandlungen: TF1 und Bouygues übernehmen RTLs 49,5-%-Anteil an M6 in bar und Aktien und bieten danach für die übrigen M6-Aktien; danach hält Bouygues 45 %, RTL 15 %. Bindender Vertrag Anfang 2027, Abschluss im zweiten Halbjahr 2028; bei Kartellverbot zahlt TF1 an M6 150 Mio. € Abbruchgebühr.",
+          "wirkung": "M6 rund +4 %, RTL in Frankfurt knapp +3 %; zweiter Anlauf nach dem 2022 an der französischen Wettbewerbsbehörde gescheiterten Versuch, erwartet werden rund 300 Mio. € Synergien pro Jahr.",
+          "aktien": [
+            {
+              "name": "TF1",
+              "symbol": "EURONEXT:TFI"
+            },
+            {
+              "name": "M6",
+              "symbol": "EURONEXT:MMT"
+            },
+            {
+              "name": "RTL Group",
+              "symbol": "XETR:RRTL"
+            },
+            {
+              "name": "Bouygues",
+              "symbol": "EURONEXT:EN"
+            }
+          ],
+          "quelle": "Investing.com",
+          "url": "https://uk.investing.com/news/stock-market-news/m6-jump-as-tf1-bouygues-agree-to-buy-rtls-stake-in-19-billion-euro-deal-5029100"
+        },
         {
           "art": "Übernahme",
           "status": "angekuendigt",
@@ -4288,6 +4319,18 @@
       "lage": "Die Fed hat erhöht und weitere Schritte für 2027 signalisiert, Trump greift die Notenbank offen an. Unternehmensseitig dominieren Broadcom, Adobe und Nvidias 10-Q; heute folgt die US-Inflation um 14:30 Uhr.",
       "meldungen": [
         {
+          "tag": "Deals",
+          "titel": "Samsung kauft Modexus für 267,35 $ je Aktie in bar – rund 14,5 Mrd. $",
+          "warum": "Größte Wette eines Chipkonzerns auf Kühltechnik für KI-Rechenzentren; Abschluss Mitte 2027 nach CFIUS-Prüfung.",
+          "quelle": "Modexus (Unternehmensmitteilung)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm",
+          "zeit": "08.12.",
+          "medien": [
+            "Reuters",
+            "Bloomberg"
+          ]
+        },
+        {
           "tag": "Energie",
           "titel": "US-Rohöllager steigen zum fünften Mal in Folge – Brent rund 1 $ tiefer bei etwa 90 $",
           "warum": "Überangebot wiegt schwerer als Angriffe auf Tanker im Golf von Oman.",
@@ -4370,18 +4413,6 @@
           "medien": [
             "Handelsblatt",
             "dpa"
-          ]
-        },
-        {
-          "tag": "Märkte",
-          "titel": "Wall Street erholt sich vor der Fed: Dow +0,6 % auf 50.739, S&P 500 +0,5 %, Nasdaq +0,8 % – Microsoft +4 %",
-          "warum": "Software-Werte ziehen den Markt nach zwei Verlusttagen; Nvidia schließt knapp im Minus, die 10-jährige US-Rendite verharrt bei 5,00 %.",
-          "quelle": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
-          "zeit": "08.12., 22:30",
-          "medien": [
-            "Yahoo Finance",
-            "Reuters"
           ]
         }
       ]
@@ -7692,7 +7723,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "10.12., 10:03 Uhr",
+    "stand": "10.12., 12:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7720,9 +7751,9 @@
       },
       {
         "tag": "Märkte",
-        "text": "Asien feiert die fristgerechte Nvidia-Pflichtmeldung (Nikkei +1,8 %, Kospi zeitweise +3,5 %), Europa zögert: Der DAX startet bei rund 25.930 Punkten (−0,2 %) knapp unter der 26.000er-Marke, weil Fed-Chef Warsh weitere Erhöhungen betont; Broadcom legt in Frankfurt rund 3 % zu, Adobe verliert knapp 5 %, der Yen steht bei 161 je Dollar.",
-        "quelle": "wallstreet-online",
-        "url": "https://www.wallstreet-online.de/nachricht/21818951-aktien-frankfurt-eroeffnung-dax-sprung-26-000-punkte-weihnachtsrally"
+        "text": "Der DAX gibt nach der Fed-Erhöhung nach und steht am Vormittag bei rund 25.885 Punkten (−0,35 %): SAP verliert nach Adobes schwachem Ausblick 2,6 %, Carl Zeiss Meditec knapp 5 %, RTL gewinnt knapp 3 % nach dem TF1-M6-Deal – vor den US-Inflationsdaten um 14:30 Uhr hält sich der Markt zurück.",
+        "quelle": "dpa-AFX (ARIVA)",
+        "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-eroeffnung-dax-schwaechelt-nach-12236891"
       }
     ],
     "details": [
