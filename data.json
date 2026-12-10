@@ -1,17 +1,17 @@
 {
-  "aktualisiert": "10.12.2026, 17:03 Uhr",
+  "aktualisiert": "10.12.2026, 18:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
-        "tag": "Märkte",
-        "titel": "Dow fällt rund 900 Punkte unter 50.000 – Sorgen um KI-Ausbau und weitere Fed-Erhöhungen",
-        "warum": "Der Ausverkauf trifft Small Caps (Russell 2000 −2 %) und KI-Werte wie Nvidia (−3,5 %) am stärksten; die 10-jährige US-Rendite bleibt bei rund 4,94 %, der Druck kommt also vor allem von der erwarteten Fed-Linie 2027.",
-        "quelle": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+        "tag": "Börse",
+        "titel": "DAX schließt 1,4 % tiefer bei 25.605 Punkten – Zins- und KI-Sorgen, SAP −3,4 %",
+        "warum": "Fed-Chef Warsh stellt zwei weitere Erhöhungen in Aussicht, Nvidia warnt vor Strafen und Nscale pausiert ein US-Rechenzentrum – die erhoffte Jahresend-Rally bleibt aus.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-16112557",
         "zeit": "10.12.",
         "medien": [
-          "CNBC",
-          "AP"
+          "dpa-AFX",
+          "Onvista"
         ]
       },
       {
@@ -1092,6 +1092,18 @@
     ],
     "usa": [
       {
+        "tag": "Kongress",
+        "titel": "Thune will über Übergangshaushalt des Hauses abstimmen lassen – großes Senatspaket gescheitert",
+        "warum": "Einziger noch realistischer Weg, den Shutdown ab Samstag zu verhindern; im Senat sind 60 Stimmen nötig.",
+        "quelle": "The Hill",
+        "url": "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/",
+        "zeit": "10.12.",
+        "medien": [
+          "The Hill",
+          "Yahoo News"
+        ]
+      },
+      {
         "tag": "Fed",
         "titel": "Fed erhöht trotz Trumps Druck – Trump: Die Notenbank will „die Wirtschaft killen“",
         "warum": "Erste offene Konfrontation zwischen Trump und seinem eigenen Fed-Chef Warsh; Warsh: „Unabhängig heißt nicht isoliert.“",
@@ -1145,22 +1157,21 @@
           "CNBC",
           "New York Times"
         ]
-      },
-      {
-        "tag": "Haushalt",
-        "titel": "Shutdown-Frist Freitag: Repräsentantenhaus stimmt heute über Übergangshaushalt bis 19. März ab",
-        "warum": "Der Senat will dagegen ein Paket mit Agrargesetz und Verteidigungshaushalt (NDAA) und verschob einen Testlauf; Demokraten fordern einen Stopp der Mittel für Offensivoperationen im Iran.",
-        "quelle": "Government Executive",
-        "url": "https://www.govexec.com/management/2026/12/federal-workers-face-risk-government-shutdown-funding-plans-diverge/417635/",
-        "zeit": "08.12., 22:07",
-        "medien": [
-          "Government Executive",
-          "Washington Times",
-          "Bloomberg"
-        ]
       }
     ],
     "deutschland": [
+      {
+        "tag": "Bund",
+        "titel": "Merz: „Die Bundesregierung muss besser werden“ – große Rentenreform nicht mehr vor Weihnachten im Kabinett",
+        "warum": "Im ARD-Interview räumt der Kanzler Versäumnisse ein und weist Kritik von Schwesig zurück; heute um 13 Uhr stellt er sich der Regierungsbefragung im Bundestag.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.finanzen.net/nachricht/aktien/merz-bundesregierung-muss-besser-werden-16108678",
+        "zeit": "08.12., 21:40",
+        "medien": [
+          "Photon",
+          "pv magazine"
+        ]
+      },
       {
         "tag": "Gesundheit",
         "titel": "Bundestag beschließt Widerspruchslösung bei der Organspende (359:226)",
@@ -1176,14 +1187,15 @@
       },
       {
         "tag": "Energie",
-        "titel": "Heute im Bundestag: Abstimmung über EEG-Novelle, Netzpaket und 45 neue Stromleitungsprojekte",
-        "warum": "Zentrales Energiegesetz der Koalition vor Jahresende; morgen folgt die Wohngeldreform.",
-        "quelle": "mitmischen.de (Bundestag)",
-        "url": "https://www.mitmischen.de/parlament/diese-woche-im-bundestag-ueberblick/diese-woche-im-bundestag-kw50-2026",
-        "zeit": "09.12.",
+        "titel": "Bundestag beschließt EEG-Novelle (308:194) und Netzpaket mit 45 neuen Stromleitungsprojekten",
+        "warum": "Regelt Förderung und Netzanschluss erneuerbarer Energien ab 2027; ohne EU-Beihilfegenehmigung droht zum Jahreswechsel eine Förderlücke.",
+        "quelle": "Photon",
+        "url": "https://www.photon.info/news/bundestag-beschliesst-eeg-novelle-und-netzpaket",
+        "zeit": "10.12., 15:08",
         "medien": [
-          "Tagesschau",
-          "Handelsblatt"
+          "Photon",
+          "Handelsblatt",
+          "Tagesschau"
         ]
       },
       {
@@ -1210,18 +1222,6 @@
           "dpa",
           "ZDFheute",
           "Volksstimme"
-        ]
-      },
-      {
-        "tag": "Bund",
-        "titel": "Merz: „Die Bundesregierung muss besser werden“ – große Rentenreform nicht mehr vor Weihnachten im Kabinett",
-        "warum": "Im ARD-Interview räumt der Kanzler Versäumnisse ein und weist Kritik von Schwesig zurück; heute um 13 Uhr stellt er sich der Regierungsbefragung im Bundestag.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.finanzen.net/nachricht/aktien/merz-bundesregierung-muss-besser-werden-16108678",
-        "zeit": "08.12., 21:40",
-        "medien": [
-          "dpa",
-          "ARD"
         ]
       }
     ],
@@ -1269,6 +1269,18 @@
     ],
     "recht": [
       {
+        "tag": "BVerfG",
+        "titel": "Organklage der Grünen gegen Aufhebung der Stoffstrombilanzverordnung unzulässig (5:3)",
+        "warum": "Der Zweite Senat stellt klar: Aus Art. 80 GG folgt kein einklagbares Recht des Bundestags gegen den Verordnungsgeber; über die Sache selbst wurde nicht entschieden.",
+        "quelle": "Bundesverfassungsgericht",
+        "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2026/12/es20261202_2bve001525.html",
+        "zeit": "02.12.",
+        "medien": [
+          "Photon",
+          "pv magazine"
+        ]
+      },
+      {
         "tag": "Bundestag",
         "titel": "Bundestag: Widerspruchsregelung im Transplantationsgesetz beschlossen",
         "warum": "Gruppenantrag aus CDU/CSU, SPD, Grünen und Linken setzt sich mit 359 zu 226 Stimmen durch.",
@@ -1283,15 +1295,15 @@
       },
       {
         "tag": "Bundestag",
-        "titel": "EEG-Novelle und Netzanschlusspaket sollen diese Woche durch den Bundestag",
-        "warum": "Ohne Beschluss vor Jahresende droht eine Förderlücke, weil die EU-Beihilfegenehmigung für das EEG Ende Dezember ausläuft.",
-        "quelle": "Reuters",
-        "url": "https://www.onvista.de/news/2026/12-08-insider-koalition-einigt-sich-bei-oekostrom-reform-bundestag-noch-in-dieser-woche-0-20-26588550",
-        "zeit": "08.12., 09:07",
+        "titel": "EEG-Novelle, Netzpaket und Bundesbedarfsplan beschlossen",
+        "warum": "Namentliche Abstimmung 308 Ja, 194 Nein, 78 Enthaltungen; AfD-Entwurf zur Abschaffung des EEG abgelehnt.",
+        "quelle": "Photon",
+        "url": "https://www.photon.info/news/bundestag-beschliesst-eeg-novelle-und-netzpaket",
+        "zeit": "10.12., 15:08",
         "medien": [
-          "Reuters",
-          "ZDFheute",
-          "t-online"
+          "Photon",
+          "Handelsblatt",
+          "Tagesschau"
         ]
       },
       {
@@ -1304,17 +1316,6 @@
         "medien": [
           "ZDFheute",
           "t-online"
-        ]
-      },
-      {
-        "tag": "BVerfG",
-        "titel": "Organklage der Grünen gegen Aufhebung der Stoffstrombilanzverordnung unzulässig (5:3)",
-        "warum": "Der Zweite Senat stellt klar: Aus Art. 80 GG folgt kein einklagbares Recht des Bundestags gegen den Verordnungsgeber; über die Sache selbst wurde nicht entschieden.",
-        "quelle": "Bundesverfassungsgericht",
-        "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2026/12/es20261202_2bve001525.html",
-        "zeit": "02.12.",
-        "medien": [
-          "LTO"
         ]
       }
     ],
@@ -7731,7 +7732,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "10.12., 17:03 Uhr",
+    "stand": "10.12., 18:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7753,15 +7754,15 @@
       },
       {
         "tag": "Politik",
-        "text": "Das Repräsentantenhaus hat einen Übergangshaushalt bis 19. März mit 344:74 Stimmen beschlossen, im Senat scheiterte das größere Paket mit Verteidigungsetat – bis Freitag, Mitternacht (Ortszeit), muss eine Lösung her, sonst beginnt am Samstag ein Shutdown.",
+        "text": "Nach dem Scheitern des großen Senatspakets will Mehrheitsführer Thune nun über den vom Repräsentantenhaus beschlossenen Übergangshaushalt bis 19. März (344:74) abstimmen lassen – bis Freitag, Mitternacht (Ortszeit), muss er durch, sonst beginnt am Samstag ein Shutdown.",
         "quelle": "The Hill",
         "url": "https://www.yahoo.com/news/politics/articles/house-passes-stopgap-prevent-shutdown-184012082.html"
       },
       {
         "tag": "Märkte",
-        "text": "Nach Fed-Erhöhung und US-Inflationsdaten bricht die Wall Street ein: Der Dow fällt am Vormittag (Ortszeit) um rund 900 Punkte (−1,8 %) unter 50.000, S&P 500 −1,3 %, Nasdaq −1,1 %, Russell 2000 −2 %, Nvidia −3,5 % – nur Broadcom steigt gut 4 %; der DAX rutscht auf rund 25.770 Punkte (−0,8 %), SAP verliert nach Adobes Ausblick rund 3 %.",
-        "quelle": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+        "text": "Fed-Erhöhung, hohe Kerninflation und KI-Sorgen (Nvidia warnt vor Strafen, Nscale stoppt ein US-Rechenzentrum) drücken die Börsen: Der DAX schließt 1,43 % tiefer bei 25.605 Punkten, der EuroStoxx 50 verliert 1,44 %, SAP −3,4 % nach Adobes Ausblick – Dow und Nasdaq 100 lagen zum Europa-Schluss jeweils mehr als 2 % im Minus.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-16112557"
       }
     ],
     "details": [
@@ -7853,7 +7854,7 @@
       {
         "tag": "Politik",
         "titel": "Shutdown-Frist Freitag: Haus liefert, Senat hängt",
-        "text": "Das Repräsentantenhaus hat einen abgespeckten Übergangshaushalt bis 19. März mit 344:74 Stimmen beschlossen. Er enthält zwei volle Etats für 2027 (Parlament sowie Militärbau und Veteranen) und schreibt den Rest auf bisherigem Niveau fort, auch den Verteidigungshaushalt. Im Senat scheiterte dagegen ein größeres Paket mit Agrargesetz und Verteidigungsgesetz in einer Verfahrensabstimmung; Mehrheitsführer Thune will das Haus-Gesetz vorerst nicht ansetzen.\n\nIm Senat wird zudem über eine Klausel verhandelt, die Geld für Offensiv-Operationen im Iran-Krieg stoppen würde. Läuft die Finanzierung Freitag um Mitternacht (Samstag 6 Uhr deutscher Zeit) aus, beginnt ein Shutdown; Trump hat für diesen Fall mit Truppenabzug aus Europa und einem Stopp der Ukraine-Hilfe gedroht.",
+        "text": "Das Repräsentantenhaus hat einen abgespeckten Übergangshaushalt bis 19. März mit 344:74 Stimmen beschlossen. Er enthält zwei volle Etats für 2027 (Parlament sowie Militärbau und Veteranen) und schreibt den Rest auf bisherigem Niveau fort, auch den Verteidigungshaushalt. Im Senat scheiterte dagegen ein größeres Paket mit Agrargesetz und Verteidigungsgesetz in einer Verfahrensabstimmung; Mehrheitsführer Thune will das Haus-Gesetz vorerst nicht ansetzen.\n\nIm Senat wird zudem über eine Klausel verhandelt, die Geld für Offensiv-Operationen im Iran-Krieg stoppen würde. Läuft die Finanzierung Freitag um Mitternacht (Samstag 6 Uhr deutscher Zeit) aus, beginnt ein Shutdown; Trump hat für diesen Fall mit Truppenabzug aus Europa und einem Stopp der Ukraine-Hilfe gedroht.\n\nNeu am Donnerstag: Nachdem Thunes großes Paket gescheitert ist, bereitet der Senat laut The Hill eine Abstimmung über die Haus-Vorlage bis 19. März vor. Nötig sind 60 Stimmen, also auch Demokraten.",
         "wirkung": [
           {
             "markt": "US-Staatsanleihen",
@@ -7902,8 +7903,8 @@
       },
       {
         "tag": "Deutschland",
-        "titel": "Bundestag beschließt Widerspruchslösung – heute EEG-Novelle",
-        "text": "Der Bundestag hat am Mittwochabend in namentlicher Abstimmung die Widerspruchsregelung bei der Organspende beschlossen (359 Ja, 226 Nein, 10 Enthaltungen). Künftig gilt jeder Erwachsene nach dem Tod als möglicher Spender, wenn er zu Lebzeiten nicht widersprochen hat; vor dem Start soll eine breite Informationskampagne laufen.\n\nHeute stimmt der Bundestag über die EEG-Novelle 2027, das Netzpaket und die Aufnahme von 45 weiteren Stromnetz-Vorhaben in den Bundesbedarfsplan ab. Die Koalition versucht nach der Wahl des AfD-Ministerpräsidenten Siegmund in Sachsen-Anhalt Handlungsfähigkeit zu zeigen.",
+        "titel": "Bundestag beschließt EEG-Novelle und Netzpaket",
+        "text": "Der Bundestag hat am Donnerstag die EEG-Novelle in namentlicher Abstimmung beschlossen (308 Ja, 194 Nein, 78 Enthaltungen), dazu das Netzpaket, das den Zubau neuer Erzeugung mit dem Netzausbau synchronisieren soll, und die Änderung des Bundesbedarfsplangesetzes mit 45 weiteren Stromleitungsprojekten. Anträge von Grünen und Linken sowie ein AfD-Gesetzentwurf zur Abschaffung des EEG fielen durch. Die Solar- und Speicherbranche drängt nun auf eine schnelle EU-Beihilfegenehmigung, damit Anfang 2027 keine Förderlücke entsteht.\n\nBereits am Mittwochabend hatte der Bundestag die Widerspruchsregelung bei der Organspende beschlossen (359 Ja, 226 Nein). Die Koalition versucht nach der Wahl des AfD-Ministerpräsidenten Siegmund in Sachsen-Anhalt Handlungsfähigkeit zu zeigen.",
         "wirkung": [
           {
             "markt": "Netzbetreiber und Netzausrüster",
@@ -7913,17 +7914,17 @@
           {
             "markt": "Solar- und Speicher-Projektierer",
             "richtung": "unsicher",
-            "warum": "Die Novelle koppelt den Zubau stärker an den Netzausbau – Planungssicherheit, aber auch mögliche Bremsen."
+            "warum": "Beschluss schafft Planungssicherheit, doch die Kopplung an den Netzausbau und die noch ausstehende EU-Beihilfegenehmigung bleiben Risiken für den Zubau 2027."
           },
           {
             "markt": "DAX",
             "richtung": "seitwaerts",
-            "warum": "Innenpolitisch kein Marktthema; der Index hängt heute an Fed und US-Inflation."
+            "warum": "Innenpolitisch kein Marktthema; der DAX schloss wegen Fed, US-Inflation und KI-Sorgen 1,4 % tiefer."
           }
         ],
-        "quelle": "Merkur",
-        "url": "https://de.nachrichten.yahoo.com/entscheidung-bundestag-359-stimmen-f%C3%BCr-190048632.html",
-        "zeit": "09.12., 20:05"
+        "quelle": "Photon",
+        "url": "https://www.photon.info/news/bundestag-beschliesst-eeg-novelle-und-netzpaket",
+        "zeit": "10.12., 15:08"
       }
     ],
     "begriffe": [
