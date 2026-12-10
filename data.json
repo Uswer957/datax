@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "10.12.2026, 06:03 Uhr",
+  "aktualisiert": "10.12.2026, 07:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -3723,6 +3723,13 @@
           "letzte": [
             {
               "datum": "Di 08.12.",
+              "heim": "Grizzlies",
+              "gast": "Spurs",
+              "ergebnis": "91:109",
+              "info": "NBA-Cup-Halbfinale"
+            },
+            {
+              "datum": "Di 08.12.",
               "heim": "Hawks",
               "gast": "Celtics",
               "ergebnis": "97:111",
@@ -3768,16 +3775,9 @@
               "gast": "Bucks",
               "ergebnis": "136:109",
               "info": "Ortszeit"
-            },
-            {
-              "datum": "So 06.12.",
-              "heim": "Cavaliers",
-              "gast": "Magic",
-              "ergebnis": "105:118",
-              "info": "Ortszeit"
             }
           ],
-          "hinweis": "NBA-Cup-Finale am Freitag in Indianapolis: Celtics gegen den Sieger aus Grizzlies – Spurs (Ergebnis bei Redaktionsschluss noch nicht belegt)."
+          "hinweis": "NBA-Cup-Finale am Freitag in Indianapolis: Celtics gegen Spurs."
         }
       },
       {
@@ -6910,7 +6910,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 10.12., 05:40 Uhr",
+    "stand": "Stand 10.12., 07:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7120,6 +7120,18 @@
         "lage": "Iran hält die Straße von Hormus für nicht genehmigte Routen gesperrt; seit dem Wochenende liefen laut Revolutionsgarden mehrere Tanker auf Minen, ein katarischer LNG-Tanker brannte vor Khasab. Teheran bietet die Öffnung nur gegen Aufhebung der Ölsanktionen und Ende der US-Blockade an, Revolutionsführer Modschtaba Chamenei hat Atomgespräche bisher nicht freigegeben. Die USA verhängten am 8.12. neue Sanktionen gegen ein Netzwerk für iranisches Öl, die Houthis und Saudi-Arabien liefern sich wieder Gefechte.",
         "meldungen": [
           {
+            "tag": "Iran",
+            "titel": "Iran legt Behörden landesweit still – Gasmangel und Grippewelle, Schulen und Unis nur online",
+            "warum": "Täglich fehlen 250 bis 300 Mio. m³ Gas; Washington wertet den Stillstand als Wirkung von Sanktionen und Seeblockade, der Rial fällt auf ein Rekordtief von 3 Mio. je Dollar.",
+            "quelle": "CBS News",
+            "url": "https://cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions",
+            "zeit": "09.12., 16:15",
+            "medien": [
+              "CBS News",
+              "AFP"
+            ]
+          },
+          {
             "tag": "Houthis",
             "titel": "Houthi-Rakete trifft Kingdom Tower in Riad – 13 Verletzte",
             "warum": "Die Houthis weiten die Angriffe auf saudische Wahrzeichen aus.",
@@ -7166,18 +7178,6 @@
             "zeit": "07.12., 19:30",
             "medien": [
               "Reuters"
-            ]
-          },
-          {
-            "tag": "Hormus",
-            "titel": "Brent fällt trotz Angriffen auf 89,34 $ – UKMTO meldet brennenden LNG-Tanker nordöstlich von Khasab",
-            "warum": "Der Markt sieht das Überangebot stärker als das Schifffahrtsrisiko.",
-            "quelle": "Reuters",
-            "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
-            "zeit": "08.12.",
-            "medien": [
-              "Reuters",
-              "AP"
             ]
           }
         ]
