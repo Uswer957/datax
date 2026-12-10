@@ -1,7 +1,19 @@
 {
-  "aktualisiert": "10.12.2026, 12:03 Uhr",
+  "aktualisiert": "10.12.2026, 15:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Konjunktur",
+        "titel": "US-Inflation November: −0,1 % zum Vormonat, Jahresrate 3,7 % – Kernrate +0,2 % (2,9 % J/J)",
+        "warum": "Kernrate minimal unter Konsens, aber auf dem höchsten Stand seit über einem Jahr – die Januar-Erhöhung der Fed bleibt wahrscheinlich.",
+        "quelle": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+        "zeit": "10.12., 14:30",
+        "medien": [
+          "CNBC",
+          "CoinDesk"
+        ]
+      },
       {
         "tag": "Geldpolitik",
         "titel": "Fed erhöht auf 4,00–4,25 % und signalisiert zwei bis drei weitere Schritte 2027",
@@ -92,18 +104,6 @@
         "medien": [
           "Fortune",
           "CNBC",
-          "Reuters",
-          "Bloomberg"
-        ]
-      },
-      {
-        "tag": "Märkte",
-        "titel": "Asien: Erleichterungsrally nach der Fed – Kospi zeitweise +3,5 %, Yen bei 161 je Dollar",
-        "warum": "Chipwerte ziehen nach Broadcom und Nvidia an; der schwache Yen erhöht den Druck auf die Bank of Japan vor dem 18.12.",
-        "quelle": "Reuters",
-        "url": "https://ca.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5005674",
-        "zeit": "10.12., 02:26",
-        "medien": [
           "Reuters",
           "Bloomberg"
         ]
@@ -394,7 +394,7 @@
       ]
     },
     "kalender": {
-      "stand": "10.12., 10:03 Uhr",
+      "stand": "10.12., 15:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-09T02:00:00+01:00",
@@ -488,8 +488,9 @@
           "was": "Verbraucherpreise Nov. (J/J)",
           "prognose": "3,7 %",
           "vorher": "3,7 %",
-          "ist": null,
-          "lesart": "Erscheint einen Tag nach der Fed: Über 3,7 % würde die Januar-Erhöhung festigen, darunter Entlastung für Anleihen."
+          "ist": "3,7 %",
+          "lesart": "Wie erwartet: Benzin (−8,6 %) drückt die Gesamtrate, die Jahresrate bleibt aber fast doppelt so hoch wie das Fed-Ziel.",
+          "abweichung": "gleich"
         },
         {
           "zeit": "2026-12-10T14:30:00+01:00",
@@ -498,7 +499,9 @@
           "was": "Erstanträge Arbeitslosenhilfe",
           "prognose": "193 Tsd.",
           "vorher": "181 Tsd.",
-          "ist": null
+          "ist": "193 Tsd.",
+          "abweichung": "gleich",
+          "lesart": "Arbeitsmarkt bleibt robust, fortgesetzte Anträge fallen auf 1,661 Mio."
         },
         {
           "zeit": "2026-12-10T14:30:00+01:00",
@@ -507,7 +510,9 @@
           "was": "Verbraucherpreise Nov. (M/M)",
           "prognose": "−0,1 %",
           "vorher": "+0,4 %",
-          "ist": null
+          "ist": "−0,1 %",
+          "abweichung": "gleich",
+          "lesart": "Energie −4,6 %, Lebensmittel +0,5 %, Wohnen +0,4 %."
         },
         {
           "zeit": "2026-12-10T14:30:00+01:00",
@@ -516,8 +521,9 @@
           "was": "Kern-Verbraucherpreise Nov. (M/M)",
           "prognose": "+0,3 %",
           "vorher": "+0,3 %",
-          "ist": null,
-          "lesart": "Wichtigster Wert des Tages: 0,4 % oder mehr macht die Januar-Erhöhung praktisch sicher."
+          "ist": "+0,2 %",
+          "lesart": "Ungerundet 0,245 % nach 0,296 %: etwas kühler als befürchtet, aber Dienstleistungen ohne Wohnen (+0,45 %) bleiben heiß – die Januar-Erhöhung bleibt das Basisszenario.",
+          "abweichung": "tiefer"
         },
         {
           "zeit": "2026-12-10T14:30:00+01:00",
@@ -526,7 +532,9 @@
           "was": "Kern-Verbraucherpreise Nov. (J/J)",
           "prognose": "2,9 %",
           "vorher": null,
-          "ist": null
+          "ist": "2,9 %",
+          "abweichung": "gleich",
+          "lesart": "Höchste Kernrate seit über einem Jahr (Okt. 2,6 %), stützt den Straffungskurs der Fed."
         },
         {
           "zeit": "2026-12-11T08:00:00+01:00",
@@ -4319,6 +4327,18 @@
       "lage": "Die Fed hat erhöht und weitere Schritte für 2027 signalisiert, Trump greift die Notenbank offen an. Unternehmensseitig dominieren Broadcom, Adobe und Nvidias 10-Q; heute folgt die US-Inflation um 14:30 Uhr.",
       "meldungen": [
         {
+          "tag": "Märkte",
+          "titel": "Asien: Erleichterungsrally nach der Fed – Kospi zeitweise +3,5 %, Yen bei 161 je Dollar",
+          "warum": "Chipwerte ziehen nach Broadcom und Nvidia an; der schwache Yen erhöht den Druck auf die Bank of Japan vor dem 18.12.",
+          "quelle": "Reuters",
+          "url": "https://ca.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5005674",
+          "zeit": "10.12., 02:26",
+          "medien": [
+            "Reuters",
+            "Bloomberg"
+          ]
+        },
+        {
           "tag": "Deals",
           "titel": "Samsung kauft Modexus für 267,35 $ je Aktie in bar – rund 14,5 Mrd. $",
           "warum": "Größte Wette eines Chipkonzerns auf Kühltechnik für KI-Rechenzentren; Abschluss Mitte 2027 nach CFIUS-Prüfung.",
@@ -4401,18 +4421,6 @@
           "medien": [
             "Reuters",
             "Bloomberg"
-          ]
-        },
-        {
-          "tag": "Unternehmen",
-          "titel": "Volkswagen senkt Prognose 2026 (Umsatz ca. 310 Mrd. €, bereinigte Marge ca. 3,5 %) und baut kurzfristig 7.500 Stellen ab",
-          "warum": "Rund 3,5 Mrd. € Kosten für Abfindungen belasten 2026, der Everllence-Verkauf bringt im 4. Quartal ca. 5 Mrd. € Buchgewinn – Händler erwarten heute weitere Kursverluste bei VW.",
-          "quelle": "Handelsblatt",
-          "url": "https://handelsblatt.com/unternehmen/dienstleister/autobranche-volkswagen-senkt-umsatzprognose-fuer-2026/100276145.html",
-          "zeit": "08.12., 18:54",
-          "medien": [
-            "Handelsblatt",
-            "dpa"
           ]
         }
       ]
@@ -7723,7 +7731,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "10.12., 12:03 Uhr",
+    "stand": "10.12., 15:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7733,9 +7741,9 @@
       },
       {
         "tag": "Daten",
-        "text": "Heute um 14:30 Uhr kommen die US-Verbraucherpreise für November: Konsens −0,1 % zum Vormonat und 3,7 % zum Vorjahr, Kernrate +0,3 % bzw. 2,9 % – ein Kernwert über 0,3 % würde die Januar-Erhöhung fast sicher machen.",
-        "quelle": "Admirals",
-        "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-cpi-preview-10-december-2026"
+        "text": "Die US-Verbraucherpreise fielen im November wie erwartet um 0,1 % (Jahresrate 3,7 %), die Kernrate stieg nur um 0,2 % statt 0,3 % – doch mit 2,9 % zum Vorjahr ist sie so hoch wie seit über einem Jahr nicht, die Januar-Erhöhung der Fed bleibt Basisszenario.",
+        "quelle": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
       },
       {
         "tag": "Unternehmen",
@@ -7751,7 +7759,7 @@
       },
       {
         "tag": "Märkte",
-        "text": "Der DAX gibt nach der Fed-Erhöhung nach und steht am Vormittag bei rund 25.885 Punkten (−0,35 %): SAP verliert nach Adobes schwachem Ausblick 2,6 %, Carl Zeiss Meditec knapp 5 %, RTL gewinnt knapp 3 % nach dem TF1-M6-Deal – vor den US-Inflationsdaten um 14:30 Uhr hält sich der Markt zurück.",
+        "text": "Der DAX gibt nach der Fed-Erhöhung nach und steht am Vormittag bei rund 25.885 Punkten (−0,35 %): SAP verliert nach Adobes schwachem Ausblick 2,6 %, Carl Zeiss Meditec knapp 5 %, RTL gewinnt knapp 3 % nach dem TF1-M6-Deal – vor den US-Inflationsdaten um 14:30 Uhr hält sich der Markt zurück; nach den US-Inflationsdaten notieren die Nasdaq-100-Futures rund 1 % im Minus, Renditen und Dollar ziehen leicht an.",
         "quelle": "dpa-AFX (ARIVA)",
         "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-eroeffnung-dax-schwaechelt-nach-12236891"
       }
@@ -7789,28 +7797,33 @@
       },
       {
         "tag": "Daten",
-        "titel": "US-Inflation heute: Benzin drückt, die Kernrate entscheidet",
-        "text": "Um 14:30 Uhr veröffentlicht das Arbeitsministerium die Verbraucherpreise für November. Wegen fallender Benzinpreise erwarten Dow Jones und RBC einen Rückgang um 0,1 % zum Vormonat und eine Jahresrate von 3,7 %; andere Schätzungen liegen bei 0,0 % bzw. 3,9 %. Für die Kernrate ohne Energie und Lebensmittel lautet der Konsens +0,3 % zum Vormonat und 2,9 % zum Vorjahr.\n\nNach dem falkenhaften Dot-Plot ist die Messlatte klar: Ein Kernwert von 0,4 % oder mehr würde die Januar-Erhöhung praktisch festschreiben und die Renditen wieder Richtung 5 % treiben. Ein Kernwert von 0,2 % gäbe der These Raum, dass die Fed nach Januar pausieren kann. Zur gleichen Zeit kommen die Erstanträge auf Arbeitslosenhilfe (Konsens 193.000).",
+        "titel": "US-Inflation: Benzin drückt, Kernrate etwas kühler – aber hoch",
+        "text": "Die US-Verbraucherpreise sind im November um 0,1 % zum Vormonat gefallen, genau wie erwartet; die Jahresrate liegt bei 3,7 %. Treiber war Benzin mit −8,6 % (Energie insgesamt −4,6 %), während Lebensmittel (+0,5 %) und Wohnen (+0,4 %) weiter deutlich zulegten. Die Kernrate ohne Energie und Lebensmittel stieg um 0,2 % (ungerundet 0,245 % nach 0,296 %) und damit etwas weniger als die erwarteten 0,3 %; zum Vorjahr liegt sie bei 2,9 % nach 2,6 % im Oktober, dem höchsten Wert seit über einem Jahr.\n\nDer Befund ist gemischt: Die befürchtete Überraschung nach oben blieb aus, aber Dienstleistungen ohne Wohnen („Supercore“, +0,45 %) bleiben heiß. Nach dem falkenhaften Dot-Plot vom Mittwoch ändert der Bericht an der erwarteten Januar-Erhöhung wenig; Prognosemärkte sehen sie bei rund 68 %. Die Erstanträge auf Arbeitslosenhilfe stiegen wie erwartet auf 193.000, die fortgesetzten Anträge fielen auf 1,661 Mio. – der Arbeitsmarkt gibt der Fed keinen Grund zur Pause.",
         "wirkung": [
           {
             "markt": "US-Renditen 10 J.",
-            "richtung": "unsicher",
-            "warum": "Kernrate über 0,3 % zum Vormonat: Rendite steigt wieder über 5 %. 0,2 % oder weniger: Rendite fällt Richtung 4,85 %."
+            "richtung": "seitwaerts",
+            "warum": "Kernrate leicht unter Konsens, aber Supercore und Jahresrate hoch: kein klarer Impuls, Renditen ziehen nur leicht an."
+          },
+          {
+            "markt": "Fed-Erhöhung 27.1.",
+            "richtung": "steigt",
+            "warum": "Kernrate auf Jahreshoch und robuster Arbeitsmarkt halten die Januar-Erhöhung als Basisszenario (rund zwei Drittel Wahrscheinlichkeit)."
           },
           {
             "markt": "Nasdaq/Tech",
-            "richtung": "unsicher",
-            "warum": "Heiße Daten treffen die zinssensiblen Wachstumswerte, kühle Daten würden die Erleichterungsrally nach der Fed verlängern."
+            "richtung": "faellt",
+            "warum": "Ohne Entlastung bei der Kerninflation bleiben die zinssensiblen Wachstumswerte unter Druck, Futures rund −1 %."
           },
           {
-            "markt": "Gold",
-            "richtung": "unsicher",
-            "warum": "Steigende Realzinsen belasten, eine schwache Kernrate würde Gold (rund 3.810 $) stützen."
+            "markt": "US-Dollar",
+            "richtung": "steigt",
+            "warum": "Höhere US-Zinserwartungen als in Europa stützen den Dollar leicht."
           }
         ],
-        "quelle": "Admirals",
-        "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-cpi-preview-10-december-2026",
-        "zeit": "10.12."
+        "quelle": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+        "zeit": "10.12., 14:30"
       },
       {
         "tag": "Unternehmen",
