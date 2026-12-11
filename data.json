@@ -1,7 +1,19 @@
 {
-  "aktualisiert": "11.12.2026, 17:03 Uhr",
+  "aktualisiert": "11.12.2026, 18:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Märkte",
+        "titel": "Wall Street erholt sich – Nasdaq +1,6 %, S&P 500 +1,1 %, Chipwerte holen auf",
+        "warum": "Der Ölpreiseinbruch (WTI −6,4 %) dämpft Inflations- und Zinssorgen; nach dem 3-%-Einbruch vom Donnerstag kaufen Anleger KI- und Chipwerte zurück, die 10-jährige Rendite sinkt auf 4,87 %.",
+        "quelle": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
+        "zeit": "11.12., 16:51",
+        "medien": [
+          "Yahoo Finance",
+          "AP"
+        ]
+      },
       {
         "tag": "Energie",
         "titel": "Ölpreis bricht ein – Brent −6 % auf rund 82 $, WTI bei 76 $",
@@ -11,6 +23,18 @@
         "zeit": "11.12., 16:36",
         "medien": [
           "Yahoo Finance"
+        ]
+      },
+      {
+        "tag": "Märkte",
+        "titel": "DAX schließt mit −1,6 % bei rund 25.190 Punkten – Wochenminus rund 3 %",
+        "warum": "Zinssorgen und Zweifel an der KI-Finanzierung belasten; das Tagestief lag bei 24.890, die Erholung an der Wall Street bremst den Verlust.",
+        "quelle": "Handelsblatt",
+        "url": "https://handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-notiert-im-minus-oelpreis-faellt-deutlich/100277000.html",
+        "zeit": "11.12., 17:30",
+        "medien": [
+          "Handelsblatt",
+          "dpa"
         ]
       },
       {
@@ -70,30 +94,6 @@
         "zeit": "11.12., 02:33",
         "medien": [
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Märkte",
-        "titel": "DAX dämmt Verluste ein – 25.152 Punkte (−1,8 %), US-Futures erholt",
-        "warum": "Nach dem Tief bei 24.950 stabilisiert die erwartete Erholung an der Wall Street; Deutsche Börse nach Abstufung schwach, Autowerte vorn.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-dax-daemmt-verluste-ein-us-boersenstabilisierung-erwartet-16113956",
-        "zeit": "11.12., 14:21",
-        "medien": [
-          "dpa",
-          "Handelsblatt"
-        ]
-      },
-      {
-        "tag": "Konjunktur",
-        "titel": "Britische Wirtschaft stagniert im Oktober – BIP 0,0 % statt erwarteter +0,1 %",
-        "warum": "Dienstleister schrumpfen um 0,1 %, nur Industrie (+0,3 %) und Bau (+0,7 %) wachsen; das spricht für weitere Zinssenkungen der Bank of England.",
-        "quelle": "Irish News (PA)",
-        "url": "https://www.irishnews.com/news/uk/britains-economy-flatlines-in-october-ons-FQFDOIYYCFLK3ENWKKZTRUWDO4/",
-        "zeit": "11.12., 08:22",
-        "medien": [
-          "Irish News",
-          "LBC"
         ]
       }
     ],
@@ -4286,6 +4286,18 @@
       "lage": "Nach der Fed-Erhöhung kippt die Stimmung: Wall Street verliert rund 3 %, Asien folgt, der Dollar steigt auf den höchsten Stand seit März 2025. Im Fokus stehen die Finanzierung des KI-Ausbaus (Nscale, Nvidia, Oracle am Montag) und die Fed-Reden von Waller und Cook heute Abend.",
       "meldungen": [
         {
+          "tag": "Konjunktur",
+          "titel": "Britische Wirtschaft stagniert im Oktober – BIP 0,0 % statt erwarteter +0,1 %",
+          "warum": "Dienstleister schrumpfen um 0,1 %, nur Industrie (+0,3 %) und Bau (+0,7 %) wachsen; das spricht für weitere Zinssenkungen der Bank of England.",
+          "quelle": "Irish News (PA)",
+          "url": "https://www.irishnews.com/news/uk/britains-economy-flatlines-in-october-ons-FQFDOIYYCFLK3ENWKKZTRUWDO4/",
+          "zeit": "11.12., 08:22",
+          "medien": [
+            "Irish News",
+            "LBC"
+          ]
+        },
+        {
           "tag": "Unternehmen",
           "titel": "Costco: Gewinn je Aktie 5,66 $ dank Sondereffekten, Umsatz 75,8 Mrd. $ – Aktie nachbörslich leicht fester",
           "warum": "Bereinigt um 0,73 $ Zoll-Erstattungen und Steuergutschrift lag der Gewinn im Rahmen; vergleichbare Umsätze +11 % zeigen robusten US-Konsum.",
@@ -4365,18 +4377,6 @@
           "quelle": "Reuters",
           "url": "https://ca.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5005674",
           "zeit": "10.12., 02:26",
-          "medien": [
-            "Reuters",
-            "Bloomberg"
-          ]
-        },
-        {
-          "tag": "Deals",
-          "titel": "Samsung kauft Modexus für 267,35 $ je Aktie in bar – rund 14,5 Mrd. $",
-          "warum": "Größte Wette eines Chipkonzerns auf Kühltechnik für KI-Rechenzentren; Abschluss Mitte 2027 nach CFIUS-Prüfung.",
-          "quelle": "Modexus (Unternehmensmitteilung)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm",
-          "zeit": "08.12.",
           "medien": [
             "Reuters",
             "Bloomberg"
@@ -7704,11 +7704,11 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "11.12., 17:03 Uhr",
+    "stand": "11.12., 18:03 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
-        "text": "Die Wall Street stabilisiert sich nach dem 3-%-Einbruch: Dow, S&P 500 (rund 7.040) und Nasdaq pendeln zur Eröffnung um die Nulllinie, weil der Ölpreiseinbruch die KI-Sorgen abfedert; die 10-jährige US-Rendite sinkt auf 4,88 %. Der DAX lag am Nachmittag bei rund 25.150 Punkten (−1,8 %), Wochenminus rund 3 %.",
+        "text": "Die Wall Street erholt sich nach dem 3-%-Einbruch: Am Mittag (New York) liegen S&P 500 (rund 7.120) um 1,1 % und Nasdaq um 1,6 % im Plus, Chipwerte holen auf, weil der Ölpreiseinbruch die Zinssorgen dämpft; die 10-jährige US-Rendite sinkt auf 4,87 %. Der DAX ging mit rund 25.190 Punkten (−1,6 %) aus dem Handel, Wochenminus rund 3 %.",
         "quelle": "Yahoo Finance",
         "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
       },
@@ -7741,17 +7741,17 @@
       {
         "tag": "Märkte",
         "titel": "Ausverkauf von der Wall Street bis Asien",
-        "text": "Die US-Börsen erlebten am Donnerstag den zweiten Einbruch um rund 3 % binnen drei Wochen: Der Dow verlor 1.587 Punkte (−3,13 %) auf 49.148,59, der S&P 500 2,91 % auf 7.046,57 und die Nasdaq 3,03 % auf 23.334,34. Alle elf S&P-Sektoren schlossen im Minus, Technologie (−3,8 %), Rohstoffe (−3,9 %) und Industrie (−3,6 %) am stärksten; Bankaktien liegen knapp 20 % unter ihrem Rekord. Der Volatilitätsindex VIX stieg auf 26,23, den höchsten Schluss seit Ende November.\n\nZusammen kamen drei Sorgen: die Fed, die nach der Erhöhung auf 4,00–4,25 % weitere Schritte signalisiert, eine hartnäckige Kerninflation von 2,9 % und Zweifel an der Finanzierung des KI-Ausbaus. Hinzu kommt steuerlich motiviertes Verkaufen zum Jahresende. In Asien fielen Nikkei und Kospi heute früh je rund 3 %, Taiwan fast 4 %; europäische Futures notieren 1 % tiefer.\n\nFür den DAX, der am Donnerstag schon 1,4 % auf 25.605 Punkte verlor und unter mehrere Chartlinien fiel, deutet das auf einen schwachen Wochenausklang. Positiv: Staatsanleihen sind als sicherer Hafen gefragt, die zehnjährige US-Rendite sank auf 4,91 %.\n\nAm Freitagmorgen setzte sich der Ausverkauf fort: Der Nikkei 225 verlor rund 3,4 %, Kospi und Taiex je etwa 5 %, CSI 300 und Hang Seng weniger als 1 %. Zum Xetra-Start fiel der DAX dann sogar um 2,0 % auf 25.087 Punkte, der MDax um 1,4 % auf 29.904, der Euro Stoxx 50 knapp 2 %; auf Wochensicht steht ein Minus von 3,2 %. In der ersten Handelsstunde rutschte der DAX dann unter 25.000 Punkte, zeitweise bis 24.950 (−2,6 %). Am stärksten verloren Infineon (−4,4 %), Siemens Energy (−4 %) und Hochtief (−2,7 %), im MDax Chipzulieferer wie Suss Microtec, Siltronic und Jenoptik mit bis zu gut 5 %; einziger nennenswerter Gewinner war Volkswagen (+0,6 %). Auf Wochensicht steuert der DAX auf rund −3,5 % zu. Nächste Unterstützung ist das Novembertief um 24.700, von dem aus die Erholung Ende November begann.\n\nAm frühen Nachmittag (14:21 Uhr) hatte sich der DAX deutlich vom Tagestief erholt und notierte bei 25.152 Punkten (−1,77 %), knapp über der 200-Tage-Linie; MDax −0,6 %, Euro Stoxx 50 −1,7 %. Deutsche Börse verlor nach einer Abstufung durch Kepler Cheuvreux 2,5 %, Infineon 2,6 %; Autowerte wie VW, BMW und Mercedes lagen vorn. Hilfe kommt aus den USA: Die Futures auf S&P 500 (+0,3 %) und Nasdaq 100 (+0,5 %) zeigen eine Stabilisierung an, Micron (+3,5 %), Broadcom und Nvidia erholen sich vorbörslich, während RH (−10 %) nach schwachen Zahlen fällt.",
+        "text": "Die US-Börsen erlebten am Donnerstag den zweiten Einbruch um rund 3 % binnen drei Wochen: Der Dow verlor 1.587 Punkte (−3,13 %) auf 49.148,59, der S&P 500 2,91 % auf 7.046,57 und die Nasdaq 3,03 % auf 23.334,34. Alle elf S&P-Sektoren schlossen im Minus, Technologie (−3,8 %), Rohstoffe (−3,9 %) und Industrie (−3,6 %) am stärksten; Bankaktien liegen knapp 20 % unter ihrem Rekord. Der Volatilitätsindex VIX stieg auf 26,23, den höchsten Schluss seit Ende November.\n\nZusammen kamen drei Sorgen: die Fed, die nach der Erhöhung auf 4,00–4,25 % weitere Schritte signalisiert, eine hartnäckige Kerninflation von 2,9 % und Zweifel an der Finanzierung des KI-Ausbaus. Hinzu kommt steuerlich motiviertes Verkaufen zum Jahresende. In Asien fielen Nikkei und Kospi heute früh je rund 3 %, Taiwan fast 4 %; europäische Futures notieren 1 % tiefer.\n\nFür den DAX, der am Donnerstag schon 1,4 % auf 25.605 Punkte verlor und unter mehrere Chartlinien fiel, deutet das auf einen schwachen Wochenausklang. Positiv: Staatsanleihen sind als sicherer Hafen gefragt, die zehnjährige US-Rendite sank auf 4,91 %.\n\nAm Freitagmorgen setzte sich der Ausverkauf fort: Der Nikkei 225 verlor rund 3,4 %, Kospi und Taiex je etwa 5 %, CSI 300 und Hang Seng weniger als 1 %. Zum Xetra-Start fiel der DAX dann sogar um 2,0 % auf 25.087 Punkte, der MDax um 1,4 % auf 29.904, der Euro Stoxx 50 knapp 2 %; auf Wochensicht steht ein Minus von 3,2 %. In der ersten Handelsstunde rutschte der DAX dann unter 25.000 Punkte, zeitweise bis 24.950 (−2,6 %). Am stärksten verloren Infineon (−4,4 %), Siemens Energy (−4 %) und Hochtief (−2,7 %), im MDax Chipzulieferer wie Suss Microtec, Siltronic und Jenoptik mit bis zu gut 5 %; einziger nennenswerter Gewinner war Volkswagen (+0,6 %). Auf Wochensicht steuert der DAX auf rund −3,5 % zu. Nächste Unterstützung ist das Novembertief um 24.700, von dem aus die Erholung Ende November begann.\n\nAm frühen Nachmittag (14:21 Uhr) hatte sich der DAX deutlich vom Tagestief erholt und notierte bei 25.152 Punkten (−1,77 %), knapp über der 200-Tage-Linie; MDax −0,6 %, Euro Stoxx 50 −1,7 %. Deutsche Börse verlor nach einer Abstufung durch Kepler Cheuvreux 2,5 %, Infineon 2,6 %; Autowerte wie VW, BMW und Mercedes lagen vorn. Hilfe kommt aus den USA: Die Futures auf S&P 500 (+0,3 %) und Nasdaq 100 (+0,5 %) zeigen eine Stabilisierung an, Micron (+3,5 %), Broadcom und Nvidia erholen sich vorbörslich, während RH (−10 %) nach schwachen Zahlen fällt.\n\nZum Handelsende in Europa (17:30 Uhr) notierte der DAX bei rund 25.186 Punkten, 1,6 % unter dem Vortag und rund 3 % unter dem Wochenstart. An der Wall Street drehte die Stimmung derweil ins Plus: Bis zum Mittag New Yorker Zeit stiegen der S&P 500 um 1,1 % auf rund 7.122 Punkte, die Nasdaq um 1,6 % und der Dow um 0,7 %; Chipwerte machten einen Großteil der Donnerstagsverluste wett. Treiber ist der Ölpreis (WTI −6,4 % auf 76,7 $), der die Inflations- und Zinsangst bremst; die 10-jährige US-Rendite fiel auf 4,87 %.",
         "wirkung": [
           {
             "markt": "DAX",
             "richtung": "unsicher",
-            "warum": "Vom Tief bei 24.950 auf gut 25.150 erholt; hält die Wall Street ihre Futures-Gewinne, schließt der DAX über der 200-Tage-Linie, kippt sie erneut, droht der Test des Novembertiefs um 24.700."
+            "warum": "Schluss bei rund 25.190 (−1,6 %) knapp über der 200-Tage-Linie; die Erholung an der Wall Street (S&P +1,1 %) spricht für einen festeren Start am Montag, kippt sie bis Handelsschluss, droht der Test des Novembertiefs um 24.700."
           },
           {
             "markt": "US-Renditen 10 J.",
             "richtung": "faellt",
-            "warum": "Flucht in sichere Anleihen drückt die Rendite auf rund 4,91 %, trotz der falkenhaften Fed."
+            "warum": "Fallender Ölpreis und Flucht in Anleihen drücken die Rendite auf 4,87 %, trotz der falkenhaften Fed."
           },
           {
             "markt": "VIX",
@@ -7764,9 +7764,9 @@
             "warum": "Sicherer Hafen stützt, der starke Dollar bremst – überwiegt die Flucht aus Aktien: steigt; dominiert der Dollar: fällt."
           }
         ],
-        "quelle": "dpa-AFX",
-        "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-dax-daemmt-verluste-ein-us-boersenstabilisierung-erwartet-16113956",
-        "zeit": "11.12., 14:21"
+        "quelle": "Handelsblatt",
+        "url": "https://handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-notiert-im-minus-oelpreis-faellt-deutlich/100277000.html",
+        "zeit": "11.12., 17:30"
       },
       {
         "tag": "Energie",
