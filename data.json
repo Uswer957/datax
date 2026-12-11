@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "11.12.2026, 07:03 Uhr",
+  "aktualisiert": "11.12.2026, 08:15 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -52,14 +52,14 @@
       },
       {
         "tag": "Börse",
-        "titel": "DAX schließt 1,4 % tiefer bei 25.605 Punkten – Zins- und KI-Sorgen, SAP −3,4 %",
-        "warum": "Fed-Chef Warsh stellt zwei weitere Erhöhungen in Aussicht, Nvidia warnt vor Strafen und Nscale pausiert ein US-Rechenzentrum – die erhoffte Jahresend-Rally bleibt aus.",
+        "titel": "DAX vorbörslich 1,4 % tiefer bei 25.257 Punkten – Zinsangst hält an",
+        "warum": "Die US-Inflationsdaten schüren Sorgen vor weiteren Fed-Erhöhungen und um die Finanzierung der KI-Infrastruktur; die Wochenbilanz läge bei −2,5 %.",
         "quelle": "dpa-AFX",
-        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-16112557",
-        "zeit": "10.12.",
+        "url": "https://www.ariva.de/news/dax-flash-weitere-verluste-wegen-zinsangst-12238120",
+        "zeit": "11.12., 07:24",
         "medien": [
           "dpa-AFX",
-          "Onvista"
+          "Finanzen.net"
         ]
       },
       {
@@ -76,15 +76,16 @@
         ]
       },
       {
-        "tag": "Öl",
-        "titel": "Brent schließt bei 89,70 $ – tiefster Stand seit über zwei Wochen nach hohem US-Lageraufbau",
-        "warum": "Lager +2,4 Mio. Barrel, Destillate +5,9 Mio.; Morgan Stanley senkt die Prognose fürs erste Quartal 2027 auf 95 $.",
+        "tag": "Energie",
+        "titel": "Öl fällt nach Iran-Votum im US-Repräsentantenhaus – Brent bei 89 $, Wochenminus fast 3 %",
+        "warum": "Das Votum gegen den Iran-Krieg und Netanjahus Ablösung schmälern die Risikoprämie; heute folgt der IEA-Monatsbericht.",
         "quelle": "Reuters",
-        "url": "https://www.thestar.com.my/business/2026/12/10/oil-settles-lower-on-hefty-us-crude-stock-build",
-        "zeit": "10.12., 00:03",
+        "url": "https://www.brecorder.com/news/40453137/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster",
+        "zeit": "11.12., 03:39",
         "medien": [
           "Reuters",
-          "CNBC"
+          "CNBC",
+          "Yahoo Finance"
         ]
       },
       {
@@ -1139,6 +1140,19 @@
     ],
     "usa": [
       {
+        "tag": "Kongress",
+        "titel": "Repräsentantenhaus verlangt mit 213:208 Abzug aus dem Iran-Krieg ohne Kongress-Mandat",
+        "warum": "Vier Republikaner stimmen mit den Demokraten; ob der Senat die Resolution aufgreift, ist offen – Ölpreise fallen.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
+        "zeit": "10.12., 23:47",
+        "medien": [
+          "CBS News",
+          "The Hill",
+          "Reuters"
+        ]
+      },
+      {
         "tag": "Haushalt",
         "titel": "Senat stimmt heute über Übergangshaushalt bis 19. März ab – Shutdown um Mitternacht dürfte abgewendet werden",
         "warum": "Thune streicht Iran-Kriegsgeld, Verteidigungs- und Agrargesetz; Demokraten signalisieren Zustimmung.",
@@ -1184,21 +1198,6 @@
         "zeit": "10.12.",
         "medien": [
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Fed",
-        "titel": "Fed erhöht trotz Trumps Druck – Trump: Die Notenbank will „die Wirtschaft killen“",
-        "warum": "Erste offene Konfrontation zwischen Trump und seinem eigenen Fed-Chef Warsh; Warsh: „Unabhängig heißt nicht isoliert.“",
-        "quelle": "Forbes",
-        "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/09/trump-says-fed-has-inflation-yips-after-defying-him-on-interest-rate-hike/",
-        "zeit": "09.12., 22:47",
-        "medien": [
-          "Forbes",
-          "Bloomberg",
-          "Washington Post",
-          "Time",
-          "Fox News"
         ]
       }
     ],
@@ -1655,6 +1654,19 @@
     "recht_usa": [
       {
         "tag": "Kongress",
+        "titel": "House verabschiedet vierte War-Powers-Resolution zu Iran (213:208)",
+        "warum": "Die Resolution H.Con.Res. 126 verpflichtet den Präsidenten zum Abzug, solange der Kongress keine Gewalt autorisiert; die Regierung hält das Gesetz von 1973 für verfassungswidrig.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
+        "zeit": "10.12., 23:47",
+        "medien": [
+          "CBS News",
+          "The Hill",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Kongress",
         "titel": "Senat stimmt heute über Übergangshaushalt des Hauses ab",
         "warum": "Ohne Zustimmung bis Mitternacht Ortszeit beginnt ein Shutdown; die Demokraten haben Unterstützung signalisiert.",
         "quelle": "MeriTalk",
@@ -1691,19 +1703,6 @@
           "Washington Post",
           "NBC News",
           "Washington Times"
-        ]
-      },
-      {
-        "tag": "Supreme Court",
-        "titel": "Anhörung zu AR-15-Verboten: Konservative Mehrheit deutet Aufhebung an",
-        "warum": "Ein Urteil gegen pauschale Verbote würde Gesetze in rund zehn Bundesstaaten treffen; Entscheidung bis Ende Juni 2027 erwartet.",
-        "quelle": "ABC News",
-        "url": "https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992",
-        "zeit": "02.12., 19:10",
-        "medien": [
-          "ABC News",
-          "Washington Post",
-          "CBS News"
         ]
       }
     ]
@@ -3465,13 +3464,6 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Fr 11.12.",
-              "zeit": "02:15",
-              "heim": "New England Patriots",
-              "gast": "Minnesota Vikings",
-              "info": "Week 14, Thursday Night"
-            },
-            {
               "datum": "So 13.12.",
               "zeit": "19:00",
               "heim": "Miami Dolphins",
@@ -3523,6 +3515,13 @@
           ],
           "letzte": [
             {
+              "datum": "Fr 11.12.",
+              "heim": "New England Patriots",
+              "gast": "Minnesota Vikings",
+              "ergebnis": "9:10",
+              "info": "Week 14, Thursday Night"
+            },
+            {
               "datum": "Mo 07.12.",
               "heim": "Seattle Seahawks",
               "gast": "Dallas Cowboys",
@@ -3569,13 +3568,6 @@
               "heim": "Cleveland Browns",
               "gast": "Cincinnati Bengals",
               "ergebnis": "27:10",
-              "info": "Week 13"
-            },
-            {
-              "datum": "So 06.12.",
-              "heim": "Chicago Bears",
-              "gast": "Jacksonville Jaguars",
-              "ergebnis": "27:9",
               "info": "Week 13"
             }
           ]
@@ -3753,30 +3745,6 @@
           "naechste": [
             {
               "datum": "Fr 11.12.",
-              "zeit": "01:00",
-              "heim": "Magic",
-              "gast": "Bulls"
-            },
-            {
-              "datum": "Fr 11.12.",
-              "zeit": "01:00",
-              "heim": "76ers",
-              "gast": "Pistons"
-            },
-            {
-              "datum": "Fr 11.12.",
-              "zeit": "01:30",
-              "heim": "Heat",
-              "gast": "Cavaliers"
-            },
-            {
-              "datum": "Fr 11.12.",
-              "zeit": "02:00",
-              "heim": "Bucks",
-              "gast": "Raptors"
-            },
-            {
-              "datum": "Fr 11.12.",
               "zeit": "03:00",
               "heim": "Suns",
               "gast": "Thunder"
@@ -3786,15 +3754,39 @@
               "zeit": "04:00",
               "heim": "Warriors",
               "gast": "Nuggets"
-            },
-            {
-              "datum": "Fr 11.12.",
-              "zeit": "04:00",
-              "heim": "Lakers",
-              "gast": "Jazz"
             }
           ],
           "letzte": [
+            {
+              "datum": "Fr 11.12.",
+              "heim": "Lakers",
+              "gast": "Jazz",
+              "ergebnis": "120:119"
+            },
+            {
+              "datum": "Fr 11.12.",
+              "heim": "Bucks",
+              "gast": "Raptors",
+              "ergebnis": "119:130"
+            },
+            {
+              "datum": "Fr 11.12.",
+              "heim": "Heat",
+              "gast": "Cavaliers",
+              "ergebnis": "139:89"
+            },
+            {
+              "datum": "Fr 11.12.",
+              "heim": "76ers",
+              "gast": "Pistons",
+              "ergebnis": "93:110"
+            },
+            {
+              "datum": "Fr 11.12.",
+              "heim": "Magic",
+              "gast": "Bulls",
+              "ergebnis": "101:106"
+            },
             {
               "datum": "Do 10.12.",
               "heim": "Hornets",
@@ -3814,40 +3806,6 @@
               "gast": "Celtics",
               "ergebnis": "97:111",
               "info": "NBA-Cup-Halbfinale"
-            },
-            {
-              "datum": "Mo 07.12.",
-              "heim": "Raptors",
-              "gast": "Hornets",
-              "ergebnis": "117:111",
-              "info": "Ortszeit"
-            },
-            {
-              "datum": "Mo 07.12.",
-              "heim": "Bulls",
-              "gast": "Nets",
-              "ergebnis": "91:118",
-              "info": "Ortszeit"
-            },
-            {
-              "datum": "Mo 07.12.",
-              "heim": "Pelicans",
-              "gast": "Warriors",
-              "ergebnis": "119:120",
-              "info": "Ortszeit"
-            },
-            {
-              "datum": "Mo 07.12.",
-              "heim": "Pacers",
-              "gast": "Heat",
-              "ergebnis": "138:110"
-            },
-            {
-              "datum": "So 06.12.",
-              "heim": "Rockets",
-              "gast": "Suns",
-              "ergebnis": "121:110",
-              "info": "Ortszeit"
             }
           ],
           "hinweis": "NBA-Cup-Finale am Freitag in Indianapolis: Celtics gegen Spurs."
@@ -4009,18 +3967,6 @@
             {
               "datum": "Fr 11.12.",
               "zeit": "01:00",
-              "heim": "Panthers",
-              "gast": "Penguins"
-            },
-            {
-              "datum": "Fr 11.12.",
-              "zeit": "01:00",
-              "heim": "Islanders",
-              "gast": "Flames"
-            },
-            {
-              "datum": "Fr 11.12.",
-              "zeit": "01:00",
               "heim": "Senators",
               "gast": "Golden Knights"
             },
@@ -4050,6 +3996,18 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "Fr 11.12.",
+              "heim": "Islanders",
+              "gast": "Flames",
+              "ergebnis": "2:3"
+            },
+            {
+              "datum": "Fr 11.12.",
+              "heim": "Panthers",
+              "gast": "Penguins",
+              "ergebnis": "2:0"
+            },
             {
               "datum": "Do 10.12.",
               "heim": "Canadiens",
@@ -4085,18 +4043,6 @@
               "heim": "Jets",
               "gast": "Flyers",
               "ergebnis": "4:3"
-            },
-            {
-              "datum": "Di 08.12.",
-              "heim": "Penguins",
-              "gast": "Blackhawks",
-              "ergebnis": "5:3"
-            },
-            {
-              "datum": "Di 08.12.",
-              "heim": "Wild",
-              "gast": "Oilers",
-              "ergebnis": "1:5"
             }
           ],
           "hinweis": "Außerdem am 8.12.: Flames – Predators 6:5 n. P. (Heimrecht nicht belegt). Spiele am 9.12. nicht aufgeführt."
@@ -4350,6 +4296,18 @@
       "lage": "Nach der Fed-Erhöhung kippt die Stimmung: Wall Street verliert rund 3 %, Asien folgt, der Dollar steigt auf den höchsten Stand seit März 2025. Im Fokus stehen die Finanzierung des KI-Ausbaus (Nscale, Nvidia, Oracle am Montag) und die Fed-Reden von Waller und Cook heute Abend.",
       "meldungen": [
         {
+          "tag": "Börse",
+          "titel": "DAX schließt 1,4 % tiefer bei 25.605 Punkten – Zins- und KI-Sorgen, SAP −3,4 %",
+          "warum": "Fed-Chef Warsh stellt zwei weitere Erhöhungen in Aussicht, Nvidia warnt vor Strafen und Nscale pausiert ein US-Rechenzentrum – die erhoffte Jahresend-Rally bleibt aus.",
+          "quelle": "dpa-AFX",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-16112557",
+          "zeit": "10.12.",
+          "medien": [
+            "dpa-AFX",
+            "Onvista"
+          ]
+        },
+        {
           "tag": "KI",
           "titel": "Nvidia warnt im Quartalsbericht vor Finanzierungsproblemen der Neocloud-Partner",
           "warum": "Erste offizielle Warnung des Marktführers zum Kapitalrisiko im KI-Ausbau.",
@@ -4431,19 +4389,6 @@
           "zeit": "09.12., 17:50",
           "medien": [
             "dpa"
-          ]
-        },
-        {
-          "tag": "Geldpolitik",
-          "titel": "Bank of Canada erhöht zum zweiten Mal in Folge auf 2,75 % – Macklem: „Die Inflation ist zu hoch“",
-          "warum": "Nach dem Schritt im Oktober zieht Kanada erneut an, weil die Wirtschaft stärker läuft als erwartet; das stützt die Erwartung, dass die Fed heute Abend ebenfalls erhöht.",
-          "quelle": "CP24",
-          "url": "https://www.cp24.com/news/canada/2026/12/09/bank-of-canada-raises-key-interest-rate-for-second-time-in-a-row/",
-          "zeit": "09.12., 15:45",
-          "medien": [
-            "CP24",
-            "Investment Executive",
-            "Lethbridge Herald"
           ]
         }
       ]
@@ -5232,6 +5177,21 @@
       "lage": "Der Senat soll heute den Übergangshaushalt bis 19. März beschließen und den Shutdown abwenden. Nvidia-Chef Huang musste sich vor dem Geheimdienstausschuss erklären, Trump lehnt einen Truppenabzug aus dem Iran-Krieg ab.",
       "meldungen": [
         {
+          "tag": "Fed",
+          "titel": "Fed erhöht trotz Trumps Druck – Trump: Die Notenbank will „die Wirtschaft killen“",
+          "warum": "Erste offene Konfrontation zwischen Trump und seinem eigenen Fed-Chef Warsh; Warsh: „Unabhängig heißt nicht isoliert.“",
+          "quelle": "Forbes",
+          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/09/trump-says-fed-has-inflation-yips-after-defying-him-on-interest-rate-hike/",
+          "zeit": "09.12., 22:47",
+          "medien": [
+            "Forbes",
+            "Bloomberg",
+            "Washington Post",
+            "Time",
+            "Fox News"
+          ]
+        },
+        {
           "tag": "Kongress",
           "titel": "Thune streicht Iran-Kriegsgeld, Verteidigungs- und Agrargesetz aus dem Haushaltspaket",
           "warum": "Das Weiße Haus hatte mehr als 200 Mrd. $ für den Iran-Krieg beantragt.",
@@ -5321,17 +5281,6 @@
             "Fox News",
             "Bloomberg",
             "PBS"
-          ]
-        },
-        {
-          "tag": "Iran",
-          "titel": "Trump nennt Verluste bei den Midterms einen „kleinen Preis“ für den Iran-Krieg – neue Großangriffe möglich",
-          "warum": "Die Aussage verhärtet den Haushaltsstreit, in dem Demokraten Mittel für den Krieg sperren wollen.",
-          "quelle": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
-          "zeit": "04.12.",
-          "medien": [
-            "New York Times"
           ]
         }
       ]
@@ -6996,7 +6945,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 11.12., 05:45 Uhr",
+    "stand": "Stand 11.12., 08:15 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7204,6 +7153,19 @@
         "lage": "Iran hält die Straße von Hormus für nicht genehmigte Routen gesperrt; am 10.12. lief erneut ein Tanker im Osten der Meerenge auf eine Mine und brannte. US-Zentralkommando-Chef Cooper erklärt, die USA setzten die Blockade gegen Iran durch und hielten die Straße offen; Teheran hält ein Abkommen für unwahrscheinlich. Die Houthis greifen Saudi-Arabien an (Kingdom Tower in Riad), die saudisch geführte Koalition bombardiert Ziele im Jemen.",
         "meldungen": [
           {
+            "tag": "USA",
+            "titel": "Repräsentantenhaus verlangt mit 213:208 Abzug aus dem Iran-Krieg ohne Kongress-Mandat",
+            "warum": "Vier Republikaner stimmen mit den Demokraten; ob der Senat die Resolution aufgreift, ist offen – Ölpreise fallen.",
+            "quelle": "CBS News",
+            "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
+            "zeit": "10.12., 23:47",
+            "medien": [
+              "CBS News",
+              "The Hill",
+              "Reuters"
+            ]
+          },
+          {
             "tag": "Hormus",
             "titel": "Tanker läuft in der östlichen Straße von Hormus auf Mine und brennt",
             "warum": "Die Minengefahr hält Versicherungsprämien und Frachtraten hoch.",
@@ -7248,19 +7210,6 @@
             "medien": [
               "CBS News",
               "AFP"
-            ]
-          },
-          {
-            "tag": "Houthis",
-            "titel": "Houthi-Rakete trifft Kingdom Tower in Riad – 13 Verletzte",
-            "warum": "Die Houthis weiten die Angriffe auf saudische Wahrzeichen aus.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
-            "zeit": "09.12.",
-            "medien": [
-              "Al Jazeera",
-              "AFP",
-              "CBC"
             ]
           }
         ]
@@ -7764,13 +7713,13 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "11.12., 05:45 Uhr",
+    "stand": "11.12., 08:15 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
-        "text": "Wall Street bricht um rund 3 % ein (Dow −3,1 % auf 49.149, S&P 500 −2,9 % auf 7.047, Nasdaq −3,0 %, VIX 26,2), Asien folgt mit Nikkei und Kospi je −3 % und Taiwan fast −4 % – Futures auf Europas Indizes liegen 1 % im Minus, der DAX (Schluss 25.605) droht weiter abzurutschen.",
-        "quelle": "Reuters",
-        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/stocks-slide-on-ai-financing-worries"
+        "text": "Nach dem 3-%-Einbruch der Wall Street (Dow 49.149, S&P 500 7.047, VIX 26,2) fallen Kospi und Taiwan rund 5 %, der Nikkei 3,4 % – der DAX wird vorbörslich 1,4 % tiefer bei 25.257 Punkten erwartet, nahe der 25.000er-Marke, die Wochenbilanz läge bei −2,5 %.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/dpa-afx-boersentag-auf-einen-blick-dax-bleibt-unter-druck-12238126"
       },
       {
         "tag": "Unternehmen",
@@ -7792,16 +7741,16 @@
       },
       {
         "tag": "Konflikte",
-        "text": "Israel hat einen neuen Regierungschef: Gadi Eisenkot gewinnt die Vertrauensabstimmung mit 58:50 und beendet die Ära Netanjahu; Putin erklärt die Eroberung des gesamten Donbas für „unausweichlich“ und erst danach über ein Kriegsende zu reden.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+        "text": "Das US-Repräsentantenhaus verlangt mit 213:208 Stimmen den Abzug aus dem Iran-Krieg ohne Kongress-Mandat, Israel hat mit Eisenkot einen neuen Regierungschef – Brent fällt auf 89 $ und steuert auf ein Wochenminus von fast 3 % zu; der Senat gilt als eigentliche Hürde.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/"
       }
     ],
     "details": [
       {
         "tag": "Märkte",
         "titel": "Ausverkauf von der Wall Street bis Asien",
-        "text": "Die US-Börsen erlebten am Donnerstag den zweiten Einbruch um rund 3 % binnen drei Wochen: Der Dow verlor 1.587 Punkte (−3,13 %) auf 49.148,59, der S&P 500 2,91 % auf 7.046,57 und die Nasdaq 3,03 % auf 23.334,34. Alle elf S&P-Sektoren schlossen im Minus, Technologie (−3,8 %), Rohstoffe (−3,9 %) und Industrie (−3,6 %) am stärksten; Bankaktien liegen knapp 20 % unter ihrem Rekord. Der Volatilitätsindex VIX stieg auf 26,23, den höchsten Schluss seit Ende November.\n\nZusammen kamen drei Sorgen: die Fed, die nach der Erhöhung auf 4,00–4,25 % weitere Schritte signalisiert, eine hartnäckige Kerninflation von 2,9 % und Zweifel an der Finanzierung des KI-Ausbaus. Hinzu kommt steuerlich motiviertes Verkaufen zum Jahresende. In Asien fielen Nikkei und Kospi heute früh je rund 3 %, Taiwan fast 4 %; europäische Futures notieren 1 % tiefer.\n\nFür den DAX, der am Donnerstag schon 1,4 % auf 25.605 Punkte verlor und unter mehrere Chartlinien fiel, deutet das auf einen schwachen Wochenausklang. Positiv: Staatsanleihen sind als sicherer Hafen gefragt, die zehnjährige US-Rendite sank auf 4,91 %.",
+        "text": "Die US-Börsen erlebten am Donnerstag den zweiten Einbruch um rund 3 % binnen drei Wochen: Der Dow verlor 1.587 Punkte (−3,13 %) auf 49.148,59, der S&P 500 2,91 % auf 7.046,57 und die Nasdaq 3,03 % auf 23.334,34. Alle elf S&P-Sektoren schlossen im Minus, Technologie (−3,8 %), Rohstoffe (−3,9 %) und Industrie (−3,6 %) am stärksten; Bankaktien liegen knapp 20 % unter ihrem Rekord. Der Volatilitätsindex VIX stieg auf 26,23, den höchsten Schluss seit Ende November.\n\nZusammen kamen drei Sorgen: die Fed, die nach der Erhöhung auf 4,00–4,25 % weitere Schritte signalisiert, eine hartnäckige Kerninflation von 2,9 % und Zweifel an der Finanzierung des KI-Ausbaus. Hinzu kommt steuerlich motiviertes Verkaufen zum Jahresende. In Asien fielen Nikkei und Kospi heute früh je rund 3 %, Taiwan fast 4 %; europäische Futures notieren 1 % tiefer.\n\nFür den DAX, der am Donnerstag schon 1,4 % auf 25.605 Punkte verlor und unter mehrere Chartlinien fiel, deutet das auf einen schwachen Wochenausklang. Positiv: Staatsanleihen sind als sicherer Hafen gefragt, die zehnjährige US-Rendite sank auf 4,91 %.\n\nAm Freitagmorgen setzte sich der Ausverkauf fort: Der Nikkei 225 verlor rund 3,4 %, Kospi und Taiex je etwa 5 %, CSI 300 und Hang Seng weniger als 1 %. Der Broker IG taxierte den DAX zwei Stunden vor Xetra-Start 1,4 % tiefer bei 25.257 Punkten – knapp über der Marke von 25.000, von der aus die Erholung Ende November (Tief rund 24.700) begann.",
         "wirkung": [
           {
             "markt": "DAX",
@@ -7916,12 +7865,12 @@
       {
         "tag": "Konflikte",
         "titel": "Eisenkot regiert Israel, Putin pocht auf den Donbas",
-        "text": "Die Knesset hat Gadi Eisenkot mit 58:50 Stimmen bei 11 Enthaltungen zum Ministerpräsidenten gewählt; die Minderheitsregierung hängt an der Duldung der arabischen Liste Ra'am und den Enthaltungen der Joint List. Verteidigungsminister wird Avigdor Lieberman, Außenminister Yair Lapid. Eisenkot will binnen einer Woche einen Untersuchungsausschuss zum 7. Oktober einsetzen, Iran an Atomwaffen hindern, sieht aber keinen akuten Bedarf für neue Angriffe. Netanjahu kündigte an, die Regierung schnell zu stürzen.\n\nAm Golf bleibt die Lage gespannt: Ein Tanker lief in der östlichen Straße von Hormus auf eine Mine und brannte, die saudisch geführte Koalition bombardierte nach dem Houthi-Treffer auf den Kingdom Tower Ziele im Jemen. Katar beziffert das Haushaltsdefizit der ersten neun Monate wegen der Hormus-Störungen auf 8,8 Mrd. $.\n\nIn Moskau sagte Putin auf seiner Jahrespressekonferenz, der Krieg ende erst, wenn Russland den gesamten Donbas erobert habe. Das ISW erwartet keine ernsthaften Verhandlungen vor Frühjahr 2027; Ukraine, USA und Europäer haben ihre Positionen für die nächste Runde abgestimmt.",
+        "text": "Das US-Repräsentantenhaus hat am Donnerstagabend mit 213:208 Stimmen eine vierte War-Powers-Resolution angenommen: Der Präsident soll die US-Streitkräfte aus den Kampfhandlungen mit Iran abziehen, solange der Kongress weder Krieg erklärt noch Gewalt autorisiert hat. Vier Republikaner (Massie, Davidson, Fitzpatrick, Mace) stimmten mit den Demokraten. Ob der Senat die Resolution vor Jahresende aufgreift, ist offen; im November hatte er eine ähnliche Vorlage abgelehnt, die Regierung hält das Gesetz von 1973 für verfassungswidrig.\n\nDie Knesset hat Gadi Eisenkot mit 58:50 Stimmen bei 11 Enthaltungen zum Ministerpräsidenten gewählt; die Minderheitsregierung hängt an der Duldung der arabischen Liste Ra'am und den Enthaltungen der Joint List. Verteidigungsminister wird Avigdor Lieberman, Außenminister Yair Lapid. Eisenkot will binnen einer Woche einen Untersuchungsausschuss zum 7. Oktober einsetzen, Iran an Atomwaffen hindern, sieht aber keinen akuten Bedarf für neue Angriffe. Netanjahu kündigte an, die Regierung schnell zu stürzen.\n\nAm Golf bleibt die Lage gespannt: Ein Tanker lief in der östlichen Straße von Hormus auf eine Mine und brannte, die saudisch geführte Koalition bombardierte nach dem Houthi-Treffer auf den Kingdom Tower Ziele im Jemen. Katar beziffert das Haushaltsdefizit der ersten neun Monate wegen der Hormus-Störungen auf 8,8 Mrd. $.\n\nIn Moskau sagte Putin auf seiner Jahrespressekonferenz, der Krieg ende erst, wenn Russland den gesamten Donbas erobert habe. Das ISW erwartet keine ernsthaften Verhandlungen vor Frühjahr 2027; Ukraine, USA und Europäer haben ihre Positionen für die nächste Runde abgestimmt.",
         "wirkung": [
           {
             "markt": "Brent",
-            "richtung": "unsicher",
-            "warum": "Minen und Houthi-Angriffe stützen; das Überangebot (US-Lager +2,4 Mio. Barrel) drückt – IEA-Bericht heute entscheidet die Richtung."
+            "richtung": "faellt",
+            "warum": "House-Votum und Regierungswechsel in Israel drücken die Risikoprämie; schwenkt der Senat nicht mit, bleibt die Wirkung begrenzt, neue Angriffe am Golf würden sie umkehren."
           },
           {
             "markt": "Schekel (ILS)",
@@ -7936,17 +7885,17 @@
         ],
         "quelle": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
-        "zeit": "10.12."
+        "zeit": "10.12., 23:47"
       },
       {
         "tag": "Energie",
-        "titel": "Öl unter 90 $, Gas nahe Zweimonatstief – IEA-Bericht heute",
-        "text": "Brent schloss am Mittwoch 1,05 $ tiefer bei 89,70 $ und damit so niedrig wie seit über zwei Wochen nicht; WTI fiel auf 82,01 $. Die US-Rohöllager stiegen um 2,4 Mio. Barrel, Benzin um 4,4 Mio. und Destillate um 5,9 Mio. – deutlich mehr als erwartet. Morgan Stanley senkte seine Brent-Prognose für das erste Quartal 2027 von 100 auf 95 $; Goldman Sachs sieht die Golfexporte im November bei 88 % des Niveaus von 2025.\n\nDer europäische Gaspreis TTF hält sich bei rund 76,70 €/MWh nahe dem Zweimonatstief, weil reichlich US-LNG nach Europa fließt. Heute legt die Internationale Energieagentur ihren Ölmarktbericht für Dezember vor; der Markt erwartet die Bestätigung eines Überangebots für 2027.",
+        "titel": "Öl fällt nach Iran-Votum im US-Kongress – IEA-Bericht heute",
+        "text": "Brent fiel am frühen Freitag um 1,16 $ auf 89,02 $, WTI um 1,18 $ auf 80,73 $ (Stand 2:29 Uhr); beide steuern auf ein Wochenminus von fast 3 % zu. Händler begründen das mit dem knappen Votum des US-Repräsentantenhauses gegen den Iran-Krieg und dem Machtwechsel in Israel, die die geopolitische Risikoprämie schmälern, dazu kommen die straffe Fed, der starke Dollar und Nachfragesorgen für 2027. Phillip Nova warnt, der Markt preise die Möglichkeit eines Friedens ein, nicht den Frieden selbst.\n\nSchon zur Wochenmitte drückten die US-Lager (Rohöl +2,4 Mio., Destillate +5,9 Mio. Barrel). Der europäische Gaspreis TTF hält sich bei rund 76,70 €/MWh nahe dem Zweimonatstief, weil reichlich US-LNG nach Europa fließt. Heute legt die Internationale Energieagentur ihren Ölmarktbericht für Dezember vor; der Markt erwartet die Bestätigung eines Überangebots für 2027.",
         "wirkung": [
           {
             "markt": "Brent",
             "richtung": "faellt",
-            "warum": "Steigende Lager und stärkerer Dollar drücken; nur neue Angriffe am Golf stützen."
+            "warum": "Sinkende Kriegsprämie, steigende Lager und starker Dollar drücken; nur neue Angriffe am Golf oder ein Nein des Senats stützen."
           },
           {
             "markt": "TTF-Gas",
@@ -7960,8 +7909,8 @@
           }
         ],
         "quelle": "Reuters",
-        "url": "https://www.thestar.com.my/business/2026/12/10/oil-settles-lower-on-hefty-us-crude-stock-build",
-        "zeit": "10.12., 00:03"
+        "url": "https://www.brecorder.com/news/40453137/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster",
+        "zeit": "11.12., 03:39"
       }
     ],
     "begriffe": [
@@ -8024,9 +7973,9 @@
     ]
   },
   "energie": {
-    "stand": "11.12. 05:45",
+    "stand": "11.12. 08:15",
     "oel": {
-      "lage": "Brent schloss am Mittwoch 1,05 $ tiefer bei 89,70 $, dem niedrigsten Stand seit über zwei Wochen (WTI 82,01 $), weil die US-Lager erneut kräftig stiegen (Rohöl +2,4 Mio., Destillate +5,9 Mio. Barrel) und der Dollar nach der Fed zulegte. Minentreffer in Hormus stützen nur begrenzt; Morgan Stanley senkt die Brent-Prognose fürs erste Quartal 2027 auf 95 $, heute folgt der IEA-Monatsbericht.",
+      "lage": "Brent fiel am frühen Freitag um 1,16 $ auf 89,02 $ (WTI 80,73 $) und steuert auf ein Wochenminus von fast 3 % zu, weil das Iran-Votum des US-Repräsentantenhauses und Netanjahus Ablösung die Risikoprämie schmälern und die US-Lager kräftig stiegen. Minentreffer in Hormus stützen nur begrenzt; heute folgt der IEA-Monatsbericht.",
       "foerderung": [
         {
           "land": "USA",
@@ -8326,6 +8275,19 @@
     ],
     "news": [
       {
+        "tag": "Energie",
+        "titel": "Öl fällt nach Iran-Votum im US-Repräsentantenhaus – Brent bei 89 $, Wochenminus fast 3 %",
+        "warum": "Das Votum gegen den Iran-Krieg und Netanjahus Ablösung schmälern die Risikoprämie; heute folgt der IEA-Monatsbericht.",
+        "quelle": "Reuters",
+        "url": "https://www.brecorder.com/news/40453137/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster",
+        "zeit": "11.12., 03:39",
+        "medien": [
+          "Reuters",
+          "CNBC",
+          "Yahoo Finance"
+        ]
+      },
+      {
         "tag": "Öl",
         "titel": "Brent schließt bei 89,70 $ – tiefster Stand seit über zwei Wochen",
         "warum": "US-Lager wachsen stärker als erwartet; Morgan Stanley senkt die Prognose.",
@@ -8393,18 +8355,6 @@
         "medien": [
           "Reuters",
           "Bloomberg"
-        ]
-      },
-      {
-        "tag": "Strom",
-        "titel": "Bundestag stimmt heute über EEG-Novelle 2027 und Netzpaket ab",
-        "warum": "Neue Regeln für Einspeisevergütung, Netzanschluss und 45 zusätzliche Leitungsprojekte.",
-        "quelle": "mitmischen.de (Bundestag)",
-        "url": "https://www.mitmischen.de/parlament/diese-woche-im-bundestag-ueberblick/diese-woche-im-bundestag-kw50-2026",
-        "zeit": "09.12.",
-        "medien": [
-          "Tagesschau",
-          "Handelsblatt"
         ]
       }
     ]
