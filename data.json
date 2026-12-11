@@ -1,7 +1,18 @@
 {
-  "aktualisiert": "11.12.2026, 15:03 Uhr",
+  "aktualisiert": "11.12.2026, 17:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Energie",
+        "titel": "Ölpreis bricht ein – Brent −6 % auf rund 82 $, WTI bei 76 $",
+        "warum": "Deeskalationshoffnung nach dem Iran-Votum des Repräsentantenhauses, mehr Tanker in Hormus und Nachfragesorgen drücken Öl auf den tiefsten Stand seit August.",
+        "quelle": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html",
+        "zeit": "11.12., 16:36",
+        "medien": [
+          "Yahoo Finance"
+        ]
+      },
       {
         "tag": "Börse",
         "titel": "Wall Street bricht um rund 3 % ein – Dow −1.587 Punkte, S&P 500 bei 7.047, VIX 26",
@@ -83,19 +94,6 @@
         "medien": [
           "Irish News",
           "LBC"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "Costco: Gewinn je Aktie 5,66 $ dank Sondereffekten, Umsatz 75,8 Mrd. $ – Aktie nachbörslich leicht fester",
-        "warum": "Bereinigt um 0,73 $ Zoll-Erstattungen und Steuergutschrift lag der Gewinn im Rahmen; vergleichbare Umsätze +11 % zeigen robusten US-Konsum.",
-        "quelle": "Costco",
-        "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx",
-        "zeit": "10.12., 22:15",
-        "medien": [
-          "Costco",
-          "Benzinga",
-          "Investing.com"
         ]
       }
     ],
@@ -1082,8 +1080,8 @@
     "welt": [
       {
         "tag": "Jemen",
-        "titel": "Houthis erklären saudischen Hafen Dschidda zum legitimen Ziel und fordern Räumung",
-        "warum": "Bedroht die Rotmeer-Ausweichroute für saudisches Öl; Kronprinz bin Salman sagt G20-Teilnahme ab.",
+        "titel": "Houthis erklären Dschidda zum legitimen Ziel und fordern Räumung von Riads Finanztürmen",
+        "warum": "Bedroht die Rotmeer-Ausweichroute für saudisches Öl; Kronprinz bin Salman sagt G20-Teilnahme ab, Koalition fängt Drohne ab.",
         "quelle": "Reuters",
         "url": "https://www.brecorder.com/news/40453185/yemens-houthis-threaten-saudi-arabias-jeddah-port-urge-immediate-evacuation",
         "zeit": "11.12., 14:03",
@@ -4288,6 +4286,19 @@
       "lage": "Nach der Fed-Erhöhung kippt die Stimmung: Wall Street verliert rund 3 %, Asien folgt, der Dollar steigt auf den höchsten Stand seit März 2025. Im Fokus stehen die Finanzierung des KI-Ausbaus (Nscale, Nvidia, Oracle am Montag) und die Fed-Reden von Waller und Cook heute Abend.",
       "meldungen": [
         {
+          "tag": "Unternehmen",
+          "titel": "Costco: Gewinn je Aktie 5,66 $ dank Sondereffekten, Umsatz 75,8 Mrd. $ – Aktie nachbörslich leicht fester",
+          "warum": "Bereinigt um 0,73 $ Zoll-Erstattungen und Steuergutschrift lag der Gewinn im Rahmen; vergleichbare Umsätze +11 % zeigen robusten US-Konsum.",
+          "quelle": "Costco",
+          "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx",
+          "zeit": "10.12., 22:15",
+          "medien": [
+            "Costco",
+            "Benzinga",
+            "Investing.com"
+          ]
+        },
+        {
           "tag": "EU",
           "titel": "EU einigt sich auf Rechtsrahmen für den digitalen Euro – Pilot 2027, Start 2029 geplant",
           "warum": "Rat und Parlament machen den Weg frei; offen bleibt die Haltegrenze (Lagarde nannte rund 3.000 €), über die die EZB entscheiden soll.",
@@ -4366,18 +4377,6 @@
           "quelle": "Modexus (Unternehmensmitteilung)",
           "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm",
           "zeit": "08.12.",
-          "medien": [
-            "Reuters",
-            "Bloomberg"
-          ]
-        },
-        {
-          "tag": "Energie",
-          "titel": "US-Rohöllager steigen zum fünften Mal in Folge – Brent rund 1 $ tiefer bei etwa 90 $",
-          "warum": "Überangebot wiegt schwerer als Angriffe auf Tanker im Golf von Oman.",
-          "quelle": "BOE Report",
-          "url": "https://boereport.com/2026/12/09/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-says-2/",
-          "zeit": "09.12.",
           "medien": [
             "Reuters",
             "Bloomberg"
@@ -6937,7 +6936,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 11.12., 15:03 Uhr",
+    "stand": "Stand 11.12., 17:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7142,12 +7141,12 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Iran hält die Straße von Hormus für nicht genehmigte Routen gesperrt; am 10.12. lief erneut ein Tanker im Osten der Meerenge auf eine Mine und brannte. US-Zentralkommando-Chef Cooper erklärt, die USA setzten die Blockade gegen Iran durch und hielten die Straße offen; Teheran hält ein Abkommen für unwahrscheinlich. Die Houthis greifen Saudi-Arabien an (Kingdom Tower in Riad), die saudisch geführte Koalition bombardiert Ziele im Jemen.",
+        "lage": "Iran hält die Straße von Hormus für nicht genehmigte Routen gesperrt; am 10.12. lief erneut ein Tanker im Osten der Meerenge auf eine Mine und brannte. US-Zentralkommando-Chef Cooper erklärt, die USA setzten die Blockade gegen Iran durch und hielten die Straße offen; Teheran hält ein Abkommen für unwahrscheinlich. Die Houthis greifen Saudi-Arabien an (Kingdom Tower in Riad) und drohen nun dem Hafen Dschidda und Riads Finanzviertel; die saudisch geführte Koalition bombardiert Ziele im Jemen. Brent fällt dennoch auf rund 82 $.",
         "meldungen": [
           {
             "tag": "Jemen",
-            "titel": "Houthis erklären saudischen Hafen Dschidda zum legitimen Ziel und fordern Räumung",
-            "warum": "Bedroht die Rotmeer-Ausweichroute für saudisches Öl; Kronprinz bin Salman sagt G20-Teilnahme ab.",
+            "titel": "Houthis erklären Dschidda zum legitimen Ziel und fordern Räumung von Riads Finanztürmen",
+            "warum": "Bedroht die Rotmeer-Ausweichroute für saudisches Öl; Kronprinz bin Salman sagt G20-Teilnahme ab, Koalition fängt Drohne ab.",
             "quelle": "Reuters",
             "url": "https://www.brecorder.com/news/40453185/yemens-houthis-threaten-saudi-arabias-jeddah-port-urge-immediate-evacuation",
             "zeit": "11.12., 14:03",
@@ -7705,13 +7704,19 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "11.12., 15:03 Uhr",
+    "stand": "11.12., 17:03 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
-        "text": "Der DAX hat sich vom Tagestief bei 24.950 erholt und steht am Nachmittag bei 25.152 Punkten (−1,8 %), weil US-Futures nach dem 3-%-Einbruch leicht steigen (Nasdaq +0,5 %); Deutsche Börse (−2,5 % nach Abstufung) und Infineon (−2,6 %) bleiben schwach, VW, BMW und Mercedes legen zu – Wochenminus rund 3 %.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-dax-daemmt-verluste-ein-us-boersenstabilisierung-erwartet-16113956"
+        "text": "Die Wall Street stabilisiert sich nach dem 3-%-Einbruch: Dow, S&P 500 (rund 7.040) und Nasdaq pendeln zur Eröffnung um die Nulllinie, weil der Ölpreiseinbruch die KI-Sorgen abfedert; die 10-jährige US-Rendite sinkt auf 4,88 %. Der DAX lag am Nachmittag bei rund 25.150 Punkten (−1,8 %), Wochenminus rund 3 %.",
+        "quelle": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+      },
+      {
+        "tag": "Energie",
+        "text": "Öl bricht ein: Brent fällt um mehr als 6 % auf rund 82 $, WTI um fast 7 % auf 76 $ – tiefster Stand seit August, weil das Iran-Votum des US-Repräsentantenhauses (213:208) auf Deeskalation hoffen lässt und wieder mehr Tanker Hormus passieren; die Houthi-Drohung gegen Dschidda und Riads Bankenviertel ignoriert der Markt.",
+        "quelle": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html"
       },
       {
         "tag": "Unternehmen",
@@ -7730,12 +7735,6 @@
         "text": "Heute um Mitternacht Ortszeit (Samstag 6:00 Uhr MEZ) läuft die US-Finanzierung aus: Der Senat stimmt heute über den Übergangshaushalt des Hauses bis 19. März ab, die Demokraten signalisieren Zustimmung – Iran-Kriegsgeld (über 200 Mrd. $), Verteidigungs- und Agrargesetz bleiben draußen.",
         "quelle": "MeriTalk",
         "url": "https://www.meritalk.com/articles/senate-turns-to-house-passed-funding-bill-as-shutdown-deadline-looms/"
-      },
-      {
-        "tag": "Konflikte",
-        "text": "Die Houthis erklären den saudischen Rotmeer-Hafen Dschidda zum „legitimen Ziel“ und fordern die sofortige Räumung – das trifft eine der wichtigsten Ausweichrouten für saudisches Öl; zugleich drücken das Iran-Votum des US-Repräsentantenhauses (213:208) und Eisenkots Regierungsübernahme Brent unter 88 $, den tiefsten Stand seit August.",
-        "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40453185/yemens-houthis-threaten-saudi-arabias-jeddah-port-urge-immediate-evacuation"
       }
     ],
     "details": [
@@ -7768,6 +7767,36 @@
         "quelle": "dpa-AFX",
         "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-dax-daemmt-verluste-ein-us-boersenstabilisierung-erwartet-16113956",
         "zeit": "11.12., 14:21"
+      },
+      {
+        "tag": "Energie",
+        "titel": "Ölpreis bricht ein: Brent bei 82 $, tiefster Stand seit August",
+        "text": "Brent fiel am Freitagnachmittag um mehr als 6 % auf rund 82 $ je Barrel, WTI um fast 7 % auf rund 76 $ – den tiefsten Stand seit Anfang August. Händler setzen auf eine Deeskalation im Iran-Krieg, nachdem das US-Repräsentantenhaus mit 213:208 einen Abzug der US-Truppen ohne Kongress-Mandat verlangt hat; die Resolution geht nun an den Senat. Dazu passieren wieder etwas mehr Tanker die Straße von Hormus, und der KI-Ausverkauf an den Börsen schürt Sorgen um die Nachfrage. Schon am Vormittag lag Brent mit 87,11 $ auf dem tiefsten Stand seit August.\n\nDie Internationale Energieagentur senkte in ihrem Dezember-Bericht das erwartete Überangebot für 2027 deutlich, von 3,8 auf 2,5 Mio. Barrel pro Tag (rund 2,4 % der Nachfrage). Grund sind zunehmende Angriffe auf Tanker, Häfen und Anlagen, die die Erholung der Golf-Exporte bremsen, und ein Einbruch der russischen Förderung um fast 9 % im November. Die Houthi-Drohung gegen Dschidda, die Ausweichroute für saudisches Öl, preist der Markt bisher kaum ein.\n\nDer europäische Gaspreis TTF hält sich bei rund 77 €/MWh nahe dem Zweimonatstief, weil reichlich US-LNG nach Europa fließt.",
+        "wirkung": [
+          {
+            "markt": "Brent",
+            "richtung": "unsicher",
+            "warum": "Deeskalationshoffnung und Nachfragesorgen drücken; ein Nein des Senats zum Iran-Votum oder ein Houthi-Treffer in Dschidda könnte die Prämie schnell zurückbringen."
+          },
+          {
+            "markt": "TTF-Gas",
+            "richtung": "seitwaerts",
+            "warum": "LNG-Zuflüsse gleichen den Speicherabbau aus, kaltes Wetter bleibt das Risiko."
+          },
+          {
+            "markt": "Lufthansa & Airlines",
+            "richtung": "steigt",
+            "warum": "Fallende Kerosinpreise entlasten die Kosten, die laut Fraport den Luftverkehr in Deutschland zuletzt stark belasteten."
+          },
+          {
+            "markt": "US-Renditen / Fed-Erhöhung 27.1.",
+            "richtung": "faellt",
+            "warum": "Billigeres Öl dämpft die Inflationserwartungen; die 10-jährige Rendite sinkt bereits auf 4,88 %."
+          }
+        ],
+        "quelle": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html",
+        "zeit": "11.12., 16:36"
       },
       {
         "tag": "Unternehmen",
@@ -7856,13 +7885,13 @@
       },
       {
         "tag": "Konflikte",
-        "titel": "Houthis drohen Dschidda, Eisenkot regiert Israel",
-        "text": "Die Houthis im Jemen haben am Freitag den saudischen Hafen Dschidda am Roten Meer zum „legitimen Ziel“ erklärt, seine sofortige Räumung gefordert und Reedereien aufgerufen, ihn zu meiden – nach eigener Darstellung als Antwort auf saudische Angriffe auf den Hafen Hodeida. Dschidda ist der wichtigste saudische Hafen am Roten Meer; über die Ost-West-Pipeline und die Rotmeer-Terminals umgeht Saudi-Arabien die gestörte Straße von Hormus. Kronprinz Mohammed bin Salman sagte seine G20-Teilnahme ab, um die Sicherheit des Königreichs zu überwachen.\n\nDas US-Repräsentantenhaus hat am Donnerstagabend mit 213:208 Stimmen eine vierte War-Powers-Resolution angenommen: Der Präsident soll die US-Streitkräfte aus den Kampfhandlungen mit Iran abziehen, solange der Kongress weder Krieg erklärt noch Gewalt autorisiert hat. Vier Republikaner (Massie, Davidson, Fitzpatrick, Mace) stimmten mit den Demokraten. Ob der Senat die Resolution vor Jahresende aufgreift, ist offen; im November hatte er eine ähnliche Vorlage abgelehnt, die Regierung hält das Gesetz von 1973 für verfassungswidrig.\n\nDie Knesset hat Gadi Eisenkot mit 58:50 Stimmen bei 11 Enthaltungen zum Ministerpräsidenten gewählt; die Minderheitsregierung hängt an der Duldung der arabischen Liste Ra'am und den Enthaltungen der Joint List. Verteidigungsminister wird Avigdor Lieberman, Außenminister Yair Lapid. Eisenkot will binnen einer Woche einen Untersuchungsausschuss zum 7. Oktober einsetzen, Iran an Atomwaffen hindern, sieht aber keinen akuten Bedarf für neue Angriffe. Netanjahu kündigte an, die Regierung schnell zu stürzen.\n\nAm Golf bleibt die Lage gespannt: Ein Tanker lief in der östlichen Straße von Hormus auf eine Mine und brannte, die saudisch geführte Koalition bombardierte nach dem Houthi-Treffer auf den Kingdom Tower Ziele im Jemen. Katar beziffert das Haushaltsdefizit der ersten neun Monate wegen der Hormus-Störungen auf 8,8 Mrd. $.\n\nIn Moskau sagte Putin auf seiner Jahrespressekonferenz, der Krieg ende erst, wenn Russland den gesamten Donbas erobert habe. Das ISW erwartet keine ernsthaften Verhandlungen vor Frühjahr 2027; Ukraine, USA und Europäer haben ihre Positionen für die nächste Runde abgestimmt.",
+        "titel": "Houthis drohen Dschidda und Riad, Eisenkot regiert Israel",
+        "text": "Die Houthis im Jemen haben am Freitag den saudischen Hafen Dschidda am Roten Meer zum „legitimen Ziel“ erklärt, seine sofortige Räumung gefordert und auch die Räumung der Türme im Finanzviertel von Riad verlangt – nach eigener Darstellung als Antwort auf saudische Angriffe auf den Hafen Hodeida. Die saudisch geführte Koalition meldet den Abschuss einer Houthi-Drohne im Westen des Landes. Dschidda ist der wichtigste saudische Hafen am Roten Meer; über die Ost-West-Pipeline und die Rotmeer-Terminals umgeht Saudi-Arabien die gestörte Straße von Hormus. Kronprinz Mohammed bin Salman sagte seine G20-Teilnahme ab, um die Sicherheit des Königreichs zu überwachen.\n\nDas US-Repräsentantenhaus hat am Donnerstagabend mit 213:208 Stimmen eine vierte War-Powers-Resolution angenommen: Der Präsident soll die US-Streitkräfte aus den Kampfhandlungen mit Iran abziehen, solange der Kongress weder Krieg erklärt noch Gewalt autorisiert hat. Vier Republikaner (Massie, Davidson, Fitzpatrick, Mace) stimmten mit den Demokraten. Ob der Senat die Resolution vor Jahresende aufgreift, ist offen; im November hatte er eine ähnliche Vorlage abgelehnt, die Regierung hält das Gesetz von 1973 für verfassungswidrig.\n\nDie Knesset hat Gadi Eisenkot mit 58:50 Stimmen bei 11 Enthaltungen zum Ministerpräsidenten gewählt; die Minderheitsregierung hängt an der Duldung der arabischen Liste Ra'am und den Enthaltungen der Joint List. Verteidigungsminister wird Avigdor Lieberman, Außenminister Yair Lapid. Eisenkot will binnen einer Woche einen Untersuchungsausschuss zum 7. Oktober einsetzen, Iran an Atomwaffen hindern, sieht aber keinen akuten Bedarf für neue Angriffe. Netanjahu kündigte an, die Regierung schnell zu stürzen.\n\nAm Golf bleibt die Lage gespannt: Ein Tanker lief in der östlichen Straße von Hormus auf eine Mine und brannte, die saudisch geführte Koalition bombardierte nach dem Houthi-Treffer auf den Kingdom Tower Ziele im Jemen. Katar beziffert das Haushaltsdefizit der ersten neun Monate wegen der Hormus-Störungen auf 8,8 Mrd. $.\n\nIn Moskau sagte Putin auf seiner Jahrespressekonferenz, der Krieg ende erst, wenn Russland den gesamten Donbas erobert habe. Das ISW erwartet keine ernsthaften Verhandlungen vor Frühjahr 2027; Ukraine, USA und Europäer haben ihre Positionen für die nächste Runde abgestimmt.",
         "wirkung": [
           {
             "markt": "Brent",
             "richtung": "faellt",
-            "warum": "House-Votum und Regierungswechsel in Israel drücken die Risikoprämie; schwenkt der Senat nicht mit, bleibt die Wirkung begrenzt, neue Angriffe am Golf würden sie umkehren."
+            "warum": "House-Votum und Regierungswechsel in Israel drücken die Risikoprämie (Brent am Nachmittag −6 % auf rund 82 $); ein Nein des Senats oder ein Treffer in Dschidda würde sie zurückbringen."
           },
           {
             "markt": "Frachtraten Rotes Meer",
@@ -7883,36 +7912,6 @@
         "quelle": "Reuters",
         "url": "https://www.brecorder.com/news/40453185/yemens-houthis-threaten-saudi-arabias-jeddah-port-urge-immediate-evacuation",
         "zeit": "11.12., 14:03"
-      },
-      {
-        "tag": "Energie",
-        "titel": "Brent auf tiefstem Stand seit August – IEA sieht kleineren Überschuss 2027",
-        "text": "Brent fiel am Freitagvormittag um fast 3 % auf 87,11 $ je Barrel (Lieferung Februar), den tiefsten Stand seit August; seit Montag summiert sich das Minus auf fast 5 %, WTI notiert unter 80 $. Treiber sind die trübe Stimmung nach den Kursverlusten in den USA und Asien, das Iran-Votum des US-Repräsentantenhauses und Netanjahus Ablösung, die die Kriegsprämie schmälern, sowie Hinweise auf mehr Angebot: Goldman Sachs erwartet, dass die Golf-Exporte im Dezember auf rund 98 % des Durchschnitts von 2025 steigen.\n\nDie Internationale Energieagentur senkte in ihrem Dezember-Bericht das erwartete Überangebot für 2027 deutlich, von 3,8 auf 2,5 Mio. Barrel pro Tag (rund 2,4 % der Nachfrage). Grund sind zunehmende Angriffe auf Tanker, Häfen und Anlagen, die die Erholung der Golf-Exporte bremsen, und ein Einbruch der russischen Förderung um fast 9 % im November; die Prognose für Russland 2027 sank um 300.000 auf 9,6 Mio. Barrel/Tag. Die im Krieg geleerten Lager wieder aufzufüllen, könnte bis 2028 dauern.\n\nDer europäische Gaspreis TTF hält sich bei rund 76,70 €/MWh nahe dem Zweimonatstief, weil reichlich US-LNG nach Europa fließt.",
-        "wirkung": [
-          {
-            "markt": "Brent",
-            "richtung": "unsicher",
-            "warum": "Kurzfristig drücken Risikoscheu und sinkende Kriegsprämie; der kleinere IEA-Überschuss und neue Angriffe am Golf bremsen den Fall – ein Nein des Senats zum Iran-Votum könnte die Prämie zurückbringen."
-          },
-          {
-            "markt": "TTF-Gas",
-            "richtung": "seitwaerts",
-            "warum": "LNG-Zuflüsse gleichen den Speicherabbau aus, kaltes Wetter bleibt das Risiko."
-          },
-          {
-            "markt": "Lufthansa & Airlines",
-            "richtung": "steigt",
-            "warum": "Fallende Kerosinpreise entlasten die Kosten, die laut Fraport den Luftverkehr in Deutschland zuletzt stark belasteten."
-          },
-          {
-            "markt": "Inflationserwartungen EZ",
-            "richtung": "faellt",
-            "warum": "Günstigere Energie entlastet – der schwache Euro wirkt teils dagegen."
-          }
-        ],
-        "quelle": "Reuters",
-        "url": "https://www.investing.com/news/commodities-news/world-oil-market-to-see-smaller-surplus-in-2027-iea-says-5081377",
-        "zeit": "11.12., 10:07"
       }
     ],
     "begriffe": [
@@ -7975,9 +7974,9 @@
     ]
   },
   "energie": {
-    "stand": "11.12. 15:03",
+    "stand": "11.12. 17:03",
     "oel": {
-      "lage": "Brent fiel am Freitagvormittag auf 87,11 $, den tiefsten Stand seit August (seit Montag fast −5 %), weil Risikoscheu, das Iran-Votum des US-Repräsentantenhauses und steigende Golf-Exporte die Kriegsprämie schmälern. Die IEA senkte das erwartete Überangebot 2027 wegen Angriffen am Golf und Russlands Förderminus von 3,8 auf 2,5 Mio. Barrel/Tag.",
+      "lage": "Brent fiel am Freitagnachmittag um mehr als 6 % auf rund 82 $, WTI auf 76 $ – tiefster Stand seit August, weil das Iran-Votum des US-Repräsentantenhauses, etwas mehr Tankerverkehr in Hormus und Nachfragesorgen die Kriegsprämie schmälern. Die IEA senkte das erwartete Überangebot 2027 wegen Angriffen am Golf und Russlands Förderminus von 3,8 auf 2,5 Mio. Barrel/Tag.",
       "foerderung": [
         {
           "land": "USA",
@@ -8277,6 +8276,17 @@
     ],
     "news": [
       {
+        "tag": "Öl",
+        "titel": "Ölpreis bricht ein – Brent −6 % auf rund 82 $, WTI bei 76 $",
+        "warum": "Deeskalationshoffnung nach dem Iran-Votum des Repräsentantenhauses, mehr Tanker in Hormus und Nachfragesorgen drücken Öl auf den tiefsten Stand seit August.",
+        "quelle": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html",
+        "zeit": "11.12., 16:36",
+        "medien": [
+          "Yahoo Finance"
+        ]
+      },
+      {
         "tag": "Gas",
         "titel": "TTF fällt auf 77,43 €/MWh – Risikoprämie schwindet, LNG-Importe nahe Rekord",
         "warum": "Iran-Votum und Regierungswechsel in Israel dämpfen die Kriegsprämie; EU-Speicher unter 59 % bleibt das Risiko.",
@@ -8343,17 +8353,6 @@
         "medien": [
           "Gulf News",
           "Al Jazeera"
-        ]
-      },
-      {
-        "tag": "Verkehr",
-        "titel": "EU-Staaten ohne Einigung über Lockerung des Verbrenner-Aus 2035",
-        "warum": "Nächste Runde am Mittwoch; Parlament stimmt nächste Woche ab.",
-        "quelle": "dpa",
-        "url": "https://www.autohaus.de/nachrichten/politik/keine-einigung-beim-verbrenner-ende-eu-verhandlungsrunde-gescheitert-3953701",
-        "zeit": "10.12., 10:49",
-        "medien": [
-          "dpa"
         ]
       }
     ]
