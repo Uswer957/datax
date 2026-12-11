@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "11.12.2026, 10:05 Uhr",
+  "aktualisiert": "11.12.2026, 12:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -28,6 +28,17 @@
         ]
       },
       {
+        "tag": "Energie",
+        "titel": "IEA senkt erwarteten Ölüberschuss 2027 von 3,8 auf 2,5 Mio. Barrel/Tag",
+        "warum": "Angriffe auf Tanker und Anlagen am Golf sowie Russlands Förderminus (−9 % im November) verknappen das Angebot; Lager aufzufüllen dauert bis 2028.",
+        "quelle": "Reuters",
+        "url": "https://www.investing.com/news/commodities-news/world-oil-market-to-see-smaller-surplus-in-2027-iea-says-5081377",
+        "zeit": "11.12., 10:07",
+        "medien": [
+          "Reuters"
+        ]
+      },
+      {
         "tag": "KI",
         "titel": "Nscale stoppt Bau des 8-GW-Rechenzentrums für Anthropic – Finanzierung fehlt",
         "warum": "Erstes großes KI-Projekt, das an der Finanzierung hängt; zusammen mit Nvidias Warnung vor Kapitalproblemen der Partner Auslöser des Ausverkaufs.",
@@ -51,15 +62,15 @@
         ]
       },
       {
-        "tag": "Börse",
-        "titel": "DAX eröffnet 2 % tiefer bei 25.087 Punkten – Wochenminus bei 3,2 %",
-        "warum": "Steigende Zinsen und die Angst vor Pleiten kleinerer KI-Rechenzentrumsbetreiber drücken Europa breit ins Minus (MDax −1,4 %, Euro Stoxx 50 knapp −2 %, CAC 40 −1,5 %); die 25.000er-Marke rückt in Reichweite.",
-        "quelle": "dpa-AFX",
-        "url": "https://de.investing.com/news/economy-news/aktien-frankfurt-eroffnung-weitere-daxtalfahrt--zinsangst-allerorten-3808318",
-        "zeit": "11.12., 09:16",
+        "tag": "Märkte",
+        "titel": "DAX rutscht unter 25.000 Punkte – Infineon −4,4 %, Siemens Energy −4 %",
+        "warum": "Zinsangst und KI-Finanzierungssorgen ziehen den Index unter die runde Marke; Wochenminus von rund 3,5 %.",
+        "quelle": "dpa",
+        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-eroeffnung-weitere-dax-talfahrt-ki-finanzsorgen-00-16113622",
+        "zeit": "11.12., 10:05",
         "medien": [
           "dpa",
-          "Euronews"
+          "Handelsblatt"
         ]
       },
       {
@@ -85,19 +96,6 @@
           "Costco",
           "Benzinga",
           "Investing.com"
-        ]
-      },
-      {
-        "tag": "Energie",
-        "titel": "Öl fällt nach Iran-Votum im US-Repräsentantenhaus – Brent bei 89 $, Wochenminus fast 3 %",
-        "warum": "Das Votum gegen den Iran-Krieg und Netanjahus Ablösung schmälern die Risikoprämie; heute folgt der IEA-Monatsbericht.",
-        "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40453137/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster",
-        "zeit": "11.12., 03:39",
-        "medien": [
-          "Reuters",
-          "CNBC",
-          "Yahoo Finance"
         ]
       }
     ],
@@ -679,7 +677,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "11.12., 05:45 Uhr",
+      "stand": "11.12., 12:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-10T07:30:00+01:00",
@@ -712,7 +710,8 @@
           "was": "Fraport: Verkehrszahlen November",
           "prognose": null,
           "vorher": null,
-          "ist": null
+          "ist": "erledigt",
+          "lesart": "Frankfurt mit 4,6 Mio. Passagieren 5,4 % unter Vorjahr (Flüge −9,9 %, Fracht −3,4 %), weil Airlines Europa-Strecken streichen; Auslastung mit 80,1 % aber Novemberrekord, Konzern −3,5 %."
         },
         {
           "zeit": "2026-12-14T22:05:00+01:00",
@@ -7718,13 +7717,13 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "11.12., 10:05 Uhr",
+    "stand": "11.12., 12:03 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
-        "text": "Nach dem 3-%-Einbruch der Wall Street und Verlusten von bis zu 5 % in Asien eröffnet der DAX 2 % tiefer bei 25.087 Punkten (MDax −1,4 %, Euro Stoxx 50 knapp −2 %) – die 25.000er-Marke wackelt, das Wochenminus liegt bei 3,2 %.",
+        "text": "Der DAX rutscht nach dem 3-%-Einbruch der Wall Street und bis zu 5 % Minus in Asien unter 25.000 Punkte (zeitweise 24.950, −2,6 %); Infineon (−4,4 %) und Siemens Energy (−4 %) führen die Verlierer an, auf Wochensicht droht ein Minus von 3,5 %.",
         "quelle": "dpa-AFX",
-        "url": "https://de.investing.com/news/economy-news/aktien-frankfurt-eroffnung-weitere-daxtalfahrt--zinsangst-allerorten-3808318"
+        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-eroeffnung-weitere-dax-talfahrt-ki-finanzsorgen-00-16113622"
       },
       {
         "tag": "Unternehmen",
@@ -7746,7 +7745,7 @@
       },
       {
         "tag": "Konflikte",
-        "text": "Das US-Repräsentantenhaus verlangt mit 213:208 Stimmen den Abzug aus dem Iran-Krieg ohne Kongress-Mandat, Israel hat mit Eisenkot einen neuen Regierungschef – Brent fällt auf 89 $ und steuert auf ein Wochenminus von fast 3 % zu; der Senat gilt als eigentliche Hürde.",
+        "text": "Das US-Repräsentantenhaus verlangt mit 213:208 Stimmen den Abzug aus dem Iran-Krieg ohne Kongress-Mandat, Israel hat mit Eisenkot einen neuen Regierungschef – Brent fällt auf 87 $, den tiefsten Stand seit August; die IEA senkt zudem das erwartete Überangebot 2027 auf 2,5 Mio. Barrel/Tag.",
         "quelle": "CBS News",
         "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/"
       }
@@ -7755,12 +7754,12 @@
       {
         "tag": "Märkte",
         "titel": "Ausverkauf von der Wall Street bis Asien",
-        "text": "Die US-Börsen erlebten am Donnerstag den zweiten Einbruch um rund 3 % binnen drei Wochen: Der Dow verlor 1.587 Punkte (−3,13 %) auf 49.148,59, der S&P 500 2,91 % auf 7.046,57 und die Nasdaq 3,03 % auf 23.334,34. Alle elf S&P-Sektoren schlossen im Minus, Technologie (−3,8 %), Rohstoffe (−3,9 %) und Industrie (−3,6 %) am stärksten; Bankaktien liegen knapp 20 % unter ihrem Rekord. Der Volatilitätsindex VIX stieg auf 26,23, den höchsten Schluss seit Ende November.\n\nZusammen kamen drei Sorgen: die Fed, die nach der Erhöhung auf 4,00–4,25 % weitere Schritte signalisiert, eine hartnäckige Kerninflation von 2,9 % und Zweifel an der Finanzierung des KI-Ausbaus. Hinzu kommt steuerlich motiviertes Verkaufen zum Jahresende. In Asien fielen Nikkei und Kospi heute früh je rund 3 %, Taiwan fast 4 %; europäische Futures notieren 1 % tiefer.\n\nFür den DAX, der am Donnerstag schon 1,4 % auf 25.605 Punkte verlor und unter mehrere Chartlinien fiel, deutet das auf einen schwachen Wochenausklang. Positiv: Staatsanleihen sind als sicherer Hafen gefragt, die zehnjährige US-Rendite sank auf 4,91 %.\n\nAm Freitagmorgen setzte sich der Ausverkauf fort: Der Nikkei 225 verlor rund 3,4 %, Kospi und Taiex je etwa 5 %, CSI 300 und Hang Seng weniger als 1 %. Zum Xetra-Start fiel der DAX dann sogar um 2,0 % auf 25.087 Punkte, der MDax um 1,4 % auf 29.904, der Euro Stoxx 50 knapp 2 %; auf Wochensicht steht ein Minus von 3,2 %. Damit rückt die Marke von 25.000 in Reichweite, von der aus die Erholung Ende November (Tief rund 24.700) begann.",
+        "text": "Die US-Börsen erlebten am Donnerstag den zweiten Einbruch um rund 3 % binnen drei Wochen: Der Dow verlor 1.587 Punkte (−3,13 %) auf 49.148,59, der S&P 500 2,91 % auf 7.046,57 und die Nasdaq 3,03 % auf 23.334,34. Alle elf S&P-Sektoren schlossen im Minus, Technologie (−3,8 %), Rohstoffe (−3,9 %) und Industrie (−3,6 %) am stärksten; Bankaktien liegen knapp 20 % unter ihrem Rekord. Der Volatilitätsindex VIX stieg auf 26,23, den höchsten Schluss seit Ende November.\n\nZusammen kamen drei Sorgen: die Fed, die nach der Erhöhung auf 4,00–4,25 % weitere Schritte signalisiert, eine hartnäckige Kerninflation von 2,9 % und Zweifel an der Finanzierung des KI-Ausbaus. Hinzu kommt steuerlich motiviertes Verkaufen zum Jahresende. In Asien fielen Nikkei und Kospi heute früh je rund 3 %, Taiwan fast 4 %; europäische Futures notieren 1 % tiefer.\n\nFür den DAX, der am Donnerstag schon 1,4 % auf 25.605 Punkte verlor und unter mehrere Chartlinien fiel, deutet das auf einen schwachen Wochenausklang. Positiv: Staatsanleihen sind als sicherer Hafen gefragt, die zehnjährige US-Rendite sank auf 4,91 %.\n\nAm Freitagmorgen setzte sich der Ausverkauf fort: Der Nikkei 225 verlor rund 3,4 %, Kospi und Taiex je etwa 5 %, CSI 300 und Hang Seng weniger als 1 %. Zum Xetra-Start fiel der DAX dann sogar um 2,0 % auf 25.087 Punkte, der MDax um 1,4 % auf 29.904, der Euro Stoxx 50 knapp 2 %; auf Wochensicht steht ein Minus von 3,2 %. In der ersten Handelsstunde rutschte der DAX dann unter 25.000 Punkte, zeitweise bis 24.950 (−2,6 %). Am stärksten verloren Infineon (−4,4 %), Siemens Energy (−4 %) und Hochtief (−2,7 %), im MDax Chipzulieferer wie Suss Microtec, Siltronic und Jenoptik mit bis zu gut 5 %; einziger nennenswerter Gewinner war Volkswagen (+0,6 %). Auf Wochensicht steuert der DAX auf rund −3,5 % zu. Nächste Unterstützung ist das Novembertief um 24.700, von dem aus die Erholung Ende November begann.",
         "wirkung": [
           {
             "markt": "DAX",
             "richtung": "faellt",
-            "warum": "Eröffnung 2 % tiefer bei 25.087 Punkten; Chip-, Industrie- und Bankwerte folgen den US-Vorgaben, unter 25.000 droht ein Test des Novembertiefs um 24.700."
+            "warum": "Unter 25.000 gerutscht (zeitweise 24.950); Chip-, Energie- und Industriewerte folgen den US-Vorgaben, als Nächstes droht ein Test des Novembertiefs um 24.700."
           },
           {
             "markt": "US-Renditen 10 J.",
@@ -7778,9 +7777,9 @@
             "warum": "Sicherer Hafen stützt, der starke Dollar bremst – überwiegt die Flucht aus Aktien: steigt; dominiert der Dollar: fällt."
           }
         ],
-        "quelle": "AP",
-        "url": "https://www.washingtonpost.com/business/2026/12/10/stock-indexes-tumble-3-amid-concerns-about-inflation-ai/",
-        "zeit": "10.12."
+        "quelle": "dpa-AFX",
+        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-eroeffnung-weitere-dax-talfahrt-ki-finanzsorgen-00-16113622",
+        "zeit": "11.12., 10:05"
       },
       {
         "tag": "Unternehmen",
@@ -7894,13 +7893,13 @@
       },
       {
         "tag": "Energie",
-        "titel": "Öl fällt nach Iran-Votum im US-Kongress – IEA-Bericht heute",
-        "text": "Brent fiel am frühen Freitag um 1,16 $ auf 89,02 $, WTI um 1,18 $ auf 80,73 $ (Stand 2:29 Uhr); beide steuern auf ein Wochenminus von fast 3 % zu. Händler begründen das mit dem knappen Votum des US-Repräsentantenhauses gegen den Iran-Krieg und dem Machtwechsel in Israel, die die geopolitische Risikoprämie schmälern, dazu kommen die straffe Fed, der starke Dollar und Nachfragesorgen für 2027. Phillip Nova warnt, der Markt preise die Möglichkeit eines Friedens ein, nicht den Frieden selbst.\n\nSchon zur Wochenmitte drückten die US-Lager (Rohöl +2,4 Mio., Destillate +5,9 Mio. Barrel). Der europäische Gaspreis TTF hält sich bei rund 76,70 €/MWh nahe dem Zweimonatstief, weil reichlich US-LNG nach Europa fließt. Heute legt die Internationale Energieagentur ihren Ölmarktbericht für Dezember vor; der Markt erwartet die Bestätigung eines Überangebots für 2027.",
+        "titel": "Brent auf tiefstem Stand seit August – IEA sieht kleineren Überschuss 2027",
+        "text": "Brent fiel am Freitagvormittag um fast 3 % auf 87,11 $ je Barrel (Lieferung Februar), den tiefsten Stand seit August; seit Montag summiert sich das Minus auf fast 5 %, WTI notiert unter 80 $. Treiber sind die trübe Stimmung nach den Kursverlusten in den USA und Asien, das Iran-Votum des US-Repräsentantenhauses und Netanjahus Ablösung, die die Kriegsprämie schmälern, sowie Hinweise auf mehr Angebot: Goldman Sachs erwartet, dass die Golf-Exporte im Dezember auf rund 98 % des Durchschnitts von 2025 steigen.\n\nDie Internationale Energieagentur senkte in ihrem Dezember-Bericht das erwartete Überangebot für 2027 deutlich, von 3,8 auf 2,5 Mio. Barrel pro Tag (rund 2,4 % der Nachfrage). Grund sind zunehmende Angriffe auf Tanker, Häfen und Anlagen, die die Erholung der Golf-Exporte bremsen, und ein Einbruch der russischen Förderung um fast 9 % im November; die Prognose für Russland 2027 sank um 300.000 auf 9,6 Mio. Barrel/Tag. Die im Krieg geleerten Lager wieder aufzufüllen, könnte bis 2028 dauern.\n\nDer europäische Gaspreis TTF hält sich bei rund 76,70 €/MWh nahe dem Zweimonatstief, weil reichlich US-LNG nach Europa fließt.",
         "wirkung": [
           {
             "markt": "Brent",
-            "richtung": "faellt",
-            "warum": "Sinkende Kriegsprämie, steigende Lager und starker Dollar drücken; nur neue Angriffe am Golf oder ein Nein des Senats stützen."
+            "richtung": "unsicher",
+            "warum": "Kurzfristig drücken Risikoscheu und sinkende Kriegsprämie; der kleinere IEA-Überschuss und neue Angriffe am Golf bremsen den Fall – ein Nein des Senats zum Iran-Votum könnte die Prämie zurückbringen."
           },
           {
             "markt": "TTF-Gas",
@@ -7908,14 +7907,19 @@
             "warum": "LNG-Zuflüsse gleichen den Speicherabbau aus, kaltes Wetter bleibt das Risiko."
           },
           {
+            "markt": "Lufthansa & Airlines",
+            "richtung": "steigt",
+            "warum": "Fallende Kerosinpreise entlasten die Kosten, die laut Fraport den Luftverkehr in Deutschland zuletzt stark belasteten."
+          },
+          {
             "markt": "Inflationserwartungen EZ",
             "richtung": "faellt",
-            "warum": "Günstigere Energie entlastet – schwacher Euro wirkt teils dagegen."
+            "warum": "Günstigere Energie entlastet – der schwache Euro wirkt teils dagegen."
           }
         ],
         "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40453137/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster",
-        "zeit": "11.12., 03:39"
+        "url": "https://www.investing.com/news/commodities-news/world-oil-market-to-see-smaller-surplus-in-2027-iea-says-5081377",
+        "zeit": "11.12., 10:07"
       }
     ],
     "begriffe": [
@@ -7978,9 +7982,9 @@
     ]
   },
   "energie": {
-    "stand": "11.12. 08:15",
+    "stand": "11.12. 12:03",
     "oel": {
-      "lage": "Brent fiel am frühen Freitag um 1,16 $ auf 89,02 $ (WTI 80,73 $) und steuert auf ein Wochenminus von fast 3 % zu, weil das Iran-Votum des US-Repräsentantenhauses und Netanjahus Ablösung die Risikoprämie schmälern und die US-Lager kräftig stiegen. Minentreffer in Hormus stützen nur begrenzt; heute folgt der IEA-Monatsbericht.",
+      "lage": "Brent fiel am Freitagvormittag auf 87,11 $, den tiefsten Stand seit August (seit Montag fast −5 %), weil Risikoscheu, das Iran-Votum des US-Repräsentantenhauses und steigende Golf-Exporte die Kriegsprämie schmälern. Die IEA senkte das erwartete Überangebot 2027 wegen Angriffen am Golf und Russlands Förderminus von 3,8 auf 2,5 Mio. Barrel/Tag.",
       "foerderung": [
         {
           "land": "USA",
@@ -8280,16 +8284,26 @@
     ],
     "news": [
       {
-        "tag": "Energie",
-        "titel": "Öl fällt nach Iran-Votum im US-Repräsentantenhaus – Brent bei 89 $, Wochenminus fast 3 %",
-        "warum": "Das Votum gegen den Iran-Krieg und Netanjahus Ablösung schmälern die Risikoprämie; heute folgt der IEA-Monatsbericht.",
+        "tag": "Öl",
+        "titel": "IEA: Ölüberschuss 2027 kleiner als erwartet – 2,5 statt 3,8 Mio. Barrel/Tag",
+        "warum": "Angriffe auf Tanker, Häfen und Anlagen bremsen die Erholung der Golf-Exporte, Russlands Förderung fiel im November um fast 9 %.",
         "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40453137/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster",
-        "zeit": "11.12., 03:39",
+        "url": "https://www.investing.com/news/commodities-news/world-oil-market-to-see-smaller-surplus-in-2027-iea-says-5081377",
+        "zeit": "11.12., 10:07",
         "medien": [
-          "Reuters",
-          "CNBC",
-          "Yahoo Finance"
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Öl",
+        "titel": "Brent auf tiefstem Stand seit August – 87,11 $",
+        "warum": "Trübe Börsenstimmung und mehr Angebot vom Golf (Goldman: Exporte im Dezember bei 98 % des Niveaus von 2025) drücken den Preis.",
+        "quelle": "dpa",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70361666-oelpreise-fallen-kraeftig-brent-auf-tiefstem-stand-seit-august-016.htm",
+        "zeit": "11.12., 08:12",
+        "medien": [
+          "dpa",
+          "Handelsblatt"
         ]
       },
       {
@@ -8348,18 +8362,6 @@
         "medien": [
           "Bloomberg",
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "US-Rohöllager steigen um 2,4 Mio. Barrel, Destillate um 5,9 Mio. – fünfter Aufbau in Folge",
-        "warum": "Bestätigt das Überangebot, das die Ölpreise trotz Kriegsrisiko deckelt.",
-        "quelle": "BOE Report",
-        "url": "https://boereport.com/2026/12/09/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-says-2/",
-        "zeit": "09.12.",
-        "medien": [
-          "Reuters",
-          "Bloomberg"
         ]
       }
     ]
