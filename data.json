@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "11.12.2026, 08:15 Uhr",
+  "aktualisiert": "11.12.2026, 09:05 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -63,6 +63,18 @@
         ]
       },
       {
+        "tag": "Konjunktur",
+        "titel": "Britische Wirtschaft stagniert im Oktober – BIP 0,0 % statt erwarteter +0,1 %",
+        "warum": "Dienstleister schrumpfen um 0,1 %, nur Industrie (+0,3 %) und Bau (+0,7 %) wachsen; das spricht für weitere Zinssenkungen der Bank of England.",
+        "quelle": "Irish News (PA)",
+        "url": "https://www.irishnews.com/news/uk/britains-economy-flatlines-in-october-ons-FQFDOIYYCFLK3ENWKKZTRUWDO4/",
+        "zeit": "11.12., 08:22",
+        "medien": [
+          "Irish News",
+          "LBC"
+        ]
+      },
+      {
         "tag": "Unternehmen",
         "titel": "Costco: Gewinn je Aktie 5,66 $ dank Sondereffekten, Umsatz 75,8 Mrd. $ – Aktie nachbörslich leicht fester",
         "warum": "Bereinigt um 0,73 $ Zoll-Erstattungen und Steuergutschrift lag der Gewinn im Rahmen; vergleichbare Umsätze +11 % zeigen robusten US-Konsum.",
@@ -86,17 +98,6 @@
           "Reuters",
           "CNBC",
           "Yahoo Finance"
-        ]
-      },
-      {
-        "tag": "EU",
-        "titel": "EU einigt sich auf Rechtsrahmen für den digitalen Euro – Pilot 2027, Start 2029 geplant",
-        "warum": "Rat und Parlament machen den Weg frei; offen bleibt die Haltegrenze (Lagarde nannte rund 3.000 €), über die die EZB entscheiden soll.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.onvista.de/news/2026/12-10-roundup-2-ergaenzung-zum-bargeld-eu-macht-weg-frei-fuer-digitalen-euro-0-10-26590036",
-        "zeit": "10.12., 10:49",
-        "medien": [
-          "dpa-AFX"
         ]
       }
     ],
@@ -385,7 +386,7 @@
       ]
     },
     "kalender": {
-      "stand": "11.12., 05:45 Uhr",
+      "stand": "11.12., 09:05 Uhr",
       "termine": [
         {
           "zeit": "2026-12-10T08:00:00+01:00",
@@ -471,7 +472,9 @@
           "was": "BIP Okt. (M/M)",
           "prognose": "+0,1 %",
           "vorher": "+0,2 %",
-          "ist": null
+          "ist": "0,0 %",
+          "abweichung": "tiefer",
+          "lesart": "Stagnation statt +0,1 %: Dienstleister −0,1 %, Bau +0,7 %; auf drei Monate +0,6 %. Stützt Zinssenkungserwartungen an die BoE, belastet das Pfund leicht."
         },
         {
           "zeit": "2026-12-11T08:00:00+01:00",
@@ -480,7 +483,9 @@
           "was": "Industrieproduktion Okt. (M/M)",
           "prognose": "+0,1 %",
           "vorher": "+0,3 %",
-          "ist": null
+          "ist": "+0,3 %",
+          "abweichung": "hoeher",
+          "lesart": "Produktion inkl. Industrie +0,3 % – über Konsens, gleicht die Schwäche der Dienstleister aber nicht aus."
         },
         {
           "zeit": "2026-12-11T20:00:00+01:00",
@@ -4296,6 +4301,17 @@
       "lage": "Nach der Fed-Erhöhung kippt die Stimmung: Wall Street verliert rund 3 %, Asien folgt, der Dollar steigt auf den höchsten Stand seit März 2025. Im Fokus stehen die Finanzierung des KI-Ausbaus (Nscale, Nvidia, Oracle am Montag) und die Fed-Reden von Waller und Cook heute Abend.",
       "meldungen": [
         {
+          "tag": "EU",
+          "titel": "EU einigt sich auf Rechtsrahmen für den digitalen Euro – Pilot 2027, Start 2029 geplant",
+          "warum": "Rat und Parlament machen den Weg frei; offen bleibt die Haltegrenze (Lagarde nannte rund 3.000 €), über die die EZB entscheiden soll.",
+          "quelle": "dpa-AFX",
+          "url": "https://www.onvista.de/news/2026/12-10-roundup-2-ergaenzung-zum-bargeld-eu-macht-weg-frei-fuer-digitalen-euro-0-10-26590036",
+          "zeit": "10.12., 10:49",
+          "medien": [
+            "dpa-AFX"
+          ]
+        },
+        {
           "tag": "Börse",
           "titel": "DAX schließt 1,4 % tiefer bei 25.605 Punkten – Zins- und KI-Sorgen, SAP −3,4 %",
           "warum": "Fed-Chef Warsh stellt zwei weitere Erhöhungen in Aussicht, Nvidia warnt vor Strafen und Nscale pausiert ein US-Rechenzentrum – die erhoffte Jahresend-Rally bleibt aus.",
@@ -4378,17 +4394,6 @@
           "medien": [
             "Reuters",
             "Bloomberg"
-          ]
-        },
-        {
-          "tag": "Märkte",
-          "titel": "DAX schließt vor US-Zinsentscheid 0,84 % höher bei 25.975 Punkten – MDax +1,6 %",
-          "warum": "Anleger setzen auf eine Fed-Erhöhung ohne Überraschung; die 26.000er-Marke bleibt vor dem Dot-Plot um 20 Uhr knapp unerreicht.",
-          "quelle": "dpa-AFX",
-          "url": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-schluss-dax-kratzt-vor-us-zinsentscheid-an-26-000-punkte-marke-1036835233",
-          "zeit": "09.12., 17:50",
-          "medien": [
-            "dpa"
           ]
         }
       ]
