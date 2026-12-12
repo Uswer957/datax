@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "12.12.2026, 10:03 Uhr",
+  "aktualisiert": "12.12.2026, 12:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -6941,7 +6941,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 12.12., 10:03 Uhr",
+    "stand": "Stand 12.12., 12:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7148,8 +7148,21 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Iran hält die Straße von Hormus für nicht genehmigte Routen gesperrt, Minen treffen weiter Tanker; die USA setzen ihre Blockade iranischer Häfen durch. Zugleich wächst in Washington der Widerstand gegen den Krieg (War-Powers-Votum 213:208), Israel regiert mit Eisenkot eine neue Regierung. Die Houthis feuerten in der Nacht zum 12.12. erneut zwei Raketen auf Riad (abgefangen); saudische Luftangriffe im Jemen sollen über 50 Menschen getötet haben. Brent fiel in der Woche um 7,5 % auf 84,77 $.",
+        "lage": "Iran hält die Straße von Hormus für nicht genehmigte Routen gesperrt und will ab 1. Januar zusätzlich alle Schiffe, die israelische Häfen anlaufen, für 24 Monate ausschließen; Minen und Projektile treffen weiter Tanker; die USA setzen ihre Blockade iranischer Häfen durch. Zugleich wächst in Washington der Widerstand gegen den Krieg (War-Powers-Votum 213:208), Israel regiert mit Eisenkot eine neue Regierung. Die Houthis feuerten in der Nacht zum 12.12. erneut zwei Raketen auf Riad (abgefangen); saudische Luftangriffe im Jemen sollen über 50 Menschen getötet haben. Brent fiel in der Woche um 7,5 % auf 84,77 $.",
         "meldungen": [
+          {
+            "tag": "Hormus",
+            "titel": "Iran sperrt Hormus ab 1. Januar für 24 Monate für Schiffe, die israelische Häfen anlaufen",
+            "warum": "Die Golfstraßen-Behörde weitet die Sperre auf Schiffe mit israelischer Herkunft, Ziel, Eigentümer oder Charter aus; der Verkehr liegt ohnehin rund 80 % unter Vorkriegsniveau – höhere Fracht- und Versicherungskosten im Israel-Handel, Druck auf USA und Israel für neue Verhandlungen.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+            "zeit": "11.12.",
+            "medien": [
+              "Al Jazeera",
+              "Maritime Executive",
+              "Seatrade Maritime"
+            ]
+          },
           {
             "tag": "Hormus",
             "titel": "Unbekanntes Projektil trifft Tanker bei der Ausfahrt aus der Straße von Hormus",
@@ -7195,19 +7208,6 @@
             "medien": [
               "Reuters",
               "Gulf News"
-            ]
-          },
-          {
-            "tag": "USA",
-            "titel": "Repräsentantenhaus verlangt mit 213:208 Abzug aus dem Iran-Krieg ohne Kongress-Mandat",
-            "warum": "Vier Republikaner stimmen mit den Demokraten; ob der Senat die Resolution aufgreift, ist offen – Ölpreise fallen.",
-            "quelle": "CBS News",
-            "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
-            "zeit": "10.12., 23:47",
-            "medien": [
-              "CBS News",
-              "The Hill",
-              "Reuters"
             ]
           }
         ]
@@ -7711,7 +7711,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "12.12., 10:03 Uhr",
+    "stand": "12.12., 12:03 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
@@ -7978,7 +7978,7 @@
     ]
   },
   "energie": {
-    "stand": "12.12. 05:11",
+    "stand": "12.12. 12:03",
     "oel": {
       "lage": "Brent schloss am Freitag bei 84,77 $ (−6,0 %, Woche −7,5 %), WTI bei 77,20 $ – tiefster Stand seit August, weil das Iran-Votum im US-Repräsentantenhaus, Israels Regierungswechsel, mehr Tankerverkehr in Hormus und steigende US-Lager (+2,4 Mio. Barrel) die Kriegsprämie schmälern. Die IEA erwartet für 2027 ein Überangebot von 2,5 Mio. Barrel/Tag; am Montag folgt der OPEC-Monatsbericht.",
       "foerderung": [
@@ -8281,6 +8281,19 @@
     "news": [
       {
         "tag": "Öl",
+        "titel": "Iran sperrt Hormus ab 1. Januar für 24 Monate für Schiffe, die israelische Häfen anlaufen",
+        "warum": "Die Golfstraßen-Behörde weitet die Sperre auf Schiffe mit israelischer Herkunft, Ziel, Eigentümer oder Charter aus; der Verkehr liegt ohnehin rund 80 % unter Vorkriegsniveau – höhere Fracht- und Versicherungskosten im Israel-Handel, Druck auf USA und Israel für neue Verhandlungen.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+        "zeit": "11.12.",
+        "medien": [
+          "Al Jazeera",
+          "Maritime Executive",
+          "Seatrade Maritime"
+        ]
+      },
+      {
+        "tag": "Öl",
         "titel": "Brent schließt bei 84,77 $, WTI bei 77,20 $ – Wochenminus über 7 %",
         "warum": "Die Risikoprämie aus dem Iran-Krieg schmilzt; tiefster Stand seit August.",
         "quelle": "EnergyNow",
@@ -8347,17 +8360,6 @@
         "medien": [
           "Reuters",
           "CNBC"
-        ]
-      },
-      {
-        "tag": "Gas",
-        "titel": "Europäische Gaspreise verharren nahe Zweimonatstief – LNG-Flut aus den USA",
-        "warum": "Hohe LNG-Zuflüsse dämpfen die Hormus-Risikoprämie.",
-        "quelle": "OilPrice",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Hover-Near-Two-Month-Lows-as-LNG-Floods-In.html",
-        "zeit": "10.12.",
-        "medien": [
-          "OilPrice"
         ]
       }
     ]
