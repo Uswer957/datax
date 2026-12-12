@@ -1,28 +1,67 @@
 {
-  "aktualisiert": "11.12.2026, 18:03 Uhr",
+  "aktualisiert": "12.12.2026, 05:11 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
         "tag": "Märkte",
-        "titel": "Wall Street erholt sich – Nasdaq +1,6 %, S&P 500 +1,1 %, Chipwerte holen auf",
-        "warum": "Der Ölpreiseinbruch (WTI −6,4 %) dämpft Inflations- und Zinssorgen; nach dem 3-%-Einbruch vom Donnerstag kaufen Anleger KI- und Chipwerte zurück, die 10-jährige Rendite sinkt auf 4,87 %.",
+        "titel": "S&P 500 schließt Freitag 0,3 % höher bei 7.066 – Wochenminus 3,2 %, Nasdaq +1,1 %",
+        "warum": "Chipwerte und Meta (+5 %) erholen sich, der Dow fällt 0,3 %; der VIX sinkt um 11 % auf 23,3, bleibt aber im nervösen Bereich.",
         "quelle": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
-        "zeit": "11.12., 16:51",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html",
+        "zeit": "11.12.",
         "medien": [
           "Yahoo Finance",
-          "AP"
+          "AP",
+          "CNBC"
         ]
       },
       {
         "tag": "Energie",
-        "titel": "Ölpreis bricht ein – Brent −6 % auf rund 82 $, WTI bei 76 $",
-        "warum": "Deeskalationshoffnung nach dem Iran-Votum des Repräsentantenhauses, mehr Tanker in Hormus und Nachfragesorgen drücken Öl auf den tiefsten Stand seit August.",
-        "quelle": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html",
-        "zeit": "11.12., 16:36",
+        "titel": "Brent schließt bei 84,77 $ (−6 %), WTI bei 77,20 $ – Wochenminus über 7 %",
+        "warum": "Iran-Votum im Kongress, Israels Regierungswechsel und steigende US-Lager bauen die Kriegsprämie ab; tiefster Stand seit August.",
+        "quelle": "EnergyNow",
+        "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/",
+        "zeit": "11.12.",
         "medien": [
+          "Reuters",
+          "Wall Street Journal"
+        ]
+      },
+      {
+        "tag": "Geldpolitik",
+        "titel": "Fed-Gouverneur Waller: Projektionen senden „sehr falkenhaftes Signal“ – deshalb nur +25 bp",
+        "warum": "Waller hatte 50 bp ins Spiel gebracht; der Dot-Plot mit zwei bis drei Erhöhungen 2027 hält die Januar-Erhöhung wahrscheinlich.",
+        "quelle": "Reuters",
+        "url": "https://finance.yahoo.com/economy/policy/articles/feds-waller-says-supported-quarter-202558530.html",
+        "zeit": "11.12.",
+        "medien": [
+          "Reuters",
           "Yahoo Finance"
+        ]
+      },
+      {
+        "tag": "Politik",
+        "titel": "Shutdown abgewendet: Senat billigt Übergangshaushalt bis 19. März mit 82:14",
+        "warum": "Ein Risiko für Konjunkturdaten und Märkte entfällt; Iran-Kriegsgeld und Pentagon-Aufstockung bleiben außen vor.",
+        "quelle": "Roll Call",
+        "url": "https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown",
+        "zeit": "11.12.",
+        "medien": [
+          "Fox News",
+          "The Hill",
+          "Washington Post"
+        ]
+      },
+      {
+        "tag": "Geldpolitik",
+        "titel": "Reuters-Umfrage: Alle 73 Ökonomen erwarten EZB-Erhöhung auf 2,75 % am 17.12.",
+        "warum": "38 rechnen mit einem weiteren Schritt im März; die Inflation liegt bei 3,7 %, die Kernrate bei 2,4 %.",
+        "quelle": "Reuters",
+        "url": "https://whtc.com/2026/12/09/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll/",
+        "zeit": "09.12.",
+        "medien": [
+          "Reuters",
+          "Handelsblatt"
         ]
       },
       {
@@ -35,31 +74,6 @@
         "medien": [
           "Handelsblatt",
           "dpa"
-        ]
-      },
-      {
-        "tag": "Börse",
-        "titel": "Wall Street bricht um rund 3 % ein – Dow −1.587 Punkte, S&P 500 bei 7.047, VIX 26",
-        "warum": "Zweiter 3-%-Einbruch binnen drei Wochen: Fed-Signale, hartnäckige Kerninflation und KI-Finanzierungssorgen treffen zusammen, alle elf Sektoren im Minus.",
-        "quelle": "AP",
-        "url": "https://www.washingtonpost.com/business/2026/12/10/stock-indexes-tumble-3-amid-concerns-about-inflation-ai/",
-        "zeit": "10.12.",
-        "medien": [
-          "AP",
-          "Reuters",
-          "Washington Post",
-          "CNBC"
-        ]
-      },
-      {
-        "tag": "Asien",
-        "titel": "Nikkei und Kospi fallen je 3 %, Taiwan fast 4 % – Europas Futures 1 % im Minus",
-        "warum": "Der US-Ausverkauf schwappt nach Asien; für den DAX deutet das auf einen schwachen Wochenausklang.",
-        "quelle": "Reuters",
-        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/stocks-slide-on-ai-financing-worries",
-        "zeit": "11.12., 03:11",
-        "medien": [
-          "Reuters"
         ]
       },
       {
@@ -83,17 +97,6 @@
         "medien": [
           "TechCrunch",
           "Benzinga"
-        ]
-      },
-      {
-        "tag": "Devisen",
-        "titel": "Dollar-Index auf höchstem Stand seit März 2025 – Euro fällt unter 1,08 $, Yen bei 161,5",
-        "warum": "Der Zinsvorsprung der USA wächst nach der Fed-Erhöhung; in Tokio steigt das Interventionsrisiko.",
-        "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40453126/dollar-strengthens-as-higher-us-rates-support-gains",
-        "zeit": "11.12., 02:33",
-        "medien": [
-          "Reuters"
         ]
       }
     ],
@@ -137,12 +140,12 @@
     "verschuldung_quelle": "Quote: IWF Fiscal Monitor April 2026 (Stand 2025), via Analysis Atlas. Absolut: Destatis (DE, Q1 2026), US-Treasury (Sept. 2026), Japan Zentralregierung (Juni 2026), INSEE (März 2026).",
     "termine": [
       {
-        "datum": "11.12.",
-        "was": "Fraport: Verkehrszahlen November"
-      },
-      {
         "datum": "14.12.",
         "was": "Oracle: Zahlen Q2 GJ 2027 (nachbörslich)"
+      },
+      {
+        "datum": "15.12.",
+        "was": "HEICO: Zahlen Q4 (nachbörslich)"
       },
       {
         "datum": "16.12.",
@@ -150,7 +153,7 @@
       },
       {
         "datum": "17.12.",
-        "was": "Accenture: Zahlen Q1 GJ 2027"
+        "was": "Accenture und Cintas: Zahlen (vorbörslich)"
       },
       {
         "datum": "17.12.",
@@ -176,7 +179,7 @@
       },
       {
         "land": "USA",
-        "rendite": "4,91 %"
+        "rendite": "4,88 %"
       },
       {
         "land": "UK",
@@ -199,43 +202,43 @@
         "rendite": "1,60 %"
       }
     ],
-    "renditen_stand": "Stand 11.12.: USA 4,91 % (11.12. früh, Reuters); übrige Werte Stand 10.12. bzw. 08.12. – die Seite lädt Renditen live.",
+    "renditen_stand": "Stand 11.12. (Schluss): USA 4,88 % (Yahoo Finance/AP); übrige Werte Stand 10.12. bzw. 08.12. – die Seite lädt Renditen live.",
     "watchlist": {
-      "stand": "Stand 11.12., 05:45 Uhr",
+      "stand": "Stand 12.12., 05:11 Uhr (für den Handel ab Montag)",
       "maerkte": [
         {
           "markt": "USA",
           "gewicht": "ca. 60 %",
           "titel": [
             {
-              "name": "Nvidia",
-              "symbol": "NASDAQ:NVDA",
-              "grund": "−5,5 % auf Jahrestief-Nähe nach Warnung vor Finanzierungsproblemen der Partner; Huang sagte gestern vor dem Geheimdienstausschuss aus."
-            },
-            {
               "name": "Oracle",
               "symbol": "NYSE:ORCL",
-              "grund": "Legt am Montag nachbörslich Zahlen vor (Konsens EPS 1,89 $) – nach dem Nscale-Stopp der nächste Test für die KI-Finanzierung."
+              "grund": "Zahlen am Montag nachbörslich (Konsens 1,89 $ EPS, 21,33 Mrd. $ Umsatz) – Test für Cashflow und Schulden des KI-Rechenzentrumsausbaus."
             },
             {
-              "name": "Caterpillar",
-              "symbol": "NYSE:CAT",
-              "grund": "Fiel um 7,8 % – als Zulieferer für Rechenzentren (Generatoren) direkt von der KI-Finanzierungsangst getroffen."
+              "name": "Micron",
+              "symbol": "NASDAQ:MU",
+              "grund": "Stieg am Freitag rund 5 % mit der Chip-Erholung; Zahlen am Donnerstag nachbörslich (Konsens rund 38 $ EPS)."
             },
             {
-              "name": "CoreWeave",
-              "symbol": "NASDAQ:CRWV",
-              "grund": "Neocloud-Anbieter verlor 6,4 %; Nvidia warnt, solche Partner könnten Kapitalbeschaffungen verschieben."
+              "name": "Nvidia",
+              "symbol": "NASDAQ:NVDA",
+              "grund": "Nach −5,5 % am Donnerstag nahe Jahrestief; Garantien für Neoclouds und der Nscale-Baustopp bleiben Thema."
+            },
+            {
+              "name": "Meta",
+              "symbol": "NASDAQ:META",
+              "grund": "+5 % am Freitag, nachdem JPMorgan Meta zum Top-Internetwert für 2027 erklärte."
             },
             {
               "name": "Broadcom",
               "symbol": "NASDAQ:AVGO",
-              "grund": "Einziger Tech-Gewinner (+2 %) nach angehobenem KI-Umsatzausblick von 38,7 Mrd. $."
+              "grund": "Quartalsumsatz fast verdoppelt – zweitgrößter KI-Chipwert und Taktgeber für Netzwerk- und Custom-Chips."
             },
             {
-              "name": "Costco",
-              "symbol": "NASDAQ:COST",
-              "grund": "Q1: EPS 5,66 $ mit Sondereffekten, vergleichbare Umsätze +11 % – nachbörslich leicht fester."
+              "name": "GameStop",
+              "symbol": "NYSE:GME",
+              "grund": "Brach am Freitag ein, nachdem das Unternehmen den Verkauf von bis zu 600 Mio. neuen Aktien beantragte."
             }
           ]
         },
@@ -246,22 +249,22 @@
             {
               "name": "SAP",
               "symbol": "XETR:SAP",
-              "grund": "Fiel gestern um 3,4 % nach Adobes schwachem Ausblick; der US-Softwareausverkauf belastet weiter."
+              "grund": "Größter DAX-Wert; Oracle-Zahlen am Montag geben Hinweise auf die Cloud-Nachfrage der Unternehmenskunden."
             },
             {
-              "name": "Infineon",
-              "symbol": "XETR:IFX",
-              "grund": "US-Chipindex −4,7 %, Taiwan fast −4 % – europäische Chipwerte dürften folgen."
+              "name": "Rheinmetall",
+              "symbol": "XETR:RHM",
+              "grund": "Feiertags-Waffenruhen und der geplante große Gefangenenaustausch in der Ukraine können Rüstungswerte kurzfristig bewegen."
             },
             {
-              "name": "Siemens Energy",
-              "symbol": "XETR:ENR",
-              "grund": "−2,6 % wegen einer auslaufenden Gasturbinen-Reservierung; KI-Strombedarf als Treiber gerät unter Druck."
+              "name": "Shell",
+              "symbol": "NYSE:SHEL",
+              "grund": "Brent fiel in der Woche um 7,5 % auf 84,77 $ – Gegenwind für Europas größten Ölkonzern."
             },
             {
               "name": "RTL Group",
               "symbol": "XETR:RRTL",
-              "grund": "+1,7 %: TF1 und Bouygues wollen den M6-Anteil für 1,9 Mrd. € übernehmen."
+              "grund": "Verhandelt über den Verkauf seines M6-Anteils an TF1/Bouygues (rund 1,9 Mrd. €)."
             }
           ]
         },
@@ -272,12 +275,12 @@
             {
               "name": "Toyota",
               "symbol": "NYSE:TM",
-              "grund": "Yen bei 161,5 je Dollar – Rückenwind für Exporteure, aber Interventionsrisiko steigt."
+              "grund": "Yen bei rund 161,5 je Dollar; eine BoJ-Erhöhung am 18.12. würde den Exporteur über die Währung belasten."
             },
             {
               "name": "Mitsubishi UFJ",
               "symbol": "NYSE:MUFG",
-              "grund": "Nikkei −3 % und JGB-Renditen auf Sechsmonatstief; BoJ-Erhöhung am 18.12. bleibt Basisszenario."
+              "grund": "Größte Bank Japans – profitiert von der erwarteten BoJ-Erhöhung auf 1,50 %."
             }
           ]
         },
@@ -288,19 +291,19 @@
             {
               "name": "TSMC",
               "symbol": "NYSE:TSM",
-              "grund": "Taiwans Börse fällt fast 4 % – KI-Chipfertiger im Zentrum des Ausverkaufs."
+              "grund": "Fiel in der Woche deutlich (Taiwan-Börse fast −4 % am Freitag); Micron und Oracle sind die nächsten Tests für die KI-Lieferkette."
             },
             {
               "name": "Alibaba",
               "symbol": "NYSE:BABA",
-              "grund": "Schwergewicht im chinesischen Index; China-Daten zu Industrie und Einzelhandel am 15.12."
+              "grund": "China-Daten (Industrie, Einzelhandel) am Dienstag früh; Chinas Rohölimporte lagen in elf Monaten 14 % unter Vorjahr."
             }
           ]
         }
       ]
     },
     "notenbanken": {
-      "stand": "Markterwartung 11.12., 03:00 Uhr",
+      "stand": "Markterwartung 12.12., 05:11 Uhr",
       "banken": [
         {
           "kuerzel": "Fed",
@@ -317,7 +320,7 @@
               "p": 24
             }
           ],
-          "notiz": "Am 9.12. einstimmig auf 4,00–4,25 % erhöht; der Dot-Plot zeigt für 2027 mindestens zwei weitere Schritte. Futures sehen die nächste Erhöhung am 27.1. zu 76 %, Morgan Stanley und Barclays rechnen mit mindestens zwei Erhöhungen 2027.",
+          "notiz": "Am 9.12. auf 4,00–4,25 % erhöht; der Dot-Plot zeigt für 2027 zwei bis drei weitere Schritte. Gouverneur Waller nannte das am 11.12. „ein sehr falkenhaftes Signal“; Futures sahen die nächste Erhöhung am 27.1. zuletzt zu rund drei Vierteln.",
           "quelle": "CME FedWatch via Reuters, 11.12.",
           "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/stocks-slide-on-ai-financing-worries"
         },
@@ -336,7 +339,7 @@
               "p": 9
             }
           ],
-          "notiz": "Geldmarkt preist die Erhöhung auf 2,75 % zu rund 91 % ein. Die Arbeitslosenquote stieg im Oktober auf 6,6 %, das stärkt die Tauben, ändert an der Erwartung aber bisher wenig.",
+          "notiz": "Alle 73 Ökonomen der Reuters-Umfrage (7.–9.12.) erwarten +25 bp auf 2,75 %, 38 einen weiteren Schritt im März. Inflation 3,7 %, Kernrate 2,4 %; es ist Lagardes letzte Sitzung des Jahres mit neuen Projektionen.",
           "quelle": "Central Bank Watch, 02.12.",
           "url": "https://centralbank.watch/"
         },
@@ -355,7 +358,7 @@
               "p": 18
             }
           ],
-          "notiz": "Am 5.11. mit 8:1 Stimmen auf 4 % erhöht; das Pfund fiel am 3.12. erstmals seit über 20 Monaten unter 1,30 $, was den Inflationsdruck erhöht.",
+          "notiz": "In der Reuters-Umfrage kippte die Mehrheit von Halten zu +25 bp auf 4,25 %; BofA erwartet ein 5:4-Votum mit Bailey als Zünglein an der Waage. Das UK-BIP stagnierte im Oktober (0,0 %).",
           "quelle": "Central Bank Watch, 02.12.",
           "url": "https://centralbank.watch/"
         },
@@ -382,85 +385,8 @@
       ]
     },
     "kalender": {
-      "stand": "11.12., 09:05 Uhr",
+      "stand": "12.12., 05:11 Uhr",
       "termine": [
-        {
-          "zeit": "2026-12-10T08:00:00+01:00",
-          "land": "DE",
-          "wichtig": 1,
-          "was": "Verbraucherpreise Nov., endgültig (J/J)",
-          "prognose": "2,6 %",
-          "vorher": null,
-          "ist": "2,6 %",
-          "abweichung": "gleich",
-          "lesart": "Destatis bestätigt die Schnellschätzung (−0,5 % zum Vormonat) – keine neuen Impulse für die EZB vor dem 17.12."
-        },
-        {
-          "zeit": "2026-12-10T09:30:00+01:00",
-          "land": "CH",
-          "wichtig": 1,
-          "was": "SNB-Zinsentscheid",
-          "prognose": "Halten bei 0,00 %",
-          "vorher": "0,00 %",
-          "ist": "Halten bei 0,00 %",
-          "abweichung": "gleich",
-          "lesart": "Wie erwartet unverändert; Inflationsprognose 2027/28 leicht auf 0,9 % angehoben, Bereitschaft zu Devisenmarkt-Interventionen bestätigt – Franken danach leicht schwächer."
-        },
-        {
-          "zeit": "2026-12-10T14:30:00+01:00",
-          "land": "US",
-          "wichtig": 3,
-          "was": "Verbraucherpreise Nov. (J/J)",
-          "prognose": "3,7 %",
-          "vorher": "3,7 %",
-          "ist": "3,7 %",
-          "lesart": "Wie erwartet: Benzin (−8,6 %) drückt die Gesamtrate, die Jahresrate bleibt aber fast doppelt so hoch wie das Fed-Ziel.",
-          "abweichung": "gleich"
-        },
-        {
-          "zeit": "2026-12-10T14:30:00+01:00",
-          "land": "US",
-          "wichtig": 2,
-          "was": "Erstanträge Arbeitslosenhilfe",
-          "prognose": "193 Tsd.",
-          "vorher": "181 Tsd.",
-          "ist": "193 Tsd.",
-          "abweichung": "gleich",
-          "lesart": "Arbeitsmarkt bleibt robust, fortgesetzte Anträge fallen auf 1,661 Mio."
-        },
-        {
-          "zeit": "2026-12-10T14:30:00+01:00",
-          "land": "US",
-          "wichtig": 3,
-          "was": "Verbraucherpreise Nov. (M/M)",
-          "prognose": "−0,1 %",
-          "vorher": "+0,4 %",
-          "ist": "−0,1 %",
-          "abweichung": "gleich",
-          "lesart": "Energie −4,6 %, Lebensmittel +0,5 %, Wohnen +0,4 %."
-        },
-        {
-          "zeit": "2026-12-10T14:30:00+01:00",
-          "land": "US",
-          "wichtig": 3,
-          "was": "Kern-Verbraucherpreise Nov. (M/M)",
-          "prognose": "+0,3 %",
-          "vorher": "+0,3 %",
-          "ist": "+0,2 %",
-          "lesart": "Ungerundet 0,245 % nach 0,296 %: etwas kühler als befürchtet, aber Dienstleistungen ohne Wohnen (+0,45 %) bleiben heiß – die Januar-Erhöhung bleibt das Basisszenario.",
-          "abweichung": "tiefer"
-        },
-        {
-          "zeit": "2026-12-10T14:30:00+01:00",
-          "land": "US",
-          "wichtig": 3,
-          "was": "Kern-Verbraucherpreise Nov. (J/J)",
-          "prognose": "2,9 %",
-          "vorher": null,
-          "ist": "2,9 %",
-          "abweichung": "gleich",
-          "lesart": "Höchste Kernrate seit über einem Jahr (Okt. 2,6 %), stützt den Straffungskurs der Fed."
-        },
         {
           "zeit": "2026-12-11T08:00:00+01:00",
           "land": "UK",
@@ -490,7 +416,8 @@
           "was": "Rede Fed-Gouverneur Waller (Atlantic Council)",
           "prognose": null,
           "vorher": null,
-          "ist": null
+          "ist": "veröffentlicht",
+          "lesart": "Waller stützte nur +25 bp, weil der Dot-Plot zwei bis drei weitere Erhöhungen 2027 signalisiert – „sehr falkenhaft“; die Januar-Erhöhung bleibt wahrscheinlich."
         },
         {
           "zeit": "2026-12-11T20:15:00+01:00",
@@ -499,7 +426,7 @@
           "was": "Rede Fed-Gouverneurin Cook",
           "prognose": null,
           "vorher": null,
-          "ist": null
+          "ist": "veröffentlicht"
         },
         {
           "zeit": "2026-12-15T03:00:00+01:00",
@@ -525,7 +452,7 @@
           "wichtig": 2,
           "was": "ZEW-Konjunkturerwartungen Dez.",
           "prognose": null,
-          "vorher": null,
+          "vorher": "35,6",
           "ist": null
         },
         {
@@ -534,7 +461,7 @@
           "wichtig": 2,
           "was": "Erzeugerpreise Nov. (M/M)",
           "prognose": null,
-          "vorher": null,
+          "vorher": "+0,3 %",
           "ist": null
         },
         {
@@ -592,12 +519,21 @@
           "ist": null
         },
         {
+          "zeit": "2026-12-16T15:45:00+01:00",
+          "land": "US",
+          "wichtig": 2,
+          "was": "Einkaufsmanagerindizes Dez. (Schnellschätzung, S&P Global)",
+          "prognose": null,
+          "vorher": null,
+          "ist": null
+        },
+        {
           "zeit": "2026-12-17T10:00:00+01:00",
           "land": "DE",
           "wichtig": 2,
           "was": "Ifo-Geschäftsklima Dez.",
           "prognose": null,
-          "vorher": null,
+          "vorher": "90,6",
           "ist": null
         },
         {
@@ -605,8 +541,8 @@
           "land": "EZ",
           "wichtig": 1,
           "was": "HVPI Nov., endgültig (J/J)",
-          "prognose": null,
-          "vorher": null,
+          "prognose": "3,7 %",
+          "vorher": "3,7 % (Schnellschätzung)",
           "ist": null
         },
         {
@@ -616,7 +552,8 @@
           "was": "Bank of England: Zinsentscheid",
           "prognose": "+25 bp auf 4,25 %",
           "vorher": "4,00 %",
-          "ist": null
+          "ist": null,
+          "lesart": "Reuters-Umfrage: knappe Mehrheit erwartet +25 bp auf 4,25 %; BofA rechnet mit 5:4-Votum."
         },
         {
           "zeit": "2026-12-17T14:15:00+01:00",
@@ -625,7 +562,8 @@
           "was": "EZB: Zinsentscheid mit Projektionen",
           "prognose": "+25 bp auf 2,75 % (Einlagensatz)",
           "vorher": "2,50 %",
-          "ist": null
+          "ist": null,
+          "lesart": "Alle 73 Ökonomen der Reuters-Umfrage erwarten +25 bp; Ausblick auf März entscheidend."
         },
         {
           "zeit": "2026-12-17T14:30:00+01:00",
@@ -664,6 +602,15 @@
           "ist": null
         },
         {
+          "zeit": "2026-12-18T08:00:00+01:00",
+          "land": "DE",
+          "wichtig": 1,
+          "was": "Erzeugerpreise Nov. und GfK-Konsumklima Jan.",
+          "prognose": null,
+          "vorher": null,
+          "ist": null
+        },
+        {
           "zeit": "2026-12-18T16:00:00+01:00",
           "land": "US",
           "wichtig": 1,
@@ -675,32 +622,8 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "11.12., 12:03 Uhr",
+      "stand": "12.12., 05:11 Uhr",
       "termine": [
-        {
-          "zeit": "2026-12-10T07:30:00+01:00",
-          "zeit_text": "vb.",
-          "land": "DE",
-          "wichtig": 2,
-          "was": "Munich Re: Ausblick 2027",
-          "prognose": "Nettogewinn ca. 6,22 Mrd. € (Konsens Mitte Nov.)",
-          "vorher": "Ziel 2026: 6,6 Mrd. €",
-          "ist": "Ziel 6,4 Mrd. €",
-          "lesart": "Gewinnziel 2027 über Konsens, aber unter dem Ziel 2026 von 6,6 Mrd. €; Versicherungsumsatz soll auf 65 Mrd. € steigen, Preisdruck in der Schaden-Rückversicherung (Schaden-Kosten-Quote unter 84 % statt unter 80 %). Aktie vorbörslich kaum verändert.",
-          "abweichung": "hoeher"
-        },
-        {
-          "zeit": "2026-12-10T22:15:00+01:00",
-          "zeit_text": "nb.",
-          "land": "US",
-          "wichtig": 2,
-          "was": "Costco: Zahlen Q1 GJ 2027",
-          "prognose": "EPS 4,94 $",
-          "vorher": "EPS 4,50 $",
-          "ist": "EPS 5,66 $",
-          "abweichung": "hoeher",
-          "lesart": "Umsatz 75,77 Mrd. $ über Konsens, vergleichbare Umsätze +11 %; ohne 0,73 $ Sondereffekte (Zoll-Erstattungen, Steuergutschrift) etwa im Rahmen – Aktie nachbörslich bis +0,9 % nach −1,3 % im regulären Handel."
-        },
         {
           "zeit": "2026-12-11T07:00:00+01:00",
           "land": "DE",
@@ -720,7 +643,17 @@
           "prognose": "EPS 1,89 $",
           "vorher": "EPS 2,26 $",
           "ist": null,
-          "lesart": "Test für die KI-Finanzierung: Analysten erwarten rund 33 % Umsatzwachstum, die Aktie liegt gut 60 % unter ihrem Hoch."
+          "lesart": "Umsatzkonsens 21,33 Mrd. $; im Fokus Cashflow, Schulden und der Auftragsbestand für KI-Rechenzentren."
+        },
+        {
+          "zeit": "2026-12-15T22:05:00+01:00",
+          "zeit_text": "nb.",
+          "land": "US",
+          "wichtig": 1,
+          "was": "HEICO: Zahlen Q4 GJ 2026",
+          "prognose": null,
+          "vorher": null,
+          "ist": null
         },
         {
           "zeit": "2026-12-16T22:05:00+01:00",
@@ -756,9 +689,20 @@
           "ohne_zeit": true,
           "zeit_text": "vb.",
           "land": "US",
+          "wichtig": 1,
+          "was": "Cintas: Zahlen Q2 GJ 2027",
+          "prognose": null,
+          "vorher": null,
+          "ist": null,
+          "lesart": "Die Übernahme von UniFirst wird von der Kartellbehörde beklagt."
+        },
+        {
+          "zeit": "2026-12-17T12:30:00+01:00",
+          "zeit_text": "vb.",
+          "land": "US",
           "wichtig": 2,
           "was": "Accenture: Zahlen Q1 GJ 2027",
-          "prognose": null,
+          "prognose": "EPS 3,95 $",
           "vorher": null,
           "ist": null,
           "lesart": "Test, ob KI die IT-Beratung belastet oder belebt."
@@ -778,9 +722,10 @@
           "land": "US",
           "wichtig": 3,
           "was": "Micron: Zahlen Q1 GJ 2027",
-          "prognose": null,
+          "prognose": "EPS 38,25 $",
           "vorher": null,
-          "ist": null
+          "ist": null,
+          "lesart": "Umsatzkonsens 61,75 Mrd. $; nach dem Nscale-Schock Test für die KI-Speicher-Nachfrage."
         },
         {
           "zeit": "2026-12-17T22:15:00+01:00",
@@ -788,7 +733,7 @@
           "land": "US",
           "wichtig": 2,
           "was": "Nike: Zahlen Q2 GJ 2027",
-          "prognose": null,
+          "prognose": "EPS 0,38 $",
           "vorher": null,
           "ist": null
         },
@@ -807,7 +752,7 @@
       ]
     },
     "deals": {
-      "stand": "Stand 11.12., 05:45 Uhr",
+      "stand": "Stand 12.12., 05:11 Uhr",
       "deals": [
         {
           "art": "Fusion",
@@ -1079,15 +1024,51 @@
   "politik": {
     "welt": [
       {
-        "tag": "Jemen",
-        "titel": "Houthis erklären Dschidda zum legitimen Ziel und fordern Räumung von Riads Finanztürmen",
-        "warum": "Bedroht die Rotmeer-Ausweichroute für saudisches Öl; Kronprinz bin Salman sagt G20-Teilnahme ab, Koalition fängt Drohne ab.",
-        "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40453185/yemens-houthis-threaten-saudi-arabias-jeddah-port-urge-immediate-evacuation",
-        "zeit": "11.12., 14:03",
+        "tag": "Ukraine",
+        "titel": "Putin stimmt Feiertags-Waffenruhen zu – größter Gefangenenaustausch des Kriegs am 15./16.12.",
+        "warum": "Feuerpausen 31.12.–2.1. und 6.–8.1.; Kiew schlägt zusätzlich 24.–26.12. vor und wertet sie als Chance für Verhandlungen.",
+        "quelle": "Kyiv Post",
+        "url": "https://kyivpost.com/post/92758",
+        "zeit": "11.12.",
         "medien": [
-          "Reuters",
-          "Gulf News"
+          "AFP",
+          "The Hill",
+          "Kyiv Post"
+        ]
+      },
+      {
+        "tag": "Ukraine",
+        "titel": "Russische Angriffe auf zwei Busse in Saporischschja töten mindestens 25 Menschen",
+        "warum": "Selenskyj spricht von einem „absolut wahnsinnigen“, gezielten Angriff – am selben Tag wie die Waffenruhe-Zusage.",
+        "quelle": "AFP",
+        "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892",
+        "zeit": "12.12.",
+        "medien": [
+          "AFP",
+          "Kyiv Post"
+        ]
+      },
+      {
+        "tag": "Golf",
+        "titel": "Saudi-Arabien fängt zwei Houthi-Raketen auf Riad ab – über 50 Tote bei Luftangriffen im Jemen",
+        "warum": "Der saudisch-houthische Krieg eskaliert weiter, nachdem die Houthis die Räumung von Riads Finanzviertel und Dschiddas gefordert hatten.",
+        "quelle": "AFP",
+        "url": "https://www.malaymail.com/news/world/2026/12/12/saudi-led-coalition-shoots-down-two-houthi-missiles-targeting-riyadh/246894",
+        "zeit": "12.12.",
+        "medien": [
+          "AFP",
+          "Al Jazeera"
+        ]
+      },
+      {
+        "tag": "EU",
+        "titel": "EU-Botschafter einigen sich auf 22. Sanktionspaket gegen Russland",
+        "warum": "Wirtschaftssanktionen werden künftig für drei Jahre statt sechs Monate verlängert – weniger Erpressungspotenzial bei Einstimmigkeit.",
+        "quelle": "Kyiv Post",
+        "url": "https://kyivpost.com/post/92758",
+        "zeit": "11.12.",
+        "medien": [
+          "Kyiv Post"
         ]
       },
       {
@@ -1102,46 +1083,47 @@
           "AP",
           "NBC News"
         ]
-      },
+      }
+    ],
+    "usa": [
       {
-        "tag": "Russland",
-        "titel": "Putin: Krieg endet erst nach Eroberung des gesamten Donbas – Ausbau in Kaliningrad angekündigt",
-        "warum": "Auf seiner Jahrespressekonferenz nennt Putin den Donbas „unausweichlich“ – das ISW erwartet keine ernsthaften Verhandlungen vor Frühjahr 2027.",
-        "quelle": "ABC News",
-        "url": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845",
-        "zeit": "10.12.",
+        "tag": "Haushalt",
+        "titel": "Senat billigt Übergangshaushalt mit 82:14 – Shutdown in letzter Minute abgewendet",
+        "warum": "Die Behörden sind bis 19. März finanziert; Iran-Kriegsgeld, Pentagon-Aufstockung und Hanf-Regel bleiben draußen.",
+        "quelle": "Roll Call",
+        "url": "https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown",
+        "zeit": "11.12.",
         "medien": [
-          "ABC News",
-          "Reuters"
+          "Fox News",
+          "The Hill",
+          "Washington Post"
         ]
       },
       {
-        "tag": "Jemen",
-        "titel": "Saudisch geführte Koalition bombardiert Sanaa und Hodeida nach Houthi-Treffer auf den Kingdom Tower",
-        "warum": "Der Golfkrieg weitet sich auf die saudisch-jemenitische Front aus; VAE und Frankreich verurteilen die Angriffe auf Riad.",
-        "quelle": "Gulf News",
-        "url": "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908",
-        "zeit": "10.12.",
+        "tag": "Fed",
+        "titel": "Fed-Gouverneur Waller stützt falkenhaften Zinspfad – Projektionen „sehr falkenhaftes Signal“",
+        "warum": "Waller trug nur +25 bp mit, weil der Dot-Plot weitere Erhöhungen 2027 signalisiert – Gegensatz zu Trumps Forderung nach Senkungen.",
+        "quelle": "Reuters",
+        "url": "https://finance.yahoo.com/economy/policy/articles/feds-waller-says-supported-quarter-202558530.html",
+        "zeit": "11.12.",
         "medien": [
-          "Gulf News",
-          "AP"
+          "Reuters",
+          "Yahoo Finance"
         ]
       },
       {
         "tag": "Ukraine",
-        "titel": "Ukraine, USA und Europäer stimmen Positionen für nächste Verhandlungsrunde ab – Rubio nennt Selenskyj „undankbar“",
-        "warum": "Arbeit an Sicherheitsgarantien und einem Wiederaufbauplan läuft, doch Washington sieht den Krieg „nicht kurz vor einer Lösung“.",
-        "quelle": "Reuters",
-        "url": "https://www.thestar.com.my/news/world/2026/12/10/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security-guarantees",
-        "zeit": "09.12., 21:19",
+        "titel": "Trump verkündet Feiertags-Waffenruhen und Austausch von 3.404 Gefangenen",
+        "warum": "Erster greifbarer Schritt nach Monaten blockierter Gespräche; Kiew und Moskau bestätigen die Grundzüge.",
+        "quelle": "Kyiv Post",
+        "url": "https://kyivpost.com/post/92758",
+        "zeit": "11.12.",
         "medien": [
-          "Reuters",
-          "Al Jazeera",
-          "Politico"
+          "The Hill",
+          "AFP",
+          "Kyiv Post"
         ]
-      }
-    ],
-    "usa": [
+      },
       {
         "tag": "Kongress",
         "titel": "Repräsentantenhaus verlangt mit 213:208 Abzug aus dem Iran-Krieg ohne Kongress-Mandat",
@@ -1156,19 +1138,6 @@
         ]
       },
       {
-        "tag": "Haushalt",
-        "titel": "Senat stimmt heute über Übergangshaushalt bis 19. März ab – Shutdown um Mitternacht dürfte abgewendet werden",
-        "warum": "Thune streicht Iran-Kriegsgeld, Verteidigungs- und Agrargesetz; Demokraten signalisieren Zustimmung.",
-        "quelle": "MeriTalk",
-        "url": "https://www.meritalk.com/articles/senate-turns-to-house-passed-funding-bill-as-shutdown-deadline-looms/",
-        "zeit": "10.12.",
-        "medien": [
-          "New York Times",
-          "MeriTalk",
-          "The Hill"
-        ]
-      },
-      {
         "tag": "Nvidia",
         "titel": "Huang entschuldigt sich vor Geheimdienstausschuss – Abgeordnete beider Parteien bleiben kritisch",
         "warum": "Es geht um Sicherheitsrisiken durch eine Affäre und Chip-Schmuggel nach China; Huang kündigt strengere Exportkontrollen an.",
@@ -1180,40 +1149,31 @@
           "Forbes",
           "Washington Post"
         ]
-      },
-      {
-        "tag": "Iran",
-        "titel": "Trump lehnt Abzug der US-Truppen aus dem Iran-Krieg ab",
-        "warum": "Iran dürfe keine Atombombe bekommen; zugleich bleibt das Kriegsgeld im Kongress blockiert.",
-        "quelle": "The Hill",
-        "url": "https://thehill.com/homenews/administration/6270666-trump-rejects-iran-troop-withdrawal/",
-        "zeit": "09.12.",
-        "medien": [
-          "The Hill"
-        ]
-      },
-      {
-        "tag": "Sicherheit",
-        "titel": "FBI-Hack durch ShinyHunters traf mehr als 100.000 Menschen, darunter Richter und Weißes Haus",
-        "warum": "Laut dem Demokraten Raskin betrifft der Datenabfluss alle drei Staatsgewalten.",
-        "quelle": "Reuters",
-        "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
-        "zeit": "10.12.",
-        "medien": [
-          "Reuters"
-        ]
       }
     ],
     "deutschland": [
       {
         "tag": "Bundestag",
-        "titel": "Bundestag stimmt heute über Wohngeldreform ab – geplante Kürzungen gestrichen",
-        "warum": "Nach Änderung der Koalition bleibt nur eine einmalige Aussetzung der Anpassung; dazu Vereinfachungen bei der Einkommensberechnung.",
-        "quelle": "Deutscher Bundestag",
-        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-wohngeldgesetz-1238714",
-        "zeit": "10.12.",
+        "titel": "Bundestag beschließt Wohngeldreform – Erhöhung 2027 fällt aus",
+        "warum": "Spart rund 331 Mio. €; die ursprünglich geplanten Kürzungen bis 1,5 Mrd. € sind vom Tisch. Bundesrat entscheidet am 18.12.",
+        "quelle": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/deutschland/wohngeld-reform-bundestag-beschluss-100.html",
+        "zeit": "11.12., 16:46",
         "medien": [
-          "Deutscher Bundestag"
+          "ZDFheute",
+          "dpa"
+        ]
+      },
+      {
+        "tag": "Bundestag",
+        "titel": "Spritpreisdeckel beschlossen – kann ab 6. Januar gelten, 12-Uhr-Regel fällt",
+        "warum": "Die Länder dürfen eigene Höchstpreise festlegen; der Tankrabatt endet Ende Dezember, der Bundesrat muss noch zustimmen.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/deutschland/spritpreise-bundestag-beschliesst-spritpreisdeckel/100277074.html",
+        "zeit": "11.12., 12:26",
+        "medien": [
+          "Handelsblatt",
+          "dpa"
         ]
       },
       {
@@ -1254,32 +1214,9 @@
           "dpa",
           "Merkur"
         ]
-      },
-      {
-        "tag": "Sachsen-Anhalt",
-        "titel": "CDU leitet Parteiausschluss gegen Mike Mohring ein – er soll Staatssekretär unter Siegmund werden",
-        "warum": "Der Bundesvorstand entschied einstimmig; Siegmund stellte sein Kabinett mit AfD-Ministern für Inneres und Soziales vor. Am Abend protestierten Hunderte in Magdeburg.",
-        "quelle": "Volksstimme",
-        "url": "https://www.volksstimme.de/panorama/cdu-leitet-parteiausschluss-mohrings-ein-4370622",
-        "zeit": "08.12., 20:37",
-        "medien": [
-          "dpa",
-          "ZDFheute",
-          "Volksstimme"
-        ]
       }
     ],
     "termine": [
-      {
-        "datum": "11.12.",
-        "was": "USA: Finanzierung der Bundesbehörden läuft um Mitternacht aus – Senat stimmt über Übergangshaushalt ab",
-        "art": "Haushalt"
-      },
-      {
-        "datum": "11.12.",
-        "was": "Bundestag: Abstimmung über Wohngeldreform (ab 12:30 Uhr)",
-        "art": "Abstimmung"
-      },
       {
         "datum": "12.12.",
         "was": "Louisiana: Stichwahlen um zwei Sitze im US-Repräsentantenhaus",
@@ -1289,6 +1226,11 @@
         "datum": "14.12.",
         "was": "G20-Gipfel in Miami (14./15.12.), Putin kommt nicht – Russland schickt Lawrow",
         "art": "Gipfel"
+      },
+      {
+        "datum": "15.12.",
+        "was": "Ukraine/Russland: geplanter Austausch von 3.404 Kriegsgefangenen (15./16.12., in Belarus)",
+        "art": "Diplomatie"
       },
       {
         "datum": "16.12.",
@@ -1307,20 +1249,38 @@
       },
       {
         "datum": "18.12.",
-        "was": "Bundesrat: letzte Sitzung des Jahres (u. a. Spritpreisdeckel)",
+        "was": "Bundesrat: letzte Sitzung des Jahres (Wohngeld, Spritpreisdeckel, Pflege)",
         "art": "Parlament"
+      },
+      {
+        "datum": "31.12.",
+        "was": "Ukraine/Russland: Feiertags-Waffenruhe 31.12.–2.1. (weitere 6.–8.1.)",
+        "art": "Diplomatie"
       }
     ],
     "recht": [
       {
         "tag": "Bundestag",
-        "titel": "Wohngeldreform: Abstimmung heute, Kürzungen beim Heizkostenanteil vom Tisch",
-        "warum": "Einmalige Aussetzung der Wohngeld-Fortschreibung 2027 statt Halbierung der Heizkostenkomponente.",
-        "quelle": "Deutscher Bundestag",
-        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-wohngeldgesetz-1238714",
-        "zeit": "10.12.",
+        "titel": "Wohngeldreform beschlossen: Anpassung zum 1.1.2027 ausgesetzt, Verfahren vereinfacht",
+        "warum": "Union und SPD stimmten zu, AfD, Grüne und Linke dagegen; Bundesrat am 18.12.",
+        "quelle": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/deutschland/wohngeld-reform-bundestag-beschluss-100.html",
+        "zeit": "11.12., 16:46",
         "medien": [
-          "Deutscher Bundestag"
+          "ZDFheute",
+          "dpa"
+        ]
+      },
+      {
+        "tag": "Bundestag",
+        "titel": "Rechtsgrundlage für Spritpreisdeckel beschlossen – befristet bis Ende 2027",
+        "warum": "Verordnungen gelten je vier Monate und sind verlängerbar; angehängt an ein Kassengesetz, was die Opposition kritisiert.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/deutschland/spritpreise-bundestag-beschliesst-spritpreisdeckel/100277074.html",
+        "zeit": "11.12., 12:26",
+        "medien": [
+          "Handelsblatt",
+          "dpa"
         ]
       },
       {
@@ -1347,18 +1307,6 @@
           "Photon",
           "Handelsblatt",
           "Tagesschau"
-        ]
-      },
-      {
-        "tag": "Kabinett",
-        "titel": "Rentenpaket kommt erst 2027 ins Kabinett – Kapitalrente soll trotzdem 2028 starten",
-        "warum": "Der geplante Beschluss vor Weihnachten ist gekippt; Streitpunkt ist die abschlagsfreie Frührente.",
-        "quelle": "ZDFheute",
-        "url": "https://www.zdfheute.de/politik/deutschland/rente-reform-verschoben-schwarz-rote-koalition-100.html",
-        "zeit": "08.12., 03:07",
-        "medien": [
-          "ZDFheute",
-          "t-online"
         ]
       }
     ],
@@ -1607,6 +1555,17 @@
     },
     "recht_eu": [
       {
+        "tag": "Rat",
+        "titel": "EU-Botschafter billigen 22. Russland-Sanktionspaket – Verlängerung künftig für drei Jahre",
+        "warum": "Bisher musste die EU alle sechs Monate einstimmig verlängern; das nimmt einzelnen Staaten ein Druckmittel.",
+        "quelle": "Kyiv Post",
+        "url": "https://kyivpost.com/post/92758",
+        "zeit": "11.12.",
+        "medien": [
+          "Kyiv Post"
+        ]
+      },
+      {
         "tag": "Rat/EU-Parlament",
         "titel": "Trilog-Einigung: Rechtsrahmen für den digitalen Euro steht",
         "warum": "Rat und Parlament müssen noch formell zustimmen; Pilot 2027, Start 2029 – Haltegrenze legt die EZB fest.",
@@ -1640,21 +1599,22 @@
           "Bloomberg",
           "Der Standard"
         ]
-      },
-      {
-        "tag": "EU-Parlament",
-        "titel": "EU-Parlament stimmt für schnellere Umweltprüfungen (367:268)",
-        "warum": "Prüfungen sollen höchstens 300 Tage dauern, Erleichterungen etwa für Rechenzentren; die Mehrheit kam mit Stimmen von rechts zustande, Naturschützer kritisieren Abbau von Standards.",
-        "quelle": "dpa",
-        "url": "https://www.ariva.de/news/eu-parlament-befuerwortet-lockerung-von-umweltvorgaben-12220561",
-        "zeit": "25.11., 18:02",
-        "medien": [
-          "dpa",
-          "Euronews"
-        ]
       }
     ],
     "recht_usa": [
+      {
+        "tag": "Kongress",
+        "titel": "Senat verabschiedet Übergangshaushalt bis 19. März (82:14)",
+        "warum": "Budget-Einwand mit 70:25 überstimmt; das Gesetz geht zur Unterschrift an Trump.",
+        "quelle": "Roll Call",
+        "url": "https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown",
+        "zeit": "11.12.",
+        "medien": [
+          "Fox News",
+          "The Hill",
+          "Washington Post"
+        ]
+      },
       {
         "tag": "Kongress",
         "titel": "House verabschiedet vierte War-Powers-Resolution zu Iran (213:208)",
@@ -1666,19 +1626,6 @@
           "CBS News",
           "The Hill",
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Kongress",
-        "titel": "Senat stimmt heute über Übergangshaushalt des Hauses ab",
-        "warum": "Ohne Zustimmung bis Mitternacht Ortszeit beginnt ein Shutdown; die Demokraten haben Unterstützung signalisiert.",
-        "quelle": "MeriTalk",
-        "url": "https://www.meritalk.com/articles/senate-turns-to-house-passed-funding-bill-as-shutdown-deadline-looms/",
-        "zeit": "10.12.",
-        "medien": [
-          "New York Times",
-          "MeriTalk",
-          "The Hill"
         ]
       },
       {
@@ -2144,6 +2091,12 @@
         "name": "Bundesliga",
         "schlagzeilen": [
           {
+            "titel": "Schalke beendet Sieglos-Serie mit 3:1 beim HSV – nächster Gegner Schlusslicht Gladbach",
+            "quelle": "Recklinghäuser Zeitung",
+            "url": "https://www.recklinghaeuser-zeitung.de/schalke-04/schalke-04-beendet-sieglos-serie-mit-31-auswaertssieg-beim-hsv-w1286163-6001477312",
+            "zeit": "11.12."
+          },
+          {
             "titel": "Futkeu dreht auf: Aufsteiger Elversberg schlägt desolaten VfB Stuttgart 5:2 und zieht vorbei",
             "quelle": "kicker",
             "url": "https://www.kicker.de/elversberg-gegen-stuttgart-2026-bundesliga-5226916/spielbericht",
@@ -2154,12 +2107,6 @@
             "quelle": "t-online",
             "url": "https://www.t-online.de/sport/fussball/bundesliga/id_101563276/bundesliga-leverkusen-schlaegt-gladbach-spaet-leipzig-verliert.html",
             "zeit": "05.12., 17:27"
-          },
-          {
-            "titel": "Chaibi schießt Frankfurt zum 2:1 gegen Werder Bremen",
-            "quelle": "ZDFheute",
-            "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-eintracht-frankfurt-werder-bremen-12-spieltag-26-27-100.html",
-            "zeit": "05.12."
           }
         ],
         "tabellen": [
@@ -2245,8 +2192,8 @@
               [
                 "11",
                 "Hamburger SV",
-                "12",
-                "-13",
+                "13",
+                "-15",
                 "16"
               ],
               [
@@ -2280,9 +2227,9 @@
               [
                 "16",
                 "FC Schalke 04",
-                "12",
-                "-14",
-                "7"
+                "13",
+                "-12",
+                "10"
               ],
               [
                 "17",
@@ -2301,16 +2248,9 @@
             ]
           }
         ],
-        "stand": "06.12.2026, nach dem 12. Spieltag (Quellen: kicker, t-online, hessenschau, derStandard)",
+        "stand": "12.12.2026, nach dem Freitagsspiel des 13. Spieltags (Basis: kicker-Tabelle nach dem 12. Spieltag plus HSV – Schalke 1:3)",
         "spiele": {
           "naechste": [
-            {
-              "datum": "Fr 11.12.",
-              "zeit": "20:30",
-              "heim": "Hamburger SV",
-              "gast": "FC Schalke 04",
-              "info": "13. Spieltag"
-            },
             {
               "datum": "Sa 12.12.",
               "zeit": "15:30",
@@ -2359,9 +2299,23 @@
               "heim": "TSG Hoffenheim",
               "gast": "FC Bayern München",
               "info": "13. Spieltag"
+            },
+            {
+              "datum": "So 13.12.",
+              "zeit": "19:30",
+              "heim": "Werder Bremen",
+              "gast": "Bayer 04 Leverkusen",
+              "info": "13. Spieltag"
             }
           ],
           "letzte": [
+            {
+              "datum": "Fr 11.12.",
+              "heim": "Hamburger SV",
+              "gast": "FC Schalke 04",
+              "ergebnis": "1:3",
+              "info": "13. Spieltag"
+            },
             {
               "datum": "So 06.12.",
               "heim": "SV Elversberg",
@@ -2409,13 +2363,6 @@
               "heim": "SC Freiburg",
               "gast": "TSG Hoffenheim",
               "ergebnis": "1:1",
-              "info": "12. Spieltag"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "FC Augsburg",
-              "gast": "1. FC Köln",
-              "ergebnis": "2:0",
               "info": "12. Spieltag"
             }
           ]
@@ -2896,13 +2843,6 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Fr 11.12.",
-              "heim": "Elche CF",
-              "gast": "FC Sevilla",
-              "info": "16. Spieltag",
-              "zeit": "21:00"
-            },
-            {
               "datum": "Sa 12.12.",
               "heim": "Levante UD",
               "gast": "Deportivo Alavés",
@@ -2954,6 +2894,12 @@
           ],
           "letzte": [
             {
+              "datum": "Fr 11.12.",
+              "heim": "Elche CF",
+              "gast": "FC Sevilla",
+              "ergebnis": "0:0"
+            },
+            {
               "datum": "Mo 07.12.",
               "heim": "FC Sevilla",
               "gast": "Málaga CF",
@@ -2996,13 +2942,6 @@
               "heim": "FC Villarreal",
               "gast": "Real Sociedad",
               "ergebnis": "3:1",
-              "info": "15. Spieltag"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "Rayo Vallecano",
-              "gast": "Levante UD",
-              "ergebnis": "2:1",
               "info": "15. Spieltag"
             }
           ],
@@ -3582,6 +3521,12 @@
         "us": true,
         "schlagzeilen": [
           {
+            "titel": "Celtics gewinnen NBA Cup mit 94:84 gegen Wembanyamas Spurs",
+            "quelle": "WCVB",
+            "url": "https://www.wcvb.com/article/boston-celtics-win-the-nba-cup/74682698",
+            "zeit": "12.12."
+          },
+          {
             "titel": "Tatum mit 33 Punkten: Celtics schlagen Hawks 111:97 und stehen im NBA-Cup-Finale",
             "warum": "Pritchard erzielt 11 seiner 20 Punkte im Schlussviertel; Boston spielt am Freitag in Indianapolis um den Cup.",
             "quelle": "CBS Sports",
@@ -3597,12 +3542,6 @@
             "quelle": "Boston Globe",
             "url": "https://www.bostonglobe.com/2026/12/05/sports/celtics-pistons-nba-cup-quarterfinals/",
             "zeit": "06.12."
-          },
-          {
-            "titel": "NBA Cup: Hawks drehen das Spiel gegen die 76ers und stehen im Halbfinale – Wiggins glänzt im Schlussviertel",
-            "quelle": "NBA.com",
-            "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4",
-            "zeit": "05.12."
           }
         ],
         "tabellen": [
@@ -3745,16 +3684,15 @@
         ],
         "stand": "25.11.2026 (Spiele bis 24.11.; Mavericks – Nuggets noch nicht eingerechnet)",
         "spiele": {
-          "naechste": [
+          "naechste": [],
+          "letzte": [
             {
               "datum": "Sa 12.12.",
-              "zeit": "02:00",
               "heim": "Celtics",
               "gast": "Spurs",
-              "info": "NBA-Cup-Finale (Indianapolis)"
-            }
-          ],
-          "letzte": [
+              "ergebnis": "94:84",
+              "info": "NBA-Cup-Finale"
+            },
             {
               "datum": "Fr 11.12.",
               "heim": "Warriors",
@@ -3796,15 +3734,9 @@
               "heim": "Magic",
               "gast": "Bulls",
               "ergebnis": "101:106"
-            },
-            {
-              "datum": "Do 10.12.",
-              "heim": "Hornets",
-              "gast": "Knicks",
-              "ergebnis": "103:114"
             }
           ],
-          "hinweis": "NBA-Cup-Finale am Freitag in Indianapolis: Celtics gegen Spurs."
+          "hinweis": "Die Celtics gewinnen den NBA Cup 2026 mit 94:84 gegen die Spurs. Der reguläre Spielplan läuft weiter."
         }
       },
       {
@@ -3962,30 +3894,32 @@
           "naechste": [
             {
               "datum": "Sa 12.12.",
-              "zeit": "01:00",
-              "heim": "Red Wings",
-              "gast": "Rangers"
-            },
-            {
-              "datum": "Sa 12.12.",
-              "zeit": "01:00",
-              "heim": "Flyers",
-              "gast": "Flames"
-            },
-            {
-              "datum": "Sa 12.12.",
-              "zeit": "01:00",
-              "heim": "Hurricanes",
-              "gast": "Islanders"
-            },
-            {
-              "datum": "Sa 12.12.",
               "zeit": "04:00",
               "heim": "Sharks",
               "gast": "Kings"
             }
           ],
           "letzte": [
+            {
+              "datum": "Fr 11.12.",
+              "heim": "Red Wings",
+              "gast": "Rangers",
+              "ergebnis": "4:5",
+              "info": "OT"
+            },
+            {
+              "datum": "Fr 11.12.",
+              "heim": "Flyers",
+              "gast": "Flames",
+              "ergebnis": "4:0"
+            },
+            {
+              "datum": "Fr 11.12.",
+              "heim": "Hurricanes",
+              "gast": "Islanders",
+              "ergebnis": "3:2",
+              "info": "OT"
+            },
             {
               "datum": "Fr 11.12.",
               "heim": "Kraken",
@@ -4015,24 +3949,6 @@
               "heim": "Lightning",
               "gast": "Bruins",
               "ergebnis": "1:5"
-            },
-            {
-              "datum": "Fr 11.12.",
-              "heim": "Blue Jackets",
-              "gast": "Wild",
-              "ergebnis": "7:4"
-            },
-            {
-              "datum": "Fr 11.12.",
-              "heim": "Jets",
-              "gast": "Blackhawks",
-              "ergebnis": "5:2"
-            },
-            {
-              "datum": "Fr 11.12.",
-              "heim": "Islanders",
-              "gast": "Flames",
-              "ergebnis": "2:3"
             }
           ],
           "hinweis": "Außerdem am 8.12.: Flames – Predators 6:5 n. P. (Heimrecht nicht belegt). Spiele am 9.12. nicht aufgeführt."
@@ -4247,44 +4163,103 @@
   },
   "sonstiges": {
     "englisch": {
-      "wort": "vertiginous",
-      "aussprache": "/vɜːˈtɪdʒ.ɪ.nəs/",
+      "wort": "sanguine",
+      "aussprache": "/ˈsæŋ.ɡwɪn/",
       "wortart": "Adjektiv",
-      "bedeutung": "Schwindelerregend; so steil oder rasant, dass einem schwindlig wird – oft für Höhen, Abstürze oder Kursbewegungen.",
-      "beispiel": "After a vertiginous slide in chip stocks, investors began to question how the AI boom would be financed."
+      "bedeutung": "Zuversichtlich und gelassen, auch in schwieriger Lage; optimistisch im Ausblick.",
+      "beispiel": "Despite the week's sell-off, the strategist remained sanguine about equities heading into the new year."
     },
     "chinesisch": {
-      "zeichen": "抛售",
-      "pinyin": "pāoshòu",
-      "wortart": "Verb",
-      "bedeutung": "(in großen Mengen) abstoßen, verkaufen; Ausverkauf an der Börse.",
-      "beispiel": "投资者大量抛售科技股。(Tóuzīzhě dàliàng pāoshòu kējì gǔ.) – Anleger verkaufen massenhaft Technologieaktien."
+      "zeichen": "停火",
+      "pinyin": "tínghuǒ",
+      "wortart": "Verb / Nomen",
+      "bedeutung": "Das Feuer einstellen; Waffenruhe, Feuerpause.",
+      "beispiel": "双方同意在节日期间停火。(Shuāngfāng tóngyì zài jiérì qījiān tínghuǒ.) – Beide Seiten stimmten einer Waffenruhe über die Feiertage zu."
     },
-    "funfact": "Der VIX, der „Angstindex“ der Wall Street, wurde 1993 von der Chicago Board Options Exchange eingeführt; das Konzept stammt vom Finanzprofessor Robert Whaley. Ursprünglich beruhte er auf Optionen auf den S&P 100, erst seit 2003 auf dem S&P 500.",
+    "funfact": "Der Begriff „Hexensabbat“ für den großen Verfall stammt aus dem Englischen: An der Wall Street spricht man von „Triple Witching“ – Index-Futures, Index-Optionen und Aktienoptionen laufen am selben Freitag aus, und die Kurse tanzen dann bisweilen wie verhext.",
     "wissen": [
       {
         "bereich": "Geschichte",
-        "fakt": "Am 11. Dezember 1941 erklärte das Deutsche Reich den USA den Krieg – vier Tage nach dem japanischen Angriff auf Pearl Harbor."
+        "fakt": "Am 12. Dezember 1979 fasste die NATO den Doppelbeschluss: Stationierung neuer Mittelstreckenraketen in Westeuropa bei gleichzeitigem Verhandlungsangebot an die Sowjetunion."
       },
       {
         "bereich": "Wirtschaft",
-        "fakt": "Der US-Dollar-Index wurde 1973 nach dem Ende des Bretton-Woods-Systems eingeführt; seit 1999 hat der Euro darin ein Gewicht von rund 57,6 %."
+        "fakt": "Die EZB hat seit 1999 drei Leitzinsen: den Hauptrefinanzierungssatz, die Spitzenrefinanzierungsfazilität und die Einlagefazilität – seit der Phase hoher Überschussliquidität steuert faktisch der Einlagensatz den Geldmarkt."
       },
       {
         "bereich": "Allgemeinwissen",
-        "fakt": "UNICEF wurde am 11. Dezember 1946 von der UN-Generalversammlung gegründet, ursprünglich als Nothilfe für Kinder im Nachkriegseuropa."
+        "fakt": "Am 12. Dezember 2015 wurde auf der Klimakonferenz COP21 das Pariser Abkommen beschlossen, das die Erderwärmung auf deutlich unter 2 °C begrenzen soll."
       }
     ],
     "steuerrecht": {
-      "frage": "Wie lassen sich Verluste aus Aktienverkäufen steuerlich nutzen, wenn die Bank sie nicht verrechnen kann?",
-      "antwort": "Verluste aus der Veräußerung von Aktien dürfen nur mit Gewinnen aus Aktienveräußerungen verrechnet werden. Hat man Depots bei mehreren Banken, kann man bei der Verlust-Bank bis zum 15. Dezember eine Verlustbescheinigung beantragen und die Verluste dann in der Steuererklärung (Anlage KAP) mit Gewinnen bei einer anderen Bank verrechnen. Ohne Antrag trägt die Bank den Verlust ins nächste Jahr vor.",
-      "norm": "§ 20 Abs. 6 Satz 4 EStG, § 43a Abs. 3 Satz 4 EStG"
+      "frage": "Kann man Spenden vom Jahresende noch für das laufende Steuerjahr absetzen?",
+      "antwort": "Ja, entscheidend ist der Abfluss im Kalenderjahr: Spenden an steuerbegünstigte Organisationen, die bis zum 31. Dezember gezahlt werden, mindern das Einkommen dieses Jahres als Sonderausgaben bis zu 20 % des Gesamtbetrags der Einkünfte. Bis 300 € genügt als Nachweis der Kontoauszug, darüber braucht man eine Zuwendungsbestätigung.",
+      "norm": "§ 10b Abs. 1 EStG, § 11 Abs. 2 EStG, § 50 Abs. 4 EStDV"
     }
   },
   "mehr": {
     "schlagzeilen": {
-      "lage": "Nach der Fed-Erhöhung kippt die Stimmung: Wall Street verliert rund 3 %, Asien folgt, der Dollar steigt auf den höchsten Stand seit März 2025. Im Fokus stehen die Finanzierung des KI-Ausbaus (Nscale, Nvidia, Oracle am Montag) und die Fed-Reden von Waller und Cook heute Abend.",
+      "lage": "Nach dem Ausverkauf vom Donnerstag hat sich die Wall Street zum Wochenschluss teilweise erholt, das Wochenminus des S&P 500 liegt bei 3,2 %. Öl fiel um mehr als 7 %, der Shutdown ist abgewendet. Nächste Woche entscheiden Oracle, Micron und die Notenbanken EZB, BoE und BoJ über die Richtung.",
       "meldungen": [
+        {
+          "tag": "Märkte",
+          "titel": "Wall Street erholt sich – Nasdaq +1,6 %, S&P 500 +1,1 %, Chipwerte holen auf",
+          "warum": "Der Ölpreiseinbruch (WTI −6,4 %) dämpft Inflations- und Zinssorgen; nach dem 3-%-Einbruch vom Donnerstag kaufen Anleger KI- und Chipwerte zurück, die 10-jährige Rendite sinkt auf 4,87 %.",
+          "quelle": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
+          "zeit": "11.12., 16:51",
+          "medien": [
+            "Yahoo Finance",
+            "AP"
+          ]
+        },
+        {
+          "tag": "Energie",
+          "titel": "Ölpreis bricht ein – Brent −6 % auf rund 82 $, WTI bei 76 $",
+          "warum": "Deeskalationshoffnung nach dem Iran-Votum des Repräsentantenhauses, mehr Tanker in Hormus und Nachfragesorgen drücken Öl auf den tiefsten Stand seit August.",
+          "quelle": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html",
+          "zeit": "11.12., 16:36",
+          "medien": [
+            "Yahoo Finance"
+          ]
+        },
+        {
+          "tag": "Börse",
+          "titel": "Wall Street bricht um rund 3 % ein – Dow −1.587 Punkte, S&P 500 bei 7.047, VIX 26",
+          "warum": "Zweiter 3-%-Einbruch binnen drei Wochen: Fed-Signale, hartnäckige Kerninflation und KI-Finanzierungssorgen treffen zusammen, alle elf Sektoren im Minus.",
+          "quelle": "AP",
+          "url": "https://www.washingtonpost.com/business/2026/12/10/stock-indexes-tumble-3-amid-concerns-about-inflation-ai/",
+          "zeit": "10.12.",
+          "medien": [
+            "AP",
+            "Reuters",
+            "Washington Post",
+            "CNBC"
+          ]
+        },
+        {
+          "tag": "Asien",
+          "titel": "Nikkei und Kospi fallen je 3 %, Taiwan fast 4 % – Europas Futures 1 % im Minus",
+          "warum": "Der US-Ausverkauf schwappt nach Asien; für den DAX deutet das auf einen schwachen Wochenausklang.",
+          "quelle": "Reuters",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/stocks-slide-on-ai-financing-worries",
+          "zeit": "11.12., 03:11",
+          "medien": [
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "Devisen",
+          "titel": "Dollar-Index auf höchstem Stand seit März 2025 – Euro fällt unter 1,08 $, Yen bei 161,5",
+          "warum": "Der Zinsvorsprung der USA wächst nach der Fed-Erhöhung; in Tokio steigt das Interventionsrisiko.",
+          "quelle": "Reuters",
+          "url": "https://www.brecorder.com/news/40453126/dollar-strengthens-as-higher-us-rates-support-gains",
+          "zeit": "11.12., 02:33",
+          "medien": [
+            "Reuters"
+          ]
+        },
         {
           "tag": "Konjunktur",
           "titel": "Britische Wirtschaft stagniert im Oktober – BIP 0,0 % statt erwarteter +0,1 %",
@@ -4319,67 +4294,6 @@
           "zeit": "10.12., 10:49",
           "medien": [
             "dpa-AFX"
-          ]
-        },
-        {
-          "tag": "Börse",
-          "titel": "DAX schließt 1,4 % tiefer bei 25.605 Punkten – Zins- und KI-Sorgen, SAP −3,4 %",
-          "warum": "Fed-Chef Warsh stellt zwei weitere Erhöhungen in Aussicht, Nvidia warnt vor Strafen und Nscale pausiert ein US-Rechenzentrum – die erhoffte Jahresend-Rally bleibt aus.",
-          "quelle": "dpa-AFX",
-          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-16112557",
-          "zeit": "10.12.",
-          "medien": [
-            "dpa-AFX",
-            "Onvista"
-          ]
-        },
-        {
-          "tag": "KI",
-          "titel": "Nvidia warnt im Quartalsbericht vor Finanzierungsproblemen der Neocloud-Partner",
-          "warum": "Erste offizielle Warnung des Marktführers zum Kapitalrisiko im KI-Ausbau.",
-          "quelle": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-          "zeit": "10.12., 15:58",
-          "medien": [
-            "TechCrunch"
-          ]
-        },
-        {
-          "tag": "Konjunktur",
-          "titel": "Morgan Stanley und Barclays erwarten 2027 mindestens zwei Fed-Erhöhungen",
-          "warum": "Banken heben nach dem Dot-Plot ihre Zinsprognosen an.",
-          "quelle": "Reuters",
-          "url": "https://www.washingtonpost.com/business/2026/12/10/stock-indexes-tumble-3-amid-concerns-about-inflation-ai/",
-          "zeit": "10.12.",
-          "medien": [
-            "Reuters",
-            "AP"
-          ]
-        },
-        {
-          "tag": "Geldpolitik",
-          "titel": "Trump: Die Fed hat die „Inflations-Yips“ und will die Wirtschaft „killen“",
-          "warum": "Offene Konfrontation mit dem eigenen Kandidaten Warsh – Risiko für die Wahrnehmung der Fed-Unabhängigkeit.",
-          "quelle": "Forbes",
-          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/09/trump-says-fed-has-inflation-yips-after-defying-him-on-interest-rate-hike/",
-          "zeit": "09.12., 22:47",
-          "medien": [
-            "Forbes",
-            "Bloomberg",
-            "Time",
-            "Washington Post"
-          ]
-        },
-        {
-          "tag": "Märkte",
-          "titel": "Asien: Erleichterungsrally nach der Fed – Kospi zeitweise +3,5 %, Yen bei 161 je Dollar",
-          "warum": "Chipwerte ziehen nach Broadcom und Nvidia an; der schwache Yen erhöht den Druck auf die Bank of Japan vor dem 18.12.",
-          "quelle": "Reuters",
-          "url": "https://ca.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5005674",
-          "zeit": "10.12., 02:26",
-          "medien": [
-            "Reuters",
-            "Bloomberg"
           ]
         }
       ]
@@ -5064,8 +4978,57 @@
       ]
     },
     "welt": {
-      "lage": "Israel hat mit Eisenkot einen neuen Ministerpräsidenten, Putin bekräftigt seine Kriegsziele im Donbas, am Golf weiten sich die Kämpfe auf den Jemen aus. In Südkorea eskaliert der Streit zwischen Parlament und Justiz.",
+      "lage": "Russland und die Ukraine sollen über Weihnachten und Neujahr kurz die Waffen ruhen lassen und 3.404 Gefangene tauschen, doch die Angriffe gehen weiter (25 Tote in Saporischschja). Am Golf eskaliert der Krieg zwischen Saudi-Arabien und den Houthis, Israel hat mit Eisenkot einen neuen Regierungschef.",
       "meldungen": [
+        {
+          "tag": "Jemen",
+          "titel": "Houthis erklären Dschidda zum legitimen Ziel und fordern Räumung von Riads Finanztürmen",
+          "warum": "Bedroht die Rotmeer-Ausweichroute für saudisches Öl; Kronprinz bin Salman sagt G20-Teilnahme ab, Koalition fängt Drohne ab.",
+          "quelle": "Reuters",
+          "url": "https://www.brecorder.com/news/40453185/yemens-houthis-threaten-saudi-arabias-jeddah-port-urge-immediate-evacuation",
+          "zeit": "11.12., 14:03",
+          "medien": [
+            "Reuters",
+            "Gulf News"
+          ]
+        },
+        {
+          "tag": "Russland",
+          "titel": "Putin: Krieg endet erst nach Eroberung des gesamten Donbas – Ausbau in Kaliningrad angekündigt",
+          "warum": "Auf seiner Jahrespressekonferenz nennt Putin den Donbas „unausweichlich“ – das ISW erwartet keine ernsthaften Verhandlungen vor Frühjahr 2027.",
+          "quelle": "ABC News",
+          "url": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845",
+          "zeit": "10.12.",
+          "medien": [
+            "ABC News",
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "Jemen",
+          "titel": "Saudisch geführte Koalition bombardiert Sanaa und Hodeida nach Houthi-Treffer auf den Kingdom Tower",
+          "warum": "Der Golfkrieg weitet sich auf die saudisch-jemenitische Front aus; VAE und Frankreich verurteilen die Angriffe auf Riad.",
+          "quelle": "Gulf News",
+          "url": "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908",
+          "zeit": "10.12.",
+          "medien": [
+            "Gulf News",
+            "AP"
+          ]
+        },
+        {
+          "tag": "Ukraine",
+          "titel": "Ukraine, USA und Europäer stimmen Positionen für nächste Verhandlungsrunde ab – Rubio nennt Selenskyj „undankbar“",
+          "warum": "Arbeit an Sicherheitsgarantien und einem Wiederaufbauplan läuft, doch Washington sieht den Krieg „nicht kurz vor einer Lösung“.",
+          "quelle": "Reuters",
+          "url": "https://www.thestar.com.my/news/world/2026/12/10/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security-guarantees",
+          "zeit": "09.12., 21:19",
+          "medien": [
+            "Reuters",
+            "Al Jazeera",
+            "Politico"
+          ]
+        },
         {
           "tag": "Israel",
           "titel": "Netanjahu kündigt an, die Regierung Eisenkot schnell zu stürzen",
@@ -5112,61 +5075,23 @@
           "medien": [
             "Reuters"
           ]
-        },
-        {
-          "tag": "Ukraine",
-          "titel": "Kreml: Keine neuen Dreiergespräche mit USA und Ukraine vor Jahresende",
-          "warum": "Peskow sieht „keine konkreten Vereinbarungen vor Neujahr“ und warnt Deutschland vor Hilfe bei der Zielauswahl in Russland.",
-          "quelle": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/92289",
-          "zeit": "07.12.",
-          "medien": [
-            "Kyiv Post",
-            "Reuters"
-          ]
-        },
-        {
-          "tag": "Israel",
-          "titel": "Eisenkot bildet Regierung ohne Netanjahu – Minderheitskabinett mit 46 Abgeordneten, Vertrauensvotum bis Sonntag",
-          "warum": "Jaschar, Jesch Atid, Jisrael Beitenu und Demokraten wollen die 19-jährige Ära Netanjahu beenden; die Mehrheit hängt an Enthaltungen.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
-          "zeit": "07.12.",
-          "medien": [
-            "Al Jazeera",
-            "NBC News",
-            "Wall Street Journal"
-          ]
-        },
-        {
-          "tag": "Jemen",
-          "titel": "Houthis treffen erstmals Riads Faisaliah-Turm und ein Kraftwerk auf Farasan",
-          "warum": "Die Angriffe auf saudischem Boden zeigen, dass der Krieg am Golf auf Saudi-Arabien übergreift; Verletzte gab es laut saudischer Seite nicht.",
-          "quelle": "AFP",
-          "url": "https://www.24newshd.tv/07-Dec-2026/houthis-strike-saudi-skyscraper-red-sea-power-plant",
-          "zeit": "07.12., 04:26",
-          "medien": [
-            "AFP",
-            "Middle East Eye"
-          ]
-        },
-        {
-          "tag": "Ukraine",
-          "titel": "Europa einigt sich auf Rahmen für Friedensgespräche – Sanktionen nur schrittweise und mit „Snapback“ lockern",
-          "warum": "Die Verbündeten wollen Arbeitsgruppen zu Gebieten, Waffenruhe und Sicherheitsgarantien; Russland hat dem Format noch nicht zugestimmt.",
-          "quelle": "Kyiv Independent",
-          "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/",
-          "zeit": "07.12., 02:51",
-          "medien": [
-            "Kyiv Independent",
-            "Politico"
-          ]
         }
       ]
     },
     "usa": {
-      "lage": "Der Senat soll heute den Übergangshaushalt bis 19. März beschließen und den Shutdown abwenden. Nvidia-Chef Huang musste sich vor dem Geheimdienstausschuss erklären, Trump lehnt einen Truppenabzug aus dem Iran-Krieg ab.",
+      "lage": "Der Shutdown ist abgewendet, der Senat billigte den Übergangshaushalt bis 19. März mit 82:14. Trump verkündet Feiertags-Waffenruhen in der Ukraine, im Kongress wächst der Widerstand gegen den Iran-Krieg. Vor der Weihnachtspause stehen NDAA und Gesundheitspaket an.",
       "meldungen": [
+        {
+          "tag": "Sicherheit",
+          "titel": "FBI-Hack durch ShinyHunters traf mehr als 100.000 Menschen, darunter Richter und Weißes Haus",
+          "warum": "Laut dem Demokraten Raskin betrifft der Datenabfluss alle drei Staatsgewalten.",
+          "quelle": "Reuters",
+          "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+          "zeit": "10.12.",
+          "medien": [
+            "Reuters"
+          ]
+        },
         {
           "tag": "Fed",
           "titel": "Fed erhöht trotz Trumps Druck – Trump: Die Notenbank will „die Wirtschaft killen“",
@@ -5260,25 +5185,25 @@
             "Washington Examiner",
             "The Hill"
           ]
-        },
-        {
-          "tag": "Supreme Court",
-          "titel": "Supreme Court verhandelt heute über Arizonas Nachweis der Staatsbürgerschaft bei der Wählerregistrierung",
-          "warum": "Es geht auch darum, ob Staaten mutmaßliche Nicht-Staatsbürger in den 90 Tagen vor einer Bundeswahl aus den Listen streichen dürfen – wichtig für 2028.",
-          "quelle": "SCOTUSblog",
-          "url": "https://scotusblog.com/2026/12/justices-to-consider-voting-requirements-in-arizona/",
-          "zeit": "04.12.",
-          "medien": [
-            "Fox News",
-            "Bloomberg",
-            "PBS"
-          ]
         }
       ]
     },
     "deutschland": {
-      "lage": "Nach der Wahl des ersten AfD-Ministerpräsidenten in Sachsen-Anhalt steht die Koalition unter Druck; im Bundestag beschloss sie mit Grünen und Linken die Widerspruchslösung bei der Organspende. Heute folgen EEG-Novelle und Netzpaket.",
+      "lage": "Der Bundestag hat vor der Weihnachtspause Wohngeldreform, Spritpreisdeckel, Pflege-Sparpaket und EEG-Novelle beschlossen; der Bundesrat entscheidet am 18.12. Politisch überschattet die Wahl des ersten AfD-Ministerpräsidenten Siegmund in Sachsen-Anhalt die Koalition.",
       "meldungen": [
+        {
+          "tag": "Sachsen-Anhalt",
+          "titel": "CDU leitet Parteiausschluss gegen Mike Mohring ein – er soll Staatssekretär unter Siegmund werden",
+          "warum": "Der Bundesvorstand entschied einstimmig; Siegmund stellte sein Kabinett mit AfD-Ministern für Inneres und Soziales vor. Am Abend protestierten Hunderte in Magdeburg.",
+          "quelle": "Volksstimme",
+          "url": "https://www.volksstimme.de/panorama/cdu-leitet-parteiausschluss-mohrings-ein-4370622",
+          "zeit": "08.12., 20:37",
+          "medien": [
+            "dpa",
+            "ZDFheute",
+            "Volksstimme"
+          ]
+        },
         {
           "tag": "Energie",
           "titel": "Koalition einigt sich auf EEG-Novelle und Netzpaket – Bundestag soll noch diese Woche abstimmen",
@@ -5363,18 +5288,6 @@
           "medien": [
             "t-online",
             "dpa"
-          ]
-        },
-        {
-          "tag": "Sachsen-Anhalt",
-          "titel": "Sepp Müller neuer CDU-Landeschef – drei Tage vor der Wahl, bei der die AfD den Ministerpräsidenten stellen könnte",
-          "warum": "Müller setzte sich mit 53,1 % knapp gegen Artjom Pusch durch; Siegmund fehlen für die ersten beiden Wahlgänge drei Stimmen, die CDU will dann den Saal verlassen.",
-          "quelle": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/sepp-mueller-cdu-vorsitz-sachsen-anhalt-100.html",
-          "zeit": "05.12., 14:21",
-          "medien": [
-            "ZDFheute",
-            "Volksstimme"
           ]
         }
       ]
@@ -5556,7 +5469,7 @@
       ]
     },
     "konflikte": {
-      "lage": "Am Golf bleibt Hormus vermint und blockiert, die Front zwischen Saudi-Arabien und den Houthis eskaliert. In der Ukraine setzt Putin auf einen Winter-Zermürbungskrieg, im Sudan wechseln Orte in Kordofan mehrfach den Besitzer.",
+      "lage": "In der Ukraine sollen Feiertags-Waffenruhen und ein großer Gefangenenaustausch erstmals seit Monaten Bewegung bringen, die Angriffe gehen aber weiter. Am Golf bleibt Hormus vermint, der Krieg zwischen Saudi-Arabien und den Houthis eskaliert. Im Sudan wechseln Orte in Kordofan mehrfach den Besitzer.",
       "meldungen": [
         {
           "tag": "Golf",
@@ -6175,7 +6088,7 @@
       ]
     },
     "energie_oel": {
-      "lage": "Brent ist unter 90 $ gerutscht, weil die US-Lager wachsen und der Dollar steigt; Banken senken ihre Prognosen. Heute legt die IEA ihren Monatsbericht vor.",
+      "lage": "Brent ist in einer Woche um 7,5 % auf 84,77 $ gefallen, weil Deeskalationshoffnungen und steigende US-Lager die Kriegsprämie abbauen. Die IEA sieht 2027 weiter ein Überangebot (2,5 Mio. Barrel/Tag); am Montag legt die OPEC ihren Monatsbericht vor.",
       "meldungen": [
         {
           "tag": "Prognose",
@@ -6601,6 +6514,18 @@
       "lage": "Öl fällt trotz Hormus, weil der Markt ein Überangebot erwartet; Gas ist wegen leerer Speicher, Kälte und der Katar-Force-Majeure teuer. Der CO₂-Preis hat nach einem scharfen Wochenverlust wieder angezogen.",
       "meldungen": [
         {
+          "tag": "Hormus",
+          "titel": "Tanker läuft in Hormus auf Mine – Katar meldet 8,8 Mrd. $ Defizit",
+          "warum": "Golfexporte bleiben gestört, auch wenn Reedereien sich angepasst haben.",
+          "quelle": "Gulf News",
+          "url": "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908",
+          "zeit": "10.12.",
+          "medien": [
+            "Gulf News",
+            "Al Jazeera"
+          ]
+        },
+        {
           "tag": "Wind",
           "titel": "Vestas stürzt um rund 15 % ab – zweiter Rotorblattbruch einer V236-Turbine binnen fünf Monaten",
           "warum": "Betroffen ist der niederländische Offshore-Park Hollandse Kust West; im Juli war es He Dreiht in Deutschland.",
@@ -6685,19 +6610,6 @@
           "medien": [
             "Tradingpedia",
             "Bloomberg"
-          ]
-        },
-        {
-          "tag": "Öl",
-          "titel": "Senats-Demokraten wollen Mittel für Offensiveinsätze gegen Iran sperren",
-          "warum": "Ein Ende der Kriegsfinanzierung könnte die Blockade langfristig infrage stellen.",
-          "quelle": "Military.com",
-          "url": "https://www.military.com/new-congressional-defense-bill-amendment-would-cut-off-iran-war-funding-and-trumps-war-machine",
-          "zeit": "02.12.",
-          "medien": [
-            "Military.com",
-            "CNBC",
-            "Yahoo News"
           ]
         }
       ]
@@ -6936,7 +6848,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 11.12., 17:03 Uhr",
+    "stand": "Stand 12.12., 05:11 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7072,8 +6984,44 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Putin erklärte auf seiner Jahrespressekonferenz die Eroberung des gesamten Donbas für „unausweichlich“ und will erst danach über ein Kriegsende reden. Generalstabschef Gerassimow behauptet die Einnahme von Orichiw, was das ISW als durch keine Belege gedeckt bewertet; real rückten russische Truppen zuletzt im Norden der Region Charkiw vor, beide Seiten östlich von Slowjansk. Die nächtlichen Drohnen- und Raketenangriffe gehen weiter (76 Drohnen in der Nacht zum 9.12.).",
+        "lage": "Putin hat Feiertags-Waffenruhen vom 31.12. bis 2.1. und vom 6. bis 8.1. zugestimmt, Kiew unterstützt sie und schlägt zusätzlich 24.–26.12. vor; am 15./16.12. sollen 3.404 Gefangene getauscht werden. Militärisch bleibt die Front weitgehend statisch, Moskau beansprucht weiter den gesamten Donbas. Die Luft- und Drohnenangriffe gehen weiter: In Saporischschja starben am 11.12. mindestens 25 Menschen bei Treffern auf zwei Busse, in Kiew tötete eine Autobombe einen Brigadegeneral.",
         "meldungen": [
+          {
+            "tag": "Diplomatie",
+            "titel": "Feiertags-Waffenruhen vereinbart – Austausch von 3.404 Gefangenen geplant",
+            "warum": "Erstes konkretes Ergebnis der US-Vermittlung seit Monaten.",
+            "quelle": "Kyiv Post",
+            "url": "https://kyivpost.com/post/92758",
+            "zeit": "11.12.",
+            "medien": [
+              "Kyiv Post",
+              "AFP",
+              "The Hill"
+            ]
+          },
+          {
+            "tag": "Luftkrieg",
+            "titel": "25 Tote bei russischen Angriffen auf zwei Busse in Saporischschja",
+            "warum": "Die Region bleibt Hauptziel; Selenskyj spricht von gezieltem Angriff.",
+            "quelle": "AFP",
+            "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892",
+            "zeit": "12.12.",
+            "medien": [
+              "AFP",
+              "Kyiv Post"
+            ]
+          },
+          {
+            "tag": "Anschlag",
+            "titel": "Autobombe in Kiew tötet Brigadegeneral Sirtschenko und drei weitere Menschen",
+            "warum": "Kiew macht Russland verantwortlich; Geheimdienst ermittelt.",
+            "quelle": "CNN",
+            "url": "https://westfaironline.com/world-news/u-s-and-world-news-for-dec-11-4/",
+            "zeit": "11.12.",
+            "medien": [
+              "CNN"
+            ]
+          },
           {
             "tag": "Russland",
             "titel": "Putin: Krieg endet erst nach Eroberung des gesamten Donbas",
@@ -7096,42 +7044,6 @@
             "medien": [
               "Kyiv Post"
             ]
-          },
-          {
-            "tag": "Diplomatie",
-            "titel": "Ukraine, USA und Europäer stimmen Positionen für nächste Gesprächsrunde ab",
-            "warum": "Sicherheitsgarantien und ein Wiederaufbauplan werden ausgearbeitet; ein großer Gefangenenaustausch soll bis Weihnachten stehen.",
-            "quelle": "Reuters",
-            "url": "https://www.thestar.com.my/news/world/2026/12/10/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security-guarantees",
-            "zeit": "09.12., 21:19",
-            "medien": [
-              "Reuters",
-              "Al Jazeera"
-            ]
-          },
-          {
-            "tag": "Luftkrieg",
-            "titel": "Russland meldet „massiven“ Angriff auf Rüstungsbetriebe bei Kiew und das Stahlwerk Saporischstal",
-            "warum": "Ukraine fehlen Patriot-Abfangraketen; die USA wollen bis Weihnachten einen großen Gefangenenaustausch.",
-            "quelle": "AP",
-            "url": "https://www.wsls.com/news/world/2026/12/09/russia-hammers-2-ukrainian-regions-as-us-mediators-seek-a-prisoner-swap-by-christmas/",
-            "zeit": "09.12.",
-            "medien": [
-              "AP",
-              "Reuters"
-            ]
-          },
-          {
-            "tag": "Ukraine",
-            "titel": "Putin will ganz Saporischschja und den Rest von Donezk einnehmen – Gespräche USA, Europa und Ukraine ohne Russland",
-            "warum": "Generalstabschef Gerassimow meldet Truppen kurz vor der Stadt Saporischschja; parallel beraten Ukraine, USA und Europa laut Budanow heute über ein Kriegsende.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
-            "zeit": "09.12.",
-            "medien": [
-              "Al Jazeera",
-              "AP"
-            ]
           }
         ]
       },
@@ -7141,8 +7053,32 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Iran hält die Straße von Hormus für nicht genehmigte Routen gesperrt; am 10.12. lief erneut ein Tanker im Osten der Meerenge auf eine Mine und brannte. US-Zentralkommando-Chef Cooper erklärt, die USA setzten die Blockade gegen Iran durch und hielten die Straße offen; Teheran hält ein Abkommen für unwahrscheinlich. Die Houthis greifen Saudi-Arabien an (Kingdom Tower in Riad) und drohen nun dem Hafen Dschidda und Riads Finanzviertel; die saudisch geführte Koalition bombardiert Ziele im Jemen. Brent fällt dennoch auf rund 82 $.",
+        "lage": "Iran hält die Straße von Hormus für nicht genehmigte Routen gesperrt, Minen treffen weiter Tanker; die USA setzen ihre Blockade iranischer Häfen durch. Zugleich wächst in Washington der Widerstand gegen den Krieg (War-Powers-Votum 213:208), Israel regiert mit Eisenkot eine neue Regierung. Die Houthis feuerten in der Nacht zum 12.12. erneut zwei Raketen auf Riad (abgefangen); saudische Luftangriffe im Jemen sollen über 50 Menschen getötet haben. Brent fiel in der Woche um 7,5 % auf 84,77 $.",
         "meldungen": [
+          {
+            "tag": "Saudi-Arabien",
+            "titel": "Koalition fängt zwei Houthi-Raketen auf Riad ab – über 50 Tote im Jemen",
+            "warum": "Die Houthis hatten die Räumung von Riads Finanzviertel und des Hafens Dschidda verlangt.",
+            "quelle": "AFP",
+            "url": "https://www.malaymail.com/news/world/2026/12/12/saudi-led-coalition-shoots-down-two-houthi-missiles-targeting-riyadh/246894",
+            "zeit": "12.12.",
+            "medien": [
+              "AFP",
+              "Al Jazeera"
+            ]
+          },
+          {
+            "tag": "Jemen",
+            "titel": "Kämpfe um belagertes Taiz eskalieren – mehr als 100 Tote",
+            "warum": "Die Front im Jemen weitet sich seit Juli wieder aus.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
+            "zeit": "12.12.",
+            "medien": [
+              "Al Jazeera",
+              "AFP"
+            ]
+          },
           {
             "tag": "Jemen",
             "titel": "Houthis erklären Dschidda zum legitimen Ziel und fordern Räumung von Riads Finanztürmen",
@@ -7178,29 +7114,6 @@
             "medien": [
               "Gulf News",
               "Al Jazeera"
-            ]
-          },
-          {
-            "tag": "Jemen",
-            "titel": "Saudisch geführte Koalition bombardiert Sanaa, Hodeida und Taiz nach Houthi-Angriffen auf Riad",
-            "warum": "Der Krieg weitet sich auf die saudisch-jemenitische Front aus.",
-            "quelle": "Gulf News",
-            "url": "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908",
-            "zeit": "10.12.",
-            "medien": [
-              "Gulf News",
-              "AP"
-            ]
-          },
-          {
-            "tag": "Golf",
-            "titel": "Katar meldet 8,8 Mrd. $ Haushaltsdefizit für neun Monate wegen Hormus-Störungen",
-            "warum": "Zeigt die wirtschaftlichen Kosten der Blockade für die Golfstaaten.",
-            "quelle": "Gulf News",
-            "url": "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908",
-            "zeit": "10.12.",
-            "medien": [
-              "Gulf News"
             ]
           }
         ]
@@ -7400,8 +7313,8 @@
       }
     ],
     "front": {
-      "stand": "ISW-Bewertung vom 09.12.",
-      "lage": "Das ISW meldet für den 9.12. russische Vorstöße im Norden der Region Charkiw und Geländegewinne beider Seiten östlich von Slowjansk. Gerassimows Behauptungen, Orichiw sei eingenommen und russische Truppen stünden zwei Kilometer vor Saporischschja, decken sich laut ISW mit keinen verfügbaren Belegen. Insgesamt bleibt die Front im Winter weitgehend statisch.",
+      "stand": "12.12.",
+      "lage": "Laut ISW gewann Russland 2026 deutlich weniger Gelände, als Moskau behauptet; Gerassimows Angaben zur Einnahme von Orichiw und zur Nähe zu Saporischschja sind durch keine Belege gedeckt (russische Truppen stehen laut Al Jazeera rund 4,5 km vor Orichiw). Zuletzt gab es russische Vorstöße im Norden der Region Charkiw und Geländegewinne beider Seiten östlich von Slowjansk; im Winter bleibt die Front weitgehend statisch.",
       "punkte": [
         {
           "tag": "RU-Vorstoß",
@@ -7473,6 +7386,30 @@
     },
     "diplomatie": [
       {
+        "tag": "Ukraine",
+        "titel": "Putin, Selenskyj und Trump billigen Feiertags-Waffenruhen",
+        "warum": "Feuerpausen zum Jahreswechsel und orthodoxen Weihnachten; Kiew will auch 24.–26.12.",
+        "quelle": "Kyiv Post",
+        "url": "https://kyivpost.com/post/92758",
+        "zeit": "11.12.",
+        "medien": [
+          "Kyiv Post",
+          "AFP",
+          "The Hill"
+        ]
+      },
+      {
+        "tag": "Sanktionen",
+        "titel": "EU einigt sich auf 22. Sanktionspaket gegen Russland",
+        "warum": "Verlängerung künftig für drei Jahre statt sechs Monate.",
+        "quelle": "Kyiv Post",
+        "url": "https://kyivpost.com/post/92758",
+        "zeit": "11.12.",
+        "medien": [
+          "Kyiv Post"
+        ]
+      },
+      {
         "tag": "Israel",
         "titel": "Eisenkot vereidigt – neue Regierung will Iran an Atomwaffen hindern, sieht aber keinen Bedarf für neue Angriffe",
         "warum": "Könnte den Gaza- und Iran-Kurs Israels neu ausrichten.",
@@ -7506,30 +7443,6 @@
         "zeit": "10.12.",
         "medien": [
           "Gulf News"
-        ]
-      },
-      {
-        "tag": "Ukraine",
-        "titel": "USA drängen auf großen Gefangenenaustausch bis Weihnachten – Moskau: keine Verständigung über neue Gespräche",
-        "warum": "Militärs aus USA, Europa, Ukraine und NATO beraten diese Woche in Brüssel über Sicherheitsgarantien.",
-        "quelle": "AP",
-        "url": "https://www.wsls.com/news/world/2026/12/09/russia-hammers-2-ukrainian-regions-as-us-mediators-seek-a-prisoner-swap-by-christmas/",
-        "zeit": "09.12.",
-        "medien": [
-          "AP",
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Ukraine",
-        "titel": "Kreml: Ruttes Nein zum NATO-Rückzug aus Osteuropa erschwert Frieden – ISW sieht keine Kompromissbereitschaft",
-        "warum": "Moskau knüpft ein Kriegsende an eine neue europäische Sicherheitsordnung nach eigenen Vorstellungen.",
-        "quelle": "ISW",
-        "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-8-2026",
-        "zeit": "08.12.",
-        "medien": [
-          "ISW",
-          "Kyiv Independent"
         ]
       }
     ],
@@ -7595,7 +7508,7 @@
       }
     ],
     "markt": {
-      "lage": "Brent schloss am Mittwoch bei 89,70 $ (tiefster Stand seit über zwei Wochen), weil hohe US-Lagerzuwächse die Minengefahr in Hormus überwiegen; Goldman sieht die Golfexporte im November bei 88 % des Niveaus von 2025. Der TTF-Gaspreis hält sich bei rund 76,70 €/MWh, der starke Dollar belastet Gold und Rohstoffe.",
+      "lage": "Brent schloss am Freitag bei 84,77 $ (Woche −7,5 %), WTI bei 77,20 $ – tiefster Stand seit August, weil die Hoffnung auf Deeskalation im Iran-Krieg die Risikoprämie abbaut, obwohl die Houthis Riad und Dschidda bedrohen. Der TTF-Gaspreis liegt bei rund 77 €/MWh nahe dem Zweimonatstief; der starke Dollar und hohe Realzinsen bremsen Gold (rund 3.750 $).",
       "routen": [
         {
           "route": "Straße von Hormus",
@@ -7704,99 +7617,184 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "11.12., 18:03 Uhr",
+    "stand": "12.12., 05:11 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
-        "text": "Die Wall Street erholt sich nach dem 3-%-Einbruch: Am Mittag (New York) liegen S&P 500 (rund 7.120) um 1,1 % und Nasdaq um 1,6 % im Plus, Chipwerte holen auf, weil der Ölpreiseinbruch die Zinssorgen dämpft; die 10-jährige US-Rendite sinkt auf 4,87 %. Der DAX ging mit rund 25.190 Punkten (−1,6 %) aus dem Handel, Wochenminus rund 3 %.",
+        "text": "Turbulente Woche beendet: Der S&P 500 schloss Freitag 0,3 % höher bei 7.066 Punkten, liegt aber 3,2 % unter Vorwoche; die Nasdaq (+1,1 %) erholte sich dank Chipwerten, der Dow fiel 0,3 %, der VIX sank um 11 % auf 23,3. Der DAX beendete die Woche mit rund 25.190 Punkten und etwa 3 % Minus.",
         "quelle": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
       },
       {
         "tag": "Energie",
-        "text": "Öl bricht ein: Brent fällt um mehr als 6 % auf rund 82 $, WTI um fast 7 % auf 76 $ – tiefster Stand seit August, weil das Iran-Votum des US-Repräsentantenhauses (213:208) auf Deeskalation hoffen lässt und wieder mehr Tanker Hormus passieren; die Houthi-Drohung gegen Dschidda und Riads Bankenviertel ignoriert der Markt.",
-        "quelle": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html"
+        "text": "Ölpreise mit Wochenminus von über 7 %: Brent schloss bei 84,77 $ (−6,0 %), WTI bei 77,20 $ (−5,8 %) – tiefster Stand seit August, weil das Iran-Votum im US-Repräsentantenhaus, Israels Regierungswechsel und wachsende US-Lager die Kriegsprämie abbauen; am Montag (11:00 Uhr) folgt der OPEC-Monatsbericht.",
+        "quelle": "EnergyNow",
+        "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
       },
       {
-        "tag": "Unternehmen",
-        "text": "KI-Finanzierungsangst: Nscale stoppt den Bau seines 8-GW-Rechenzentrums in West Virginia (u. a. für Anthropic), Nvidia (bis 9,5 Mrd. $ Garantien für Neoclouds) fiel gestern 5,5 % – vorbörslich erholen sich Chipwerte (Micron +3,5 %, Nvidia +1,3 %); Oracle (Montag nachbörslich) wird zum nächsten Test.",
-        "quelle": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
-      },
-      {
-        "tag": "Devisen",
-        "text": "Der Dollar-Index steigt auf 105,35, den höchsten Stand seit März 2025, der Euro fällt unter 1,08 $ und der Yen auf 161,5 je Dollar – Futures sehen die nächste Fed-Erhöhung am 27. Januar zu 76 %; heute Abend (20:00 und 20:15 Uhr) sprechen die Fed-Gouverneure Waller und Cook.",
+        "tag": "Zinsen",
+        "text": "Fed-Gouverneur Waller nannte die Projektionen mit zwei bis drei weiteren Erhöhungen 2027 „ein sehr falkenhaftes Signal“ und unterstützte deshalb nur +25 bp; Futures sehen die nächste Erhöhung am 27. Januar weiter als wahrscheinlich, die 10-jährige US-Rendite fiel auf 4,88 %.",
         "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40453126/dollar-strengthens-as-higher-us-rates-support-gains"
+        "url": "https://finance.yahoo.com/economy/policy/articles/feds-waller-says-supported-quarter-202558530.html"
+      },
+      {
+        "tag": "Konflikte",
+        "text": "Putin hat laut Trump und Kreml Feiertags-Waffenruhen zugestimmt (31.12.–2.1. und 6.–8.1.), Selenskyj unterstützt sie und schlägt zusätzlich 24.–26.12. vor; dazu soll am 15./16.12. der größte Gefangenenaustausch des Kriegs (3.404 Soldaten) laufen – am selben Tag tötete Russland in Saporischschja 25 Menschen in zwei Bussen.",
+        "quelle": "Kyiv Post",
+        "url": "https://kyivpost.com/post/92758"
       },
       {
         "tag": "Politik",
-        "text": "Heute um Mitternacht Ortszeit (Samstag 6:00 Uhr MEZ) läuft die US-Finanzierung aus: Der Senat stimmt heute über den Übergangshaushalt des Hauses bis 19. März ab, die Demokraten signalisieren Zustimmung – Iran-Kriegsgeld (über 200 Mrd. $), Verteidigungs- und Agrargesetz bleiben draußen.",
-        "quelle": "MeriTalk",
-        "url": "https://www.meritalk.com/articles/senate-turns-to-house-passed-funding-bill-as-shutdown-deadline-looms/"
+        "text": "Shutdown abgewendet: Der US-Senat billigte den Übergangshaushalt des Hauses am Freitagabend mit 82:14, die Bundesbehörden sind bis 19. März finanziert; Iran-Kriegsgeld und die Pentagon-Aufstockung blieben draußen. Nächste Woche: G20-Gipfel in Miami (14./15.12.) und die Notenbank-Woche mit EZB, BoE und BoJ.",
+        "quelle": "Roll Call",
+        "url": "https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown"
       }
     ],
     "details": [
       {
         "tag": "Märkte",
-        "titel": "Ausverkauf von der Wall Street bis Asien",
-        "text": "Die US-Börsen erlebten am Donnerstag den zweiten Einbruch um rund 3 % binnen drei Wochen: Der Dow verlor 1.587 Punkte (−3,13 %) auf 49.148,59, der S&P 500 2,91 % auf 7.046,57 und die Nasdaq 3,03 % auf 23.334,34. Alle elf S&P-Sektoren schlossen im Minus, Technologie (−3,8 %), Rohstoffe (−3,9 %) und Industrie (−3,6 %) am stärksten; Bankaktien liegen knapp 20 % unter ihrem Rekord. Der Volatilitätsindex VIX stieg auf 26,23, den höchsten Schluss seit Ende November.\n\nZusammen kamen drei Sorgen: die Fed, die nach der Erhöhung auf 4,00–4,25 % weitere Schritte signalisiert, eine hartnäckige Kerninflation von 2,9 % und Zweifel an der Finanzierung des KI-Ausbaus. Hinzu kommt steuerlich motiviertes Verkaufen zum Jahresende. In Asien fielen Nikkei und Kospi heute früh je rund 3 %, Taiwan fast 4 %; europäische Futures notieren 1 % tiefer.\n\nFür den DAX, der am Donnerstag schon 1,4 % auf 25.605 Punkte verlor und unter mehrere Chartlinien fiel, deutet das auf einen schwachen Wochenausklang. Positiv: Staatsanleihen sind als sicherer Hafen gefragt, die zehnjährige US-Rendite sank auf 4,91 %.\n\nAm Freitagmorgen setzte sich der Ausverkauf fort: Der Nikkei 225 verlor rund 3,4 %, Kospi und Taiex je etwa 5 %, CSI 300 und Hang Seng weniger als 1 %. Zum Xetra-Start fiel der DAX dann sogar um 2,0 % auf 25.087 Punkte, der MDax um 1,4 % auf 29.904, der Euro Stoxx 50 knapp 2 %; auf Wochensicht steht ein Minus von 3,2 %. In der ersten Handelsstunde rutschte der DAX dann unter 25.000 Punkte, zeitweise bis 24.950 (−2,6 %). Am stärksten verloren Infineon (−4,4 %), Siemens Energy (−4 %) und Hochtief (−2,7 %), im MDax Chipzulieferer wie Suss Microtec, Siltronic und Jenoptik mit bis zu gut 5 %; einziger nennenswerter Gewinner war Volkswagen (+0,6 %). Auf Wochensicht steuert der DAX auf rund −3,5 % zu. Nächste Unterstützung ist das Novembertief um 24.700, von dem aus die Erholung Ende November begann.\n\nAm frühen Nachmittag (14:21 Uhr) hatte sich der DAX deutlich vom Tagestief erholt und notierte bei 25.152 Punkten (−1,77 %), knapp über der 200-Tage-Linie; MDax −0,6 %, Euro Stoxx 50 −1,7 %. Deutsche Börse verlor nach einer Abstufung durch Kepler Cheuvreux 2,5 %, Infineon 2,6 %; Autowerte wie VW, BMW und Mercedes lagen vorn. Hilfe kommt aus den USA: Die Futures auf S&P 500 (+0,3 %) und Nasdaq 100 (+0,5 %) zeigen eine Stabilisierung an, Micron (+3,5 %), Broadcom und Nvidia erholen sich vorbörslich, während RH (−10 %) nach schwachen Zahlen fällt.\n\nZum Handelsende in Europa (17:30 Uhr) notierte der DAX bei rund 25.186 Punkten, 1,6 % unter dem Vortag und rund 3 % unter dem Wochenstart. An der Wall Street drehte die Stimmung derweil ins Plus: Bis zum Mittag New Yorker Zeit stiegen der S&P 500 um 1,1 % auf rund 7.122 Punkte, die Nasdaq um 1,6 % und der Dow um 0,7 %; Chipwerte machten einen Großteil der Donnerstagsverluste wett. Treiber ist der Ölpreis (WTI −6,4 % auf 76,7 $), der die Inflations- und Zinsangst bremst; die 10-jährige US-Rendite fiel auf 4,87 %.",
+        "titel": "Wochenbilanz: Wall Street erholt sich am Freitag nur teilweise",
+        "text": "Nach dem Einbruch vom Donnerstag (Dow −1.587 Punkte, S&P 500 −2,9 %) stabilisierten sich die US-Börsen zum Wochenschluss: Der S&P 500 schloss 0,28 % höher bei 7.066,17 Punkten, die Nasdaq stieg 1,09 % auf 23.587,96, der Dow verlor 0,31 % auf 48.993,88. Auf Wochensicht steht beim S&P 500 ein Minus von 3,16 %. Chipwerte erholten sich deutlich, Meta stieg rund 5 %, nachdem JPMorgan die Aktie zum Top-Internetwert 2027 erklärte; Nebius (−10 %) und Corning (−6 %) blieben dagegen unter Druck, GameStop brach nach der Ankündigung, bis zu 600 Mio. neue Aktien zu verkaufen, ein.\n\nDer VIX fiel um 11 % auf 23,3, liegt aber weiter über der Marke von 20, ab der Märkte als nervös gelten. Treiber der Woche waren die Fed-Erhöhung auf 4,00–4,25 % mit dem Signal weiterer Schritte, die hartnäckige Kerninflation und Zweifel an der Finanzierung des KI-Ausbaus (Nscale-Baustopp). Der DAX verlor am Freitag 1,6 % auf rund 25.190 Punkte und rund 3 % in der Woche.\n\nIn der neuen Woche stehen Oracle (Montag nachbörslich) als Test für die KI-Investitionen, die US-Einzelhandelsumsätze (Mittwoch) und vor allem die Notenbank-Entscheidungen von EZB, Bank of England (beide Donnerstag) und Bank of Japan (Freitag früh) an; dazu Micron und Nike am Donnerstagabend und der große Verfall am Freitag.",
         "wirkung": [
+          {
+            "markt": "S&P 500",
+            "richtung": "unsicher",
+            "warum": "Überzeugen Oracle und Micron mit Ausblick und Finanzierung, kann die Erholung weitergehen; enttäuschen sie, droht ein neuer Test der Tiefs vom Donnerstag."
+          },
           {
             "markt": "DAX",
             "richtung": "unsicher",
-            "warum": "Schluss bei rund 25.190 (−1,6 %) knapp über der 200-Tage-Linie; die Erholung an der Wall Street (S&P +1,1 %) spricht für einen festeren Start am Montag, kippt sie bis Handelsschluss, droht der Test des Novembertiefs um 24.700."
-          },
-          {
-            "markt": "US-Renditen 10 J.",
-            "richtung": "faellt",
-            "warum": "Fallender Ölpreis und Flucht in Anleihen drücken die Rendite auf 4,87 %, trotz der falkenhaften Fed."
+            "warum": "Erholte US-Techwerte und fallende Ölpreise stützen zum Wochenstart; eine EZB-Erhöhung am Donnerstag ist eingepreist, ein falkenhafter Ausblick würde belasten."
           },
           {
             "markt": "VIX",
-            "richtung": "steigt",
-            "warum": "Mit 26,2 auf dem höchsten Stand seit Ende November; Hexensabbat am 18.12. kann Schwankungen verstärken."
+            "richtung": "seitwaerts",
+            "warum": "Vor drei Notenbank-Entscheidungen und dem großen Verfall dürfte die Absicherungsnachfrage hoch bleiben."
           },
           {
-            "markt": "Gold",
+            "markt": "Chipwerte (SOX)",
             "richtung": "unsicher",
-            "warum": "Sicherer Hafen stützt, der starke Dollar bremst – überwiegt die Flucht aus Aktien: steigt; dominiert der Dollar: fällt."
+            "warum": "Micron (Konsens rund 38 $ EPS) am Donnerstag entscheidet, ob die Freitags-Erholung trägt."
           }
         ],
-        "quelle": "Handelsblatt",
-        "url": "https://handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-notiert-im-minus-oelpreis-faellt-deutlich/100277000.html",
-        "zeit": "11.12., 17:30"
+        "quelle": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html",
+        "zeit": "11.12."
       },
       {
         "tag": "Energie",
-        "titel": "Ölpreis bricht ein: Brent bei 82 $, tiefster Stand seit August",
-        "text": "Brent fiel am Freitagnachmittag um mehr als 6 % auf rund 82 $ je Barrel, WTI um fast 7 % auf rund 76 $ – den tiefsten Stand seit Anfang August. Händler setzen auf eine Deeskalation im Iran-Krieg, nachdem das US-Repräsentantenhaus mit 213:208 einen Abzug der US-Truppen ohne Kongress-Mandat verlangt hat; die Resolution geht nun an den Senat. Dazu passieren wieder etwas mehr Tanker die Straße von Hormus, und der KI-Ausverkauf an den Börsen schürt Sorgen um die Nachfrage. Schon am Vormittag lag Brent mit 87,11 $ auf dem tiefsten Stand seit August.\n\nDie Internationale Energieagentur senkte in ihrem Dezember-Bericht das erwartete Überangebot für 2027 deutlich, von 3,8 auf 2,5 Mio. Barrel pro Tag (rund 2,4 % der Nachfrage). Grund sind zunehmende Angriffe auf Tanker, Häfen und Anlagen, die die Erholung der Golf-Exporte bremsen, und ein Einbruch der russischen Förderung um fast 9 % im November. Die Houthi-Drohung gegen Dschidda, die Ausweichroute für saudisches Öl, preist der Markt bisher kaum ein.\n\nDer europäische Gaspreis TTF hält sich bei rund 77 €/MWh nahe dem Zweimonatstief, weil reichlich US-LNG nach Europa fließt.",
+        "titel": "Öl mit Wochenminus von über 7 % – Kriegsprämie schmilzt",
+        "text": "Brent (Februar) schloss am Freitag bei 84,77 $ je Barrel, ein Tagesminus von 6,0 % und ein Wochenminus von 7,5 %; WTI (Januar) fiel um 5,8 % auf 77,20 $ (Woche −7,2 %), den tiefsten Stand seit Anfang August. Der Markt preist eine Deeskalation am Golf ein: Das US-Repräsentantenhaus verlangte mit 213:208 einen Abzug aus dem Iran-Krieg ohne Kongressmandat, in Israel regiert seit Donnerstag Gadi Eisenkot, und mehr Tanker passieren die Straße von Hormus.\n\nDazu kommen fundamentale Faktoren: Die US-Rohöllager stiegen um 2,4 Mio. Barrel, die Benzinlager um 4,4 Mio.; die IEA rechnet für 2027 weiter mit einem Überangebot, wenn auch nur noch 2,5 statt 3,8 Mio. Barrel/Tag. Chinas Rohölimporte lagen in elf Monaten 14 % unter Vorjahr. Die Houthi-Drohungen gegen Dschidda und Riad sowie neue Raketen auf Riad in der Nacht ignoriert der Markt bislang.\n\nAm Montag um 11:00 Uhr folgt der OPEC-Monatsbericht. Für Verbraucher in Deutschland ist das Timing günstig: Der Tankrabatt läuft Ende Dezember aus, der Spritpreisdeckel soll ab 6. Januar greifen.",
         "wirkung": [
           {
             "markt": "Brent",
             "richtung": "unsicher",
-            "warum": "Deeskalationshoffnung und Nachfragesorgen drücken; ein Nein des Senats zum Iran-Votum oder ein Houthi-Treffer in Dschidda könnte die Prämie schnell zurückbringen."
+            "warum": "Hält die Hoffnung auf Deeskalation, ist weiterer Druck Richtung 80 $ möglich; ein Houthi-Treffer auf Dschidda oder neue Minenunfälle in Hormus würden die Prämie schnell zurückbringen."
           },
           {
-            "markt": "TTF-Gas",
-            "richtung": "seitwaerts",
-            "warum": "LNG-Zuflüsse gleichen den Speicherabbau aus, kaltes Wetter bleibt das Risiko."
-          },
-          {
-            "markt": "Lufthansa & Airlines",
-            "richtung": "steigt",
-            "warum": "Fallende Kerosinpreise entlasten die Kosten, die laut Fraport den Luftverkehr in Deutschland zuletzt stark belasteten."
-          },
-          {
-            "markt": "US-Renditen / Fed-Erhöhung 27.1.",
+            "markt": "Inflationserwartungen / US-Renditen",
             "richtung": "faellt",
-            "warum": "Billigeres Öl dämpft die Inflationserwartungen; die 10-jährige Rendite sinkt bereits auf 4,88 %."
+            "warum": "Billigeres Öl drückt die Gesamtinflation und nimmt etwas Druck von der Fed."
+          },
+          {
+            "markt": "Ölaktien (Shell, BP, Exxon)",
+            "richtung": "faellt",
+            "warum": "Der Wochenrückgang von über 7 % belastet die Gewinnerwartungen der Förderer."
+          },
+          {
+            "markt": "Fluggesellschaften (Lufthansa)",
+            "richtung": "steigt",
+            "warum": "Kerosin ist der größte variable Kostenblock; fallende Ölpreise entlasten die Margen."
           }
         ],
-        "quelle": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html",
-        "zeit": "11.12., 16:36"
+        "quelle": "EnergyNow",
+        "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/",
+        "zeit": "11.12."
+      },
+      {
+        "tag": "Zinsen",
+        "titel": "Waller: Projektionen sind „sehr falkenhaftes Signal“ – Notenbank-Woche voraus",
+        "text": "Fed-Gouverneur Christopher Waller erklärte am Freitag, er habe die Erhöhung um 25 Basispunkte am 9.12. mitgetragen, statt für 50 bp zu stimmen, weil die neuen Projektionen zwei bis drei weitere Erhöhungen 2027 signalisieren: „ein sehr falkenhaftes Signal. Das musste ich sehen.“ Neun Mitglieder erwarten zwei Erhöhungen im nächsten Jahr, acht eine weitere darüber hinaus. Wie es weitergeht, hänge von den Daten ab. Die 10-jährige US-Rendite fiel am Freitag auf 4,88 %.\n\nIn Europa wird es nun konkret: Alle 73 von Reuters befragten Ökonomen erwarten, dass die EZB am Donnerstag (14:15 Uhr) den Einlagensatz auf 2,75 % anhebt; 38 rechnen mit einem weiteren Schritt im März. Die Inflation im Euroraum liegt bei 3,7 %, die Kernrate bei 2,4 %. Bei der Bank of England (13:00 Uhr) erwartet eine knappe Mehrheit eine Erhöhung auf 4,25 %, die Bank of Japan dürfte in der Nacht zum Freitag auf 1,50 % erhöhen.\n\nDamit straffen fast alle großen Notenbanken gleichzeitig – eine Folge des Ölpreisschocks durch den Iran-Krieg seit Februar. Der kräftige Ölpreisrückgang dieser Woche könnte die Begründungen für weitere Schritte 2027 allerdings abschwächen.",
+        "wirkung": [
+          {
+            "markt": "EZB-Erhöhung 17.12.",
+            "richtung": "steigt",
+            "warum": "Ein Schritt auf 2,75 % gilt als sicher; entscheidend ist, ob Lagarde einen weiteren im März offenhält."
+          },
+          {
+            "markt": "EUR/USD",
+            "richtung": "unsicher",
+            "warum": "Falkenhafte EZB stützt den Euro; bleibt die Fed bei ihrem Signal für Januar, dominiert der starke Dollar (Euro zuletzt unter 1,08 $)."
+          },
+          {
+            "markt": "Bund-Rendite 10 J.",
+            "richtung": "seitwaerts",
+            "warum": "Die EZB-Erhöhung ist eingepreist, fallende Ölpreise dämpfen die Inflationserwartungen."
+          },
+          {
+            "markt": "USD/JPY",
+            "richtung": "faellt",
+            "warum": "Eine BoJ-Erhöhung am 18.12. würde den Yen von seinem Tief bei rund 161,5 je Dollar stützen."
+          }
+        ],
+        "quelle": "Reuters",
+        "url": "https://finance.yahoo.com/economy/policy/articles/feds-waller-says-supported-quarter-202558530.html",
+        "zeit": "11.12."
+      },
+      {
+        "tag": "Konflikte",
+        "titel": "Feiertags-Waffenruhen und großer Gefangenenaustausch – und neue Tote in Saporischschja",
+        "text": "Nach einem rund 50-minütigen Telefonat mit Trump bestätigte Selenskyj am Freitagabend eine Feiertags-Waffenruhe entlang der gesamten Front. Laut Kreml-Berater Uschakow hat Putin zwei kurze Feuerpausen vorgeschlagen: zum Jahreswechsel vom 31.12. bis 2.1. und zum orthodoxen Weihnachtsfest vom 6. bis 8.1.; Kiew schlägt zusätzlich den 24. bis 26.12. vor. Trump kündigte außerdem den Austausch von je 1.702 Kriegsgefangenen an (3.404 insgesamt), laut Uschakow vorläufig am 15./16.12., nach Angaben Belarus' auf belarussischem Gebiet.\n\nAm selben Tag traf Russland in Saporischschja zwei Busse; nach Angaben von Gouverneur Semikin starben mindestens 25 Menschen. In Kiew tötete eine Autobombe Brigadegeneral Serhij Sirtschenko und drei weitere Menschen. Die EU-Botschafter einigten sich auf das 22. Sanktionspaket, die Wirtschaftssanktionen werden künftig für drei Jahre statt sechs Monate verlängert.\n\nAm Golf schoss die saudisch geführte Koalition nach Mitternacht zwei Houthi-Raketen auf Riad ab; saudische Angriffe im Jemen sollen am Freitag mehr als 50 Menschen getötet haben, bei Taiz kamen über 100 Menschen in Kämpfen ums Leben. Die Houthis hatten zuvor die Räumung von Riads Finanzviertel und des Hafens Dschidda verlangt.",
+        "wirkung": [
+          {
+            "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
+            "richtung": "unsicher",
+            "warum": "Waffenruhen nähren Friedenshoffnung und belasten kurzfristig; sie sind aber nur Tage lang und Moskau hält an Maximalzielen fest."
+          },
+          {
+            "markt": "Brent",
+            "richtung": "unsicher",
+            "warum": "Ein Houthi-Treffer auf Dschidda oder die Ost-West-Pipeline würde die Risikoprämie zurückbringen; bleibt es bei Abschüssen, überwiegt die Deeskalationshoffnung."
+          },
+          {
+            "markt": "Europäisches Gas (TTF)",
+            "richtung": "seitwaerts",
+            "warum": "Die Ukraine-Feuerpausen ändern an der Versorgung wenig, entscheidend bleiben Kälte und LNG."
+          },
+          {
+            "markt": "Gold",
+            "richtung": "seitwaerts",
+            "warum": "Starker Dollar und hohe Realzinsen stehen der anhaltenden geopolitischen Absicherung gegenüber."
+          }
+        ],
+        "quelle": "Kyiv Post",
+        "url": "https://kyivpost.com/post/92758",
+        "zeit": "11.12."
+      },
+      {
+        "tag": "Politik",
+        "titel": "Shutdown abgewendet – Senat billigt Übergangshaushalt mit 82:14",
+        "text": "Der US-Senat verabschiedete am Freitagabend, wenige Stunden vor Ablauf der Finanzierung um Mitternacht, den vom Repräsentantenhaus beschlossenen Übergangshaushalt mit 82:14 Stimmen. Die meisten Bundesbehörden sind damit bis 19. März finanziert; Veteranenministerium, Parlamentsbetrieb und Militärbau erhalten Mittel für das ganze Haushaltsjahr. Nicht enthalten sind Beschränkungen für den Iran-Krieg, die von der Regierung gewünschte Pentagon-Aufstockung und eine Änderung am Hanf-Verbot. Trump sollte das Gesetz laut Roll Call umgehend unterzeichnen.\n\nFür die Märkte entfällt damit ein Risiko: Ein Shutdown hätte die Veröffentlichung wichtiger Daten (Einzelhandel, Erzeugerpreise) verzögert. Vor der Weihnachtspause stehen im Kongress noch das Verteidigungsgesetz (NDAA), eine Verlängerung von Überwachungsbefugnissen und ein Gesundheitspaket an.\n\nInternational folgt am 14./15.12. der G20-Gipfel in Miami, zu dem Putin nicht kommt; in Deutschland billigte der Bundestag am Freitag die Wohngeldreform (keine Erhöhung 2027), den Spritpreisdeckel und das Pflege-Sparpaket – der Bundesrat entscheidet am 18.12.",
+        "wirkung": [
+          {
+            "markt": "US-Konjunkturdaten",
+            "richtung": "seitwaerts",
+            "warum": "Die Statistikämter arbeiten weiter, Einzelhandel und Erzeugerpreise erscheinen planmäßig."
+          },
+          {
+            "markt": "US-Staatsanleihen",
+            "richtung": "seitwaerts",
+            "warum": "Kein Shutdown-Risiko bis März; im Fokus stehen wieder Fed und Inflation."
+          },
+          {
+            "markt": "Rüstungswerte USA",
+            "richtung": "unsicher",
+            "warum": "Die fehlende Pentagon-Aufstockung dämpft kurzfristig, das NDAA steht aber noch vor der Weihnachtspause an."
+          }
+        ],
+        "quelle": "Roll Call",
+        "url": "https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown",
+        "zeit": "11.12."
       },
       {
         "tag": "Unternehmen",
@@ -7827,156 +7825,68 @@
         "quelle": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
         "zeit": "10.12., 15:58"
-      },
-      {
-        "tag": "Devisen",
-        "titel": "Dollar auf höchstem Stand seit März 2025, Euro unter 1,08 $",
-        "text": "Nach der Fed-Erhöhung und Signalen für mindestens zwei weitere Schritte 2027 steigt der Dollar kräftig: Der Dollar-Index legte um 0,74 % auf 105,35 zu, der Euro fiel um knapp 1 % auf rund 1,079 $ und in Asien auf 1,0769 $, das Pfund auf 1,29 $. Händler sehen eine Januar-Erhöhung der Fed laut CME FedWatch zu 76 %.\n\nDer Yen notiert mit rund 161,5 je Dollar über der Marke von 160, ab der Tokio früher eingegriffen hat. Einige Regierungsvertreter sehen laut Reuters wenig Spielraum, weil die Schwäche vor allem von US-Zinsen ausgeht; die Bank of Japan dürfte am 18.12. auf 1,5 % erhöhen. Die Zinswende in Europa (EZB und BoE am 17.12., jeweils +25 bp erwartet) gleicht den Zinsvorsprung der USA bisher nicht aus.\n\nHeute Abend sprechen Fed-Gouverneur Christopher Waller (20:00 Uhr) und Lisa Cook (20:15 Uhr) – Hinweise auf das Tempo 2027 sind möglich.",
-        "wirkung": [
-          {
-            "markt": "EUR/USD",
-            "richtung": "faellt",
-            "warum": "Zinsvorsprung der USA wächst; erst die EZB-Erhöhung am 17.12. könnte den Euro stabilisieren."
-          },
-          {
-            "markt": "USD/JPY",
-            "richtung": "unsicher",
-            "warum": "Über 160 steigt das Risiko einer Intervention aus Tokio – dann fällt der Dollar gegen Yen abrupt, sonst Richtung 162."
-          },
-          {
-            "markt": "DAX-Exporteure",
-            "richtung": "steigt",
-            "warum": "Ein schwacher Euro verbessert die Wettbewerbsfähigkeit, wird derzeit aber vom Gesamtmarkt überlagert."
-          },
-          {
-            "markt": "Fed-Sitzung 27.1.",
-            "richtung": "steigt",
-            "warum": "Futures preisen die nächste Erhöhung zu rund 76 % ein."
-          }
-        ],
-        "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40453126/dollar-strengthens-as-higher-us-rates-support-gains",
-        "zeit": "11.12., 02:33"
-      },
-      {
-        "tag": "Politik",
-        "titel": "Shutdown-Frist heute: Senat soll Übergangshaushalt durchwinken",
-        "text": "Die Finanzierung der US-Bundesbehörden läuft heute um Mitternacht Ortszeit (Samstag 6:00 Uhr MEZ) aus. Nachdem sein eigenes Paket gescheitert war, lässt Mehrheitsführer John Thune heute über den vom Repräsentantenhaus mit 344:74 Stimmen beschlossenen Übergangshaushalt abstimmen. Er finanziert die meisten Behörden bis 19. März auf heutigem Niveau und enthält neue Mittel für unstrittige Bereiche wie Militärbau und Veteranen. Die Demokraten signalisieren Zustimmung.\n\nThune strich dafür das Verteidigungsgesetz, ein mehrjähriges Agrargesetz und die Notfallfinanzierung für den Iran-Krieg; das Weiße Haus hatte mehr als 200 Mrd. $ dafür beantragt. Thune verwies darauf, dass die Demokraten ab Januar die Mehrheit stellen und wenig Anreiz zu Kompromissen haben.\n\nMit dem Übergangshaushalt verschiebt sich der eigentliche Haushaltsstreit in den neuen, demokratisch kontrollierten Kongress – und damit auch die Frage, wie der Iran-Krieg weiter finanziert wird.",
-        "wirkung": [
-          {
-            "markt": "US-Staatsanleihen",
-            "richtung": "seitwaerts",
-            "warum": "Ein abgewendeter Shutdown ist weitgehend eingepreist; Überraschung nur bei Scheitern."
-          },
-          {
-            "markt": "US-Konjunkturdaten Dezember",
-            "richtung": "seitwaerts",
-            "warum": "Ohne Shutdown erscheinen PPI (15.12.) und Einzelhandel (16.12.) planmäßig."
-          },
-          {
-            "markt": "US-Rüstungswerte",
-            "richtung": "unsicher",
-            "warum": "Iran-Kriegsgeld (über 200 Mrd. $) ist vertagt – entscheidet der neue Kongress dagegen, belastet das; sonst Nachholeffekt 2027."
-          }
-        ],
-        "quelle": "MeriTalk",
-        "url": "https://www.meritalk.com/articles/senate-turns-to-house-passed-funding-bill-as-shutdown-deadline-looms/",
-        "zeit": "10.12."
-      },
-      {
-        "tag": "Konflikte",
-        "titel": "Houthis drohen Dschidda und Riad, Eisenkot regiert Israel",
-        "text": "Die Houthis im Jemen haben am Freitag den saudischen Hafen Dschidda am Roten Meer zum „legitimen Ziel“ erklärt, seine sofortige Räumung gefordert und auch die Räumung der Türme im Finanzviertel von Riad verlangt – nach eigener Darstellung als Antwort auf saudische Angriffe auf den Hafen Hodeida. Die saudisch geführte Koalition meldet den Abschuss einer Houthi-Drohne im Westen des Landes. Dschidda ist der wichtigste saudische Hafen am Roten Meer; über die Ost-West-Pipeline und die Rotmeer-Terminals umgeht Saudi-Arabien die gestörte Straße von Hormus. Kronprinz Mohammed bin Salman sagte seine G20-Teilnahme ab, um die Sicherheit des Königreichs zu überwachen.\n\nDas US-Repräsentantenhaus hat am Donnerstagabend mit 213:208 Stimmen eine vierte War-Powers-Resolution angenommen: Der Präsident soll die US-Streitkräfte aus den Kampfhandlungen mit Iran abziehen, solange der Kongress weder Krieg erklärt noch Gewalt autorisiert hat. Vier Republikaner (Massie, Davidson, Fitzpatrick, Mace) stimmten mit den Demokraten. Ob der Senat die Resolution vor Jahresende aufgreift, ist offen; im November hatte er eine ähnliche Vorlage abgelehnt, die Regierung hält das Gesetz von 1973 für verfassungswidrig.\n\nDie Knesset hat Gadi Eisenkot mit 58:50 Stimmen bei 11 Enthaltungen zum Ministerpräsidenten gewählt; die Minderheitsregierung hängt an der Duldung der arabischen Liste Ra'am und den Enthaltungen der Joint List. Verteidigungsminister wird Avigdor Lieberman, Außenminister Yair Lapid. Eisenkot will binnen einer Woche einen Untersuchungsausschuss zum 7. Oktober einsetzen, Iran an Atomwaffen hindern, sieht aber keinen akuten Bedarf für neue Angriffe. Netanjahu kündigte an, die Regierung schnell zu stürzen.\n\nAm Golf bleibt die Lage gespannt: Ein Tanker lief in der östlichen Straße von Hormus auf eine Mine und brannte, die saudisch geführte Koalition bombardierte nach dem Houthi-Treffer auf den Kingdom Tower Ziele im Jemen. Katar beziffert das Haushaltsdefizit der ersten neun Monate wegen der Hormus-Störungen auf 8,8 Mrd. $.\n\nIn Moskau sagte Putin auf seiner Jahrespressekonferenz, der Krieg ende erst, wenn Russland den gesamten Donbas erobert habe. Das ISW erwartet keine ernsthaften Verhandlungen vor Frühjahr 2027; Ukraine, USA und Europäer haben ihre Positionen für die nächste Runde abgestimmt.",
-        "wirkung": [
-          {
-            "markt": "Brent",
-            "richtung": "faellt",
-            "warum": "House-Votum und Regierungswechsel in Israel drücken die Risikoprämie (Brent am Nachmittag −6 % auf rund 82 $); ein Nein des Senats oder ein Treffer in Dschidda würde sie zurückbringen."
-          },
-          {
-            "markt": "Frachtraten Rotes Meer",
-            "richtung": "steigt",
-            "warum": "Eine Drohung gegen Dschidda trifft die Ausweichroute für saudisches Öl und den Containerverkehr; Versicherer dürften Prämien weiter anheben."
-          },
-          {
-            "markt": "Schekel (ILS)",
-            "richtung": "seitwaerts",
-            "warum": "Regierungswechsel erwartet, aber knappe Mehrheit birgt Instabilitätsrisiko."
-          },
-          {
-            "markt": "Rüstungswerte Europa",
-            "richtung": "steigt",
-            "warum": "Kein Kriegsende in Sicht, Putin kündigt Aufrüstung in Kaliningrad an."
-          }
-        ],
-        "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40453185/yemens-houthis-threaten-saudi-arabias-jeddah-port-urge-immediate-evacuation",
-        "zeit": "11.12., 14:03"
       }
     ],
     "begriffe": [
       {
-        "begriff": "VIX (Volatilitätsindex)",
-        "erklaerung": "Der „Angstindex“ der Cboe misst die aus Optionspreisen abgeleitete erwartete Schwankung des S&P 500 für die nächsten 30 Tage. Werte über 20 gelten als nervöser Markt, über 30 als Stressphase."
+        "begriff": "Dot-Plot",
+        "erklaerung": "Grafik in den vierteljährlichen Projektionen der Fed (Summary of Economic Projections), in der jedes FOMC-Mitglied anonym seinen erwarteten Leitzins für die kommenden Jahresenden einträgt. Märkte lesen daraus den geplanten Zinspfad."
       },
       {
-        "begriff": "Neocloud",
-        "erklaerung": "Spezialisierte Cloud-Anbieter wie CoreWeave, Nebius oder Nscale, die vor allem GPU-Rechenleistung für KI vermieten. Sie finanzieren Rechenzentren stark über Kredite und sind daher anfällig, wenn Kapital knapper und teurer wird."
+        "begriff": "Risikoprämie (Ölpreis)",
+        "erklaerung": "Der Teil des Ölpreises, der nicht auf aktuelle Angebots- und Nachfragedaten, sondern auf die Gefahr künftiger Lieferausfälle zurückgeht, etwa durch Krieg oder Blockaden. Steigt die Hoffnung auf Deeskalation, schmilzt die Prämie schnell."
       },
       {
-        "begriff": "Projektfinanzierung",
-        "erklaerung": "Finanzierung eines einzelnen Großprojekts (z. B. Rechenzentrum, Kraftwerk), bei der die Kredite vor allem aus den künftigen Cashflows des Projekts bedient werden statt aus der Bilanz des Sponsors. Stocken die Gespräche mit Banken, steht oft der Bau still."
-      },
-      {
-        "begriff": "Devisenmarktintervention",
-        "erklaerung": "Kauf oder Verkauf der eigenen Währung durch Regierung oder Notenbank, um starke Kursbewegungen zu bremsen. Japan stützte den Yen zuletzt 2022 und 2024 durch Dollarverkäufe, jeweils bei Kursen um 150 bis 160 Yen je Dollar."
-      },
-      {
-        "begriff": "US-Dollar-Index (DXY)",
-        "erklaerung": "Misst den Dollar gegen einen Korb aus sechs Währungen; der Euro hat darin ein Gewicht von rund 58 %. Ein steigender Index verteuert Rohstoffe für Nicht-Dollar-Länder und belastet Schwellenländer mit Dollarschulden."
+        "begriff": "Einlagensatz (EZB)",
+        "erklaerung": "Zins, den Banken für Übernachteinlagen bei der EZB erhalten. Weil im Bankensystem Überschussliquidität herrscht, ist er seit Jahren der eigentliche Leitzins, an dem sich die Geldmarktsätze orientieren."
       },
       {
         "begriff": "Continuing Resolution (CR)",
-        "erklaerung": "Übergangshaushalt des US-Kongresses, der Behörden auf dem bisherigen Ausgabenniveau weiterfinanziert, solange kein regulärer Haushalt beschlossen ist. Ohne CR oder Haushalt kommt es zum Shutdown."
+        "erklaerung": "Übergangshaushalt des US-Kongresses, der die Behörden auf Vorjahresniveau weiter finanziert, wenn die regulären Haushaltsgesetze nicht rechtzeitig fertig sind. Läuft eine CR ohne Anschluss aus, kommt es zum Shutdown."
       },
       {
-        "begriff": "Tax-Loss Selling",
-        "erklaerung": "Verkauf von Verlustpositionen zum Jahresende, um Gewinne steuerlich zu verrechnen. Es kann bereits gefallene Aktien im Dezember zusätzlich unter Druck setzen."
+        "begriff": "Großer Verfall („Hexensabbat“)",
+        "erklaerung": "Der dritte Freitag im März, Juni, September und Dezember, an dem Optionen und Futures auf Indizes und Aktien gleichzeitig auslaufen. Glattstellungen und Absicherungsgeschäfte können dann die Kurse und Umsätze stark schwanken lassen."
       },
       {
-        "begriff": "Minderheitsregierung",
-        "erklaerung": "Regierung ohne eigene Parlamentsmehrheit, die auf Duldung (Enthaltungen) anderer Fraktionen angewiesen ist. Sie ist handlungsfähig, aber bei Haushalts- und Misstrauensabstimmungen verwundbar."
+        "begriff": "Kapitalerhöhung / Verwässerung",
+        "erklaerung": "Gibt ein Unternehmen neue Aktien aus (wie GameStop mit bis zu 600 Mio. Stück), sinkt der Anteil jedes Altaktionärs am Gewinn und Vermögen. Deshalb fällt der Kurs oft, wenn große Emissionen angekündigt werden."
+      },
+      {
+        "begriff": "Kriegsgefangenenaustausch",
+        "erklaerung": "Völkerrechtlich regelt die III. Genfer Konvention den Schutz und die Heimführung von Kriegsgefangenen. Austausche gelten im Ukraine-Krieg als einer der wenigen funktionierenden Gesprächskanäle und oft als Gradmesser für weitere Verhandlungen."
       }
     ],
     "literatur": [
       {
-        "titel": "Oil Market Report – Dezember 2026",
-        "autor": "Internationale Energieagentur (IEA), 2026",
-        "url": "https://www.iea.org/topics/oil-market-report",
-        "warum": "Der heute erscheinende Monatsbericht zu Angebot, Nachfrage und Lagern – Primärquelle für die Überangebots-Debatte."
+        "titel": "Summary of Economic Projections (Dezember 2026)",
+        "autor": "Federal Reserve Board, 2026",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "warum": "Primärquelle zum Dot-Plot, auf den sich Waller beruft – über den FOMC-Kalender abrufbar."
       },
       {
-        "titel": "Digitaler Euro",
+        "titel": "Monetary policy decisions",
         "autor": "Europäische Zentralbank, laufend",
-        "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
-        "warum": "Erklärt Ziele, Haltegrenzen und Zeitplan des digitalen Euro, auf dessen Rechtsrahmen sich Rat und Parlament gestern geeinigt haben."
+        "url": "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html",
+        "warum": "Hier erscheint am Donnerstag um 14:15 Uhr der EZB-Beschluss im Wortlaut, dazu alle früheren Entscheidungen."
       },
       {
-        "titel": "Technological Revolutions and Financial Capital",
-        "autor": "Carlota Perez, Edward Elgar, 2002",
-        "warum": "Klassiker dazu, wie technologische Umbrüche Finanzierungsblasen und anschließende Bereinigungen auslösen – hilfreich für die KI-Finanzierungsdebatte."
+        "titel": "Monthly Oil Market Report",
+        "autor": "OPEC, monatlich",
+        "url": "https://www.opec.org/opec_web/en/publications/338.htm",
+        "warum": "Der Bericht vom Montag zeigt, wie das Kartell Nachfrage und Überangebot 2027 einschätzt – Gegenstück zur IEA-Sicht."
       },
       {
-        "titel": "Manias, Panics, and Crashes",
-        "autor": "Charles P. Kindleberger und Robert Z. Aliber, 7. Aufl., Palgrave Macmillan 2015",
-        "warum": "Standardwerk zur Geschichte von Spekulationswellen und Finanzkrisen."
+        "titel": "Monetary Policy, Inflation, and the Business Cycle",
+        "autor": "Jordi Galí, Princeton University Press, 2. Aufl. 2015",
+        "warum": "Standardlehrbuch zum neukeynesianischen Modell, mit dem Notenbanken über Zinsreaktionen auf Angebotsschocks wie Ölpreise nachdenken."
       }
     ]
   },
   "energie": {
-    "stand": "11.12. 17:03",
+    "stand": "12.12. 05:11",
     "oel": {
-      "lage": "Brent fiel am Freitagnachmittag um mehr als 6 % auf rund 82 $, WTI auf 76 $ – tiefster Stand seit August, weil das Iran-Votum des US-Repräsentantenhauses, etwas mehr Tankerverkehr in Hormus und Nachfragesorgen die Kriegsprämie schmälern. Die IEA senkte das erwartete Überangebot 2027 wegen Angriffen am Golf und Russlands Förderminus von 3,8 auf 2,5 Mio. Barrel/Tag.",
+      "lage": "Brent schloss am Freitag bei 84,77 $ (−6,0 %, Woche −7,5 %), WTI bei 77,20 $ – tiefster Stand seit August, weil das Iran-Votum im US-Repräsentantenhaus, Israels Regierungswechsel, mehr Tankerverkehr in Hormus und steigende US-Lager (+2,4 Mio. Barrel) die Kriegsprämie schmälern. Die IEA erwartet für 2027 ein Überangebot von 2,5 Mio. Barrel/Tag; am Montag folgt der OPEC-Monatsbericht.",
       "foerderung": [
         {
           "land": "USA",
@@ -8246,8 +8156,8 @@
     },
     "termine": [
       {
-        "datum": "11.12.",
-        "was": "IEA-Ölmarktbericht Dezember"
+        "datum": "14.12.",
+        "was": "OPEC-Monatsbericht zum Ölmarkt (11:00 Uhr)"
       },
       {
         "datum": "16.12.",
@@ -8277,13 +8187,26 @@
     "news": [
       {
         "tag": "Öl",
-        "titel": "Ölpreis bricht ein – Brent −6 % auf rund 82 $, WTI bei 76 $",
-        "warum": "Deeskalationshoffnung nach dem Iran-Votum des Repräsentantenhauses, mehr Tanker in Hormus und Nachfragesorgen drücken Öl auf den tiefsten Stand seit August.",
-        "quelle": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html",
-        "zeit": "11.12., 16:36",
+        "titel": "Brent schließt bei 84,77 $, WTI bei 77,20 $ – Wochenminus über 7 %",
+        "warum": "Die Risikoprämie aus dem Iran-Krieg schmilzt; tiefster Stand seit August.",
+        "quelle": "EnergyNow",
+        "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/",
+        "zeit": "11.12.",
         "medien": [
-          "Yahoo Finance"
+          "Reuters",
+          "Wall Street Journal"
+        ]
+      },
+      {
+        "tag": "Kraftstoff",
+        "titel": "Bundestag beschließt Spritpreisdeckel – Start frühestens 6. Januar",
+        "warum": "Tankrabatt endet Ende Dezember; Länder können eigene Höchstpreise festlegen.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/deutschland/spritpreise-bundestag-beschliesst-spritpreisdeckel/100277074.html",
+        "zeit": "11.12., 12:26",
+        "medien": [
+          "Handelsblatt",
+          "dpa"
         ]
       },
       {
@@ -8341,18 +8264,6 @@
         "zeit": "10.12.",
         "medien": [
           "OilPrice"
-        ]
-      },
-      {
-        "tag": "Hormus",
-        "titel": "Tanker läuft in Hormus auf Mine – Katar meldet 8,8 Mrd. $ Defizit",
-        "warum": "Golfexporte bleiben gestört, auch wenn Reedereien sich angepasst haben.",
-        "quelle": "Gulf News",
-        "url": "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908",
-        "zeit": "10.12.",
-        "medien": [
-          "Gulf News",
-          "Al Jazeera"
         ]
       }
     ]
