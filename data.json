@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "13.12.2026, 09:03 Uhr",
+  "aktualisiert": "13.12.2026, 10:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -11,6 +11,20 @@
         "zeit": "12.12., 16:45",
         "medien": [
           "Reuters"
+        ]
+      },
+      {
+        "tag": "Handel",
+        "titel": "Kanada und Indien schließen Freihandelsabkommen – Ottawa streicht Zölle auf fast 98 % der Warenpositionen",
+        "warum": "Kurz vor dem G20-Gipfel setzen beide Länder ein Signal gegen Trumps Zollpolitik: Indien senkt Zölle auf rund 84 % der Positionen, der Handel soll von 17,4 auf 50 Mrd. $ bis 2030 wachsen, Inkrafttreten bis Mitte 2027 angepeilt.",
+        "quelle": "Tagesspiegel",
+        "url": "https://www.tagesspiegel.de/wirtschaft/dpa-vor-g20-gipfel-kanada-und-indien-schliessen-freihandelsabkommen-16401310.html",
+        "zeit": "13.12., 00:13",
+        "medien": [
+          "Tagesspiegel",
+          "dpa",
+          "CBC",
+          "Business Standard"
         ]
       },
       {
@@ -85,17 +99,6 @@
         "medien": [
           "Handelsblatt",
           "dpa"
-        ]
-      },
-      {
-        "tag": "Energie",
-        "titel": "IEA senkt erwarteten Ölüberschuss 2027 von 3,8 auf 2,5 Mio. Barrel/Tag",
-        "warum": "Angriffe auf Tanker und Anlagen am Golf sowie Russlands Förderminus (−9 % im November) verknappen das Angebot; Lager aufzufüllen dauert bis 2028.",
-        "quelle": "Reuters",
-        "url": "https://www.investing.com/news/commodities-news/world-oil-market-to-see-smaller-surplus-in-2027-iea-says-5081377",
-        "zeit": "11.12., 10:07",
-        "medien": [
-          "Reuters"
         ]
       }
     ],
@@ -1121,6 +1124,18 @@
     ],
     "deutschland": [
       {
+        "tag": "Berlin",
+        "titel": "Giffey will gegen Rot-Grün-Rot stimmen – Berliner SPD-Mitglieder entscheiden ab Januar",
+        "warum": "Die rund 17.500 SPD-Mitglieder sollen über einen Koalitionsvertrag mit Linken und Grünen abstimmen; scheitert er, nennt Giffey Kenia (CDU–SPD–Grüne), eine Minderheitsregierung von Linken und Grünen oder Neuwahlen als Optionen.",
+        "quelle": "Tagesspiegel",
+        "url": "https://www.tagesspiegel.de/berlin/dpa-giffey-will-rot-grun-rot-im-januar-eine-absage-erteilen-16401325.html",
+        "zeit": "13.12., 04:03",
+        "medien": [
+          "Tagesspiegel",
+          "dpa"
+        ]
+      },
+      {
         "tag": "Bundestag",
         "titel": "Bundestag beschließt Wohngeldreform – Erhöhung 2027 fällt aus",
         "warum": "Spart rund 331 Mio. €; die ursprünglich geplanten Kürzungen bis 1,5 Mrd. € sind vom Tisch. Bundesrat entscheidet am 18.12.",
@@ -1168,19 +1183,6 @@
           "Merkur",
           "t-online",
           "dpa"
-        ]
-      },
-      {
-        "tag": "Bundestag",
-        "titel": "Tumulte bei Merz-Befragung: Kanzler nennt Vorwurf von CDU-Stimmen für Siegmund „infame Behauptung“",
-        "warum": "Merz sieht „keinerlei Beleg“ und verweist auf das BSW, räumt aber ein, Regierung und Bundestag müssten besser werden; Klöckner erteilt vier Ordnungsrufe, Söder schließt CDU-Stimmen nicht aus.",
-        "quelle": "Rhein-Neckar-Zeitung",
-        "url": "https://www.rnz.de/politik/nachrichten_artikel,-Nach-Siegmund-Wahl-Tumulte-im-Bundestag-bei-Merz-Befragung-_arid,2507263.html",
-        "zeit": "09.12.",
-        "medien": [
-          "Rhein-Neckar-Zeitung",
-          "dpa",
-          "Merkur"
         ]
       }
     ],
@@ -4133,6 +4135,17 @@
       "lage": "Nach einer Woche mit 3 % Minus bei S&P 500 und DAX richtet sich der Blick auf drei Zinserhöhungen (BoE, EZB, BoJ), den G20-Gipfel mit Trump und Xi sowie die Zahlen von Oracle und Micron. Am Wochenende kamen neue Houthi-Angriffe auf saudische Ölinfrastruktur hinzu; der Dollar-Index steht auf dem höchsten Stand seit März 2025.",
       "meldungen": [
         {
+          "tag": "Energie",
+          "titel": "IEA senkt erwarteten Ölüberschuss 2027 von 3,8 auf 2,5 Mio. Barrel/Tag",
+          "warum": "Angriffe auf Tanker und Anlagen am Golf sowie Russlands Förderminus (−9 % im November) verknappen das Angebot; Lager aufzufüllen dauert bis 2028.",
+          "quelle": "Reuters",
+          "url": "https://www.investing.com/news/commodities-news/world-oil-market-to-see-smaller-surplus-in-2027-iea-says-5081377",
+          "zeit": "11.12., 10:07",
+          "medien": [
+            "Reuters"
+          ]
+        },
+        {
           "tag": "Geldpolitik",
           "titel": "Reuters-Umfrage: Alle 73 Ökonomen erwarten EZB-Erhöhung auf 2,75 % am 17.12.",
           "warum": "38 rechnen mit einem weiteren Schritt im März; die Inflation liegt bei 3,7 %, die Kernrate bei 2,4 %.",
@@ -4213,18 +4226,6 @@
           "zeit": "11.12., 02:33",
           "medien": [
             "Reuters"
-          ]
-        },
-        {
-          "tag": "Konjunktur",
-          "titel": "Britische Wirtschaft stagniert im Oktober – BIP 0,0 % statt erwarteter +0,1 %",
-          "warum": "Dienstleister schrumpfen um 0,1 %, nur Industrie (+0,3 %) und Bau (+0,7 %) wachsen; das spricht für weitere Zinssenkungen der Bank of England.",
-          "quelle": "Irish News (PA)",
-          "url": "https://www.irishnews.com/news/uk/britains-economy-flatlines-in-october-ons-FQFDOIYYCFLK3ENWKKZTRUWDO4/",
-          "zeit": "11.12., 08:22",
-          "medien": [
-            "Irish News",
-            "LBC"
           ]
         }
       ]
@@ -5124,6 +5125,19 @@
       "lage": "Der Bundestag hat vor der Weihnachtspause Wohngeldreform, Spritpreisdeckel, Pflege-Sparpaket und EEG-Novelle beschlossen; der Bundesrat entscheidet am 18.12. Politisch überschattet die Wahl des ersten AfD-Ministerpräsidenten Siegmund in Sachsen-Anhalt die Koalition.",
       "meldungen": [
         {
+          "tag": "Bundestag",
+          "titel": "Tumulte bei Merz-Befragung: Kanzler nennt Vorwurf von CDU-Stimmen für Siegmund „infame Behauptung“",
+          "warum": "Merz sieht „keinerlei Beleg“ und verweist auf das BSW, räumt aber ein, Regierung und Bundestag müssten besser werden; Klöckner erteilt vier Ordnungsrufe, Söder schließt CDU-Stimmen nicht aus.",
+          "quelle": "Rhein-Neckar-Zeitung",
+          "url": "https://www.rnz.de/politik/nachrichten_artikel,-Nach-Siegmund-Wahl-Tumulte-im-Bundestag-bei-Merz-Befragung-_arid,2507263.html",
+          "zeit": "09.12.",
+          "medien": [
+            "Rhein-Neckar-Zeitung",
+            "dpa",
+            "Merkur"
+          ]
+        },
+        {
           "tag": "Sachsen-Anhalt",
           "titel": "CDU leitet Parteiausschluss gegen Mike Mohring ein – er soll Staatssekretär unter Siegmund werden",
           "warum": "Der Bundesvorstand entschied einstimmig; Siegmund stellte sein Kabinett mit AfD-Ministern für Inneres und Soziales vor. Am Abend protestierten Hunderte in Magdeburg.",
@@ -5208,18 +5222,6 @@
           "zeit": "07.12.",
           "medien": [
             "Kyiv Post"
-          ]
-        },
-        {
-          "tag": "Außenpolitik",
-          "titel": "Wadephul in Islamabad: Pakistan soll im Iran-Krieg und bei der Ukraine vermitteln",
-          "warum": "Der Außenminister lobt Pakistans Kanal zwischen Washington und Teheran und fordert ein Ende der Hormus-Blockade, die ganz Europa trifft; Folgetreffen in Berlin am 18.12.",
-          "quelle": "t-online",
-          "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101561800/wadephul-in-pakistan-deutschland-beisst-im-ukraine-krieg-auf-granit.html",
-          "zeit": "06.12., 11:51",
-          "medien": [
-            "t-online",
-            "dpa"
           ]
         }
       ]
@@ -7574,7 +7576,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "13.12., 07:03 Uhr",
+    "stand": "13.12., 10:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7584,7 +7586,7 @@
       },
       {
         "tag": "Politik",
-        "text": "G20 in Miami (Mo/Di): Trump empfängt Xi am Dienstagabend in Doral zum Abendessen – im Mittelpunkt stehen die Verlängerung des am 10. Januar auslaufenden Handelsfriedens, seltene Erden und die US-Exportkontrollen für KI-Chips.",
+        "text": "G20 in Miami (Mo/Di): Trump empfängt Xi am Dienstagabend in Doral zum Abendessen – im Mittelpunkt stehen die Verlängerung des am 10. Januar auslaufenden Handelsfriedens, seltene Erden und die US-Exportkontrollen für KI-Chips; vorab haben Kanada und Indien ein Freihandelsabkommen geschlossen, Ottawa streicht Zölle auf fast 98 % der Positionen.",
         "quelle": "Reuters",
         "url": "https://tribune.com.pk/story/2645241/trump-to-host-xi-for-dinner-at-end-of-g20-summit"
       },
@@ -7641,7 +7643,7 @@
       {
         "tag": "Politik",
         "titel": "G20 in Miami: Trump und Xi treffen sich zum vierten Mal in diesem Jahr",
-        "text": "Der G20-Gipfel im Trump-Resort Doral bei Miami beginnt am Montag und endet am Dienstag mit einem Abendessen von Trump und Xi Jinping. Laut einem Vertreter des Weißen Hauses erwidert Trump damit ein Mittagessen beim Asien-Pazifik-Gipfel im November in Shenzhen. Erwartet wird statt einer gemeinsamen Abschlusserklärung nur eine Erklärung des Vorsitzes; Putin kommt nicht, Russland schickt Lawrow, Selenskyj ist nicht eingeladen.\n\nWirtschaftlich zählt vor allem der Handelsfrieden zwischen Washington und Peking, der am 10. Januar ausläuft: Es geht um Zölle, seltene Erden und die US-Exportbeschränkungen für KI-Chips, die nach dem Nvidia-Schmuggelskandal verschärft wurden. Am Rande will Trump ein Handelsabkommen mit Vietnam unterzeichnen; die USA verlangen zudem künftig Exportlizenzen für Quantentechnologie.",
+        "text": "Der G20-Gipfel im Trump-Resort Doral bei Miami beginnt am Montag und endet am Dienstag mit einem Abendessen von Trump und Xi Jinping. Laut einem Vertreter des Weißen Hauses erwidert Trump damit ein Mittagessen beim Asien-Pazifik-Gipfel im November in Shenzhen. Erwartet wird statt einer gemeinsamen Abschlusserklärung nur eine Erklärung des Vorsitzes; Putin kommt nicht, Russland schickt Lawrow, Selenskyj ist nicht eingeladen.\n\nWirtschaftlich zählt vor allem der Handelsfrieden zwischen Washington und Peking, der am 10. Januar ausläuft: Es geht um Zölle, seltene Erden und die US-Exportbeschränkungen für KI-Chips, die nach dem Nvidia-Schmuggelskandal verschärft wurden. Am Rande will Trump ein Handelsabkommen mit Vietnam unterzeichnen; die USA verlangen zudem künftig Exportlizenzen für Quantentechnologie.\n\nNoch vor dem Gipfel haben Kanada und Indien am Samstag in Ottawa ihr Freihandelsabkommen (CEPA) fertig verhandelt: Kanada streicht Zölle auf 97,8 % der Warenpositionen, Indien senkt sie auf rund 84 %. Der Handel soll von 17,4 auf 50 Mrd. $ bis 2030 wachsen. Das Abkommen ist ein weiteres Beispiel dafür, wie Handelspartner der USA sich gegen Trumps Zollpolitik absichern – und erhöht den Druck auf Washington, das mit Indien ebenfalls verhandelt.",
         "wirkung": [
           {
             "markt": "Chinesische Aktien (Alibaba, Hang Seng)",
