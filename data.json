@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "13.12.2026, 06:03 Uhr",
+  "aktualisiert": "13.12.2026, 07:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -995,6 +995,19 @@
   "politik": {
     "welt": [
       {
+        "tag": "Belgien",
+        "titel": "Belgiens Regierung zerbricht am Haushalt – König nimmt Rücktritt von Premier De Wever an",
+        "warum": "Die Koalition fand keine Einigung auf 10 Mrd. € Einsparungen bis 2029 bei über 5 % Defizit; De Wever bleibt geschäftsführend, möglich sind neue Koalition oder Neuwahl – Belgien (Sitz von EU und Euroclear) droht monatelanger Stillstand.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
+        "zeit": "12.12.",
+        "medien": [
+          "Al Jazeera",
+          "AFP",
+          "Reuters"
+        ]
+      },
+      {
         "tag": "Ukraine",
         "titel": "Trump wirft Selenskyj laut FT Blockade vor und drängt ihn zu Verhandlungen nach Moskau",
         "warum": "Der Druck aus Washington wächst kurz vor dem Gefangenenaustausch – Kiew fürchtet einen Frieden zu russischen Bedingungen.",
@@ -1040,19 +1053,6 @@
         "medien": [
           "AFP",
           "Kyiv Post"
-        ]
-      },
-      {
-        "tag": "Israel",
-        "titel": "Eisenkot gewinnt Vertrauensabstimmung 58:50 – Netanjahu nach 19 Jahren abgelöst",
-        "warum": "Minderheitsregierung mit Lieberman (Verteidigung) und Lapid (Äußeres), geduldet von arabischen Parteien; Netanjahu kündigt schnellen Sturz an.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
-        "zeit": "10.12.",
-        "medien": [
-          "Al Jazeera",
-          "AP",
-          "NBC News"
         ]
       }
     ],
@@ -3539,103 +3539,90 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Sa 12.12.",
+              "datum": "So 13.12.",
+              "zeit": "21:00",
+              "heim": "Nets",
+              "gast": "Celtics"
+            },
+            {
+              "datum": "So 13.12.",
+              "zeit": "21:30",
+              "heim": "Thunder",
+              "gast": "Raptors"
+            },
+            {
+              "datum": "So 13.12.",
               "zeit": "23:00",
-              "heim": "Grizzlies",
-              "gast": "Bucks"
+              "heim": "Pacers",
+              "gast": "Pistons"
             },
             {
-              "datum": "So 13.12.",
+              "datum": "Mo 14.12.",
+              "zeit": "00:00",
+              "heim": "Bulls",
+              "gast": "Rockets"
+            },
+            {
+              "datum": "Mo 14.12.",
               "zeit": "01:00",
-              "heim": "Wizards",
-              "gast": "Hornets"
+              "heim": "Spurs",
+              "gast": "Clippers"
             },
             {
-              "datum": "So 13.12.",
-              "zeit": "01:30",
-              "heim": "76ers",
-              "gast": "Magic"
-            },
-            {
-              "datum": "So 13.12.",
-              "zeit": "02:00",
-              "heim": "Cavaliers",
-              "gast": "Warriors"
-            },
-            {
-              "datum": "So 13.12.",
-              "zeit": "02:30",
-              "heim": "Heat",
-              "gast": "Knicks"
-            },
-            {
-              "datum": "So 13.12.",
+              "datum": "Mo 14.12.",
               "zeit": "03:00",
-              "heim": "Suns",
-              "gast": "Timberwolves"
-            },
-            {
-              "datum": "So 13.12.",
-              "zeit": "03:30",
-              "heim": "Jazz",
-              "gast": "Nuggets"
-            },
-            {
-              "datum": "So 13.12.",
-              "zeit": "04:00",
-              "heim": "Trail Blazers",
-              "gast": "Hawks"
+              "heim": "Kings",
+              "gast": "Pelicans"
             }
           ],
           "letzte": [
             {
-              "datum": "Sa 12.12.",
-              "heim": "Celtics",
-              "gast": "Spurs",
-              "ergebnis": "94:84",
-              "info": "NBA-Cup-Finale"
+              "datum": "So 13.12.",
+              "heim": "Trail Blazers",
+              "gast": "Hawks",
+              "ergebnis": "114:121"
             },
             {
-              "datum": "Fr 11.12.",
-              "heim": "Warriors",
+              "datum": "So 13.12.",
+              "heim": "Jazz",
               "gast": "Nuggets",
-              "ergebnis": "142:117"
+              "ergebnis": "123:137"
             },
             {
-              "datum": "Fr 11.12.",
+              "datum": "So 13.12.",
               "heim": "Suns",
-              "gast": "Thunder",
-              "ergebnis": "104:123"
+              "gast": "Timberwolves",
+              "ergebnis": "119:131"
             },
             {
-              "datum": "Fr 11.12.",
-              "heim": "Lakers",
-              "gast": "Jazz",
-              "ergebnis": "119:120"
-            },
-            {
-              "datum": "Fr 11.12.",
-              "heim": "Bucks",
-              "gast": "Raptors",
-              "ergebnis": "119:130"
-            },
-            {
-              "datum": "Fr 11.12.",
+              "datum": "So 13.12.",
               "heim": "Heat",
-              "gast": "Cavaliers",
-              "ergebnis": "139:89"
+              "gast": "Knicks",
+              "ergebnis": "104:98"
             },
             {
-              "datum": "Fr 11.12.",
+              "datum": "So 13.12.",
+              "heim": "Cavaliers",
+              "gast": "Warriors",
+              "ergebnis": "106:116"
+            },
+            {
+              "datum": "So 13.12.",
               "heim": "76ers",
-              "gast": "Pistons",
-              "ergebnis": "93:110"
+              "gast": "Magic",
+              "ergebnis": "100:118"
             },
             {
-              "datum": "Fr 11.12.",
-              "heim": "Magic",
-              "gast": "Bulls",
-              "ergebnis": "101:106"
+              "datum": "So 13.12.",
+              "heim": "Wizards",
+              "gast": "Hornets",
+              "ergebnis": "90:96"
+            },
+            {
+              "datum": "Sa 12.12.",
+              "heim": "Grizzlies",
+              "gast": "Bucks",
+              "ergebnis": "136:103"
             }
           ],
           "hinweis": "Die Celtics gewinnen den NBA Cup 2026 mit 94:84 gegen die Spurs. Der reguläre Spielplan läuft weiter."
@@ -3795,107 +3782,107 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Sa 12.12.",
-              "zeit": "19:00",
-              "heim": "Bruins",
-              "gast": "Devils"
-            },
-            {
-              "datum": "Sa 12.12.",
-              "zeit": "19:00",
-              "heim": "Blue Jackets",
-              "gast": "Canadiens"
-            },
-            {
-              "datum": "Sa 12.12.",
-              "zeit": "21:30",
-              "heim": "Wild",
-              "gast": "Jets"
-            },
-            {
-              "datum": "Sa 12.12.",
-              "zeit": "21:30",
-              "heim": "Lightning",
-              "gast": "Penguins"
-            },
-            {
               "datum": "So 13.12.",
-              "zeit": "01:00",
-              "heim": "Blackhawks",
-              "gast": "Mammoth"
+              "zeit": "19:00",
+              "heim": "Hurricanes",
+              "gast": "Bruins"
             },
             {
-              "datum": "So 13.12.",
+              "datum": "Mo 14.12.",
+              "zeit": "00:00",
+              "heim": "Rangers",
+              "gast": "Blue Jackets"
+            },
+            {
+              "datum": "Mo 14.12.",
               "zeit": "01:00",
-              "heim": "Sabres",
+              "heim": "Maple Leafs",
               "gast": "Ducks"
             },
             {
-              "datum": "So 13.12.",
-              "zeit": "01:00",
-              "heim": "Maple Leafs",
-              "gast": "Golden Knights"
+              "datum": "Mo 14.12.",
+              "zeit": "02:00",
+              "heim": "Blues",
+              "gast": "Lightning"
             },
             {
-              "datum": "So 13.12.",
-              "zeit": "01:00",
+              "datum": "Mo 14.12.",
+              "zeit": "20:00",
               "heim": "Senators",
+              "gast": "Sabres"
+            },
+            {
+              "datum": "Di 15.12.",
+              "zeit": "01:00",
+              "heim": "Flyers",
+              "gast": "Panthers"
+            },
+            {
+              "datum": "Di 15.12.",
+              "zeit": "01:30",
+              "heim": "Canadiens",
               "gast": "Oilers"
+            },
+            {
+              "datum": "Di 15.12.",
+              "zeit": "03:00",
+              "heim": "Avalanche",
+              "gast": "Mammoth"
             }
           ],
           "letzte": [
             {
-              "datum": "Fr 11.12.",
-              "heim": "Red Wings",
-              "gast": "Rangers",
-              "ergebnis": "4:5",
-              "info": "OT"
-            },
-            {
-              "datum": "Fr 11.12.",
-              "heim": "Flyers",
-              "gast": "Flames",
-              "ergebnis": "4:0"
-            },
-            {
-              "datum": "Fr 11.12.",
-              "heim": "Hurricanes",
-              "gast": "Islanders",
-              "ergebnis": "3:2",
-              "info": "OT"
-            },
-            {
-              "datum": "Fr 11.12.",
-              "heim": "Kraken",
+              "datum": "So 13.12.",
+              "heim": "Avalanche",
               "gast": "Capitals",
-              "ergebnis": "3:6"
+              "ergebnis": "0:2"
             },
             {
-              "datum": "Fr 11.12.",
-              "heim": "Mammoth",
+              "datum": "So 13.12.",
+              "heim": "Stars",
               "gast": "Blues",
+              "ergebnis": "8:4"
+            },
+            {
+              "datum": "So 13.12.",
+              "heim": "Blackhawks",
+              "gast": "Mammoth",
+              "ergebnis": "1:7"
+            },
+            {
+              "datum": "So 13.12.",
+              "heim": "Maple Leafs",
+              "gast": "Golden Knights",
+              "ergebnis": "4:3",
+              "info": "OT"
+            },
+            {
+              "datum": "Sa 12.12.",
+              "heim": "Wild",
+              "gast": "Jets",
               "ergebnis": "3:1"
             },
             {
-              "datum": "Fr 11.12.",
-              "heim": "Senators",
-              "gast": "Golden Knights",
-              "ergebnis": "5:2"
-            },
-            {
-              "datum": "Fr 11.12.",
-              "heim": "Sabres",
-              "gast": "Oilers",
-              "ergebnis": "1:3"
-            },
-            {
-              "datum": "Fr 11.12.",
+              "datum": "Sa 12.12.",
               "heim": "Lightning",
-              "gast": "Bruins",
-              "ergebnis": "1:5"
+              "gast": "Penguins",
+              "ergebnis": "1:2",
+              "info": "SO"
+            },
+            {
+              "datum": "Sa 12.12.",
+              "heim": "Bruins",
+              "gast": "Devils",
+              "ergebnis": "3:5"
+            },
+            {
+              "datum": "Sa 12.12.",
+              "heim": "Blue Jackets",
+              "gast": "Canadiens",
+              "ergebnis": "2:5"
             }
           ],
-          "hinweis": "Außerdem am 8.12.: Flames – Predators 6:5 n. P. (Heimrecht nicht belegt). Spiele am 9.12. nicht aufgeführt."
+          "hinweis": "Weitere Ergebnisse vom 12.12. (Sabres–Ducks, Senators–Oilers, Red Wings–Panthers, Kings–Canucks, Kraken–Predators) folgen im nächsten Lauf."
         }
       },
       {
@@ -4925,6 +4912,19 @@
       "lage": "Vor dem G20-Gipfel in Miami verschärft Trump den Druck auf Kiew, während Feiertags-Waffenruhen und ein großer Gefangenenaustausch vereinbart sind. Am Golf eskaliert der Konflikt zwischen Saudi-Arabien und den Houthis, in Israel regiert seit Donnerstag Gadi Eisenkot.",
       "meldungen": [
         {
+          "tag": "Israel",
+          "titel": "Eisenkot gewinnt Vertrauensabstimmung 58:50 – Netanjahu nach 19 Jahren abgelöst",
+          "warum": "Minderheitsregierung mit Lieberman (Verteidigung) und Lapid (Äußeres), geduldet von arabischen Parteien; Netanjahu kündigt schnellen Sturz an.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+          "zeit": "10.12.",
+          "medien": [
+            "Al Jazeera",
+            "AP",
+            "NBC News"
+          ]
+        },
+        {
           "tag": "Ukraine",
           "titel": "Putin stimmt Feiertags-Waffenruhen zu – größter Gefangenenaustausch des Kriegs am 15./16.12.",
           "warum": "Feuerpausen 31.12.–2.1. und 6.–8.1.; Kiew schlägt zusätzlich 24.–26.12. vor und wertet sie als Chance für Verhandlungen.",
@@ -5007,18 +5007,6 @@
             "Reuters",
             "Al Jazeera",
             "Politico"
-          ]
-        },
-        {
-          "tag": "Israel",
-          "titel": "Netanjahu kündigt an, die Regierung Eisenkot schnell zu stürzen",
-          "warum": "Die Minderheitsregierung hängt an der Duldung arabischer Parteien.",
-          "quelle": "Gulf News",
-          "url": "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908",
-          "zeit": "10.12.",
-          "medien": [
-            "Gulf News",
-            "Al Jazeera"
           ]
         }
       ]
@@ -6471,6 +6459,18 @@
       "meldungen": [
         {
           "tag": "Öl",
+          "titel": "Brent auf tiefstem Stand seit August – 87,11 $",
+          "warum": "Trübe Börsenstimmung und mehr Angebot vom Golf (Goldman: Exporte im Dezember bei 98 % des Niveaus von 2025) drücken den Preis.",
+          "quelle": "dpa",
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70361666-oelpreise-fallen-kraeftig-brent-auf-tiefstem-stand-seit-august-016.htm",
+          "zeit": "11.12., 08:12",
+          "medien": [
+            "dpa",
+            "Handelsblatt"
+          ]
+        },
+        {
+          "tag": "Öl",
           "titel": "Brent schließt bei 89,70 $ – tiefster Stand seit über zwei Wochen",
           "warum": "US-Lager wachsen stärker als erwartet; Morgan Stanley senkt die Prognose.",
           "quelle": "Reuters",
@@ -6553,19 +6553,6 @@
           "medien": [
             "dpa",
             "Handelsblatt"
-          ]
-        },
-        {
-          "tag": "Öl",
-          "titel": "Brent schließt den dritten Tag höher bei 95,43 $ – US-Notreserve auf tiefstem Stand seit 1982",
-          "warum": "Hormus-Gefechte treiben, steigende US-Lager bremsen.",
-          "quelle": "Reuters",
-          "url": "https://www.business-standard.com/amp/markets/commodities/oil-extends-rally-as-fresh-attacks-on-hormuz-shipments-raise-supply-fears-126120201364_1.html",
-          "zeit": "03.12., 03:30",
-          "medien": [
-            "Reuters",
-            "Investing.com",
-            "Business Standard"
           ]
         }
       ]
@@ -6816,7 +6803,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 13.12., 05:03 Uhr",
+    "stand": "Stand 13.12., 07:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7026,6 +7013,19 @@
         "lage": "Iran hält die Straße von Hormus für nicht genehmigte Routen gesperrt und will ab 1. Januar zusätzlich alle Schiffe, die israelische Häfen anlaufen, für 24 Monate ausschließen; Minen und Projektile treffen weiter Tanker; die USA setzen ihre Blockade iranischer Häfen durch. Zugleich wächst in Washington der Widerstand gegen den Krieg (War-Powers-Votum 213:208), Israel regiert mit Eisenkot eine neue Regierung. Die Houthis feuerten in der Nacht zum 12.12. erneut zwei Raketen auf Riad (abgefangen); saudische Luftangriffe im Jemen sollen über 50 Menschen getötet haben. Brent fiel in der Woche um 7,5 % auf 84,77 $.",
         "meldungen": [
           {
+            "tag": "Hormus",
+            "titel": "Iran: Supertanker mit über 2 Mio. Barrel Rohöl läuft südlich von Hormus auf Seemine und brennt",
+            "warum": "Laut Revolutionsgarden wurde der Maschinenraum schwer beschädigt und die Crew verließ das Schiff; Name, Flagge und Schäden sind nicht unabhängig bestätigt – neues Risiko für Tankerraten vor Börsenstart am Montag.",
+            "quelle": "Middle East Monitor",
+            "url": "https://www.middleeastmonitor.com/20261212-supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc",
+            "zeit": "12.12.",
+            "medien": [
+              "Middle East Monitor",
+              "Dawn",
+              "Press TV"
+            ]
+          },
+          {
             "tag": "Houthis",
             "titel": "Houthis melden fünf Angriffe auf Saudi-Arabien, darunter Hafen Dschidda und Ost-West-Pipeline",
             "warum": "Vergeltung für saudische Luftangriffe auf ein Gefängnis in Saada; Riad äußerte sich zunächst nicht.",
@@ -7071,18 +7071,6 @@
             "medien": [
               "AFP",
               "Al Jazeera"
-            ]
-          },
-          {
-            "tag": "Jemen",
-            "titel": "Kämpfe um belagertes Taiz eskalieren – mehr als 100 Tote",
-            "warum": "Die Front im Jemen weitet sich seit Juli wieder aus.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
-            "zeit": "12.12.",
-            "medien": [
-              "Al Jazeera",
-              "AFP"
             ]
           }
         ]
@@ -7586,7 +7574,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "13.12., 05:03 Uhr",
+    "stand": "13.12., 07:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7608,7 +7596,7 @@
       },
       {
         "tag": "Energie",
-        "text": "Die Houthis melden fünf Angriffe auf Saudi-Arabien, darunter auf den Hafen Dschidda und eine Pumpstation der Ost-West-Pipeline, die Hormus umgeht – Riad schweigt bislang; Brent war am Freitag mit 84,77 $ auf den tiefsten Stand seit August gefallen.",
+        "text": "Die Houthis melden Angriffe auf den Hafen Dschidda und eine Pumpstation der saudischen Ost-West-Pipeline, die Hormus umgeht, und laut Irans Revolutionsgarden brennt ein Supertanker mit über 2 Mio. Barrel nach einem Minentreffer südlich von Hormus – nach Brent bei 84,77 $ (tiefster Stand seit August) droht am Montag die Rückkehr der Risikoprämie.",
         "quelle": "Reuters",
         "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-claim-attacks-jeddah-205248568.html"
       },
@@ -7707,8 +7695,8 @@
       },
       {
         "tag": "Energie",
-        "titel": "Houthis zielen auf Dschidda und die Hormus-Umgehung",
-        "text": "Nach saudischen Luftangriffen auf ein Gefängnis in Saada mit laut Houthis mehr als 50 Toten meldete die Miliz am Samstagabend fünf Angriffe auf Saudi-Arabien, darunter auf den Rotmeerhafen Dschidda und eine Pumpstation der Ost-West-Pipeline. Diese Leitung bringt Rohöl von den Feldern im Osten nach Yanbu am Roten Meer und ist Riads wichtigster Weg um die eingeschränkte Straße von Hormus herum. Saudi-Arabien äußerte sich zunächst nicht; Schäden sind nicht unabhängig bestätigt.\n\nDer Ölmarkt hatte die Woche mit einem Minus von 7,5 % beendet, weil er auf eine Deeskalation am Golf setzte (Brent 84,77 $, tiefster Stand seit August). Bestätigen sich Treffer an der Pipeline, dürfte ein Teil der Risikoprämie am Montag zurückkehren. Um 11:00 Uhr folgt der OPEC-Monatsbericht.",
+        "titel": "Houthis zielen auf Dschidda und die Hormus-Umgehung – Supertanker trifft Mine",
+        "text": "Nach saudischen Luftangriffen auf ein Gefängnis in Saada mit laut Houthis mehr als 50 Toten meldete die Miliz am Samstagabend fünf Angriffe auf Saudi-Arabien, darunter auf den Rotmeerhafen Dschidda und eine Pumpstation der Ost-West-Pipeline. Diese Leitung bringt Rohöl von den Feldern im Osten nach Yanbu am Roten Meer und ist Riads wichtigster Weg um die eingeschränkte Straße von Hormus herum. Saudi-Arabien äußerte sich zunächst nicht; Schäden sind nicht unabhängig bestätigt.\n\nHinzu kommt eine Meldung der iranischen Revolutionsgarden: Ein Supertanker mit mehr als 2 Mio. Barrel Rohöl soll in der Nacht zum Samstag südlich der Straße von Hormus auf eine Seemine gelaufen sein, explodiert und in Brand geraten; die Crew habe das Schiff verlassen. Name, Flagge und Schadensbild sind nicht unabhängig bestätigt – schon am Freitag hatte ein unbekanntes Projektil einen Tanker vor Oman getroffen.\n\nDer Ölmarkt hatte die Woche mit einem Minus von 7,5 % beendet, weil er auf eine Deeskalation am Golf setzte (Brent 84,77 $, tiefster Stand seit August). Bestätigen sich Treffer an der Pipeline, dürfte ein Teil der Risikoprämie am Montag zurückkehren. Um 11:00 Uhr folgt der OPEC-Monatsbericht.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -7718,7 +7706,7 @@
           {
             "markt": "Tankerraten / Frachtversicherung",
             "richtung": "steigt",
-            "warum": "Nach Hormus wird auch das Rote Meer für saudische Exporte riskanter."
+            "warum": "Minentreffer bei Hormus und Angriffe auf Dschidda machen beide Exportwege der Golfstaaten riskanter."
           },
           {
             "markt": "Saudi Aramco",
@@ -7818,7 +7806,7 @@
     ]
   },
   "energie": {
-    "stand": "13.12. 05:03",
+    "stand": "13.12. 07:03",
     "oel": {
       "lage": "Brent schloss am Freitag bei 84,77 $ (Woche −7,5 %), WTI bei 77,20 $ – tiefster Stand seit August, weil Deeskalationshoffnungen am Golf, mehr Tankerverkehr in Hormus und steigende US-Lager die Kriegsprämie schmälerten. Neues Risiko: Die Houthis melden am Samstag Angriffe auf Dschidda und eine Pumpstation der saudischen Ost-West-Pipeline; am Montag um 11:00 Uhr folgt der OPEC-Monatsbericht.",
       "foerderung": [
@@ -8121,6 +8109,19 @@
     "news": [
       {
         "tag": "Öl",
+        "titel": "Iran: Supertanker mit über 2 Mio. Barrel Rohöl läuft südlich von Hormus auf Seemine und brennt",
+        "warum": "Laut Revolutionsgarden wurde der Maschinenraum schwer beschädigt und die Crew verließ das Schiff; Name, Flagge und Schäden sind nicht unabhängig bestätigt – neues Risiko für Tankerraten vor Börsenstart am Montag.",
+        "quelle": "Middle East Monitor",
+        "url": "https://www.middleeastmonitor.com/20261212-supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc",
+        "zeit": "12.12.",
+        "medien": [
+          "Middle East Monitor",
+          "Dawn",
+          "Press TV"
+        ]
+      },
+      {
+        "tag": "Öl",
         "titel": "Houthis melden Angriff auf Pumpstation der saudischen Ost-West-Pipeline und Hafen Dschidda",
         "warum": "Die Leitung nach Yanbu ist Saudi-Arabiens Umgehung der Straße von Hormus.",
         "quelle": "Reuters",
@@ -8188,18 +8189,6 @@
         "zeit": "11.12., 10:07",
         "medien": [
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "Brent auf tiefstem Stand seit August – 87,11 $",
-        "warum": "Trübe Börsenstimmung und mehr Angebot vom Golf (Goldman: Exporte im Dezember bei 98 % des Niveaus von 2025) drücken den Preis.",
-        "quelle": "dpa",
-        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70361666-oelpreise-fallen-kraeftig-brent-auf-tiefstem-stand-seit-august-016.htm",
-        "zeit": "11.12., 08:12",
-        "medien": [
-          "dpa",
-          "Handelsblatt"
         ]
       }
     ]
