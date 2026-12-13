@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "13.12.2026, 12:03 Uhr",
+  "aktualisiert": "13.12.2026, 15:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -3005,13 +3005,6 @@
           "naechste": [
             {
               "datum": "So 13.12.",
-              "heim": "Lazio",
-              "gast": "Roma",
-              "info": "15. Spieltag",
-              "zeit": "12:30"
-            },
-            {
-              "datum": "So 13.12.",
               "heim": "Inter",
               "gast": "Torino",
               "info": "15. Spieltag",
@@ -3040,6 +3033,12 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "So 13.12.",
+              "heim": "Lazio",
+              "gast": "Roma",
+              "ergebnis": "0:0"
+            },
             {
               "datum": "Sa 12.12.",
               "heim": "Como",
@@ -3084,13 +3083,6 @@
               "heim": "Juventus Turin",
               "gast": "Udinese",
               "ergebnis": "4:0"
-            },
-            {
-              "datum": "So 06.12.",
-              "heim": "Lazio Rom",
-              "gast": "Atalanta",
-              "ergebnis": "2:2",
-              "info": "14. Spieltag"
             }
           ]
         }
@@ -6804,7 +6796,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 13.12., 12:03 Uhr",
+    "stand": "Stand 13.12., 15:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7016,6 +7008,18 @@
         "meldungen": [
           {
             "tag": "Iran",
+            "titel": "Revolutionsgarden: Drei Tanker seit Samstagnacht in der Straße von Hormus auf Seeminen gelaufen",
+            "warum": "Statt eines einzelnen Treffers meldet Iran nun drei Minentreffer binnen eines Tages; unabhängig bestätigt ist das nicht, doch es erhöht das Risiko für den Tankerverkehr vor der Marktöffnung am Montag.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
+            "zeit": "13.12.",
+            "medien": [
+              "Al Jazeera",
+              "CNBC"
+            ]
+          },
+          {
+            "tag": "Iran",
             "titel": "Araghchi reist nach Libyen – erster Besuch eines iranischen Außenministers seit fast 17 Jahren",
             "warum": "Teheran sucht unter der US-Seeblockade, die seine Rohölexporte seit drei Monaten stoppt, neue Partner für Handel sowie Öl- und Gas-Kooperation.",
             "quelle": "The National",
@@ -7062,17 +7066,6 @@
               "Al Jazeera",
               "Maritime Executive",
               "Seatrade Maritime"
-            ]
-          },
-          {
-            "tag": "Hormus",
-            "titel": "Unbekanntes Projektil trifft Tanker bei der Ausfahrt aus der Straße von Hormus",
-            "warum": "Treffer an Backbord rund 15 Seemeilen nordöstlich von Hasab (Oman) am 11.12. gegen 16:35 Uhr; Crew unverletzt, Herkunft unklar – Risiko für Frachtraten und Versicherungsprämien.",
-            "quelle": "Anadolu",
-            "url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency/4156437",
-            "zeit": "12.12.",
-            "medien": [
-              "Anadolu"
             ]
           }
         ]
@@ -7576,7 +7569,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "13.12., 12:03 Uhr",
+    "stand": "13.12., 15:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7598,9 +7591,9 @@
       },
       {
         "tag": "Energie",
-        "text": "Die Houthis melden Angriffe auf den Hafen Dschidda und eine Pumpstation der saudischen Ost-West-Pipeline, die Hormus umgeht, und laut Irans Revolutionsgarden brennt ein Supertanker mit über 2 Mio. Barrel nach einem Minentreffer südlich von Hormus – nach Brent bei 84,77 $ (tiefster Stand seit August) droht am Montag die Rückkehr der Risikoprämie.",
-        "quelle": "Reuters",
-        "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-claim-attacks-jeddah-205248568.html"
+        "text": "Irans Revolutionsgarden melden inzwischen drei Tanker, die seit Samstagnacht in der Straße von Hormus auf Seeminen gelaufen sind, die Houthis Angriffe auf den Hafen Dschidda und die saudische Ost-West-Pipeline – nach Brent bei 84,77 $ (tiefster Stand seit August) droht am Montag die Rückkehr der Risikoprämie.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
       },
       {
         "tag": "Unternehmen",
@@ -7697,8 +7690,8 @@
       },
       {
         "tag": "Energie",
-        "titel": "Houthis zielen auf Dschidda und die Hormus-Umgehung – Supertanker trifft Mine",
-        "text": "Nach saudischen Luftangriffen auf ein Gefängnis in Saada mit laut Houthis mehr als 50 Toten meldete die Miliz am Samstagabend fünf Angriffe auf Saudi-Arabien, darunter auf den Rotmeerhafen Dschidda und eine Pumpstation der Ost-West-Pipeline. Diese Leitung bringt Rohöl von den Feldern im Osten nach Yanbu am Roten Meer und ist Riads wichtigster Weg um die eingeschränkte Straße von Hormus herum. Saudi-Arabien äußerte sich zunächst nicht; Schäden sind nicht unabhängig bestätigt.\n\nHinzu kommt eine Meldung der iranischen Revolutionsgarden: Ein Supertanker mit mehr als 2 Mio. Barrel Rohöl soll in der Nacht zum Samstag südlich der Straße von Hormus auf eine Seemine gelaufen sein, explodiert und in Brand geraten; die Crew habe das Schiff verlassen. Name, Flagge und Schadensbild sind nicht unabhängig bestätigt – schon am Freitag hatte ein unbekanntes Projektil einen Tanker vor Oman getroffen.\n\nDer Ölmarkt hatte die Woche mit einem Minus von 7,5 % beendet, weil er auf eine Deeskalation am Golf setzte (Brent 84,77 $, tiefster Stand seit August). Bestätigen sich Treffer an der Pipeline, dürfte ein Teil der Risikoprämie am Montag zurückkehren. Um 11:00 Uhr folgt der OPEC-Monatsbericht.",
+        "titel": "Houthis zielen auf Dschidda und die Hormus-Umgehung – drei Tanker treffen Minen",
+        "text": "Nach saudischen Luftangriffen auf ein Gefängnis in Saada mit laut Houthis mehr als 50 Toten meldete die Miliz am Samstagabend fünf Angriffe auf Saudi-Arabien, darunter auf den Rotmeerhafen Dschidda und eine Pumpstation der Ost-West-Pipeline. Diese Leitung bringt Rohöl von den Feldern im Osten nach Yanbu am Roten Meer und ist Riads wichtigster Weg um die eingeschränkte Straße von Hormus herum. Saudi-Arabien äußerte sich zunächst nicht; Schäden sind nicht unabhängig bestätigt.\n\nHinzu kommen Meldungen der iranischen Revolutionsgarden: Zunächst soll ein Supertanker mit mehr als 2 Mio. Barrel Rohöl südlich der Straße von Hormus auf eine Seemine gelaufen und in Brand geraten sein; am Sonntag sprachen die Revolutionsgarden von insgesamt drei Tankern, die seit Samstagnacht Minen getroffen hätten. Namen, Flaggen und Schäden sind nicht unabhängig bestätigt – schon am Freitag hatte ein unbekanntes Projektil einen Tanker vor Oman getroffen.\n\nDer Ölmarkt hatte die Woche mit einem Minus von 7,5 % beendet, weil er auf eine Deeskalation am Golf setzte (Brent 84,77 $, tiefster Stand seit August). Bestätigen sich Treffer an der Pipeline, dürfte ein Teil der Risikoprämie am Montag zurückkehren. Um 11:00 Uhr folgt der OPEC-Monatsbericht.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -7808,7 +7801,7 @@
     ]
   },
   "energie": {
-    "stand": "13.12. 07:03",
+    "stand": "13.12. 15:03",
     "oel": {
       "lage": "Brent schloss am Freitag bei 84,77 $ (Woche −7,5 %), WTI bei 77,20 $ – tiefster Stand seit August, weil Deeskalationshoffnungen am Golf, mehr Tankerverkehr in Hormus und steigende US-Lager die Kriegsprämie schmälerten. Neues Risiko: Die Houthis melden am Samstag Angriffe auf Dschidda und eine Pumpstation der saudischen Ost-West-Pipeline; am Montag um 11:00 Uhr folgt der OPEC-Monatsbericht.",
       "foerderung": [
@@ -8111,6 +8104,18 @@
     "news": [
       {
         "tag": "Öl",
+        "titel": "Revolutionsgarden: Drei Tanker seit Samstagnacht in der Straße von Hormus auf Seeminen gelaufen",
+        "warum": "Statt eines einzelnen Treffers meldet Iran nun drei Minentreffer binnen eines Tages; unabhängig bestätigt ist das nicht, doch es erhöht das Risiko für den Tankerverkehr vor der Marktöffnung am Montag.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
+        "zeit": "13.12.",
+        "medien": [
+          "Al Jazeera",
+          "CNBC"
+        ]
+      },
+      {
+        "tag": "Öl",
         "titel": "Iran: Supertanker mit über 2 Mio. Barrel Rohöl läuft südlich von Hormus auf Seemine und brennt",
         "warum": "Laut Revolutionsgarden wurde der Maschinenraum schwer beschädigt und die Crew verließ das Schiff; Name, Flagge und Schäden sind nicht unabhängig bestätigt – neues Risiko für Tankerraten vor Börsenstart am Montag.",
         "quelle": "Middle East Monitor",
@@ -8178,17 +8183,6 @@
         "quelle": "Tradingpedia",
         "url": "https://www.tradingpedia.com/2026/12/11/ttf-gas-futures-slide-as-geopolitical-risk-premium-eases/",
         "zeit": "11.12.",
-        "medien": [
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "IEA: Ölüberschuss 2027 kleiner als erwartet – 2,5 statt 3,8 Mio. Barrel/Tag",
-        "warum": "Angriffe auf Tanker, Häfen und Anlagen bremsen die Erholung der Golf-Exporte, Russlands Förderung fiel im November um fast 9 %.",
-        "quelle": "Reuters",
-        "url": "https://www.investing.com/news/commodities-news/world-oil-market-to-see-smaller-surplus-in-2027-iea-says-5081377",
-        "zeit": "11.12., 10:07",
         "medien": [
           "Reuters"
         ]
