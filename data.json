@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "13.12.2026, 15:03 Uhr",
+  "aktualisiert": "13.12.2026, 17:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -2219,13 +2219,6 @@
           "naechste": [
             {
               "datum": "So 13.12.",
-              "zeit": "15:30",
-              "heim": "1. FSV Mainz 05",
-              "gast": "SC Freiburg",
-              "info": "13. Spieltag"
-            },
-            {
-              "datum": "So 13.12.",
               "zeit": "17:30",
               "heim": "TSG Hoffenheim",
               "gast": "FC Bayern München",
@@ -2240,6 +2233,13 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "So 13.12.",
+              "heim": "1. FSV Mainz 05",
+              "gast": "SC Freiburg",
+              "ergebnis": "1:2",
+              "info": "13. Spieltag"
+            },
             {
               "datum": "Sa 12.12.",
               "heim": "Borussia Mönchengladbach",
@@ -2287,13 +2287,6 @@
               "heim": "SV Elversberg",
               "gast": "VfB Stuttgart",
               "ergebnis": "5:2",
-              "info": "12. Spieltag"
-            },
-            {
-              "datum": "So 06.12.",
-              "heim": "FC Schalke 04",
-              "gast": "Borussia Dortmund",
-              "ergebnis": "0:1",
               "info": "12. Spieltag"
             }
           ]
@@ -2481,20 +2474,6 @@
             {
               "datum": "So 13.12.",
               "zeit": "15:00",
-              "heim": "Sunderland",
-              "gast": "Nottingham Forest",
-              "info": "15. Spieltag"
-            },
-            {
-              "datum": "So 13.12.",
-              "zeit": "15:00",
-              "heim": "FC Arsenal",
-              "gast": "Bournemouth",
-              "info": "15. Spieltag"
-            },
-            {
-              "datum": "So 13.12.",
-              "zeit": "15:00",
               "heim": "Brighton & Hove Albion",
               "gast": "Everton",
               "info": "15. Spieltag"
@@ -2508,6 +2487,20 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "So 13.12.",
+              "heim": "Sunderland",
+              "gast": "Nottingham Forest",
+              "ergebnis": "2:2",
+              "info": "15. Spieltag"
+            },
+            {
+              "datum": "So 13.12.",
+              "heim": "FC Arsenal",
+              "gast": "Bournemouth",
+              "ergebnis": "4:1",
+              "info": "15. Spieltag"
+            },
             {
               "datum": "Sa 12.12.",
               "heim": "Manchester City",
@@ -2548,20 +2541,6 @@
               "heim": "Newcastle United",
               "gast": "Sunderland",
               "ergebnis": "0:1",
-              "info": "14. Spieltag"
-            },
-            {
-              "datum": "So 06.12.",
-              "heim": "Everton",
-              "gast": "Fulham",
-              "ergebnis": "2:2",
-              "info": "14. Spieltag"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "Brentford",
-              "gast": "Manchester City",
-              "ergebnis": "1:1",
               "info": "14. Spieltag"
             }
           ]
@@ -3005,13 +2984,6 @@
           "naechste": [
             {
               "datum": "So 13.12.",
-              "heim": "Inter",
-              "gast": "Torino",
-              "info": "15. Spieltag",
-              "zeit": "15:00"
-            },
-            {
-              "datum": "So 13.12.",
               "heim": "Parma",
               "gast": "Florenz",
               "info": "15. Spieltag",
@@ -3033,6 +3005,13 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "So 13.12.",
+              "heim": "Inter",
+              "gast": "Torino",
+              "ergebnis": "3:3",
+              "info": "15. Spieltag"
+            },
             {
               "datum": "So 13.12.",
               "heim": "Lazio",
@@ -3077,12 +3056,6 @@
               "heim": "AC Mailand",
               "gast": "Parma",
               "ergebnis": "1:0"
-            },
-            {
-              "datum": "So 06.12.",
-              "heim": "Juventus Turin",
-              "gast": "Udinese",
-              "ergebnis": "4:0"
             }
           ]
         }
@@ -6796,7 +6769,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 13.12., 15:03 Uhr",
+    "stand": "Stand 13.12., 17:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7008,14 +6981,15 @@
         "meldungen": [
           {
             "tag": "Iran",
-            "titel": "Revolutionsgarden: Drei Tanker seit Samstagnacht in der Straße von Hormus auf Seeminen gelaufen",
-            "warum": "Statt eines einzelnen Treffers meldet Iran nun drei Minentreffer binnen eines Tages; unabhängig bestätigt ist das nicht, doch es erhöht das Risiko für den Tankerverkehr vor der Marktöffnung am Montag.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
-            "zeit": "13.12.",
+            "titel": "Revolutionsgarden: Fünf Tanker seit Sonntagfrüh in der Straße von Hormus auf Minen gelaufen und in Brand geraten",
+            "warum": "Die Zahl der gemeldeten Minentreffer steigt binnen Stunden von drei auf fünf, angeblich trotz US-Luftbegleitung; unabhängig bestätigt ist das nicht, doch es erhöht Versicherungsprämien und Ölrisiko vor der Marktöffnung am Montag.",
+            "quelle": "Reuters",
+            "url": "https://www.usnews.com/news/world/articles/2026-12-13/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz",
+            "zeit": "13.12., 16:40",
             "medien": [
-              "Al Jazeera",
-              "CNBC"
+              "Reuters",
+              "CNBC",
+              "Al Jazeera"
             ]
           },
           {
@@ -7569,7 +7543,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "13.12., 15:03 Uhr",
+    "stand": "13.12., 17:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7591,9 +7565,9 @@
       },
       {
         "tag": "Energie",
-        "text": "Irans Revolutionsgarden melden inzwischen drei Tanker, die seit Samstagnacht in der Straße von Hormus auf Seeminen gelaufen sind, die Houthis Angriffe auf den Hafen Dschidda und die saudische Ost-West-Pipeline – nach Brent bei 84,77 $ (tiefster Stand seit August) droht am Montag die Rückkehr der Risikoprämie.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+        "text": "Irans Revolutionsgarden melden inzwischen fünf Tanker, die seit Sonntagfrüh in der Straße von Hormus auf Seeminen gelaufen und in Brand geraten sind (laut Iran trotz US-Luftbegleitung, unbestätigt), dazu Houthi-Angriffe auf Dschidda und die saudische Ost-West-Pipeline – nach Brent bei 84,77 $ (tiefster Stand seit August) droht am Montag die Rückkehr der Risikoprämie.",
+        "quelle": "Reuters",
+        "url": "https://www.usnews.com/news/world/articles/2026-12-13/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz"
       },
       {
         "tag": "Unternehmen",
@@ -7690,8 +7664,8 @@
       },
       {
         "tag": "Energie",
-        "titel": "Houthis zielen auf Dschidda und die Hormus-Umgehung – drei Tanker treffen Minen",
-        "text": "Nach saudischen Luftangriffen auf ein Gefängnis in Saada mit laut Houthis mehr als 50 Toten meldete die Miliz am Samstagabend fünf Angriffe auf Saudi-Arabien, darunter auf den Rotmeerhafen Dschidda und eine Pumpstation der Ost-West-Pipeline. Diese Leitung bringt Rohöl von den Feldern im Osten nach Yanbu am Roten Meer und ist Riads wichtigster Weg um die eingeschränkte Straße von Hormus herum. Saudi-Arabien äußerte sich zunächst nicht; Schäden sind nicht unabhängig bestätigt.\n\nHinzu kommen Meldungen der iranischen Revolutionsgarden: Zunächst soll ein Supertanker mit mehr als 2 Mio. Barrel Rohöl südlich der Straße von Hormus auf eine Seemine gelaufen und in Brand geraten sein; am Sonntag sprachen die Revolutionsgarden von insgesamt drei Tankern, die seit Samstagnacht Minen getroffen hätten. Namen, Flaggen und Schäden sind nicht unabhängig bestätigt – schon am Freitag hatte ein unbekanntes Projektil einen Tanker vor Oman getroffen.\n\nDer Ölmarkt hatte die Woche mit einem Minus von 7,5 % beendet, weil er auf eine Deeskalation am Golf setzte (Brent 84,77 $, tiefster Stand seit August). Bestätigen sich Treffer an der Pipeline, dürfte ein Teil der Risikoprämie am Montag zurückkehren. Um 11:00 Uhr folgt der OPEC-Monatsbericht.",
+        "titel": "Houthis zielen auf Dschidda und die Hormus-Umgehung – Iran meldet fünf Minentreffer an Tankern",
+        "text": "Nach saudischen Luftangriffen auf ein Gefängnis in Saada mit laut Houthis mehr als 50 Toten meldete die Miliz am Samstagabend fünf Angriffe auf Saudi-Arabien, darunter auf den Rotmeerhafen Dschidda und eine Pumpstation der Ost-West-Pipeline. Diese Leitung bringt Rohöl von den Feldern im Osten nach Yanbu am Roten Meer und ist Riads wichtigster Weg um die eingeschränkte Straße von Hormus herum. Saudi-Arabien äußerte sich zunächst nicht; Schäden sind nicht unabhängig bestätigt.\n\nHinzu kommen Meldungen der iranischen Revolutionsgarden: Zunächst soll ein Supertanker mit mehr als 2 Mio. Barrel Rohöl südlich der Straße von Hormus auf eine Seemine gelaufen und in Brand geraten sein; am Sonntagnachmittag sprachen die Revolutionsgarden in zwei Erklärungen von insgesamt fünf Tankern, die seit Sonntagfrüh Minen getroffen hätten und in Brand geraten seien – teils trotz Begleitung durch US-Militärflugzeuge; zudem soll die US-Armee eine weitere MQ-9-Drohne verloren haben. Namen, Flaggen und Schäden sind nicht unabhängig bestätigt – schon am Freitag hatte ein unbekanntes Projektil einen Tanker vor Oman getroffen.\n\nDer Ölmarkt hatte die Woche mit einem Minus von 7,5 % beendet, weil er auf eine Deeskalation am Golf setzte (Brent 84,77 $, tiefster Stand seit August). Bestätigen sich Treffer an der Pipeline, dürfte ein Teil der Risikoprämie am Montag zurückkehren. Um 11:00 Uhr folgt der OPEC-Monatsbericht.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -7801,9 +7775,9 @@
     ]
   },
   "energie": {
-    "stand": "13.12. 15:03",
+    "stand": "13.12. 17:03",
     "oel": {
-      "lage": "Brent schloss am Freitag bei 84,77 $ (Woche −7,5 %), WTI bei 77,20 $ – tiefster Stand seit August, weil Deeskalationshoffnungen am Golf, mehr Tankerverkehr in Hormus und steigende US-Lager die Kriegsprämie schmälerten. Neues Risiko: Die Houthis melden am Samstag Angriffe auf Dschidda und eine Pumpstation der saudischen Ost-West-Pipeline; am Montag um 11:00 Uhr folgt der OPEC-Monatsbericht.",
+      "lage": "Brent schloss am Freitag bei 84,77 $ (Woche −7,5 %), WTI bei 77,20 $ – tiefster Stand seit August, weil Deeskalationshoffnungen am Golf, mehr Tankerverkehr in Hormus und steigende US-Lager die Kriegsprämie schmälerten. Neues Risiko: Die Houthis melden Angriffe auf Dschidda und eine Pumpstation der saudischen Ost-West-Pipeline, Irans Revolutionsgarden fünf Minentreffer an Tankern in Hormus seit Sonntagfrüh; am Montag um 11:00 Uhr folgt der OPEC-Monatsbericht.",
       "foerderung": [
         {
           "land": "USA",
@@ -8104,14 +8078,15 @@
     "news": [
       {
         "tag": "Öl",
-        "titel": "Revolutionsgarden: Drei Tanker seit Samstagnacht in der Straße von Hormus auf Seeminen gelaufen",
-        "warum": "Statt eines einzelnen Treffers meldet Iran nun drei Minentreffer binnen eines Tages; unabhängig bestätigt ist das nicht, doch es erhöht das Risiko für den Tankerverkehr vor der Marktöffnung am Montag.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
-        "zeit": "13.12.",
+        "titel": "Revolutionsgarden: Fünf Tanker seit Sonntagfrüh in der Straße von Hormus auf Minen gelaufen und in Brand geraten",
+        "warum": "Die Zahl der gemeldeten Minentreffer steigt binnen Stunden von drei auf fünf, angeblich trotz US-Luftbegleitung; unabhängig bestätigt ist das nicht, doch es erhöht Versicherungsprämien und Ölrisiko vor der Marktöffnung am Montag.",
+        "quelle": "Reuters",
+        "url": "https://www.usnews.com/news/world/articles/2026-12-13/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz",
+        "zeit": "13.12., 16:40",
         "medien": [
-          "Al Jazeera",
-          "CNBC"
+          "Reuters",
+          "CNBC",
+          "Al Jazeera"
         ]
       },
       {
