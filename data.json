@@ -1,7 +1,30 @@
 {
-  "aktualisiert": "12.12.2026, 18:03 Uhr",
+  "aktualisiert": "13.12.2026, 05:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Handel",
+        "titel": "Trump lädt Xi zum Abschluss des G20-Gipfels zum Abendessen – Handelsfrieden läuft am 10. Januar aus",
+        "warum": "Eine Verlängerung der Zollpause und Fragen zu seltenen Erden und Chip-Exporten bestimmen die Stimmung an Chinas und Amerikas Börsen.",
+        "quelle": "Reuters",
+        "url": "https://tribune.com.pk/story/2645241/trump-to-host-xi-for-dinner-at-end-of-g20-summit",
+        "zeit": "12.12., 16:45",
+        "medien": [
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Energie",
+        "titel": "Houthis melden Angriffe auf Hafen Dschidda und Pumpstation der saudischen Ost-West-Pipeline",
+        "warum": "Die Pipeline ist Riads Umgehung der Straße von Hormus – bestätigte Schäden würden die Kriegsprämie beim Öl zurückbringen.",
+        "quelle": "Reuters",
+        "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-claim-attacks-jeddah-205248568.html",
+        "zeit": "12.12., 21:52",
+        "medien": [
+          "Reuters",
+          "Al Jazeera"
+        ]
+      },
       {
         "tag": "Märkte",
         "titel": "S&P 500 schließt Freitag 0,3 % höher bei 7.066 – Wochenminus 3,2 %, Nasdaq +1,1 %",
@@ -53,18 +76,6 @@
         ]
       },
       {
-        "tag": "Geldpolitik",
-        "titel": "Reuters-Umfrage: Alle 73 Ökonomen erwarten EZB-Erhöhung auf 2,75 % am 17.12.",
-        "warum": "38 rechnen mit einem weiteren Schritt im März; die Inflation liegt bei 3,7 %, die Kernrate bei 2,4 %.",
-        "quelle": "Reuters",
-        "url": "https://whtc.com/2026/12/09/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll/",
-        "zeit": "09.12.",
-        "medien": [
-          "Reuters",
-          "Handelsblatt"
-        ]
-      },
-      {
         "tag": "Märkte",
         "titel": "DAX schließt mit −1,6 % bei rund 25.190 Punkten – Wochenminus rund 3 %",
         "warum": "Zinssorgen und Zweifel an der KI-Finanzierung belasten; das Tagestief lag bei 24.890, die Erholung an der Wall Street bremst den Verlust.",
@@ -85,18 +96,6 @@
         "zeit": "11.12., 10:07",
         "medien": [
           "Reuters"
-        ]
-      },
-      {
-        "tag": "KI",
-        "titel": "Nscale stoppt Bau des 8-GW-Rechenzentrums für Anthropic – Finanzierung fehlt",
-        "warum": "Erstes großes KI-Projekt, das an der Finanzierung hängt; zusammen mit Nvidias Warnung vor Kapitalproblemen der Partner Auslöser des Ausverkaufs.",
-        "quelle": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-        "zeit": "10.12., 15:58",
-        "medien": [
-          "TechCrunch",
-          "Benzinga"
         ]
       }
     ],
@@ -204,7 +203,7 @@
     ],
     "renditen_stand": "Stand 11.12. (Schluss): USA 4,88 % (Yahoo Finance/AP); übrige Werte Stand 10.12. bzw. 08.12. – die Seite lädt Renditen live.",
     "watchlist": {
-      "stand": "Stand 12.12., 05:11 Uhr (für den Handel ab Montag)",
+      "stand": "Stand 13.12., 05:03 Uhr (für den Handel ab Montag)",
       "maerkte": [
         {
           "markt": "USA",
@@ -213,17 +212,17 @@
             {
               "name": "Oracle",
               "symbol": "NYSE:ORCL",
-              "grund": "Zahlen am Montag nachbörslich (Konsens 1,89 $ EPS, 21,33 Mrd. $ Umsatz) – Test für Cashflow und Schulden des KI-Rechenzentrumsausbaus."
+              "grund": "Zahlen Q2 am Montag nachbörslich (Konsens 1,89 $ je Aktie) – Test für Cashflow und KI-Finanzierung."
             },
             {
               "name": "Micron",
               "symbol": "NASDAQ:MU",
-              "grund": "Stieg am Freitag rund 5 % mit der Chip-Erholung; Zahlen am Donnerstag nachbörslich (Konsens rund 38 $ EPS)."
+              "grund": "Zahlen am Donnerstag nachbörslich (Konsens 38,25 $ je Aktie) – Gradmesser für den Speicherboom."
             },
             {
               "name": "Nvidia",
               "symbol": "NASDAQ:NVDA",
-              "grund": "Nach −5,5 % am Donnerstag nahe Jahrestief; Garantien für Neoclouds und der Nscale-Baustopp bleiben Thema."
+              "grund": "Handelsminister Lutnick sagt am Donnerstag zu Exportkontrollen aus; Chips sind Thema beim Treffen Trump–Xi."
             },
             {
               "name": "Meta",
@@ -236,9 +235,9 @@
               "grund": "Quartalsumsatz fast verdoppelt – zweitgrößter KI-Chipwert und Taktgeber für Netzwerk- und Custom-Chips."
             },
             {
-              "name": "GameStop",
-              "symbol": "NYSE:GME",
-              "grund": "Brach am Freitag ein, nachdem das Unternehmen den Verkauf von bis zu 600 Mio. neuen Aktien beantragte."
+              "name": "Nike",
+              "symbol": "NYSE:NKE",
+              "grund": "Zahlen am Donnerstag nachbörslich (Konsens 0,38 $ je Aktie) – Fokus auf Turnaround, China und Margen."
             }
           ]
         },
@@ -254,12 +253,12 @@
             {
               "name": "Rheinmetall",
               "symbol": "XETR:RHM",
-              "grund": "Feiertags-Waffenruhen und der geplante große Gefangenenaustausch in der Ukraine können Rüstungswerte kurzfristig bewegen."
+              "grund": "Trumps Druck auf Selenskyj und Berichte über ausbleibende Patriot-Lieferungen bewegen europäische Rüstungswerte."
             },
             {
               "name": "Shell",
               "symbol": "NYSE:SHEL",
-              "grund": "Brent fiel in der Woche um 7,5 % auf 84,77 $ – Gegenwind für Europas größten Ölkonzern."
+              "grund": "Houthi-Angriffe auf saudische Ölinfrastruktur könnten die Ölpreise nach dem Wochenminus von 7,5 % wieder stützen."
             },
             {
               "name": "RTL Group",
@@ -275,12 +274,12 @@
             {
               "name": "Toyota",
               "symbol": "NYSE:TM",
-              "grund": "Yen bei rund 161,5 je Dollar; eine BoJ-Erhöhung am 18.12. würde den Exporteur über die Währung belasten."
+              "grund": "Tankan-Umfrage am Montag und BoJ-Entscheid bewegen Yen und damit Exportgewinne."
             },
             {
               "name": "Mitsubishi UFJ",
               "symbol": "NYSE:MUFG",
-              "grund": "Größte Bank Japans – profitiert von der erwarteten BoJ-Erhöhung auf 1,50 %."
+              "grund": "Größte Bank Japans profitiert von der erwarteten BoJ-Erhöhung auf 1,50 % am Freitag."
             }
           ]
         },
@@ -296,14 +295,14 @@
             {
               "name": "Alibaba",
               "symbol": "NYSE:BABA",
-              "grund": "China-Daten (Industrie, Einzelhandel) am Dienstag früh; Chinas Rohölimporte lagen in elf Monaten 14 % unter Vorjahr."
+              "grund": "Chinas Konjunkturdaten am Dienstag und das Trump-Xi-Treffen am Dienstagabend entscheiden über die China-Stimmung."
             }
           ]
         }
       ]
     },
     "notenbanken": {
-      "stand": "Markterwartung 12.12., 05:11 Uhr",
+      "stand": "Markterwartung 13.12., 05:03 Uhr",
       "banken": [
         {
           "kuerzel": "Fed",
@@ -358,9 +357,9 @@
               "p": 18
             }
           ],
-          "notiz": "In der Reuters-Umfrage kippte die Mehrheit von Halten zu +25 bp auf 4,25 %; BofA erwartet ein 5:4-Votum mit Bailey als Zünglein an der Waage. Das UK-BIP stagnierte im Oktober (0,0 %).",
-          "quelle": "Central Bank Watch, 02.12.",
-          "url": "https://centralbank.watch/"
+          "notiz": "Die Mehrheit der Ökonomen erwartet +25 bp auf 4,25 %, die zweite Erhöhung in Folge; Swaps sehen zu rund 75 % einen weiteren Schritt bis Ende März. Die Inflation (Okt. 3,6 %) dürfte im November auf rund 3,8 % steigen.",
+          "quelle": "Marc Chandler via TalkMarkets, 12.12.",
+          "url": "https://talkmarkets.com/article/week-ahead-ecb-boe-and-boj-to-hike-while-g20-may-give-trump-and-xi-opportunity-t"
         },
         {
           "kuerzel": "BoJ",
@@ -371,62 +370,31 @@
           "szenarien": [
             {
               "was": "+25 bp",
-              "p": 86
+              "p": 92
             },
             {
               "was": "Halten",
-              "p": 14
+              "p": 8
             }
           ],
-          "notiz": "Trotz der Abwärtsrevision des BIP (Q3 annualisiert −0,8 %) gilt eine Erhöhung auf 1,5 % am 18.12. laut Reuters als weithin erwartet; Analysten sehen bis Juni 1,75 bis 2,0 %. Der Dollar steht bei rund 160,2 Yen.",
-          "quelle": "Reuters, 08.12.",
-          "url": "https://www.investing.com/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction-5072194"
+          "notiz": "Alle 70 Ökonomen einer Reuters-Umfrage erwarten eine Erhöhung auf 1,50 %; Märkte preisen den Schritt nahezu sicher ein. Die Chance auf eine weitere Erhöhung bis Ende März sank auf rund 55 %. Tokioter Kerninflation 2,9 %, der Yen steht bei rund 160 je Dollar.",
+          "quelle": "Marc Chandler via TalkMarkets, 12.12.",
+          "url": "https://talkmarkets.com/article/week-ahead-ecb-boe-and-boj-to-hike-while-g20-may-give-trump-and-xi-opportunity-t"
         }
       ]
     },
     "kalender": {
-      "stand": "12.12., 05:11 Uhr",
+      "stand": "13.12., 05:03 Uhr",
       "termine": [
         {
-          "zeit": "2026-12-11T08:00:00+01:00",
-          "land": "UK",
+          "zeit": "2026-12-14T00:50:00+01:00",
+          "land": "JP",
           "wichtig": 2,
-          "was": "BIP Okt. (M/M)",
-          "prognose": "+0,1 %",
-          "vorher": "+0,2 %",
-          "ist": "0,0 %",
-          "abweichung": "tiefer",
-          "lesart": "Stagnation statt +0,1 %: Dienstleister −0,1 %, Bau +0,7 %; auf drei Monate +0,6 %. Stützt Zinssenkungserwartungen an die BoE, belastet das Pfund leicht."
-        },
-        {
-          "zeit": "2026-12-11T08:00:00+01:00",
-          "land": "UK",
-          "wichtig": 1,
-          "was": "Industrieproduktion Okt. (M/M)",
-          "prognose": "+0,1 %",
-          "vorher": "+0,3 %",
-          "ist": "+0,3 %",
-          "abweichung": "hoeher",
-          "lesart": "Produktion inkl. Industrie +0,3 % – über Konsens, gleicht die Schwäche der Dienstleister aber nicht aus."
-        },
-        {
-          "zeit": "2026-12-11T20:00:00+01:00",
-          "land": "US",
-          "wichtig": 2,
-          "was": "Rede Fed-Gouverneur Waller (Atlantic Council)",
+          "was": "Tankan-Umfrage Q4 (große Industrie)",
           "prognose": null,
           "vorher": null,
-          "ist": "veröffentlicht",
-          "lesart": "Waller stützte nur +25 bp, weil der Dot-Plot zwei bis drei weitere Erhöhungen 2027 signalisiert – „sehr falkenhaft“; die Januar-Erhöhung bleibt wahrscheinlich."
-        },
-        {
-          "zeit": "2026-12-11T20:15:00+01:00",
-          "land": "US",
-          "wichtig": 1,
-          "was": "Rede Fed-Gouverneurin Cook",
-          "prognose": null,
-          "vorher": null,
-          "ist": "veröffentlicht"
+          "ist": null,
+          "lesart": "Letzter großer Stimmungsindikator vor dem BoJ-Entscheid am Freitag."
         },
         {
           "zeit": "2026-12-15T03:00:00+01:00",
@@ -480,7 +448,8 @@
           "was": "Verbraucherpreise Nov. (J/J)",
           "prognose": null,
           "vorher": "3,6 %",
-          "ist": null
+          "ist": null,
+          "lesart": "Die BoE selbst erwartet rund 3,8 %; ein höherer Wert würde die Erhöhung am Donnerstag absichern."
         },
         {
           "zeit": "2026-12-16T09:30:00+01:00",
@@ -578,9 +547,9 @@
           "zeit": "2026-12-18T00:30:00+01:00",
           "land": "JP",
           "wichtig": 2,
-          "was": "Verbraucherpreise Nov. (J/J)",
-          "prognose": null,
-          "vorher": null,
+          "was": "Verbraucherpreise Nov., Kernrate (J/J)",
+          "prognose": "2,6 %",
+          "vorher": "2,2 %",
           "ist": null
         },
         {
@@ -622,18 +591,8 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "12.12., 05:11 Uhr",
+      "stand": "13.12., 05:03 Uhr",
       "termine": [
-        {
-          "zeit": "2026-12-11T07:00:00+01:00",
-          "land": "DE",
-          "wichtig": 1,
-          "was": "Fraport: Verkehrszahlen November",
-          "prognose": null,
-          "vorher": null,
-          "ist": "erledigt",
-          "lesart": "Frankfurt mit 4,6 Mio. Passagieren 5,4 % unter Vorjahr (Flüge −9,9 %, Fracht −3,4 %), weil Airlines Europa-Strecken streichen; Auslastung mit 80,1 % aber Novemberrekord, Konzern −3,5 %."
-        },
         {
           "zeit": "2026-12-14T22:05:00+01:00",
           "zeit_text": "nb.",
@@ -644,6 +603,18 @@
           "vorher": "EPS 2,26 $",
           "ist": null,
           "lesart": "Umsatzkonsens 21,33 Mrd. $; im Fokus Cashflow, Schulden und der Auftragsbestand für KI-Rechenzentren."
+        },
+        {
+          "zeit": "2026-12-15T12:00:00+01:00",
+          "ohne_zeit": true,
+          "zeit_text": "ganztägig",
+          "land": "US",
+          "wichtig": 2,
+          "was": "Anthropic: Ende der Lock-up-Frist (teilweise)",
+          "prognose": null,
+          "vorher": null,
+          "ist": null,
+          "lesart": "Bis zu 303 Mio. Aktien werden handelbar, nach Aufnahme in die Russell-Indizes."
         },
         {
           "zeit": "2026-12-15T22:05:00+01:00",
@@ -752,7 +723,7 @@
       ]
     },
     "deals": {
-      "stand": "Stand 12.12., 05:11 Uhr",
+      "stand": "Stand 13.12., 05:03 Uhr",
       "deals": [
         {
           "art": "Fusion",
@@ -1024,30 +995,39 @@
   "politik": {
     "welt": [
       {
-        "tag": "Serbien",
-        "titel": "Explosionen in Sprengstofffabrik bei Belgrad: mindestens 7 Tote, über 1.300 Verletzte",
-        "warum": "Im Werk Prva Iskra in Barić explodierten ab etwa 3:30 Uhr mehrere Lager; unter den Toten ist ein Feuerwehrmann, der Ort wurde evakuiert, für Obrenovac gilt der Notstand, die Ursache ist noch unklar.",
-        "quelle": "CBS News",
-        "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
-        "zeit": "12.12.",
+        "tag": "Ukraine",
+        "titel": "Trump wirft Selenskyj laut FT Blockade vor und drängt ihn zu Verhandlungen nach Moskau",
+        "warum": "Der Druck aus Washington wächst kurz vor dem Gefangenenaustausch – Kiew fürchtet einen Frieden zu russischen Bedingungen.",
+        "quelle": "Reuters",
+        "url": "https://srnnews.com/trump-urges-zelenskiy-to-go-to-moscow-for-peace-negotiations-ft-reports/",
+        "zeit": "12.12., 18:59",
         "medien": [
-          "CBS News",
-          "NBC News",
-          "Euronews",
-          "AFP"
+          "Reuters",
+          "Financial Times"
         ]
       },
       {
-        "tag": "Ukraine",
-        "titel": "Putin stimmt Feiertags-Waffenruhen zu – größter Gefangenenaustausch des Kriegs am 15./16.12.",
-        "warum": "Feuerpausen 31.12.–2.1. und 6.–8.1.; Kiew schlägt zusätzlich 24.–26.12. vor und wertet sie als Chance für Verhandlungen.",
-        "quelle": "Kyiv Post",
-        "url": "https://kyivpost.com/post/92758",
-        "zeit": "11.12.",
+        "tag": "Nahost",
+        "titel": "Houthis melden Angriffe auf Dschidda und die Ost-West-Pipeline – Vergeltung für Luftangriff auf Gefängnis in Saada",
+        "warum": "Der Krieg zwischen Saudi-Arabien und den Houthis eskaliert und trifft erstmals die Ausweichroute für Öl um Hormus.",
+        "quelle": "Reuters",
+        "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-claim-attacks-jeddah-205248568.html",
+        "zeit": "12.12., 21:52",
         "medien": [
-          "AFP",
-          "The Hill",
-          "Kyiv Post"
+          "Reuters",
+          "Al Jazeera"
+        ]
+      },
+      {
+        "tag": "Serbien",
+        "titel": "Explosionen in Sprengstofffabrik bei Belgrad: mindestens 11 Tote, über 1.700 Verletzte – drei Tage Staatstrauer",
+        "warum": "Das Dorf Barič wurde komplett evakuiert; ermittelt wird wegen menschlichen Versagens, technischen Defekts und möglicher Sabotage.",
+        "quelle": "Euronews",
+        "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
+        "zeit": "12.12., 17:52",
+        "medien": [
+          "Euronews",
+          "AP"
         ]
       },
       {
@@ -1060,18 +1040,6 @@
         "medien": [
           "AFP",
           "Kyiv Post"
-        ]
-      },
-      {
-        "tag": "Golf",
-        "titel": "Saudi-Arabien fängt zwei Houthi-Raketen auf Riad ab – über 50 Tote bei Luftangriffen im Jemen",
-        "warum": "Der saudisch-houthische Krieg eskaliert weiter, nachdem die Houthis die Räumung von Riads Finanzviertel und Dschiddas gefordert hatten.",
-        "quelle": "AFP",
-        "url": "https://www.malaymail.com/news/world/2026/12/12/saudi-led-coalition-shoots-down-two-houthi-missiles-targeting-riyadh/246894",
-        "zeit": "12.12.",
-        "medien": [
-          "AFP",
-          "Al Jazeera"
         ]
       },
       {
@@ -1089,6 +1057,29 @@
       }
     ],
     "usa": [
+      {
+        "tag": "Wahl",
+        "titel": "Republikaner gewinnen beide Stichwahlen in Louisiana – Repräsentantenhaus endgültig 260:175 für die Demokraten",
+        "warum": "Gabe Firment (5. Bezirk) und Blake Miguez (6. Bezirk, bisher Demokrat Cleo Fields) holen je rund 57 %; damit sind alle Sitze des neuen Kongresses vergeben.",
+        "quelle": "WWNO",
+        "url": "https://www.wwno.org/2026-12-12/state-sen-blake-miguez-wins-6th-congressional-district-runoff",
+        "zeit": "13.12., 04:35",
+        "medien": [
+          "AP",
+          "NBC News"
+        ]
+      },
+      {
+        "tag": "China",
+        "titel": "Trump empfängt Xi am Dienstag zum Abendessen in Doral – vierte Begegnung in diesem Jahr",
+        "warum": "Gesprächsthemen sind die Verlängerung des Handelsfriedens, seltene Erden und die Exportkontrollen für KI-Chips.",
+        "quelle": "Reuters",
+        "url": "https://tribune.com.pk/story/2645241/trump-to-host-xi-for-dinner-at-end-of-g20-summit",
+        "zeit": "12.12., 16:45",
+        "medien": [
+          "Reuters"
+        ]
+      },
       {
         "tag": "Haushalt",
         "titel": "Senat billigt Übergangshaushalt mit 82:14 – Shutdown in letzter Minute abgewendet",
@@ -1115,19 +1106,6 @@
         ]
       },
       {
-        "tag": "Ukraine",
-        "titel": "Trump verkündet Feiertags-Waffenruhen und Austausch von 3.404 Gefangenen",
-        "warum": "Erster greifbarer Schritt nach Monaten blockierter Gespräche; Kiew und Moskau bestätigen die Grundzüge.",
-        "quelle": "Kyiv Post",
-        "url": "https://kyivpost.com/post/92758",
-        "zeit": "11.12.",
-        "medien": [
-          "The Hill",
-          "AFP",
-          "Kyiv Post"
-        ]
-      },
-      {
         "tag": "Kongress",
         "titel": "Repräsentantenhaus verlangt mit 213:208 Abzug aus dem Iran-Krieg ohne Kongress-Mandat",
         "warum": "Vier Republikaner stimmen mit den Demokraten; ob der Senat die Resolution aufgreift, ist offen – Ölpreise fallen.",
@@ -1138,19 +1116,6 @@
           "CBS News",
           "The Hill",
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Nvidia",
-        "titel": "Huang entschuldigt sich vor Geheimdienstausschuss – Abgeordnete beider Parteien bleiben kritisch",
-        "warum": "Es geht um Sicherheitsrisiken durch eine Affäre und Chip-Schmuggel nach China; Huang kündigt strengere Exportkontrollen an.",
-        "quelle": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-        "zeit": "10.12.",
-        "medien": [
-          "CNBC",
-          "Forbes",
-          "Washington Post"
         ]
       }
     ],
@@ -1221,13 +1186,8 @@
     ],
     "termine": [
       {
-        "datum": "12.12.",
-        "was": "Louisiana: Stichwahlen um zwei Sitze im US-Repräsentantenhaus",
-        "art": "Wahl"
-      },
-      {
         "datum": "14.12.",
-        "was": "G20-Gipfel in Miami (14./15.12.), Putin kommt nicht – Russland schickt Lawrow",
+        "was": "G20-Gipfel in Miami (14./15.12.), Abendessen Trump–Xi am 15.12.; Putin kommt nicht – Russland schickt Lawrow",
         "art": "Gipfel"
       },
       {
@@ -1259,6 +1219,11 @@
         "datum": "31.12.",
         "was": "Ukraine/Russland: Feiertags-Waffenruhe 31.12.–2.1. (weitere 6.–8.1.)",
         "art": "Diplomatie"
+      },
+      {
+        "datum": "10.01.",
+        "was": "USA/China: Handelsfrieden läuft aus (Verlängerung Thema beim G20-Treffen Trump–Xi)",
+        "art": "Abstimmung"
       }
     ],
     "recht": [
@@ -1462,20 +1427,16 @@
         "quelle": "Quellen: bundestagwahlumfrage.de (Sitzverteilung 21. Bundestag und Koalitionen in den Ländern, Stand 23.11.2026), news-7.de (Landtagswahlen 2026). Farbe = Partei des Regierungschefs."
       },
       "usa": {
-        "stand": "Stand 08.12.2026",
+        "stand": "Stand 13.12.2026",
         "repraesentantenhaus": {
           "sitze": [
             {
               "partei": "Demokraten",
-              "sitze": 258
-            },
-            {
-              "partei": "offen",
-              "sitze": 4
+              "sitze": 260
             },
             {
               "partei": "Republikaner",
-              "sitze": 173
+              "sitze": 175
             }
           ]
         },
@@ -1491,7 +1452,7 @@
             }
           ]
         },
-        "kongress_hinweis": "Ergebnis der Kongresswahl vom 3.11.2026; der neue Kongress tritt am 3. Januar 2027 zusammen. 4 Sitze im Repräsentantenhaus noch offen (Stichwahlen in Louisiana am 12.12. im 5. und 6. Bezirk, knappe Rennen in Tennessee und Minnesota).",
+        "kongress_hinweis": "Endergebnis der Kongresswahl vom 3.11.2026 nach den Stichwahlen in Louisiana am 12.12. (beide Sitze an die Republikaner); der neue Kongress tritt am 3. Januar 2027 zusammen.",
         "gouverneure": {
           "AZ": "D",
           "CA": "D",
@@ -1553,7 +1514,7 @@
         },
         "wechsel_ab": "Dez. 2026/Jan. 2027",
         "gouverneure_hinweis": "Farbe = amtierender Gouverneur. Gestrichelt: bei der Wahl am 3.11. an die Demokraten gewechselt, Amtsantritt im Januar 2027 (Alaska bereits seit 7.12.2026 demokratisch regiert). Ab Januar: 30 Demokraten, 20 Republikaner.",
-        "quelle": "Quellen: Wikipedia (List of current United States governors), Governing.com, Yahoo News (Endergebnisse Midterms 2026, Stand 22.11.2026)."
+        "quelle": "Quellen: Wikipedia (List of current United States governors), Governing.com, Newsweek (Minnesota 1, 4.12.), WWNO/Louisiana Illuminator (Stichwahlen Louisiana, 12.12.2026)."
       }
     },
     "recht_eu": [
@@ -2094,6 +2055,12 @@
         "name": "Bundesliga",
         "schlagzeilen": [
           {
+            "titel": "Gladbach holt beim 2:2 gegen Frankfurt einen Punkt – Dortmund baut mit 4:2 gegen Augsburg die Tabellenführung aus",
+            "quelle": "Flashscore",
+            "url": "https://www.flashscore.com/match/football/b-monchengladbach-88HSzjDr/eintracht-frankfurt-8vndvXTk/summary/stats/",
+            "zeit": "12.12."
+          },
+          {
             "titel": "Schalke beendet Sieglos-Serie mit 3:1 beim HSV – nächster Gegner Schlusslicht Gladbach",
             "quelle": "Recklinghäuser Zeitung",
             "url": "https://www.recklinghaeuser-zeitung.de/schalke-04/schalke-04-beendet-sieglos-serie-mit-31-auswaertssieg-beim-hsv-w1286163-6001477312",
@@ -2104,12 +2071,6 @@
             "quelle": "kicker",
             "url": "https://www.kicker.de/elversberg-gegen-stuttgart-2026-bundesliga-5226916/spielbericht",
             "zeit": "06.12., 19:30"
-          },
-          {
-            "titel": "Schick dreht das Spiel mit Dreierpack: Leverkusen schlägt Gladbach 3:1 und ist Zweiter",
-            "quelle": "t-online",
-            "url": "https://www.t-online.de/sport/fussball/bundesliga/id_101563276/bundesliga-leverkusen-schlaegt-gladbach-spaet-leipzig-verliert.html",
-            "zeit": "05.12., 17:27"
           }
         ],
         "tabellen": [
@@ -2125,9 +2086,9 @@
               [
                 "1",
                 "Borussia Dortmund",
-                "12",
-                "+10",
-                "27"
+                "13",
+                "+12",
+                "30"
               ],
               [
                 "2",
@@ -2153,72 +2114,72 @@
               [
                 "5",
                 "RB Leipzig",
-                "12",
-                "+16",
+                "13",
+                "+13",
                 "22"
               ],
               [
                 "6",
+                "Eintracht Frankfurt",
+                "13",
+                "-3",
+                "20"
+              ],
+              [
+                "7",
                 "Werder Bremen",
                 "12",
                 "+5",
                 "19"
               ],
               [
-                "7",
-                "Eintracht Frankfurt",
-                "12",
-                "-3",
-                "19"
-              ],
-              [
                 "8",
                 "FC Augsburg",
-                "12",
-                "+8",
+                "13",
+                "+6",
                 "18"
               ],
               [
                 "9",
+                "VfB Stuttgart",
+                "13",
+                "-2",
+                "17"
+              ],
+              [
+                "10",
+                "1. FC Köln",
+                "13",
+                "+2",
+                "16"
+              ],
+              [
+                "11",
+                "SC Paderborn 07",
+                "13",
+                "+2",
+                "16"
+              ],
+              [
+                "12",
                 "1. FSV Mainz 05",
                 "12",
                 "0",
                 "16"
               ],
               [
-                "10",
+                "13",
                 "SV Elversberg",
-                "12",
-                "-4",
+                "13",
+                "-7",
                 "16"
               ],
               [
-                "11",
+                "14",
                 "Hamburger SV",
                 "13",
                 "-15",
                 "16"
-              ],
-              [
-                "12",
-                "VfB Stuttgart",
-                "12",
-                "-3",
-                "14"
-              ],
-              [
-                "13",
-                "1. FC Köln",
-                "12",
-                "-1",
-                "13"
-              ],
-              [
-                "14",
-                "SC Paderborn 07",
-                "12",
-                "-1",
-                "13"
               ],
               [
                 "15",
@@ -2237,30 +2198,23 @@
               [
                 "17",
                 "1. FC Union Berlin",
-                "12",
-                "-20",
+                "13",
+                "-21",
                 "7"
               ],
               [
                 "18",
                 "Borussia Mönchengladbach",
-                "12",
+                "13",
                 "-16",
-                "5"
+                "6"
               ]
             ]
           }
         ],
-        "stand": "12.12.2026, nach dem Freitagsspiel des 13. Spieltags (Basis: kicker-Tabelle nach dem 12. Spieltag plus HSV – Schalke 1:3)",
+        "stand": "13.12.2026, nach den Samstagsspielen des 13. Spieltags (eigene Fortschreibung der kicker-Tabelle nach dem 12. Spieltag)",
         "spiele": {
           "naechste": [
-            {
-              "datum": "Sa 12.12.",
-              "zeit": "18:30",
-              "heim": "Borussia Mönchengladbach",
-              "gast": "Eintracht Frankfurt",
-              "info": "13. Spieltag"
-            },
             {
               "datum": "So 13.12.",
               "zeit": "15:30",
@@ -2284,6 +2238,13 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "Sa 12.12.",
+              "heim": "Borussia Mönchengladbach",
+              "gast": "Eintracht Frankfurt",
+              "ergebnis": "2:2",
+              "info": "13. Spieltag"
+            },
             {
               "datum": "Sa 12.12.",
               "heim": "Borussia Dortmund",
@@ -2332,41 +2293,6 @@
               "gast": "Borussia Dortmund",
               "ergebnis": "0:1",
               "info": "12. Spieltag"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "Eintracht Frankfurt",
-              "gast": "Werder Bremen",
-              "ergebnis": "2:1",
-              "info": "12. Spieltag"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "1. FC Union Berlin",
-              "gast": "Hamburger SV",
-              "ergebnis": "1:2",
-              "info": "12. Spieltag"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "RB Leipzig",
-              "gast": "1. FSV Mainz 05",
-              "ergebnis": "1:3",
-              "info": "12. Spieltag"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "Bayer 04 Leverkusen",
-              "gast": "Borussia Mönchengladbach",
-              "ergebnis": "3:1",
-              "info": "12. Spieltag"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "SC Freiburg",
-              "gast": "TSG Hoffenheim",
-              "ergebnis": "1:1",
-              "info": "12. Spieltag"
             }
           ]
         }
@@ -2375,6 +2301,12 @@
         "kurz": "PL",
         "name": "Premier League",
         "schlagzeilen": [
+          {
+            "titel": "Spätes Fernández-Tor: Chelsea erkämpft 3:3 bei Manchester City – Rückschlag für Citys Titelhoffnungen",
+            "quelle": "Flashscore",
+            "url": "https://www.flashscore.com.ng/news/soccer-premier-league-late-fernandez-goal-sees-chelsea-battle-to-draw-and-dent-man-city-s-title-hopes/QmZl6g3j/",
+            "zeit": "12.12."
+          },
           {
             "titel": "Derby 1:1: Gabriel köpft nach Kudus-Traumtor den Ausgleich – Arsenal bleibt Tabellenführer",
             "quelle": "Sky Sports",
@@ -2385,12 +2317,6 @@
             "titel": "Hull gewinnt 2:0 in Bournemouth, beendet die Serie von zwölf Spielen ohne Niederlage und springt auf Platz neun",
             "quelle": "Sky Sports",
             "url": "https://www.skysports.com/football/bournemouth-vs-hull-city/report/559575",
-            "zeit": "05.12."
-          },
-          {
-            "titel": "Calvert-Lewin trifft spät: Leeds schlägt Ipswich 2:1",
-            "quelle": "Flashscore",
-            "url": "https://www.flashscoreusa.com/news/soccer-premier-league-leeds-united-ipswich-report-december-5th-2026/Kvrdxs6D/",
             "zeit": "05.12."
           }
         ],
@@ -2414,72 +2340,72 @@
               [
                 "2",
                 "Manchester City",
-                "14",
+                "15",
                 "+10",
-                "27"
+                "28"
               ],
               [
                 "3",
                 "Liverpool",
-                "14",
+                "15",
                 "+6",
-                "25"
+                "26"
               ],
               [
                 "4",
+                "Brentford",
+                "15",
+                "+15",
+                "25"
+              ],
+              [
+                "5",
                 "Brighton & Hove Albion",
                 "14",
                 "+16",
                 "24"
               ],
               [
-                "5",
-                "Leeds United",
-                "14",
-                "+7",
-                "23"
-              ],
-              [
                 "6",
-                "Brentford",
-                "14",
-                "+13",
-                "22"
+                "Leeds United",
+                "15",
+                "+7",
+                "24"
               ],
               [
                 "7",
+                "Chelsea",
+                "15",
+                "+3",
+                "23"
+              ],
+              [
+                "8",
                 "Bournemouth",
                 "14",
                 "+3",
                 "22"
               ],
               [
-                "8",
-                "Chelsea",
-                "14",
-                "+3",
+                "9",
+                "Newcastle United",
+                "15",
+                "+1",
                 "22"
               ],
               [
-                "9",
+                "10",
                 "Hull City",
                 "14",
                 "+5",
                 "21"
               ],
               [
-                "10",
+                "11",
                 "Tottenham Hotspur",
                 "14",
                 "+3",
                 "20"
-              ],
-              [
-                "11",
-                "Newcastle United",
-                "14",
-                "-2",
-                "19"
               ],
               [
                 "12",
@@ -2512,22 +2438,22 @@
               [
                 "16",
                 "Fulham",
-                "14",
-                "-3",
+                "15",
+                "-5",
                 "13"
               ],
               [
                 "17",
-                "Ipswich Town",
+                "Sunderland",
                 "14",
-                "-10",
+                "-11",
                 "12"
               ],
               [
                 "18",
-                "Sunderland",
-                "14",
-                "-11",
+                "Ipswich Town",
+                "15",
+                "-13",
                 "12"
               ],
               [
@@ -2547,16 +2473,9 @@
             ]
           }
         ],
-        "stand": "06.12.2026, nach dem 14. Spieltag (Basis: Sky-Sports-Tabelle 3.12. plus Ergebnisse vom 5./6.12.)",
+        "stand": "13.12.2026, nach den Samstagsspielen des 15. Spieltags (eigene Fortschreibung der Sky-Sports-Tabelle vom 3.12.)",
         "spiele": {
           "naechste": [
-            {
-              "datum": "Sa 12.12.",
-              "zeit": "18:30",
-              "heim": "Manchester City",
-              "gast": "Chelsea",
-              "info": "15. Spieltag"
-            },
             {
               "datum": "So 13.12.",
               "zeit": "15:00",
@@ -2587,6 +2506,13 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "Sa 12.12.",
+              "heim": "Manchester City",
+              "gast": "Chelsea",
+              "ergebnis": "3:3",
+              "info": "15. Spieltag"
+            },
             {
               "datum": "Sa 12.12.",
               "heim": "Liverpool",
@@ -2635,33 +2561,6 @@
               "gast": "Manchester City",
               "ergebnis": "1:1",
               "info": "14. Spieltag"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "Bournemouth",
-              "gast": "Hull City",
-              "ergebnis": "0:2",
-              "info": "14. Spieltag"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "Leeds United",
-              "gast": "Ipswich Town",
-              "ergebnis": "2:1",
-              "info": "14. Spieltag"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "Manchester United",
-              "gast": "Coventry City",
-              "ergebnis": "3:1",
-              "info": "14. Spieltag"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "Aston Villa",
-              "gast": "Crystal Palace",
-              "ergebnis": "3:3"
             }
           ]
         }
@@ -2670,6 +2569,12 @@
         "kurz": "LaLiga",
         "name": "LaLiga",
         "schlagzeilen": [
+          {
+            "titel": "Barcelona fegt Schlusslicht Málaga mit 6:0 vom Platz und baut den Vorsprung aus",
+            "quelle": "Flashscore",
+            "url": "https://www.flashscore.pt/jogo/futebol/barcelona-SKbpVP5K/malaga-25tIqYiJ/?mid=nBhkIVye",
+            "zeit": "12.12."
+          },
           {
             "titel": "Vargas trifft doppelt: Sevilla schießt Schlusslicht Málaga mit 6:1 ab und ist Fünfter",
             "quelle": "La Nación",
@@ -2681,12 +2586,6 @@
             "quelle": "ESPN",
             "url": "https://www.espn.com/soccer/report/_/gameId/401882784",
             "zeit": "06.12."
-          },
-          {
-            "titel": "Barcelona schlägt Celta 4:1 und baut den Vorsprung auf acht Punkte aus",
-            "quelle": "ESPN",
-            "url": "https://www.espn.com/soccer/report/_/gameId/401882783",
-            "zeit": "05.12."
           }
         ],
         "tabellen": [
@@ -2702,9 +2601,9 @@
               [
                 "1",
                 "FC Barcelona",
-                "15",
-                "+43",
-                "42"
+                "16",
+                "+49",
+                "45"
               ],
               [
                 "2",
@@ -2730,36 +2629,36 @@
               [
                 "5",
                 "FC Sevilla",
-                "14",
-                "0",
-                "22"
+                "16",
+                "+5",
+                "26"
               ],
               [
                 "6",
+                "FC Villarreal",
+                "16",
+                "+5",
+                "24"
+              ],
+              [
+                "7",
                 "Real Sociedad",
                 "15",
                 "-4",
                 "22"
               ],
               [
-                "7",
-                "FC Villarreal",
-                "15",
-                "+4",
+                "8",
+                "Deportivo Alavés",
+                "16",
+                "+1",
                 "21"
               ],
               [
-                "8",
+                "9",
                 "Athletic Bilbao",
                 "14",
                 "+4",
-                "20"
-              ],
-              [
-                "9",
-                "Deportivo Alavés",
-                "15",
-                "+1",
                 "20"
               ],
               [
@@ -2786,8 +2685,8 @@
               [
                 "13",
                 "Rayo Vallecano",
-                "14",
-                "-5",
+                "15",
+                "-6",
                 "18"
               ],
               [
@@ -2814,58 +2713,37 @@
               [
                 "17",
                 "Levante UD",
-                "15",
+                "16",
                 "-8",
-                "12"
+                "13"
               ],
               [
                 "18",
+                "Elche CF",
+                "16",
+                "-9",
+                "12"
+              ],
+              [
+                "19",
                 "Getafe",
                 "14",
                 "-16",
                 "12"
               ],
               [
-                "19",
-                "Elche CF",
-                "15",
-                "-9",
-                "11"
-              ],
-              [
                 "20",
                 "Málaga CF",
-                "14",
-                "-16",
+                "16",
+                "-27",
                 "5"
               ]
             ]
           }
         ],
-        "stand": "06.12.2026, nach den Sonntagsspielen des 15. Spieltags (eigene Fortschreibung der ESPN-Tabelle vom 30.11.; Málaga – Athletic noch nicht eingerechnet)",
+        "stand": "13.12.2026, nach den Samstagsspielen des 16. Spieltags (eigene Fortschreibung der ESPN-Tabelle vom 30.11.; Málaga – Athletic und Betis – Racing noch nicht eingerechnet)",
         "spiele": {
           "naechste": [
-            {
-              "datum": "Sa 12.12.",
-              "heim": "FC Villarreal",
-              "gast": "Rayo Vallecano",
-              "info": "16. Spieltag",
-              "zeit": "16:15"
-            },
-            {
-              "datum": "Sa 12.12.",
-              "heim": "Málaga CF",
-              "gast": "FC Barcelona",
-              "info": "16. Spieltag",
-              "zeit": "18:30"
-            },
-            {
-              "datum": "Sa 12.12.",
-              "heim": "Real Betis",
-              "gast": "Racing Santander",
-              "info": "16. Spieltag",
-              "zeit": "21:00"
-            },
             {
               "datum": "So 13.12.",
               "heim": "Atlético Madrid",
@@ -2889,6 +2767,20 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "Sa 12.12.",
+              "heim": "Málaga CF",
+              "gast": "FC Barcelona",
+              "ergebnis": "0:6",
+              "info": "16. Spieltag"
+            },
+            {
+              "datum": "Sa 12.12.",
+              "heim": "FC Villarreal",
+              "gast": "Rayo Vallecano",
+              "ergebnis": "1:0",
+              "info": "16. Spieltag"
+            },
             {
               "datum": "Sa 12.12.",
               "heim": "Levante UD",
@@ -2925,36 +2817,21 @@
               "heim": "Athletic Bilbao",
               "gast": "Real Madrid",
               "ergebnis": "1:1"
-            },
-            {
-              "datum": "So 06.12.",
-              "heim": "CA Osasuna",
-              "gast": "Elche CF",
-              "ergebnis": "2:0",
-              "info": "15. Spieltag"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "FC Barcelona",
-              "gast": "Celta Vigo",
-              "ergebnis": "4:1",
-              "info": "15. Spieltag"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "FC Villarreal",
-              "gast": "Real Sociedad",
-              "ergebnis": "3:1",
-              "info": "15. Spieltag"
             }
           ],
-          "hinweis": "Ergebnis Málaga – Athletic Bilbao noch nachzutragen."
+          "hinweis": "Betis – Racing Santander (12.12.) wird nachgetragen, sobald das Ergebnis belegt ist."
         }
       },
       {
         "kurz": "Serie A",
         "name": "Serie A",
         "schlagzeilen": [
+          {
+            "titel": "Como schlägt Bologna 2:1 und rückt näher an die Spitzengruppe – Sassuolo siegt 1:0 in Lecce",
+            "quelle": "Soccerway",
+            "url": "https://www.soccerway.com/match/nebCGv8U",
+            "zeit": "12.12."
+          },
           {
             "titel": "Pellegrino doppelt: Florenz schlägt Cagliari 3:1, Venezia gewinnt 2:1 gegen Sassuolo – Parma jetzt Letzter",
             "quelle": "AGI",
@@ -2966,12 +2843,6 @@
             "quelle": "ANSA",
             "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/06/serie-a-milan-parma-1-0_5ce1daf1-d067-4a2e-8857-c245e4a75218.html",
             "zeit": "06.12."
-          },
-          {
-            "titel": "Esposito rettet Inter ein 4:4 in Frosinone, Neapel verliert 0:1 gegen Lecce",
-            "quelle": "Reuters",
-            "url": "https://sports.yahoo.com/soccer/articles/esposito-saves-inter-4-4-215258400.html",
-            "zeit": "05.12."
           }
         ],
         "tabellen": [
@@ -3008,23 +2879,23 @@
               [
                 "4",
                 "AC Mailand",
-                "13",
-                "+15",
+                "14",
+                "+16",
                 "33"
               ],
               [
                 "5",
                 "Como",
-                "14",
-                "+11",
-                "29"
+                "15",
+                "+12",
+                "32"
               ],
               [
                 "6",
                 "Frosinone",
-                "14",
-                "+8",
-                "24"
+                "15",
+                "+9",
+                "27"
               ],
               [
                 "7",
@@ -3036,8 +2907,8 @@
               [
                 "8",
                 "Bologna",
-                "14",
-                "+3",
+                "15",
+                "+2",
                 "22"
               ],
               [
@@ -3049,24 +2920,24 @@
               ],
               [
                 "10",
+                "Atalanta",
+                "14",
+                "-2",
+                "19"
+              ],
+              [
+                "11",
                 "Genua",
                 "14",
                 "-7",
                 "17"
               ],
               [
-                "11",
-                "Atalanta",
-                "13",
-                "-3",
-                "16"
-              ],
-              [
                 "12",
                 "Cagliari",
-                "12",
-                "-7",
-                "16"
+                "15",
+                "-10",
+                "17"
               ],
               [
                 "13",
@@ -3085,65 +2956,51 @@
               [
                 "15",
                 "Lecce",
-                "13",
-                "-12",
+                "15",
+                "-14",
                 "13"
               ],
               [
                 "16",
                 "Florenz",
-                "13",
-                "-12",
-                "9"
+                "14",
+                "-10",
+                "12"
               ],
               [
                 "17",
                 "Sassuolo",
-                "13",
+                "15",
                 "-15",
-                "9"
+                "12"
               ],
               [
                 "18",
-                "Udinese",
-                "14",
+                "Venezia",
+                "15",
                 "-16",
-                "9"
+                "11"
               ],
               [
                 "19",
+                "Udinese",
+                "15",
+                "-17",
+                "9"
+              ],
+              [
+                "20",
                 "Parma",
                 "14",
                 "-16",
                 "8"
-              ],
-              [
-                "20",
-                "Venezia",
-                "13",
-                "-17",
-                "7"
               ]
             ]
           }
         ],
-        "stand": "06.12.2026, nach den Sonntagsspielen des 14. Spieltags (eigene Fortschreibung; Punkte Milan laut giallorossi.net)",
+        "stand": "13.12.2026, nach den Samstagsspielen des 15. Spieltags (Basis: Sportschau-Tabelle vom 12.12. plus Ergebnisse vom Samstag)",
         "spiele": {
           "naechste": [
-            {
-              "datum": "Sa 12.12.",
-              "heim": "Lecce",
-              "gast": "Sassuolo",
-              "info": "15. Spieltag",
-              "zeit": "18:00"
-            },
-            {
-              "datum": "Sa 12.12.",
-              "heim": "Como",
-              "gast": "Bologna",
-              "info": "15. Spieltag",
-              "zeit": "20:45"
-            },
             {
               "datum": "So 13.12.",
               "heim": "Lazio",
@@ -3183,6 +3040,20 @@
           "letzte": [
             {
               "datum": "Sa 12.12.",
+              "heim": "Como",
+              "gast": "Bologna",
+              "ergebnis": "2:1",
+              "info": "15. Spieltag"
+            },
+            {
+              "datum": "Sa 12.12.",
+              "heim": "Lecce",
+              "gast": "Sassuolo",
+              "ergebnis": "0:1",
+              "info": "15. Spieltag"
+            },
+            {
+              "datum": "Sa 12.12.",
               "heim": "Cagliari",
               "gast": "Venezia",
               "ergebnis": "0:0",
@@ -3217,20 +3088,6 @@
               "heim": "Lazio Rom",
               "gast": "Atalanta",
               "ergebnis": "2:2",
-              "info": "14. Spieltag"
-            },
-            {
-              "datum": "So 06.12.",
-              "heim": "CFC Genua",
-              "gast": "Torino",
-              "ergebnis": "2:2",
-              "info": "14. Spieltag"
-            },
-            {
-              "datum": "Sa 05.12.",
-              "heim": "SSC Neapel",
-              "gast": "Lecce",
-              "ergebnis": "0:1",
               "info": "14. Spieltag"
             }
           ]
@@ -4250,44 +4107,68 @@
   },
   "sonstiges": {
     "englisch": {
-      "wort": "sanguine",
-      "aussprache": "/ˈsæŋ.ɡwɪn/",
+      "wort": "pusillanimous",
+      "aussprache": "/ˌpjuː.sɪˈlæn.ɪ.məs/",
       "wortart": "Adjektiv",
-      "bedeutung": "Zuversichtlich und gelassen, auch in schwieriger Lage; optimistisch im Ausblick.",
-      "beispiel": "Despite the week's sell-off, the strategist remained sanguine about equities heading into the new year."
+      "bedeutung": "Kleinmütig, zaghaft; ohne den Mut, eine schwierige Entscheidung zu treffen oder ein Risiko einzugehen.",
+      "beispiel": "Critics called the summit communiqué pusillanimous, as it avoided any mention of the wars dominating the agenda."
     },
     "chinesisch": {
-      "zeichen": "停火",
-      "pinyin": "tínghuǒ",
+      "zeichen": "谈判",
+      "pinyin": "tánpàn",
       "wortart": "Verb / Nomen",
-      "bedeutung": "Das Feuer einstellen; Waffenruhe, Feuerpause.",
-      "beispiel": "双方同意在节日期间停火。(Shuāngfāng tóngyì zài jiérì qījiān tínghuǒ.) – Beide Seiten stimmten einer Waffenruhe über die Feiertage zu."
+      "bedeutung": "Verhandeln; Verhandlung (politisch oder geschäftlich).",
+      "beispiel": "两国领导人将在峰会期间举行贸易谈判。(Liǎng guó lǐngdǎorén jiāng zài fēnghuì qījiān jǔxíng màoyì tánpàn.) – Die Staats- und Regierungschefs beider Länder werden während des Gipfels Handelsgespräche führen."
     },
-    "funfact": "Der Begriff „Hexensabbat“ für den großen Verfall stammt aus dem Englischen: An der Wall Street spricht man von „Triple Witching“ – Index-Futures, Index-Optionen und Aktienoptionen laufen am selben Freitag aus, und die Kurse tanzen dann bisweilen wie verhext.",
+    "funfact": "Die G20 entstand 1999 als Treffen der Finanzminister nach der Asienkrise. Erst in der Finanzkrise 2008 lud US-Präsident George W. Bush die Staats- und Regierungschefs zum ersten G20-Gipfel nach Washington ein.",
     "wissen": [
       {
         "bereich": "Geschichte",
-        "fakt": "Am 12. Dezember 1979 fasste die NATO den Doppelbeschluss: Stationierung neuer Mittelstreckenraketen in Westeuropa bei gleichzeitigem Verhandlungsangebot an die Sowjetunion."
+        "fakt": "Am 13. Dezember 1981 verhängte General Wojciech Jaruzelski in Polen das Kriegsrecht, um die Gewerkschaft Solidarność zu zerschlagen; es galt bis Juli 1983."
       },
       {
         "bereich": "Wirtschaft",
-        "fakt": "Die EZB hat seit 1999 drei Leitzinsen: den Hauptrefinanzierungssatz, die Spitzenrefinanzierungsfazilität und die Einlagefazilität – seit der Phase hoher Überschussliquidität steuert faktisch der Einlagensatz den Geldmarkt."
+        "fakt": "Die Bank of Japan beendete im März 2024 nach acht Jahren die Negativzinsen – es war ihre erste Zinserhöhung seit 2007."
       },
       {
         "bereich": "Allgemeinwissen",
-        "fakt": "Am 12. Dezember 2015 wurde auf der Klimakonferenz COP21 das Pariser Abkommen beschlossen, das die Erderwärmung auf deutlich unter 2 °C begrenzen soll."
+        "fakt": "Der 13. Dezember ist in Schweden das Luciafest: Mädchen in weißen Kleidern mit Kerzenkränzen erinnern an die heilige Lucia, deren Name „Licht“ bedeutet."
       }
     ],
     "steuerrecht": {
-      "frage": "Kann man Spenden vom Jahresende noch für das laufende Steuerjahr absetzen?",
-      "antwort": "Ja, entscheidend ist der Abfluss im Kalenderjahr: Spenden an steuerbegünstigte Organisationen, die bis zum 31. Dezember gezahlt werden, mindern das Einkommen dieses Jahres als Sonderausgaben bis zu 20 % des Gesamtbetrags der Einkünfte. Bis 300 € genügt als Nachweis der Kontoauszug, darüber braucht man eine Zuwendungsbestätigung.",
-      "norm": "§ 10b Abs. 1 EStG, § 11 Abs. 2 EStG, § 50 Abs. 4 EStDV"
+      "frage": "Wie viel Homeoffice kann ich ohne eigenes Arbeitszimmer absetzen?",
+      "antwort": "Für jeden Tag, an dem man überwiegend zu Hause arbeitet, gibt es die Tagespauschale von 6 €, höchstens 1.260 € im Jahr (210 Tage). Ein separates Arbeitszimmer ist dafür nicht nötig; die Pauschale zählt zu den Werbungskosten und wird mit dem Arbeitnehmer-Pauschbetrag von 1.230 € verrechnet.",
+      "norm": "§ 4 Abs. 5 Satz 1 Nr. 6c EStG i. V. m. § 9 Abs. 5 EStG, § 9a Nr. 1a EStG"
     }
   },
   "mehr": {
     "schlagzeilen": {
-      "lage": "Nach dem Ausverkauf vom Donnerstag hat sich die Wall Street zum Wochenschluss teilweise erholt, das Wochenminus des S&P 500 liegt bei 3,2 %. Öl fiel um mehr als 7 %, der Shutdown ist abgewendet. Nächste Woche entscheiden Oracle, Micron und die Notenbanken EZB, BoE und BoJ über die Richtung.",
+      "lage": "Nach einer Woche mit 3 % Minus bei S&P 500 und DAX richtet sich der Blick auf drei Zinserhöhungen (BoE, EZB, BoJ), den G20-Gipfel mit Trump und Xi sowie die Zahlen von Oracle und Micron. Am Wochenende kamen neue Houthi-Angriffe auf saudische Ölinfrastruktur hinzu; der Dollar-Index steht auf dem höchsten Stand seit März 2025.",
       "meldungen": [
+        {
+          "tag": "Geldpolitik",
+          "titel": "Reuters-Umfrage: Alle 73 Ökonomen erwarten EZB-Erhöhung auf 2,75 % am 17.12.",
+          "warum": "38 rechnen mit einem weiteren Schritt im März; die Inflation liegt bei 3,7 %, die Kernrate bei 2,4 %.",
+          "quelle": "Reuters",
+          "url": "https://whtc.com/2026/12/09/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll/",
+          "zeit": "09.12.",
+          "medien": [
+            "Reuters",
+            "Handelsblatt"
+          ]
+        },
+        {
+          "tag": "KI",
+          "titel": "Nscale stoppt Bau des 8-GW-Rechenzentrums für Anthropic – Finanzierung fehlt",
+          "warum": "Erstes großes KI-Projekt, das an der Finanzierung hängt; zusammen mit Nvidias Warnung vor Kapitalproblemen der Partner Auslöser des Ausverkaufs.",
+          "quelle": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "zeit": "10.12., 15:58",
+          "medien": [
+            "TechCrunch",
+            "Benzinga"
+          ]
+        },
         {
           "tag": "Märkte",
           "titel": "Wall Street erholt sich – Nasdaq +1,6 %, S&P 500 +1,1 %, Chipwerte holen auf",
@@ -4358,35 +4239,11 @@
             "Irish News",
             "LBC"
           ]
-        },
-        {
-          "tag": "Unternehmen",
-          "titel": "Costco: Gewinn je Aktie 5,66 $ dank Sondereffekten, Umsatz 75,8 Mrd. $ – Aktie nachbörslich leicht fester",
-          "warum": "Bereinigt um 0,73 $ Zoll-Erstattungen und Steuergutschrift lag der Gewinn im Rahmen; vergleichbare Umsätze +11 % zeigen robusten US-Konsum.",
-          "quelle": "Costco",
-          "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx",
-          "zeit": "10.12., 22:15",
-          "medien": [
-            "Costco",
-            "Benzinga",
-            "Investing.com"
-          ]
-        },
-        {
-          "tag": "EU",
-          "titel": "EU einigt sich auf Rechtsrahmen für den digitalen Euro – Pilot 2027, Start 2029 geplant",
-          "warum": "Rat und Parlament machen den Weg frei; offen bleibt die Haltegrenze (Lagarde nannte rund 3.000 €), über die die EZB entscheiden soll.",
-          "quelle": "dpa-AFX",
-          "url": "https://www.onvista.de/news/2026/12-10-roundup-2-ergaenzung-zum-bargeld-eu-macht-weg-frei-fuer-digitalen-euro-0-10-26590036",
-          "zeit": "10.12., 10:49",
-          "medien": [
-            "dpa-AFX"
-          ]
         }
       ]
     },
     "watch": {
-      "lage": "Im Fokus stehen die Gewinner und Verlierer der Nacht: Broadcom und Chipwerte in Asien steigen, Adobe und Software fallen. Nvidia bleibt wegen der Huang-Anhörung heute volatil.",
+      "lage": "Die Woche steht im Zeichen der KI-Zahlen (Oracle, Micron) und dreier Notenbanken. Für Japan-Werte zählen Tankan und BoJ, für China-Titel das Treffen von Trump und Xi.",
       "meldungen": [
         {
           "tag": "Nvidia",
@@ -5065,8 +4922,33 @@
       ]
     },
     "welt": {
-      "lage": "Russland und die Ukraine sollen über Weihnachten und Neujahr kurz die Waffen ruhen lassen und 3.404 Gefangene tauschen, doch die Angriffe gehen weiter (25 Tote in Saporischschja). Am Golf eskaliert der Krieg zwischen Saudi-Arabien und den Houthis, Israel hat mit Eisenkot einen neuen Regierungschef.",
+      "lage": "Vor dem G20-Gipfel in Miami verschärft Trump den Druck auf Kiew, während Feiertags-Waffenruhen und ein großer Gefangenenaustausch vereinbart sind. Am Golf eskaliert der Konflikt zwischen Saudi-Arabien und den Houthis, in Israel regiert seit Donnerstag Gadi Eisenkot.",
       "meldungen": [
+        {
+          "tag": "Ukraine",
+          "titel": "Putin stimmt Feiertags-Waffenruhen zu – größter Gefangenenaustausch des Kriegs am 15./16.12.",
+          "warum": "Feuerpausen 31.12.–2.1. und 6.–8.1.; Kiew schlägt zusätzlich 24.–26.12. vor und wertet sie als Chance für Verhandlungen.",
+          "quelle": "Kyiv Post",
+          "url": "https://kyivpost.com/post/92758",
+          "zeit": "11.12.",
+          "medien": [
+            "AFP",
+            "The Hill",
+            "Kyiv Post"
+          ]
+        },
+        {
+          "tag": "Golf",
+          "titel": "Saudi-Arabien fängt zwei Houthi-Raketen auf Riad ab – über 50 Tote bei Luftangriffen im Jemen",
+          "warum": "Der saudisch-houthische Krieg eskaliert weiter, nachdem die Houthis die Räumung von Riads Finanzviertel und Dschiddas gefordert hatten.",
+          "quelle": "AFP",
+          "url": "https://www.malaymail.com/news/world/2026/12/12/saudi-led-coalition-shoots-down-two-houthi-missiles-targeting-riyadh/246894",
+          "zeit": "12.12.",
+          "medien": [
+            "AFP",
+            "Al Jazeera"
+          ]
+        },
         {
           "tag": "EU",
           "titel": "EU-Botschafter einigen sich auf 22. Sanktionspaket gegen Russland",
@@ -5138,36 +5020,38 @@
             "Gulf News",
             "Al Jazeera"
           ]
-        },
-        {
-          "tag": "Ukraine",
-          "titel": "Russland greift Kiew mit ballistischen Raketen an – ISW: Kreml fordert faktisch Auflösung der NATO",
-          "warum": "Explosionen in Kiew am Dienstagabend; laut ISW macht Moskau den Rückzug der NATO aus Mittel- und Osteuropa zur Bedingung für ein Kriegsende – Friedensaussichten bleiben gering.",
-          "quelle": "LB.ua",
-          "url": "https://en.lb.ua/news/2026/12/08/53518_russians_strike_kyiv_ballistic.html",
-          "zeit": "08.12.",
-          "medien": [
-            "LB.ua",
-            "ISW"
-          ]
-        },
-        {
-          "tag": "Sudan",
-          "titel": "RSF-Überfälle in Südkordofan töten mindestens 14 Zivilisten – Tausende fliehen",
-          "warum": "Nach Burhans Ankündigung, weiter auf Darfur und Kordofan vorzurücken, verlagern sich die Kämpfe; OCHA meldet einen mutmaßlichen Drohnenangriff auf ein Gästehaus von Helfern in Nyala.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee",
-          "zeit": "08.12., 14:11",
-          "medien": [
-            "Al Jazeera",
-            "Sudan Tribune"
-          ]
         }
       ]
     },
     "usa": {
-      "lage": "Der Shutdown ist abgewendet, der Senat billigte den Übergangshaushalt bis 19. März mit 82:14. Trump verkündet Feiertags-Waffenruhen in der Ukraine, im Kongress wächst der Widerstand gegen den Iran-Krieg. Vor der Weihnachtspause stehen NDAA und Gesundheitspaket an.",
+      "lage": "Der Shutdown ist bis 19. März abgewendet, der neue Kongress mit 260 demokratischen Sitzen im Repräsentantenhaus tritt am 3. Januar zusammen. Außenpolitisch dominieren der G20-Gipfel mit Xi und Trumps Druck auf Selenskyj.",
       "meldungen": [
+        {
+          "tag": "Ukraine",
+          "titel": "Trump verkündet Feiertags-Waffenruhen und Austausch von 3.404 Gefangenen",
+          "warum": "Erster greifbarer Schritt nach Monaten blockierter Gespräche; Kiew und Moskau bestätigen die Grundzüge.",
+          "quelle": "Kyiv Post",
+          "url": "https://kyivpost.com/post/92758",
+          "zeit": "11.12.",
+          "medien": [
+            "The Hill",
+            "AFP",
+            "Kyiv Post"
+          ]
+        },
+        {
+          "tag": "Nvidia",
+          "titel": "Huang entschuldigt sich vor Geheimdienstausschuss – Abgeordnete beider Parteien bleiben kritisch",
+          "warum": "Es geht um Sicherheitsrisiken durch eine Affäre und Chip-Schmuggel nach China; Huang kündigt strengere Exportkontrollen an.",
+          "quelle": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+          "zeit": "10.12.",
+          "medien": [
+            "CNBC",
+            "Forbes",
+            "Washington Post"
+          ]
+        },
         {
           "tag": "Sicherheit",
           "titel": "FBI-Hack durch ShinyHunters traf mehr als 100.000 Menschen, darunter Richter und Weißes Haus",
@@ -5244,33 +5128,6 @@
             "Reuters",
             "Wall Street Journal",
             "dpa"
-          ]
-        },
-        {
-          "tag": "Kongress",
-          "titel": "Schumer kandidiert 2028 nicht mehr – Ende einer fast fünf Jahrzehnte langen Karriere",
-          "warum": "Der Rückzug des Senats-Demokratenchefs öffnet in New York das Feld, etwa für Alexandria Ocasio-Cortez, mitten im Shutdown-Streit.",
-          "quelle": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
-          "zeit": "06.12.",
-          "medien": [
-            "CNBC",
-            "NPR",
-            "Washington Post",
-            "Axios",
-            "Time"
-          ]
-        },
-        {
-          "tag": "Kongress",
-          "titel": "Shutdown-Frist am 11.12.: Senat plant Paket aus Übergangshaushalt, NDAA und Agrargesetz – Repräsentantenhaus will nur Haushalt",
-          "warum": "Demokraten wollen Mittel für Offensiv-Einsätze gegen Iran sperren, Republikaner mehr Geld für Munition; das Ergebnis entscheidet, ob die Behörden am Freitag schließen.",
-          "quelle": "Washington Examiner",
-          "url": "https://www.washingtonexaminer.com/news/senate/4822444/congress-megabill-government-funding-ndaa-farm-bill-shutdown-deadline/",
-          "zeit": "04.12., 13:00",
-          "medien": [
-            "Washington Examiner",
-            "The Hill"
           ]
         }
       ]
@@ -5556,8 +5413,20 @@
       ]
     },
     "konflikte": {
-      "lage": "In der Ukraine sollen Feiertags-Waffenruhen und ein großer Gefangenenaustausch erstmals seit Monaten Bewegung bringen, die Angriffe gehen aber weiter. Am Golf bleibt Hormus vermint, der Krieg zwischen Saudi-Arabien und den Houthis eskaliert. Im Sudan wechseln Orte in Kordofan mehrfach den Besitzer.",
+      "lage": "Diplomatische Bewegung im Ukraine-Krieg (Feiertags-Waffenruhen, Gefangenenaustausch) bei gleichzeitig wachsendem US-Druck auf Kiew. Am Golf verlagert sich die Eskalation auf Saudi-Arabien und die Houthis, im Sudan bleibt die Lage katastrophal.",
       "meldungen": [
+        {
+          "tag": "Russland",
+          "titel": "Ukrainische Drohnen treffen erneut Hafen Ust-Luga – Brand an Chemiewerk in Weliki Nowgorod",
+          "warum": "Kiew setzt die Angriffe auf Russlands Ostsee-Exportinfrastruktur fort; der Gouverneur meldete 69 abgeschossene Drohnen.",
+          "quelle": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/11/ukrainian-drones-strike-russia-s-ust-luga-port-again-a-chemical-plant-in-veliky-novgorod-catches-fire",
+          "zeit": "11.12., 08:27",
+          "medien": [
+            "Meduza",
+            "Kyiv Independent"
+          ]
+        },
         {
           "tag": "Golf",
           "titel": "CENTCOM: USA setzen Blockade gegen Iran durch und halten Hormus offen",
@@ -5636,24 +5505,24 @@
           "medien": [
             "AP"
           ]
-        },
-        {
-          "tag": "Ukraine",
-          "titel": "Tagesangriffe auf Kyjiw: Einkaufszentrum getroffen, sechs Regionen ohne Strom",
-          "warum": "Russland setzt den Druck auf das Energienetz vor dem Winter fort.",
-          "quelle": "Reuters",
-          "url": "https://www.abc.net.au/news/2026-12-04/russian-strike-on-kyiv-shopping-mall-kills-four/107459536",
-          "zeit": "03.12., 14:30",
-          "medien": [
-            "Reuters",
-            "AP"
-          ]
         }
       ]
     },
     "radar": {
       "lage": "Die meisten Spannungsherde liegen an der NATO-Ostflanke, wo Drohnen regelmäßig Luftraum verletzen. In Asien testen China und Nordkorea mit Manövern und Raketen die Reaktion der USA.",
       "meldungen": [
+        {
+          "tag": "Golf",
+          "titel": "Houthis fordern Räumung des Finanzviertels in Riad und erklären Hafen Dschidda zum Ziel",
+          "warum": "Die Drohungen gingen den gemeldeten Angriffen vom Samstagabend voraus.",
+          "quelle": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/12/houthis-tell-riyadh-financial-district-jeddah-port-to-evacuate/",
+          "zeit": "12.12., 11:10",
+          "medien": [
+            "The Defense Post",
+            "Arab News"
+          ]
+        },
         {
           "tag": "Baltikum",
           "titel": "NATO-Jets scheitern zweimal am Abschuss einer Drohne über Litauen",
@@ -6601,6 +6470,18 @@
       "lage": "Öl fällt trotz Hormus, weil der Markt ein Überangebot erwartet; Gas ist wegen leerer Speicher, Kälte und der Katar-Force-Majeure teuer. Der CO₂-Preis hat nach einem scharfen Wochenverlust wieder angezogen.",
       "meldungen": [
         {
+          "tag": "Öl",
+          "titel": "Brent schließt bei 89,70 $ – tiefster Stand seit über zwei Wochen",
+          "warum": "US-Lager wachsen stärker als erwartet; Morgan Stanley senkt die Prognose.",
+          "quelle": "Reuters",
+          "url": "https://www.thestar.com.my/business/2026/12/10/oil-settles-lower-on-hefty-us-crude-stock-build",
+          "zeit": "10.12., 00:03",
+          "medien": [
+            "Reuters",
+            "CNBC"
+          ]
+        },
+        {
           "tag": "Hormus",
           "titel": "Tanker läuft in Hormus auf Mine – Katar meldet 8,8 Mrd. $ Defizit",
           "warum": "Golfexporte bleiben gestört, auch wenn Reedereien sich angepasst haben.",
@@ -6686,24 +6567,24 @@
             "Investing.com",
             "Business Standard"
           ]
-        },
-        {
-          "tag": "Gas",
-          "titel": "TTF fällt um 2 % auf knapp 83 €/MWh – mehr US-LNG und norwegisches Pipelinegas",
-          "warum": "Trotz Speichern unter 65 % entspannt das zusätzliche Angebot den Markt kurzfristig.",
-          "quelle": "Tradingpedia",
-          "url": "https://www.tradingpedia.com/2026/12/02/eu-gas-falls-near-e82-50-even-as-crude-extends-rally/",
-          "zeit": "02.12.",
-          "medien": [
-            "Tradingpedia",
-            "Bloomberg"
-          ]
         }
       ]
     },
     "energie_routen": {
-      "lage": "Hormus bleibt der Engpass: Iran meldet neue Minentreffer auf Tanker, vor den VAE gab es binnen 48 Stunden sechs Angriffe. Am Roten Meer greifen die Houthis nun auch saudische Infrastruktur auf Farasan an.",
+      "lage": "Hormus bleibt stark eingeschränkt, nun geraten auch die Ausweichrouten ins Visier: Die Houthis melden Angriffe auf die saudische Ost-West-Pipeline und den Hafen Dschidda. Entscheidend ist, ob Schäden bestätigt werden.",
       "meldungen": [
+        {
+          "tag": "Pipeline",
+          "titel": "Houthis zielen auf die Ost-West-Pipeline – Saudi-Arabiens Weg um Hormus",
+          "warum": "Rund 5,8 Mio. b/d liefen zuletzt über die Leitung nach Yanbu; ein Ausfall würde den Ölmarkt empfindlich treffen.",
+          "quelle": "Reuters",
+          "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-claim-attacks-jeddah-205248568.html",
+          "zeit": "12.12., 21:52",
+          "medien": [
+            "Reuters",
+            "Al Jazeera"
+          ]
+        },
         {
           "tag": "Seewege",
           "titel": "Golf von Oman: Bedrohungsstufe auf „substanziell“ erhöht",
@@ -6935,7 +6816,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 12.12., 12:03 Uhr",
+    "stand": "Stand 13.12., 05:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7071,8 +6952,20 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Putin hat Feiertags-Waffenruhen vom 31.12. bis 2.1. und vom 6. bis 8.1. zugestimmt, Kiew unterstützt sie und schlägt zusätzlich 24.–26.12. vor; am 15./16.12. sollen 3.404 Gefangene getauscht werden. Militärisch bleibt die Front weitgehend statisch, Moskau beansprucht weiter den gesamten Donbas. Die Luft- und Drohnenangriffe gehen weiter: In Saporischschja starben am 11.12. mindestens 27 Menschen bei Treffern auf zwei Busse, in Kiew tötete eine Autobombe einen Brigadegeneral.",
+        "lage": "Putin hat Feiertags-Waffenruhen (31.12.–2.1. und 6.–8.1.) zugestimmt, am 15./16.12. sollen 3.404 Gefangene getauscht werden. Zugleich wächst der US-Druck: Laut FT warf Trump Selenskyj vor, den Frieden zu blockieren, und drängte ihn nach Moskau. Die Front bleibt im Winter weitgehend statisch, die Luftangriffe gehen weiter (27 Tote in Saporischschja), die Ukraine trifft erneut Ust-Luga.",
         "meldungen": [
+          {
+            "tag": "Diplomatie",
+            "titel": "Trump drängt Selenskyj in angespanntem Telefonat zu Verhandlungen in Moskau",
+            "warum": "Laut FT warf Trump Kiew vor, den Frieden zu behindern; Reuters konnte den Bericht zunächst nicht bestätigen.",
+            "quelle": "Reuters",
+            "url": "https://srnnews.com/trump-urges-zelenskiy-to-go-to-moscow-for-peace-negotiations-ft-reports/",
+            "zeit": "12.12., 18:59",
+            "medien": [
+              "Reuters",
+              "Financial Times"
+            ]
+          },
           {
             "tag": "Diplomatie",
             "titel": "Selenskyj lädt Trump erneut in die Ukraine ein",
@@ -7121,18 +7014,6 @@
             "medien": [
               "CNN"
             ]
-          },
-          {
-            "tag": "Russland",
-            "titel": "Putin: Krieg endet erst nach Eroberung des gesamten Donbas",
-            "warum": "Moskau hält an Maximalzielen fest, Verhandlungen bleiben blockiert.",
-            "quelle": "ABC News",
-            "url": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845",
-            "zeit": "10.12.",
-            "medien": [
-              "ABC News",
-              "Reuters"
-            ]
           }
         ]
       },
@@ -7144,6 +7025,18 @@
         "seit": "2026",
         "lage": "Iran hält die Straße von Hormus für nicht genehmigte Routen gesperrt und will ab 1. Januar zusätzlich alle Schiffe, die israelische Häfen anlaufen, für 24 Monate ausschließen; Minen und Projektile treffen weiter Tanker; die USA setzen ihre Blockade iranischer Häfen durch. Zugleich wächst in Washington der Widerstand gegen den Krieg (War-Powers-Votum 213:208), Israel regiert mit Eisenkot eine neue Regierung. Die Houthis feuerten in der Nacht zum 12.12. erneut zwei Raketen auf Riad (abgefangen); saudische Luftangriffe im Jemen sollen über 50 Menschen getötet haben. Brent fiel in der Woche um 7,5 % auf 84,77 $.",
         "meldungen": [
+          {
+            "tag": "Houthis",
+            "titel": "Houthis melden fünf Angriffe auf Saudi-Arabien, darunter Hafen Dschidda und Ost-West-Pipeline",
+            "warum": "Vergeltung für saudische Luftangriffe auf ein Gefängnis in Saada; Riad äußerte sich zunächst nicht.",
+            "quelle": "Reuters",
+            "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-claim-attacks-jeddah-205248568.html",
+            "zeit": "12.12., 21:52",
+            "medien": [
+              "Reuters",
+              "Al Jazeera"
+            ]
+          },
           {
             "tag": "Hormus",
             "titel": "Iran sperrt Hormus ab 1. Januar für 24 Monate für Schiffe, die israelische Häfen anlaufen",
@@ -7190,18 +7083,6 @@
             "medien": [
               "Al Jazeera",
               "AFP"
-            ]
-          },
-          {
-            "tag": "Jemen",
-            "titel": "Houthis erklären Dschidda zum legitimen Ziel und fordern Räumung von Riads Finanztürmen",
-            "warum": "Bedroht die Rotmeer-Ausweichroute für saudisches Öl; Kronprinz bin Salman sagt G20-Teilnahme ab, Koalition fängt Drohne ab.",
-            "quelle": "Reuters",
-            "url": "https://www.brecorder.com/news/40453185/yemens-houthis-threaten-saudi-arabias-jeddah-port-urge-immediate-evacuation",
-            "zeit": "11.12., 14:03",
-            "medien": [
-              "Reuters",
-              "Gulf News"
             ]
           }
         ]
@@ -7401,7 +7282,7 @@
       }
     ],
     "front": {
-      "stand": "12.12.",
+      "stand": "13.12.",
       "lage": "Laut ISW gewann Russland 2026 deutlich weniger Gelände, als Moskau behauptet; Gerassimows Angaben zur Einnahme von Orichiw und zur Nähe zu Saporischschja sind durch keine Belege gedeckt (russische Truppen stehen laut Al Jazeera rund 4,5 km vor Orichiw). Zuletzt gab es russische Vorstöße im Norden der Region Charkiw und Geländegewinne beider Seiten östlich von Slowjansk; im Winter bleibt die Front weitgehend statisch.",
       "punkte": [
         {
@@ -7596,7 +7477,7 @@
       }
     ],
     "markt": {
-      "lage": "Brent schloss am Freitag bei 84,77 $ (Woche −7,5 %), WTI bei 77,20 $ – tiefster Stand seit August, weil die Hoffnung auf Deeskalation im Iran-Krieg die Risikoprämie abbaut, obwohl die Houthis Riad und Dschidda bedrohen. Der TTF-Gaspreis liegt bei rund 77 €/MWh nahe dem Zweimonatstief; der starke Dollar und hohe Realzinsen bremsen Gold (rund 3.750 $).",
+      "lage": "Brent ging mit 84,77 $ (Woche −7,5 %) ins Wochenende, WTI mit 77,20 $ – die Hoffnung auf Deeskalation drückte die Risikoprämie. Die Houthi-Angriffe auf Dschidda und die Ost-West-Pipeline vom Samstag könnten sie am Montag teilweise zurückbringen; TTF rund 77 €/MWh, Gold rund 3.750 $ bei starkem Dollar.",
       "routen": [
         {
           "route": "Straße von Hormus",
@@ -7604,7 +7485,7 @@
         },
         {
           "route": "Rotes Meer / Bab al-Mandab",
-          "status": "Houthis und Saudi-Arabien kämpfen wieder: Angriffe auf Riad und Farasan, saudische Luftangriffe im Jemen; Reedereien meiden saudische Rotmeerhäfen"
+          "status": "Houthis melden am 12.12. Angriffe auf Hafen Dschidda und eine Pumpstation der Ost-West-Pipeline; saudische Luftangriffe im Jemen (Saada); Reedereien meiden saudische Rotmeerhäfen"
         },
         {
           "route": "Suezkanal",
@@ -7664,10 +7545,10 @@
       {
         "ort": "Rotes Meer / Saudi-Arabien",
         "stufe": "hoch",
-        "warum": "Houthi-Raketen trafen am 9.12. den Kingdom Tower in Riad (13 Verletzte) – die Angriffe auf saudische Städte eskalieren.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
-        "zeit": "09.12."
+        "warum": "Die Houthis erklärten den Hafen Dschidda zum Ziel, forderten die Räumung des Finanzviertels in Riad und meldeten am 12.12. Angriffe auf Dschidda und die Ost-West-Pipeline.",
+        "quelle": "Reuters",
+        "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-claim-attacks-jeddah-205248568.html",
+        "zeit": "12.12., 21:52"
       },
       {
         "ort": "Arabisches Meer / Schattenflotte",
@@ -7705,276 +7586,241 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, UN via Khaama Press (30.11.), Al Jazeera (14.11.), CBS News (24.11.); Stand 30.11."
   },
   "briefing": {
-    "stand": "12.12., 12:03 Uhr",
+    "stand": "13.12., 05:03 Uhr",
     "saetze": [
       {
-        "tag": "Märkte",
-        "text": "Turbulente Woche beendet: Der S&P 500 schloss Freitag 0,3 % höher bei 7.066 Punkten, liegt aber 3,2 % unter Vorwoche; die Nasdaq (+1,1 %) erholte sich dank Chipwerten, der Dow fiel 0,3 %, der VIX sank um 11 % auf 23,3. Der DAX beendete die Woche mit rund 25.190 Punkten und etwa 3 % Minus.",
-        "quelle": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
-      },
-      {
-        "tag": "Energie",
-        "text": "Ölpreise mit Wochenminus von über 7 %: Brent schloss bei 84,77 $ (−6,0 %), WTI bei 77,20 $ (−5,8 %) – tiefster Stand seit August, weil das Iran-Votum im US-Repräsentantenhaus, Israels Regierungswechsel und wachsende US-Lager die Kriegsprämie abbauen; am Montag (11:00 Uhr) folgt der OPEC-Monatsbericht.",
-        "quelle": "EnergyNow",
-        "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
-      },
-      {
         "tag": "Zinsen",
-        "text": "Fed-Gouverneur Waller nannte die Projektionen mit zwei bis drei weiteren Erhöhungen 2027 „ein sehr falkenhaftes Signal“ und unterstützte deshalb nur +25 bp; Futures sehen die nächste Erhöhung am 27. Januar weiter als wahrscheinlich, die 10-jährige US-Rendite fiel auf 4,88 %.",
-        "quelle": "Reuters",
-        "url": "https://finance.yahoo.com/economy/policy/articles/feds-waller-says-supported-quarter-202558530.html"
-      },
-      {
-        "tag": "Konflikte",
-        "text": "Putin hat laut Trump und Kreml Feiertags-Waffenruhen zugestimmt (31.12.–2.1. und 6.–8.1.), Selenskyj unterstützt sie und schlägt zusätzlich 24.–26.12. vor; dazu soll am 15./16.12. der größte Gefangenenaustausch des Kriegs (3.404 Soldaten) laufen – am selben Tag tötete Russland in Saporischschja laut AP 27 Menschen in zwei Bussen; Selenskyj lud Trump am Samstag erneut in die Ukraine ein.",
-        "quelle": "Kyiv Post",
-        "url": "https://kyivpost.com/post/92758"
+        "text": "Notenbank-Woche: Am Donnerstag dürften die Bank of England (13:00 Uhr) auf 4,25 % und die EZB (14:15 Uhr, mit neuen Projektionen) auf 2,75 % erhöhen, in der Nacht zum Freitag die Bank of Japan auf 1,50 % – alle 70 Ökonomen einer Reuters-Umfrage erwarten den BoJ-Schritt.",
+        "quelle": "TalkMarkets",
+        "url": "https://talkmarkets.com/article/week-ahead-ecb-boe-and-boj-to-hike-while-g20-may-give-trump-and-xi-opportunity-t"
       },
       {
         "tag": "Politik",
-        "text": "Shutdown abgewendet: Der US-Senat billigte den Übergangshaushalt des Hauses am Freitagabend mit 82:14, die Bundesbehörden sind bis 19. März finanziert; Iran-Kriegsgeld und die Pentagon-Aufstockung blieben draußen. Nächste Woche: G20-Gipfel in Miami (14./15.12.) und die Notenbank-Woche mit EZB, BoE und BoJ.",
-        "quelle": "Roll Call",
-        "url": "https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown"
+        "text": "G20 in Miami (Mo/Di): Trump empfängt Xi am Dienstagabend in Doral zum Abendessen – im Mittelpunkt stehen die Verlängerung des am 10. Januar auslaufenden Handelsfriedens, seltene Erden und die US-Exportkontrollen für KI-Chips.",
+        "quelle": "Reuters",
+        "url": "https://tribune.com.pk/story/2645241/trump-to-host-xi-for-dinner-at-end-of-g20-summit"
+      },
+      {
+        "tag": "Konflikte",
+        "text": "Trump hat Selenskyj laut Financial Times in einem angespannten 50-minütigen Telefonat vorgeworfen, den Frieden zu blockieren, und ihn gedrängt, zu Verhandlungen nach Moskau zu reisen – kurz vor dem geplanten Austausch von 3.404 Gefangenen am 15./16.12.",
+        "quelle": "Reuters",
+        "url": "https://srnnews.com/trump-urges-zelenskiy-to-go-to-moscow-for-peace-negotiations-ft-reports/"
+      },
+      {
+        "tag": "Energie",
+        "text": "Die Houthis melden fünf Angriffe auf Saudi-Arabien, darunter auf den Hafen Dschidda und eine Pumpstation der Ost-West-Pipeline, die Hormus umgeht – Riad schweigt bislang; Brent war am Freitag mit 84,77 $ auf den tiefsten Stand seit August gefallen.",
+        "quelle": "Reuters",
+        "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-claim-attacks-jeddah-205248568.html"
+      },
+      {
+        "tag": "Unternehmen",
+        "text": "KI-Härtetest: Oracle legt Montag nachbörslich Zahlen vor (Konsens 1,89 $ je Aktie, Umsatz 21,3 Mrd. $), Micron und Nike folgen am Donnerstag; am Dienstag werden bis zu 303 Mio. Anthropic-Aktien aus der Lock-up-Frist frei.",
+        "quelle": "Investing.com",
+        "url": "https://investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158"
       }
     ],
     "details": [
       {
-        "tag": "Märkte",
-        "titel": "Wochenbilanz: Wall Street erholt sich am Freitag nur teilweise",
-        "text": "Nach dem Einbruch vom Donnerstag (Dow −1.587 Punkte, S&P 500 −2,9 %) stabilisierten sich die US-Börsen zum Wochenschluss: Der S&P 500 schloss 0,28 % höher bei 7.066,17 Punkten, die Nasdaq stieg 1,09 % auf 23.587,96, der Dow verlor 0,31 % auf 48.993,88. Auf Wochensicht steht beim S&P 500 ein Minus von 3,16 %. Chipwerte erholten sich deutlich, Meta stieg rund 5 %, nachdem JPMorgan die Aktie zum Top-Internetwert 2027 erklärte; Nebius (−10 %) und Corning (−6 %) blieben dagegen unter Druck, GameStop brach nach der Ankündigung, bis zu 600 Mio. neue Aktien zu verkaufen, ein.\n\nDer VIX fiel um 11 % auf 23,3, liegt aber weiter über der Marke von 20, ab der Märkte als nervös gelten. Treiber der Woche waren die Fed-Erhöhung auf 4,00–4,25 % mit dem Signal weiterer Schritte, die hartnäckige Kerninflation und Zweifel an der Finanzierung des KI-Ausbaus (Nscale-Baustopp). Der DAX verlor am Freitag 1,6 % auf rund 25.190 Punkte und rund 3 % in der Woche.\n\nIn der neuen Woche stehen Oracle (Montag nachbörslich) als Test für die KI-Investitionen, die US-Einzelhandelsumsätze (Mittwoch) und vor allem die Notenbank-Entscheidungen von EZB, Bank of England (beide Donnerstag) und Bank of Japan (Freitag früh) an; dazu Micron und Nike am Donnerstagabend und der große Verfall am Freitag.",
-        "wirkung": [
-          {
-            "markt": "S&P 500",
-            "richtung": "unsicher",
-            "warum": "Überzeugen Oracle und Micron mit Ausblick und Finanzierung, kann die Erholung weitergehen; enttäuschen sie, droht ein neuer Test der Tiefs vom Donnerstag."
-          },
-          {
-            "markt": "DAX",
-            "richtung": "unsicher",
-            "warum": "Erholte US-Techwerte und fallende Ölpreise stützen zum Wochenstart; eine EZB-Erhöhung am Donnerstag ist eingepreist, ein falkenhafter Ausblick würde belasten."
-          },
-          {
-            "markt": "VIX",
-            "richtung": "seitwaerts",
-            "warum": "Vor drei Notenbank-Entscheidungen und dem großen Verfall dürfte die Absicherungsnachfrage hoch bleiben."
-          },
-          {
-            "markt": "Chipwerte (SOX)",
-            "richtung": "unsicher",
-            "warum": "Micron (Konsens rund 38 $ EPS) am Donnerstag entscheidet, ob die Freitags-Erholung trägt."
-          }
-        ],
-        "quelle": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html",
-        "zeit": "11.12."
-      },
-      {
-        "tag": "Energie",
-        "titel": "Öl mit Wochenminus von über 7 % – Kriegsprämie schmilzt",
-        "text": "Brent (Februar) schloss am Freitag bei 84,77 $ je Barrel, ein Tagesminus von 6,0 % und ein Wochenminus von 7,5 %; WTI (Januar) fiel um 5,8 % auf 77,20 $ (Woche −7,2 %), den tiefsten Stand seit Anfang August. Der Markt preist eine Deeskalation am Golf ein: Das US-Repräsentantenhaus verlangte mit 213:208 einen Abzug aus dem Iran-Krieg ohne Kongressmandat, in Israel regiert seit Donnerstag Gadi Eisenkot, und mehr Tanker passieren die Straße von Hormus.\n\nDazu kommen fundamentale Faktoren: Die US-Rohöllager stiegen um 2,4 Mio. Barrel, die Benzinlager um 4,4 Mio.; die IEA rechnet für 2027 weiter mit einem Überangebot, wenn auch nur noch 2,5 statt 3,8 Mio. Barrel/Tag. Chinas Rohölimporte lagen in elf Monaten 14 % unter Vorjahr. Die Houthi-Drohungen gegen Dschidda und Riad sowie neue Raketen auf Riad in der Nacht ignoriert der Markt bislang.\n\nAm Montag um 11:00 Uhr folgt der OPEC-Monatsbericht. Für Verbraucher in Deutschland ist das Timing günstig: Der Tankrabatt läuft Ende Dezember aus, der Spritpreisdeckel soll ab 6. Januar greifen.",
-        "wirkung": [
-          {
-            "markt": "Brent",
-            "richtung": "unsicher",
-            "warum": "Hält die Hoffnung auf Deeskalation, ist weiterer Druck Richtung 80 $ möglich; ein Houthi-Treffer auf Dschidda oder neue Minenunfälle in Hormus würden die Prämie schnell zurückbringen."
-          },
-          {
-            "markt": "Inflationserwartungen / US-Renditen",
-            "richtung": "faellt",
-            "warum": "Billigeres Öl drückt die Gesamtinflation und nimmt etwas Druck von der Fed."
-          },
-          {
-            "markt": "Ölaktien (Shell, BP, Exxon)",
-            "richtung": "faellt",
-            "warum": "Der Wochenrückgang von über 7 % belastet die Gewinnerwartungen der Förderer."
-          },
-          {
-            "markt": "Fluggesellschaften (Lufthansa)",
-            "richtung": "steigt",
-            "warum": "Kerosin ist der größte variable Kostenblock; fallende Ölpreise entlasten die Margen."
-          }
-        ],
-        "quelle": "EnergyNow",
-        "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/",
-        "zeit": "11.12."
-      },
-      {
         "tag": "Zinsen",
-        "titel": "Waller: Projektionen sind „sehr falkenhaftes Signal“ – Notenbank-Woche voraus",
-        "text": "Fed-Gouverneur Christopher Waller erklärte am Freitag, er habe die Erhöhung um 25 Basispunkte am 9.12. mitgetragen, statt für 50 bp zu stimmen, weil die neuen Projektionen zwei bis drei weitere Erhöhungen 2027 signalisieren: „ein sehr falkenhaftes Signal. Das musste ich sehen.“ Neun Mitglieder erwarten zwei Erhöhungen im nächsten Jahr, acht eine weitere darüber hinaus. Wie es weitergeht, hänge von den Daten ab. Die 10-jährige US-Rendite fiel am Freitag auf 4,88 %.\n\nIn Europa wird es nun konkret: Alle 73 von Reuters befragten Ökonomen erwarten, dass die EZB am Donnerstag (14:15 Uhr) den Einlagensatz auf 2,75 % anhebt; 38 rechnen mit einem weiteren Schritt im März. Die Inflation im Euroraum liegt bei 3,7 %, die Kernrate bei 2,4 %. Bei der Bank of England (13:00 Uhr) erwartet eine knappe Mehrheit eine Erhöhung auf 4,25 %, die Bank of Japan dürfte in der Nacht zum Freitag auf 1,50 % erhöhen.\n\nDamit straffen fast alle großen Notenbanken gleichzeitig – eine Folge des Ölpreisschocks durch den Iran-Krieg seit Februar. Der kräftige Ölpreisrückgang dieser Woche könnte die Begründungen für weitere Schritte 2027 allerdings abschwächen.",
+        "titel": "Drei Zinserhöhungen an zwei Tagen – Super-Donnerstag in Europa",
+        "text": "Die Woche bringt einen geldpolitischen Gleichklang, den es selten gibt: Die Bank of England soll am Donnerstag um 13:00 Uhr zum zweiten Mal in Folge auf 4,25 % erhöhen, die EZB um 14:15 Uhr zum dritten Mal in diesem Jahr auf einen Einlagensatz von 2,75 %. In der Nacht zum Freitag folgt die Bank of Japan, die ihren Leitzins nach Reuters-Umfrage einstimmig erwartet von 1,25 auf 1,50 % anhebt. Die Fed hat bereits am 9.12. auf 4,00–4,25 % erhöht.\n\nSpannend sind weniger die Schritte selbst als die Signale: Bei der EZB zählen die neuen Stabsprojektionen (im September 3,0 % Inflation für 2026) – Swaps preisen einen weiteren Schritt bis Mitte 2027 voll ein. In London wird ein knappes Votum erwartet, die britische Inflation dürfte im November von 3,6 % auf rund 3,8 % steigen (Daten am Mittwoch, 8:00 Uhr). In Tokio fiel die Wahrscheinlichkeit einer weiteren Erhöhung bis Ende März zuletzt von 62 auf 55 %.\n\nIn den USA liefern die Erzeugerpreise (Dienstag, 14:30 Uhr) und der Einzelhandelsumsatz für November (Mittwoch, 14:30 Uhr) Hinweise, ob die Fed am 27. Januar nachlegt. Der Dollar-Index stieg zuletzt auf 105,75, den höchsten Stand seit März 2025, die zweijährige US-Rendite liegt bei rund 4,70 %.",
         "wirkung": [
-          {
-            "markt": "EZB-Erhöhung 17.12.",
-            "richtung": "steigt",
-            "warum": "Ein Schritt auf 2,75 % gilt als sicher; entscheidend ist, ob Lagarde einen weiteren im März offenhält."
-          },
           {
             "markt": "EUR/USD",
             "richtung": "unsicher",
-            "warum": "Falkenhafte EZB stützt den Euro; bleibt die Fed bei ihrem Signal für Januar, dominiert der starke Dollar (Euro zuletzt unter 1,08 $)."
+            "warum": "Eine EZB-Erhöhung ist eingepreist; signalisiert Lagarde weitere Schritte, stützt das den Euro, bleibt sie vage, setzt sich die Dollarstärke fort."
           },
           {
-            "markt": "Bund-Rendite 10 J.",
-            "richtung": "seitwaerts",
-            "warum": "Die EZB-Erhöhung ist eingepreist, fallende Ölpreise dämpfen die Inflationserwartungen."
+            "markt": "Bund-Rendite 2 J.",
+            "richtung": "steigt",
+            "warum": "Höhere Projektionen für Inflation würden einen weiteren Schritt 2027 festigen."
           },
           {
             "markt": "USD/JPY",
             "richtung": "faellt",
-            "warum": "Eine BoJ-Erhöhung am 18.12. würde den Yen von seinem Tief bei rund 161,5 je Dollar stützen."
+            "warum": "Eine BoJ-Erhöhung verringert den Zinsabstand etwas und kann Carry-Trades auflösen – der Yen notiert bei rund 160 je Dollar nahe Interventionsniveau."
+          },
+          {
+            "markt": "GBP",
+            "richtung": "unsicher",
+            "warum": "Ein 5:4-Votum für +25 bp wäre falkenhaft; hält die BoE an, fällt das Pfund."
           }
         ],
-        "quelle": "Reuters",
-        "url": "https://finance.yahoo.com/economy/policy/articles/feds-waller-says-supported-quarter-202558530.html",
-        "zeit": "11.12."
-      },
-      {
-        "tag": "Konflikte",
-        "titel": "Feiertags-Waffenruhen und großer Gefangenenaustausch – und neue Tote in Saporischschja",
-        "text": "Nach einem rund 50-minütigen Telefonat mit Trump bestätigte Selenskyj am Freitagabend eine Feiertags-Waffenruhe entlang der gesamten Front. Laut Kreml-Berater Uschakow hat Putin zwei kurze Feuerpausen vorgeschlagen: zum Jahreswechsel vom 31.12. bis 2.1. und zum orthodoxen Weihnachtsfest vom 6. bis 8.1.; Kiew schlägt zusätzlich den 24. bis 26.12. vor. Trump kündigte außerdem den Austausch von je 1.702 Kriegsgefangenen an (3.404 insgesamt), laut Uschakow vorläufig am 15./16.12., nach Angaben Belarus' auf belarussischem Gebiet.\n\nAm selben Tag traf Russland in Saporischschja zwei Busse; nach Angaben von Gouverneur Semikin starben mindestens 25 Menschen, laut AP inzwischen 27. In Kiew tötete eine Autobombe Brigadegeneral Serhij Sirtschenko und drei weitere Menschen. Die EU-Botschafter einigten sich auf das 22. Sanktionspaket, die Wirtschaftssanktionen werden künftig für drei Jahre statt sechs Monate verlängert.\n\nAm Golf schoss die saudisch geführte Koalition nach Mitternacht zwei Houthi-Raketen auf Riad ab; saudische Angriffe im Jemen sollen am Freitag mehr als 50 Menschen getötet haben, bei Taiz kamen über 100 Menschen in Kämpfen ums Leben. Die Houthis hatten zuvor die Räumung von Riads Finanzviertel und des Hafens Dschidda verlangt.",
-        "wirkung": [
-          {
-            "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
-            "richtung": "unsicher",
-            "warum": "Waffenruhen nähren Friedenshoffnung und belasten kurzfristig; sie sind aber nur Tage lang und Moskau hält an Maximalzielen fest."
-          },
-          {
-            "markt": "Brent",
-            "richtung": "unsicher",
-            "warum": "Ein Houthi-Treffer auf Dschidda oder die Ost-West-Pipeline würde die Risikoprämie zurückbringen; bleibt es bei Abschüssen, überwiegt die Deeskalationshoffnung."
-          },
-          {
-            "markt": "Europäisches Gas (TTF)",
-            "richtung": "seitwaerts",
-            "warum": "Die Ukraine-Feuerpausen ändern an der Versorgung wenig, entscheidend bleiben Kälte und LNG."
-          },
-          {
-            "markt": "Gold",
-            "richtung": "seitwaerts",
-            "warum": "Starker Dollar und hohe Realzinsen stehen der anhaltenden geopolitischen Absicherung gegenüber."
-          }
-        ],
-        "quelle": "Kyiv Post",
-        "url": "https://kyivpost.com/post/92758",
-        "zeit": "11.12."
+        "quelle": "TalkMarkets",
+        "url": "https://talkmarkets.com/article/week-ahead-ecb-boe-and-boj-to-hike-while-g20-may-give-trump-and-xi-opportunity-t",
+        "zeit": "12.12., 20:45"
       },
       {
         "tag": "Politik",
-        "titel": "Shutdown abgewendet – Senat billigt Übergangshaushalt mit 82:14",
-        "text": "Der US-Senat verabschiedete am Freitagabend, wenige Stunden vor Ablauf der Finanzierung um Mitternacht, den vom Repräsentantenhaus beschlossenen Übergangshaushalt mit 82:14 Stimmen. Die meisten Bundesbehörden sind damit bis 19. März finanziert; Veteranenministerium, Parlamentsbetrieb und Militärbau erhalten Mittel für das ganze Haushaltsjahr. Nicht enthalten sind Beschränkungen für den Iran-Krieg, die von der Regierung gewünschte Pentagon-Aufstockung und eine Änderung am Hanf-Verbot. Trump sollte das Gesetz laut Roll Call umgehend unterzeichnen.\n\nFür die Märkte entfällt damit ein Risiko: Ein Shutdown hätte die Veröffentlichung wichtiger Daten (Einzelhandel, Erzeugerpreise) verzögert. Vor der Weihnachtspause stehen im Kongress noch das Verteidigungsgesetz (NDAA), eine Verlängerung von Überwachungsbefugnissen und ein Gesundheitspaket an.\n\nInternational folgt am 14./15.12. der G20-Gipfel in Miami, zu dem Putin nicht kommt; in Deutschland billigte der Bundestag am Freitag die Wohngeldreform (keine Erhöhung 2027), den Spritpreisdeckel und das Pflege-Sparpaket – der Bundesrat entscheidet am 18.12.",
+        "titel": "G20 in Miami: Trump und Xi treffen sich zum vierten Mal in diesem Jahr",
+        "text": "Der G20-Gipfel im Trump-Resort Doral bei Miami beginnt am Montag und endet am Dienstag mit einem Abendessen von Trump und Xi Jinping. Laut einem Vertreter des Weißen Hauses erwidert Trump damit ein Mittagessen beim Asien-Pazifik-Gipfel im November in Shenzhen. Erwartet wird statt einer gemeinsamen Abschlusserklärung nur eine Erklärung des Vorsitzes; Putin kommt nicht, Russland schickt Lawrow, Selenskyj ist nicht eingeladen.\n\nWirtschaftlich zählt vor allem der Handelsfrieden zwischen Washington und Peking, der am 10. Januar ausläuft: Es geht um Zölle, seltene Erden und die US-Exportbeschränkungen für KI-Chips, die nach dem Nvidia-Schmuggelskandal verschärft wurden. Am Rande will Trump ein Handelsabkommen mit Vietnam unterzeichnen; die USA verlangen zudem künftig Exportlizenzen für Quantentechnologie.",
         "wirkung": [
           {
-            "markt": "US-Konjunkturdaten",
-            "richtung": "seitwaerts",
-            "warum": "Die Statistikämter arbeiten weiter, Einzelhandel und Erzeugerpreise erscheinen planmäßig."
-          },
-          {
-            "markt": "US-Staatsanleihen",
-            "richtung": "seitwaerts",
-            "warum": "Kein Shutdown-Risiko bis März; im Fokus stehen wieder Fed und Inflation."
-          },
-          {
-            "markt": "Rüstungswerte USA",
+            "markt": "Chinesische Aktien (Alibaba, Hang Seng)",
             "richtung": "unsicher",
-            "warum": "Die fehlende Pentagon-Aufstockung dämpft kurzfristig, das NDAA steht aber noch vor der Weihnachtspause an."
+            "warum": "Eine Verlängerung des Handelsfriedens wäre Rückenwind; neue Zolldrohungen wegen Überkapazitäten würden belasten."
+          },
+          {
+            "markt": "Nvidia / Chipwerte",
+            "richtung": "unsicher",
+            "warum": "Lockerungen bei Exportkontrollen sind unwahrscheinlich; Handelsminister Lutnick sagt am Donnerstag dazu im Kongress aus."
+          },
+          {
+            "markt": "Seltene Erden / MP Materials",
+            "richtung": "seitwaerts",
+            "warum": "Die Rohstoff-Waffenruhe gilt bereits; nur ein Bruch würde Preise treiben."
+          },
+          {
+            "markt": "DAX-Exporteure (VW, BMW, BASF)",
+            "richtung": "steigt",
+            "warum": "Weniger Handelsrisiko zwischen den USA und China stützt China-abhängige Konzerne."
           }
         ],
-        "quelle": "Roll Call",
-        "url": "https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown",
-        "zeit": "11.12."
+        "quelle": "Reuters",
+        "url": "https://tribune.com.pk/story/2645241/trump-to-host-xi-for-dinner-at-end-of-g20-summit",
+        "zeit": "12.12., 16:45"
+      },
+      {
+        "tag": "Konflikte",
+        "titel": "Trump drängt Selenskyj nach Moskau – Waffenruhen und Gefangenenaustausch stehen",
+        "text": "Laut Financial Times warf Trump dem ukrainischen Präsidenten in einem 50-minütigen Telefonat am Freitag vor, die Friedensbemühungen zu behindern, und drängte ihn, für direkte Verhandlungen mit Putin nach Moskau zu reisen. Reuters konnte den Bericht zunächst nicht unabhängig bestätigen. Zuvor hatte Trump verkündet, Putin habe Feiertags-Waffenruhen (31.12.–2.1. und 6.–8.1.) zugestimmt; am 15./16.12. sollen 3.404 Gefangene in Belarus ausgetauscht werden.\n\nMilitärisch geht der Krieg weiter: In Saporischschja stieg die Zahl der Toten nach Angriffen auf zwei Busse auf 27, die Ukraine griff erneut den Ostseehafen Ust-Luga und ein Chemiewerk in Weliki Nowgorod mit Drohnen an. Laut FT soll Trump Kiew zudem bedeutet haben, nicht mit weiteren Patriot-Abfangraketen zu rechnen – am Mittwoch berät die Koalition der Willigen über Luftverteidigung.",
+        "wirkung": [
+          {
+            "markt": "Rüstungsaktien (Rheinmetall, Hensoldt, Renk)",
+            "richtung": "unsicher",
+            "warum": "US-Druck auf Kiew nährt Friedenshoffnungen (belastend), ein Rückzug Washingtons bei Patriots erhöht dagegen den europäischen Bedarf (stützend)."
+          },
+          {
+            "markt": "Europäisches Gas (TTF)",
+            "richtung": "faellt",
+            "warum": "Fortschritte bei Waffenruhen senken die Risikoprämie, zumal der EU-Speicher ohnehin gut versorgt wird."
+          },
+          {
+            "markt": "Ukrainische Staatsanleihen",
+            "richtung": "steigt",
+            "warum": "Jedes Zeichen eines Verhandlungsprozesses stützt die Bewertung."
+          }
+        ],
+        "quelle": "Reuters",
+        "url": "https://srnnews.com/trump-urges-zelenskiy-to-go-to-moscow-for-peace-negotiations-ft-reports/",
+        "zeit": "12.12., 18:59"
+      },
+      {
+        "tag": "Energie",
+        "titel": "Houthis zielen auf Dschidda und die Hormus-Umgehung",
+        "text": "Nach saudischen Luftangriffen auf ein Gefängnis in Saada mit laut Houthis mehr als 50 Toten meldete die Miliz am Samstagabend fünf Angriffe auf Saudi-Arabien, darunter auf den Rotmeerhafen Dschidda und eine Pumpstation der Ost-West-Pipeline. Diese Leitung bringt Rohöl von den Feldern im Osten nach Yanbu am Roten Meer und ist Riads wichtigster Weg um die eingeschränkte Straße von Hormus herum. Saudi-Arabien äußerte sich zunächst nicht; Schäden sind nicht unabhängig bestätigt.\n\nDer Ölmarkt hatte die Woche mit einem Minus von 7,5 % beendet, weil er auf eine Deeskalation am Golf setzte (Brent 84,77 $, tiefster Stand seit August). Bestätigen sich Treffer an der Pipeline, dürfte ein Teil der Risikoprämie am Montag zurückkehren. Um 11:00 Uhr folgt der OPEC-Monatsbericht.",
+        "wirkung": [
+          {
+            "markt": "Brent",
+            "richtung": "unsicher",
+            "warum": "Bestätigte Schäden an Pipeline oder Hafen: Aufschlag von mehreren Dollar. Bleibt es bei Ankündigungen: Druck Richtung 80 $ hält an."
+          },
+          {
+            "markt": "Tankerraten / Frachtversicherung",
+            "richtung": "steigt",
+            "warum": "Nach Hormus wird auch das Rote Meer für saudische Exporte riskanter."
+          },
+          {
+            "markt": "Saudi Aramco",
+            "richtung": "faellt",
+            "warum": "Angriffe auf die Ausweichroute bedrohen Exportmengen."
+          }
+        ],
+        "quelle": "Reuters",
+        "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-claim-attacks-jeddah-205248568.html",
+        "zeit": "12.12., 21:52"
       },
       {
         "tag": "Unternehmen",
-        "titel": "KI-Finanzierung wackelt: Nscale stoppt Rechenzentrum, Nvidia warnt",
-        "text": "Der britische Rechenzentrumsentwickler Nscale fährt die Arbeiten an seinem 8-Gigawatt-Campus „Monarch“ in West Virginia herunter, bis eine Projektfinanzierung steht – wohl bis ins Jahr 2027. Rund ein Drittel der ersten 1,38 GW sollte an Anthropic gehen, das bis zu 45 Mrd. $ für dort betriebene Nvidia-Chips zugesagt hat. Den geplanten Börsengang hatte Nscale bereits verschoben.\n\nNvidia hatte im verspäteten Quartalsbericht gewarnt, dass „Neocloud“-Partner Kapitalbeschaffungen verschieben könnten, und erklärt, man könne sich auf die internen Finanzkontrollen nicht mehr verlassen. Die Aktie fiel um 5,5 % und nähert sich dem Jahrestief; CoreWeave (−6,4 %), Nebius (−9,9 %) und Zulieferer wie Caterpillar (−7,8 %) wurden mitgerissen. Einziger Tech-Gewinner war Broadcom (+2 %) nach seinem starken KI-Ausblick. Konzernchef Huang sagte gestern hinter verschlossenen Türen vor dem Geheimdienstausschuss des Repräsentantenhauses aus.\n\nAm Montag (14.12.) folgen nachbörslich die Zahlen von Oracle, einem der am stärksten verschuldeten KI-Investoren; Analysten erwarten ein bereinigtes EPS von rund 1,89 $.",
+        "titel": "Oracle, Micron, Nike – und die Anthropic-Lock-up-Frist",
+        "text": "Oracle eröffnet am Montag nach US-Börsenschluss den Reigen; Analysten erwarten 1,89 $ Gewinn je Aktie bei 21,3 Mrd. $ Umsatz. Nach dem Einbruch der Aktie seit dem letzten Bericht zählen vor allem Cashflow, Investitionen und Finanzierungsbedarf für KI-Rechenzentren – zumal der Stopp des Nscale-Projekts die Sorgen um die KI-Finanzierung verstärkt hat.\n\nAm Dienstag können im Rahmen einer teilweisen Lock-up-Freigabe bis zu 303 Mio. Anthropic-Aktien verkauft werden, nach Aufnahme in die Russell-Indizes. Am Donnerstag folgen nachbörslich Micron (Konsens 38,25 $ je Aktie) als Gradmesser für den Speicherboom und Nike als Test für die Konsumnachfrage. Am Freitag sorgt der große Verfall für zusätzliche Bewegung.",
         "wirkung": [
           {
-            "markt": "Nvidia",
+            "markt": "Oracle",
             "richtung": "unsicher",
-            "warum": "Finanzierungswarnung und Ermittlungen belasten; schafft Oracle am Montag Klarheit über Auftragsbestand: Erholung möglich, sonst neues Jahrestief."
+            "warum": "Steigender Auftragsbestand bei stabilem Cashflow: Erholung. Weitere Kapitalbedarfe: neuer Druck."
           },
           {
-            "markt": "Oracle-Zahlen 14.12.",
+            "markt": "Nasdaq 100",
             "richtung": "unsicher",
-            "warum": "Hoher Auftragsbestand vs. Schulden für Rechenzentren – entscheidend ist, wie Oracle die Finanzierung erklärt."
+            "warum": "Oracle und Micron sind die Stimmungstests für das KI-Investitionsthema."
           },
           {
-            "markt": "Infineon / ASML",
+            "markt": "Anthropic",
             "richtung": "faellt",
-            "warum": "Europäische Chipwerte dürften dem US-Chipindex (−4,7 %) und Taiwan (−4 %) folgen."
+            "warum": "Ein größeres frei handelbares Angebot drückt nach Lock-up-Enden typischerweise auf den Kurs."
           },
           {
-            "markt": "Broadcom",
-            "richtung": "seitwaerts",
-            "warum": "Starker Ausblick stützt relativ, kann sich dem Branchentrend aber kaum entziehen."
+            "markt": "Speicherchips (Micron, SK Hynix, Samsung)",
+            "richtung": "unsicher",
+            "warum": "Hängt an Preisen und Ausblick für High-Bandwidth-Memory."
           }
         ],
-        "quelle": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-        "zeit": "10.12., 15:58"
+        "quelle": "Investing.com",
+        "url": "https://investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158",
+        "zeit": "11.12., 22:04"
       }
     ],
     "begriffe": [
       {
-        "begriff": "Dot-Plot",
-        "erklaerung": "Grafik in den vierteljährlichen Projektionen der Fed (Summary of Economic Projections), in der jedes FOMC-Mitglied anonym seinen erwarteten Leitzins für die kommenden Jahresenden einträgt. Märkte lesen daraus den geplanten Zinspfad."
+        "begriff": "Lock-up-Frist",
+        "erklaerung": "Vertragliche Sperrfrist nach einem Börsengang, in der Altaktionäre und Mitarbeiter ihre Aktien nicht verkaufen dürfen. Läuft sie aus, steigt das handelbare Angebot – oft mit Kursdruck."
       },
       {
-        "begriff": "Risikoprämie (Ölpreis)",
-        "erklaerung": "Der Teil des Ölpreises, der nicht auf aktuelle Angebots- und Nachfragedaten, sondern auf die Gefahr künftiger Lieferausfälle zurückgeht, etwa durch Krieg oder Blockaden. Steigt die Hoffnung auf Deeskalation, schmilzt die Prämie schnell."
+        "begriff": "Tankan",
+        "erklaerung": "Quartalsumfrage der Bank of Japan unter rund 9.000 Unternehmen zur Geschäftslage. Der Index für große Industrieunternehmen gilt als wichtigster Stimmungsindikator Japans und fließt in den Zinsentscheid ein."
       },
       {
-        "begriff": "Einlagensatz (EZB)",
-        "erklaerung": "Zins, den Banken für Übernachteinlagen bei der EZB erhalten. Weil im Bankensystem Überschussliquidität herrscht, ist er seit Jahren der eigentliche Leitzins, an dem sich die Geldmarktsätze orientieren."
+        "begriff": "Carry Trade",
+        "erklaerung": "Anleger leihen sich Geld in einer Niedrigzinswährung (klassisch Yen) und legen es in höher verzinsten Anlagen an. Steigende japanische Zinsen oder ein festerer Yen können solche Positionen schlagartig auflösen."
       },
       {
-        "begriff": "Continuing Resolution (CR)",
-        "erklaerung": "Übergangshaushalt des US-Kongresses, der die Behörden auf Vorjahresniveau weiter finanziert, wenn die regulären Haushaltsgesetze nicht rechtzeitig fertig sind. Läuft eine CR ohne Anschluss aus, kommt es zum Shutdown."
+        "begriff": "Erzeugerpreisindex (PPI)",
+        "erklaerung": "Misst die Verkaufspreise inländischer Produzenten. Er gilt als Frühindikator für die Verbraucherpreise, weil höhere Kosten oft mit Verzögerung an Kunden weitergegeben werden."
       },
       {
-        "begriff": "Großer Verfall („Hexensabbat“)",
-        "erklaerung": "Der dritte Freitag im März, Juni, September und Dezember, an dem Optionen und Futures auf Indizes und Aktien gleichzeitig auslaufen. Glattstellungen und Absicherungsgeschäfte können dann die Kurse und Umsätze stark schwanken lassen."
+        "begriff": "Stabsprojektionen (EZB)",
+        "erklaerung": "Viermal im Jahr veröffentlichte Prognosen der EZB- und Eurosystem-Volkswirte zu Wachstum und Inflation für die nächsten Jahre. Sie sind die Grundlage, mit der der EZB-Rat seine Zinsentscheidungen begründet."
       },
       {
-        "begriff": "Kapitalerhöhung / Verwässerung",
-        "erklaerung": "Gibt ein Unternehmen neue Aktien aus (wie GameStop mit bis zu 600 Mio. Stück), sinkt der Anteil jedes Altaktionärs am Gewinn und Vermögen. Deshalb fällt der Kurs oft, wenn große Emissionen angekündigt werden."
+        "begriff": "Handelsfrieden (Zollpause)",
+        "erklaerung": "Befristete Vereinbarung zweier Staaten, angedrohte oder bestehende Zölle auszusetzen. Das US-chinesische Abkommen läuft am 10. Januar 2027 aus; ohne Verlängerung drohen höhere Zölle und Exportsperren."
       },
       {
-        "begriff": "Kriegsgefangenenaustausch",
-        "erklaerung": "Völkerrechtlich regelt die III. Genfer Konvention den Schutz und die Heimführung von Kriegsgefangenen. Austausche gelten im Ukraine-Krieg als einer der wenigen funktionierenden Gesprächskanäle und oft als Gradmesser für weitere Verhandlungen."
+        "begriff": "Ost-West-Pipeline (Petroline)",
+        "erklaerung": "Saudische Rohölleitung von Abqaiq am Golf nach Yanbu am Roten Meer mit einer Kapazität von rund 5 bis 7 Mio. Barrel pro Tag. Sie ist Riads Ausweichroute, wenn die Straße von Hormus blockiert ist."
       }
     ],
     "literatur": [
       {
-        "titel": "Summary of Economic Projections (Dezember 2026)",
-        "autor": "Federal Reserve Board, 2026",
-        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-        "warum": "Primärquelle zum Dot-Plot, auf den sich Waller beruft – über den FOMC-Kalender abrufbar."
+        "titel": "Tankan – Short-Term Economic Survey of Enterprises in Japan",
+        "autor": "Bank of Japan, laufend",
+        "url": "https://www.boj.or.jp/en/statistics/tk/index.htm",
+        "warum": "Primärquelle zum Stimmungsindikator, der der BoJ-Entscheidung am Freitag vorausgeht."
       },
       {
-        "titel": "Monetary policy decisions",
+        "titel": "Geldpolitische Beschlüsse der EZB",
         "autor": "Europäische Zentralbank, laufend",
         "url": "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html",
-        "warum": "Hier erscheint am Donnerstag um 14:15 Uhr der EZB-Beschluss im Wortlaut, dazu alle früheren Entscheidungen."
+        "warum": "Hier erscheinen am Donnerstag um 14:15 Uhr Beschluss und danach die Projektionen."
       },
       {
-        "titel": "Monthly Oil Market Report",
-        "autor": "OPEC, monatlich",
-        "url": "https://www.opec.org/opec_web/en/publications/338.htm",
-        "warum": "Der Bericht vom Montag zeigt, wie das Kartell Nachfrage und Überangebot 2027 einschätzt – Gegenstück zur IEA-Sicht."
+        "titel": "Producer Price Indexes",
+        "autor": "U.S. Bureau of Labor Statistics, laufend",
+        "url": "https://www.bls.gov/ppi/",
+        "warum": "Primärquelle der US-Erzeugerpreise, die am Dienstag veröffentlicht werden."
       },
       {
-        "titel": "Monetary Policy, Inflation, and the Business Cycle",
-        "autor": "Jordi Galí, Princeton University Press, 2. Aufl. 2015",
-        "warum": "Standardlehrbuch zum neukeynesianischen Modell, mit dem Notenbanken über Zinsreaktionen auf Angebotsschocks wie Ölpreise nachdenken."
+        "titel": "Chip War: The Fight for the World's Most Critical Technology",
+        "autor": "Chris Miller, 2022",
+        "warum": "Erklärt, warum Exportkontrollen für Halbleiter im Zentrum des Treffens von Trump und Xi stehen."
       }
     ]
   },
   "energie": {
-    "stand": "12.12. 12:03",
+    "stand": "13.12. 05:03",
     "oel": {
-      "lage": "Brent schloss am Freitag bei 84,77 $ (−6,0 %, Woche −7,5 %), WTI bei 77,20 $ – tiefster Stand seit August, weil das Iran-Votum im US-Repräsentantenhaus, Israels Regierungswechsel, mehr Tankerverkehr in Hormus und steigende US-Lager (+2,4 Mio. Barrel) die Kriegsprämie schmälern. Die IEA erwartet für 2027 ein Überangebot von 2,5 Mio. Barrel/Tag; am Montag folgt der OPEC-Monatsbericht.",
+      "lage": "Brent schloss am Freitag bei 84,77 $ (Woche −7,5 %), WTI bei 77,20 $ – tiefster Stand seit August, weil Deeskalationshoffnungen am Golf, mehr Tankerverkehr in Hormus und steigende US-Lager die Kriegsprämie schmälerten. Neues Risiko: Die Houthis melden am Samstag Angriffe auf Dschidda und eine Pumpstation der saudischen Ost-West-Pipeline; am Montag um 11:00 Uhr folgt der OPEC-Monatsbericht.",
       "foerderung": [
         {
           "land": "USA",
@@ -8137,7 +7983,7 @@
       "quelle": "Ember, BDEW/ZSW"
     },
     "routen": {
-      "stand": "04.12.",
+      "stand": "13.12.",
       "quelle": "EIA (Normalwerte H1 2025), Kpler, IMF PortWatch",
       "liste": [
         {
@@ -8149,7 +7995,7 @@
         {
           "route": "Bab el-Mandeb / Rotes Meer",
           "normal": "ca. 5 Mio. b/d",
-          "lage": "Houthis greifen Saudi-Arabien mit Raketen und Drohnen an und warnen Reedereien vor saudischen Rotmeerhäfen; Tankerverkehr −36 % ggü. Vorjahr",
+          "lage": "Houthis greifen Saudi-Arabien an und melden am 12.12. einen Angriff auf den Hafen Dschidda; Reedereien meiden saudische Rotmeerhäfen, Tankerverkehr −36 % ggü. Vorjahr",
           "status": "gelb"
         },
         {
@@ -8173,7 +8019,7 @@
         {
           "route": "Saudische Ost-West-Pipeline",
           "normal": "umgeht Hormus",
-          "lage": "Ca. 5,8 Mio. b/d (Okt.), mehrfach von Drohnen getroffen",
+          "lage": "Ca. 5,8 Mio. b/d (Okt.); Houthis melden am 12.12. einen Angriff auf eine Pumpstation, Schäden unbestätigt",
           "status": "gelb"
         }
       ]
@@ -8275,6 +8121,18 @@
     "news": [
       {
         "tag": "Öl",
+        "titel": "Houthis melden Angriff auf Pumpstation der saudischen Ost-West-Pipeline und Hafen Dschidda",
+        "warum": "Die Leitung nach Yanbu ist Saudi-Arabiens Umgehung der Straße von Hormus.",
+        "quelle": "Reuters",
+        "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-claim-attacks-jeddah-205248568.html",
+        "zeit": "12.12., 21:52",
+        "medien": [
+          "Reuters",
+          "Al Jazeera"
+        ]
+      },
+      {
+        "tag": "Öl",
         "titel": "Iran sperrt Hormus ab 1. Januar für 24 Monate für Schiffe, die israelische Häfen anlaufen",
         "warum": "Die Golfstraßen-Behörde weitet die Sperre auf Schiffe mit israelischer Herkunft, Ziel, Eigentümer oder Charter aus; der Verkehr liegt ohnehin rund 80 % unter Vorkriegsniveau – höhere Fracht- und Versicherungskosten im Israel-Handel, Druck auf USA und Israel für neue Verhandlungen.",
         "quelle": "Al Jazeera",
@@ -8342,18 +8200,6 @@
         "medien": [
           "dpa",
           "Handelsblatt"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "Brent schließt bei 89,70 $ – tiefster Stand seit über zwei Wochen",
-        "warum": "US-Lager wachsen stärker als erwartet; Morgan Stanley senkt die Prognose.",
-        "quelle": "Reuters",
-        "url": "https://www.thestar.com.my/business/2026/12/10/oil-settles-lower-on-hefty-us-crude-stock-build",
-        "zeit": "10.12., 00:03",
-        "medien": [
-          "Reuters",
-          "CNBC"
         ]
       }
     ]
