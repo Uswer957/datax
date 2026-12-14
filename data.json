@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "14.12.2026, 05:15 Uhr",
+  "aktualisiert": "14.12.2026, 06:10 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -2775,7 +2775,50 @@
         ],
         "stand": "14.12.2026, nach dem 16. Spieltag (Sportschau-Tabelle vom 13.12. plus Sonntagsergebnisse)",
         "spiele": {
-          "naechste": [],
+          "naechste": [
+            {
+              "datum": "Sa 19.12.",
+              "zeit": "14:00",
+              "heim": "FC Sevilla",
+              "gast": "Racing Santander",
+              "info": "17. Spieltag"
+            },
+            {
+              "datum": "Sa 19.12.",
+              "zeit": "21:00",
+              "heim": "FC Barcelona",
+              "gast": "Real Sociedad",
+              "info": "17. Spieltag"
+            },
+            {
+              "datum": "So 20.12.",
+              "zeit": "14:00",
+              "heim": "Rayo Vallecano",
+              "gast": "Málaga CF",
+              "info": "17. Spieltag"
+            },
+            {
+              "datum": "So 20.12.",
+              "zeit": "16:15",
+              "heim": "Celta Vigo",
+              "gast": "Atlético Madrid",
+              "info": "17. Spieltag"
+            },
+            {
+              "datum": "So 20.12.",
+              "zeit": "18:30",
+              "heim": "Getafe",
+              "gast": "Levante UD",
+              "info": "17. Spieltag"
+            },
+            {
+              "datum": "So 20.12.",
+              "zeit": "21:00",
+              "heim": "Deportivo La Coruña",
+              "gast": "Real Madrid",
+              "info": "17. Spieltag"
+            }
+          ],
           "letzte": [
             {
               "datum": "So 13.12.",
@@ -3242,13 +3285,6 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Mo 14.12.",
-              "zeit": "02:20",
-              "heim": "Green Bay Packers",
-              "gast": "Buffalo Bills",
-              "info": "Week 14, Sunday Night"
-            },
-            {
               "datum": "Di 15.12.",
               "heim": "Jacksonville Jaguars",
               "gast": "Pittsburgh Steelers",
@@ -3286,6 +3322,13 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "So 13.12.",
+              "heim": "Green Bay Packers",
+              "gast": "Buffalo Bills",
+              "ergebnis": "37:40",
+              "info": "Week 14, Sunday Night"
+            },
             {
               "datum": "So 13.12.",
               "heim": "Seattle Seahawks",
@@ -3333,12 +3376,6 @@
               "heim": "Carolina Panthers",
               "gast": "New Orleans Saints",
               "ergebnis": "52:35"
-            },
-            {
-              "datum": "So 13.12.",
-              "heim": "Cleveland Browns",
-              "gast": "Atlanta Falcons",
-              "ergebnis": "27:13"
             }
           ]
         }
