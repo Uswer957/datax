@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "15.12.2026, 09:05 Uhr",
+  "aktualisiert": "15.12.2026, 10:05 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -27,6 +27,18 @@
           "Motley Fool",
           "Reuters",
           "Seeking Alpha"
+        ]
+      },
+      {
+        "tag": "Märkte",
+        "titel": "Dax startet 0,3 % tiefer bei 25.278 Punkten – Adidas −2,1 %, Heidelberg Materials −1,7 %, Infineon −1,4 % nach Chip-Ausverkauf in Asien",
+        "warum": "Die schwachen Vorgaben aus New York und Seoul belasten vor ZEW (11:00 Uhr) und US-Erzeugerpreisen (14:30 Uhr); Rheinmetall (+0,8 %) und Münchener Rück stemmen sich dagegen.",
+        "quelle": "finanzen.net",
+        "url": "https://www.finanzen.at/nachrichten/aktien/schwache-performance-in-frankfurt-dax-verbucht-zum-start-des-dienstagshandels-verluste-1036841679",
+        "zeit": "15.12., 09:11",
+        "medien": [
+          "finanzen.net",
+          "dpa"
         ]
       },
       {
@@ -91,19 +103,6 @@
         "medien": [
           "Handelsblatt",
           "dpa"
-        ]
-      },
-      {
-        "tag": "Märkte",
-        "titel": "Dax schließt knapp im Plus: +0,17 % auf 25.358 Punkte – Puma bricht nach Gewinnwarnung um 14,5 % ein, Bayer zeitweise fast +5 %",
-        "warum": "Die Gewinne vom Nachmittag schmelzen vor den Zinsentscheiden von BoE, EZB und BoJ am Donnerstag/Freitag; der MDax verliert 0,3 %. Puma rechnet wegen ausbleibender Zahlungen eines nordamerikanischen Lizenzpartners mit höherem Verlust, Bayer profitiert vom gescheiterten Konkurrenzmittel von Bristol Myers.",
-        "quelle": "onvista",
-        "url": "https://www.onvista.de/news/2026/12-14-dax-schliesst-knapp-im-plus-puma-aktie-stuerzt-ein-41121301-19-26592000",
-        "zeit": "14.12., 16:53",
-        "medien": [
-          "onvista",
-          "dpa",
-          "finanzen.net"
         ]
       }
     ],
@@ -2574,7 +2573,64 @@
         ],
         "stand": "15.12.2026, nach dem 15. Spieltag (Sportschau-Tabelle vom 13.12. plus Ergebnisse von Sonntag und Montag)",
         "spiele": {
-          "naechste": [],
+          "naechste": [
+            {
+              "datum": "Sa 19.12.",
+              "zeit": "13:30",
+              "heim": "Brentford",
+              "gast": "Newcastle United",
+              "info": "16. Spieltag"
+            },
+            {
+              "datum": "Sa 19.12.",
+              "zeit": "16:00",
+              "heim": "Bournemouth",
+              "gast": "Coventry City",
+              "info": "16. Spieltag"
+            },
+            {
+              "datum": "Sa 19.12.",
+              "zeit": "16:00",
+              "heim": "Manchester City",
+              "gast": "Hull City",
+              "info": "16. Spieltag"
+            },
+            {
+              "datum": "Sa 19.12.",
+              "zeit": "16:00",
+              "heim": "Leeds United",
+              "gast": "Fulham",
+              "info": "16. Spieltag"
+            },
+            {
+              "datum": "Sa 19.12.",
+              "zeit": "18:30",
+              "heim": "Liverpool",
+              "gast": "Tottenham Hotspur",
+              "info": "16. Spieltag"
+            },
+            {
+              "datum": "So 20.12.",
+              "zeit": "15:00",
+              "heim": "Brighton & Hove Albion",
+              "gast": "Ipswich Town",
+              "info": "16. Spieltag"
+            },
+            {
+              "datum": "So 20.12.",
+              "zeit": "15:00",
+              "heim": "Nottingham Forest",
+              "gast": "Everton",
+              "info": "16. Spieltag"
+            },
+            {
+              "datum": "So 20.12.",
+              "zeit": "15:00",
+              "heim": "Sunderland",
+              "gast": "Crystal Palace",
+              "info": "16. Spieltag"
+            }
+          ],
           "letzte": [
             {
               "datum": "Mo 14.12.",
@@ -2629,8 +2685,7 @@
               "ergebnis": "0:0",
               "info": "15. Spieltag"
             }
-          ],
-          "hinweis": "Der 16. Spieltag folgt am Wochenende 19./20.12."
+          ]
         }
       },
       {
@@ -3090,7 +3145,64 @@
         ],
         "stand": "15.12.2026, nach dem 15. Spieltag (Basis: Sportschau-Tabelle vom 12.12. plus Ergebnisse)",
         "spiele": {
-          "naechste": [],
+          "naechste": [
+            {
+              "datum": "Fr 18.12.",
+              "zeit": "18:30",
+              "heim": "Frosinone",
+              "gast": "Lazio",
+              "info": "16. Spieltag"
+            },
+            {
+              "datum": "Fr 18.12.",
+              "zeit": "20:45",
+              "heim": "Lecce",
+              "gast": "Inter",
+              "info": "16. Spieltag"
+            },
+            {
+              "datum": "Sa 19.12.",
+              "zeit": "15:00",
+              "heim": "Sassuolo",
+              "gast": "Parma",
+              "info": "16. Spieltag"
+            },
+            {
+              "datum": "Sa 19.12.",
+              "zeit": "18:00",
+              "heim": "AC Mailand",
+              "gast": "Como",
+              "info": "16. Spieltag"
+            },
+            {
+              "datum": "Sa 19.12.",
+              "zeit": "20:45",
+              "heim": "Roma",
+              "gast": "Juventus",
+              "info": "16. Spieltag"
+            },
+            {
+              "datum": "So 20.12.",
+              "zeit": "12:30",
+              "heim": "Florenz",
+              "gast": "Bologna",
+              "info": "16. Spieltag"
+            },
+            {
+              "datum": "So 20.12.",
+              "zeit": "15:00",
+              "heim": "Torino",
+              "gast": "Cagliari",
+              "info": "16. Spieltag"
+            },
+            {
+              "datum": "So 20.12.",
+              "zeit": "15:00",
+              "heim": "Venezia",
+              "gast": "Monza",
+              "info": "16. Spieltag"
+            }
+          ],
           "letzte": [
             {
               "datum": "Mo 14.12.",
@@ -3144,8 +3256,7 @@
               "ergebnis": "0:0",
               "info": "15. Spieltag"
             }
-          ],
-          "hinweis": "Der 16. Spieltag folgt am Wochenende 19.–21.12."
+          ]
         }
       },
       {
@@ -6815,7 +6926,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 15.12., 05:30 Uhr",
+    "stand": "Stand 15.12., 10:05 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7022,8 +7133,20 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Nach Irans Drohnenangriff auf die US-Basis Ali Al Salem in Kuwait droht Trump mit neuen Schlägen, um den Krieg „zu beenden“. Iran hält Hormus für nicht genehmigte Routen gesperrt und meldet weitere Minentreffer an Tankern, die das US-Zentralkommando bestreitet; Israels neuer Premier Eisenkot reist in dieser Woche zu Trump.",
+        "lage": "Nach Irans Drohnenangriff auf die US-Basis Ali Al Salem in Kuwait droht Trump mit neuen Schlägen, um den Krieg „zu beenden“. Iran hält Hormus für nicht genehmigte Routen gesperrt und meldet weitere Minentreffer an Tankern, die das US-Zentralkommando bestreitet; Israels neuer Premier Eisenkot reist in dieser Woche zu Trump. Am Dienstagmorgen fing Saudi-Arabien eine Houthi-Rakete über Riad ab.",
         "meldungen": [
+          {
+            "tag": "Houthis",
+            "titel": "Saudi-Arabien fängt Houthi-Rakete über Riad ab – zuvor Drohnenangriff auf zivilen Ort vereitelt",
+            "warum": "Die Houthis weiten ihre Angriffe auf Saudi-Arabiens Hauptstadt aus; Anwohner meldeten Explosionen im Viertel Al Olaya.",
+            "quelle": "Gulf News",
+            "url": "https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-15-2026-1.500784089",
+            "zeit": "15.12.",
+            "medien": [
+              "Gulf News",
+              "AP"
+            ]
+          },
           {
             "tag": "USA",
             "titel": "Trump: USA könnten erneut zuschlagen, um den Iran-Krieg zu „beenden“",
@@ -7072,19 +7195,6 @@
             "medien": [
               "Reuters",
               "CNBC"
-            ]
-          },
-          {
-            "tag": "Iran",
-            "titel": "Revolutionsgarden: Fünf Tanker seit Sonntagfrüh in der Straße von Hormus auf Minen gelaufen und in Brand geraten",
-            "warum": "Die Zahl der gemeldeten Minentreffer steigt binnen Stunden von drei auf fünf, angeblich trotz US-Luftbegleitung; unabhängig bestätigt ist das nicht, doch es erhöht Versicherungsprämien und Ölrisiko vor der Marktöffnung am Montag.",
-            "quelle": "Reuters",
-            "url": "https://www.usnews.com/news/world/articles/2026-12-13/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz",
-            "zeit": "13.12., 16:40",
-            "medien": [
-              "Reuters",
-              "CNBC",
-              "Al Jazeera"
             ]
           }
         ]
@@ -7594,11 +7704,11 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "15.12., 09:05 Uhr",
+    "stand": "15.12., 10:05 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
-        "text": "Oracle übertrifft die Erwartungen (2,04 $ je Aktie statt 1,89 $, Cloud-Infrastruktur +146 %) und steigt nachbörslich um rund 3 % – doch der S&P 500 fiel zuvor um 1,1 % unter 7.000 Punkte, und in Asien bricht der Kospi heute um 4,3 % unter 5.000 Punkte ein (Taiwan −2,5 %, Nikkei −1,1 %); der Dax wird vorbörslich 0,4 % tiefer bei rund 25.250 Punkten erwartet.",
+        "text": "Oracle übertrifft die Erwartungen (2,04 $ je Aktie statt 1,89 $, Cloud-Infrastruktur +146 %) und steigt nachbörslich um rund 3 % – doch der S&P 500 fiel zuvor um 1,1 % unter 7.000 Punkte, und in Asien bricht der Kospi heute um 4,3 % unter 5.000 Punkte ein (Taiwan −2,5 %, Nikkei −1,1 %); der Dax eröffnet 0,3 % tiefer bei 25.278 Punkten (Adidas −2,1 %, Infineon −1,4 %).",
         "quelle": "Benzinga",
         "url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80"
       },
