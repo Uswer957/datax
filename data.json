@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "15.12.2026, 10:05 Uhr",
+  "aktualisiert": "15.12.2026, 12:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -27,6 +27,17 @@
           "Motley Fool",
           "Reuters",
           "Seeking Alpha"
+        ]
+      },
+      {
+        "tag": "Konjunktur",
+        "titel": "ZEW-Konjunkturerwartungen fallen auf 24,0 Punkte (erwartet 31,2) – Lage sinkt auf −38,1",
+        "warum": "ZEW-Chef Wambach sieht nachlassende Reformdynamik; nach der Ifo-Senkung wächst der Druck auf die Regierung, während die EZB am Donnerstag dennoch erhöhen dürfte.",
+        "quelle": "Dow Jones Newswires",
+        "url": "https://www.finanzen.at/nachrichten/aktien/zew-konjunkturerwartungen-deutschland-schwacher-als-erwartet-1036841963",
+        "zeit": "15.12., 11:10",
+        "medien": [
+          "dpa"
         ]
       },
       {
@@ -91,18 +102,6 @@
           "Reuters",
           "t-online",
           "AFP"
-        ]
-      },
-      {
-        "tag": "Konjunktur",
-        "titel": "Ifo senkt Prognose: 1,2 % Wachstum 2026, 1,1 % 2027 – Inflation steigt 2027 auf 3,3 %",
-        "warum": "Hohe Energiepreise drücken den Konsum; das Ifo erwartet 2026 rund 210.000 Jobs weniger – Rückenwind für die EZB-Falken vor Donnerstag.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/deutschland/konjunktur-ifo-senkt-konjunkturprognose-und-erwartet-hoehere-inflation/100277549.html",
-        "zeit": "14.12., 10:30",
-        "medien": [
-          "Handelsblatt",
-          "dpa"
         ]
       }
     ],
@@ -391,7 +390,7 @@
       ]
     },
     "kalender": {
-      "stand": "15.12., 08:10 Uhr",
+      "stand": "15.12., 12:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-14T00:50:00+01:00",
@@ -442,7 +441,9 @@
           "was": "ZEW-Konjunkturerwartungen Dez.",
           "prognose": "31,2",
           "vorher": "35,6",
-          "ist": null
+          "ist": "24,0",
+          "abweichung": "tiefer",
+          "lesart": "Deutlicher Rückgang (Lage −38,1): stützt die Sorge vor Stagflation, ändert an der erwarteten EZB-Erhöhung am Donnerstag aber wenig."
         },
         {
           "zeit": "2026-12-15T14:30:00+01:00",
@@ -4256,6 +4257,18 @@
       "lage": "Oracle hat die Erwartungen übertroffen, doch der S&P 500 fiel am Montag um 1,1 % unter 7.000 Punkte und Asien setzt den Abverkauf fort (Kospi −3 %). Heute zählen ZEW, US-Erzeugerpreise und das Abendessen Trump–Xi, am Donnerstag die Zinsentscheide von BoE und EZB.",
       "meldungen": [
         {
+          "tag": "Konjunktur",
+          "titel": "Ifo senkt Prognose: 1,2 % Wachstum 2026, 1,1 % 2027 – Inflation steigt 2027 auf 3,3 %",
+          "warum": "Hohe Energiepreise drücken den Konsum; das Ifo erwartet 2026 rund 210.000 Jobs weniger – Rückenwind für die EZB-Falken vor Donnerstag.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/konjunktur-ifo-senkt-konjunkturprognose-und-erwartet-hoehere-inflation/100277549.html",
+          "zeit": "14.12., 10:30",
+          "medien": [
+            "Handelsblatt",
+            "dpa"
+          ]
+        },
+        {
           "tag": "Unternehmen",
           "titel": "Baker Hughes verkauft Unterwasser-Sparte SSPS für 3,5 Mrd. $ an Expro und behält 47 % am kombinierten Konzern",
           "warum": "Größter Ölservice-Deal des Quartals: rund 1,9 Mrd. $ in bar fließen an Baker Hughes, das sich stärker auf Gas- und Energietechnik ausrichtet.",
@@ -4338,18 +4351,6 @@
             "Yahoo Finance",
             "AP",
             "CNBC"
-          ]
-        },
-        {
-          "tag": "Energie",
-          "titel": "Houthis melden Angriffe auf Hafen Dschidda und Pumpstation der saudischen Ost-West-Pipeline",
-          "warum": "Die Pipeline ist Riads Umgehung der Straße von Hormus – bestätigte Schäden würden die Kriegsprämie beim Öl zurückbringen.",
-          "quelle": "Reuters",
-          "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-claim-attacks-jeddah-205248568.html",
-          "zeit": "12.12., 21:52",
-          "medien": [
-            "Reuters",
-            "Al Jazeera"
           ]
         }
       ]
@@ -7704,7 +7705,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "15.12., 10:05 Uhr",
+    "stand": "15.12., 12:03 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
@@ -7726,9 +7727,9 @@
       },
       {
         "tag": "Zinsen",
-        "text": "Großbritanniens Arbeitslosenquote steigt überraschend auf 4,7 % (erwartet 4,6 %); heute 11:00 Uhr ZEW (Konsens 31,2 nach 35,6) und 14:30 Uhr US-Erzeugerpreise (+0,2 % M/M), am Donnerstag sollen BoE (13:00 Uhr) und EZB (14:15 Uhr) um je 25 bp erhöhen.",
-        "quelle": "FXStreet",
-        "url": "https://www.fxstreet.com/news/47-united-kingdom-unemployment-rate-unexpectedly-rises-in-three-months-to-october-202612150701"
+        "text": "Die ZEW-Konjunkturerwartungen fallen im Dezember auf 24,0 Punkte (Konsens 31,2, Vormonat 35,6), die Lage sackt auf −38,1 – ZEW-Chef Wambach beklagt nachlassende Reformdynamik; 14:30 Uhr folgen US-Erzeugerpreise (+0,2 % M/M), am Donnerstag sollen BoE (13:00 Uhr) und EZB (14:15 Uhr) trotzdem um je 25 bp erhöhen.",
+        "quelle": "Dow Jones Newswires",
+        "url": "https://www.finanzen.at/nachrichten/aktien/zew-konjunkturerwartungen-deutschland-schwacher-als-erwartet-1036841963"
       },
       {
         "tag": "Energie",
@@ -7820,13 +7821,13 @@
       },
       {
         "tag": "Zinsen",
-        "titel": "Zinswoche: ZEW und US-Erzeugerpreise heute, drei Erhöhungen bis Freitag",
-        "text": "Heute um 11:00 Uhr kommt der ZEW-Index: Erwartet wird ein Rückgang der Konjunkturerwartungen auf 31,2 Punkte nach 35,6, nachdem das Ifo am Montag seine Prognose für 2027 auf 1,1 % Wachstum bei 3,3 % Inflation gesenkt hat. Um 14:30 Uhr folgen die US-Erzeugerpreise für November (Konsens +0,2 % zum Vormonat nach +0,3 %).\n\nUm 8:00 Uhr meldete Großbritannien einen überraschenden Anstieg der Arbeitslosenquote auf 4,7 % in den drei Monaten bis Oktober (Konsens und Vorwert 4,6 %). Am Donnerstag sollen die Bank of England (13:00 Uhr) auf 4,25 % und die EZB (14:15 Uhr) auf 2,75 % Einlagensatz erhöhen, mit neuen Stabsprojektionen. In der Nacht zum Freitag dürfte die Bank of Japan auf 1,50 % gehen; der Tankan stieg auf +27, den höchsten Wert seit 1991. Für die Fed preisen Märkte eine Januar-Erhöhung zu rund drei Vierteln ein.",
+        "titel": "ZEW enttäuscht, US-Erzeugerpreise um 14:30 Uhr – drei Erhöhungen bis Freitag",
+        "text": "Die ZEW-Konjunkturerwartungen für Deutschland sind im Dezember um 11,6 auf 24,0 Punkte gefallen, deutlich unter dem Konsens von 31,2; die Lagebeurteilung sank um 4,9 auf −38,1 Punkte, für den Euroraum gingen die Erwartungen auf 21,6 zurück. ZEW-Präsident Achim Wambach nennt eine nachlassende Reformdynamik als Grund und bedauert die verschobene Rentenreform – das bestätigt die Ifo-Skepsis vom Montag (2027: +1,1 % Wachstum bei 3,3 % Inflation). Um 14:30 Uhr folgen die US-Erzeugerpreise für November (Konsens +0,2 % zum Vormonat nach +0,3 %).\n\nUm 8:00 Uhr meldete Großbritannien einen überraschenden Anstieg der Arbeitslosenquote auf 4,7 % in den drei Monaten bis Oktober (Konsens und Vorwert 4,6 %). Am Donnerstag sollen die Bank of England (13:00 Uhr) auf 4,25 % und die EZB (14:15 Uhr) auf 2,75 % Einlagensatz erhöhen, mit neuen Stabsprojektionen. In der Nacht zum Freitag dürfte die Bank of Japan auf 1,50 % gehen; der Tankan stieg auf +27, den höchsten Wert seit 1991. Für die Fed preisen Märkte eine Januar-Erhöhung zu rund drei Vierteln ein.",
         "wirkung": [
           {
             "markt": "Bund-Rendite 10 J.",
-            "richtung": "steigt",
-            "warum": "Eine fast sichere EZB-Erhöhung mit höheren Inflationsprojektionen hält die Renditen oben."
+            "richtung": "seitwaerts",
+            "warum": "Die fast sichere EZB-Erhöhung hält die Renditen oben, die schwache Stimmung dämpft dagegen weitere Anstiege."
           },
           {
             "markt": "US-Renditen 2 J.",
@@ -7840,13 +7841,13 @@
           },
           {
             "markt": "DAX",
-            "richtung": "unsicher",
-            "warum": "Ein ZEW deutlich unter 31 bestätigt die Ifo-Skepsis und belastet zyklische Werte; ein Plus würde die Erholungshoffnung stützen."
+            "richtung": "faellt",
+            "warum": "Der schwache ZEW bestätigt die Ifo-Skepsis und belastet zyklische Werte; zusammen mit steigenden Zinsen fehlt kurzfristig der Auftrieb."
           }
         ],
-        "quelle": "investingLive",
-        "url": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/",
-        "zeit": "15.12., 08:01"
+        "quelle": "Dow Jones Newswires",
+        "url": "https://www.finanzen.at/nachrichten/aktien/zew-konjunkturerwartungen-deutschland-schwacher-als-erwartet-1036841963",
+        "zeit": "15.12., 11:10"
       },
       {
         "tag": "Energie",
