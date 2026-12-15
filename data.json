@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "15.12.2026, 07:10 Uhr",
+  "aktualisiert": "15.12.2026, 08:10 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -392,7 +392,7 @@
       ]
     },
     "kalender": {
-      "stand": "15.12., 05:30 Uhr",
+      "stand": "15.12., 08:10 Uhr",
       "termine": [
         {
           "zeit": "2026-12-14T00:50:00+01:00",
@@ -431,8 +431,10 @@
           "wichtig": 1,
           "was": "Arbeitslosenquote Aug.–Okt.",
           "prognose": "4,6 %",
-          "vorher": null,
-          "ist": null
+          "vorher": "4,6 %",
+          "ist": "4,7 %",
+          "abweichung": "hoeher",
+          "lesart": "Überraschender Anstieg der Arbeitslosigkeit vor dem BoE-Entscheid am Donnerstag; spricht eher gegen weitere Erhöhungen nach Dezember."
         },
         {
           "zeit": "2026-12-15T11:00:00+01:00",
@@ -7592,11 +7594,11 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "15.12., 06:10 Uhr",
+    "stand": "15.12., 08:10 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
-        "text": "Oracle übertrifft die Erwartungen (2,04 $ je Aktie statt 1,89 $, Cloud-Infrastruktur +146 %) und steigt nachbörslich um rund 3 % – doch der S&P 500 fiel zuvor um 1,1 % unter 7.000 Punkte, und in Asien bricht der Kospi heute um 4,3 % unter 5.000 Punkte ein (Taiwan −2,5 %, Nikkei −1,1 %); US-Futures liegen leicht im Plus.",
+        "text": "Oracle übertrifft die Erwartungen (2,04 $ je Aktie statt 1,89 $, Cloud-Infrastruktur +146 %) und steigt nachbörslich um rund 3 % – doch der S&P 500 fiel zuvor um 1,1 % unter 7.000 Punkte, und in Asien bricht der Kospi heute um 4,3 % unter 5.000 Punkte ein (Taiwan −2,5 %, Nikkei −1,1 %); der Dax wird vorbörslich 0,4 % tiefer bei rund 25.250 Punkten erwartet.",
         "quelle": "Benzinga",
         "url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80"
       },
@@ -7614,9 +7616,9 @@
       },
       {
         "tag": "Zinsen",
-        "text": "Heute 11:00 Uhr ZEW (Konsens 31,2 nach 35,6) und 14:30 Uhr US-Erzeugerpreise (+0,2 % M/M); am Donnerstag sollen BoE (13:00 Uhr) und EZB (14:15 Uhr) um je 25 bp erhöhen, in der Nacht zum Freitag die BoJ auf 1,50 %.",
-        "quelle": "investingLive",
-        "url": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/"
+        "text": "Großbritanniens Arbeitslosenquote steigt überraschend auf 4,7 % (erwartet 4,6 %); heute 11:00 Uhr ZEW (Konsens 31,2 nach 35,6) und 14:30 Uhr US-Erzeugerpreise (+0,2 % M/M), am Donnerstag sollen BoE (13:00 Uhr) und EZB (14:15 Uhr) um je 25 bp erhöhen.",
+        "quelle": "FXStreet",
+        "url": "https://www.fxstreet.com/news/47-united-kingdom-unemployment-rate-unexpectedly-rises-in-three-months-to-october-202612150701"
       },
       {
         "tag": "Energie",
@@ -7709,7 +7711,7 @@
       {
         "tag": "Zinsen",
         "titel": "Zinswoche: ZEW und US-Erzeugerpreise heute, drei Erhöhungen bis Freitag",
-        "text": "Heute um 11:00 Uhr kommt der ZEW-Index: Erwartet wird ein Rückgang der Konjunkturerwartungen auf 31,2 Punkte nach 35,6, nachdem das Ifo am Montag seine Prognose für 2027 auf 1,1 % Wachstum bei 3,3 % Inflation gesenkt hat. Um 14:30 Uhr folgen die US-Erzeugerpreise für November (Konsens +0,2 % zum Vormonat nach +0,3 %).\n\nAm Donnerstag sollen die Bank of England (13:00 Uhr) auf 4,25 % und die EZB (14:15 Uhr) auf 2,75 % Einlagensatz erhöhen, mit neuen Stabsprojektionen. In der Nacht zum Freitag dürfte die Bank of Japan auf 1,50 % gehen; der Tankan stieg auf +27, den höchsten Wert seit 1991. Für die Fed preisen Märkte eine Januar-Erhöhung zu rund drei Vierteln ein.",
+        "text": "Heute um 11:00 Uhr kommt der ZEW-Index: Erwartet wird ein Rückgang der Konjunkturerwartungen auf 31,2 Punkte nach 35,6, nachdem das Ifo am Montag seine Prognose für 2027 auf 1,1 % Wachstum bei 3,3 % Inflation gesenkt hat. Um 14:30 Uhr folgen die US-Erzeugerpreise für November (Konsens +0,2 % zum Vormonat nach +0,3 %).\n\nUm 8:00 Uhr meldete Großbritannien einen überraschenden Anstieg der Arbeitslosenquote auf 4,7 % in den drei Monaten bis Oktober (Konsens und Vorwert 4,6 %). Am Donnerstag sollen die Bank of England (13:00 Uhr) auf 4,25 % und die EZB (14:15 Uhr) auf 2,75 % Einlagensatz erhöhen, mit neuen Stabsprojektionen. In der Nacht zum Freitag dürfte die Bank of Japan auf 1,50 % gehen; der Tankan stieg auf +27, den höchsten Wert seit 1991. Für die Fed preisen Märkte eine Januar-Erhöhung zu rund drei Vierteln ein.",
         "wirkung": [
           {
             "markt": "Bund-Rendite 10 J.",
@@ -7722,9 +7724,9 @@
             "warum": "Erzeugerpreise über 0,2 %: Januar-Erhöhung wird fester eingepreist, Renditen steigen. Darunter: leichte Entspannung."
           },
           {
-            "markt": "USD/JPY",
+            "markt": "GBP / BoE 17.12.",
             "richtung": "faellt",
-            "warum": "Die erwartete BoJ-Erhöhung auf 1,50 % stärkt den Yen."
+            "warum": "Der schwächere Arbeitsmarkt nährt Zweifel, ob die BoE nach der erwarteten Erhöhung weiter straffen kann; das belastet das Pfund leicht."
           },
           {
             "markt": "DAX",
@@ -7734,7 +7736,7 @@
         ],
         "quelle": "investingLive",
         "url": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/",
-        "zeit": "15.12., 05:30"
+        "zeit": "15.12., 08:01"
       },
       {
         "tag": "Energie",
