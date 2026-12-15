@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "15.12.2026, 17:03 Uhr",
+  "aktualisiert": "15.12.2026, 18:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
         "tag": "Börse",
-        "titel": "Wall Street startet fester: Nasdaq 100 +0,8 %, S&P 500 +0,4 % – Oracle überstrahlt den Kernanstieg der Erzeugerpreise",
-        "warum": "Die Oracle-Zahlen lindern die KI-Sorgen vorerst, die 10-jährige US-Rendite steigt aber auf 4,87 % – Europa (Stoxx 600 −1 %) koppelt sich ab.",
-        "quelle": "Bloomberg",
-        "url": "https://www.swissinfo.ch/eng/us-stocks-gain-as-oracle-results-overshadow-ppi%3a-markets-wrap/92541958",
-        "zeit": "15.12., 15:35",
+        "titel": "Wall Street dreht ins Minus: Dow −0,8 %, S&P 500 −0,2 % – nur die Nasdaq (+0,4 %) hält sich, Oracle +9,8 %",
+        "warum": "Der kräftige Kernanstieg der Erzeugerpreise nährt Zinssorgen und überlagert den Oracle-Optimismus; Cloudflares 8,6-Mrd.-$-KI-Partnerschaft stützt Tech nur teilweise.",
+        "quelle": "Motley Fool",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/",
+        "zeit": "15.12., 17:58",
         "medien": [
           "Bloomberg",
           "Reuters"
@@ -28,14 +28,15 @@
       },
       {
         "tag": "Börse",
-        "titel": "Dax bleibt am Nachmittag im Minus bei rund 25.200 Punkten – Heidelberg Materials −7,3 %, Siemens −3,3 %, Rheinmetall +4 %",
-        "warum": "Nach dem ZEW-Einbruch geraten Zykliker wie Baustoffe, Industrie und Triebwerksbauer unter Druck; JPMorgan senkte zudem das Kursziel für Heidelberg Materials.",
-        "quelle": "finanzen.at",
-        "url": "https://www.finanzen.at/nachrichten/aktien/boerse-frankfurt-in-rot-lus-dax-prasentiert-sich-am-dienstagnachmittag-leichter-1036842369",
-        "zeit": "15.12., 15:56",
+        "titel": "Xetra-Schluss: Dax fällt um 0,9 % auf 25.142 Punkte – Heidelberg Materials −7,1 %, Gerresheimer +4,3 %, Rheinmetall +4,1 %",
+        "warum": "ZEW-Einbruch, harter US-Kern bei den Erzeugerpreisen, der große Verfall am Freitag und die EZB-Sitzung am Donnerstag (erwartet +25 bp) halten Anleger zurück; Autowerte profitieren vom EU-Votum zum Verbrenner-Aus.",
+        "quelle": "finanzen.net",
+        "url": "https://www.finanzen.net/nachricht/aktien/xetra-schluss-dax-gibt-nach-heidelberg-materials-klar-schlusslicht-16119101",
+        "zeit": "15.12., 17:46",
         "medien": [
-          "finanzen.at",
-          "boerse.de"
+          "finanzen.net",
+          "dpa",
+          "Handelsblatt"
         ]
       },
       {
@@ -1050,6 +1051,19 @@
   "politik": {
     "welt": [
       {
+        "tag": "Handel",
+        "titel": "USA und Indien unterzeichnen beim G20 Interims-Handelsabkommen – Indien will in fünf Jahren für 500 Mrd. $ US-Waren kaufen",
+        "warum": "Zölle auf indische Generika, Edelsteine und Flugzeugteile fallen auf null, Indien schützt Milch und Getreide; den Zollsatz nannten beide Seiten nicht – in Kraft erst nach Unterzeichnung des Endtexts.",
+        "quelle": "Gulf News",
+        "url": "https://gulfnews.com/world/asia/india/us-india-sign-interim-trade-deal-as-trump-joins-modi-at-signing-ceremony-1.500783920",
+        "zeit": "15.12., 00:04",
+        "medien": [
+          "Gulf News",
+          "AP",
+          "Fox News"
+        ]
+      },
+      {
         "tag": "Ukraine",
         "titel": "Trump verkündet beim G20 Weihnachts-Waffenruhe zwischen Russland und der Ukraine (24.–26.12.) – Moskau bestätigt",
         "warum": "Erste zusätzliche Feuerpause auf Trumps Bitte; sie kommt zu den Pausen 31.12.–2.1. und 6.–8.1. und gilt nur, wenn Kiew ebenso handelt.",
@@ -1103,19 +1117,6 @@
           "The Hill",
           "Fox News",
           "Anadolu"
-        ]
-      },
-      {
-        "tag": "Israel",
-        "titel": "Eisenkot reist kommende Woche zu Trump nach Mar-a-Lago – Iran wichtigstes Thema",
-        "warum": "Erster Auslandsbesuch des neuen Premiers; laut Berichten geht es auch um mögliche neue Militärschläge gegen Iran, was die Risikoprämie am Golf beeinflusst.",
-        "quelle": "Breitbart",
-        "url": "https://www.breitbart.com/politics/2026/12/13/israeli-prime-minister-gadi-eisenkot-expected-to-meet-trump-at-mar-a-lago-next-week/",
-        "zeit": "13.12., 22:28",
-        "medien": [
-          "Breitbart",
-          "Reuters",
-          "Jerusalem Post"
         ]
       }
     ],
@@ -1584,6 +1585,19 @@
     },
     "recht_eu": [
       {
+        "tag": "EU-Parlament",
+        "titel": "EU-Parlament stimmt für Lockerung des Verbrenner-Aus 2035 (363:189) – Flottenziel nur noch −87,5 % statt −100 %",
+        "warum": "Grüner Stahl kann bis zu 7,5 Prozentpunkte ausgleichen, E-Fuel-Fahrzeuge zählen ab 2030 als emissionsfrei; in Kraft tritt nichts ohne Einigung mit den Mitgliedstaaten, die noch uneins sind – Autowerte (BMW +1,9 %) legten zu.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/international/autoindustrie-eu-parlament-beschliesst-lockerung-von-verbrenner-aus/100277712.html",
+        "zeit": "15.12., 13:28",
+        "medien": [
+          "Handelsblatt",
+          "ZDFheute",
+          "dpa"
+        ]
+      },
+      {
         "tag": "Rat",
         "titel": "EU-Botschafter billigen 22. Russland-Sanktionspaket – Verlängerung künftig für drei Jahre",
         "warum": "Bisher musste die EU alle sechs Monate einstimmig verlängern; das nimmt einzelnen Staaten ein Druckmittel.",
@@ -1614,19 +1628,6 @@
         "zeit": "10.12., 10:49",
         "medien": [
           "dpa"
-        ]
-      },
-      {
-        "tag": "EuG",
-        "titel": "EuG weist Metas Klage ab: Facebook- und Instagram-Daten nur mit Einwilligung für personalisierte Werbung",
-        "warum": "Das Gericht der EU (T-8/24) bestätigt die Anordnung des EU-Datenschutzausschusses von 2023 – weder Vertragserfüllung noch berechtigte Interessen rechtfertigen die Datennutzung; Meta prüft Rechtsmittel zum EuGH.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/unternehmen/it-medien/datenschutz-meta-verliert-vor-eu-gericht-im-streit-um-daten-fuer-werbung/100276323.html",
-        "zeit": "09.12.",
-        "medien": [
-          "Handelsblatt",
-          "Bloomberg",
-          "Der Standard"
         ]
       }
     ],
@@ -7704,13 +7705,13 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "15.12., 17:03 Uhr",
+    "stand": "15.12., 18:03 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
-        "text": "Die Wall Street eröffnet dank Oracle (2,04 $ je Aktie statt 1,89 $) fester – Nasdaq 100 +0,8 %, S&P 500 +0,4 % –, während Europa schwach bleibt: Der Dax notiert am Nachmittag bei rund 25.200 Punkten (−0,6 %), Heidelberg Materials −7 %, Siemens −3 %; Bitcoin fällt erstmals seit über zwei Jahren unter 45.000 $.",
-        "quelle": "Bloomberg",
-        "url": "https://www.swissinfo.ch/eng/us-stocks-gain-as-oracle-results-overshadow-ppi%3a-markets-wrap/92541958"
+        "text": "Der Dax schließt 0,9 % tiefer bei 25.142 Punkten (Heidelberg Materials −7,1 %, Rheinmetall +4,1 %), und die Wall Street gibt ihr Oracle-Plus wieder ab: Gegen Mittag New Yorker Zeit liegen Dow (−0,8 %) und S&P 500 (−0,2 %) im Minus, nur die Nasdaq hält sich dank Oracle (+9,8 %) im Plus; Bitcoin fiel erstmals seit über zwei Jahren unter 45.000 $.",
+        "quelle": "finanzen.net",
+        "url": "https://www.finanzen.net/nachricht/aktien/xetra-schluss-dax-gibt-nach-heidelberg-materials-klar-schlusslicht-16119101"
       },
       {
         "tag": "Konflikte",
