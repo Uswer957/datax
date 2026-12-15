@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "15.12.2026, 06:10 Uhr",
+  "aktualisiert": "15.12.2026, 07:10 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -3312,12 +3312,6 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Di 15.12.",
-              "heim": "Jacksonville Jaguars",
-              "gast": "Pittsburgh Steelers",
-              "info": "Week 14, Monday Night"
-            },
-            {
               "datum": "Fr 18.12.",
               "heim": "Los Angeles Chargers",
               "gast": "San Francisco 49ers",
@@ -3349,6 +3343,13 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "Di 15.12.",
+              "heim": "Jacksonville Jaguars",
+              "gast": "Pittsburgh Steelers",
+              "ergebnis": "27:9",
+              "info": "Week 14, Monday Night"
+            },
             {
               "datum": "So 13.12.",
               "heim": "Green Bay Packers",
@@ -3397,12 +3398,6 @@
               "gast": "Chicago Bears",
               "ergebnis": "23:29",
               "info": "Week 14"
-            },
-            {
-              "datum": "So 13.12.",
-              "heim": "Carolina Panthers",
-              "gast": "New Orleans Saints",
-              "ergebnis": "52:35"
             }
           ]
         }
@@ -3578,13 +3573,25 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Di 15.12.",
-              "zeit": "02:30",
-              "heim": "Rockets",
-              "gast": "Knicks"
+              "datum": "Mi 16.12.",
+              "zeit": "02:00",
+              "heim": "Cavaliers",
+              "gast": "Spurs"
+            },
+            {
+              "datum": "Mi 16.12.",
+              "zeit": "05:00",
+              "heim": "Trail Blazers",
+              "gast": "Nuggets"
             }
           ],
           "letzte": [
+            {
+              "datum": "Di 15.12.",
+              "heim": "Rockets",
+              "gast": "Knicks",
+              "ergebnis": "107:113"
+            },
             {
               "datum": "Di 15.12.",
               "heim": "Pistons",
@@ -3626,13 +3633,6 @@
               "heim": "Bulls",
               "gast": "Heat",
               "ergebnis": "120:125"
-            },
-            {
-              "datum": "Mo 14.12.",
-              "heim": "Spurs",
-              "gast": "Clippers",
-              "ergebnis": "111:106",
-              "info": "OT"
             }
           ],
           "hinweis": "Die Celtics gewinnen den NBA Cup 2026 mit 94:84 gegen die Spurs. Der reguläre Spielplan läuft weiter."
@@ -3792,25 +3792,75 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Mo 14.12.",
-              "zeit": "20:00",
-              "heim": "Senators",
-              "gast": "Sabres"
+              "datum": "Mi 16.12.",
+              "zeit": "01:00",
+              "heim": "Blue Jackets",
+              "gast": "Hurricanes"
             },
             {
-              "datum": "Di 15.12.",
+              "datum": "Mi 16.12.",
+              "zeit": "01:00",
+              "heim": "Bruins",
+              "gast": "Panthers"
+            },
+            {
+              "datum": "Mi 16.12.",
+              "zeit": "01:00",
+              "heim": "Penguins",
+              "gast": "Lightning"
+            },
+            {
+              "datum": "Mi 16.12.",
+              "zeit": "01:00",
+              "heim": "Devils",
+              "gast": "Rangers"
+            },
+            {
+              "datum": "Mi 16.12.",
+              "zeit": "01:00",
+              "heim": "Sabres",
+              "gast": "Flames"
+            },
+            {
+              "datum": "Mi 16.12.",
               "zeit": "01:30",
-              "heim": "Canadiens",
-              "gast": "Oilers"
+              "heim": "Red Wings",
+              "gast": "Kings"
             },
             {
-              "datum": "Di 15.12.",
-              "zeit": "03:00",
-              "heim": "Avalanche",
-              "gast": "Mammoth"
+              "datum": "Mi 16.12.",
+              "zeit": "02:00",
+              "heim": "Blues",
+              "gast": "Jets"
+            },
+            {
+              "datum": "Mi 16.12.",
+              "zeit": "02:00",
+              "heim": "Wild",
+              "gast": "Maple Leafs"
             }
           ],
           "letzte": [
+            {
+              "datum": "Di 15.12.",
+              "heim": "Avalanche",
+              "gast": "Mammoth",
+              "ergebnis": "2:3",
+              "info": "OT"
+            },
+            {
+              "datum": "Di 15.12.",
+              "heim": "Canadiens",
+              "gast": "Oilers",
+              "ergebnis": "4:1"
+            },
+            {
+              "datum": "Mo 14.12.",
+              "heim": "Senators",
+              "gast": "Sabres",
+              "ergebnis": "3:4",
+              "info": "OT"
+            },
             {
               "datum": "Di 15.12.",
               "heim": "Flyers",
@@ -3841,24 +3891,6 @@
               "heim": "Hurricanes",
               "gast": "Bruins",
               "ergebnis": "4:1"
-            },
-            {
-              "datum": "So 13.12.",
-              "heim": "Avalanche",
-              "gast": "Capitals",
-              "ergebnis": "0:2"
-            },
-            {
-              "datum": "So 13.12.",
-              "heim": "Stars",
-              "gast": "Blues",
-              "ergebnis": "8:4"
-            },
-            {
-              "datum": "So 13.12.",
-              "heim": "Blackhawks",
-              "gast": "Mammoth",
-              "ergebnis": "1:7"
             }
           ]
         }
