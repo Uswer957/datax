@@ -1,7 +1,19 @@
 {
-  "aktualisiert": "16.12.2026, 12:05 Uhr",
+  "aktualisiert": "16.12.2026, 15:10 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Konjunktur",
+        "titel": "US-Einzelhandel im November unverändert, Kontrollgruppe aber +0,7 % (Konsens 0,4 %) – Oktober auf +0,3 % revidiert",
+        "warum": "Billigeres Benzin drückt die Gesamtzahl, der Kernkonsum ist stärker als erwartet – das stützt die eingepreiste Fed-Erhöhung im Januar und den Dollar.",
+        "quelle": "Reuters",
+        "url": "https://kfgo.com/2026/12/16/us-retail-sales-unchanged-in-november-as-expected/",
+        "zeit": "16.12.",
+        "medien": [
+          "Reuters",
+          "Investing.com"
+        ]
+      },
       {
         "tag": "Börse",
         "titel": "Stoxx 600 fällt den fünften Tag in Folge auf ein Dreiwochentief (−0,55 % auf 631,20) – Rüstung, Medien und Luxus schwach, Vestas +7,2 %",
@@ -81,17 +93,6 @@
         "quelle": "Reuters",
         "url": "https://www.investing.com/news/economy-news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-5088740",
         "zeit": "16.12., 03:06",
-        "medien": [
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Energie",
-        "titel": "Brent schließt bei 83,17 $ (−1,9 %) auf einem Viermonatstief, WTI bei 76,08 $",
-        "warum": "Wachstumssorgen, ein starker Dollar, die erwartete Januar-Erhöhung der Fed und das für 2027 erwartete Überangebot wiegen schwerer als neue Tankertreffer bei Hormus.",
-        "quelle": "The Nation (Thailand)",
-        "url": "https://www.nationthailand.com/news/world/40074689",
-        "zeit": "16.12., 01:11",
         "medien": [
           "Reuters"
         ]
@@ -378,7 +379,7 @@
       ]
     },
     "kalender": {
-      "stand": "16.12., 10:05 Uhr",
+      "stand": "16.12., 15:10 Uhr",
       "termine": [
         {
           "zeit": "2026-12-15T03:00:00+01:00",
@@ -473,9 +474,11 @@
           "land": "US",
           "wichtig": 3,
           "was": "Einzelhandelsumsatz Nov. (M/M)",
-          "prognose": "+0,6 %",
-          "vorher": "+0,2 %",
-          "ist": null
+          "prognose": "0,0 %",
+          "vorher": "+0,3 % (rev.)",
+          "ist": "0,0 %",
+          "abweichung": "gleich",
+          "lesart": "Gesamtzahl wie erwartet stagniert (Benzin −11 % billiger), die Kontrollgruppe steigt aber um 0,7 % (Konsens 0,4 %) – solider Konsum stützt die erwartete Fed-Erhöhung im Januar."
         },
         {
           "zeit": "2026-12-16T15:15:00+01:00",
@@ -7671,13 +7674,13 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "16.12., 12:05 Uhr",
+    "stand": "16.12., 15:10 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
-        "text": "Europas Börsen fallen den fünften Tag in Folge: Der Stoxx 600 verliert bis zum Vormittag 0,6 % auf ein Dreiwochentief bei 631 Punkten, nachdem die Einkaufsmanager enttäuschten; der Dax kämpft um die 25.000er-Marke, Dow und Nasdaq liegen für 2026 im Minus.",
-        "quelle": "Reuters",
-        "url": "https://kfgo.com/2026/12/16/european-shares-at-three-week-low-as-business-activity-data-rate-outlook-weigh/"
+        "text": "Der Dax rutscht mittags unter 25.000 Punkte (−0,7 % auf 24.956), belastet von Rheinmetall (−3,2 %), VW und Siemens, während Infineon (+2,3 %) vom Chip-Signal aus China profitiert; in New York deuten Nasdaq-Futures (+1 %) eine Erholung nach dem Ausverkauf vom Dienstag an.",
+        "quelle": "finanzen.net",
+        "url": "https://www.finanzen.at/nachrichten/aktien/handel-in-frankfurt-dax-fallt-am-mittag-zurueck-1036843872"
       },
       {
         "tag": "Tech",
@@ -7686,10 +7689,10 @@
         "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
       },
       {
-        "tag": "Zinsen",
-        "text": "Die deutsche Wirtschaft verliert im Dezember deutlich an Schwung: Einkaufsmanagerindex 53,1 statt erwarteter 55,4 (Nov. 55,9), Euroraum 51,3 (Konsens 52,0) – das nimmt der EZB vor der erwarteten Erhöhung am Donnerstag etwas Druck; um 14:30 Uhr folgt der US-Einzelhandel (Konsens +0,6 %).",
-        "quelle": "investingLive",
-        "url": "https://investinglive.com/news/germany-december-flash-manufacturing-pmi-52-1-vs-54-6-expected/"
+        "tag": "Daten",
+        "text": "US-Einzelhandel im November wie erwartet unverändert (0,0 %, Okt. auf +0,3 % revidiert), doch die Kontrollgruppe steigt um 0,7 % (Konsens 0,4 %) – der Konsum bleibt robust und stützt die zu 81 % eingepreiste Fed-Erhöhung am 27. Januar; morgen folgen EZB (14:15 Uhr) und BoE (13:00 Uhr).",
+        "quelle": "Reuters",
+        "url": "https://kfgo.com/2026/12/16/us-retail-sales-unchanged-in-november-as-expected/"
       },
       {
         "tag": "Politik",
@@ -7762,8 +7765,8 @@
       },
       {
         "tag": "Zinsen",
-        "titel": "Einkaufsmanager enttäuschen – EZB, BoE und BoJ entscheiden trotzdem über Erhöhungen",
-        "text": "Die Dezember-Schnellschätzungen fallen klar schwächer aus als erwartet: In Deutschland sinkt der zusammengesetzte Einkaufsmanagerindex auf 53,1 (Konsens 55,4, November 55,9 als 63-Monats-Hoch), Industrie 52,1 und Dienstleister 52,3. Der Auftragseingang der Industrie schrumpft erstmals seit sieben Monaten, der Kostenauftrieb lässt zum dritten Mal in Folge nach, die Geschäftserwartungen steigen dagegen auf ein Zehnmonatshoch. Frankreich schrumpft mit 46,0 schneller, der Euroraum fällt auf 51,3 (Konsens 52,0). Schon am Morgen lag die UK-Inflation mit 3,6 % unter Konsens (3,7 %) und BoE-Prognose (3,8 %).\n\nFür die Notenbanken heißt das: Wachstum über 50 bleibt, aber der Schwung lässt nach und der Preisdruck bei den Vorleistungen sinkt. Eine EZB-Erhöhung am Donnerstag (14:15 Uhr) auf 2,75 % Einlagensatz bleibt das Hauptszenario, der Ausblick auf weitere Schritte dürfte vorsichtiger ausfallen. Um 14:30 Uhr folgt der US-Einzelhandelsumsatz (Konsens +0,6 %), um 15:15 Uhr die Industrieproduktion; eine Fed-Erhöhung am 27. Januar ist zu 81 % eingepreist.",
+        "titel": "Einkaufsmanager enttäuschen, US-Konsum hält – EZB, BoE und BoJ vor Erhöhungen",
+        "text": "Die Dezember-Schnellschätzungen fallen klar schwächer aus als erwartet: In Deutschland sinkt der zusammengesetzte Einkaufsmanagerindex auf 53,1 (Konsens 55,4, November 55,9 als 63-Monats-Hoch), Industrie 52,1 und Dienstleister 52,3. Der Auftragseingang der Industrie schrumpft erstmals seit sieben Monaten, der Kostenauftrieb lässt zum dritten Mal in Folge nach, die Geschäftserwartungen steigen dagegen auf ein Zehnmonatshoch. Frankreich schrumpft mit 46,0 schneller, der Euroraum fällt auf 51,3 (Konsens 52,0). Schon am Morgen lag die UK-Inflation mit 3,6 % unter Konsens (3,7 %) und BoE-Prognose (3,8 %).\n\nFür die Notenbanken heißt das: Wachstum über 50 bleibt, aber der Schwung lässt nach und der Preisdruck bei den Vorleistungen sinkt. Eine EZB-Erhöhung am Donnerstag (14:15 Uhr) auf 2,75 % Einlagensatz bleibt das Hauptszenario, der Ausblick auf weitere Schritte dürfte vorsichtiger ausfallen.\n\nIn den USA blieb der Einzelhandelsumsatz im November wie erwartet unverändert, weil Benzin rund 11 % billiger wurde und die Tankstellenumsätze einbrachen; der Oktober wurde auf +0,3 % angehoben. Die für das BIP maßgebliche Kontrollgruppe (ohne Autos, Benzin, Baustoffe und Gastronomie) stieg dagegen um 0,7 % (Konsens 0,4 %). Das spricht für einen robusten Konsum im vierten Quartal und gegen eine Abkühlung, die die Fed von der im Januar zu 81 % eingepreisten Erhöhung abbringen könnte.",
         "wirkung": [
           {
             "markt": "EZB 17.12.",
@@ -7771,9 +7774,9 @@
             "warum": "Erhöhung bleibt wahrscheinlich, aber schwächere Stimmung und nachlassender Kostendruck sprechen für einen vorsichtigeren Ausblick. Kommt ein klares Signal weiterer Schritte: Euro steigt. Sonst: Euro gibt nach."
           },
           {
-            "markt": "EUR/USD",
-            "richtung": "faellt",
-            "warum": "Die schwachen Einkaufsmanagerdaten und der US-Zinsvorsprung belasten den Euro bei rund 1,07 $."
+            "markt": "US-Renditen 10 J.",
+            "richtung": "steigt",
+            "warum": "Die starke Kontrollgruppe bestätigt den robusten Konsum und stützt die Erwartung einer Fed-Erhöhung im Januar."
           },
           {
             "markt": "Bund-Rendite 10 J.",
@@ -7788,7 +7791,7 @@
         ],
         "quelle": "investingLive",
         "url": "https://investinglive.com/news/germany-december-flash-manufacturing-pmi-52-1-vs-54-6-expected/",
-        "zeit": "16.12., 09:30"
+        "zeit": "16.12., 14:30"
       },
       {
         "tag": "Politik",
