@@ -1,7 +1,19 @@
 {
-  "aktualisiert": "16.12.2026, 17:05 Uhr",
+  "aktualisiert": "16.12.2026, 18:05 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Märkte",
+        "titel": "Dax schließt 1,3 % tiefer bei 24.823 Punkten unter der 200-Tage-Linie – MDax −1,0 %, KI-Zweifel, Zinsen und schwache Einkaufsmanager belasten",
+        "warum": "Der Bruch der 200-Tage-Linie ist ein charttechnisches Warnsignal, das am Tag vor EZB- und BoE-Erhöhung weitere Verkäufe auslösen kann.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-rutscht-weiter-ab-12243852",
+        "zeit": "16.12., 17:50",
+        "medien": [
+          "dpa",
+          "Handelsblatt"
+        ]
+      },
       {
         "tag": "Märkte",
         "titel": "Wall Street erholt sich: Nasdaq +1,1 % und S&P 500 +0,5 % zur Eröffnung, KI- und Chipwerte gefragt – US-Einkaufsmanager fallen danach auf Neunmonatstief (51,3)",
@@ -59,18 +71,6 @@
           "investingLive",
           "Reuters",
           "FXStreet"
-        ]
-      },
-      {
-        "tag": "Börse",
-        "titel": "Wall Street schließt tief im Minus: Dow −786 Punkte (−1,6 %) auf 47.713, S&P 500 −1,3 %, Nasdaq −0,9 % – Dow und Nasdaq liegen 2026 jetzt im Minus",
-        "warum": "Der heiße Kern der Erzeugerpreise und Zweifel an der Rendite der KI-Milliarden drücken die Kurse; Oracles Zahlen-Rally (+9,9 %) reicht nicht, der S&P 500 hält 2026 nur noch +0,7 %.",
-        "quelle": "AP",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
-        "zeit": "15.12., 22:16",
-        "medien": [
-          "AP",
-          "Reuters"
         ]
       },
       {
@@ -4208,6 +4208,18 @@
       "meldungen": [
         {
           "tag": "Börse",
+          "titel": "Wall Street schließt tief im Minus: Dow −786 Punkte (−1,6 %) auf 47.713, S&P 500 −1,3 %, Nasdaq −0,9 % – Dow und Nasdaq liegen 2026 jetzt im Minus",
+          "warum": "Der heiße Kern der Erzeugerpreise und Zweifel an der Rendite der KI-Milliarden drücken die Kurse; Oracles Zahlen-Rally (+9,9 %) reicht nicht, der S&P 500 hält 2026 nur noch +0,7 %.",
+          "quelle": "AP",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
+          "zeit": "15.12., 22:16",
+          "medien": [
+            "AP",
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "Börse",
           "titel": "Wall Street dreht ins Minus: Dow −0,8 %, S&P 500 −0,2 % – nur die Nasdaq (+0,4 %) hält sich, Oracle +9,8 %",
           "warum": "Der kräftige Kernanstieg der Erzeugerpreise nährt Zinssorgen und überlagert den Oracle-Optimismus; Cloudflares 8,6-Mrd.-$-KI-Partnerschaft stützt Tech nur teilweise.",
           "quelle": "Motley Fool",
@@ -4289,17 +4301,6 @@
           "medien": [
             "Reuters",
             "CNBC"
-          ]
-        },
-        {
-          "tag": "Öl",
-          "titel": "UKMTO: Tanker beim Verlassen der Straße von Hormus von unbekanntem Projektil getroffen – Feuer an Bord",
-          "warum": "Vorfall um 1:05 Uhr Berliner Zeit rund 11 Seemeilen nordöstlich von Limah (Oman); keine Verletzten. Ein belegter Angriff wiegt für Versicherer schwerer als die strittigen Minenmeldungen.",
-          "quelle": "FXStreet",
-          "url": "https://www.fxstreet.com/news/wti-remains-stronger-near-7700-as-ukmto-report-projectile-struck-tanker-exiting-hormuz-202612140228",
-          "zeit": "14.12., 03:28",
-          "medien": [
-            "FXStreet"
           ]
         }
       ]
@@ -7677,13 +7678,13 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "16.12., 17:05 Uhr",
+    "stand": "16.12., 18:05 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
-        "text": "Die Wall Street erholt sich zur Eröffnung (Nasdaq +1,1 %, S&P 500 +0,5 %) mit Chip- und KI-Werten, nachdem Dow und Nasdaq am Dienstag für 2026 ins Minus gerutscht waren; der Dax fiel mittags unter 25.000 Punkte (−0,7 %), belastet von Rheinmetall, VW und Siemens.",
-        "quelle": "Reuters",
-        "url": "https://whtc.com/2026/12/16/wall-st-opens-higher-open-as-ai-sector-recovers/"
+        "text": "Der Dax schließt 1,3 % tiefer bei 24.823 Punkten und damit unter der 200-Tage-Linie (MDax −1,0 %), belastet von KI-Zweifeln, steigenden Zinsen und schwachen Einkaufsmanagern; an der Wall Street stützen Chipwerte die Nasdaq 100 (+0,8 %), der Dow fällt dagegen auf den tiefsten Stand seit April.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-rutscht-weiter-ab-12243852"
       },
       {
         "tag": "Tech",
@@ -7705,7 +7706,7 @@
       },
       {
         "tag": "Energie",
-        "text": "Brent erholt sich vom Viermonatstief um 1,9 % auf 84,71 $, gestützt von einem überraschenden Abbau der US-Rohöllager laut API und einem Drohnenangriff auf einen Tanker vor Basra; das von der IEA für 2027 erwartete Überangebot bremst.",
+        "text": "Brent springt um rund 2,8 % auf etwa 85,5 $ vom Viermonatstief, nachdem die EIA einen Abbau der US-Rohöllager um 2,1 Mio. Barrel meldet und ein Drohnenangriff einen Tanker vor Basra traf; das von der IEA für 2027 erwartete Überangebot bremst.",
         "quelle": "Reuters",
         "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-more-1-remain-near-four-month-lows"
       }
@@ -7713,8 +7714,8 @@
     "details": [
       {
         "tag": "Märkte",
-        "titel": "Dow und Nasdaq rutschen für 2026 ins Minus – Asien fängt sich teils",
-        "text": "Europas Aktien rutschen am Mittwoch den fünften Handelstag in Folge ab: Der Stoxx 600 fiel bis 10:35 Uhr um 0,55 % auf 631,20 Punkte, den tiefsten Stand seit dem 26. November. Belastet haben die schwachen Einkaufsmanagerdaten (Euroraum 51,3, langsamstes Wachstum seit sechs Monaten) und die erwartete EZB-Erhöhung am Donnerstag. Verlierer waren Rüstung (TKMS −4,7 % nach Citi-Abstufung), Medien und Luxus; STMicro (+5,6 % nach Amazon-Auftrag) und Vestas (+7,2 %) stemmten sich dagegen.\n\nDie Wall Street hat am Dienstag ihre Oracle-Gewinne komplett abgegeben: Der Dow fiel um 786 Punkte (−1,6 %) auf 47.713, der S&P 500 um 1,3 % auf 6.893 und die Nasdaq um 0,9 % auf 23.106. Damit liegen Dow (−0,7 %) und Nasdaq (−0,6 %) seit Jahresbeginn im Minus, der S&P 500 hält nur noch 0,7 % Plus, der Russell 2000 4,2 %. Auslöser waren der kräftige Kernanstieg der Erzeugerpreise (+0,4 %) und neue Zweifel, ob sich die schuldenfinanzierten KI-Investitionen schnell genug rechnen.\n\nIn Asien brachen Nikkei, Kospi und Taiwan zum Handelsstart zunächst deutlich ein, dann griffen Schnäppchenjäger zu: Laut AP schloss der Nikkei 1,3 % tiefer bei 57.419, der Kospi drehte 0,6 % ins Plus, Taiwans Taiex 1,5 %, Hongkong verlor 0,9 %. Der Dollar-Index steht mit rund 105,7 nahe dem höchsten Stand seit März 2025, die 10-jährige US-Rendite bei rund 4,84 %. Der Dax hatte schon am Dienstag 0,9 % auf 25.142 Punkte verloren; der Dax-Future notierte am frühen Morgen bei 25.017 Punkten (−159).",
+        "titel": "Dax schließt unter 24.900 – Nasdaq erholt sich, Dow auf Tief seit April",
+        "text": "Der Dax hat am Mittwoch 1,27 % auf 24.823 Punkte verloren und schloss damit klar unter der 25.000er-Marke; schon zum Handelsstart war er unter die 200-Tage-Linie gerutscht, ein viel beachtetes Trendsignal. Der MDax gab 0,98 % auf 29.779 Punkte nach. Laut dpa-AFX belasteten Zweifel an der Rentabilität der KI-Milliarden, steigende Zinsen vor den Notenbankentscheiden und schwache Einkaufsmanagerdaten beiderseits des Atlantiks; der Stoxx 600 fiel den fünften Tag in Folge.\n\nIn New York stützte die Erholung der KI-Profiteure die Nasdaq 100 (+0,8 % auf 25.925 im frühen Handel): Jabil sprang nach angehobenem Umsatzziel für 2027 um 13 %, Nvidia gewann 2,7 %, Anthropic erreichte ein Rekordhoch seit dem Börsengang. Der Dow lag dagegen 0,3 % tiefer bei 47.559 Punkten, dem tiefsten Stand seit April. Am Dienstag hatte er 786 Punkte (−1,6 %) verloren, Dow und Nasdaq liegen seit Jahresbeginn im Minus.\n\nDie 10-jährige US-Rendite steht bei rund 4,84 %, der Dollar-Index nahe dem höchsten Stand seit März 2025. Morgen entscheiden BoE (13:00 Uhr) und EZB (14:15 Uhr), in der Nacht zu Freitag die BoJ; alle drei dürften erhöhen.",
         "wirkung": [
           {
             "markt": "DAX",
@@ -7737,9 +7738,9 @@
             "warum": "Höhere Realzinsen und ein starker Dollar belasten das zinslose Gold, das bereits unter 3.710 $ notiert."
           }
         ],
-        "quelle": "AP",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
-        "zeit": "15.12., 22:16"
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-rutscht-weiter-ab-12243852",
+        "zeit": "16.12., 17:50"
       },
       {
         "tag": "Tech",
@@ -7904,9 +7905,9 @@
     ]
   },
   "energie": {
-    "stand": "16.12. 17:05",
+    "stand": "16.12. 18:05",
     "oel": {
-      "lage": "Brent erholt sich am Mittwoch um 1,9 % auf 84,71 $ (WTI 77,34 $) vom Viermonatstief bei 83,17 $, gestützt von einem überraschenden Rückgang der US-Rohöllager laut API und Angriffen auf Tanker bei Hormus und vor Basra. Das von der IEA für 2027 erwartete Überangebot von 2,5 Mio. b/d und Wachstumssorgen deckeln die Erholung.",
+      "lage": "Brent steigt am Mittwoch um rund 2,8 % auf etwa 85,5 $ und erholt sich damit vom Viermonatstief (83,17 $); die US-Regierungsdaten (EIA) bestätigten am Nachmittag einen Abbau der Rohöllager um 2,1 Mio. Barrel auf 422,5 Mio., dazu kamen Angriffe auf Tanker bei Hormus und vor Basra. Das von der IEA für 2027 erwartete Überangebot von 2,5 Mio. b/d und Wachstumssorgen deckeln die Erholung.",
       "foerderung": [
         {
           "land": "USA",
