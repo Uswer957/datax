@@ -1,7 +1,19 @@
 {
-  "aktualisiert": "16.12.2026, 15:10 Uhr",
+  "aktualisiert": "16.12.2026, 17:05 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Märkte",
+        "titel": "Wall Street erholt sich: Nasdaq +1,1 % und S&P 500 +0,5 % zur Eröffnung, KI- und Chipwerte gefragt – US-Einkaufsmanager fallen danach auf Neunmonatstief (51,3)",
+        "warum": "Die Erholung nach dem Ausverkauf trifft auf klar schwächere Stimmungsdaten (Dienstleister 51,7 statt 54,5) – das könnte die eingepreiste Fed-Erhöhung im Januar wieder in Frage stellen.",
+        "quelle": "Reuters",
+        "url": "https://whtc.com/2026/12/16/wall-st-opens-higher-open-as-ai-sector-recovers/",
+        "zeit": "16.12., 15:42",
+        "medien": [
+          "Reuters",
+          "Bloomberg"
+        ]
+      },
       {
         "tag": "Konjunktur",
         "titel": "US-Einzelhandel im November unverändert, Kontrollgruppe aber +0,7 % (Konsens 0,4 %) – Oktober auf +0,3 % revidiert",
@@ -47,19 +59,6 @@
           "investingLive",
           "Reuters",
           "FXStreet"
-        ]
-      },
-      {
-        "tag": "Börse",
-        "titel": "Dax eröffnet 0,5 % tiefer bei 25.022 Punkten – die 25.000er-Marke rückt in den Fokus",
-        "warum": "Die schwache Wall Street sowie KI- und Zinssorgen ziehen auch Europa nach unten; der Dax liegt 2026 nur noch rund 2 % im Plus.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/aktien-frankfurt-eroeffnung-weitere-verluste-25-000-punkte-12242981",
-        "zeit": "16.12., 09:12",
-        "medien": [
-          "dpa",
-          "onvista",
-          "finanzen.at"
         ]
       },
       {
@@ -379,7 +378,7 @@
       ]
     },
     "kalender": {
-      "stand": "16.12., 15:10 Uhr",
+      "stand": "16.12., 17:10 Uhr",
       "termine": [
         {
           "zeit": "2026-12-15T03:00:00+01:00",
@@ -487,7 +486,9 @@
           "was": "Industrieproduktion Nov. (M/M)",
           "prognose": "−0,3 %",
           "vorher": "−0,4 %",
-          "ist": null
+          "ist": "−0,1 %",
+          "abweichung": "hoeher",
+          "lesart": "Etwas besser als befürchtet, aber die Industrie schrumpft weiter (Verarbeitendes Gewerbe −0,2 %, Auslastung 76,7 %)."
         },
         {
           "zeit": "2026-12-16T15:45:00+01:00",
@@ -496,7 +497,9 @@
           "was": "Einkaufsmanagerindizes Dez. (Schnellschätzung, S&P Global)",
           "prognose": "Ind. 54,0 / Dienstl. 54,5",
           "vorher": "53,8 / 53,8",
-          "ist": null
+          "ist": "Comp. 51,3 / Ind. 52,2 / Dienstl. 51,7",
+          "abweichung": "tiefer",
+          "lesart": "Neunmonatstief, die Industrieproduktion sinkt erstmals seit über 1,5 Jahren – dämpft die Erwartung einer Fed-Erhöhung im Januar etwas und stützt Anleihen."
         },
         {
           "zeit": "2026-12-17T10:00:00+01:00",
@@ -6895,7 +6898,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 16.12., 09:04 Uhr",
+    "stand": "Stand 16.12., 17:10 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7031,8 +7034,20 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Trump hat beim G20 eine Weihnachts-Waffenruhe vom 24. bis 26.12. verkündet, Moskau bestätigt sie; dazu kommen Pausen vom 31.12. bis 2.1. und 6. bis 8.1., am 15./16.12. sollen je 1.702 Gefangene getauscht werden. Trotzdem tötete ein russischer Raketenangriff auf Kiew am 15.12. sieben Menschen, in der Nacht folgten 140 Drohnen und ballistische Raketen; an der Front gelangen Russland laut ISW zuletzt keine bestätigten Vorstöße.",
+        "lage": "Trump hat beim G20 eine Weihnachts-Waffenruhe vom 24. bis 26.12. verkündet, Moskau bestätigt sie; dazu kommen Pausen vom 31.12. bis 2.1. und 6. bis 8.1. Am 15. und 16.12. tauschten beide Seiten in Belarus unter Aufsicht von Witkoff und Kushner rund 1.000 Gefangene je Seite, bis Jahresende könnten laut Moskau bis zu 700 weitere folgen. Trotzdem tötete ein russischer Raketenangriff auf Kiew am 15.12. sieben Menschen; an der Front gelangen Russland laut ISW zuletzt keine bestätigten Vorstöße.",
         "meldungen": [
+          {
+            "titel": "Größter Gefangenenaustausch abgeschlossen: am zweiten Tag erneut 502 Gefangene je Seite in Belarus – Witkoff und Kushner vor Ort",
+            "warum": "Der Austausch gilt als greifbarstes Ergebnis von Trumps Vermittlung, doch die eigentlichen Friedensgespräche stocken weiter.",
+            "quelle": "Euronews",
+            "url": "https://www.euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys",
+            "zeit": "16.12., 14:22",
+            "medien": [
+              "Euronews",
+              "AP",
+              "ABC News"
+            ]
+          },
           {
             "tag": "Ukraine",
             "titel": "Raketenangriff auf Kiew tötet sieben Menschen, vier davon an einer Bushaltestelle – nachts folgen 140 Drohnen und ballistische Raketen",
@@ -7081,18 +7096,6 @@
             "medien": [
               "Kyiv Post",
               "LB.ua"
-            ]
-          },
-          {
-            "tag": "Ukraine",
-            "titel": "Selenskyj warnt Partner vor Rückkehr Russlands auf die Weltbühne – Trump: „Ihr müsst einen Deal machen“",
-            "warum": "Russland feuerte binnen einer Woche rund 1.740 Drohnen, fast 1.500 Gleitbomben und über 80 Raketen; am 15./16.12. sollen je 1.702 Gefangene ausgetauscht werden.",
-            "quelle": "AP",
-            "url": "https://www.news4jax.com/news/world/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/",
-            "zeit": "13.12., 12:40",
-            "medien": [
-              "AP",
-              "ABC News"
             ]
           }
         ]
@@ -7674,13 +7677,13 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "16.12., 15:10 Uhr",
+    "stand": "16.12., 17:10 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
-        "text": "Der Dax rutscht mittags unter 25.000 Punkte (−0,7 % auf 24.956), belastet von Rheinmetall (−3,2 %), VW und Siemens, während Infineon (+2,3 %) vom Chip-Signal aus China profitiert; in New York deuten Nasdaq-Futures (+1 %) eine Erholung nach dem Ausverkauf vom Dienstag an.",
-        "quelle": "finanzen.net",
-        "url": "https://www.finanzen.at/nachrichten/aktien/handel-in-frankfurt-dax-fallt-am-mittag-zurueck-1036843872"
+        "text": "Die Wall Street erholt sich zur Eröffnung (Nasdaq +1,1 %, S&P 500 +0,5 %) mit Chip- und KI-Werten, nachdem Dow und Nasdaq am Dienstag für 2026 ins Minus gerutscht waren; der Dax fiel mittags unter 25.000 Punkte (−0,7 %), belastet von Rheinmetall, VW und Siemens.",
+        "quelle": "Reuters",
+        "url": "https://whtc.com/2026/12/16/wall-st-opens-higher-open-as-ai-sector-recovers/"
       },
       {
         "tag": "Tech",
@@ -7690,7 +7693,7 @@
       },
       {
         "tag": "Daten",
-        "text": "US-Einzelhandel im November wie erwartet unverändert (0,0 %, Okt. auf +0,3 % revidiert), doch die Kontrollgruppe steigt um 0,7 % (Konsens 0,4 %) – der Konsum bleibt robust und stützt die zu 81 % eingepreiste Fed-Erhöhung am 27. Januar; morgen folgen EZB (14:15 Uhr) und BoE (13:00 Uhr).",
+        "text": "US-Daten gemischt: Einzelhandel stagniert wie erwartet, die Kontrollgruppe steigt aber um 0,7 % (Konsens 0,4 %), während die S&P-Einkaufsmanager auf ein Neunmonatstief von 51,3 fallen (Dienstleister 51,7 statt 54,5) – das stellt die zu 81 % eingepreiste Fed-Erhöhung im Januar etwas in Frage; morgen folgen BoE (13:00 Uhr) und EZB (14:15 Uhr).",
         "quelle": "Reuters",
         "url": "https://kfgo.com/2026/12/16/us-retail-sales-unchanged-in-november-as-expected/"
       },
@@ -7702,9 +7705,9 @@
       },
       {
         "tag": "Energie",
-        "text": "Brent schließt bei 83,17 $ (−1,9 %) auf einem Viermonatstief, obwohl bei Hormus erneut zwei Tanker getroffen wurden, darunter ein katarischer Gastanker.",
-        "quelle": "The Nation (Thailand)",
-        "url": "https://www.nationthailand.com/news/world/40074689"
+        "text": "Brent erholt sich vom Viermonatstief um 1,9 % auf 84,71 $, gestützt von einem überraschenden Abbau der US-Rohöllager laut API und einem Drohnenangriff auf einen Tanker vor Basra; das von der IEA für 2027 erwartete Überangebot bremst.",
+        "quelle": "Reuters",
+        "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-more-1-remain-near-four-month-lows"
       }
     ],
     "details": [
@@ -7765,8 +7768,8 @@
       },
       {
         "tag": "Zinsen",
-        "titel": "Einkaufsmanager enttäuschen, US-Konsum hält – EZB, BoE und BoJ vor Erhöhungen",
-        "text": "Die Dezember-Schnellschätzungen fallen klar schwächer aus als erwartet: In Deutschland sinkt der zusammengesetzte Einkaufsmanagerindex auf 53,1 (Konsens 55,4, November 55,9 als 63-Monats-Hoch), Industrie 52,1 und Dienstleister 52,3. Der Auftragseingang der Industrie schrumpft erstmals seit sieben Monaten, der Kostenauftrieb lässt zum dritten Mal in Folge nach, die Geschäftserwartungen steigen dagegen auf ein Zehnmonatshoch. Frankreich schrumpft mit 46,0 schneller, der Euroraum fällt auf 51,3 (Konsens 52,0). Schon am Morgen lag die UK-Inflation mit 3,6 % unter Konsens (3,7 %) und BoE-Prognose (3,8 %).\n\nFür die Notenbanken heißt das: Wachstum über 50 bleibt, aber der Schwung lässt nach und der Preisdruck bei den Vorleistungen sinkt. Eine EZB-Erhöhung am Donnerstag (14:15 Uhr) auf 2,75 % Einlagensatz bleibt das Hauptszenario, der Ausblick auf weitere Schritte dürfte vorsichtiger ausfallen.\n\nIn den USA blieb der Einzelhandelsumsatz im November wie erwartet unverändert, weil Benzin rund 11 % billiger wurde und die Tankstellenumsätze einbrachen; der Oktober wurde auf +0,3 % angehoben. Die für das BIP maßgebliche Kontrollgruppe (ohne Autos, Benzin, Baustoffe und Gastronomie) stieg dagegen um 0,7 % (Konsens 0,4 %). Das spricht für einen robusten Konsum im vierten Quartal und gegen eine Abkühlung, die die Fed von der im Januar zu 81 % eingepreisten Erhöhung abbringen könnte.",
+        "titel": "Einkaufsmanager enttäuschen beiderseits des Atlantiks, US-Konsum hält – EZB, BoE und BoJ vor Erhöhungen",
+        "text": "Die Dezember-Schnellschätzungen fallen klar schwächer aus als erwartet: In Deutschland sinkt der zusammengesetzte Einkaufsmanagerindex auf 53,1 (Konsens 55,4, November 55,9 als 63-Monats-Hoch), Industrie 52,1 und Dienstleister 52,3. Der Auftragseingang der Industrie schrumpft erstmals seit sieben Monaten, der Kostenauftrieb lässt zum dritten Mal in Folge nach, die Geschäftserwartungen steigen dagegen auf ein Zehnmonatshoch. Frankreich schrumpft mit 46,0 schneller, der Euroraum fällt auf 51,3 (Konsens 52,0). Schon am Morgen lag die UK-Inflation mit 3,6 % unter Konsens (3,7 %) und BoE-Prognose (3,8 %).\n\nFür die Notenbanken heißt das: Wachstum über 50 bleibt, aber der Schwung lässt nach und der Preisdruck bei den Vorleistungen sinkt. Eine EZB-Erhöhung am Donnerstag (14:15 Uhr) auf 2,75 % Einlagensatz bleibt das Hauptszenario, der Ausblick auf weitere Schritte dürfte vorsichtiger ausfallen.\n\nIn den USA blieb der Einzelhandelsumsatz im November wie erwartet unverändert, weil Benzin rund 11 % billiger wurde und die Tankstellenumsätze einbrachen; der Oktober wurde auf +0,3 % angehoben. Die für das BIP maßgebliche Kontrollgruppe (ohne Autos, Benzin, Baustoffe und Gastronomie) stieg dagegen um 0,7 % (Konsens 0,4 %). Das spricht für einen robusten Konsum im vierten Quartal und gegen eine Abkühlung, die die Fed von der im Januar zu 81 % eingepreisten Erhöhung abbringen könnte.\n\nAm Nachmittag folgten schwache US-Signale: Die S&P-Global-Schnellschätzung fiel auf 51,3 Punkte (November 53,7), den tiefsten Stand seit neun Monaten; Dienstleister 51,7 (Konsens 54,5), Industrie 52,2 (Konsens 54,0), die Industrieproduktion im Panel sank erstmals seit über anderthalb Jahren, S&P nennt höhere Preise und Zollunsicherheit. Die offizielle Industrieproduktion der Fed sank im November um 0,1 % (Konsens −0,3 %), die Auslastung auf 76,7 %. Robuster Konsum und schwächere Stimmung ziehen die Fed damit in verschiedene Richtungen.",
         "wirkung": [
           {
             "markt": "EZB 17.12.",
@@ -7775,8 +7778,8 @@
           },
           {
             "markt": "US-Renditen 10 J.",
-            "richtung": "steigt",
-            "warum": "Die starke Kontrollgruppe bestätigt den robusten Konsum und stützt die Erwartung einer Fed-Erhöhung im Januar."
+            "richtung": "unsicher",
+            "warum": "Starke Kontrollgruppe spricht für steigende Renditen, die schwachen Einkaufsmanager für fallende. Bestätigen die nächsten Daten die Abkühlung: Renditen sinken. Sonst: Richtung 5 %."
           },
           {
             "markt": "Bund-Rendite 10 J.",
@@ -7791,7 +7794,7 @@
         ],
         "quelle": "investingLive",
         "url": "https://investinglive.com/news/germany-december-flash-manufacturing-pmi-52-1-vs-54-6-expected/",
-        "zeit": "16.12., 14:30"
+        "zeit": "16.12., 16:19"
       },
       {
         "tag": "Politik",
@@ -7821,12 +7824,12 @@
       {
         "tag": "Energie",
         "titel": "Öl auf Viermonatstief trotz Tankertreffern bei Hormus",
-        "text": "Brent schloss am Dienstag bei 83,17 $ (−1,9 %), WTI bei 76,08 $ – der tiefste Stand seit vier Monaten, im Monat rund 13 % Minus. Wachstumssorgen, ein Dollar nahe dem 21-Monats-Hoch, die erwartete Fed-Erhöhung und das für 2027 erwartete Überangebot überwiegen; schwächere Raffinerieauslastung in China kam hinzu.\n\nDabei geht der Seekrieg weiter: UKMTO meldete Treffer auf einen Massengutfrachter und den katarischen LNG-Tanker „Al Kharsaah“ vor Oman, dazu einen Drohnentreffer vor Basra. Iran kündigte an, die US-Seeblockade herauszufordern. Für Europa ist das wegen der knappen Gasspeicher (Deutschland 45 % am 12.12., Rekordtief) relevanter als für Öl.",
+        "text": "Brent schloss am Dienstag bei 83,17 $ (−1,9 %), WTI bei 76,08 $ – der tiefste Stand seit vier Monaten, im Monat rund 13 % Minus. Wachstumssorgen, ein Dollar nahe dem 21-Monats-Hoch, die erwartete Fed-Erhöhung und das für 2027 erwartete Überangebot überwiegen; schwächere Raffinerieauslastung in China kam hinzu.\n\nDabei geht der Seekrieg weiter: UKMTO meldete Treffer auf einen Massengutfrachter und den katarischen LNG-Tanker „Al Kharsaah“ vor Oman, dazu einen Drohnentreffer vor Basra. Iran kündigte an, die US-Seeblockade herauszufordern. Für Europa ist das wegen der knappen Gasspeicher (Deutschland 45 % am 12.12., Rekordtief) relevanter als für Öl.\n\nAm Mittwoch erholte sich Brent bis 13:26 Uhr um 1,9 % auf 84,71 $, WTI um 1,7 % auf 77,34 $: Laut API sanken die US-Rohöllager in der Woche bis 11.12. überraschend um rund 1,43 Mio. Barrel. Die offiziellen EIA-Daten folgen am Mittwochabend.",
         "wirkung": [
           {
             "markt": "Brent",
-            "richtung": "faellt",
-            "warum": "Nachfragesorgen und Überangebot dominieren, solange die Angriffe den Ölfluss nicht spürbar senken."
+            "richtung": "unsicher",
+            "warum": "Bestätigt die EIA den Lagerabbau: Erholung setzt sich fort. Sonst drückt das erwartete Überangebot Brent zurück Richtung 83 $."
           },
           {
             "markt": "TTF-Gas",
@@ -7901,9 +7904,9 @@
     ]
   },
   "energie": {
-    "stand": "16.12. 05:12",
+    "stand": "16.12. 17:10",
     "oel": {
-      "lage": "Brent schloss am Dienstag bei 83,17 $ (−1,9 %), WTI bei 76,08 $ – ein Viermonatstief und rund 13 % Minus im Dezember. Wachstumssorgen, der starke Dollar, die erwartete Fed-Erhöhung und das von der IEA für 2027 erwartete Überangebot überwiegen die Angriffe auf Tanker bei Hormus.",
+      "lage": "Brent erholt sich am Mittwoch um 1,9 % auf 84,71 $ (WTI 77,34 $) vom Viermonatstief bei 83,17 $, gestützt von einem überraschenden Rückgang der US-Rohöllager laut API und Angriffen auf Tanker bei Hormus und vor Basra. Das von der IEA für 2027 erwartete Überangebot von 2,5 Mio. b/d und Wachstumssorgen deckeln die Erholung.",
       "foerderung": [
         {
           "land": "USA",
