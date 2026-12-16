@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "16.12.2026, 07:05 Uhr",
+  "aktualisiert": "16.12.2026, 08:04 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -378,7 +378,7 @@
       ]
     },
     "kalender": {
-      "stand": "16.12., 05:12 Uhr",
+      "stand": "16.12., 08:04 Uhr",
       "termine": [
         {
           "zeit": "2026-12-15T03:00:00+01:00",
@@ -442,8 +442,9 @@
           "was": "Verbraucherpreise Nov. (J/J)",
           "prognose": "3,7 %",
           "vorher": "3,6 %",
-          "ist": null,
-          "lesart": "Konsens laut Pantheon 3,7 %, die BoE rechnet mit 3,8 %; ein Wert darüber festigt die erwartete Erhöhung am Donnerstag."
+          "ist": "3,6 %",
+          "lesart": "Unverändert bei 3,6 % und damit unter Konsens (3,7 %) und BoE-Prognose (3,8 %) – das nimmt etwas Druck von der Bank of England, eine Erhöhung am Donnerstag bleibt aber das Hauptszenario.",
+          "abweichung": "tiefer"
         },
         {
           "zeit": "2026-12-16T09:30:00+01:00",
@@ -7648,7 +7649,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "16.12., 07:05 Uhr",
+    "stand": "16.12., 08:04 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
@@ -7664,9 +7665,9 @@
       },
       {
         "tag": "Zinsen",
-        "text": "Heute zählen UK-Inflation (8:00 Uhr, Konsens 3,7 %), Einkaufsmanager (9:30/10:00 Uhr) und US-Einzelhandel (14:30 Uhr); Märkte sehen eine Fed-Erhöhung im Januar schon zu 81 %, BoE und EZB sollen am Donnerstag erhöhen.",
-        "quelle": "Reuters",
-        "url": "https://www.investing.com/news/economy-news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-5088740"
+        "text": "UK-Inflation bleibt im November bei 3,6 % (Konsens 3,7 %, BoE 3,8 %) – das dämpft den Druck auf die BoE vor Donnerstag; als Nächstes zählen Einkaufsmanager (9:30/10:00 Uhr) und US-Einzelhandel (14:30 Uhr), eine Fed-Erhöhung im Januar ist zu 81 % eingepreist.",
+        "quelle": "MoneyWeek",
+        "url": "https://moneyweek.com/economy/news/live/inflation-cpi-november-2026-report"
       },
       {
         "tag": "Politik",
@@ -7739,13 +7740,13 @@
       },
       {
         "tag": "Zinsen",
-        "titel": "UK-Inflation, Einkaufsmanager und US-Einzelhandel vor dem Notenbank-Donnerstag",
-        "text": "Um 8:00 Uhr meldet Großbritannien die Inflation für November; erwartet werden 3,7 % nach 3,6 %, die Bank of England selbst rechnet mit 3,8 %. Um 9:30 und 10:00 Uhr folgen die Einkaufsmanagerindizes für Deutschland und den Euroraum, um 14:30 Uhr der US-Einzelhandelsumsatz (Konsens +0,6 %) und um 15:15 Uhr die Industrieproduktion.\n\nFür die Fed preisen Händler nach dem heißen Kern der Erzeugerpreise eine Erhöhung am 27. Januar zu 81 % ein. Am Donnerstag sollen die Bank of England (13:00 Uhr) auf 4,25 % und die EZB (14:15 Uhr) auf 2,75 % Einlagensatz erhöhen, in der Nacht zum Freitag die Bank of Japan auf 1,50 %.",
+        "titel": "UK-Inflation unter Erwartung – Einkaufsmanager und US-Einzelhandel vor dem Notenbank-Donnerstag",
+        "text": "Die britische Inflation verharrte im November bei 3,6 % und lag damit unter dem Konsens von 3,7 % und der eigenen Prognose der Bank of England von 3,8 %. Für die Notenbank ist das eine kleine Entlastung: Eine Erhöhung am Donnerstag (13:00 Uhr) auf 4,25 % bleibt das Hauptszenario, der Spielraum für weitere Schritte 2027 wird aber eher kleiner.\n\nUm 9:30 und 10:00 Uhr folgen die Einkaufsmanagerindizes für Deutschland und den Euroraum, um 14:30 Uhr der US-Einzelhandelsumsatz (Konsens +0,6 %) und um 15:15 Uhr die Industrieproduktion. Für die Fed preisen Händler nach dem heißen Kern der Erzeugerpreise eine Erhöhung am 27. Januar zu 81 % ein; die EZB (Donnerstag, 14:15 Uhr) soll auf 2,75 % Einlagensatz erhöhen, in der Nacht zum Freitag die Bank of Japan auf 1,50 %.",
         "wirkung": [
           {
             "markt": "GBP / BoE 17.12.",
-            "richtung": "unsicher",
-            "warum": "Inflation über 3,7 %: Erhöhung am Donnerstag sicher, Pfund steigt. Darunter: Zweifel an weiteren Schritten."
+            "richtung": "faellt",
+            "warum": "Die Inflation liegt unter Konsens und BoE-Prognose; das kann das Pfund leicht belasten und Wetten auf weitere Erhöhungen nach Donnerstag dämpfen."
           },
           {
             "markt": "Fed-Erhöhung 27.1.",
@@ -7763,9 +7764,9 @@
             "warum": "Der Euro liegt bei rund 1,07 $; der Zinsvorsprung der USA und die Risikoscheu stützen den Dollar."
           }
         ],
-        "quelle": "Reuters",
-        "url": "https://www.investing.com/news/economy-news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-5088740",
-        "zeit": "16.12., 03:06"
+        "quelle": "MoneyWeek",
+        "url": "https://moneyweek.com/economy/news/live/inflation-cpi-november-2026-report",
+        "zeit": "16.12., 08:00"
       },
       {
         "tag": "Politik",
