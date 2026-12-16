@@ -1,7 +1,29 @@
 {
-  "aktualisiert": "16.12.2026, 10:05 Uhr",
+  "aktualisiert": "16.12.2026, 12:05 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Börse",
+        "titel": "Stoxx 600 fällt den fünften Tag in Folge auf ein Dreiwochentief (−0,55 % auf 631,20) – Rüstung, Medien und Luxus schwach, Vestas +7,2 %",
+        "warum": "Die schwachen Einkaufsmanagerdaten und die für Donnerstag erwartete EZB-Erhöhung drücken auf die Stimmung; Märkte preisen bis Juni 2027 eine weitere Erhöhung ein.",
+        "quelle": "Reuters",
+        "url": "https://kfgo.com/2026/12/16/european-shares-at-three-week-low-as-business-activity-data-rate-outlook-weigh/",
+        "zeit": "16.12., 10:35",
+        "medien": [
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Unternehmen",
+        "titel": "STMicro +5,6 %: Mehrjähriger Milliardenauftrag von Amazon Web Services für Laser-Chips in KI-Rechenzentren – Amazon erhält Optionsscheine für weitere 1,5 %",
+        "warum": "Ein seltener Lichtblick für Europas Chipwerte: Optische Verbindungen werden zum Engpass im KI-Ausbau, Amazon könnte auf bis zu 4,3 % an ST kommen.",
+        "quelle": "Reuters",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/16/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-for-ai-data-centre-laser-chips",
+        "zeit": "16.12., 09:05",
+        "medien": [
+          "Reuters"
+        ]
+      },
       {
         "tag": "Konjunktur",
         "titel": "Einkaufsmanager: Deutsche Wirtschaft verliert im Dezember deutlich an Schwung – Index 53,1 statt erwarteter 55,4, Euroraum 51,3",
@@ -53,35 +75,12 @@
         ]
       },
       {
-        "tag": "Börse",
-        "titel": "Asien fängt sich nach frühem Einbruch teils: Nikkei −1,3 %, Kospi +0,6 %, Taiwan +1,5 %, Hang Seng −0,9 % – Dax-Future bei 25.017 (−159 Punkte)",
-        "warum": "Schnäppchenjäger stützen Korea und Taiwan, doch KI-Zweifel und Fed-Erhöhungssorgen bleiben; der Dax dürfte trotzdem schwächer starten.",
-        "quelle": "AP",
-        "url": "https://www.clickondetroit.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/",
-        "zeit": "16.12., 05:28",
-        "medien": [
-          "AP",
-          "Reuters"
-        ]
-      },
-      {
         "tag": "Geldpolitik",
         "titel": "Märkte sehen eine Fed-Erhöhung im Januar jetzt zu 81 % – Renditen 10-jähriger US-Anleihen bei rund 4,85 %",
         "warum": "Nach dem kräftigen Kernanstieg der Erzeugerpreise setzen Händler fester auf den nächsten Zinsschritt am 27. Januar; das stützt den Dollar und belastet Aktien und Gold.",
         "quelle": "Reuters",
         "url": "https://www.investing.com/news/economy-news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-5088740",
         "zeit": "16.12., 03:06",
-        "medien": [
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "AstraZeneca kauft Rhythm Pharmaceuticals für bis zu 11,2 Mrd. $ – 128 $ je Aktie in bar plus bis zu 14 $ über Besserungsscheine",
-        "warum": "Der britische Pharmakonzern steigt in Medikamente gegen seltene genetische Formen von Fettleibigkeit ein; der Aufschlag liegt bei 48 %, die AstraZeneca-Aktie schloss 1,7 % tiefer.",
-        "quelle": "Reuters",
-        "url": "https://www.investing.com/news/stock-market-news/astrazeneca-agrees-to-acquire-obesity-drugmaker-rhythm-for-112-billion-5086581",
-        "zeit": "15.12., 08:16",
         "medien": [
           "Reuters"
         ]
@@ -714,8 +713,30 @@
       ]
     },
     "deals": {
-      "stand": "Stand 16.12., 05:12 Uhr",
+      "stand": "Stand 16.12., 12:05 Uhr",
       "deals": [
+        {
+          "art": "Vertrag",
+          "status": "angekuendigt",
+          "datum": "16.12.",
+          "kaeufer": "Amazon Web Services",
+          "ziel": "STMicroelectronics",
+          "volumen": "mehrere Mrd. $",
+          "konditionen": "Mehrjähriger Liefervertrag über spezielle Laser-Chips für KI-Rechenzentren, aufbauend auf einer Vereinbarung vom Februar. ST gewährt Amazon Optionsscheine auf weitere 1,5 % (rund 555 Mio. $), zusammen mit früheren bis zu 4,3 % der Aktien.",
+          "wirkung": "STMicro steigt rund 5,6 % und ist einer der wenigen Gewinner im schwachen Stoxx 600; das Signal stützt Europas Halbleiter- und Optik-Zulieferer im KI-Ausbau.",
+          "aktien": [
+            {
+              "name": "STMicroelectronics",
+              "symbol": "MIL:STMMI"
+            },
+            {
+              "name": "Amazon",
+              "symbol": "NASDAQ:AMZN"
+            }
+          ],
+          "quelle": "Reuters",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/16/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-for-ai-data-centre-laser-chips"
+        },
         {
           "art": "Übernahme",
           "status": "angekuendigt",
@@ -3604,12 +3625,6 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Mi 16.12.",
-              "zeit": "05:00",
-              "heim": "Trail Blazers",
-              "gast": "Nuggets"
-            },
-            {
               "datum": "Do 17.12.",
               "zeit": "01:00",
               "heim": "Celtics",
@@ -3655,6 +3670,12 @@
           "letzte": [
             {
               "datum": "Mi 16.12.",
+              "heim": "Trail Blazers",
+              "gast": "Nuggets",
+              "ergebnis": "111:120"
+            },
+            {
+              "datum": "Mi 16.12.",
               "heim": "Cavaliers",
               "gast": "Spurs",
               "ergebnis": "113:117"
@@ -3694,12 +3715,6 @@
               "heim": "Grizzlies",
               "gast": "Warriors",
               "ergebnis": "135:129"
-            },
-            {
-              "datum": "Di 15.12.",
-              "heim": "Mavericks",
-              "gast": "Bucks",
-              "ergebnis": "119:104"
             }
           ],
           "hinweis": "Die Celtics gewinnen den NBA Cup 2026 mit 94:84 gegen die Spurs. Der reguläre Spielplan läuft weiter."
@@ -7656,13 +7671,13 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "16.12., 10:05 Uhr",
+    "stand": "16.12., 12:05 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
-        "text": "Der Dax eröffnet nach dem Dow-Minus von 786 Punkten (−1,6 %) um 0,5 % tiefer bei 25.022 und kämpft um die 25.000er-Marke; Dow und Nasdaq liegen für 2026 im Minus, KI- und Zinssorgen belasten weltweit.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/aktien-frankfurt-eroeffnung-weitere-verluste-25-000-punkte-12242981"
+        "text": "Europas Börsen fallen den fünften Tag in Folge: Der Stoxx 600 verliert bis zum Vormittag 0,6 % auf ein Dreiwochentief bei 631 Punkten, nachdem die Einkaufsmanager enttäuschten; der Dax kämpft um die 25.000er-Marke, Dow und Nasdaq liegen für 2026 im Minus.",
+        "quelle": "Reuters",
+        "url": "https://kfgo.com/2026/12/16/european-shares-at-three-week-low-as-business-activity-data-rate-outlook-weigh/"
       },
       {
         "tag": "Tech",
@@ -7693,7 +7708,7 @@
       {
         "tag": "Märkte",
         "titel": "Dow und Nasdaq rutschen für 2026 ins Minus – Asien fängt sich teils",
-        "text": "Die Wall Street hat am Dienstag ihre Oracle-Gewinne komplett abgegeben: Der Dow fiel um 786 Punkte (−1,6 %) auf 47.713, der S&P 500 um 1,3 % auf 6.893 und die Nasdaq um 0,9 % auf 23.106. Damit liegen Dow (−0,7 %) und Nasdaq (−0,6 %) seit Jahresbeginn im Minus, der S&P 500 hält nur noch 0,7 % Plus, der Russell 2000 4,2 %. Auslöser waren der kräftige Kernanstieg der Erzeugerpreise (+0,4 %) und neue Zweifel, ob sich die schuldenfinanzierten KI-Investitionen schnell genug rechnen.\n\nIn Asien brachen Nikkei, Kospi und Taiwan zum Handelsstart zunächst deutlich ein, dann griffen Schnäppchenjäger zu: Laut AP schloss der Nikkei 1,3 % tiefer bei 57.419, der Kospi drehte 0,6 % ins Plus, Taiwans Taiex 1,5 %, Hongkong verlor 0,9 %. Der Dollar-Index steht mit rund 105,7 nahe dem höchsten Stand seit März 2025, die 10-jährige US-Rendite bei rund 4,84 %. Der Dax hatte schon am Dienstag 0,9 % auf 25.142 Punkte verloren; der Dax-Future notierte am frühen Morgen bei 25.017 Punkten (−159).",
+        "text": "Europas Aktien rutschen am Mittwoch den fünften Handelstag in Folge ab: Der Stoxx 600 fiel bis 10:35 Uhr um 0,55 % auf 631,20 Punkte, den tiefsten Stand seit dem 26. November. Belastet haben die schwachen Einkaufsmanagerdaten (Euroraum 51,3, langsamstes Wachstum seit sechs Monaten) und die erwartete EZB-Erhöhung am Donnerstag. Verlierer waren Rüstung (TKMS −4,7 % nach Citi-Abstufung), Medien und Luxus; STMicro (+5,6 % nach Amazon-Auftrag) und Vestas (+7,2 %) stemmten sich dagegen.\n\nDie Wall Street hat am Dienstag ihre Oracle-Gewinne komplett abgegeben: Der Dow fiel um 786 Punkte (−1,6 %) auf 47.713, der S&P 500 um 1,3 % auf 6.893 und die Nasdaq um 0,9 % auf 23.106. Damit liegen Dow (−0,7 %) und Nasdaq (−0,6 %) seit Jahresbeginn im Minus, der S&P 500 hält nur noch 0,7 % Plus, der Russell 2000 4,2 %. Auslöser waren der kräftige Kernanstieg der Erzeugerpreise (+0,4 %) und neue Zweifel, ob sich die schuldenfinanzierten KI-Investitionen schnell genug rechnen.\n\nIn Asien brachen Nikkei, Kospi und Taiwan zum Handelsstart zunächst deutlich ein, dann griffen Schnäppchenjäger zu: Laut AP schloss der Nikkei 1,3 % tiefer bei 57.419, der Kospi drehte 0,6 % ins Plus, Taiwans Taiex 1,5 %, Hongkong verlor 0,9 %. Der Dollar-Index steht mit rund 105,7 nahe dem höchsten Stand seit März 2025, die 10-jährige US-Rendite bei rund 4,84 %. Der Dax hatte schon am Dienstag 0,9 % auf 25.142 Punkte verloren; der Dax-Future notierte am frühen Morgen bei 25.017 Punkten (−159).",
         "wirkung": [
           {
             "markt": "DAX",
