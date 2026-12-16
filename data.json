@@ -1,7 +1,33 @@
 {
-  "aktualisiert": "16.12.2026, 09:04 Uhr",
+  "aktualisiert": "16.12.2026, 10:05 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Konjunktur",
+        "titel": "Einkaufsmanager: Deutsche Wirtschaft verliert im Dezember deutlich an Schwung – Index 53,1 statt erwarteter 55,4, Euroraum 51,3",
+        "warum": "Vom 63-Monats-Hoch im November geht es klar abwärts, die Industrieaufträge schrumpfen erstmals seit sieben Monaten; das dämpft Erwartungen an weitere EZB-Erhöhungen nach Donnerstag.",
+        "quelle": "investingLive",
+        "url": "https://investinglive.com/news/germany-december-flash-manufacturing-pmi-52-1-vs-54-6-expected/",
+        "zeit": "16.12., 09:30",
+        "medien": [
+          "investingLive",
+          "Reuters",
+          "FXStreet"
+        ]
+      },
+      {
+        "tag": "Börse",
+        "titel": "Dax eröffnet 0,5 % tiefer bei 25.022 Punkten – die 25.000er-Marke rückt in den Fokus",
+        "warum": "Die schwache Wall Street sowie KI- und Zinssorgen ziehen auch Europa nach unten; der Dax liegt 2026 nur noch rund 2 % im Plus.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/aktien-frankfurt-eroeffnung-weitere-verluste-25-000-punkte-12242981",
+        "zeit": "16.12., 09:12",
+        "medien": [
+          "dpa",
+          "onvista",
+          "finanzen.at"
+        ]
+      },
       {
         "tag": "Börse",
         "titel": "Wall Street schließt tief im Minus: Dow −786 Punkte (−1,6 %) auf 47.713, S&P 500 −1,3 %, Nasdaq −0,9 % – Dow und Nasdaq liegen 2026 jetzt im Minus",
@@ -69,31 +95,6 @@
         "zeit": "16.12., 01:11",
         "medien": [
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Inflation",
-        "titel": "US-Erzeugerpreise sinken im November um 0,1 % – doch der Kern steigt um 0,4 % (erwartet +0,2 %), J/J 5,7 %",
-        "warum": "Billigere Energie drückt den Gesamtwert, der hartnäckige Kernanstieg nährt aber die Erwartung weiterer Fed-Erhöhungen 2027; der Empire-State-Index springt zugleich auf 15,9 Punkte.",
-        "quelle": "Premarket Daily",
-        "url": "https://premarketdaily.com/2026/12/15/november-ppi-falls-0-1-as-gasoline-slides-but-core-producer-prices-rise-0-4/",
-        "zeit": "15.12., 14:37",
-        "medien": [
-          "Premarket Daily",
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Börse",
-        "titel": "Xetra-Schluss: Dax fällt um 0,9 % auf 25.142 Punkte – Heidelberg Materials −7,1 %, Gerresheimer +4,3 %, Rheinmetall +4,1 %",
-        "warum": "ZEW-Einbruch, harter US-Kern bei den Erzeugerpreisen, der große Verfall am Freitag und die EZB-Sitzung am Donnerstag (erwartet +25 bp) halten Anleger zurück; Autowerte profitieren vom EU-Votum zum Verbrenner-Aus.",
-        "quelle": "finanzen.net",
-        "url": "https://www.finanzen.net/nachricht/aktien/xetra-schluss-dax-gibt-nach-heidelberg-materials-klar-schlusslicht-16119101",
-        "zeit": "15.12., 17:46",
-        "medien": [
-          "finanzen.net",
-          "dpa",
-          "Handelsblatt"
         ]
       }
     ],
@@ -378,7 +379,7 @@
       ]
     },
     "kalender": {
-      "stand": "16.12., 08:04 Uhr",
+      "stand": "16.12., 10:05 Uhr",
       "termine": [
         {
           "zeit": "2026-12-15T03:00:00+01:00",
@@ -451,18 +452,22 @@
           "land": "DE",
           "wichtig": 2,
           "was": "Einkaufsmanagerindizes Dez. (Schnellschätzung)",
-          "prognose": null,
-          "vorher": null,
-          "ist": null
+          "prognose": "Comp. 55,4 / Ind. 54,6 / Dienstl. 54,5",
+          "vorher": "Comp. 55,9 / Ind. 55,1 / Dienstl. 55,1",
+          "ist": "Comp. 53,1 / Ind. 52,1 / Dienstl. 52,3",
+          "abweichung": "tiefer",
+          "lesart": "Deutlicher Dämpfer vom 63-Monats-Hoch, Industrieaufträge schrumpfen erstmals seit sieben Monaten – belastet Euro und Bund-Renditen, Zykliker unter Druck."
         },
         {
           "zeit": "2026-12-16T10:00:00+01:00",
           "land": "EZ",
           "wichtig": 2,
           "was": "Einkaufsmanagerindizes Dez. (Schnellschätzung)",
-          "prognose": null,
-          "vorher": null,
-          "ist": null
+          "prognose": "Comp. 52,0",
+          "vorher": "Comp. 51,9",
+          "ist": "Comp. 51,3",
+          "abweichung": "tiefer",
+          "lesart": "Euroraum wächst langsamer als erwartet, Frankreich schrumpft (46,0) – nimmt der EZB vor Donnerstag etwas Druck für weitere Erhöhungen."
         },
         {
           "zeit": "2026-12-16T14:30:00+01:00",
@@ -7651,13 +7656,13 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "16.12., 09:04 Uhr",
+    "stand": "16.12., 10:05 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
-        "text": "Der Dow verliert 786 Punkte (−1,6 %) auf 47.713 und liegt wie die Nasdaq (−0,9 %) für 2026 im Minus; Asien fängt sich nach frühem Einbruch teils (Nikkei −1,3 %, Kospi +0,6 %, Taiwan +1,5 %), der Dax-Future steht bei 25.017 (−0,6 %).",
-        "quelle": "AP",
-        "url": "https://www.clickondetroit.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+        "text": "Der Dax eröffnet nach dem Dow-Minus von 786 Punkten (−1,6 %) um 0,5 % tiefer bei 25.022 und kämpft um die 25.000er-Marke; Dow und Nasdaq liegen für 2026 im Minus, KI- und Zinssorgen belasten weltweit.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/aktien-frankfurt-eroeffnung-weitere-verluste-25-000-punkte-12242981"
       },
       {
         "tag": "Tech",
@@ -7667,9 +7672,9 @@
       },
       {
         "tag": "Zinsen",
-        "text": "UK-Inflation bleibt im November bei 3,6 % (Konsens 3,7 %, BoE 3,8 %) – das dämpft den Druck auf die BoE vor Donnerstag; als Nächstes zählen Einkaufsmanager (9:30/10:00 Uhr) und US-Einzelhandel (14:30 Uhr), eine Fed-Erhöhung im Januar ist zu 81 % eingepreist.",
-        "quelle": "MoneyWeek",
-        "url": "https://moneyweek.com/economy/news/live/inflation-cpi-november-2026-report"
+        "text": "Die deutsche Wirtschaft verliert im Dezember deutlich an Schwung: Einkaufsmanagerindex 53,1 statt erwarteter 55,4 (Nov. 55,9), Euroraum 51,3 (Konsens 52,0) – das nimmt der EZB vor der erwarteten Erhöhung am Donnerstag etwas Druck; um 14:30 Uhr folgt der US-Einzelhandel (Konsens +0,6 %).",
+        "quelle": "investingLive",
+        "url": "https://investinglive.com/news/germany-december-flash-manufacturing-pmi-52-1-vs-54-6-expected/"
       },
       {
         "tag": "Politik",
@@ -7742,33 +7747,33 @@
       },
       {
         "tag": "Zinsen",
-        "titel": "UK-Inflation unter Erwartung – Einkaufsmanager und US-Einzelhandel vor dem Notenbank-Donnerstag",
-        "text": "Die britische Inflation verharrte im November bei 3,6 % und lag damit unter dem Konsens von 3,7 % und der eigenen Prognose der Bank of England von 3,8 %. Für die Notenbank ist das eine kleine Entlastung: Eine Erhöhung am Donnerstag (13:00 Uhr) auf 4,25 % bleibt das Hauptszenario, der Spielraum für weitere Schritte 2027 wird aber eher kleiner.\n\nUm 9:30 und 10:00 Uhr folgen die Einkaufsmanagerindizes für Deutschland und den Euroraum, um 14:30 Uhr der US-Einzelhandelsumsatz (Konsens +0,6 %) und um 15:15 Uhr die Industrieproduktion. Für die Fed preisen Händler nach dem heißen Kern der Erzeugerpreise eine Erhöhung am 27. Januar zu 81 % ein; die EZB (Donnerstag, 14:15 Uhr) soll auf 2,75 % Einlagensatz erhöhen, in der Nacht zum Freitag die Bank of Japan auf 1,50 %.",
+        "titel": "Einkaufsmanager enttäuschen – EZB, BoE und BoJ entscheiden trotzdem über Erhöhungen",
+        "text": "Die Dezember-Schnellschätzungen fallen klar schwächer aus als erwartet: In Deutschland sinkt der zusammengesetzte Einkaufsmanagerindex auf 53,1 (Konsens 55,4, November 55,9 als 63-Monats-Hoch), Industrie 52,1 und Dienstleister 52,3. Der Auftragseingang der Industrie schrumpft erstmals seit sieben Monaten, der Kostenauftrieb lässt zum dritten Mal in Folge nach, die Geschäftserwartungen steigen dagegen auf ein Zehnmonatshoch. Frankreich schrumpft mit 46,0 schneller, der Euroraum fällt auf 51,3 (Konsens 52,0). Schon am Morgen lag die UK-Inflation mit 3,6 % unter Konsens (3,7 %) und BoE-Prognose (3,8 %).\n\nFür die Notenbanken heißt das: Wachstum über 50 bleibt, aber der Schwung lässt nach und der Preisdruck bei den Vorleistungen sinkt. Eine EZB-Erhöhung am Donnerstag (14:15 Uhr) auf 2,75 % Einlagensatz bleibt das Hauptszenario, der Ausblick auf weitere Schritte dürfte vorsichtiger ausfallen. Um 14:30 Uhr folgt der US-Einzelhandelsumsatz (Konsens +0,6 %), um 15:15 Uhr die Industrieproduktion; eine Fed-Erhöhung am 27. Januar ist zu 81 % eingepreist.",
         "wirkung": [
           {
-            "markt": "GBP / BoE 17.12.",
-            "richtung": "faellt",
-            "warum": "Die Inflation liegt unter Konsens und BoE-Prognose; das kann das Pfund leicht belasten und Wetten auf weitere Erhöhungen nach Donnerstag dämpfen."
-          },
-          {
-            "markt": "Fed-Erhöhung 27.1.",
-            "richtung": "steigt",
-            "warum": "Die Wahrscheinlichkeit liegt schon bei 81 %; ein starker Einzelhandel würde sie weiter erhöhen."
-          },
-          {
-            "markt": "Bund-Rendite 10 J.",
-            "richtung": "seitwaerts",
-            "warum": "Die erwartete EZB-Erhöhung hält die Renditen oben, die Flucht in sichere Anleihen bremst."
+            "markt": "EZB 17.12.",
+            "richtung": "unsicher",
+            "warum": "Erhöhung bleibt wahrscheinlich, aber schwächere Stimmung und nachlassender Kostendruck sprechen für einen vorsichtigeren Ausblick. Kommt ein klares Signal weiterer Schritte: Euro steigt. Sonst: Euro gibt nach."
           },
           {
             "markt": "EUR/USD",
             "richtung": "faellt",
-            "warum": "Der Euro liegt bei rund 1,07 $; der Zinsvorsprung der USA und die Risikoscheu stützen den Dollar."
+            "warum": "Die schwachen Einkaufsmanagerdaten und der US-Zinsvorsprung belasten den Euro bei rund 1,07 $."
+          },
+          {
+            "markt": "Bund-Rendite 10 J.",
+            "richtung": "faellt",
+            "warum": "Schwächere Konjunktursignale und die Flucht in sichere Anleihen drücken eher auf die Renditen."
+          },
+          {
+            "markt": "DAX-Zykliker",
+            "richtung": "faellt",
+            "warum": "Erstmals seit sieben Monaten sinkende Industrieaufträge belasten Industrie- und Chemiewerte."
           }
         ],
-        "quelle": "MoneyWeek",
-        "url": "https://moneyweek.com/economy/news/live/inflation-cpi-november-2026-report",
-        "zeit": "16.12., 08:00"
+        "quelle": "investingLive",
+        "url": "https://investinglive.com/news/germany-december-flash-manufacturing-pmi-52-1-vs-54-6-expected/",
+        "zeit": "16.12., 09:30"
       },
       {
         "tag": "Politik",
