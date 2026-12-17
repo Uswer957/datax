@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "17.12.2026, 08:04 Uhr",
+  "aktualisiert": "17.12.2026, 09:04 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -799,8 +799,30 @@
       ]
     },
     "deals": {
-      "stand": "Stand 17.12., 05:13 Uhr",
+      "stand": "Stand 17.12., 09:04 Uhr",
       "deals": [
+        {
+          "art": "Vertrag",
+          "status": "angekuendigt",
+          "datum": "16.12.",
+          "kaeufer": "Apple",
+          "ziel": "Micron",
+          "volumen": "8,5 Mrd. $",
+          "konditionen": "Mehrjähriger Liefervertrag über gemeinsam entwickelten LPDDR5X-Speicher für Apples eigene 5G-Modems; Micron fertigt ab 2028 im Werk Manassas (Virginia) und investiert dort zusätzlich über 1 Mrd. $. Teil von Apples 600-Mrd.-$-US-Investitionszusage.",
+          "wirkung": "Micron stieg am Mittwoch um fast 8 % und führte die Chip-Rally an; der Deal sichert Speicher-Nachfrage vor Microns Zahlen heute um 22:05 Uhr und stärkt US-Fertigung gegenüber asiatischen Anbietern.",
+          "aktien": [
+            {
+              "name": "Micron",
+              "symbol": "NASDAQ:MU"
+            },
+            {
+              "name": "Apple",
+              "symbol": "NASDAQ:AAPL"
+            }
+          ],
+          "quelle": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory"
+        },
         {
           "art": "Vertrag",
           "status": "angekuendigt",
@@ -1002,24 +1024,6 @@
           ],
           "quelle": "Oil & Gas Journal",
           "url": "https://ogj.com/general-interest/companies/news/55421911/targa-resources-to-acquire-kinetik-holdings-expand-delaware-basin-footprint"
-        },
-        {
-          "art": "Übernahme",
-          "status": "angekuendigt",
-          "datum": "03.12.",
-          "kaeufer": "Hershey",
-          "ziel": "BUILT Brands",
-          "volumen": "2,8 Mrd. $",
-          "konditionen": "In bar, plus bis zu 400 Mio. $ erfolgsabhängig; Protein-Riegel-Hersteller (privat). Abschluss im 1. Quartal 2027 erwartet, US-Kartellfreigabe ausstehend.",
-          "wirkung": "Hershey baut das Geschäft mit Protein-Snacks aus und wird unabhängiger vom Kakao; Thema für den ganzen Süßwarensektor.",
-          "aktien": [
-            {
-              "name": "Hershey",
-              "symbol": "NYSE:HSY"
-            }
-          ],
-          "quelle": "SEC 8-K via StockSavvy",
-          "url": "https://stocksavvy.ai/filings/hershey-co-nyse/hershey-acquires-built-brands-for-2-8-billion"
         },
         {
           "art": "Übernahme",
@@ -7775,7 +7779,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "17.12., 08:04 Uhr",
+    "stand": "17.12., 09:04 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7785,9 +7789,9 @@
       },
       {
         "tag": "Märkte",
-        "text": "Chipwerte drehen die Wall Street: S&P 500 +1,2 % auf 6.974, Nasdaq 100 +2,0 %, Halbleiterindex rund +6 %; der Nikkei steigt heute früh um 2,8 %, und der Dax soll nach dem Minus von 1,3 % gestern rund 1 % höher bei etwa 25.070 Punkten starten.",
-        "quelle": "AP",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+        "text": "Der Dax startet nach dem Minus von 1,3 % gestern rund 1 % fester bei etwa 25.080 Punkten, getragen von der Chip-Rally: S&P 500 +1,2 %, Nasdaq 100 +2,0 %, Halbleiterindex rund +6 % (Micron +8 % nach 8,5-Mrd.-$-Deal mit Apple); Nikkei +2,8 %.",
+        "quelle": "wallstreet-online",
+        "url": "https://www.wallstreet-online.de/nachricht/21851946-ezb-entscheidet-heute-dax-start-300-punkte-erholung-kursrutsch"
       },
       {
         "tag": "Konflikte",
