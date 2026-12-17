@@ -1,7 +1,30 @@
 {
-  "aktualisiert": "17.12.2026, 15:03 Uhr",
+  "aktualisiert": "17.12.2026, 18:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Unternehmen",
+        "titel": "Nvidia steigt rund 8 % – Anthropic will sich laut Bloomberg 17 Mrd. $ für Nvidia-Chips finanzieren",
+        "warum": "Goldman Sachs, Apollo und Blackstone verhandeln über die Kreditfinanzierung; der Deal würde Nvidias Absatz an KI-Labore absichern und befeuert die Chip-Rally vor den Micron-Zahlen.",
+        "quelle": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic",
+        "zeit": "16.12.",
+        "medien": [
+          "Bloomberg",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Märkte",
+        "titel": "Dax schließt 1,4 % fester bei 25.175 Punkten – KI-Werte gefragt, Wall Street mit Tech-Rally",
+        "warum": "Nach fünf Verlusttagen in Folge schließt der Dax wieder über der 25.000er-Marke nahe dem Tageshoch, getragen von KI- und Chipwerten.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-weiter-auf-erholungskurs-nach-12245375",
+        "zeit": "17.12., 17:49",
+        "medien": [
+          "dpa"
+        ]
+      },
       {
         "tag": "Geldpolitik",
         "titel": "Bank of England hält Leitzins überraschend bei 4 % – 5:4-Abstimmung, Erhöhung im Februar möglich",
@@ -26,17 +49,6 @@
           "ZDFheute",
           "Reuters",
           "CNBC"
-        ]
-      },
-      {
-        "tag": "Märkte",
-        "titel": "Dax hält nach EZB-Entscheid 1,1 % Plus bei 25.098 Punkten – Siemens Energy und Infineon je +5,5 %",
-        "warum": "Die Chip-Rally trägt den Markt über 25.000 Punkte, die Zinserhöhung war vollständig erwartet.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/aktien-frankfurt-dax-weiter-auf-erholungskurs-nach-12245035",
-        "zeit": "17.12., 14:43",
-        "medien": [
-          "dpa"
         ]
       },
       {
@@ -797,8 +809,26 @@
       ]
     },
     "deals": {
-      "stand": "Stand 17.12., 09:04 Uhr",
+      "stand": "Stand 17.12., 18:03 Uhr",
       "deals": [
+        {
+          "art": "Vertrag",
+          "status": "verhandlung",
+          "datum": "17.12.",
+          "kaeufer": "Anthropic",
+          "ziel": "Nvidia",
+          "volumen": "rund 17 Mrd. $",
+          "konditionen": "Anthropic verhandelt laut Bloomberg mit Goldman Sachs, Apollo und Blackstone über rund 17 Mrd. $ Fremdfinanzierung für den Kauf von Nvidia-KI-Chips; noch nicht final, Anthropic äußerte sich nicht.",
+          "wirkung": "Nvidia stieg am Donnerstag um rund 8 % auf etwa 133 $ und zog Chipwerte weltweit mit, nachdem die Aktie in drei Monaten über 40 % verloren hatte.",
+          "aktien": [
+            {
+              "name": "Nvidia",
+              "symbol": "NASDAQ:NVDA"
+            }
+          ],
+          "quelle": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic"
+        },
         {
           "art": "Vertrag",
           "status": "angekuendigt",
@@ -1099,6 +1129,18 @@
   "politik": {
     "welt": [
       {
+        "tag": "Nahost",
+        "titel": "Israelische Granate tötet vier nepalesische UN-Blauhelme in Syrien – Israel stoppt Artilleriefeuer",
+        "warum": "Der Treffer auf die UNDOF-Stellung am Golan-Waffenstillstandslinie fällt genau auf den Tag der Mandatsverlängerung im Sicherheitsrat; Nepal und Syrien fordern eine Untersuchung.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria",
+        "zeit": "17.12.",
+        "medien": [
+          "Al Jazeera",
+          "Reuters"
+        ]
+      },
+      {
         "tag": "EU",
         "titel": "EU-Gipfel will der Ukraine und Moldau bis Jahresende alle Beitrittscluster öffnen – Ungarn und Slowakei blockieren noch",
         "warum": "Vier von sechs Clustern sind offen; Polens Premier Tusk will Budapest und Bratislava umstimmen, der Gipfel fordert zudem eine Energie-Waffenruhe.",
@@ -1147,18 +1189,6 @@
         "medien": [
           "Kyiv Independent",
           "Reuters"
-        ]
-      },
-      {
-        "tag": "China",
-        "titel": "Xinhua: Trump sagt Xi beim Abendessen mehr Chip-Exporte zu – beide vereinbaren Kooperation bei Halbleitern, Details fehlen",
-        "warum": "Ein Signal der Entspannung vor dem Auslaufen des Handelsfriedens am 10. Januar; Washington hat die chinesische Darstellung noch nicht bestätigt.",
-        "quelle": "Investing.com",
-        "url": "https://www.investing.com/news/stock-market-news/trump-says-us-willing-to-export-more-chips-to-china-xinhua-reports-5088905",
-        "zeit": "16.12., 06:04",
-        "medien": [
-          "Investing.com",
-          "Xinhua"
         ]
       }
     ],
@@ -1258,14 +1288,13 @@
       },
       {
         "tag": "Justiz",
-        "titel": "Pkw-Maut: Landgericht Berlin verkündet heute um 9:30 Uhr das Urteil gegen Ex-Minister Scheuer",
-        "warum": "Die Staatsanwaltschaft wirft Scheuer und Ex-Staatssekretär Schulz Falschaussage vor dem Untersuchungsausschuss vor und fordert Geldstrafen.",
-        "quelle": "dpa",
-        "url": "https://www.handelsblatt.com/politik/deutschland/pkw-maut-debakel-urteil-im-prozess-gegen-ex-minister-scheuer-erwartet/100278469.html",
-        "zeit": "17.12., 04:30",
+        "titel": "Pkw-Maut: Ex-Verkehrsminister Scheuer wegen Falschaussage zu sechs Monaten auf Bewährung verurteilt",
+        "warum": "Das Landgericht Berlin sah eine bewusst falsche Aussage vor dem Maut-Untersuchungsausschuss 2020 als erwiesen; die Staatsanwaltschaft hatte nur Geldstrafen gefordert.",
+        "quelle": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/deutschland/andreas-scheuer-maut-falschaussage-urteil-100.html",
+        "zeit": "17.12., 09:41",
         "medien": [
-          "dpa",
-          "Handelsblatt",
+          "ZDFheute",
           "Tagesspiegel"
         ]
       },
@@ -1339,6 +1368,18 @@
     "recht": [
       {
         "tag": "Bundestag",
+        "titel": "Mietrechtsreform beschlossen: Indexmieten gedeckelt, Möblierungszuschlag begrenzt, Kurzzeitmiete max. sechs Monate",
+        "warum": "Steigt der Preisindex um mehr als 3 % im Jahr, fließt der Rest nur zur Hälfte in die Miete (in Gebieten mit abgesenkter Kappungsgrenze); Union und SPD dafür, AfD und Grüne dagegen, Linke enthalten.",
+        "quelle": "Deutscher Bundestag",
+        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302",
+        "zeit": "17.12.",
+        "medien": [
+          "Tagesschau",
+          "BR"
+        ]
+      },
+      {
+        "tag": "Bundestag",
         "titel": "Wohngeldreform beschlossen: Anpassung zum 1.1.2027 ausgesetzt, Verfahren vereinfacht",
         "warum": "Union und SPD stimmten zu, AfD, Grüne und Linke dagegen; Bundesrat am 18.12.",
         "quelle": "ZDFheute",
@@ -1358,19 +1399,6 @@
         "zeit": "11.12., 12:26",
         "medien": [
           "Handelsblatt",
-          "dpa"
-        ]
-      },
-      {
-        "tag": "Bundestag",
-        "titel": "Bundestag: Widerspruchsregelung im Transplantationsgesetz beschlossen",
-        "warum": "Gruppenantrag aus CDU/CSU, SPD, Grünen und Linken setzt sich mit 359 zu 226 Stimmen durch.",
-        "quelle": "t-online",
-        "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101569994/organspenden-bundestag-beschliesst-widerspruchsregelung.html",
-        "zeit": "09.12., 20:06",
-        "medien": [
-          "t-online",
-          "Merkur",
           "dpa"
         ]
       },
@@ -7011,7 +7039,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 17.12., 15:03 Uhr",
+    "stand": "Stand 17.12., 18:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7350,6 +7378,18 @@
         "lage": "Seit April gilt formal eine Waffenruhe, doch Israel hält eine rund 10 km tiefe Pufferzone im Südlibanon und greift weiter an; das UN-Menschenrechtsbüro wirft Israel Kriegsverbrechen vor. Die Regierung in Beirut überwies erstmals einen Hisbollah-Sprengstofffall an den Justizrat, Anhänger protestierten.",
         "meldungen": [
           {
+            "tag": "Golan/Syrien",
+            "titel": "Israelische Granate tötet vier UN-Blauhelme aus Nepal an der Golan-Linie – Artillerie- und Mörserfeuer vorerst gestoppt",
+            "warum": "Israels Armee spricht von einem Versehen; der Vorfall belastet die Fronten zu Syrien und Libanon und die UNDOF-Mandatsverlängerung.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria",
+            "zeit": "17.12.",
+            "medien": [
+              "Al Jazeera",
+              "Reuters"
+            ]
+          },
+          {
             "tag": "Diplomatie",
             "titel": "Israelische und libanesische Militärvertreter sollen sich kommende Woche treffen",
             "warum": "Direkte Gespräche könnten die Lage an der Pufferzone im Süden entschärfen.",
@@ -7393,17 +7433,6 @@
             "zeit": "24.11.",
             "medien": [
               "Times of Israel"
-            ]
-          },
-          {
-            "tag": "Libanon",
-            "titel": "Libanon: Mehr als 4.300 Tote durch israelische Angriffe seit März",
-            "warum": "Die Zahl des libanesischen Gesundheitsministeriums zeigt, dass der Nebenkriegsschauplatz des Iran-Kriegs nicht zur Ruhe kommt.",
-            "quelle": "CBS News",
-            "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-blockade-strait-of-hormuz-ship-attacks/",
-            "zeit": "24.11., 13:00",
-            "medien": [
-              "CBS News"
             ]
           }
         ]
@@ -7776,7 +7805,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "17.12., 15:03 Uhr",
+    "stand": "17.12., 18:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7786,9 +7815,9 @@
       },
       {
         "tag": "Märkte",
-        "text": "Der Dax hält nach dem EZB-Entscheid rund 1,1 % Plus bei 25.098 Punkten (Siemens Energy und Infineon je +5,5 %), Deutsche Börse fällt um 2,5 % nach einer US-Gerichtsanordnung zu Iran-Geldern bei Clearstream; in den USA sanken die Erstanträge auf 181.000, der Philly-Fed-Index enttäuschte mit 2,3 Punkten.",
+        "text": "Der Dax schließt 1,4 % fester bei 25.175 Punkten nahe dem Tageshoch, an der Wall Street weitet sich die Chip-Rally aus: Nasdaq zur Eröffnung +2,4 %, Nvidia rund +8 % nach einem Bloomberg-Bericht, Anthropic wolle sich 17 Mrd. $ für den Kauf von Nvidia-Chips finanzieren – um 22:05 Uhr folgen die Micron-Zahlen.",
         "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/aktien-frankfurt-dax-weiter-auf-erholungskurs-nach-12245035"
+        "url": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-weiter-auf-erholungskurs-nach-12245375"
       },
       {
         "tag": "Konflikte",
@@ -7842,13 +7871,13 @@
       },
       {
         "tag": "Märkte",
-        "titel": "Chip-Rally an der Wall Street – Dollar auf Hoch seit April 2025, Gold mit größtem Tagesverlust seit November",
-        "text": "Der S&P 500 schloss am Mittwoch 1,2 % höher bei 6.974,08 Punkten, die Nasdaq stieg um 1,5 % auf 23.448,50, der Dow um 0,4 % auf 47.916,42. Der Philadelphia-Halbleiterindex legte rund 6 % zu: AMD +9,3 %, Micron +7,8 %, Nvidia +3,4 % auf 123,28 $. Auslöser war die chinesische Darstellung, Trump sei bereit, mehr Chips nach China zu liefern; dazu kam Jabil mit +19 % nach angehobenem KI-Umsatzziel.\n\nZugleich stiegen die Renditen: Die 10-jährige US-Anleihe kletterte um fast 7 Basispunkte auf 4,90 %, die 30-jährige auf 5,30 %, nachdem die starke Einzelhandels-Kontrollgruppe die erwartete Fed-Erhöhung im Januar stützte. Der Dollar-Index stieg um 0,8 % auf den höchsten Stand seit April 2025, der Euro fiel auf ein Tief seit März 2025. Gold verlor 2,65 % auf rund 3.618 $ je Unze.\n\nIn Asien zieht der Nikkei heute früh um rund 2,7 % auf etwa 59.600 Punkte an, der Kospi um 1,7 %; Hongkong (−0,3 %) und Shanghai (−0,1 %) bleiben schwach. Australiens Arbeitsmarkt enttäuschte mit nur 17.900 neuen Stellen (erwartet 25.000), Neuseelands BIP wuchs im dritten Quartal nur um 0,3 %. Europa hat fünf Verlusttage in Folge hinter sich, der Dax liegt unter der 200-Tage-Linie.\n\nUpdate 12 Uhr: Der Dax notiert rund 1,2 % fester bei etwa 25.110 Punkten. Der Ifo-Index stieg im Dezember zum achten Mal in Folge, aber nur um 0,1 auf 90,7 Punkte und damit knapp unter Konsens; die Lage wird besser, die Erwartungen schlechter bewertet. Die endgültige Euro-Inflation für November bestätigt 3,7 % bei einer Kernrate von 2,4 %.\n\nUpdate 15 Uhr: Nach dem EZB-Entscheid notiert der Dax 1,1 % fester bei 25.098 Punkten, Siemens Energy und Infineon gewinnen je rund 5,5 %. Deutsche Börse verliert 2,5 %: Ein New Yorker Gericht ordnete an, dass Clearstream iranische Zentralbankgelder von mindestens 1,98 Mrd. $ an US-Kläger überweisen muss; Clearstream geht in Berufung, bis dahin ist die Vollstreckung ausgesetzt. US-Daten fielen gemischt aus: Erstanträge 181.000 (erwartet rund 195.000, Vierwochenschnitt so niedrig wie seit 1969 nicht), Philly-Fed-Index 2,3 (erwartet rund 10 bis 12), Baugenehmigungen −8,2 % auf 1,19 Mio.",
+        "titel": "Chip-Rally geht weiter: Nvidia +8 % nach Anthropic-Bericht, Dax schließt über 25.100 Punkten",
+        "text": "Der S&P 500 schloss am Mittwoch 1,2 % höher bei 6.974,08 Punkten, die Nasdaq stieg um 1,5 % auf 23.448,50, der Dow um 0,4 % auf 47.916,42. Der Philadelphia-Halbleiterindex legte rund 6 % zu: AMD +9,3 %, Micron +7,8 %, Nvidia +3,4 % auf 123,28 $. Auslöser war die chinesische Darstellung, Trump sei bereit, mehr Chips nach China zu liefern; dazu kam Jabil mit +19 % nach angehobenem KI-Umsatzziel.\n\nZugleich stiegen die Renditen: Die 10-jährige US-Anleihe kletterte um fast 7 Basispunkte auf 4,90 %, die 30-jährige auf 5,30 %, nachdem die starke Einzelhandels-Kontrollgruppe die erwartete Fed-Erhöhung im Januar stützte. Der Dollar-Index stieg um 0,8 % auf den höchsten Stand seit April 2025, der Euro fiel auf ein Tief seit März 2025. Gold verlor 2,65 % auf rund 3.618 $ je Unze.\n\nIn Asien zieht der Nikkei heute früh um rund 2,7 % auf etwa 59.600 Punkte an, der Kospi um 1,7 %; Hongkong (−0,3 %) und Shanghai (−0,1 %) bleiben schwach. Australiens Arbeitsmarkt enttäuschte mit nur 17.900 neuen Stellen (erwartet 25.000), Neuseelands BIP wuchs im dritten Quartal nur um 0,3 %. Europa hat fünf Verlusttage in Folge hinter sich, der Dax liegt unter der 200-Tage-Linie.\n\nUpdate 12 Uhr: Der Dax notiert rund 1,2 % fester bei etwa 25.110 Punkten. Der Ifo-Index stieg im Dezember zum achten Mal in Folge, aber nur um 0,1 auf 90,7 Punkte und damit knapp unter Konsens; die Lage wird besser, die Erwartungen schlechter bewertet. Die endgültige Euro-Inflation für November bestätigt 3,7 % bei einer Kernrate von 2,4 %.\n\nUpdate 15 Uhr: Nach dem EZB-Entscheid notiert der Dax 1,1 % fester bei 25.098 Punkten, Siemens Energy und Infineon gewinnen je rund 5,5 %. Deutsche Börse verliert 2,5 %: Ein New Yorker Gericht ordnete an, dass Clearstream iranische Zentralbankgelder von mindestens 1,98 Mrd. $ an US-Kläger überweisen muss; Clearstream geht in Berufung, bis dahin ist die Vollstreckung ausgesetzt. US-Daten fielen gemischt aus: Erstanträge 181.000 (erwartet rund 195.000, Vierwochenschnitt so niedrig wie seit 1969 nicht), Philly-Fed-Index 2,3 (erwartet rund 10 bis 12), Baugenehmigungen −8,2 % auf 1,19 Mio.\n\nUpdate 18 Uhr: Der Dax schloss 1,42 % höher bei 25.175,51 Punkten unweit des späten Tageshochs, der MDax gewann 0,5 %. In New York eröffnete der Nasdaq Composite 2,4 % fester, der S&P 500 1,7 % und der Dow 0,8 %. Nvidia stieg um rund 8 % auf etwa 133 $: Laut Bloomberg verhandelt Anthropic mit Goldman Sachs, Apollo und Blackstone über rund 17 Mrd. $ Fremdfinanzierung für den Kauf von Nvidia-Chips; die Aktie hatte in den drei Monaten zuvor mehr als 40 % verloren.",
         "wirkung": [
           {
             "markt": "DAX",
             "richtung": "steigt",
-            "warum": "Die EZB lieferte wie erwartet ohne neue Härte; Chipwerte tragen den Markt vor den Micron-Zahlen am Abend."
+            "warum": "Die EZB lieferte ohne neue Härte, die Chip-Rally an der Wall Street trägt Infineon und Siemens Energy; die Micron-Zahlen um 22:05 Uhr entscheiden, ob sie am Freitag hält."
           },
           {
             "markt": "US-Renditen 10 J.",
@@ -7867,8 +7896,8 @@
           }
         ],
         "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/aktien-frankfurt-dax-weiter-auf-erholungskurs-nach-12245035",
-        "zeit": "17.12., 14:43"
+        "url": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-weiter-auf-erholungskurs-nach-12245375",
+        "zeit": "17.12., 17:49"
       },
       {
         "tag": "Konflikte",
@@ -8012,7 +8041,7 @@
     ]
   },
   "energie": {
-    "stand": "17.12. 15:03",
+    "stand": "17.12. 18:03",
     "oel": {
       "lage": "Brent notiert am Donnerstag nahe 88 $ (+2 %), WTI bei rund 80 $: Irans Revolutionsgarden erklären eine „neue Phase“ der Kontrolle über Hormus und melden zwei weitere Tanker nach Minentreffern östlich der Meerenge, dazu kam ein überraschender Abbau der US-Rohöllager um 2,1 Mio. Barrel. Das von der IEA für 2027 erwartete Überangebot und der starke Dollar bremsen die Erholung.",
       "foerderung": [
