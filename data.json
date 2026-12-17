@@ -1,7 +1,20 @@
 {
-  "aktualisiert": "17.12.2026, 18:03 Uhr",
+  "aktualisiert": "17.12.2026, 20:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Märkte",
+        "titel": "Wall Street mit breiter Rally: Nasdaq +3,6 %, S&P 500 +2,8 % – Nvidia +10 %, Moderna +25 %, Wolfspeed +37 %",
+        "warum": "Die Chip-Erholung erfasst fast alle Sektoren; zugleich steigt die 10-jährige US-Rendite auf 4,98 %, die Micron-Zahlen um 22:05 Uhr gelten als Test.",
+        "quelle": "Motley Fool",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/",
+        "zeit": "17.12., 18:22",
+        "medien": [
+          "Motley Fool",
+          "Reuters",
+          "AP"
+        ]
+      },
       {
         "tag": "Unternehmen",
         "titel": "Nvidia steigt rund 8 % – Anthropic will sich laut Bloomberg 17 Mrd. $ für Nvidia-Chips finanzieren",
@@ -12,6 +25,20 @@
         "medien": [
           "Bloomberg",
           "Reuters"
+        ]
+      },
+      {
+        "tag": "Politik",
+        "titel": "Lutnick vor dem Senat: Anklage gegen Ex-Megaspeed-Managerin „sehr bald“ – 127.000 H200-Chips gingen mit Lizenz nach China",
+        "warum": "Der Handelsminister schiebt die Verzögerung bei der Sperre von Megaspeed auf Finanzministerium und Handelsbeauftragten, Senator Andy Kim fordert seinen Rücktritt; Nvidia steigt trotzdem.",
+        "quelle": "Fortune",
+        "url": "https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/",
+        "zeit": "17.12., 17:23",
+        "medien": [
+          "Fortune",
+          "CBS News",
+          "Axios",
+          "Washington Post"
         ]
       },
       {
@@ -74,32 +101,6 @@
         "medien": [
           "Reuters",
           "dpa"
-        ]
-      },
-      {
-        "tag": "Halbleiter",
-        "titel": "Samsung erhöht US-Chipinvestitionen um 96 Mrd. $ auf 133 Mrd. $ – drei weitere Fabriken in Taylor, Texas",
-        "warum": "Die neuen Werke sollen Chips mit 2 Nanometern und kleiner fertigen – Rückenwind für Zulieferer von Fertigungsanlagen und mehr Konkurrenz für TSMC in den USA.",
-        "quelle": "Korea JoongAng Daily",
-        "url": "https://www.koreajoongangdaily.com/business/samsung-boosts-us-chip-bet-to-133-billion-plans-3-more-taylor-fabs/13027417",
-        "zeit": "17.12., 01:02",
-        "medien": [
-          "Korea JoongAng Daily",
-          "AP",
-          "Breitbart"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "Lennar verfehlt Erwartungen klar: EPS 0,79 $ statt 1,43 $, Umsatz −14 % – Aktie nachbörslich −9 %",
-        "warum": "Der größte US-Hausbauer zeigt, wie stark die hohen Zinsen die Nachfrage drücken (Aufträge −20 %).",
-        "quelle": "Investing.com",
-        "url": "https://uk.investing.com/news/earnings/lennar-stock-drops-9-after-q4-earnings-and-revenue-miss-5040606",
-        "zeit": "16.12., 22:56",
-        "medien": [
-          "Reuters",
-          "Bloomberg",
-          "CNBC"
         ]
       }
     ],
@@ -1195,6 +1196,20 @@
     "usa": [
       {
         "tag": "Kongress",
+        "titel": "Lutnick im Senat: Nvidia-Chip-Affäre – Anklage gegen Alice Huang „sehr bald“, Rücktrittsforderung von Senator Kim",
+        "warum": "Republikaner und Demokraten nehmen den Handelsminister in die Zange; er gibt Bessent und Greer eine Mitschuld an der verzögerten Sperre von Megaspeed.",
+        "quelle": "Fortune",
+        "url": "https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/",
+        "zeit": "17.12., 17:23",
+        "medien": [
+          "Fortune",
+          "CBS News",
+          "Axios",
+          "Washington Post"
+        ]
+      },
+      {
+        "tag": "Kongress",
         "titel": "Senat verabschiedet einstimmig Verbot chinesischer Autos für mindestens 15 Jahre – Repräsentantenhaus muss erneut abstimmen",
         "warum": "Größtes US-Autogesetz seit Jahrzehnten; eine Änderung schützt Hersteller mit chinesischen Minderheitsaktionären wie Mercedes-Benz. Trump hat sich noch nicht festgelegt.",
         "quelle": "Forbes",
@@ -1243,18 +1258,6 @@
           "Bloomberg",
           "Axios",
           "UPI"
-        ]
-      },
-      {
-        "tag": "G20",
-        "titel": "Trump zum G20-Abschluss: USA „unbestrittener Anführer der Welt“ – 625 Mrd. $ an Investitions- und Kaufzusagen, Venezuela will über 1.000 politische Gefangene freilassen",
-        "warum": "Trump nutzt den Gipfel als Bühne für Handelszusagen (Vietnam, Indien) und einen nach ihm benannten Handelskorridor nach Zentralasien; die Weihnachts-Waffenruhe 24.–26.12. bekräftigte er.",
-        "quelle": "Fox News",
-        "url": "https://foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes",
-        "zeit": "16.12., 01:35",
-        "medien": [
-          "Fox News",
-          "AFP"
         ]
       }
     ],
@@ -4352,6 +4355,32 @@
       "lage": "Die Chip-Rally an der Wall Street (S&P 500 +1,2 %, Halbleiterindex +6 %) steht gegen steigende Renditen (10 J. 4,90 %), einen Dollar auf dem Hoch seit April 2025 und neue Tankerangriffe im Golf. Heute entscheiden BoE und EZB, abends berichten Micron und Nike – nach fünf Verlusttagen in Europa ist das der Test, ob die Erholung trägt.",
       "meldungen": [
         {
+          "tag": "Halbleiter",
+          "titel": "Samsung erhöht US-Chipinvestitionen um 96 Mrd. $ auf 133 Mrd. $ – drei weitere Fabriken in Taylor, Texas",
+          "warum": "Die neuen Werke sollen Chips mit 2 Nanometern und kleiner fertigen – Rückenwind für Zulieferer von Fertigungsanlagen und mehr Konkurrenz für TSMC in den USA.",
+          "quelle": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/business/samsung-boosts-us-chip-bet-to-133-billion-plans-3-more-taylor-fabs/13027417",
+          "zeit": "17.12., 01:02",
+          "medien": [
+            "Korea JoongAng Daily",
+            "AP",
+            "Breitbart"
+          ]
+        },
+        {
+          "tag": "Unternehmen",
+          "titel": "Lennar verfehlt Erwartungen klar: EPS 0,79 $ statt 1,43 $, Umsatz −14 % – Aktie nachbörslich −9 %",
+          "warum": "Der größte US-Hausbauer zeigt, wie stark die hohen Zinsen die Nachfrage drücken (Aufträge −20 %).",
+          "quelle": "Investing.com",
+          "url": "https://uk.investing.com/news/earnings/lennar-stock-drops-9-after-q4-earnings-and-revenue-miss-5040606",
+          "zeit": "16.12., 22:56",
+          "medien": [
+            "Reuters",
+            "Bloomberg",
+            "CNBC"
+          ]
+        },
+        {
           "tag": "Konjunktur",
           "titel": "Ifo-Geschäftsklima steigt nur leicht auf 90,7 Punkte – Erwartungen trüben sich ein, Handel klagt über schwaches Weihnachtsgeschäft",
           "warum": "Achter Anstieg in Folge, aber unter Konsens 90,8: Fuest nennt die Erholung zum Jahresende „verhalten“, die LBBW spricht von einer „Nullnummer“.",
@@ -4422,30 +4451,6 @@
           "medien": [
             "Reuters",
             "Investing.com"
-          ]
-        },
-        {
-          "tag": "Unternehmen",
-          "titel": "STMicro +5,6 %: Mehrjähriger Milliardenauftrag von Amazon Web Services für Laser-Chips in KI-Rechenzentren – Amazon erhält Optionsscheine für weitere 1,5 %",
-          "warum": "Ein seltener Lichtblick für Europas Chipwerte: Optische Verbindungen werden zum Engpass im KI-Ausbau, Amazon könnte auf bis zu 4,3 % an ST kommen.",
-          "quelle": "Reuters",
-          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/16/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-for-ai-data-centre-laser-chips",
-          "zeit": "16.12., 09:05",
-          "medien": [
-            "Reuters"
-          ]
-        },
-        {
-          "tag": "Konjunktur",
-          "titel": "Einkaufsmanager: Deutsche Wirtschaft verliert im Dezember deutlich an Schwung – Index 53,1 statt erwarteter 55,4, Euroraum 51,3",
-          "warum": "Vom 63-Monats-Hoch im November geht es klar abwärts, die Industrieaufträge schrumpfen erstmals seit sieben Monaten; das dämpft Erwartungen an weitere EZB-Erhöhungen nach Donnerstag.",
-          "quelle": "investingLive",
-          "url": "https://investinglive.com/news/germany-december-flash-manufacturing-pmi-52-1-vs-54-6-expected/",
-          "zeit": "16.12., 09:30",
-          "medien": [
-            "investingLive",
-            "Reuters",
-            "FXStreet"
           ]
         }
       ]
@@ -7039,7 +7044,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 17.12., 18:03 Uhr",
+    "stand": "Stand 17.12., 20:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7245,6 +7250,19 @@
         "lage": "Iran fordert die US-Seeblockade seiner Häfen mit einer Serie von Angriffen heraus: Sieben Schiffe wurden in vier Tagen in Hormus getroffen, am 16.12. Tanker vor Basra, bei Fudschaira und östlich von Ras al-Chafdschi; vor Dschibuti sank der Tanker „Lilac“. Teheran droht mit präventiven Schlägen gegen US-Schiffe, US-Finanzminister Bessent nennt das Regime „tot“.",
         "meldungen": [
           {
+            "tag": "Hormus",
+            "titel": "Iran trifft binnen 24 Stunden mindestens acht Öltanker – Rekord seit Kriegsbeginn, sechs mit Rohöl beladen",
+            "warum": "Angriffe vor Basra, Fudschaira, in Hormus und vor Dschibuti zielen auf die Ausweichrouten der Golfstaaten; Iran droht zudem mit präventiven Schlägen gegen US-Blockadeschiffe.",
+            "quelle": "Modern Diplomacy",
+            "url": "https://moderndiplomacy.eu/2026/12/17/iran-strikes-eight-oil-tankers-in-a-single-day-raising-fears-for-global-shipping/",
+            "zeit": "17.12., 16:37",
+            "medien": [
+              "Reuters",
+              "Al Jazeera",
+              "Washington Times"
+            ]
+          },
+          {
             "titel": "Revolutionsgarden erklären „neue Phase“ in Hormus: zwei Tanker laufen bei Umladung östlich der Meerenge auf Minen",
             "warum": "Iran beansprucht die Kontrolle über den Schiffsverkehr auch außerhalb der Meerenge und trifft gezielt Umladungen, mit denen die US-Blockade umgangen werden soll.",
             "quelle": "Reuters",
@@ -7285,17 +7303,6 @@
             "medien": [
               "Reuters",
               "Gulf News"
-            ]
-          },
-          {
-            "titel": "Bessent: Irans Regime ist „tot“ – Iran droht mit präventiven Schlägen gegen Schiffe der Blockade",
-            "warum": "Die Drohungen erhöhen das Risiko einer direkten Konfrontation zwischen Iran und der US-Marine.",
-            "quelle": "Gulf News",
-            "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
-            "zeit": "17.12.",
-            "medien": [
-              "Gulf News",
-              "Fox News"
             ]
           }
         ]
@@ -7805,7 +7812,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "17.12., 18:03 Uhr",
+    "stand": "17.12., 20:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7815,15 +7822,15 @@
       },
       {
         "tag": "Märkte",
-        "text": "Der Dax schließt 1,4 % fester bei 25.175 Punkten nahe dem Tageshoch, an der Wall Street weitet sich die Chip-Rally aus: Nasdaq zur Eröffnung +2,4 %, Nvidia rund +8 % nach einem Bloomberg-Bericht, Anthropic wolle sich 17 Mrd. $ für den Kauf von Nvidia-Chips finanzieren – um 22:05 Uhr folgen die Micron-Zahlen.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-weiter-auf-erholungskurs-nach-12245375"
+        "text": "Die Chip-Rally wird zur breiten Erholung: Der Nasdaq liegt am US-Nachmittag rund 3,6 % im Plus, der S&P 500 2,8 % und der Dow 2 %, Nvidia steigt um gut 10 % (Anthropic-Finanzierung, Lutnick-Anhörung), die 10-jährige US-Rendite klettert auf 4,98 % – um 22:05 Uhr entscheiden die Micron-Zahlen, ob die Erholung trägt; der Dax hatte 1,4 % fester bei 25.175 Punkten geschlossen.",
+        "quelle": "Motley Fool",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/"
       },
       {
         "tag": "Konflikte",
-        "text": "Irans Revolutionsgarden erklären eine „neue Phase“ der Kontrolle über Hormus und melden zwei Tanker, die bei einer Umladung östlich der Meerenge auf Minen liefen; zuvor waren in vier Tagen sieben Schiffe getroffen worden – Brent notiert nahe 88 $.",
-        "quelle": "Reuters",
-        "url": "https://theprint.in/world/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase/3129458/"
+        "text": "Iran hat binnen 24 Stunden mindestens acht Öltanker getroffen, so viele wie nie an einem Tag seit Kriegsbeginn im Februar (sechs davon mit Rohöl beladen); die Revolutionsgarden sprechen von einer „neuen Phase“ der Kontrolle über Hormus und drohen mit präventiven Schlägen gegen US-Schiffe der Ölblockade – Brent bleibt nahe 88 $.",
+        "quelle": "Modern Diplomacy",
+        "url": "https://moderndiplomacy.eu/2026/12/17/iran-strikes-eight-oil-tankers-in-a-single-day-raising-fears-for-global-shipping/"
       },
       {
         "tag": "Unternehmen",
@@ -7871,38 +7878,38 @@
       },
       {
         "tag": "Märkte",
-        "titel": "Chip-Rally geht weiter: Nvidia +8 % nach Anthropic-Bericht, Dax schließt über 25.100 Punkten",
-        "text": "Der S&P 500 schloss am Mittwoch 1,2 % höher bei 6.974,08 Punkten, die Nasdaq stieg um 1,5 % auf 23.448,50, der Dow um 0,4 % auf 47.916,42. Der Philadelphia-Halbleiterindex legte rund 6 % zu: AMD +9,3 %, Micron +7,8 %, Nvidia +3,4 % auf 123,28 $. Auslöser war die chinesische Darstellung, Trump sei bereit, mehr Chips nach China zu liefern; dazu kam Jabil mit +19 % nach angehobenem KI-Umsatzziel.\n\nZugleich stiegen die Renditen: Die 10-jährige US-Anleihe kletterte um fast 7 Basispunkte auf 4,90 %, die 30-jährige auf 5,30 %, nachdem die starke Einzelhandels-Kontrollgruppe die erwartete Fed-Erhöhung im Januar stützte. Der Dollar-Index stieg um 0,8 % auf den höchsten Stand seit April 2025, der Euro fiel auf ein Tief seit März 2025. Gold verlor 2,65 % auf rund 3.618 $ je Unze.\n\nIn Asien zieht der Nikkei heute früh um rund 2,7 % auf etwa 59.600 Punkte an, der Kospi um 1,7 %; Hongkong (−0,3 %) und Shanghai (−0,1 %) bleiben schwach. Australiens Arbeitsmarkt enttäuschte mit nur 17.900 neuen Stellen (erwartet 25.000), Neuseelands BIP wuchs im dritten Quartal nur um 0,3 %. Europa hat fünf Verlusttage in Folge hinter sich, der Dax liegt unter der 200-Tage-Linie.\n\nUpdate 12 Uhr: Der Dax notiert rund 1,2 % fester bei etwa 25.110 Punkten. Der Ifo-Index stieg im Dezember zum achten Mal in Folge, aber nur um 0,1 auf 90,7 Punkte und damit knapp unter Konsens; die Lage wird besser, die Erwartungen schlechter bewertet. Die endgültige Euro-Inflation für November bestätigt 3,7 % bei einer Kernrate von 2,4 %.\n\nUpdate 15 Uhr: Nach dem EZB-Entscheid notiert der Dax 1,1 % fester bei 25.098 Punkten, Siemens Energy und Infineon gewinnen je rund 5,5 %. Deutsche Börse verliert 2,5 %: Ein New Yorker Gericht ordnete an, dass Clearstream iranische Zentralbankgelder von mindestens 1,98 Mrd. $ an US-Kläger überweisen muss; Clearstream geht in Berufung, bis dahin ist die Vollstreckung ausgesetzt. US-Daten fielen gemischt aus: Erstanträge 181.000 (erwartet rund 195.000, Vierwochenschnitt so niedrig wie seit 1969 nicht), Philly-Fed-Index 2,3 (erwartet rund 10 bis 12), Baugenehmigungen −8,2 % auf 1,19 Mio.\n\nUpdate 18 Uhr: Der Dax schloss 1,42 % höher bei 25.175,51 Punkten unweit des späten Tageshochs, der MDax gewann 0,5 %. In New York eröffnete der Nasdaq Composite 2,4 % fester, der S&P 500 1,7 % und der Dow 0,8 %. Nvidia stieg um rund 8 % auf etwa 133 $: Laut Bloomberg verhandelt Anthropic mit Goldman Sachs, Apollo und Blackstone über rund 17 Mrd. $ Fremdfinanzierung für den Kauf von Nvidia-Chips; die Aktie hatte in den drei Monaten zuvor mehr als 40 % verloren.",
+        "titel": "Chip-Rally weitet sich aus: Nasdaq +3,6 %, Nvidia +10 % – Micron-Zahlen um 22:05 Uhr",
+        "text": "Nach fünf Verlusttagen hat der Dax 1,4 % fester bei 25.175 Punkten geschlossen. An der Wall Street wurde aus der Chip-Erholung am Nachmittag eine breite Rally: Gegen 17:35 Uhr lag der Nasdaq Composite 3,5 % höher bei rund 24.270 Punkten, der S&P 500 2,6 % bei rund 7.158 und der Dow 1,8 %; später weiteten die Indizes die Gewinne auf rund 3,6 %, 2,8 % und 2,0 % aus. Fast alle Sektoren stiegen, Tech und Energie führten.\n\nNvidia gewann gut 10 %, getrieben vom Bloomberg-Bericht über eine 17-Mrd.-$-Finanzierung von Anthropic für Nvidia-Chips und von der Senatsanhörung von Handelsminister Lutnick, die Anleger eher beruhigte. Micron stieg vor den Zahlen um rund 5 % und kündigte eine 25-Mrd.-$-Packaging-Fabrik in New York an; Wolfspeed sprang nach einer Entwicklungspartnerschaft mit Micron um rund 37 %, Moderna nach Studiendaten zu einer Blasenkrebs-Impfung um rund 25 %. Analysten nennen als Treiber auch überverkaufte Kurse und den großen Verfall am Freitag.\n\nGegenwind kommt von den Anleihen: Die 10-jährige US-Rendite stieg um 8 Basispunkte auf 4,98 %. Um 22:05 Uhr legt Micron die Zahlen vor (Konsens EPS 38,25 $), sie gelten als Test, ob die Erholung der Chipwerte trägt.",
         "wirkung": [
           {
-            "markt": "DAX",
-            "richtung": "steigt",
-            "warum": "Die EZB lieferte ohne neue Härte, die Chip-Rally an der Wall Street trägt Infineon und Siemens Energy; die Micron-Zahlen um 22:05 Uhr entscheiden, ob sie am Freitag hält."
+            "markt": "Halbleiter (Nvidia, Micron, SOX)",
+            "richtung": "unsicher",
+            "warum": "Micron-Ausblick über Konsens: Rally kann sich fortsetzen. Enttäuscht er, droht nach dem steilen Anstieg schnelle Gewinnmitnahme."
           },
           {
             "markt": "US-Renditen 10 J.",
             "richtung": "steigt",
-            "warum": "Mit 4,90 % und einer zu rund 80 % eingepreisten Fed-Erhöhung im Januar bleibt der Aufwärtsdruck, solange die Daten robust bleiben."
+            "warum": "Risikofreude und niedrige Erstanträge (181.000) drücken auf Anleihekurse, die Rendite nähert sich 5 %."
           },
           {
-            "markt": "US-Dollar (DXY)",
+            "markt": "Dax-Eröffnung Freitag",
             "richtung": "steigt",
-            "warum": "Die BoE-Pause schwächt das Pfund, der robuste US-Arbeitsmarkt stützt die erwartete Fed-Erhöhung im Januar."
+            "warum": "Die Wall Street hat nach Xetra-Schluss deutlich zugelegt, das dürfte den Dax mitziehen – Hexensabbat kann für Schwankungen sorgen."
           },
           {
-            "markt": "Gold",
-            "richtung": "seitwaerts",
-            "warum": "Nach dem Einbruch erholt sich Gold früh leicht (Future rund 3.680 $), steigende Realzinsen und der starke Dollar bremsen weiter."
+            "markt": "BoJ-Entscheid Nacht",
+            "richtung": "unsicher",
+            "warum": "Erhöhung auf 1,50 % ist zu rund 93 % eingepreist; ein Verzicht würde den Yen schwächen."
           }
         ],
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-weiter-auf-erholungskurs-nach-12245375",
-        "zeit": "17.12., 17:49"
+        "quelle": "Motley Fool",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/",
+        "zeit": "17.12., 18:22"
       },
       {
         "tag": "Konflikte",
-        "titel": "Tankerkrieg im Golf eskaliert: Tanker vor Dschibuti versenkt, Treffer vor Basra und Fudschaira",
-        "text": "Iran macht seine Drohung wahr, die US-Seeblockade seiner Häfen herauszufordern. Laut Orbital Risk Intelligence wurden in vier Tagen sieben Schiffe in der Straße von Hormus getroffen, in den ersten 14 Dezembertagen 15 Schiffe in Hormus und im Golf von Oman (November: 10). Am Mittwoch trafen Drohnen Tanker vor Iraks Ölhafen Basra und bei Fudschaira, ein chinesischer Supertanker wurde östlich von Ras al-Chafdschi getroffen; die Revolutionsgarden meldeten Explosionen auf vier Tankern.\n\nIm Golf von Aden sank am Nachmittag der Tanker „Lilac“ nach einem Geschosstreffer rund 33 Seemeilen nordöstlich von Dschibuti; 19 von 23 Seeleuten wurden gerettet, vier werden vermisst. Ob die Houthis verantwortlich sind, ist offen. Iranische Militärs drohten mit präventiven Schlägen gegen US-Schiffe, US-Finanzminister Bessent nannte das iranische Regime „tot“.\n\nBrent stieg am Mittwoch um rund 3 % und notiert früh bei 86,68 $ (+0,6 %); geholfen hat auch ein überraschender Abbau der US-Rohöllager um 2,1 Mio. Barrel. Das für 2027 erwartete Überangebot und reichlich LNG in Europa dämpfen die Risikoprämie bislang.\n\nAm Donnerstagmorgen meldeten die Revolutionsgarden vier brennende Tanker in der Straße von Hormus und riefen eine „neue Phase der Kontrolle“ der Meerenge aus; Reuters konnte das nicht unabhängig bestätigen. Brent stieg bis 4:39 Uhr um 2,1 % auf 87,99 $, WTI um 2 % auf 79,90 $.\n\nUpdate 15 Uhr: Die Revolutionsgarden erklärten eine „neue Phase“ ihrer Kontrolle über die Schifffahrt in Hormus und meldeten, zwei Tanker seien bei einer Umladung auf See mit abgeschalteten Transpondern östlich der Meerenge auf Minen gelaufen und in Brand geraten; Reuters konnte das nicht unabhängig prüfen.",
+        "titel": "Tankerkrieg im Golf eskaliert: mindestens acht Tanker an einem Tag getroffen",
+        "text": "Iran hat nach Angaben von Sicherheitskreisen binnen 24 Stunden mindestens acht Öltanker im Nahen Osten getroffen, so viele wie an keinem Tag seit Beginn des Kriegs mit den USA und Israel im Februar; sechs davon hatten Rohöl geladen. Drohnen trafen zwei Tanker nahe dem irakischen Ölhafen Basra, einer geriet in Brand. Mindestens zwei Schiffe wurden bei Umladungen vor Fudschaira im Golf von Oman beschädigt, ein weiterer am Donnerstagmorgen bei der Durchfahrt durch Hormus. Vor Dschibuti brannte der Tanker Lilac, 19 Menschen wurden gerettet, sieben werden vermisst; hier gelten die Huthis als mögliche Urheber.\n\nDie Revolutionsgarden erklären eine „neue Phase“ der Kontrolle über die Meerenge, Irans Militär droht mit präventiven Schlägen gegen US-Schiffe, die die Ölblockade gegen Iran durchsetzen. Die Angriffe treffen gezielt die Ausweichrouten der Golfstaaten (Fudschaira, Basra, Rotes Meer).",
         "wirkung": [
           {
             "markt": "Brent",
@@ -7925,9 +7932,9 @@
             "warum": "Ein Ölpreis über 85 $ erschwert den Notenbanken die Entwarnung am heutigen Zinstag."
           }
         ],
-        "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40454053/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns",
-        "zeit": "17.12., 05:32"
+        "quelle": "Modern Diplomacy",
+        "url": "https://moderndiplomacy.eu/2026/12/17/iran-strikes-eight-oil-tankers-in-a-single-day-raising-fears-for-global-shipping/",
+        "zeit": "17.12., 16:37"
       },
       {
         "tag": "Unternehmen",
@@ -8041,7 +8048,7 @@
     ]
   },
   "energie": {
-    "stand": "17.12. 18:03",
+    "stand": "17.12. 20:03",
     "oel": {
       "lage": "Brent notiert am Donnerstag nahe 88 $ (+2 %), WTI bei rund 80 $: Irans Revolutionsgarden erklären eine „neue Phase“ der Kontrolle über Hormus und melden zwei weitere Tanker nach Minentreffern östlich der Meerenge, dazu kam ein überraschender Abbau der US-Rohöllager um 2,1 Mio. Barrel. Das von der IEA für 2027 erwartete Überangebot und der starke Dollar bremsen die Erholung.",
       "foerderung": [
@@ -8340,6 +8347,19 @@
     "news": [
       {
         "tag": "Öl",
+        "titel": "Iran trifft binnen 24 Stunden mindestens acht Öltanker – Rekord seit Kriegsbeginn, sechs mit Rohöl beladen",
+        "warum": "Angriffe vor Basra, Fudschaira, in Hormus und vor Dschibuti zielen auf die Ausweichrouten der Golfstaaten; Iran droht zudem mit präventiven Schlägen gegen US-Blockadeschiffe.",
+        "quelle": "Modern Diplomacy",
+        "url": "https://moderndiplomacy.eu/2026/12/17/iran-strikes-eight-oil-tankers-in-a-single-day-raising-fears-for-global-shipping/",
+        "zeit": "17.12., 16:37",
+        "medien": [
+          "Reuters",
+          "Al Jazeera",
+          "Washington Times"
+        ]
+      },
+      {
+        "tag": "Öl",
         "titel": "Iran meldet zwei Tanker nach Minentreffern bei Umladung östlich von Hormus – „neue Phase“ der Kontrolle",
         "warum": "Treffer bei Ship-to-Ship-Transfers bedrohen den Ausweichweg für iranisches und anderes Öl und halten Brent nahe 88 $.",
         "quelle": "Reuters",
@@ -8409,17 +8429,6 @@
         "medien": [
           "Kyiv Independent",
           "Euronews"
-        ]
-      },
-      {
-        "tag": "Energie",
-        "titel": "Brent schließt bei 83,17 $ (−1,9 %) auf einem Viermonatstief, WTI bei 76,08 $",
-        "warum": "Wachstumssorgen, ein starker Dollar, die erwartete Januar-Erhöhung der Fed und das für 2027 erwartete Überangebot wiegen schwerer als neue Tankertreffer bei Hormus.",
-        "quelle": "The Nation (Thailand)",
-        "url": "https://www.nationthailand.com/news/world/40074689",
-        "zeit": "16.12., 01:11",
-        "medien": [
-          "Reuters"
         ]
       }
     ]
