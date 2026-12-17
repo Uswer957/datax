@@ -1,14 +1,40 @@
 {
-  "aktualisiert": "17.12.2026, 12:03 Uhr",
+  "aktualisiert": "17.12.2026, 15:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
+        "tag": "Geldpolitik",
+        "titel": "Bank of England hält Leitzins überraschend bei 4 % – 5:4-Abstimmung, Erhöhung im Februar möglich",
+        "warum": "Der Markt hatte zu rund 80 % mit einer Erhöhung gerechnet; das Pfund fällt, kurze Gilt-Renditen sinken.",
+        "quelle": "Euronews",
+        "url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
+        "zeit": "17.12., 13:45",
+        "medien": [
+          "Euronews",
+          "Reuters",
+          "CNBC"
+        ]
+      },
+      {
+        "tag": "Geldpolitik",
+        "titel": "EZB erhöht Einlagensatz zum dritten Mal in diesem Jahr auf 2,75 % – Inflationsprognose 2027 auf 3,1 %",
+        "warum": "Die höheren Projektionen halten eine weitere Erhöhung im Frühjahr offen, einen Zinspfad gibt die EZB nicht vor.",
+        "quelle": "ZDFheute",
+        "url": "https://zdfheute.de/wirtschaft/ezb-leitzins-anhebung-100.html",
+        "zeit": "17.12., 14:19",
+        "medien": [
+          "ZDFheute",
+          "Reuters",
+          "CNBC"
+        ]
+      },
+      {
         "tag": "Märkte",
-        "titel": "Dax klettert mittags um 1,2 % auf rund 25.110 Punkte – Infineon +5,6 %, Siemens Energy +5,3 % vor dem EZB-Entscheid",
-        "warum": "Die Chip-Rally aus den USA und Asien trägt den Markt zurück über 25.000 Punkte; Tech- und Halbleiterwerte im MDax steigen um bis zu 8 %.",
+        "titel": "Dax hält nach EZB-Entscheid 1,1 % Plus bei 25.098 Punkten – Siemens Energy und Infineon je +5,5 %",
+        "warum": "Die Chip-Rally trägt den Markt über 25.000 Punkte, die Zinserhöhung war vollständig erwartet.",
         "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/aktien-frankfurt-dax-ueber-25-000-punkte-starke-tech-werte-12244700",
-        "zeit": "17.12., 11:50",
+        "url": "https://www.ariva.de/news/aktien-frankfurt-dax-weiter-auf-erholungskurs-nach-12245035",
+        "zeit": "17.12., 14:43",
         "medien": [
           "dpa"
         ]
@@ -27,13 +53,14 @@
         ]
       },
       {
-        "tag": "Konjunktur",
-        "titel": "Ifo-Geschäftsklima steigt nur leicht auf 90,7 Punkte – Erwartungen trüben sich ein, Handel klagt über schwaches Weihnachtsgeschäft",
-        "warum": "Achter Anstieg in Folge, aber unter Konsens 90,8: Fuest nennt die Erholung zum Jahresende „verhalten“, die LBBW spricht von einer „Nullnummer“.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/roundup-deutschland-ifo-geschaeftsklima-verbessert-sich-12244628",
-        "zeit": "17.12., 10:59",
+        "tag": "Unternehmen",
+        "titel": "US-Gericht verlangt von Clearstream Herausgabe von 1,98 Mrd. $ an Iran-Geldern – Deutsche Börse −2,5 %",
+        "warum": "Clearstream geht in Berufung und sieht keinen Bedarf für eine Rückstellung, die Vollstreckung ist bis dahin ausgesetzt.",
+        "quelle": "Reuters",
+        "url": "https://www.onvista.de/news/2026/12-17-schlappe-fuer-clearstream-im-iran-streit-vor-us-gericht-0-20-26593676",
+        "zeit": "17.12., 09:10",
         "medien": [
+          "Reuters",
           "dpa"
         ]
       },
@@ -61,44 +88,6 @@
           "Reuters",
           "Bloomberg",
           "CNBC"
-        ]
-      },
-      {
-        "tag": "Geldpolitik",
-        "titel": "EU-Gipfel bestimmt Pablo Hernández de Cos ab Februar zum EZB-Präsidenten – Brunnermeier und Boone ins Direktorium",
-        "warum": "Der Wechsel kommt mitten im Zinserhöhungszyklus; heute um 14:15 Uhr entscheidet noch Lagarde.",
-        "quelle": "Axios",
-        "url": "https://www.axios.com/2026/12/16/ecb-president-hernandez-de-cos-lagarde",
-        "zeit": "17.12., 00:32",
-        "medien": [
-          "Axios",
-          "Reuters",
-          "Bloomberg"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "Jabil springt um 19 %: Umsatz +51 %, Jahresziel auf 50,4 Mrd. $ angehoben, KI-Umsatz soll auf 27,6 Mrd. $ steigen",
-        "warum": "Der Auftragsfertiger liefert einen harten Beleg für anhaltende KI-Investitionen – Rückenwind für Micron heute Abend.",
-        "quelle": "Motley Fool",
-        "url": "https://www.fool.com/investing/2026/12/16/why-jabil-rocketed-over-20-today/",
-        "zeit": "16.12.",
-        "medien": [
-          "Reuters",
-          "CNBC",
-          "Bloomberg"
-        ]
-      },
-      {
-        "tag": "Autos",
-        "titel": "US-Senat beschließt einstimmig Verbot chinesischer Autos für mindestens 15 Jahre – Ausnahme schützt Mercedes-Benz",
-        "warum": "Das Repräsentantenhaus muss erneut abstimmen; chinesischen Herstellern bleibt der US-Markt dauerhaft verschlossen.",
-        "quelle": "Forbes",
-        "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/16/senate-passes-sweeping-ban-on-chinese-cars-ahead-of-house-vote/",
-        "zeit": "17.12., 01:58",
-        "medien": [
-          "Forbes",
-          "Reuters"
         ]
       }
     ],
@@ -305,7 +294,7 @@
       ]
     },
     "notenbanken": {
-      "stand": "Markterwartung 17.12., 05:13 Uhr",
+      "stand": "Markterwartung 17.12., 15:00 Uhr",
       "banken": [
         {
           "kuerzel": "Fed",
@@ -329,40 +318,40 @@
         {
           "kuerzel": "EZB",
           "name": "Europäische Zentralbank",
-          "zins": "Einlagensatz 2,50 %",
-          "termin": "2026-12-17T14:15:00+01:00",
+          "zins": "Einlagensatz 2,75 %",
+          "termin": "2027-02-04T14:15:00+01:00",
           "szenarien": [
             {
-              "was": "+25 bp",
-              "p": 91
+              "was": "+25 bp (bis März)",
+              "p": 70
             },
             {
               "was": "Halten",
-              "p": 9
+              "p": 30
             }
           ],
-          "notiz": "Entscheidung heute 14:15 Uhr mit neuen Projektionen: Erwartet wird +25 bp auf 2,75 %, die Inflationsprognose 2027 dürfte auf 2,9 % steigen (Danske Bank). Am Vorabend bestimmte der EU-Gipfel Pablo Hernández de Cos ab Februar zum Lagarde-Nachfolger.",
-          "quelle": "Danske Bank (Konsens und Marktpreise), 10.12.",
-          "url": "https://www.actionforex.com/contributors/fundamental-analysis/663735-ecb-preview-hiking-home-for-christmas/"
+          "notiz": "Am 17.12. +25 bp auf 2,75 %, Inflationsprognose 2026/2027 je 3,1 %, kein Zinspfad. Märkte sahen vor der Sitzung rund 70 % für eine weitere Erhöhung bis März; eine eigene Februar-Wahrscheinlichkeit war nicht belegt. Ab Februar leitet Hernández de Cos die EZB.",
+          "quelle": "Geldmarkt laut Reuters, 17.12.",
+          "url": "https://whtc.com/2026/12/17/markets-price-in-two-ecb-hikes-by-march-easing-after-summer/"
         },
         {
           "kuerzel": "BoE",
           "name": "Bank of England",
           "zins": "Bank Rate 4,00 %",
-          "termin": "2026-12-17T13:00:00+01:00",
+          "termin": "2027-02-04T13:00:00+01:00",
           "szenarien": [
             {
               "was": "+25 bp",
-              "p": 80
+              "p": 60
             },
             {
               "was": "Halten",
-              "p": 20
+              "p": 40
             }
           ],
-          "notiz": "Entscheidung heute 13:00 Uhr. Nach der schwächeren Inflation (3,6 %, Kern 2,8 %) und dem Einbruch des Einkaufsmanagerindex auf 50,5 sank die eingepreiste Erhöhungswahrscheinlichkeit von rund 89 % auf etwa 80 %; im Fokus steht die Abstimmung.",
-          "quelle": "Geldmarkt laut FX Broker Trust, 16.12.",
-          "url": "https://www.fxbrokertrust.com/insights/uk-inflation-holds-at-36-in-november-boe-hike-bets-pared"
+          "notiz": "Am 17.12. überraschend gehalten (5:4 Stimmen, Bailey für Pause, vier Mitglieder für +25 bp); die BoE hält eine Erhöhung im Februar für möglich, Futures preisen sie zu rund 60 % ein.",
+          "quelle": "Futures laut Reuters, 17.12.",
+          "url": "https://wkzo.com/2026/12/17/bank-of-england-wrong-foots-investors-by-holding-rates-but-could-move-in-february/"
         },
         {
           "kuerzel": "BoJ",
@@ -387,7 +376,7 @@
       ]
     },
     "kalender": {
-      "stand": "17.12., 12:03 Uhr",
+      "stand": "17.12., 15:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-16T08:00:00+01:00",
@@ -484,8 +473,9 @@
           "was": "Bank of England: Zinsentscheid",
           "prognose": "+25 bp auf 4,25 % (Markt ca. 80 %)",
           "vorher": "4,00 %",
-          "ist": null,
-          "lesart": "Reuters-Umfrage: knappe Mehrheit erwartet +25 bp auf 4,25 %; BofA rechnet mit 5:4-Votum."
+          "ist": "Halten bei 4,00 %",
+          "lesart": "Überraschende Pause mit 5:4 Stimmen; die BoE hält eine Erhöhung im Februar für möglich (Futures rund 60 %), das Pfund fällt.",
+          "abweichung": "tiefer"
         },
         {
           "zeit": "2026-12-17T14:15:00+01:00",
@@ -494,8 +484,9 @@
           "was": "EZB: Zinsentscheid mit Projektionen",
           "prognose": "+25 bp auf 2,75 % (Einlagensatz)",
           "vorher": "2,50 %",
-          "ist": null,
-          "lesart": "Alle 73 Ökonomen der Reuters-Umfrage erwarten +25 bp; Ausblick auf März entscheidend."
+          "ist": "+25 bp auf 2,75 %",
+          "lesart": "Wie erwartet; Inflationsprognose 2026 und 2027 je 3,1 %, kein Zinspfad vorgegeben – eine weitere Erhöhung im Frühjahr bleibt offen.",
+          "abweichung": "gleich"
         },
         {
           "zeit": "2026-12-17T14:30:00+01:00",
@@ -504,7 +495,9 @@
           "was": "Philly-Fed-Index Dez. und Erstanträge",
           "prognose": "10,0 / 190.000",
           "vorher": "6,3 / 193.000",
-          "ist": null
+          "ist": "2,3 / 181.000",
+          "abweichung": "tiefer",
+          "lesart": "Erstanträge so niedrig wie seit Jahrzehnten nicht (Vierwochenschnitt 187.000), die Industriestimmung in Philadelphia schwächer als erwartet – der Arbeitsmarkt stützt die Fed-Erhöhung im Januar."
         },
         {
           "zeit": "2026-12-17T14:30:00+01:00",
@@ -513,7 +506,9 @@
           "was": "Baubeginne und Baugenehmigungen Nov.",
           "prognose": null,
           "vorher": null,
-          "ist": null
+          "ist": "Genehmigungen 1,19 Mio. (−8,2 %)",
+          "abweichung": "tiefer",
+          "lesart": "Baugenehmigungen auf dem tiefsten Stand seit April 2020 (erwartet 1,31 Mio.) – die hohen Hypothekenzinsen bremsen den Wohnungsbau."
         },
         {
           "zeit": "2026-12-18T00:30:00+01:00",
@@ -627,7 +622,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "17.12., 12:03 Uhr",
+      "stand": "17.12., 15:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-16T22:05:00+01:00",
@@ -667,9 +662,9 @@
           "wichtig": 1,
           "was": "Cintas: Zahlen Q2 GJ 2027",
           "prognose": null,
-          "vorher": null,
-          "ist": null,
-          "lesart": "Die Übernahme von UniFirst wird von der Kartellbehörde beklagt."
+          "vorher": "EPS 1,21 $",
+          "ist": "EPS 1,36 $",
+          "lesart": "Umsatz +9,5 % auf 3,07 Mrd. $, bereinigt 1,41 $ je Aktie; Jahresziele für Umsatz und Gewinn angehoben."
         },
         {
           "zeit": "2026-12-17T12:30:00+01:00",
@@ -679,8 +674,9 @@
           "was": "Accenture: Zahlen Q1 GJ 2027",
           "prognose": "EPS 3,95 $",
           "vorher": null,
-          "ist": null,
-          "lesart": "Test, ob KI die IT-Beratung belastet oder belebt."
+          "ist": "EPS 4,06 $",
+          "lesart": "Umsatz 19,44 Mrd. $ (+4 %), Neuaufträge 21,45 Mrd. $; Jahres-EPS-Spanne nur wegen des Dollars auf 14,11–14,53 $ gesenkt, sonst bestätigt.",
+          "abweichung": "hoeher"
         },
         {
           "zeit": "2026-12-17T13:00:00+01:00",
@@ -689,7 +685,8 @@
           "was": "General Mills: Zahlen Q2 GJ 2027",
           "prognose": null,
           "vorher": null,
-          "ist": null
+          "ist": "EPS 1,06 $ (bereinigt)",
+          "lesart": "Umsatz 4,66 Mrd. $ unter Erwartung (4,71 Mrd. $), Jahresausblick bestätigt."
         },
         {
           "zeit": "2026-12-17T22:05:00+01:00",
@@ -4327,6 +4324,55 @@
       "lage": "Die Chip-Rally an der Wall Street (S&P 500 +1,2 %, Halbleiterindex +6 %) steht gegen steigende Renditen (10 J. 4,90 %), einen Dollar auf dem Hoch seit April 2025 und neue Tankerangriffe im Golf. Heute entscheiden BoE und EZB, abends berichten Micron und Nike – nach fünf Verlusttagen in Europa ist das der Test, ob die Erholung trägt.",
       "meldungen": [
         {
+          "tag": "Konjunktur",
+          "titel": "Ifo-Geschäftsklima steigt nur leicht auf 90,7 Punkte – Erwartungen trüben sich ein, Handel klagt über schwaches Weihnachtsgeschäft",
+          "warum": "Achter Anstieg in Folge, aber unter Konsens 90,8: Fuest nennt die Erholung zum Jahresende „verhalten“, die LBBW spricht von einer „Nullnummer“.",
+          "quelle": "dpa-AFX",
+          "url": "https://www.ariva.de/news/roundup-deutschland-ifo-geschaeftsklima-verbessert-sich-12244628",
+          "zeit": "17.12., 10:59",
+          "medien": [
+            "dpa"
+          ]
+        },
+        {
+          "tag": "Geldpolitik",
+          "titel": "EU-Gipfel bestimmt Pablo Hernández de Cos ab Februar zum EZB-Präsidenten – Brunnermeier und Boone ins Direktorium",
+          "warum": "Der Wechsel kommt mitten im Zinserhöhungszyklus; heute um 14:15 Uhr entscheidet noch Lagarde.",
+          "quelle": "Axios",
+          "url": "https://www.axios.com/2026/12/16/ecb-president-hernandez-de-cos-lagarde",
+          "zeit": "17.12., 00:32",
+          "medien": [
+            "Axios",
+            "Reuters",
+            "Bloomberg"
+          ]
+        },
+        {
+          "tag": "Unternehmen",
+          "titel": "Jabil springt um 19 %: Umsatz +51 %, Jahresziel auf 50,4 Mrd. $ angehoben, KI-Umsatz soll auf 27,6 Mrd. $ steigen",
+          "warum": "Der Auftragsfertiger liefert einen harten Beleg für anhaltende KI-Investitionen – Rückenwind für Micron heute Abend.",
+          "quelle": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/16/why-jabil-rocketed-over-20-today/",
+          "zeit": "16.12.",
+          "medien": [
+            "Reuters",
+            "CNBC",
+            "Bloomberg"
+          ]
+        },
+        {
+          "tag": "Autos",
+          "titel": "US-Senat beschließt einstimmig Verbot chinesischer Autos für mindestens 15 Jahre – Ausnahme schützt Mercedes-Benz",
+          "warum": "Das Repräsentantenhaus muss erneut abstimmen; chinesischen Herstellern bleibt der US-Markt dauerhaft verschlossen.",
+          "quelle": "Forbes",
+          "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/16/senate-passes-sweeping-ban-on-chinese-cars-ahead-of-house-vote/",
+          "zeit": "17.12., 01:58",
+          "medien": [
+            "Forbes",
+            "Reuters"
+          ]
+        },
+        {
           "tag": "Märkte",
           "titel": "Dax schließt 1,3 % tiefer bei 24.823 Punkten unter der 200-Tage-Linie – MDax −1,0 %, KI-Zweifel, Zinsen und schwache Einkaufsmanager belasten",
           "warum": "Der Bruch der 200-Tage-Linie ist ein charttechnisches Warnsignal, das am Tag vor EZB- und BoE-Erhöhung weitere Verkäufe auslösen kann.",
@@ -4372,54 +4418,6 @@
             "investingLive",
             "Reuters",
             "FXStreet"
-          ]
-        },
-        {
-          "tag": "Tech",
-          "titel": "Nvidia stoppt laut Reuters Lieferungen mehrerer exportkonformer KI-Chips nach China – Aktie −3,5 %, nachbörslich weiter im Minus",
-          "warum": "Auch Chips, die Washington nicht verboten hat, gehen vorerst nicht mehr nach China; das trifft einen Milliarden-Auftragsbestand und verschärft den KI-Abverkauf.",
-          "quelle": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
-          "zeit": "15.12.",
-          "medien": [
-            "CNBC",
-            "Reuters"
-          ]
-        },
-        {
-          "tag": "Börse",
-          "titel": "Wall Street schließt tief im Minus: Dow −786 Punkte (−1,6 %) auf 47.713, S&P 500 −1,3 %, Nasdaq −0,9 % – Dow und Nasdaq liegen 2026 jetzt im Minus",
-          "warum": "Der heiße Kern der Erzeugerpreise und Zweifel an der Rendite der KI-Milliarden drücken die Kurse; Oracles Zahlen-Rally (+9,9 %) reicht nicht, der S&P 500 hält 2026 nur noch +0,7 %.",
-          "quelle": "AP",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
-          "zeit": "15.12., 22:16",
-          "medien": [
-            "AP",
-            "Reuters"
-          ]
-        },
-        {
-          "tag": "Börse",
-          "titel": "Wall Street dreht ins Minus: Dow −0,8 %, S&P 500 −0,2 % – nur die Nasdaq (+0,4 %) hält sich, Oracle +9,8 %",
-          "warum": "Der kräftige Kernanstieg der Erzeugerpreise nährt Zinssorgen und überlagert den Oracle-Optimismus; Cloudflares 8,6-Mrd.-$-KI-Partnerschaft stützt Tech nur teilweise.",
-          "quelle": "Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/",
-          "zeit": "15.12., 17:58",
-          "medien": [
-            "Bloomberg",
-            "Reuters"
-          ]
-        },
-        {
-          "tag": "Energie",
-          "titel": "Brent fällt auf 83,80 $ (−1,2 %) und damit auf den tiefsten Stand seit Anfang August – WTI bei 76,96 $",
-          "warum": "Die IEA erwartet für 2027 ein Überangebot von 2,5 Mio. Barrel pro Tag; Tankerangriffe bei Hormus bringen keine Risikoprämie zurück, Trendfolgefonds sind erstmals seit Juli netto short.",
-          "quelle": "Invezz",
-          "url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/",
-          "zeit": "15.12., 12:29",
-          "medien": [
-            "Invezz",
-            "dpa"
           ]
         }
       ]
@@ -7013,7 +7011,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 17.12., 12:03 Uhr",
+    "stand": "Stand 17.12., 15:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7219,6 +7217,16 @@
         "lage": "Iran fordert die US-Seeblockade seiner Häfen mit einer Serie von Angriffen heraus: Sieben Schiffe wurden in vier Tagen in Hormus getroffen, am 16.12. Tanker vor Basra, bei Fudschaira und östlich von Ras al-Chafdschi; vor Dschibuti sank der Tanker „Lilac“. Teheran droht mit präventiven Schlägen gegen US-Schiffe, US-Finanzminister Bessent nennt das Regime „tot“.",
         "meldungen": [
           {
+            "titel": "Revolutionsgarden erklären „neue Phase“ in Hormus: zwei Tanker laufen bei Umladung östlich der Meerenge auf Minen",
+            "warum": "Iran beansprucht die Kontrolle über den Schiffsverkehr auch außerhalb der Meerenge und trifft gezielt Umladungen, mit denen die US-Blockade umgangen werden soll.",
+            "quelle": "Reuters",
+            "url": "https://theprint.in/world/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase/3129458/",
+            "zeit": "17.12., 13:00",
+            "medien": [
+              "Reuters"
+            ]
+          },
+          {
             "titel": "Irans Marine: Tanker gerät nach Minentreffer östlich der Straße von Hormus in Brand",
             "warum": "Neben Drohnen- und Raketenangriffen setzt Iran offenbar auch Seeminen ein – das trifft gerade den Verkehr außerhalb der Meerenge, den die US-Eskorten sichern sollen.",
             "quelle": "Reuters",
@@ -7260,17 +7268,6 @@
             "medien": [
               "Gulf News",
               "Fox News"
-            ]
-          },
-          {
-            "tag": "Hormus",
-            "titel": "Iran will die US-Seeblockade herausfordern – zwei Tanker bei Hormus getroffen, darunter ein katarischer Gastanker; Drohnentreffer auch vor Basra",
-            "warum": "Die Angriffe auf die Schifffahrt halten an, während Saudi-Arabien eine Houthi-Rakete und drei Drohnen über Riad abfing; Trump verteidigte den Krieg beim G20 als „kleinen Preis“.",
-            "quelle": "Gulf News",
-            "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
-            "zeit": "16.12., 03:49",
-            "medien": [
-              "ABC News"
             ]
           }
         ]
@@ -7779,31 +7776,31 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "17.12., 12:03 Uhr",
+    "stand": "17.12., 15:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
-        "text": "Heute ist Notenbank-Tag: Die BoE (13:00 Uhr) soll laut Geldmarkt zu rund 80 % auf 4,25 % erhöhen, die EZB (14:15 Uhr, Pressekonferenz 14:45 Uhr) den Einlagensatz auf 2,75 % – mit neuen Projektionen, die Inflation 2027 dürfte auf 2,9 % angehoben werden; in der Nacht zu Freitag folgt die BoJ.",
-        "quelle": "Danske Bank",
-        "url": "https://www.actionforex.com/contributors/fundamental-analysis/663735-ecb-preview-hiking-home-for-christmas/"
+        "text": "Die Bank of England überrascht und hält den Leitzins bei 4,00 % (5:4 Stimmen, eingepreist war zu rund 80 % eine Erhöhung), das Pfund fällt; die EZB erhöht den Einlagensatz wie erwartet auf 2,75 % und hebt die Inflationsprognose für 2026 und 2027 auf je 3,1 % – in der Nacht zu Freitag (ca. 04:00 Uhr) folgt die BoJ, erwartet wird 1,50 %.",
+        "quelle": "ZDFheute",
+        "url": "https://zdfheute.de/wirtschaft/ezb-leitzins-anhebung-100.html"
       },
       {
         "tag": "Märkte",
-        "text": "Der Dax steigt bis mittags um 1,2 % auf rund 25.110 Punkte, getragen von Chipwerten (Infineon +5,6 %, Siemens Energy +5,3 %); der Ifo-Index stieg nur leicht auf 90,7 Punkte (Konsens 90,8), die Euro-Inflation für November ist mit 3,7 % bestätigt.",
+        "text": "Der Dax hält nach dem EZB-Entscheid rund 1,1 % Plus bei 25.098 Punkten (Siemens Energy und Infineon je +5,5 %), Deutsche Börse fällt um 2,5 % nach einer US-Gerichtsanordnung zu Iran-Geldern bei Clearstream; in den USA sanken die Erstanträge auf 181.000, der Philly-Fed-Index enttäuschte mit 2,3 Punkten.",
         "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/aktien-frankfurt-dax-ueber-25-000-punkte-starke-tech-werte-12244700"
+        "url": "https://www.ariva.de/news/aktien-frankfurt-dax-weiter-auf-erholungskurs-nach-12245035"
       },
       {
         "tag": "Konflikte",
-        "text": "Iran weitet den Tankerkrieg aus: sieben Schiffe in vier Tagen getroffen, vor Dschibuti sank der Tanker „Lilac“, am Donnerstag meldet Irans Marine einen weiteren Tanker in Brand nach Minentreffer östlich von Hormus – Brent hält sich mittags bei rund 87,5 $ (+1,5 $).",
+        "text": "Irans Revolutionsgarden erklären eine „neue Phase“ der Kontrolle über Hormus und melden zwei Tanker, die bei einer Umladung östlich der Meerenge auf Minen liefen; zuvor waren in vier Tagen sieben Schiffe getroffen worden – Brent notiert nahe 88 $.",
         "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40454053/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns"
+        "url": "https://theprint.in/world/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase/3129458/"
       },
       {
         "tag": "Unternehmen",
-        "text": "Heute Abend berichten Micron (22:00 Uhr, Konsens EPS rund 38 $) und Nike (22:15 Uhr); Lennar fiel nachbörslich um 9 %, weil der Gewinn je Aktie mit 0,79 $ nur gut halb so hoch ausfiel wie erwartet (1,43 $).",
-        "quelle": "Investing.com",
-        "url": "https://uk.investing.com/news/earnings/lennar-stock-drops-9-after-q4-earnings-and-revenue-miss-5040606"
+        "text": "Heute Abend berichten Micron (22:05 Uhr, Konsens EPS 38,25 $) und Nike (22:15 Uhr); Accenture verdiente 4,06 $ je Aktie (Konsens 3,95 $) und bestätigte den Ausblick ohne Währungseffekte, Cintas hob die Jahresziele an.",
+        "quelle": "Accenture",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
       },
       {
         "tag": "Politik",
@@ -7815,23 +7812,23 @@
     "details": [
       {
         "tag": "Zinsen",
-        "titel": "Super-Donnerstag: BoE und EZB vor Erhöhungen, BoJ in der Nacht",
-        "text": "Die Bank of England entscheidet um 13:00 Uhr. Nach der etwas schwächeren Inflation vom Mittwoch (3,6 % statt 3,7 %, Kernrate 2,8 %) preist der Geldmarkt eine Erhöhung um 25 Basispunkte auf 4,25 % nur noch zu rund 80 % ein, vorher waren es knapp 90 %. Entscheidend ist die Abstimmung im MPC: Eine knappe Mehrheit würde signalisieren, dass der Zyklus endet; dazu kam ein eingebrochener Einkaufsmanagerindex (50,5).\n\nUm 14:15 Uhr folgt die EZB. Konsens und Marktpreise erwarten eine Anhebung des Einlagensatzes um 25 Basispunkte auf 2,75 %. Laut Danske Bank dürfte die Inflationsprognose für 2027 von 2,5 % auf 2,9 % steigen, die Wachstumsprognose für 2026 leicht auf 1,1 %. Lagarde wird voraussichtlich alle Optionen offenhalten; ihr Nachfolger Hernández de Cos übernimmt im Februar.\n\nIn der Nacht zu Freitag (ca. 04:00 Uhr) entscheidet die Bank of Japan, erwartet wird eine Erhöhung auf 1,50 %. Der Yen hatte am Mittwoch mit 162,25 je Dollar den schwächsten Stand seit Juli erreicht, was den Druck auf die BoJ erhöht.",
+        "titel": "BoE überrascht mit Pause, EZB erhöht auf 2,75 % – BoJ in der Nacht",
+        "text": "Die Bank of England hat den Leitzins entgegen den Erwartungen bei 4,00 % belassen. Im geldpolitischen Ausschuss stimmten fünf Mitglieder für eine Pause, darunter Gouverneur Bailey, vier für eine Erhöhung auf 4,25 %. Der Markt hatte zuvor rund 80 % für eine Erhöhung eingepreist. Zugleich hält die BoE eine Erhöhung „schon im Februar“ für möglich; Futures sehen dafür nun rund 60 %. Das Pfund verlor mehr als einen halben Cent zum Dollar, die zweijährige Gilt-Rendite fiel um rund 5 Basispunkte.\n\nDie EZB erhöhte den Einlagensatz zum dritten Mal in diesem Jahr um 25 Basispunkte auf 2,75 % (Hauptrefinanzierungssatz 2,90 %). Die Inflationsprognose steigt für 2026 und 2027 auf jeweils 3,1 % (September: 3,0 % und 2,5 %), vor allem wegen anhaltend hoher Energiepreise. Einen Zinspfad gab die EZB nicht vor, die Risiken für die Inflation seien „ausgewogener“ geworden. Vor der Sitzung preisten Märkte eine weitere Erhöhung bis März zu rund 70 % ein; es war Lagardes letzte Sitzung vor der Übergabe an Hernández de Cos.\n\nIn der Nacht zu Freitag (ca. 04:00 Uhr) entscheidet die Bank of Japan, erwartet wird eine Erhöhung auf 1,50 %. Der Yen hatte am Mittwoch mit 162,25 je Dollar den schwächsten Stand seit Juli erreicht.",
         "wirkung": [
+          {
+            "markt": "GBP/USD",
+            "richtung": "faellt",
+            "warum": "Die überraschende Pause verringert den Zinsvorteil des Pfunds; nur ein klares Februar-Signal in den nächsten Daten würde es stützen."
+          },
           {
             "markt": "EUR/USD",
             "richtung": "unsicher",
-            "warum": "Erhöhung mit falkenhaften Projektionen stützt den Euro nach dem Fall auf ein Tief seit März 2025. Signalisiert Lagarde ein Ende der Erhöhungen: weiterer Druck."
+            "warum": "Die höheren Inflationsprognosen halten weitere Erhöhungen offen und stützen den Euro. Spricht Lagarde in der Pressekonferenz von einem Zinsgipfel: weiterer Druck Richtung Jahrestief."
           },
           {
             "markt": "Bund-Rendite 10 J.",
-            "richtung": "unsicher",
-            "warum": "Höhere Inflationsprognose 2027: Renditen steigen. Betont die EZB Wachstumsrisiken nach den schwachen Einkaufsmanagern: leichte Entspannung."
-          },
-          {
-            "markt": "GBP/USD",
-            "richtung": "unsicher",
-            "warum": "Bleibt die BoE bei 4,00 % oder fällt die Abstimmung knapp aus, dürfte das Pfund von seinem 20-Monats-Tief (rund 1,28) weiter fallen; eine klare Mehrheit stützt es."
+            "richtung": "steigt",
+            "warum": "Inflation 2027 bei 3,1 % statt 2,5 % spricht gegen baldige Senkungen und hält die Renditen hoch."
           },
           {
             "markt": "USD/JPY",
@@ -7839,19 +7836,19 @@
             "warum": "Eine BoJ-Erhöhung auf 1,50 % verringert den Zinsabstand zu den USA leicht und dürfte den Yen von seinem Jahrestief stützen."
           }
         ],
-        "quelle": "Danske Bank",
-        "url": "https://www.actionforex.com/contributors/fundamental-analysis/663735-ecb-preview-hiking-home-for-christmas/",
-        "zeit": "10.12., 15:26"
+        "quelle": "ZDFheute",
+        "url": "https://zdfheute.de/wirtschaft/ezb-leitzins-anhebung-100.html",
+        "zeit": "17.12., 14:19"
       },
       {
         "tag": "Märkte",
         "titel": "Chip-Rally an der Wall Street – Dollar auf Hoch seit April 2025, Gold mit größtem Tagesverlust seit November",
-        "text": "Der S&P 500 schloss am Mittwoch 1,2 % höher bei 6.974,08 Punkten, die Nasdaq stieg um 1,5 % auf 23.448,50, der Dow um 0,4 % auf 47.916,42. Der Philadelphia-Halbleiterindex legte rund 6 % zu: AMD +9,3 %, Micron +7,8 %, Nvidia +3,4 % auf 123,28 $. Auslöser war die chinesische Darstellung, Trump sei bereit, mehr Chips nach China zu liefern; dazu kam Jabil mit +19 % nach angehobenem KI-Umsatzziel.\n\nZugleich stiegen die Renditen: Die 10-jährige US-Anleihe kletterte um fast 7 Basispunkte auf 4,90 %, die 30-jährige auf 5,30 %, nachdem die starke Einzelhandels-Kontrollgruppe die erwartete Fed-Erhöhung im Januar stützte. Der Dollar-Index stieg um 0,8 % auf den höchsten Stand seit April 2025, der Euro fiel auf ein Tief seit März 2025. Gold verlor 2,65 % auf rund 3.618 $ je Unze.\n\nIn Asien zieht der Nikkei heute früh um rund 2,7 % auf etwa 59.600 Punkte an, der Kospi um 1,7 %; Hongkong (−0,3 %) und Shanghai (−0,1 %) bleiben schwach. Australiens Arbeitsmarkt enttäuschte mit nur 17.900 neuen Stellen (erwartet 25.000), Neuseelands BIP wuchs im dritten Quartal nur um 0,3 %. Europa hat fünf Verlusttage in Folge hinter sich, der Dax liegt unter der 200-Tage-Linie.\n\nUpdate 12 Uhr: Der Dax notiert rund 1,2 % fester bei etwa 25.110 Punkten. Der Ifo-Index stieg im Dezember zum achten Mal in Folge, aber nur um 0,1 auf 90,7 Punkte und damit knapp unter Konsens; die Lage wird besser, die Erwartungen schlechter bewertet. Die endgültige Euro-Inflation für November bestätigt 3,7 % bei einer Kernrate von 2,4 %.",
+        "text": "Der S&P 500 schloss am Mittwoch 1,2 % höher bei 6.974,08 Punkten, die Nasdaq stieg um 1,5 % auf 23.448,50, der Dow um 0,4 % auf 47.916,42. Der Philadelphia-Halbleiterindex legte rund 6 % zu: AMD +9,3 %, Micron +7,8 %, Nvidia +3,4 % auf 123,28 $. Auslöser war die chinesische Darstellung, Trump sei bereit, mehr Chips nach China zu liefern; dazu kam Jabil mit +19 % nach angehobenem KI-Umsatzziel.\n\nZugleich stiegen die Renditen: Die 10-jährige US-Anleihe kletterte um fast 7 Basispunkte auf 4,90 %, die 30-jährige auf 5,30 %, nachdem die starke Einzelhandels-Kontrollgruppe die erwartete Fed-Erhöhung im Januar stützte. Der Dollar-Index stieg um 0,8 % auf den höchsten Stand seit April 2025, der Euro fiel auf ein Tief seit März 2025. Gold verlor 2,65 % auf rund 3.618 $ je Unze.\n\nIn Asien zieht der Nikkei heute früh um rund 2,7 % auf etwa 59.600 Punkte an, der Kospi um 1,7 %; Hongkong (−0,3 %) und Shanghai (−0,1 %) bleiben schwach. Australiens Arbeitsmarkt enttäuschte mit nur 17.900 neuen Stellen (erwartet 25.000), Neuseelands BIP wuchs im dritten Quartal nur um 0,3 %. Europa hat fünf Verlusttage in Folge hinter sich, der Dax liegt unter der 200-Tage-Linie.\n\nUpdate 12 Uhr: Der Dax notiert rund 1,2 % fester bei etwa 25.110 Punkten. Der Ifo-Index stieg im Dezember zum achten Mal in Folge, aber nur um 0,1 auf 90,7 Punkte und damit knapp unter Konsens; die Lage wird besser, die Erwartungen schlechter bewertet. Die endgültige Euro-Inflation für November bestätigt 3,7 % bei einer Kernrate von 2,4 %.\n\nUpdate 15 Uhr: Nach dem EZB-Entscheid notiert der Dax 1,1 % fester bei 25.098 Punkten, Siemens Energy und Infineon gewinnen je rund 5,5 %. Deutsche Börse verliert 2,5 %: Ein New Yorker Gericht ordnete an, dass Clearstream iranische Zentralbankgelder von mindestens 1,98 Mrd. $ an US-Kläger überweisen muss; Clearstream geht in Berufung, bis dahin ist die Vollstreckung ausgesetzt. US-Daten fielen gemischt aus: Erstanträge 181.000 (erwartet rund 195.000, Vierwochenschnitt so niedrig wie seit 1969 nicht), Philly-Fed-Index 2,3 (erwartet rund 10 bis 12), Baugenehmigungen −8,2 % auf 1,19 Mio.",
         "wirkung": [
           {
             "markt": "DAX",
             "richtung": "steigt",
-            "warum": "Die Erholung der Chipwerte in New York und Asien dürfte Infineon und Co. zur Eröffnung stützen; vor EZB und BoE bleibt das Plus aber wohl begrenzt."
+            "warum": "Die EZB lieferte wie erwartet ohne neue Härte; Chipwerte tragen den Markt vor den Micron-Zahlen am Abend."
           },
           {
             "markt": "US-Renditen 10 J.",
@@ -7860,8 +7857,8 @@
           },
           {
             "markt": "US-Dollar (DXY)",
-            "richtung": "unsicher",
-            "warum": "Erhöhen EZB, BoE und BoJ wie erwartet, kann der Dollar etwas nachgeben. Fallen die Signale vorsichtig aus, steigt er weiter."
+            "richtung": "steigt",
+            "warum": "Die BoE-Pause schwächt das Pfund, der robuste US-Arbeitsmarkt stützt die erwartete Fed-Erhöhung im Januar."
           },
           {
             "markt": "Gold",
@@ -7869,14 +7866,14 @@
             "warum": "Nach dem Einbruch erholt sich Gold früh leicht (Future rund 3.680 $), steigende Realzinsen und der starke Dollar bremsen weiter."
           }
         ],
-        "quelle": "AP",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html",
-        "zeit": "17.12., 11:50"
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/aktien-frankfurt-dax-weiter-auf-erholungskurs-nach-12245035",
+        "zeit": "17.12., 14:43"
       },
       {
         "tag": "Konflikte",
         "titel": "Tankerkrieg im Golf eskaliert: Tanker vor Dschibuti versenkt, Treffer vor Basra und Fudschaira",
-        "text": "Iran macht seine Drohung wahr, die US-Seeblockade seiner Häfen herauszufordern. Laut Orbital Risk Intelligence wurden in vier Tagen sieben Schiffe in der Straße von Hormus getroffen, in den ersten 14 Dezembertagen 15 Schiffe in Hormus und im Golf von Oman (November: 10). Am Mittwoch trafen Drohnen Tanker vor Iraks Ölhafen Basra und bei Fudschaira, ein chinesischer Supertanker wurde östlich von Ras al-Chafdschi getroffen; die Revolutionsgarden meldeten Explosionen auf vier Tankern.\n\nIm Golf von Aden sank am Nachmittag der Tanker „Lilac“ nach einem Geschosstreffer rund 33 Seemeilen nordöstlich von Dschibuti; 19 von 23 Seeleuten wurden gerettet, vier werden vermisst. Ob die Houthis verantwortlich sind, ist offen. Iranische Militärs drohten mit präventiven Schlägen gegen US-Schiffe, US-Finanzminister Bessent nannte das iranische Regime „tot“.\n\nBrent stieg am Mittwoch um rund 3 % und notiert früh bei 86,68 $ (+0,6 %); geholfen hat auch ein überraschender Abbau der US-Rohöllager um 2,1 Mio. Barrel. Das für 2027 erwartete Überangebot und reichlich LNG in Europa dämpfen die Risikoprämie bislang.\n\nAm Donnerstagmorgen meldeten die Revolutionsgarden vier brennende Tanker in der Straße von Hormus und riefen eine „neue Phase der Kontrolle“ der Meerenge aus; Reuters konnte das nicht unabhängig bestätigen. Brent stieg bis 4:39 Uhr um 2,1 % auf 87,99 $, WTI um 2 % auf 79,90 $.",
+        "text": "Iran macht seine Drohung wahr, die US-Seeblockade seiner Häfen herauszufordern. Laut Orbital Risk Intelligence wurden in vier Tagen sieben Schiffe in der Straße von Hormus getroffen, in den ersten 14 Dezembertagen 15 Schiffe in Hormus und im Golf von Oman (November: 10). Am Mittwoch trafen Drohnen Tanker vor Iraks Ölhafen Basra und bei Fudschaira, ein chinesischer Supertanker wurde östlich von Ras al-Chafdschi getroffen; die Revolutionsgarden meldeten Explosionen auf vier Tankern.\n\nIm Golf von Aden sank am Nachmittag der Tanker „Lilac“ nach einem Geschosstreffer rund 33 Seemeilen nordöstlich von Dschibuti; 19 von 23 Seeleuten wurden gerettet, vier werden vermisst. Ob die Houthis verantwortlich sind, ist offen. Iranische Militärs drohten mit präventiven Schlägen gegen US-Schiffe, US-Finanzminister Bessent nannte das iranische Regime „tot“.\n\nBrent stieg am Mittwoch um rund 3 % und notiert früh bei 86,68 $ (+0,6 %); geholfen hat auch ein überraschender Abbau der US-Rohöllager um 2,1 Mio. Barrel. Das für 2027 erwartete Überangebot und reichlich LNG in Europa dämpfen die Risikoprämie bislang.\n\nAm Donnerstagmorgen meldeten die Revolutionsgarden vier brennende Tanker in der Straße von Hormus und riefen eine „neue Phase der Kontrolle“ der Meerenge aus; Reuters konnte das nicht unabhängig bestätigen. Brent stieg bis 4:39 Uhr um 2,1 % auf 87,99 $, WTI um 2 % auf 79,90 $.\n\nUpdate 15 Uhr: Die Revolutionsgarden erklärten eine „neue Phase“ ihrer Kontrolle über die Schifffahrt in Hormus und meldeten, zwei Tanker seien bei einer Umladung auf See mit abgeschalteten Transpondern östlich der Meerenge auf Minen gelaufen und in Brand geraten; Reuters konnte das nicht unabhängig prüfen.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -7905,8 +7902,8 @@
       },
       {
         "tag": "Unternehmen",
-        "titel": "Micron und Nike heute Abend – Lennar enttäuscht, Jabil begeistert",
-        "text": "Micron legt heute um 22:00 Uhr die Zahlen zum ersten Geschäftsquartal 2027 vor. Analysten erwarten einen Umsatz von rund 62 Mrd. $ (mehr als das Vierfache des Vorjahres) und einen Gewinn je Aktie von rund 38 $; die Aktie stieg am Mittwoch schon um 7,8 %. Entscheidend sind der Ausblick auf die Preise für Speicherchips (HBM, DRAM) und die Investitionspläne – ein Gradmesser für die gesamte KI-Lieferkette.\n\nNike (22:15 Uhr) soll laut Konsens rund 0,38 $ je Aktie verdienen; im Fokus stehen China und die Bruttomarge. Lennar verfehlte am Abend alle Erwartungen: Gewinn je Aktie 0,79 $ statt 1,43 $, Umsatz 7,65 Mrd. $ statt 8,73 Mrd. $, die Marge soll im ersten Quartal auf rund 11 % fallen – die Aktie verlor nachbörslich 9 %.\n\nJabil hatte am Mittwoch gezeigt, wie stark die KI-Nachfrage ist: Umsatz +51 % auf 12,55 Mrd. $, das Jahresziel stieg auf 50,4 Mrd. $, der KI-Umsatz soll um 92 % auf 27,6 Mrd. $ wachsen. Die Aktie stieg um knapp 19 %.",
+        "titel": "Micron und Nike heute Abend – Accenture schlägt Erwartungen, Lennar enttäuscht",
+        "text": "Micron legt heute um 22:00 Uhr die Zahlen zum ersten Geschäftsquartal 2027 vor. Analysten erwarten einen Umsatz von rund 62 Mrd. $ (mehr als das Vierfache des Vorjahres) und einen Gewinn je Aktie von rund 38 $; die Aktie stieg am Mittwoch schon um 7,8 %. Entscheidend sind der Ausblick auf die Preise für Speicherchips (HBM, DRAM) und die Investitionspläne – ein Gradmesser für die gesamte KI-Lieferkette.\n\nNike (22:15 Uhr) soll laut Konsens rund 0,38 $ je Aktie verdienen; im Fokus stehen China und die Bruttomarge. Lennar verfehlte am Abend alle Erwartungen: Gewinn je Aktie 0,79 $ statt 1,43 $, Umsatz 7,65 Mrd. $ statt 8,73 Mrd. $, die Marge soll im ersten Quartal auf rund 11 % fallen – die Aktie verlor nachbörslich 9 %.\n\nJabil hatte am Mittwoch gezeigt, wie stark die KI-Nachfrage ist: Umsatz +51 % auf 12,55 Mrd. $, das Jahresziel stieg auf 50,4 Mrd. $, der KI-Umsatz soll um 92 % auf 27,6 Mrd. $ wachsen. Die Aktie stieg um knapp 19 %.\n\nUpdate 15 Uhr: Accenture verdiente im ersten Geschäftsquartal 4,06 $ je Aktie (Konsens 3,95 $) bei 19,44 Mrd. $ Umsatz (+4 %), Neuaufträge 21,45 Mrd. $; die Gewinnspanne für das Gesamtjahr sinkt nur wegen des starken Dollars auf 14,11 bis 14,53 $, der Rest des Ausblicks bleibt. Cintas steigerte den Umsatz um 9,5 % auf 3,07 Mrd. $ und hob die Jahresziele an; General Mills verdiente bereinigt 1,06 $ je Aktie, verfehlte beim Umsatz (4,66 Mrd. $) aber die Erwartungen.",
         "wirkung": [
           {
             "markt": "Micron",
@@ -7919,9 +7916,9 @@
             "warum": "Microns Aussagen zu Speicherpreisen bewegen am Freitag die koreanischen Speicherhersteller direkt mit."
           },
           {
-            "markt": "US-Hausbauer (D.R. Horton, PulteGroup)",
-            "richtung": "faellt",
-            "warum": "Lennars Margenwarnung bei Renditen um 4,9 % belastet die ganze Branche."
+            "markt": "IT-Dienstleister (Capgemini, Cognizant)",
+            "richtung": "steigt",
+            "warum": "Accentures solide Aufträge und bestätigter Ausblick nehmen Sorgen, KI verdränge das Beratungsgeschäft."
           },
           {
             "markt": "Adidas / Puma",
@@ -8015,9 +8012,9 @@
     ]
   },
   "energie": {
-    "stand": "17.12. 12:03",
+    "stand": "17.12. 15:03",
     "oel": {
-      "lage": "Brent hält sich am Donnerstagmittag bei rund 87,5 $ (+1,5 $ zum Vortag), WTI bei knapp 80 $, nach rund 3 % Plus am Mittwoch: Iran weitet die Angriffe auf Tanker in Hormus, vor Basra und Fudschaira aus, meldet einen weiteren Tanker nach Minentreffer östlich von Hormus in Brand, und die EIA meldete einen überraschenden Abbau der US-Rohöllager um 2,1 Mio. Barrel. Das von der IEA für 2027 erwartete Überangebot und der starke Dollar bremsen die Erholung.",
+      "lage": "Brent notiert am Donnerstag nahe 88 $ (+2 %), WTI bei rund 80 $: Irans Revolutionsgarden erklären eine „neue Phase“ der Kontrolle über Hormus und melden zwei weitere Tanker nach Minentreffern östlich der Meerenge, dazu kam ein überraschender Abbau der US-Rohöllager um 2,1 Mio. Barrel. Das von der IEA für 2027 erwartete Überangebot und der starke Dollar bremsen die Erholung.",
       "foerderung": [
         {
           "land": "USA",
@@ -8314,6 +8311,17 @@
     "news": [
       {
         "tag": "Öl",
+        "titel": "Iran meldet zwei Tanker nach Minentreffern bei Umladung östlich von Hormus – „neue Phase“ der Kontrolle",
+        "warum": "Treffer bei Ship-to-Ship-Transfers bedrohen den Ausweichweg für iranisches und anderes Öl und halten Brent nahe 88 $.",
+        "quelle": "Reuters",
+        "url": "https://theprint.in/world/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase/3129458/",
+        "zeit": "17.12., 13:00",
+        "medien": [
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Öl",
         "titel": "Ölpreise ziehen weiter an: Brent 87,99 $, WTI 79,90 $ – Iran meldet vier brennende Tanker in Hormus",
         "warum": "Nach rund 3 % Plus am Mittwoch kehrt die Kriegsprämie zurück; Iran spricht von einer „neuen Phase der Kontrolle“ der Meerenge.",
         "quelle": "Reuters",
@@ -8383,17 +8391,6 @@
         "zeit": "16.12., 01:11",
         "medien": [
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Hormus",
-        "titel": "UKMTO: Katarischer LNG-Tanker „Al Kharsaah“ vor Oman von unbekanntem Objekt getroffen – Feuer im Maschinenraum, Crew unverletzt",
-        "warum": "Treffer auf LNG-Schiffe aus Katar sind ein Risiko für Europas ohnehin knappe Gasversorgung im Winter, auch wenn der TTF bisher kaum reagiert.",
-        "quelle": "ABC News",
-        "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
-        "zeit": "15.12., 14:30",
-        "medien": [
-          "ABC News"
         ]
       }
     ]
