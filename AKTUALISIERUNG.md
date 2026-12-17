@@ -7,7 +7,7 @@ Diese Datei ist die verbindliche Anleitung für die geplanten Läufe, die `data.
 | Lauf | Zeit (Europe/Berlin) | Umfang |
 |---|---|---|
 | **Morgenlauf** | 5:03 Uhr | Alles in dieser Datei: Abschnitte **[jeder Lauf]** und **[Morgenlauf]**. |
-| **Schnelllauf** | 6, 7, 8, 9, 10, 12, 15, 17, 18 Uhr (je :03) | Nur Abschnitte **[jeder Lauf]**. Abschnitte **[Morgenlauf]** unverändert lassen, außer eine Meldung dieses Laufs betrifft sie direkt (dann nur die betroffene Stelle anpassen). |
+| **Schnelllauf** | 9, 12, 15, 18, 20 Uhr (je :03) | Nur Abschnitte **[jeder Lauf]**. Abschnitte **[Morgenlauf]** unverändert lassen, außer eine Meldung dieses Laufs betrifft sie direkt (dann nur die betroffene Stelle anpassen). |
 
 Ziel des Schnelllaufs: in wenigen Minuten fertig sein. Nur ändern, was sich seit dem letzten Lauf tatsächlich bewegt hat; Unverändertes stehen lassen. Keine Abschnitte „zur Sicherheit“ neu recherchieren.
 
@@ -205,7 +205,7 @@ Fehlt mehr oder ein Schlüssel, vollständig anlegen (auch im Schnelllauf). Im M
 
 ## Morgen-Briefing im Chat — [Briefing-Lauf 6:27 Uhr]
 
-Tim bekommt jeden Morgen um ca. 6:30 Uhr ein kurzes Briefing als Nachricht im Projekt-Chat und will danach direkt in diesem Thread mit Claude über die Ereignisse diskutieren. Das erledigt die eigene geplante Aufgabe „DataX Morgen-Briefing“ (6:27 Uhr), nach Morgenlauf und 6-Uhr-Schnelllauf. Morgenlauf und Schnellläufe schicken nichts. Der Briefing-Lauf ändert keine Dateien und pusht nichts.
+Tim bekommt jeden Morgen um ca. 6:30 Uhr ein kurzes Briefing als Nachricht im Projekt-Chat und will danach direkt in diesem Thread mit Claude über die Ereignisse diskutieren. Das erledigt die eigene geplante Aufgabe „DataX Morgen-Briefing“ (6:27 Uhr), nach dem Morgenlauf (5 Uhr). Morgenlauf und Schnellläufe schicken nichts. Der Briefing-Lauf ändert keine Dateien und pusht nichts.
 
 1. Repository klonen (main) und Inhalte nur aus der aktuellen data.json nehmen (briefing.saetze, briefing.details[].wirkung, maerkte.kalender, maerkte.unternehmenskalender, maerkte.notenbanken, maerkte.deals), nichts neu recherchieren und nichts erfinden. Ist `aktualisiert` nicht von heute, das im Briefing oben kurz sagen.
 2. Den Thread umbenennen in „Morgen-Briefing Wochentag TT.MM.“ (z. B. „Morgen-Briefing Fr 27.11.“).
