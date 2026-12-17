@@ -1,18 +1,16 @@
 {
-  "aktualisiert": "17.12.2026, 09:04 Uhr",
+  "aktualisiert": "17.12.2026, 12:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
         "tag": "Märkte",
-        "titel": "Wall Street dreht ins Plus: S&P 500 +1,2 % auf 6.974, Nasdaq +1,5 % – Chipwerte führen, Halbleiterindex rund +6 %",
-        "warum": "Die Erholung der KI- und Chipwerte stützt heute früh Asien (Nikkei +2,3 %) und dürfte auch den angeschlagenen Dax zur Eröffnung stabilisieren.",
-        "quelle": "AP",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html",
-        "zeit": "16.12.",
+        "titel": "Dax klettert mittags um 1,2 % auf rund 25.110 Punkte – Infineon +5,6 %, Siemens Energy +5,3 % vor dem EZB-Entscheid",
+        "warum": "Die Chip-Rally aus den USA und Asien trägt den Markt zurück über 25.000 Punkte; Tech- und Halbleiterwerte im MDax steigen um bis zu 8 %.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/aktien-frankfurt-dax-ueber-25-000-punkte-starke-tech-werte-12244700",
+        "zeit": "17.12., 11:50",
         "medien": [
-          "AP",
-          "Reuters",
-          "CNBC"
+          "dpa"
         ]
       },
       {
@@ -26,6 +24,17 @@
           "Reuters",
           "CNBC",
           "Bloomberg"
+        ]
+      },
+      {
+        "tag": "Konjunktur",
+        "titel": "Ifo-Geschäftsklima steigt nur leicht auf 90,7 Punkte – Erwartungen trüben sich ein, Handel klagt über schwaches Weihnachtsgeschäft",
+        "warum": "Achter Anstieg in Folge, aber unter Konsens 90,8: Fuest nennt die Erholung zum Jahresende „verhalten“, die LBBW spricht von einer „Nullnummer“.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/roundup-deutschland-ifo-geschaeftsklima-verbessert-sich-12244628",
+        "zeit": "17.12., 10:59",
+        "medien": [
+          "dpa"
         ]
       },
       {
@@ -90,18 +99,6 @@
         "medien": [
           "Forbes",
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Rüstung",
-        "titel": "Haushaltsausschuss gibt 17 Rüstungsprojekte für 22,7 Mrd. € frei – Weltraum-Sensornetz für 6,7 Mrd. € gestoppt",
-        "warum": "Rheinmetall (Leopard 2, Munition) und Raketenhersteller profitieren, die Weltraumpläne des Ministeriums werden stark gekürzt.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/deutschland/verteidigung-haushaelter-billigen-ruestungsprojekte-fuer-23-milliarden-euro/100278210.html",
-        "zeit": "16.12., 15:18",
-        "medien": [
-          "Handelsblatt",
-          "ZDF"
         ]
       }
     ],
@@ -390,7 +387,7 @@
       ]
     },
     "kalender": {
-      "stand": "17.12., 05:13 Uhr",
+      "stand": "17.12., 12:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-16T08:00:00+01:00",
@@ -463,9 +460,11 @@
           "land": "DE",
           "wichtig": 2,
           "was": "Ifo-Geschäftsklima Dez.",
-          "prognose": null,
+          "prognose": "90,8",
           "vorher": "90,6",
-          "ist": null
+          "ist": "90,7",
+          "abweichung": "tiefer",
+          "lesart": "Achter Anstieg in Folge auf das höchste Niveau seit Frühjahr 2023, aber knapp unter Konsens: Lage besser, Erwartungen schwächer, Industrie, Bau und Handel trüber – für die EZB kein neues Signal."
         },
         {
           "zeit": "2026-12-17T11:00:00+01:00",
@@ -474,7 +473,9 @@
           "was": "HVPI Nov., endgültig (J/J)",
           "prognose": "3,7 %",
           "vorher": "3,7 % (Schnellschätzung)",
-          "ist": null
+          "ist": "3,7 %",
+          "abweichung": "gleich",
+          "lesart": "Schnellschätzung bestätigt, Kernrate bei 2,4 %; die Arbeitskosten stiegen im 3. Quartal um 3,5 % – ändert nichts an der erwarteten EZB-Erhöhung um 14:15 Uhr."
         },
         {
           "zeit": "2026-12-17T13:00:00+01:00",
@@ -626,7 +627,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "17.12., 05:13 Uhr",
+      "stand": "17.12., 12:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-16T22:05:00+01:00",
@@ -7012,7 +7013,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 17.12., 05:13 Uhr",
+    "stand": "Stand 17.12., 12:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7218,6 +7219,16 @@
         "lage": "Iran fordert die US-Seeblockade seiner Häfen mit einer Serie von Angriffen heraus: Sieben Schiffe wurden in vier Tagen in Hormus getroffen, am 16.12. Tanker vor Basra, bei Fudschaira und östlich von Ras al-Chafdschi; vor Dschibuti sank der Tanker „Lilac“. Teheran droht mit präventiven Schlägen gegen US-Schiffe, US-Finanzminister Bessent nennt das Regime „tot“.",
         "meldungen": [
           {
+            "titel": "Irans Marine: Tanker gerät nach Minentreffer östlich der Straße von Hormus in Brand",
+            "warum": "Neben Drohnen- und Raketenangriffen setzt Iran offenbar auch Seeminen ein – das trifft gerade den Verkehr außerhalb der Meerenge, den die US-Eskorten sichern sollen.",
+            "quelle": "Reuters",
+            "url": "https://www.arabnews.pk/middle-east/irans-navy-says-oil-tanker-catches-fire-after-hitting-mine-in-strait-of-hormuz-3010258",
+            "zeit": "17.12., 10:23",
+            "medien": [
+              "Reuters"
+            ]
+          },
+          {
             "titel": "Tanker „Lilac“ sinkt vor Dschibuti nach Geschosstreffer – 19 von 23 Seeleuten gerettet, vier vermisst",
             "warum": "Erster versenkter Tanker seit Wochen; ob die Houthis verantwortlich sind, ist offen.",
             "quelle": "gCaptain",
@@ -7258,17 +7269,6 @@
             "quelle": "Gulf News",
             "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
             "zeit": "16.12., 03:49",
-            "medien": [
-              "ABC News"
-            ]
-          },
-          {
-            "tag": "Hormus",
-            "titel": "UKMTO: Katarischer LNG-Tanker „Al Kharsaah“ vor Oman von unbekanntem Objekt getroffen – Feuer im Maschinenraum, Crew unverletzt",
-            "warum": "Treffer auf LNG-Schiffe aus Katar sind ein Risiko für Europas ohnehin knappe Gasversorgung im Winter, auch wenn der TTF bisher kaum reagiert.",
-            "quelle": "ABC News",
-            "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
-            "zeit": "15.12., 14:30",
             "medien": [
               "ABC News"
             ]
@@ -7779,7 +7779,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "17.12., 09:04 Uhr",
+    "stand": "17.12., 12:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7789,13 +7789,13 @@
       },
       {
         "tag": "Märkte",
-        "text": "Der Dax startet nach dem Minus von 1,3 % gestern rund 1 % fester bei etwa 25.080 Punkten, getragen von der Chip-Rally: S&P 500 +1,2 %, Nasdaq 100 +2,0 %, Halbleiterindex rund +6 % (Micron +8 % nach 8,5-Mrd.-$-Deal mit Apple); Nikkei +2,8 %.",
-        "quelle": "wallstreet-online",
-        "url": "https://www.wallstreet-online.de/nachricht/21851946-ezb-entscheidet-heute-dax-start-300-punkte-erholung-kursrutsch"
+        "text": "Der Dax steigt bis mittags um 1,2 % auf rund 25.110 Punkte, getragen von Chipwerten (Infineon +5,6 %, Siemens Energy +5,3 %); der Ifo-Index stieg nur leicht auf 90,7 Punkte (Konsens 90,8), die Euro-Inflation für November ist mit 3,7 % bestätigt.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/aktien-frankfurt-dax-ueber-25-000-punkte-starke-tech-werte-12244700"
       },
       {
         "tag": "Konflikte",
-        "text": "Iran weitet den Tankerkrieg aus: sieben Schiffe in vier Tagen getroffen, vor Dschibuti sank der Tanker „Lilac“, die Revolutionsgarden melden vier brennende Tanker in Hormus – Brent steigt früh um 2,1 % auf 88,0 $.",
+        "text": "Iran weitet den Tankerkrieg aus: sieben Schiffe in vier Tagen getroffen, vor Dschibuti sank der Tanker „Lilac“, am Donnerstag meldet Irans Marine einen weiteren Tanker in Brand nach Minentreffer östlich von Hormus – Brent hält sich mittags bei rund 87,5 $ (+1,5 $).",
         "quelle": "Reuters",
         "url": "https://www.brecorder.com/news/40454053/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns"
       },
@@ -7846,7 +7846,7 @@
       {
         "tag": "Märkte",
         "titel": "Chip-Rally an der Wall Street – Dollar auf Hoch seit April 2025, Gold mit größtem Tagesverlust seit November",
-        "text": "Der S&P 500 schloss am Mittwoch 1,2 % höher bei 6.974,08 Punkten, die Nasdaq stieg um 1,5 % auf 23.448,50, der Dow um 0,4 % auf 47.916,42. Der Philadelphia-Halbleiterindex legte rund 6 % zu: AMD +9,3 %, Micron +7,8 %, Nvidia +3,4 % auf 123,28 $. Auslöser war die chinesische Darstellung, Trump sei bereit, mehr Chips nach China zu liefern; dazu kam Jabil mit +19 % nach angehobenem KI-Umsatzziel.\n\nZugleich stiegen die Renditen: Die 10-jährige US-Anleihe kletterte um fast 7 Basispunkte auf 4,90 %, die 30-jährige auf 5,30 %, nachdem die starke Einzelhandels-Kontrollgruppe die erwartete Fed-Erhöhung im Januar stützte. Der Dollar-Index stieg um 0,8 % auf den höchsten Stand seit April 2025, der Euro fiel auf ein Tief seit März 2025. Gold verlor 2,65 % auf rund 3.618 $ je Unze.\n\nIn Asien zieht der Nikkei heute früh um rund 2,7 % auf etwa 59.600 Punkte an, der Kospi um 1,7 %; Hongkong (−0,3 %) und Shanghai (−0,1 %) bleiben schwach. Australiens Arbeitsmarkt enttäuschte mit nur 17.900 neuen Stellen (erwartet 25.000), Neuseelands BIP wuchs im dritten Quartal nur um 0,3 %. Europa hat fünf Verlusttage in Folge hinter sich, der Dax liegt unter der 200-Tage-Linie.",
+        "text": "Der S&P 500 schloss am Mittwoch 1,2 % höher bei 6.974,08 Punkten, die Nasdaq stieg um 1,5 % auf 23.448,50, der Dow um 0,4 % auf 47.916,42. Der Philadelphia-Halbleiterindex legte rund 6 % zu: AMD +9,3 %, Micron +7,8 %, Nvidia +3,4 % auf 123,28 $. Auslöser war die chinesische Darstellung, Trump sei bereit, mehr Chips nach China zu liefern; dazu kam Jabil mit +19 % nach angehobenem KI-Umsatzziel.\n\nZugleich stiegen die Renditen: Die 10-jährige US-Anleihe kletterte um fast 7 Basispunkte auf 4,90 %, die 30-jährige auf 5,30 %, nachdem die starke Einzelhandels-Kontrollgruppe die erwartete Fed-Erhöhung im Januar stützte. Der Dollar-Index stieg um 0,8 % auf den höchsten Stand seit April 2025, der Euro fiel auf ein Tief seit März 2025. Gold verlor 2,65 % auf rund 3.618 $ je Unze.\n\nIn Asien zieht der Nikkei heute früh um rund 2,7 % auf etwa 59.600 Punkte an, der Kospi um 1,7 %; Hongkong (−0,3 %) und Shanghai (−0,1 %) bleiben schwach. Australiens Arbeitsmarkt enttäuschte mit nur 17.900 neuen Stellen (erwartet 25.000), Neuseelands BIP wuchs im dritten Quartal nur um 0,3 %. Europa hat fünf Verlusttage in Folge hinter sich, der Dax liegt unter der 200-Tage-Linie.\n\nUpdate 12 Uhr: Der Dax notiert rund 1,2 % fester bei etwa 25.110 Punkten. Der Ifo-Index stieg im Dezember zum achten Mal in Folge, aber nur um 0,1 auf 90,7 Punkte und damit knapp unter Konsens; die Lage wird besser, die Erwartungen schlechter bewertet. Die endgültige Euro-Inflation für November bestätigt 3,7 % bei einer Kernrate von 2,4 %.",
         "wirkung": [
           {
             "markt": "DAX",
@@ -7871,7 +7871,7 @@
         ],
         "quelle": "AP",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html",
-        "zeit": "16.12."
+        "zeit": "17.12., 11:50"
       },
       {
         "tag": "Konflikte",
@@ -8015,9 +8015,9 @@
     ]
   },
   "energie": {
-    "stand": "17.12. 08:04",
+    "stand": "17.12. 12:03",
     "oel": {
-      "lage": "Brent steigt am Donnerstagmorgen um 2,1 % auf 87,99 $, WTI um 2 % auf 79,90 $, nach rund 3 % Plus am Mittwoch: Iran weitet die Angriffe auf Tanker in Hormus und vor Basra aus, die Revolutionsgarden melden vier brennende Tanker, und die EIA meldete einen überraschenden Abbau der US-Rohöllager um 2,1 Mio. Barrel auf 422,5 Mio. Das von der IEA für 2027 erwartete Überangebot und der starke Dollar bremsen die Erholung.",
+      "lage": "Brent hält sich am Donnerstagmittag bei rund 87,5 $ (+1,5 $ zum Vortag), WTI bei knapp 80 $, nach rund 3 % Plus am Mittwoch: Iran weitet die Angriffe auf Tanker in Hormus, vor Basra und Fudschaira aus, meldet einen weiteren Tanker nach Minentreffer östlich von Hormus in Brand, und die EIA meldete einen überraschenden Abbau der US-Rohöllager um 2,1 Mio. Barrel. Das von der IEA für 2027 erwartete Überangebot und der starke Dollar bremsen die Erholung.",
       "foerderung": [
         {
           "land": "USA",
