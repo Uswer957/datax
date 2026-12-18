@@ -1,7 +1,31 @@
 {
-  "aktualisiert": "18.12.2026, 15:05 Uhr",
+  "aktualisiert": "18.12.2026, 18:20 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Märkte",
+        "titel": "Wall Street nach Rekordrally gemischt: Micron −7,7 % trotz Rekordzahlen, Nike −4,5 %, Darden +6,3 %",
+        "warum": "Micron warnt vor kurzfristigem Druck bei NAND-Speichern; am großen Verfallstag fehlt nach dem 3-%-Sprung des S&P 500 der Anschluss.",
+        "quelle": "AP",
+        "url": "https://www.wccbcharlotte.com/2026/12/18/us-stocks-are-drifting-in-mixed-trading-after-wall-streets-euphoria-fades/",
+        "zeit": "18.12., 17:20",
+        "medien": [
+          "AP",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Konjunktur",
+        "titel": "US-Verbraucherstimmung steigt auf 10-Monats-Hoch von 56,4 – Inflationserwartung bleibt bei 3,5 %",
+        "warum": "Die Stimmung erholt sich trotz hoher Preise; stabile Inflationserwartungen nehmen der Fed etwas Druck vor der Sitzung am 27. Januar.",
+        "quelle": "Reuters",
+        "url": "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300",
+        "zeit": "18.12., 16:23",
+        "medien": [
+          "Reuters",
+          "Bloomberg"
+        ]
+      },
       {
         "tag": "Konjunktur",
         "titel": "Bundesbank hebt Prognosen an: Wachstum 2027 1,1 %, Inflation 2027 3,2 %",
@@ -53,19 +77,6 @@
         ]
       },
       {
-        "tag": "Märkte",
-        "titel": "Wall Street mit bestem Tag seit Wochen: S&P 500 +3,2 %, Nasdaq +4,1 % – Nvidia +11,75 %, Chipindex +8,7 %",
-        "warum": "Alle Sektoren legten zu; die Erholung nach dem KI-Ausverkauf trifft aber auf eine 10-jährige Rendite von fast 5 %.",
-        "quelle": "Motley Fool",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
-        "zeit": "17.12.",
-        "medien": [
-          "Reuters",
-          "AP",
-          "CNBC"
-        ]
-      },
-      {
         "tag": "Konjunktur",
         "titel": "Erzeugerpreise steigen um 8,5 % – stärkster Anstieg seit Februar 2023; GfK-Konsumklima fällt auf −31,2",
         "warum": "Energie verteuert sich zum Vorjahr um 19,5 %, während die Kauflaune unter den Erwartungen bleibt – Stagflationssignal für Deutschland zum Jahresende.",
@@ -89,19 +100,6 @@
           "Reuters",
           "CNBC",
           "Bloomberg"
-        ]
-      },
-      {
-        "tag": "Regulierung",
-        "titel": "Lutnick: Nvidia drohen hohe Strafen, falls die Kundenprüfung im Schmuggelfall versagt hat",
-        "warum": "Nach dem 12-%-Sprung belastet das Risiko neuer Auflagen die Aktie; der Senatsausschuss lädt Nvidias Chefjustiziar vor.",
-        "quelle": "Business Standard",
-        "url": "https://www.business-standard.com/amp/world-news/nvidia-faces-big-fines-if-vetting-fell-short-says-us-commerce-secy-126121800087_1.html",
-        "zeit": "18.12., 03:57",
-        "medien": [
-          "Bloomberg",
-          "Fortune",
-          "NBC News"
         ]
       }
     ],
@@ -390,7 +388,7 @@
       ]
     },
     "kalender": {
-      "stand": "18.12., 15:05 Uhr",
+      "stand": "18.12., 18:20 Uhr",
       "termine": [
         {
           "zeit": "2026-12-17T10:00:00+01:00",
@@ -541,7 +539,9 @@
           "was": "Uni Michigan Verbraucherstimmung Dez., endgültig",
           "prognose": "55,7",
           "vorher": "55,7",
-          "ist": null
+          "ist": "56,4",
+          "abweichung": "hoeher",
+          "lesart": "Höchster Stand seit zehn Monaten (Nov. 51,5); Inflationserwartung 1 J. 3,5 %, 5 J. 3,2 % unverändert – stützt den Konsum, ohne die Fed zusätzlich unter Druck zu setzen."
         },
         {
           "zeit": "2026-12-21T16:00:00+01:00",
@@ -601,7 +601,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "18.12., 05:40 Uhr",
+      "stand": "18.12., 18:20 Uhr",
       "termine": [
         {
           "zeit": "2026-12-17T10:00:00+01:00",
@@ -698,10 +698,11 @@
           "was": "Carnival: Zahlen Q4 GJ 2026",
           "prognose": "EPS 0,22 $",
           "vorher": null,
-          "ist": null,
+          "ist": "EPS 0,24 $ (bereinigt)",
           "zeit_text": "vb.",
           "ohne_zeit": true,
-          "lesart": "Gradmesser für Reisenachfrage und Treibstoffkosten bei Ölpreisen über 85 $."
+          "lesart": "Umsatz 6,46 Mrd. $ (knapp unter Konsens 6,5 Mrd.), Rekordbuchungen, Dividende +33 % auf 0,20 $; Ausblick 2027 EPS ca. 2,50 $ leicht unter Konsens. Aktie im frühen Handel +3,6 %.",
+          "abweichung": "hoeher"
         },
         {
           "zeit": "2026-12-18T12:00:00+01:00",
@@ -710,9 +711,11 @@
           "was": "Darden Restaurants: Zahlen Q2 GJ 2027",
           "prognose": "EPS 2,28 $",
           "vorher": null,
-          "ist": null,
+          "ist": "Gewinn unter, Umsatz über Konsens",
           "zeit_text": "vb.",
-          "ohne_zeit": true
+          "ohne_zeit": true,
+          "abweichung": "tiefer",
+          "lesart": "Darden hebt das untere Ende der Jahresumsatzprognose an; Aktie im frühen Handel +6,3 %."
         },
         {
           "zeit": "2026-12-22T06:00:00+01:00",
@@ -1056,6 +1059,19 @@
         ]
       },
       {
+        "tag": "EU",
+        "titel": "EU öffnet die letzten Beitrittscluster: Mit der Ukraine und Moldau wird jetzt über alle 33 Kapitel verhandelt",
+        "warum": "Nach dem Einlenken Ungarns und der Slowakei sind alle sechs Cluster offen – ein politisches Signal an Kiew nach dem schwierigen G20-Gipfel, der Beitritt bleibt aber leistungsabhängig.",
+        "quelle": "Rat der EU",
+        "url": "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/",
+        "zeit": "18.12.",
+        "medien": [
+          "Euronews",
+          "Kyiv Independent",
+          "Reuters"
+        ]
+      },
+      {
         "tag": "Japan",
         "titel": "Bank of Japan hebt den Leitzins auf 1,50 % – höchster Stand seit 31 Jahren",
         "warum": "Japans Abkehr von der Nullzinspolitik verändert globale Kapitalströme, weil Yen-Finanzierungen teurer werden.",
@@ -1078,19 +1094,6 @@
         "medien": [
           "Al Jazeera",
           "Reuters"
-        ]
-      },
-      {
-        "tag": "EU",
-        "titel": "EU-Gipfel will der Ukraine und Moldau bis Jahresende alle Beitrittscluster öffnen – Ungarn und Slowakei blockieren noch",
-        "warum": "Vier von sechs Clustern sind offen; Polens Premier Tusk will Budapest und Bratislava umstimmen, der Gipfel fordert zudem eine Energie-Waffenruhe.",
-        "quelle": "Kyiv Independent",
-        "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/",
-        "zeit": "17.12., 02:03",
-        "medien": [
-          "Kyiv Independent",
-          "Reuters",
-          "Euronews"
         ]
       },
       {
@@ -6975,7 +6978,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 18.12., 15:05 Uhr",
+    "stand": "Stand 18.12., 18:20 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7114,6 +7117,18 @@
         "lage": "Trump hat beim G20 eine Weihnachts-Waffenruhe vom 24. bis 26.12. verkündet, Moskau bestätigt sie; dazu kommen Pausen vom 31.12. bis 2.1. und 6. bis 8.1. Der größte Gefangenenaustausch des Krieges (1.002 je Seite) ist abgeschlossen, an der belarussischen Grenze gab es Gespräche unter US-Aufsicht. Der EU-Gipfel will bis Jahresende alle Beitrittscluster öffnen, während Russland Charkiw und Kiew weiter angreift.",
         "meldungen": [
           {
+            "tag": "Diplomatie",
+            "titel": "Selenskyj schlägt vor, die Feiertags-Waffenruhen über den 8. Januar hinaus zu verlängern",
+            "warum": "Kiew will eine Rückkehr zu den Kämpfen nach den drei vereinbarten Pausen verhindern und bittet Washington um Hilfe; ob Moskau zustimmt, ist offen.",
+            "quelle": "Kyiv Independent",
+            "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/",
+            "zeit": "18.12., 16:08",
+            "medien": [
+              "Kyiv Independent",
+              "AFP"
+            ]
+          },
+          {
             "tag": "Wirtschaft",
             "titel": "Reuters: Russland gibt 2026 rund 54 % mehr für das Militär aus als im Haushalt geplant",
             "warum": "Die Überziehung belastet den Staatshaushalt und erhöht den Druck auf Steuern und Notenbank in Moskau.",
@@ -7155,17 +7170,6 @@
             "quelle": "Kyiv Independent",
             "url": "https://kyivindependent.com/ukrainian-russian-us-officials-hold-talks-on-belarusian-border-amid-pow-exchange/",
             "zeit": "16.12., 13:50",
-            "medien": [
-              "Kyiv Independent",
-              "Reuters"
-            ]
-          },
-          {
-            "titel": "Russische Raketen und Drohnen am Tag auf Charkiw – mindestens vier Tote",
-            "warum": "Russland greift trotz der vereinbarten Feiertagspausen weiter Städte an.",
-            "quelle": "Kyiv Independent",
-            "url": "https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/",
-            "zeit": "16.12., 16:04",
             "medien": [
               "Kyiv Independent",
               "Reuters"
@@ -7747,7 +7751,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "18.12., 15:05 Uhr",
+    "stand": "18.12., 18:20 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7757,9 +7761,9 @@
       },
       {
         "tag": "Märkte",
-        "text": "Micron meldet Rekordzahlen (Umsatz 63,6 Mrd. $), doch der Ausblick von 68 Mrd. $ enttäuscht: Die Aktie verliert vorbörslich rund 5 %, die US-Futures notieren gemischt (Nasdaq 100 −0,25 %); der Dax hält sich am großen Verfallstag mit +0,4 % bei rund 25.280 Punkten, um 16:00 Uhr folgt die Uni-Michigan-Stimmung.",
-        "quelle": "wallstreet-online",
-        "url": "https://www.wallstreet-online.de/nachricht/21857925-aktien-frankfurt-eroeffnung-dax-hexensabbat-stabil-terminmarkt-negative-vorgaben-kompensieren"
+        "text": "Nach dem besten Tag seit Wochen tritt die Wall Street auf der Stelle (S&P 500 −0,1 %, Dow +0,2 %): Micron fällt trotz Rekordzahlen um 7,7 %, Nike −4,5 %, Darden +6,3 %, Carnival hebt die Dividende um 33 %; die Uni-Michigan-Stimmung steigt auf 56,4 (Konsens 55,7), die Inflationserwartung bleibt bei 3,5 %.",
+        "quelle": "AP",
+        "url": "https://www.wccbcharlotte.com/2026/12/18/us-stocks-are-drifting-in-mixed-trading-after-wall-streets-euphoria-fades/"
       },
       {
         "tag": "Konflikte",
@@ -7814,12 +7818,12 @@
       {
         "tag": "Märkte",
         "titel": "Micron: Rekordquartal, aber der Ausblick bremst die Chip-Rally",
-        "text": "Micron hat im ersten Geschäftsquartal 63,6 Mrd. $ umgesetzt (Konsens 62,2 Mrd. $) und bereinigt 39,93 $ je Aktie verdient (Konsens 38,44 $). Für das laufende Quartal stellt der Speicherhersteller 68 Mrd. $ Umsatz (±1,5 Mrd.), eine Bruttomarge von rund 87 % und 43,50 $ je Aktie in Aussicht – einigen Analysten war das zu wenig, sie hatten mehr als 70 Mrd. $ erwartet. Die Aktie, die im regulären Handel um 7,2 % auf 859,81 $ gestiegen war, fiel nachbörslich um gut 8 %.\n\nDer Donnerstag war der stärkste Börsentag seit Wochen: Der S&P 500 stieg um 3,2 % auf 7.196,60 Punkte, der Nasdaq Composite um 4,1 % auf 24.420 und der Dow um 2,2 % auf 48.974. Der Halbleiterindex legte 8,7 % zu, Nvidia 11,75 %, AMD 11,6 %. Die zehnjährige US-Rendite stieg dennoch auf 4,98 %.\n\nIn Asien setzte sich die Erholung fort (MSCI Asien-Pazifik +0,8 %, Hang Seng +1 %), doch die US-Futures drehen ins Minus: S&P 500 −0,4 %, Nasdaq 100 −0,9 %. Heute ist zudem großer Verfall an den Terminbörsen, was die Schwankungen erhöhen kann.",
+        "text": "Micron hat im ersten Geschäftsquartal 63,6 Mrd. $ umgesetzt (Konsens 62,2 Mrd. $) und bereinigt 39,93 $ je Aktie verdient (Konsens 38,44 $). Für das laufende Quartal stellt der Speicherhersteller 68 Mrd. $ Umsatz (±1,5 Mrd.), eine Bruttomarge von rund 87 % und 43,50 $ je Aktie in Aussicht – einigen Analysten war das zu wenig, sie hatten mehr als 70 Mrd. $ erwartet. Die Aktie, die im regulären Handel um 7,2 % auf 859,81 $ gestiegen war, fiel nachbörslich um gut 8 %.\n\nDer Donnerstag war der stärkste Börsentag seit Wochen: Der S&P 500 stieg um 3,2 % auf 7.196,60 Punkte, der Nasdaq Composite um 4,1 % auf 24.420 und der Dow um 2,2 % auf 48.974. Der Halbleiterindex legte 8,7 % zu, Nvidia 11,75 %, AMD 11,6 %. Die zehnjährige US-Rendite stieg dennoch auf 4,98 %.\n\nZum Handelsstart am Freitag ist die Euphorie verflogen: Der S&P 500 gibt 0,1 % nach, der Nasdaq 0,2 %, der Dow steigt um 0,2 %. Micron verliert 7,7 %, weil das Management vor kurzfristigem Nachfragedruck bei NAND-Speichern warnt, Nvidia gibt nach dem 11,8-%-Sprung 1 % ab. Die Uni-Michigan-Stimmung wurde auf 56,4 Punkte nach oben revidiert (10-Monats-Hoch, November 51,5), die Inflationserwartung für ein Jahr bleibt bei 3,5 %, für fünf Jahre bei 3,2 %. Die zehnjährige Rendite liegt bei 4,98 %.",
         "wirkung": [
           {
             "markt": "Nasdaq 100",
             "richtung": "faellt",
-            "warum": "Der vorsichtige Micron-Ausblick und Gewinnmitnahmen nach dem 4-%-Sprung belasten die Chipwerte zum Handelsstart."
+            "warum": "Micron (−7,7 %) und Gewinnmitnahmen bei Nvidia bremsen den Index nach dem 4-%-Sprung vom Donnerstag."
           },
           {
             "markt": "Infineon, Aixtron (DAX/MDAX)",
@@ -7829,7 +7833,7 @@
           {
             "markt": "US-Renditen 10 J.",
             "richtung": "seitwaerts",
-            "warum": "Die Rendite liegt mit 4,98 % knapp unter 5 %; ohne wichtige US-Daten heute dürfte sie sich wenig bewegen."
+            "warum": "Die bessere Verbraucherstimmung bei stabilen Inflationserwartungen (3,5 %) ändert wenig; die Rendite hält sich bei 4,98 %."
           },
           {
             "markt": "Volatilität am Verfallstag",
@@ -7837,9 +7841,9 @@
             "warum": "Am großen Verfall laufen Optionen und Futures aus, rund um die Abrechnung um 13:00 Uhr kann es zu Kurssprüngen kommen."
           }
         ],
-        "quelle": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-        "zeit": "17.12."
+        "quelle": "AP",
+        "url": "https://www.wccbcharlotte.com/2026/12/18/us-stocks-are-drifting-in-mixed-trading-after-wall-streets-euphoria-fades/",
+        "zeit": "18.12., 17:20"
       },
       {
         "tag": "Konflikte",
@@ -8008,9 +8012,9 @@
     ]
   },
   "energie": {
-    "stand": "18.12. 15:05",
+    "stand": "18.12. 18:20",
     "oel": {
-      "lage": "Brent gibt am Freitagvormittag leicht auf rund 89,1 $ nach (WTI 81,0 $), steuert aber auf ein Wochenplus von rund 5,5 % zu: Iran traf binnen eines Tages mindestens acht Tanker in und um Hormus, die Revolutionsgarden rufen eine „neue Phase“ der Kontrolle über die Meerenge aus. Das von der IEA für 2027 erwartete Überangebot bremst den Anstieg.",
+      "lage": "Brent hält sich am Freitagnachmittag knapp unter 90 $ (+0,3 % auf 89,97 $) und steuert auf ein Wochenplus von gut 5 % zu: Iran traf binnen eines Tages mindestens acht Tanker in und um Hormus, die Revolutionsgarden rufen eine „neue Phase“ der Kontrolle über die Meerenge aus. Das von der IEA für 2027 erwartete Überangebot bremst den Anstieg.",
       "foerderung": [
         {
           "land": "USA",
