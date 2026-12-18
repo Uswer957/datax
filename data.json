@@ -1,7 +1,18 @@
 {
-  "aktualisiert": "18.12.2026, 09:10 Uhr",
+  "aktualisiert": "18.12.2026, 12:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Konjunktur",
+        "titel": "Bundesbank hebt Prognosen an: Wachstum 2027 1,1 %, Inflation 2027 3,2 %",
+        "warum": "Mehr Wachstum durch Staatsausgaben und Exporte, aber eine länger hohe Inflation – das stärkt die Argumente für weitere EZB-Erhöhungen.",
+        "quelle": "Bundesbank",
+        "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294",
+        "zeit": "18.12., 10:00",
+        "medien": [
+          "dpa"
+        ]
+      },
       {
         "tag": "Geldpolitik",
         "titel": "Bank of Japan erhöht Leitzins auf 1,50 % – höchster Stand seit 1995, weitere Schritte angekündigt",
@@ -91,19 +102,6 @@
           "Al Jazeera",
           "Reuters",
           "Euronews"
-        ]
-      },
-      {
-        "tag": "Übernahmen",
-        "titel": "Imperial Brands lehnt drittes Gebot von Altria und Japan Tobacco über 28,8 Mrd. £ ab – Frist bis 24.12.",
-        "warum": "Einer der größten Tabak-Deals seit Jahren; die Bieter müssen bis Heiligabend ein festes Angebot vorlegen oder aufgeben.",
-        "quelle": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/imperial-brands-rejects-takeover-bid-from-altria-japan-tobacco",
-        "zeit": "17.12.",
-        "medien": [
-          "Bloomberg",
-          "Reuters",
-          "Financial Times"
         ]
       }
     ],
@@ -392,7 +390,7 @@
       ]
     },
     "kalender": {
-      "stand": "18.12., 09:10 Uhr",
+      "stand": "18.12., 12:03 Uhr",
       "termine": [
         {
           "zeit": "2026-12-17T10:00:00+01:00",
@@ -522,7 +520,8 @@
           "was": "Bundesbank: Halbjahresprognose Wachstum und Inflation",
           "prognose": null,
           "vorher": null,
-          "ist": null
+          "ist": "veröffentlicht",
+          "lesart": "Wachstum 2027 auf 1,1 % angehoben, Inflation 2027 bei 3,2 % – stützt die Erwartung weiterer EZB-Erhöhungen."
         },
         {
           "zeit": "2026-12-18T11:30:00+01:00",
@@ -531,7 +530,9 @@
           "was": "Russische Zentralbank: Zinsentscheid",
           "prognose": "Halten bei 14,00 %",
           "vorher": "14,00 %",
-          "ist": null
+          "ist": "Halten bei 14,00 %",
+          "abweichung": "gleich",
+          "lesart": "Leitzins bleibt bei 14 %; die Notenbank sieht verstärkten Preisdruck und schließt eine Erhöhung bei den nächsten Sitzungen nicht aus."
         },
         {
           "zeit": "2026-12-18T16:00:00+01:00",
@@ -1178,6 +1179,19 @@
     "deutschland": [
       {
         "tag": "Bundesrat",
+        "titel": "Bundesrat macht Weg für Spritpreisdeckel frei – erste Höchstpreise ab 6. Januar",
+        "warum": "Nach Zusagen des Bundes zur Länderöffnungsklausel kein Vermittlungsausschuss; 12-Uhr-Regel und Tankrabatt enden zum Jahresende.",
+        "quelle": "Tagesspiegel",
+        "url": "https://www.tagesspiegel.de/politik/dpa-bundesrat-macht-weg-fur-spritpreisdeckel-frei-16425453.html",
+        "zeit": "18.12., 10:47",
+        "medien": [
+          "Tagesspiegel",
+          "dpa",
+          "Handelsblatt"
+        ]
+      },
+      {
+        "tag": "Bundesrat",
         "titel": "Bundesrat entscheidet über Haushalt 2027 mit rund 210 Mrd. € neuen Krediten und die Stromsteuersenkung",
         "warum": "Letzte Sitzung des Jahres mit 35 Gesetzen, darunter Spritpreisdeckel, Geheimdienstreform und Organspende-Widerspruchslösung.",
         "quelle": "Bundesrat",
@@ -1227,18 +1241,6 @@
           "Handelsblatt",
           "Berliner Zeitung",
           "ZDF"
-        ]
-      },
-      {
-        "tag": "Justiz",
-        "titel": "Pkw-Maut: Ex-Verkehrsminister Scheuer wegen Falschaussage zu sechs Monaten auf Bewährung verurteilt",
-        "warum": "Das Landgericht Berlin sah eine bewusst falsche Aussage vor dem Maut-Untersuchungsausschuss 2020 als erwiesen; die Staatsanwaltschaft hatte nur Geldstrafen gefordert.",
-        "quelle": "ZDFheute",
-        "url": "https://www.zdfheute.de/politik/deutschland/andreas-scheuer-maut-falschaussage-urteil-100.html",
-        "zeit": "17.12., 09:41",
-        "medien": [
-          "ZDFheute",
-          "Tagesspiegel"
         ]
       }
     ],
@@ -4269,6 +4271,19 @@
       "lage": "Die Chip-Rally vom Donnerstag (Nasdaq +4,1 %, Nvidia +11,75 %) wird vom vorsichtigen Micron-Ausblick gebremst, US-Futures liegen früh im Minus. Die BoJ hat wie erwartet auf 1,50 % erhöht, nach EZB (2,75 %) und der BoE-Pause. Heute zählen der große Verfall, die Bundesbank-Prognose und die US-Verbraucherstimmung um 16:00 Uhr.",
       "meldungen": [
         {
+          "tag": "Übernahmen",
+          "titel": "Imperial Brands lehnt drittes Gebot von Altria und Japan Tobacco über 28,8 Mrd. £ ab – Frist bis 24.12.",
+          "warum": "Einer der größten Tabak-Deals seit Jahren; die Bieter müssen bis Heiligabend ein festes Angebot vorlegen oder aufgeben.",
+          "quelle": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/imperial-brands-rejects-takeover-bid-from-altria-japan-tobacco",
+          "zeit": "17.12.",
+          "medien": [
+            "Bloomberg",
+            "Reuters",
+            "Financial Times"
+          ]
+        },
+        {
           "tag": "Märkte",
           "titel": "Dax schließt 1,4 % fester bei 25.175 Punkten – Infineon +6,1 %, Siemens Energy +5,7 %",
           "warum": "Die EZB-Erhöhung war eingepreist; heute bestimmen der Micron-Ausblick und der große Verfall den Handel.",
@@ -4356,17 +4371,6 @@
             "Reuters",
             "Bloomberg",
             "CNBC"
-          ]
-        },
-        {
-          "tag": "Konjunktur",
-          "titel": "Ifo-Geschäftsklima steigt nur leicht auf 90,7 Punkte – Erwartungen trüben sich ein, Handel klagt über schwaches Weihnachtsgeschäft",
-          "warum": "Achter Anstieg in Folge, aber unter Konsens 90,8: Fuest nennt die Erholung zum Jahresende „verhalten“, die LBBW spricht von einer „Nullnummer“.",
-          "quelle": "dpa-AFX",
-          "url": "https://www.ariva.de/news/roundup-deutschland-ifo-geschaeftsklima-verbessert-sich-12244628",
-          "zeit": "17.12., 10:59",
-          "medien": [
-            "dpa"
           ]
         }
       ]
@@ -5266,6 +5270,18 @@
       "lage": "Der Bundesrat schließt heute das Gesetzgebungsjahr mit dem Haushalt 2027 (rund 210 Mrd. € neue Kredite) und der Stromsteuersenkung ab. Der Bundestag hat die Reserve der Bundeswehr neu geregelt, die SPD stellt sich mit Schwesig und Heil neu auf.",
       "meldungen": [
         {
+          "tag": "Justiz",
+          "titel": "Pkw-Maut: Ex-Verkehrsminister Scheuer wegen Falschaussage zu sechs Monaten auf Bewährung verurteilt",
+          "warum": "Das Landgericht Berlin sah eine bewusst falsche Aussage vor dem Maut-Untersuchungsausschuss 2020 als erwiesen; die Staatsanwaltschaft hatte nur Geldstrafen gefordert.",
+          "quelle": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/andreas-scheuer-maut-falschaussage-urteil-100.html",
+          "zeit": "17.12., 09:41",
+          "medien": [
+            "ZDFheute",
+            "Tagesspiegel"
+          ]
+        },
+        {
           "tag": "Koalition",
           "titel": "Merz sieht die Koalition trotz SPD-Führungswechsel nicht in Gefahr – „keine Alternative zu Schwarz-Rot“",
           "warum": "Mit Manuela Schwesig dürfte eine Kritikerin der Koalition SPD-Chefin werden; Merz sagt, er habe den Eindruck, die SPD-Führung wolle an der Regierung festhalten.",
@@ -5349,19 +5365,6 @@
           "medien": [
             "ZDFheute",
             "dpa"
-          ]
-        },
-        {
-          "tag": "Bundestag",
-          "titel": "Tumulte bei Merz-Befragung: Kanzler nennt Vorwurf von CDU-Stimmen für Siegmund „infame Behauptung“",
-          "warum": "Merz sieht „keinerlei Beleg“ und verweist auf das BSW, räumt aber ein, Regierung und Bundestag müssten besser werden; Klöckner erteilt vier Ordnungsrufe, Söder schließt CDU-Stimmen nicht aus.",
-          "quelle": "Rhein-Neckar-Zeitung",
-          "url": "https://www.rnz.de/politik/nachrichten_artikel,-Nach-Siegmund-Wahl-Tumulte-im-Bundestag-bei-Merz-Befragung-_arid,2507263.html",
-          "zeit": "09.12.",
-          "medien": [
-            "Rhein-Neckar-Zeitung",
-            "dpa",
-            "Merkur"
           ]
         }
       ]
@@ -6970,7 +6973,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 18.12., 05:40 Uhr",
+    "stand": "Stand 18.12., 12:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7177,6 +7180,18 @@
         "meldungen": [
           {
             "tag": "Hormus",
+            "titel": "Revolutionsgarden rufen „neue Phase“ der Kontrolle über Hormus aus – USA bestreiten Minen-Version",
+            "warum": "Iran beansprucht offen die Steuerung des Schiffsverkehrs; das verlängert die Unsicherheit für Tanker und Ölpreis.",
+            "quelle": "Euronews",
+            "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
+            "zeit": "18.12., 10:36",
+            "medien": [
+              "Euronews",
+              "Reuters"
+            ]
+          },
+          {
+            "tag": "Hormus",
             "titel": "Peseschkian: US-„Wirtschaftskrieg“ schadet mehr als die Angriffe – Appell zum Durchhalten in der Energiekrise",
             "warum": "Zeigt, wie stark die Blockade Irans Wirtschaft trifft; Teheran setzt dennoch auf Eskalation in Hormus.",
             "quelle": "Al Jazeera",
@@ -7218,18 +7233,6 @@
             "zeit": "17.12., 10:23",
             "medien": [
               "Reuters"
-            ]
-          },
-          {
-            "titel": "Tanker „Lilac“ sinkt vor Dschibuti nach Geschosstreffer – 19 von 23 Seeleuten gerettet, vier vermisst",
-            "warum": "Erster versenkter Tanker seit Wochen; ob die Houthis verantwortlich sind, ist offen.",
-            "quelle": "gCaptain",
-            "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
-            "zeit": "16.12., 18:29",
-            "medien": [
-              "AFP",
-              "Reuters",
-              "ZDF"
             ]
           }
         ]
@@ -7741,7 +7744,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "18.12., 09:10 Uhr",
+    "stand": "18.12., 12:03 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7757,15 +7760,15 @@
       },
       {
         "tag": "Konflikte",
-        "text": "Iran hat binnen eines Tages mindestens acht Öltanker getroffen, vor allem auf der omanischen Seite der Straße von Hormus – Rekord seit Kriegsbeginn; Brent hält sich bei rund 89,5 $ und steuert auf ein Wochenplus von über 5 % zu.",
-        "quelle": "Japan Times",
-        "url": "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/"
+        "text": "Irans Revolutionsgarden rufen eine „neue Phase“ der Kontrolle über Hormus aus und sprechen von vier Tankern, die auf Minen liefen – das US-Zentralkommando bestreitet die Minen-Version; Brent gibt leicht auf 89,1 $ nach, steuert aber auf rund 5,5 % Wochenplus zu.",
+        "quelle": "Euronews",
+        "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
       },
       {
         "tag": "Deutschland",
-        "text": "Die Erzeugerpreise steigen im November um 8,5 % zum Vorjahr (Energie +19,5 %), das GfK-Konsumklima fällt auf −31,2 Punkte; der Bundesrat entscheidet heute über den Haushalt 2027, um 10:00 Uhr folgt die Bundesbank-Prognose.",
-        "quelle": "Destatis",
-        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_447_61241.html"
+        "text": "Die Bundesbank hebt ihre Prognosen an: Wachstum 2027 nun 1,1 % (Juni: 0,8 %), Inflation 2027 aber 3,2 % – nach Erzeugerpreisen von +8,5 % und einem GfK-Konsumklima von −31,2; der Bundesrat billigt den Spritpreisdeckel ab 6. Januar.",
+        "quelle": "Bundesbank",
+        "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294"
       },
       {
         "tag": "Politik",
@@ -7838,7 +7841,7 @@
       {
         "tag": "Konflikte",
         "titel": "Rekord im Tankerkrieg: Iran trifft acht Schiffe an einem Tag",
-        "text": "Iran hat nach Angaben aus Schifffahrtskreisen binnen 24 Stunden mindestens acht Öltanker getroffen, so viele wie nie an einem Tag seit Beginn des Krieges mit den USA und Israel im Februar. Die Angriffe zielten auf Schiffe auf der omanischen Seite der Straße von Hormus; Teheran stellt sie als Vergeltung für die US-Seeblockade seiner Häfen dar. Die Revolutionsgarden hatten zuvor eine „neue Phase“ der Kontrolle über die Meerenge ausgerufen.\n\nPräsident Peseschkian rief die Iraner auf, die Regierung durch die Energiekrise zu tragen; der „Wirtschaftskrieg“ der USA richte mehr Schaden an als die militärischen Angriffe.\n\nAm Ölmarkt bleibt die Reaktion begrenzt, weil die IEA für 2027 ein Überangebot erwartet: Brent schloss nahe 87,5 $ (+1,5 %), WTI bei rund 81 $. Teurer werden vor allem Fracht und Kriegsrisikoprämien für den Golf.",
+        "text": "Iran hat nach Angaben aus Schifffahrtskreisen binnen 24 Stunden mindestens acht Öltanker getroffen, so viele wie nie an einem Tag seit Beginn des Krieges mit den USA und Israel im Februar. Die Angriffe zielten auf Schiffe auf der omanischen Seite der Straße von Hormus; Teheran stellt sie als Vergeltung für die US-Seeblockade seiner Häfen dar. Die Revolutionsgarden hatten zuvor eine „neue Phase“ der Kontrolle über die Meerenge ausgerufen.\n\nPräsident Peseschkian rief die Iraner auf, die Regierung durch die Energiekrise zu tragen; der „Wirtschaftskrieg“ der USA richte mehr Schaden an als die militärischen Angriffe.\n\nAm Ölmarkt bleibt die Reaktion begrenzt, weil die IEA für 2027 ein Überangebot erwartet: Brent schloss nahe 87,5 $ (+1,5 %), WTI bei rund 81 $. Teurer werden vor allem Fracht und Kriegsrisikoprämien für den Golf.\n\nAm Freitagvormittag riefen die Revolutionsgarden eine „neue Phase der Steuerung und Kontrolle des Seeverkehrs“ in der Meerenge aus. Ihre Marine erklärte, vier Tanker seien auf „gefälschten, nicht genehmigten Routen“ auf Minen gelaufen und explodiert; das US-Zentralkommando wies die Minen-Version zurück, bestritt die Treffer aber nicht. Brent gab am Vormittag leicht auf 89,1 $ nach (WTI 81,0 $), liegt aber rund 5,5 % über dem Wochenbeginn.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -7862,28 +7865,33 @@
       },
       {
         "tag": "Deutschland",
-        "titel": "Erzeugerpreise +8,5 %, Konsumklima −31,2 – Bundesrat und Bundesbank-Prognose",
-        "text": "Am Morgen kamen zwei schwache Signale: Die Erzeugerpreise gewerblicher Produkte stiegen im November um 0,4 % zum Vormonat (erwartet: −0,5 %) und um 8,5 % zum Vorjahr, den stärksten Anstieg seit Februar 2023. Treiber ist Energie (+19,5 %, Mineralölerzeugnisse +45,9 %); ohne Energie liegt der Anstieg bei 3,8 %. Gleichzeitig fiel das GfK-Konsumklima für Januar auf −31,2 Punkte (erwartet: −29,6), die Anschaffungsneigung sank auf den tiefsten Stand seit April.\n\nDer Bundesrat berät in seiner letzten Sitzung des Jahres 67 Punkte, darunter 35 Gesetze des Bundestags. Im Mittelpunkt steht der Haushalt 2027 mit Ausgaben von rund 556 Mrd. € und einer Neuverschuldung von insgesamt rund 210 Mrd. € (inklusive Sondervermögen). Das Haushaltsbegleitgesetz senkt die Stromsteuer ab Januar für ein Jahr auf das EU-Minimum, führt ab 2028 eine Zuckersteuer auf Softdrinks ein, erhöht die Branntweinsteuer und kürzt den Bundeszuschuss zur Rente um 3 Mrd. €. Außerdem stehen der Spritpreisdeckel (Wirtschaftsausschuss empfiehlt den Vermittlungsausschuss), die Geheimdienstreform, die Widerspruchslösung bei der Organspende ab 2030 und die EEG-Novelle auf der Tagesordnung.\n\nDer Bundestag hatte am späten Donnerstagabend noch verpflichtende Wehrübungen für Reservisten beschlossen: Die Reserve soll bis 2033 von rund 60.000 auf mindestens 200.000 Personen wachsen.\n\nUm 10:00 Uhr veröffentlicht die Bundesbank ihre halbjährliche Prognose für Wachstum und Inflation – nach der EZB-Erhöhung und den angehobenen Inflationsprojektionen ein wichtiges Signal für die Zinserwartungen.",
+        "titel": "Bundesbank: mehr Wachstum, aber 3,2 % Inflation 2027 – Bundesrat billigt Spritpreisdeckel",
+        "text": "Die Bundesbank hat um 10:00 Uhr ihre Halbjahresprognose vorgelegt und beide Kennzahlen angehoben: Das reale Wachstum soll 2026 bei 1,0 %, 2027 bei 1,1 % (Juni: 0,8 %) und 2028 bei 1,0 % liegen. Treiber sind höhere Staatsausgaben, steigende Exporte und eine langsam anziehende Binnennachfrage. Die Inflation (HVPI) bleibt dagegen länger hoch: 2,7 % in diesem Jahr, 3,2 % im Jahr 2027, erst 2028 sinkt sie auf 2,6 %. Präsident Nagel verweist auf die höheren Energiepreise und deren Durchwirkung auf andere Güter. Das Staatsdefizit sieht die Bundesbank 2026 bei 4,1 % des BIP, die Schuldenquote steigt bis 2029 auf 71,4 %.\n\nAm Morgen kamen zwei schwache Signale: Die Erzeugerpreise stiegen im November um 8,5 % zum Vorjahr (Energie +19,5 %), das GfK-Konsumklima fiel auf −31,2 Punkte (erwartet: −29,6).\n\nDer Bundesrat hat in seiner letzten Sitzung des Jahres den Spritpreisdeckel gebilligt: Nach Zusagen des Bundes zur umstrittenen Länderöffnungsklausel verzichteten die Länder auf den Vermittlungsausschuss. Die Markttransparenzstelle berechnet ab 6. Januar werktags Höchstpreise für Super E5, E10 und Diesel; die 12-Uhr-Regel und der Tankrabatt enden zum 31. Dezember. Außerdem steht der Haushalt 2027 (Ausgaben rund 556 Mrd. €, Neuverschuldung inklusive Sondervermögen rund 210 Mrd. €) mit der Stromsteuersenkung auf der Tagesordnung.",
         "wirkung": [
           {
             "markt": "Bund-Rendite 10 J.",
             "richtung": "steigt",
-            "warum": "Die hohe Neuverschuldung und die gestrige EZB-Erhöhung halten die Rendite über 3,15 %."
+            "warum": "Eine Inflationsprognose von 3,2 % für 2027 und die hohe Neuverschuldung stützen Erwartungen weiterer EZB-Erhöhungen."
           },
           {
-            "markt": "Versorger (E.ON, RWE)",
-            "richtung": "unsicher",
-            "warum": "Die Stromsteuersenkung entlastet Kunden; ruft der Bundesrat beim Spritpreisdeckel den Vermittlungsausschuss an, verzögert sich das Paket."
+            "markt": "EZB-Erhöhung bis März",
+            "richtung": "steigt",
+            "warum": "Die Bundesbank sieht die Inflation länger über dem Ziel als im Juni – Rückenwind für die Falken im EZB-Rat."
+          },
+          {
+            "markt": "Mineralöl- und Tankstellenbetreiber",
+            "richtung": "faellt",
+            "warum": "Der Spritpreisdeckel begrenzt ab 6. Januar die Margen an der Zapfsäule, Bußgelder bis 100.000 € drohen."
           },
           {
             "markt": "DAX-Konsumwerte",
             "richtung": "faellt",
-            "warum": "Steigende Erzeugerpreise und die schwache Kauflaune drücken Margen und Absatz von Handel und Konsumgüterherstellern; der große Verfall dürfte den Gesamtindex dagegen um 25.300 Punkte halten."
+            "warum": "Steigende Erzeugerpreise und die schwache Kauflaune drücken Margen und Absatz von Handel und Konsumgüterherstellern."
           }
         ],
-        "quelle": "Bundesrat",
-        "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html",
-        "zeit": "18.12., 08:00"
+        "quelle": "Bundesbank",
+        "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294",
+        "zeit": "18.12., 10:00"
       },
       {
         "tag": "Politik",
@@ -7997,9 +8005,9 @@
     ]
   },
   "energie": {
-    "stand": "18.12. 09:10",
+    "stand": "18.12. 12:03",
     "oel": {
-      "lage": "Brent notiert am Freitagmorgen bei rund 89,5 $, WTI bei rund 81,3 $ – beide steuern nach Zuwächsen von 3 % und 4 % am Mittwoch und Donnerstag auf ein Wochenplus von über 5 % zu: Iran traf binnen eines Tages mindestens acht Tanker in und um Hormus, dazu kamen Drohnenangriffe auf zwei Tanker bei Basra. Das von der IEA für 2027 erwartete Überangebot bremst den Anstieg.",
+      "lage": "Brent gibt am Freitagvormittag leicht auf rund 89,1 $ nach (WTI 81,0 $), steuert aber auf ein Wochenplus von rund 5,5 % zu: Iran traf binnen eines Tages mindestens acht Tanker in und um Hormus, die Revolutionsgarden rufen eine „neue Phase“ der Kontrolle über die Meerenge aus. Das von der IEA für 2027 erwartete Überangebot bremst den Anstieg.",
       "foerderung": [
         {
           "land": "USA",
@@ -8295,6 +8303,19 @@
     ],
     "news": [
       {
+        "tag": "Kraftstoffe",
+        "titel": "Bundesrat billigt Spritpreisdeckel: werktägliche Höchstpreise für Benzin und Diesel ab 6. Januar",
+        "warum": "Ersetzt Tankrabatt und 12-Uhr-Regel zum Jahreswechsel; Bußgelder bis 100.000 € bei Verstößen.",
+        "quelle": "Tagesspiegel",
+        "url": "https://www.tagesspiegel.de/politik/dpa-bundesrat-macht-weg-fur-spritpreisdeckel-frei-16425453.html",
+        "zeit": "18.12., 10:47",
+        "medien": [
+          "Tagesspiegel",
+          "dpa",
+          "Handelsblatt"
+        ]
+      },
+      {
         "tag": "Öl",
         "titel": "Rekord im Tankerkrieg: Iran trifft acht Öltanker an einem Tag, vor allem auf omanischer Seite",
         "warum": "Ausweichrouten im Golf werden unsicher, Frachtraten und Kriegsrisikoprämien steigen.",
@@ -8366,19 +8387,6 @@
           "Reuters",
           "CNBC",
           "Bloomberg"
-        ]
-      },
-      {
-        "tag": "Hormus",
-        "titel": "Tanker vor Dschibuti versenkt – vier Seeleute vermisst",
-        "warum": "Der Seekrieg weitet sich auf den Golf von Aden aus; Versicherungsprämien dürften steigen.",
-        "quelle": "gCaptain",
-        "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
-        "zeit": "16.12., 18:29",
-        "medien": [
-          "AFP",
-          "Reuters",
-          "ZDF"
         ]
       }
     ]
