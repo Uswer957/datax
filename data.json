@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "18.12.2026, 05:40 Uhr",
+  "aktualisiert": "18.12.2026, 09:10 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -39,6 +39,19 @@
           "Reuters",
           "AP",
           "CNBC"
+        ]
+      },
+      {
+        "tag": "Konjunktur",
+        "titel": "Erzeugerpreise steigen um 8,5 % – stärkster Anstieg seit Februar 2023; GfK-Konsumklima fällt auf −31,2",
+        "warum": "Energie verteuert sich zum Vorjahr um 19,5 %, während die Kauflaune unter den Erwartungen bleibt – Stagflationssignal für Deutschland zum Jahresende.",
+        "quelle": "Destatis",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_447_61241.html",
+        "zeit": "18.12., 08:00",
+        "medien": [
+          "Reuters",
+          "Handelsblatt",
+          "dpa"
         ]
       },
       {
@@ -91,19 +104,6 @@
           "Bloomberg",
           "Reuters",
           "Financial Times"
-        ]
-      },
-      {
-        "tag": "Märkte",
-        "titel": "Dax schließt 1,4 % fester bei 25.175 Punkten – Infineon +6,1 %, Siemens Energy +5,7 %",
-        "warum": "Die EZB-Erhöhung war eingepreist; heute bestimmen der Micron-Ausblick und der große Verfall den Handel.",
-        "quelle": "dpa-AFX",
-        "url": "https://aktiencheck.de/artikel/dax-check-am-abend-infineon-siemens-energy-siemens-deutsche-bank-vorn-beiersdorf",
-        "zeit": "17.12., 18:07",
-        "medien": [
-          "dpa",
-          "Handelsblatt",
-          "n-tv"
         ]
       }
     ],
@@ -392,7 +392,7 @@
       ]
     },
     "kalender": {
-      "stand": "18.12., 05:40 Uhr",
+      "stand": "18.12., 09:10 Uhr",
       "termine": [
         {
           "zeit": "2026-12-17T10:00:00+01:00",
@@ -487,18 +487,33 @@
           "land": "UK",
           "wichtig": 1,
           "was": "Einzelhandelsumsatz Nov. (M/M)",
-          "prognose": "+0,1 %",
+          "prognose": "−0,2 %",
           "vorher": null,
-          "ist": null
+          "ist": "+0,3 %",
+          "abweichung": "hoeher",
+          "lesart": "Black Friday und Spielekäufe stützen den Absatz überraschend; nach der BoE-Pause stärkt das die Erwartung einer Erhöhung im Februar."
         },
         {
           "zeit": "2026-12-18T08:00:00+01:00",
           "land": "DE",
           "wichtig": 1,
-          "was": "Erzeugerpreise Nov. und GfK-Konsumklima Jan.",
-          "prognose": "PPI −0,5 % M/M; GfK −29,8",
+          "was": "Erzeugerpreise Nov. (M/M)",
+          "prognose": "−0,5 %",
           "vorher": null,
-          "ist": null
+          "ist": "+0,4 %",
+          "abweichung": "hoeher",
+          "lesart": "Zum Vorjahr +8,5 %, stärkster Anstieg seit Februar 2023; Energie +19,5 % – der Preisdruck in der Pipeline stützt den Kurs der EZB."
+        },
+        {
+          "zeit": "2026-12-18T08:00:00+01:00",
+          "land": "DE",
+          "wichtig": 1,
+          "was": "GfK-Konsumklima Jan.",
+          "prognose": "−29,6",
+          "vorher": "−30,1",
+          "ist": "−31,2",
+          "abweichung": "tiefer",
+          "lesart": "Tiefster Stand seit Monaten, Anschaffungsneigung fällt; der private Konsum dürfte 2027 kaum zum Wachstum beitragen."
         },
         {
           "zeit": "2026-12-18T10:00:00+01:00",
@@ -4254,6 +4269,19 @@
       "lage": "Die Chip-Rally vom Donnerstag (Nasdaq +4,1 %, Nvidia +11,75 %) wird vom vorsichtigen Micron-Ausblick gebremst, US-Futures liegen früh im Minus. Die BoJ hat wie erwartet auf 1,50 % erhöht, nach EZB (2,75 %) und der BoE-Pause. Heute zählen der große Verfall, die Bundesbank-Prognose und die US-Verbraucherstimmung um 16:00 Uhr.",
       "meldungen": [
         {
+          "tag": "Märkte",
+          "titel": "Dax schließt 1,4 % fester bei 25.175 Punkten – Infineon +6,1 %, Siemens Energy +5,7 %",
+          "warum": "Die EZB-Erhöhung war eingepreist; heute bestimmen der Micron-Ausblick und der große Verfall den Handel.",
+          "quelle": "dpa-AFX",
+          "url": "https://aktiencheck.de/artikel/dax-check-am-abend-infineon-siemens-energy-siemens-deutsche-bank-vorn-beiersdorf",
+          "zeit": "17.12., 18:07",
+          "medien": [
+            "dpa",
+            "Handelsblatt",
+            "n-tv"
+          ]
+        },
+        {
           "tag": "Geldpolitik",
           "titel": "Bank of England hält Leitzins überraschend bei 4 % – 5:4-Abstimmung, Erhöhung im Februar möglich",
           "warum": "Der Markt hatte zu rund 80 % mit einer Erhöhung gerechnet; das Pfund fällt, kurze Gilt-Renditen sinken.",
@@ -4339,19 +4367,6 @@
           "zeit": "17.12., 10:59",
           "medien": [
             "dpa"
-          ]
-        },
-        {
-          "tag": "Geldpolitik",
-          "titel": "EU-Gipfel bestimmt Pablo Hernández de Cos ab Februar zum EZB-Präsidenten – Brunnermeier und Boone ins Direktorium",
-          "warum": "Der Wechsel kommt mitten im Zinserhöhungszyklus; heute um 14:15 Uhr entscheidet noch Lagarde.",
-          "quelle": "Axios",
-          "url": "https://www.axios.com/2026/12/16/ecb-president-hernandez-de-cos-lagarde",
-          "zeit": "17.12., 00:32",
-          "medien": [
-            "Axios",
-            "Reuters",
-            "Bloomberg"
           ]
         }
       ]
@@ -7726,7 +7741,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "18.12., 05:40 Uhr",
+    "stand": "18.12., 09:10 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7736,21 +7751,21 @@
       },
       {
         "tag": "Märkte",
-        "text": "Micron meldet Rekordzahlen (Umsatz 63,6 Mrd. $, EPS 39,93 $ statt 38,44 $), doch der Ausblick von 68 Mrd. $ liegt unter den höchsten Schätzungen: Die Aktie fällt nachbörslich um 8 %, Nasdaq-Futures geben 0,9 % nach – nach dem Rallytag mit S&P 500 +3,2 % und Nasdaq +4,1 %.",
-        "quelle": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+        "text": "Micron meldet Rekordzahlen (Umsatz 63,6 Mrd. $, EPS 39,93 $ statt 38,44 $), doch der Ausblick von 68 Mrd. $ enttäuscht hohe Erwartungen: Die Aktie verliert in Frankfurt rund 7 %, der Dax startet am großen Verfallstag kaum verändert bei rund 25.240 Punkten.",
+        "quelle": "wallstreet-online",
+        "url": "https://www.wallstreet-online.de/nachricht/21857925-aktien-frankfurt-eroeffnung-dax-hexensabbat-stabil-terminmarkt-negative-vorgaben-kompensieren"
       },
       {
         "tag": "Konflikte",
-        "text": "Iran hat binnen eines Tages mindestens acht Öltanker getroffen, vor allem auf der omanischen Seite der Straße von Hormus – Rekord seit Kriegsbeginn; Präsident Peseschkian ruft die Bevölkerung zum Durchhalten in der Energiekrise auf, Brent hält sich bei rund 87,5 $.",
+        "text": "Iran hat binnen eines Tages mindestens acht Öltanker getroffen, vor allem auf der omanischen Seite der Straße von Hormus – Rekord seit Kriegsbeginn; Brent hält sich bei rund 89,5 $ und steuert auf ein Wochenplus von über 5 % zu.",
         "quelle": "Japan Times",
         "url": "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/"
       },
       {
         "tag": "Deutschland",
-        "text": "Der Bundesrat entscheidet heute über den Haushalt 2027 (556 Mrd. € Ausgaben, rund 210 Mrd. € neue Kredite) und die befristete Stromsteuersenkung ab Januar; um 10:00 Uhr legt die Bundesbank ihre neue Konjunkturprognose vor.",
-        "quelle": "Bundesrat",
-        "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+        "text": "Die Erzeugerpreise steigen im November um 8,5 % zum Vorjahr (Energie +19,5 %), das GfK-Konsumklima fällt auf −31,2 Punkte; der Bundesrat entscheidet heute über den Haushalt 2027, um 10:00 Uhr folgt die Bundesbank-Prognose.",
+        "quelle": "Destatis",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_447_61241.html"
       },
       {
         "tag": "Politik",
@@ -7847,8 +7862,8 @@
       },
       {
         "tag": "Deutschland",
-        "titel": "Bundesrat: Haushalt 2027 und Stromsteuer – Bundesbank-Prognose um 10 Uhr",
-        "text": "Der Bundesrat berät in seiner letzten Sitzung des Jahres 67 Punkte, darunter 35 Gesetze des Bundestags. Im Mittelpunkt steht der Haushalt 2027 mit Ausgaben von rund 556 Mrd. € und einer Neuverschuldung von insgesamt rund 210 Mrd. € (inklusive Sondervermögen). Das Haushaltsbegleitgesetz senkt die Stromsteuer ab Januar für ein Jahr auf das EU-Minimum, führt ab 2028 eine Zuckersteuer auf Softdrinks ein, erhöht die Branntweinsteuer und kürzt den Bundeszuschuss zur Rente um 3 Mrd. €. Außerdem stehen der Spritpreisdeckel (Wirtschaftsausschuss empfiehlt den Vermittlungsausschuss), die Geheimdienstreform, die Widerspruchslösung bei der Organspende ab 2030 und die EEG-Novelle auf der Tagesordnung.\n\nDer Bundestag hatte am späten Donnerstagabend noch verpflichtende Wehrübungen für Reservisten beschlossen: Die Reserve soll bis 2033 von rund 60.000 auf mindestens 200.000 Personen wachsen.\n\nUm 10:00 Uhr veröffentlicht die Bundesbank ihre halbjährliche Prognose für Wachstum und Inflation – nach der EZB-Erhöhung und den angehobenen Inflationsprojektionen ein wichtiges Signal für die Zinserwartungen.",
+        "titel": "Erzeugerpreise +8,5 %, Konsumklima −31,2 – Bundesrat und Bundesbank-Prognose",
+        "text": "Am Morgen kamen zwei schwache Signale: Die Erzeugerpreise gewerblicher Produkte stiegen im November um 0,4 % zum Vormonat (erwartet: −0,5 %) und um 8,5 % zum Vorjahr, den stärksten Anstieg seit Februar 2023. Treiber ist Energie (+19,5 %, Mineralölerzeugnisse +45,9 %); ohne Energie liegt der Anstieg bei 3,8 %. Gleichzeitig fiel das GfK-Konsumklima für Januar auf −31,2 Punkte (erwartet: −29,6), die Anschaffungsneigung sank auf den tiefsten Stand seit April.\n\nDer Bundesrat berät in seiner letzten Sitzung des Jahres 67 Punkte, darunter 35 Gesetze des Bundestags. Im Mittelpunkt steht der Haushalt 2027 mit Ausgaben von rund 556 Mrd. € und einer Neuverschuldung von insgesamt rund 210 Mrd. € (inklusive Sondervermögen). Das Haushaltsbegleitgesetz senkt die Stromsteuer ab Januar für ein Jahr auf das EU-Minimum, führt ab 2028 eine Zuckersteuer auf Softdrinks ein, erhöht die Branntweinsteuer und kürzt den Bundeszuschuss zur Rente um 3 Mrd. €. Außerdem stehen der Spritpreisdeckel (Wirtschaftsausschuss empfiehlt den Vermittlungsausschuss), die Geheimdienstreform, die Widerspruchslösung bei der Organspende ab 2030 und die EEG-Novelle auf der Tagesordnung.\n\nDer Bundestag hatte am späten Donnerstagabend noch verpflichtende Wehrübungen für Reservisten beschlossen: Die Reserve soll bis 2033 von rund 60.000 auf mindestens 200.000 Personen wachsen.\n\nUm 10:00 Uhr veröffentlicht die Bundesbank ihre halbjährliche Prognose für Wachstum und Inflation – nach der EZB-Erhöhung und den angehobenen Inflationsprojektionen ein wichtiges Signal für die Zinserwartungen.",
         "wirkung": [
           {
             "markt": "Bund-Rendite 10 J.",
@@ -7861,14 +7876,14 @@
             "warum": "Die Stromsteuersenkung entlastet Kunden; ruft der Bundesrat beim Spritpreisdeckel den Vermittlungsausschuss an, verzögert sich das Paket."
           },
           {
-            "markt": "DAX",
-            "richtung": "seitwaerts",
-            "warum": "Die Bundesbank-Prognose dürfte nur eine langsame Erholung zeigen; der Verfall und die US-Futures sind heute wichtiger."
+            "markt": "DAX-Konsumwerte",
+            "richtung": "faellt",
+            "warum": "Steigende Erzeugerpreise und die schwache Kauflaune drücken Margen und Absatz von Handel und Konsumgüterherstellern; der große Verfall dürfte den Gesamtindex dagegen um 25.300 Punkte halten."
           }
         ],
         "quelle": "Bundesrat",
         "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html",
-        "zeit": "18.12."
+        "zeit": "18.12., 08:00"
       },
       {
         "tag": "Politik",
@@ -7982,9 +7997,9 @@
     ]
   },
   "energie": {
-    "stand": "18.12. 05:40",
+    "stand": "18.12. 09:10",
     "oel": {
-      "lage": "Brent schloss am Donnerstag nahe 87,5 $ (+1,5 %), WTI bei rund 80,6 $ und gibt früh leicht nach: Iran traf binnen eines Tages mindestens acht Tanker in und um Hormus, dazu kam ein Abbau der US-Rohöllager um 2,1 Mio. Barrel. Das von der IEA für 2027 erwartete Überangebot bremst den Anstieg.",
+      "lage": "Brent notiert am Freitagmorgen bei rund 89,5 $, WTI bei rund 81,3 $ – beide steuern nach Zuwächsen von 3 % und 4 % am Mittwoch und Donnerstag auf ein Wochenplus von über 5 % zu: Iran traf binnen eines Tages mindestens acht Tanker in und um Hormus, dazu kamen Drohnenangriffe auf zwei Tanker bei Basra. Das von der IEA für 2027 erwartete Überangebot bremst den Anstieg.",
       "foerderung": [
         {
           "land": "USA",
