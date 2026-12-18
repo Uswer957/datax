@@ -1,90 +1,53 @@
 {
-  "aktualisiert": "17.12.2026, 20:03 Uhr",
+  "aktualisiert": "18.12.2026, 05:40 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
-        "tag": "Märkte",
-        "titel": "Wall Street mit breiter Rally: Nasdaq +3,6 %, S&P 500 +2,8 % – Nvidia +10 %, Moderna +25 %, Wolfspeed +37 %",
-        "warum": "Die Chip-Erholung erfasst fast alle Sektoren; zugleich steigt die 10-jährige US-Rendite auf 4,98 %, die Micron-Zahlen um 22:05 Uhr gelten als Test.",
-        "quelle": "Motley Fool",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/",
-        "zeit": "17.12., 18:22",
+        "tag": "Geldpolitik",
+        "titel": "Bank of Japan erhöht Leitzins auf 1,50 % – höchster Stand seit 1995, weitere Schritte angekündigt",
+        "warum": "Die dritte Erhöhung 2026 (7:2 Stimmen) verringert den Zinsabstand zu den USA; der Yen reagiert mit 161,2 je Dollar nur verhalten.",
+        "quelle": "Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/",
+        "zeit": "18.12.",
         "medien": [
-          "Motley Fool",
-          "Reuters",
-          "AP"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "Nvidia steigt rund 8 % – Anthropic will sich laut Bloomberg 17 Mrd. $ für Nvidia-Chips finanzieren",
-        "warum": "Goldman Sachs, Apollo und Blackstone verhandeln über die Kreditfinanzierung; der Deal würde Nvidias Absatz an KI-Labore absichern und befeuert die Chip-Rally vor den Micron-Zahlen.",
-        "quelle": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic",
-        "zeit": "16.12.",
-        "medien": [
+          "Japan Times",
           "Bloomberg",
           "Reuters"
         ]
       },
       {
-        "tag": "Politik",
-        "titel": "Lutnick vor dem Senat: Anklage gegen Ex-Megaspeed-Managerin „sehr bald“ – 127.000 H200-Chips gingen mit Lizenz nach China",
-        "warum": "Der Handelsminister schiebt die Verzögerung bei der Sperre von Megaspeed auf Finanzministerium und Handelsbeauftragten, Senator Andy Kim fordert seinen Rücktritt; Nvidia steigt trotzdem.",
-        "quelle": "Fortune",
-        "url": "https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/",
-        "zeit": "17.12., 17:23",
+        "tag": "Unternehmen",
+        "titel": "Micron: Rekordumsatz von 63,6 Mrd. $, aber Ausblick unter hohen Erwartungen – Aktie nachbörslich −8 %",
+        "warum": "Der Speicherhersteller gilt als Gradmesser der KI-Nachfrage; seine Reaktion entscheidet, ob die Chip-Rally weiterläuft.",
+        "quelle": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+        "zeit": "17.12.",
         "medien": [
-          "Fortune",
-          "CBS News",
-          "Axios",
-          "Washington Post"
+          "CNBC",
+          "Reuters",
+          "Bloomberg"
         ]
       },
       {
         "tag": "Märkte",
-        "titel": "Dax schließt 1,4 % fester bei 25.175 Punkten – KI-Werte gefragt, Wall Street mit Tech-Rally",
-        "warum": "Nach fünf Verlusttagen in Folge schließt der Dax wieder über der 25.000er-Marke nahe dem Tageshoch, getragen von KI- und Chipwerten.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-weiter-auf-erholungskurs-nach-12245375",
-        "zeit": "17.12., 17:49",
+        "titel": "Wall Street mit bestem Tag seit Wochen: S&P 500 +3,2 %, Nasdaq +4,1 % – Nvidia +11,75 %, Chipindex +8,7 %",
+        "warum": "Alle Sektoren legten zu; die Erholung nach dem KI-Ausverkauf trifft aber auf eine 10-jährige Rendite von fast 5 %.",
+        "quelle": "Motley Fool",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+        "zeit": "17.12.",
         "medien": [
-          "dpa"
-        ]
-      },
-      {
-        "tag": "Geldpolitik",
-        "titel": "Bank of England hält Leitzins überraschend bei 4 % – 5:4-Abstimmung, Erhöhung im Februar möglich",
-        "warum": "Der Markt hatte zu rund 80 % mit einer Erhöhung gerechnet; das Pfund fällt, kurze Gilt-Renditen sinken.",
-        "quelle": "Euronews",
-        "url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
-        "zeit": "17.12., 13:45",
-        "medien": [
-          "Euronews",
           "Reuters",
+          "AP",
           "CNBC"
         ]
       },
       {
-        "tag": "Geldpolitik",
-        "titel": "EZB erhöht Einlagensatz zum dritten Mal in diesem Jahr auf 2,75 % – Inflationsprognose 2027 auf 3,1 %",
-        "warum": "Die höheren Projektionen halten eine weitere Erhöhung im Frühjahr offen, einen Zinspfad gibt die EZB nicht vor.",
-        "quelle": "ZDFheute",
-        "url": "https://zdfheute.de/wirtschaft/ezb-leitzins-anhebung-100.html",
-        "zeit": "17.12., 14:19",
-        "medien": [
-          "ZDFheute",
-          "Reuters",
-          "CNBC"
-        ]
-      },
-      {
-        "tag": "Energie",
-        "titel": "Ölpreise ziehen weiter an: Brent +2,1 % auf 87,99 $ – Revolutionsgarden melden vier brennende Tanker in Hormus",
-        "warum": "Iran ruft eine „neue Phase der Kontrolle“ der Meerenge aus; die Kriegsprämie kehrt ausgerechnet am Zinstag von EZB und BoE zurück.",
-        "quelle": "Reuters",
-        "url": "https://www.brecorder.com/news/40454053/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns",
-        "zeit": "17.12., 05:32",
+        "tag": "Unternehmen",
+        "titel": "Nike verfehlt Erwartungen: EPS 0,37 $ statt 0,39 $, Umsatz −11 % – China bremst den Umbau",
+        "warum": "Der Ausblick bleibt bestätigt, doch der Umsatzrückgang zeigt, wie lang die Sanierung dauert; das trifft auch Adidas und Puma.",
+        "quelle": "Investing.com",
+        "url": "https://www.investing.com/news/stock-market-news/nike-shares-fall-after-q2-miss-and-weak-fiscal-2027-outlook-5093615",
+        "zeit": "17.12., 22:25",
         "medien": [
           "Reuters",
           "CNBC",
@@ -92,15 +55,55 @@
         ]
       },
       {
-        "tag": "Unternehmen",
-        "titel": "US-Gericht verlangt von Clearstream Herausgabe von 1,98 Mrd. $ an Iran-Geldern – Deutsche Börse −2,5 %",
-        "warum": "Clearstream geht in Berufung und sieht keinen Bedarf für eine Rückstellung, die Vollstreckung ist bis dahin ausgesetzt.",
-        "quelle": "Reuters",
-        "url": "https://www.onvista.de/news/2026/12-17-schlappe-fuer-clearstream-im-iran-streit-vor-us-gericht-0-20-26593676",
-        "zeit": "17.12., 09:10",
+        "tag": "Regulierung",
+        "titel": "Lutnick: Nvidia drohen hohe Strafen, falls die Kundenprüfung im Schmuggelfall versagt hat",
+        "warum": "Nach dem 12-%-Sprung belastet das Risiko neuer Auflagen die Aktie; der Senatsausschuss lädt Nvidias Chefjustiziar vor.",
+        "quelle": "Business Standard",
+        "url": "https://www.business-standard.com/amp/world-news/nvidia-faces-big-fines-if-vetting-fell-short-says-us-commerce-secy-126121800087_1.html",
+        "zeit": "18.12., 03:57",
         "medien": [
+          "Bloomberg",
+          "Fortune",
+          "NBC News"
+        ]
+      },
+      {
+        "tag": "Regulierung",
+        "titel": "EU verhängt Rekordstrafe von 1,91 Mrd. € gegen TikTok wegen süchtig machenden Designs",
+        "warum": "Erste große DSA-Strafe: TikTok soll Endlos-Scrollen abschalten und Nutzungslimits einführen, der Konzern will klagen.",
+        "quelle": "France 24",
+        "url": "https://www.france24.com/en/europe/20261217-eu-fines-tiktok-record-1-9-billion-euros-over-harmful-addictive-design",
+        "zeit": "17.12.",
+        "medien": [
+          "Al Jazeera",
           "Reuters",
-          "dpa"
+          "Euronews"
+        ]
+      },
+      {
+        "tag": "Übernahmen",
+        "titel": "Imperial Brands lehnt drittes Gebot von Altria und Japan Tobacco über 28,8 Mrd. £ ab – Frist bis 24.12.",
+        "warum": "Einer der größten Tabak-Deals seit Jahren; die Bieter müssen bis Heiligabend ein festes Angebot vorlegen oder aufgeben.",
+        "quelle": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/imperial-brands-rejects-takeover-bid-from-altria-japan-tobacco",
+        "zeit": "17.12.",
+        "medien": [
+          "Bloomberg",
+          "Reuters",
+          "Financial Times"
+        ]
+      },
+      {
+        "tag": "Märkte",
+        "titel": "Dax schließt 1,4 % fester bei 25.175 Punkten – Infineon +6,1 %, Siemens Energy +5,7 %",
+        "warum": "Die EZB-Erhöhung war eingepreist; heute bestimmen der Micron-Ausblick und der große Verfall den Handel.",
+        "quelle": "dpa-AFX",
+        "url": "https://aktiencheck.de/artikel/dax-check-am-abend-infineon-siemens-energy-siemens-deutsche-bank-vorn-beiersdorf",
+        "zeit": "17.12., 18:07",
+        "medien": [
+          "dpa",
+          "Handelsblatt",
+          "n-tv"
         ]
       }
     ],
@@ -144,46 +147,46 @@
     "verschuldung_quelle": "Quote: IWF Fiscal Monitor April 2026 (Stand 2025), via Analysis Atlas. Absolut: Destatis (DE, Q1 2026), US-Treasury (Sept. 2026), Japan Zentralregierung (Juni 2026), INSEE (März 2026).",
     "termine": [
       {
-        "datum": "17.12.",
-        "was": "Accenture, Cintas und General Mills: Zahlen (vorbörslich)"
-      },
-      {
-        "datum": "17.12.",
-        "was": "Metro, Zeiss und Bertrandt: Jahreszahlen"
-      },
-      {
-        "datum": "17.12.",
-        "was": "Micron: Zahlen Q1 GJ 2027 (22:00 Uhr)"
-      },
-      {
-        "datum": "17.12.",
-        "was": "Nike: Zahlen Q2 GJ 2027 (22:15 Uhr)"
-      },
-      {
         "datum": "18.12.",
         "was": "Carnival und Darden: Zahlen (vorbörslich)"
       },
       {
         "datum": "18.12.",
-        "was": "Großer Verfall („Hexensabbat“)"
+        "was": "Großer Verfall („Hexensabbat“), Abrechnung Dax-Derivate 13:00 Uhr"
       },
       {
         "datum": "22.12.",
         "was": "Hornbach Q3 und Paychex Q2: Zahlen"
       },
       {
+        "datum": "22.12.",
+        "was": "Acea: Pkw-Neuzulassungen EU November"
+      },
+      {
         "datum": "24.12.",
-        "was": "Heiligabend: Börse Frankfurt geschlossen"
+        "was": "Frist für Altria/Japan Tobacco: festes Gebot für Imperial Brands oder Rückzug"
+      },
+      {
+        "datum": "24.12.",
+        "was": "Heiligabend: Börse Frankfurt geschlossen, New York verkürzt"
+      },
+      {
+        "datum": "25.12.",
+        "was": "1. Weihnachtstag: Börsen in Europa und USA geschlossen"
+      },
+      {
+        "datum": "31.12.",
+        "was": "Silvester: Börse Frankfurt geschlossen"
       }
     ],
     "renditen": [
       {
         "land": "Deutschland",
-        "rendite": "3,25 %"
+        "rendite": "3,18 %"
       },
       {
         "land": "USA",
-        "rendite": "4,90 %"
+        "rendite": "4,98 %"
       },
       {
         "land": "UK",
@@ -199,16 +202,16 @@
       },
       {
         "land": "Japan",
-        "rendite": "2,57 %"
+        "rendite": "2,69 %"
       },
       {
         "land": "China",
         "rendite": "1,60 %"
       }
     ],
-    "renditen_stand": "Stand 17.12., 05:13 Uhr: USA 4,90 % (Schluss 16.12., Saxo); Japan 2,57 % (14.12., investingLive); übrige Werte Stand 10.12. bzw. 08.12. – die Seite lädt Renditen live.",
+    "renditen_stand": "Stand 18.12., 05:40 Uhr: USA 4,98 % und Japan 2,69 % (18.12. früh, Bloomberg); Deutschland 3,18 % (Schluss 17.12., Trading Economics); übrige Werte Stand 10.12. bzw. 08.12. – die Seite lädt Renditen live.",
     "watchlist": {
-      "stand": "Stand 17.12., 05:13 Uhr",
+      "stand": "Stand 18.12., 05:40 Uhr",
       "maerkte": [
         {
           "markt": "USA",
@@ -217,32 +220,32 @@
             {
               "name": "Micron",
               "symbol": "NASDAQ:MU",
-              "grund": "Zahlen heute 22:00 Uhr – Konsens rund 62 Mrd. $ Umsatz und 38 $ je Aktie; die Aktie stieg schon gestern um 7,8 %."
+              "grund": "Nachbörslich rund −8 %: Rekordumsatz 63,6 Mrd. $ und EPS 39,93 $ über Konsens, doch der Ausblick von 68 Mrd. $ liegt unter den höchsten Schätzungen."
             },
             {
               "name": "Nvidia",
               "symbol": "NASDAQ:NVDA",
-              "grund": "+3,4 % auf 123,28 $ nach Pekings Darstellung, Trump wolle mehr Chips nach China liefern – zuvor 52-Wochen-Tief bei 118,25 $."
-            },
-            {
-              "name": "Lennar",
-              "symbol": "NYSE:LEN",
-              "grund": "Nachbörslich −9 %: EPS 0,79 $ statt 1,43 $, Aufträge −20 %, schwacher Margenausblick."
-            },
-            {
-              "name": "Jabil",
-              "symbol": "NYSE:JBL",
-              "grund": "+19 % nach Umsatzsprung von 51 % und auf 27,6 Mrd. $ angehobenem KI-Umsatzziel."
+              "grund": "Nach +11,75 % am Donnerstag nachbörslich rund −3 %: Handelsminister Lutnick droht mit hohen Strafen wegen mangelhafter Kundenprüfung."
             },
             {
               "name": "Nike",
               "symbol": "NYSE:NKE",
-              "grund": "Zahlen heute 22:15 Uhr – Konsens rund 0,38 $ je Aktie, Fokus auf China und Marge."
+              "grund": "Nachbörslich −2,4 %: EPS 0,37 $ statt 0,39 $, Umsatz −11 % auf 11,0 Mrd. $, Jahresausblick bestätigt."
             },
             {
-              "name": "Alphabet",
-              "symbol": "NASDAQ:GOOGL",
-              "grund": "Zahlt im FTC-Vergleich die Rekordstrafe von 1 Mrd. $ und lässt Schulen KI-Funktionen abschalten."
+              "name": "Carnival",
+              "symbol": "NYSE:CCL",
+              "grund": "Zahlen heute vorbörslich, Konsens 0,22 $ je Aktie – Fokus auf Buchungen und Treibstoffkosten im Golfkrieg."
+            },
+            {
+              "name": "AMD",
+              "symbol": "NASDAQ:AMD",
+              "grund": "Stieg am Donnerstag um 11,6 % auf 507 $; muss sich nach dem Micron-Ausblick als Teil der Chip-Erholung behaupten."
+            },
+            {
+              "name": "Altria",
+              "symbol": "NYSE:MO",
+              "grund": "Imperial Brands lehnt das dritte gemeinsame Gebot mit Japan Tobacco über 38 £ je Aktie ab; Frist für ein festes Angebot ist der 24.12."
             }
           ]
         },
@@ -251,24 +254,24 @@
           "gewicht": "ca. 13 %",
           "titel": [
             {
-              "name": "Rheinmetall",
-              "symbol": "XETR:RHM",
-              "grund": "Gestern −5,2 %; der Haushaltsausschuss gab nun 22,7 Mrd. € für 17 Projekte frei, darunter 75 Leopard 2 und Mars-3-Raketenwerfer."
-            },
-            {
-              "name": "Stellantis",
-              "symbol": "NYSE:STLA",
-              "grund": "Gestern rund −9 % auf ein 52-Wochen-Tief, weil der Konzern Zahlungen an Zulieferer ins Jahr 2027 verschiebt."
-            },
-            {
-              "name": "Mercedes-Benz",
-              "symbol": "XETR:MBG",
-              "grund": "Die Senatsfassung des US-Verbots chinesischer Autos enthält eine Ausnahme, die Mercedes mit seinen chinesischen Großaktionären schützt."
-            },
-            {
               "name": "Infineon",
               "symbol": "XETR:IFX",
-              "grund": "Dürfte von der Chip-Rally in New York (Halbleiterindex +6 %) und Asien profitieren; Micron-Zahlen am Abend als nächster Impuls."
+              "grund": "Gestern bester Dax-Wert (+6,1 %); dürfte heute auf den vorsichtigen Micron-Ausblick und schwächere Nasdaq-Futures reagieren."
+            },
+            {
+              "name": "Imperial Brands",
+              "symbol": "OTC:IMBBY",
+              "grund": "Wies das 28,8-Mrd.-£-Gebot von Altria und Japan Tobacco als zu niedrig zurück – der Markt spekuliert auf ein höheres viertes Angebot."
+            },
+            {
+              "name": "Siemens Energy",
+              "symbol": "XETR:ENR",
+              "grund": "Stieg gestern um 5,7 % und gehörte zu den größten Dax-Gewinnern der KI- und Netzausbau-Erholung."
+            },
+            {
+              "name": "Deutsche Börse",
+              "symbol": "XETR:DB1",
+              "grund": "Fiel gestern um 1,9 %, nachdem ein US-Gericht von der Tochter Clearstream die Herausgabe von 1,98 Mrd. $ an Iran-Geldern verlangt."
             }
           ]
         },
@@ -279,12 +282,12 @@
             {
               "name": "Mitsubishi UFJ",
               "symbol": "NYSE:MUFG",
-              "grund": "Größte Bank Japans profitiert von der in der Nacht zu Freitag erwarteten BoJ-Erhöhung auf 1,50 %."
+              "grund": "Größte Bank Japans profitiert von der BoJ-Erhöhung auf 1,50 % und der Ankündigung weiterer Schritte."
             },
             {
-              "name": "Sony",
-              "symbol": "NYSE:SONY",
-              "grund": "Nikkei heute früh +2,3 % auf rund 59.380 Punkte; Technologiewerte führen die Erholung an, der schwache Yen (bis 162,25) hilft Exporteuren."
+              "name": "Japan Tobacco",
+              "symbol": "OTC:JAPAY",
+              "grund": "Mitbieter für Imperial Brands; das abgelehnte dritte Gebot erhöht den Druck, bis 24.12. nachzulegen oder aufzugeben."
             }
           ]
         },
@@ -295,19 +298,19 @@
             {
               "name": "TSMC",
               "symbol": "NYSE:TSM",
-              "grund": "Taiwans Börse führt heute die Erholung in Asien an, nachdem US-Chipwerte rund 6 % zulegten."
+              "grund": "Weltgrößter Chipfertiger; Asiens Märkte setzen die Erholung fort (MSCI Asien-Pazifik +0,8 %), doch der Micron-Ausblick dämpft."
             },
             {
               "name": "Alibaba",
               "symbol": "NYSE:BABA",
-              "grund": "Hongkong bleibt schwach (Hang Seng −0,8 % auf Jahrestief), Tech-Werte wie Alibaba und BYD standen zuletzt unter Druck."
+              "grund": "Hang Seng heute früh rund +1 %, Hongkonger Tech-Werte erholen sich vom Jahrestief."
             }
           ]
         }
       ]
     },
     "notenbanken": {
-      "stand": "Markterwartung 17.12., 15:00 Uhr",
+      "stand": "Markterwartung 18.12., 05:30 Uhr",
       "banken": [
         {
           "kuerzel": "Fed",
@@ -369,94 +372,28 @@
         {
           "kuerzel": "BoJ",
           "name": "Bank of Japan",
-          "zins": "1,25 %",
-          "termin": "2026-12-18T04:00:00+01:00",
+          "zins": "1,50 %",
+          "termin": "2027-01-22T04:00:00+01:00",
           "zeit_ca": true,
           "szenarien": [
             {
-              "was": "+25 bp",
-              "p": 93
+              "was": "Halten",
+              "p": 88
             },
             {
-              "was": "Halten",
-              "p": 7
+              "was": "+25 bp",
+              "p": 12
             }
           ],
-          "notiz": "Entscheidung in der Nacht zu Freitag. Der Yen fiel am Mittwoch auf 162,25 je Dollar, den schwächsten Stand seit Juli – das stützt die Erwartung einer Erhöhung auf 1,50 %.",
-          "quelle": "Reuters-Umfrage/Geldmarkt, 13.12.",
-          "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+          "notiz": "Am 18.12. mit 7:2 Stimmen auf 1,50 % erhöht (höchster Stand seit 1995), weitere Erhöhungen angekündigt, aber ohne Zeitplan; Berichten zufolge ist ein Schritt schon im Januar unwahrscheinlich, viele erwarten 1,75 % bis Frühjahr.",
+          "quelle": "rateprobability.com, 17.12.; Entscheidung Japan Times, 18.12.",
+          "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/"
         }
       ]
     },
     "kalender": {
-      "stand": "17.12., 15:03 Uhr",
+      "stand": "18.12., 05:40 Uhr",
       "termine": [
-        {
-          "zeit": "2026-12-16T08:00:00+01:00",
-          "land": "UK",
-          "wichtig": 2,
-          "was": "Verbraucherpreise Nov. (J/J)",
-          "prognose": "3,7 %",
-          "vorher": "3,6 %",
-          "ist": "3,6 %",
-          "lesart": "Unverändert bei 3,6 % und damit unter Konsens (3,7 %) und BoE-Prognose (3,8 %) – das nimmt etwas Druck von der Bank of England, eine Erhöhung am Donnerstag bleibt aber das Hauptszenario.",
-          "abweichung": "tiefer"
-        },
-        {
-          "zeit": "2026-12-16T09:30:00+01:00",
-          "land": "DE",
-          "wichtig": 2,
-          "was": "Einkaufsmanagerindizes Dez. (Schnellschätzung)",
-          "prognose": "Comp. 55,4 / Ind. 54,6 / Dienstl. 54,5",
-          "vorher": "Comp. 55,9 / Ind. 55,1 / Dienstl. 55,1",
-          "ist": "Comp. 53,1 / Ind. 52,1 / Dienstl. 52,3",
-          "abweichung": "tiefer",
-          "lesart": "Deutlicher Dämpfer vom 63-Monats-Hoch, Industrieaufträge schrumpfen erstmals seit sieben Monaten – belastet Euro und Bund-Renditen, Zykliker unter Druck."
-        },
-        {
-          "zeit": "2026-12-16T10:00:00+01:00",
-          "land": "EZ",
-          "wichtig": 2,
-          "was": "Einkaufsmanagerindizes Dez. (Schnellschätzung)",
-          "prognose": "Comp. 52,0",
-          "vorher": "Comp. 51,9",
-          "ist": "Comp. 51,3",
-          "abweichung": "tiefer",
-          "lesart": "Euroraum wächst langsamer als erwartet, Frankreich schrumpft (46,0) – nimmt der EZB vor Donnerstag etwas Druck für weitere Erhöhungen."
-        },
-        {
-          "zeit": "2026-12-16T14:30:00+01:00",
-          "land": "US",
-          "wichtig": 3,
-          "was": "Einzelhandelsumsatz Nov. (M/M)",
-          "prognose": "0,0 %",
-          "vorher": "+0,3 % (rev.)",
-          "ist": "0,0 %",
-          "abweichung": "gleich",
-          "lesart": "Gesamtzahl wie erwartet stagniert (Benzin −11 % billiger), die Kontrollgruppe steigt aber um 0,7 % (Konsens 0,4 %) – solider Konsum stützt die erwartete Fed-Erhöhung im Januar."
-        },
-        {
-          "zeit": "2026-12-16T15:15:00+01:00",
-          "land": "US",
-          "wichtig": 1,
-          "was": "Industrieproduktion Nov. (M/M)",
-          "prognose": "−0,3 %",
-          "vorher": "−0,4 %",
-          "ist": "−0,1 %",
-          "abweichung": "hoeher",
-          "lesart": "Etwas besser als befürchtet, aber die Industrie schrumpft weiter (Verarbeitendes Gewerbe −0,2 %, Auslastung 76,7 %)."
-        },
-        {
-          "zeit": "2026-12-16T15:45:00+01:00",
-          "land": "US",
-          "wichtig": 2,
-          "was": "Einkaufsmanagerindizes Dez. (Schnellschätzung, S&P Global)",
-          "prognose": "Ind. 54,0 / Dienstl. 54,5",
-          "vorher": "53,8 / 53,8",
-          "ist": "Comp. 51,3 / Ind. 52,2 / Dienstl. 51,7",
-          "abweichung": "tiefer",
-          "lesart": "Neunmonatstief, die Industrieproduktion sinkt erstmals seit über 1,5 Jahren – dämpft die Erwartung einer Fed-Erhöhung im Januar etwas und stützt Anleihen."
-        },
         {
           "zeit": "2026-12-17T10:00:00+01:00",
           "land": "DE",
@@ -530,7 +467,9 @@
           "was": "Verbraucherpreise Nov., Kernrate (J/J)",
           "prognose": "2,6 %",
           "vorher": "2,2 %",
-          "ist": null
+          "ist": "2,6 %",
+          "abweichung": "gleich",
+          "lesart": "Höchster Stand seit einem Jahr, getrieben von Energie und schwachem Yen; ohne Energie unverändert 2,2 % – stützt die BoJ-Erhöhung."
         },
         {
           "zeit": "2026-12-18T04:00:00+01:00",
@@ -539,14 +478,16 @@
           "was": "Bank of Japan: Zinsentscheid",
           "prognose": "+25 bp auf 1,50 %",
           "vorher": "1,25 %",
-          "ist": null
+          "ist": "+25 bp auf 1,50 %",
+          "abweichung": "gleich",
+          "lesart": "7:2 Stimmen, höchster Leitzins seit 1995; die BoJ will weiter erhöhen, nennt aber keinen Zeitplan. Yen nur leicht fester bei 161,2."
         },
         {
           "zeit": "2026-12-18T08:00:00+01:00",
           "land": "UK",
           "wichtig": 1,
           "was": "Einzelhandelsumsatz Nov. (M/M)",
-          "prognose": null,
+          "prognose": "+0,1 %",
           "vorher": null,
           "ist": null
         },
@@ -555,6 +496,15 @@
           "land": "DE",
           "wichtig": 1,
           "was": "Erzeugerpreise Nov. und GfK-Konsumklima Jan.",
+          "prognose": "PPI −0,5 % M/M; GfK −29,8",
+          "vorher": null,
+          "ist": null
+        },
+        {
+          "zeit": "2026-12-18T10:00:00+01:00",
+          "land": "DE",
+          "wichtig": 2,
+          "was": "Bundesbank: Halbjahresprognose Wachstum und Inflation",
           "prognose": null,
           "vorher": null,
           "ist": null
@@ -564,8 +514,8 @@
           "land": "RU",
           "wichtig": 1,
           "was": "Russische Zentralbank: Zinsentscheid",
-          "prognose": null,
-          "vorher": null,
+          "prognose": "Halten bei 14,00 %",
+          "vorher": "14,00 %",
           "ist": null
         },
         {
@@ -573,7 +523,7 @@
           "land": "US",
           "wichtig": 1,
           "was": "Uni Michigan Verbraucherstimmung Dez., endgültig",
-          "prognose": "55,8",
+          "prognose": "55,7",
           "vorher": "55,7",
           "ist": null
         },
@@ -635,20 +585,8 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "17.12., 15:03 Uhr",
+      "stand": "18.12., 05:40 Uhr",
       "termine": [
-        {
-          "zeit": "2026-12-16T22:05:00+01:00",
-          "zeit_text": "nb.",
-          "land": "US",
-          "wichtig": 1,
-          "was": "Lennar: Zahlen Q4 GJ 2026",
-          "prognose": "EPS 1,43 $",
-          "vorher": null,
-          "ist": "EPS 0,79 $",
-          "lesart": "Umsatz 7,65 Mrd. $ statt 8,73 Mrd. $ (−14 %), Aufträge −20 %, Bruttomarge im Q1 nur rund 11 % – Aktie nachbörslich −9 %.",
-          "abweichung": "tiefer"
-        },
         {
           "zeit": "2026-12-17T10:00:00+01:00",
           "land": "DE",
@@ -656,7 +594,7 @@
           "was": "Metro: Jahrespressekonferenz GJ 2025/26",
           "prognose": null,
           "vorher": null,
-          "ist": null
+          "ist": "erledigt"
         },
         {
           "zeit": "2026-12-17T10:00:00+01:00",
@@ -665,7 +603,7 @@
           "was": "Zeiss-Gruppe: Jahreszahlen GJ 2025/26",
           "prognose": null,
           "vorher": null,
-          "ist": null
+          "ist": "erledigt"
         },
         {
           "zeit": "2026-12-17T12:00:00+01:00",
@@ -709,8 +647,9 @@
           "was": "Micron: Zahlen Q1 GJ 2027",
           "prognose": "EPS 38,25 $",
           "vorher": null,
-          "ist": null,
-          "lesart": "Umsatzkonsens 61,75 Mrd. $; nach dem Nscale-Schock Test für die KI-Speicher-Nachfrage."
+          "ist": "EPS 39,93 $",
+          "lesart": "Rekordumsatz 63,6 Mrd. $ (Konsens 62,2 Mrd.), Ausblick Q2 68 Mrd. $ und EPS 43,50 $ liegt unter den höchsten Schätzungen; Aktie nachbörslich rund −8 %.",
+          "abweichung": "hoeher"
         },
         {
           "zeit": "2026-12-17T22:15:00+01:00",
@@ -720,7 +659,9 @@
           "was": "Nike: Zahlen Q2 GJ 2027",
           "prognose": "EPS 0,38 $",
           "vorher": null,
-          "ist": null
+          "ist": "EPS 0,37 $",
+          "abweichung": "tiefer",
+          "lesart": "Umsatz 11,0 Mrd. $ (−11 %, Konsens 11,15 Mrd.), China schwach; Jahresausblick bestätigt, Aktie nachbörslich −2,4 %."
         },
         {
           "zeit": "2026-12-18T12:00:00+01:00",
@@ -810,8 +751,34 @@
       ]
     },
     "deals": {
-      "stand": "Stand 17.12., 18:03 Uhr",
+      "stand": "Stand 18.12., 05:40 Uhr",
       "deals": [
+        {
+          "art": "Übernahme",
+          "status": "verhandlung",
+          "datum": "17.12.",
+          "kaeufer": "Altria / Japan Tobacco",
+          "ziel": "Imperial Brands",
+          "volumen": "rund 28,8 Mrd. £ (ca. 36 Mrd. $)",
+          "konditionen": "Drittes Gebot über 38 £ je Aktie in bar, von Imperial als zu niedrig abgelehnt. Nach britischem Übernahmerecht müssen die Bieter bis 24.12. ein festes Angebot ankündigen oder sich zurückziehen.",
+          "wirkung": "Imperial-Aktie hält die Übernahmeprämie, der Markt erwartet ein höheres Gebot; für Altria und JT wäre es die größte Tabakübernahme seit Jahren.",
+          "aktien": [
+            {
+              "name": "Altria",
+              "symbol": "NYSE:MO"
+            },
+            {
+              "name": "Imperial Brands",
+              "symbol": "OTC:IMBBY"
+            },
+            {
+              "name": "Japan Tobacco",
+              "symbol": "OTC:JAPAY"
+            }
+          ],
+          "quelle": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/imperial-brands-rejects-takeover-bid-from-altria-japan-tobacco"
+        },
         {
           "art": "Vertrag",
           "status": "verhandlung",
@@ -1053,82 +1020,38 @@
           ],
           "quelle": "Oil & Gas Journal",
           "url": "https://ogj.com/general-interest/companies/news/55421911/targa-resources-to-acquire-kinetik-holdings-expand-delaware-basin-footprint"
-        },
-        {
-          "art": "Übernahme",
-          "status": "angekuendigt",
-          "datum": "01.12.",
-          "kaeufer": "Clariant",
-          "ziel": "Ashland",
-          "volumen": "4,7 Mrd. $",
-          "konditionen": "74 $ je Ashland-Aktie in bar; Ashland-Verwaltungsrat einstimmig dafür, Abschluss bis Ende 2027 geplant.",
-          "wirkung": "Schweizer Spezialchemie wird deutlich größer in den USA; Konsolidierung im schwachen Chemiesektor geht weiter.",
-          "aktien": [
-            {
-              "name": "Clariant",
-              "symbol": "SIX:CLN"
-            },
-            {
-              "name": "Ashland",
-              "symbol": "NYSE:ASH"
-            }
-          ],
-          "quelle": "Financier Worldwide via ad-hoc-news",
-          "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/ashland-aktie-clariant-vereinbart-uebernahme-fuer-4-7-milliarden-dollar/70599179"
-        },
-        {
-          "art": "Übernahme",
-          "status": "angekuendigt",
-          "datum": "02.12.",
-          "kaeufer": "DoorDash",
-          "ziel": "Instacart",
-          "volumen": "17 Mrd. $",
-          "konditionen": "65 $ je Aktie (26 % Aufschlag), mindestens 75 % bar; am 02.12. Finanzierung mit zusätzlichen Kreditlinien gesichert. Kartellprüfung gilt als Hauptrisiko.",
-          "wirkung": "DoorDash +3,9 % als Tagesgewinner im S&P 500; Lieferdienst-Markt in den USA konzentriert sich weiter.",
-          "aktien": [
-            {
-              "name": "DoorDash",
-              "symbol": "NASDAQ:DASH"
-            },
-            {
-              "name": "Instacart",
-              "symbol": "NASDAQ:CART"
-            }
-          ],
-          "quelle": "AktienCheck",
-          "url": "https://aktiencheck.de/artikel/doordash-aktie-sp-500-gewinner-des-tages-2026-12-02"
-        },
-        {
-          "art": "Übernahme",
-          "status": "angekuendigt",
-          "datum": "23.11.",
-          "kaeufer": "CrowdStrike",
-          "ziel": "Zscaler",
-          "volumen": "43,9 Mrd. $",
-          "konditionen": "Reiner Aktientausch: 1,135 CrowdStrike-Aktien je Zscaler-Aktie (260,41 $, +34 %). 500 Mio. $ Synergien pro Jahr geplant; Aktionärs- und Kartellfreigaben stehen aus.",
-          "wirkung": "Größter Cybersecurity-Deal überhaupt: CrowdStrike vorbörslich rund −8 %, Zscaler +12 %; Druck auf Palo Alto und kleinere Anbieter, ebenfalls zu konsolidieren.",
-          "aktien": [
-            {
-              "name": "CrowdStrike",
-              "symbol": "NASDAQ:CRWD"
-            },
-            {
-              "name": "Zscaler",
-              "symbol": "NASDAQ:ZS"
-            },
-            {
-              "name": "Palo Alto",
-              "symbol": "NASDAQ:PANW"
-            }
-          ],
-          "quelle": "Handelsblatt (dpa)",
-          "url": "https://www.handelsblatt.com/technik/it-internet/grossfusion-mega-deal-it-sicherheitsfirma-crowdstrike-uebernimmt-zscaler/100272095.html"
         }
       ]
     }
   },
   "politik": {
     "welt": [
+      {
+        "tag": "Hormus",
+        "titel": "Iran trifft acht Öltanker an einem Tag – Peseschkian ruft zum Durchhalten in der Energiekrise auf",
+        "warum": "Der Tankerkrieg erreicht einen neuen Höhepunkt und belastet Fracht- und Versicherungsmärkte weltweit.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
+        "zeit": "18.12., 01:40",
+        "medien": [
+          "Al Jazeera",
+          "Reuters",
+          "Japan Times"
+        ]
+      },
+      {
+        "tag": "Japan",
+        "titel": "Bank of Japan hebt den Leitzins auf 1,50 % – höchster Stand seit 31 Jahren",
+        "warum": "Japans Abkehr von der Nullzinspolitik verändert globale Kapitalströme, weil Yen-Finanzierungen teurer werden.",
+        "quelle": "Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/",
+        "zeit": "18.12.",
+        "medien": [
+          "Japan Times",
+          "Bloomberg",
+          "Reuters"
+        ]
+      },
       {
         "tag": "Nahost",
         "titel": "Israelische Granate tötet vier nepalesische UN-Blauhelme in Syrien – Israel stoppt Artilleriefeuer",
@@ -1166,34 +1089,23 @@
           "Washington Times",
           "Euronews"
         ]
-      },
-      {
-        "tag": "Hormus",
-        "titel": "Tanker „Lilac“ sinkt nach Geschosstreffer vor Dschibuti – vier Seeleute vermisst, weitere Treffer vor Basra und Fudschaira",
-        "warum": "Erstmals seit Wochen wird ein Tanker versenkt; der Seekrieg greift vom Golf auf den Golf von Aden über.",
-        "quelle": "gCaptain",
-        "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
-        "zeit": "16.12., 18:29",
-        "medien": [
-          "AFP",
-          "Reuters",
-          "ZDF"
-        ]
-      },
-      {
-        "tag": "Ukraine",
-        "titel": "Gespräche von Ukraine, Russland und USA an der belarussischen Grenze – Witkoff und Kushner überwachen größten Gefangenenaustausch",
-        "warum": "Insgesamt 1.002 Gefangene je Seite kamen frei; besprochen wurden weitere humanitäre Schritte, ein Durchbruch blieb aus.",
-        "quelle": "Kyiv Independent",
-        "url": "https://kyivindependent.com/ukrainian-russian-us-officials-hold-talks-on-belarusian-border-amid-pow-exchange/",
-        "zeit": "16.12., 13:50",
-        "medien": [
-          "Kyiv Independent",
-          "Reuters"
-        ]
       }
     ],
     "usa": [
+      {
+        "tag": "Kongress",
+        "titel": "Kongress überstimmt Trumps Veto gegen das zweite Epstein-Transparenzgesetz – 415:5 im Haus, 98:1 im Senat",
+        "warum": "Seltene Niederlage für Trump in den eigenen Reihen; das Justizministerium kündigt eine rechtliche Anfechtung an.",
+        "quelle": "Time",
+        "url": "https://time.com/article/2026/12/17/the-five-republicans-who-voted-against-overriding-trump-s-epstein-files-veto/",
+        "zeit": "17.12., 19:43",
+        "medien": [
+          "Time",
+          "NBC News",
+          "The Hill",
+          "Fox News"
+        ]
+      },
       {
         "tag": "Kongress",
         "titel": "Lutnick im Senat: Nvidia-Chip-Affäre – Anklage gegen Alice Huang „sehr bald“, Rücktrittsforderung von Senator Kim",
@@ -1246,22 +1158,35 @@
           "Gulf News",
           "Fox News"
         ]
-      },
-      {
-        "tag": "Tech",
-        "titel": "Google zahlt 1 Mrd. $ im Vergleich mit der FTC – Schulen und Eltern dürfen KI-Funktionen abschalten",
-        "warum": "Rekordstrafe unter dem Kinderschutzgesetz COPPA; die Trump-FTC zeigt, dass sie auch gegen KI-Anbieter vorgeht.",
-        "quelle": "Bloomberg",
-        "url": "https://www.claimsjournal.com/news/national/2026/12/16/341890.htm",
-        "zeit": "16.12., 20:30",
-        "medien": [
-          "Bloomberg",
-          "Axios",
-          "UPI"
-        ]
       }
     ],
     "deutschland": [
+      {
+        "tag": "Bundesrat",
+        "titel": "Bundesrat entscheidet über Haushalt 2027 mit rund 210 Mrd. € neuen Krediten und die Stromsteuersenkung",
+        "warum": "Letzte Sitzung des Jahres mit 35 Gesetzen, darunter Spritpreisdeckel, Geheimdienstreform und Organspende-Widerspruchslösung.",
+        "quelle": "Bundesrat",
+        "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html",
+        "zeit": "18.12.",
+        "medien": [
+          "Tagesschau",
+          "Handelsblatt",
+          "dpa"
+        ]
+      },
+      {
+        "tag": "Bundeswehr",
+        "titel": "Bundestag beschließt Pflichtübungen für Reservisten – Reserve soll bis 2033 auf 200.000 wachsen",
+        "warum": "Die „doppelte Freiwilligkeit“ entfällt; Arbeitgeber müssen Reservisten künftig drei bis zwölf Wochen im Jahr freistellen.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/bundestag-beschliesst-pflichtuebungen-fuer-reservisten-12245596",
+        "zeit": "17.12., 22:51",
+        "medien": [
+          "dpa",
+          "Tagesschau",
+          "Welt"
+        ]
+      },
       {
         "tag": "SPD",
         "titel": "Heil als SPD-Co-Chef neben Schwesig nominiert – Wahl auf dem Parteitag Mitte Januar in Bremen",
@@ -1300,46 +1225,12 @@
           "ZDFheute",
           "Tagesspiegel"
         ]
-      },
-      {
-        "tag": "Koalition",
-        "titel": "Merz sieht die Koalition trotz SPD-Führungswechsel nicht in Gefahr – „keine Alternative zu Schwarz-Rot“",
-        "warum": "Mit Manuela Schwesig dürfte eine Kritikerin der Koalition SPD-Chefin werden; Merz sagt, er habe den Eindruck, die SPD-Führung wolle an der Regierung festhalten.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.finanzen.net/nachricht/aktien/roundup-merz-sieht-koalition-nicht-in-gefahr-16119416",
-        "zeit": "15.12., 21:15",
-        "medien": [
-          "dpa",
-          "t-online"
-        ]
-      },
-      {
-        "tag": "Steuern",
-        "titel": "Steuerreform hängt fest: Union knüpft Entlastungen an lockereren Kündigungsschutz und längere Befristungen – Verabschiedung vor Weihnachten unwahrscheinlich",
-        "warum": "Arbeitgeber müssen im Januar vorerst nach 2026er-Regeln abrechnen, während die höheren Beitragsbemessungsgrenzen (KV/PV 6.375 €) sofort greifen; Merz schlägt vor, die Reform aufzuteilen.",
-        "quelle": "Berliner Zeitung",
-        "url": "https://berliner-zeitung.de/article/steuerreform-sozialabgaben-koalitionsstreit-arbeitnehmer-10703351",
-        "zeit": "15.12., 13:55",
-        "medien": [
-          "Berliner Zeitung",
-          "Tichys Einblick"
-        ]
       }
     ],
     "termine": [
       {
-        "datum": "17.12.",
-        "was": "Landgericht Berlin: Urteil im Pkw-Maut-Prozess gegen Ex-Verkehrsminister Scheuer (9:30 Uhr)",
-        "art": "Justiz"
-      },
-      {
-        "datum": "17.12.",
-        "was": "EU-Gipfel (17./18.12.) – Entscheidung über den Finanzrahmen 2028–2034 auf Januar vertagt",
-        "art": "Gipfel"
-      },
-      {
         "datum": "18.12.",
-        "was": "Bundesrat: letzte Sitzung des Jahres (Wohngeld, Spritpreisdeckel, Pflege)",
+        "was": "Bundesrat: Haushalt 2027, Stromsteuer, Spritpreisdeckel, Geheimdienstreform (letzte Sitzung des Jahres)",
         "art": "Parlament"
       },
       {
@@ -1353,22 +1244,45 @@
         "art": "Diplomatie"
       },
       {
+        "datum": "01.01.",
+        "was": "EU-Importverbot für russisches Gas tritt in Kraft",
+        "art": "Gesetz"
+      },
+      {
+        "datum": "03.01.",
+        "was": "USA: Der neu gewählte 120. Kongress tritt zusammen",
+        "art": "Parlament"
+      },
+      {
+        "datum": "06.01.",
+        "was": "Spritpreisdeckel soll erstmals in Kraft treten (sofern der Bundesrat zustimmt)",
+        "art": "Gesetz"
+      },
+      {
         "datum": "10.01.",
         "was": "USA/China: Handelsfrieden läuft aus (Verlängerung Thema beim Treffen Trump–Xi)",
         "art": "Abstimmung"
       },
       {
-        "datum": "06.01.",
-        "was": "Spritpreisdeckel tritt erstmals in Kraft",
-        "art": "Gesetz"
-      },
-      {
         "datum": "16.01.",
-        "was": "SPD-Bundesparteitag in Bremen (16./17.1.): Wahl der neuen Doppelspitze, Schwesig gilt als gesetzt",
+        "was": "SPD-Bundesparteitag in Bremen (16./17.1.): Wahl der neuen Doppelspitze Schwesig/Heil",
         "art": "Parteitag"
       }
     ],
     "recht": [
+      {
+        "tag": "Bundestag",
+        "titel": "Reservistengesetz beschlossen: verpflichtende Wehrübungen, Ende der doppelten Freiwilligkeit",
+        "warum": "Größter Umbau der Reserve seit Jahrzehnten; der Bundesrat entscheidet heute zudem über Haushalt 2027 und Geheimdienstreform.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/bundestag-beschliesst-pflichtuebungen-fuer-reservisten-12245596",
+        "zeit": "17.12., 22:51",
+        "medien": [
+          "dpa",
+          "Tagesschau",
+          "Welt"
+        ]
+      },
       {
         "tag": "Bundestag",
         "titel": "Mietrechtsreform beschlossen: Indexmieten gedeckelt, Möblierungszuschlag begrenzt, Kurzzeitmiete max. sechs Monate",
@@ -1403,19 +1317,6 @@
         "medien": [
           "Handelsblatt",
           "dpa"
-        ]
-      },
-      {
-        "tag": "Bundestag",
-        "titel": "EEG-Novelle, Netzpaket und Bundesbedarfsplan beschlossen",
-        "warum": "Namentliche Abstimmung 308 Ja, 194 Nein, 78 Enthaltungen; AfD-Entwurf zur Abschaffung des EEG abgelehnt.",
-        "quelle": "Photon",
-        "url": "https://www.photon.info/news/bundestag-beschliesst-eeg-novelle-und-netzpaket",
-        "zeit": "10.12., 15:08",
-        "medien": [
-          "Photon",
-          "Handelsblatt",
-          "Tagesschau"
         ]
       }
     ],
@@ -1660,6 +1561,19 @@
     },
     "recht_eu": [
       {
+        "tag": "Kommission",
+        "titel": "Rekordstrafe nach dem DSA: 1,91 Mrd. € gegen TikTok wegen süchtig machenden Designs",
+        "warum": "TikTok muss bis Mai 2027 einen Plan vorlegen, Endlos-Scrollen und Autoplay für Jugendliche einschränken; der Konzern klagt.",
+        "quelle": "France 24",
+        "url": "https://www.france24.com/en/europe/20261217-eu-fines-tiktok-record-1-9-billion-euros-over-harmful-addictive-design",
+        "zeit": "17.12.",
+        "medien": [
+          "Al Jazeera",
+          "Reuters",
+          "Euronews"
+        ]
+      },
+      {
         "tag": "Rat",
         "titel": "EU und Indien unterzeichnen Freihandelsabkommen – jetzt folgen Ratifizierung in Rat und EU-Parlament",
         "warum": "Nach fast 20 Jahren Verhandlungen; das Abkommen ist ein Kernstück der EU-Strategie, Handel zu diversifizieren.",
@@ -1695,20 +1609,23 @@
         "medien": [
           "Kyiv Post"
         ]
-      },
-      {
-        "tag": "Rat/EU-Parlament",
-        "titel": "Trilog-Einigung: Rechtsrahmen für den digitalen Euro steht",
-        "warum": "Rat und Parlament müssen noch formell zustimmen; Pilot 2027, Start 2029 – Haltegrenze legt die EZB fest.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.onvista.de/news/2026/12-10-roundup-2-ergaenzung-zum-bargeld-eu-macht-weg-frei-fuer-digitalen-euro-0-10-26590036",
-        "zeit": "10.12., 10:49",
-        "medien": [
-          "dpa-AFX"
-        ]
       }
     ],
     "recht_usa": [
+      {
+        "tag": "Kongress",
+        "titel": "Veto überstimmt: Zweites Epstein-Transparenzgesetz tritt gegen Trumps Willen in Kraft",
+        "warum": "Das Justizministerium will vor Gericht dagegen vorgehen.",
+        "quelle": "Time",
+        "url": "https://time.com/article/2026/12/17/the-five-republicans-who-voted-against-overriding-trump-s-epstein-files-veto/",
+        "zeit": "17.12., 19:43",
+        "medien": [
+          "Time",
+          "NBC News",
+          "The Hill",
+          "Fox News"
+        ]
+      },
       {
         "tag": "Kongress",
         "titel": "Senat verabschiedet Connected Vehicle Security Act einstimmig – Verbot chinesischer Autos für mindestens 15 Jahre",
@@ -1744,19 +1661,6 @@
         "zeit": "15.12., 23:30",
         "medien": [
           "The Hill"
-        ]
-      },
-      {
-        "tag": "Kongress",
-        "titel": "Senat verabschiedet Übergangshaushalt bis 19. März (82:14)",
-        "warum": "Budget-Einwand mit 70:25 überstimmt; das Gesetz geht zur Unterschrift an Trump.",
-        "quelle": "Roll Call",
-        "url": "https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown",
-        "zeit": "11.12.",
-        "medien": [
-          "Fox News",
-          "The Hill",
-          "Washington Post"
         ]
       }
     ]
@@ -3596,6 +3500,12 @@
         "us": true,
         "schlagzeilen": [
           {
+            "titel": "Maxey (31) und Embiid (30) führen die 76ers zum 111:108 gegen Dallas – Flaggs erstes Triple-Double reicht nicht",
+            "quelle": "US News (AP)",
+            "url": "https://www.usnews.com/news/sports/articles/2026-12-17/maxey-scores-31-embiid-30-as-76ers-top-mavs-111-108-spoil-cooper-flaggs-1st-career-triple-double",
+            "zeit": "17.12."
+          },
+          {
             "titel": "Wembanyama mit acht Blocks: Spurs gewinnen 106:93 in Toronto",
             "quelle": "ESPN",
             "url": "https://www.espn.com/nba/recap?gameId=401910123",
@@ -3606,12 +3516,6 @@
             "quelle": "VAVEL",
             "url": "https://www.vavel.com/en-us/nba/2026/12/16/1284031-wizards-vs-celtics-live-score-updates-stats-and-play-by-play-in-nba-regular-season.html",
             "zeit": "17.12."
-          },
-          {
-            "titel": "Spurs drehen das Spiel in Cleveland spät und gewinnen 117:113 gegen die Cavaliers",
-            "quelle": "ESPN",
-            "url": "https://www.espn.com/nba/boxscore/_/gameId/401910115",
-            "zeit": "16.12."
           }
         ],
         "tabellen": [
@@ -3756,55 +3660,67 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Fr 18.12.",
+              "datum": "Sa 19.12.",
               "zeit": "01:00",
               "heim": "Raptors",
               "gast": "Warriors"
             },
             {
-              "datum": "Fr 18.12.",
+              "datum": "Sa 19.12.",
               "zeit": "01:00",
               "heim": "Wizards",
               "gast": "Knicks"
             },
             {
-              "datum": "Fr 18.12.",
+              "datum": "Sa 19.12.",
               "zeit": "01:00",
               "heim": "Hornets",
               "gast": "Thunder"
             },
             {
-              "datum": "Fr 18.12.",
+              "datum": "Sa 19.12.",
               "zeit": "01:30",
               "heim": "Celtics",
               "gast": "Jazz"
             },
             {
-              "datum": "Fr 18.12.",
+              "datum": "Sa 19.12.",
               "zeit": "01:30",
               "heim": "Nets",
               "gast": "Magic"
             },
             {
-              "datum": "Fr 18.12.",
+              "datum": "Sa 19.12.",
               "zeit": "01:30",
               "heim": "Pistons",
               "gast": "Cavaliers"
             },
             {
-              "datum": "Fr 18.12.",
+              "datum": "Sa 19.12.",
               "zeit": "02:00",
               "heim": "Spurs",
               "gast": "Bulls"
             },
             {
-              "datum": "Fr 18.12.",
+              "datum": "Sa 19.12.",
               "zeit": "02:00",
               "heim": "Timberwolves",
               "gast": "Lakers"
             }
           ],
           "letzte": [
+            {
+              "datum": "Do 17.12.",
+              "heim": "76ers",
+              "gast": "Mavericks",
+              "ergebnis": "111:108"
+            },
+            {
+              "datum": "Do 17.12.",
+              "heim": "Pacers",
+              "gast": "Trail Blazers",
+              "ergebnis": "100:108"
+            },
             {
               "datum": "Mi 16.12.",
               "heim": "Raptors",
@@ -3840,18 +3756,6 @@
               "heim": "Rockets",
               "gast": "Knicks",
               "ergebnis": "107:113"
-            },
-            {
-              "datum": "Di 15.12.",
-              "heim": "Pistons",
-              "gast": "Nets",
-              "ergebnis": "106:108"
-            },
-            {
-              "datum": "Di 15.12.",
-              "heim": "Magic",
-              "gast": "76ers",
-              "ergebnis": "133:101"
             }
           ],
           "hinweis": "Die Celtics gewinnen den NBA Cup 2026 mit 94:84 gegen die Spurs. Der reguläre Spielplan läuft weiter."
@@ -3863,6 +3767,12 @@
         "us": true,
         "schlagzeilen": [
           {
+            "titel": "Haula trifft 15 Sekunden vor Ende der Overtime: Kings gewinnen 3:2 in Pittsburgh trotz 41 Paraden von Murashov",
+            "quelle": "NHL.com",
+            "url": "https://www.nhl.com/news/los-angeles-kings-pittsburgh-penguins-game-recap-december-17-2026",
+            "zeit": "17.12."
+          },
+          {
             "titel": "Peterka trifft Sekunden vor Ende der Overtime: Bruins drehen 4:3 gegen die Panthers",
             "quelle": "WCVB",
             "url": "https://www.wcvb.com/article/boston-bruins-score-december-15-2026/74715151",
@@ -3873,18 +3783,6 @@
             "quelle": "Toledo Blade",
             "url": "https://www.toledoblade.com/sports/pro/2026/12/15/blake-stankoven-lead-hurricanes-past-blue-jackets-8-2-fifth-straight-win/stories/20261215117",
             "zeit": "16.12."
-          },
-          {
-            "titel": "Brady Tkachuk mit Hattrick binnen 6:06 Minuten: Panthers schlagen Bruins 7:3",
-            "warum": "Florida schießt im zweiten Drittel die schnellsten fünf Tore der Klubgeschichte, Markström gewinnt zum sechsten Mal in Folge.",
-            "quelle": "NHL.com",
-            "url": "https://www.nhl.com/news/boston-bruins-florida-panthers-game-recap-december-8-2026",
-            "zeit": "08.12.",
-            "medien": [
-              "NHL.com",
-              "Flashscore",
-              "VAVEL"
-            ]
           }
         ],
         "tabellen": [
@@ -4011,49 +3909,56 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Fr 18.12.",
+              "datum": "Sa 19.12.",
               "zeit": "01:00",
               "heim": "Flyers",
               "gast": "Red Wings"
             },
             {
-              "datum": "Fr 18.12.",
+              "datum": "Sa 19.12.",
               "zeit": "01:00",
               "heim": "Rangers",
               "gast": "Predators"
             },
             {
-              "datum": "Fr 18.12.",
+              "datum": "Sa 19.12.",
               "zeit": "01:00",
               "heim": "Penguins",
               "gast": "Kraken"
             },
             {
-              "datum": "Fr 18.12.",
+              "datum": "Sa 19.12.",
               "zeit": "01:30",
               "heim": "Sabres",
               "gast": "Canadiens"
             },
             {
-              "datum": "Fr 18.12.",
+              "datum": "Sa 19.12.",
               "zeit": "02:00",
               "heim": "Wild",
               "gast": "Ducks"
             },
             {
-              "datum": "Fr 18.12.",
+              "datum": "Sa 19.12.",
               "zeit": "03:00",
               "heim": "Avalanche",
               "gast": "Hurricanes"
             },
             {
-              "datum": "Fr 18.12.",
+              "datum": "Sa 19.12.",
               "zeit": "04:00",
               "heim": "Golden Knights",
               "gast": "Islanders"
             }
           ],
           "letzte": [
+            {
+              "datum": "Do 17.12.",
+              "heim": "Penguins",
+              "gast": "Kings",
+              "ergebnis": "2:3",
+              "info": "OT"
+            },
             {
               "datum": "Mi 16.12.",
               "heim": "Avalanche",
@@ -4097,12 +4002,6 @@
               "gast": "Mammoth",
               "ergebnis": "2:3",
               "info": "OT"
-            },
-            {
-              "datum": "Di 15.12.",
-              "heim": "Canadiens",
-              "gast": "Oilers",
-              "ergebnis": "4:1"
             }
           ]
         }
@@ -4316,44 +4215,95 @@
   },
   "sonstiges": {
     "englisch": {
-      "wort": "recalcitrant",
-      "aussprache": "/rɪˈkæl.sɪ.trənt/",
+      "wort": "pusillanimous",
+      "aussprache": "/ˌpjuː.sɪˈlæn.ɪ.məs/",
       "wortart": "Adjektiv",
-      "bedeutung": "widerspenstig, aufsässig; sich hartnäckig Autorität oder Kontrolle widersetzend.",
-      "beispiel": "Two recalcitrant member states kept blocking the opening of the final accession clusters."
+      "bedeutung": "kleinmütig, verzagt; ohne Mut oder Entschlossenheit, vor Risiken zurückschreckend.",
+      "beispiel": "Critics called the central bank pusillanimous for waiting months while the currency slid to a multi-year low."
     },
     "chinesisch": {
-      "zeichen": "加息",
-      "pinyin": "jiāxī",
+      "zeichen": "升值",
+      "pinyin": "shēngzhí",
       "wortart": "Verb",
-      "bedeutung": "die Zinsen erhöhen (Gegenteil: 降息 jiàngxī, die Zinsen senken).",
-      "beispiel": "欧洲央行预计今天加息二十五个基点。(Ōuzhōu yāngháng yùjì jīntiān jiāxī èrshíwǔ gè jīdiǎn.) – Die EZB dürfte heute die Zinsen um 25 Basispunkte erhöhen."
+      "bedeutung": "aufwerten, an Wert gewinnen (Gegenteil: 贬值 biǎnzhí, abwerten).",
+      "beispiel": "日本央行加息后，日元对美元小幅升值。(Rìběn yāngháng jiāxī hòu, rìyuán duì měiyuán xiǎofú shēngzhí.) – Nach der Zinserhöhung der Bank of Japan wertete der Yen leicht gegenüber dem Dollar auf."
     },
-    "funfact": "Am 17. Dezember 1903 gelang den Brüdern Wright bei Kitty Hawk der erste gesteuerte Motorflug: Der erste Flug dauerte 12 Sekunden über rund 37 Meter – kürzer als die Spannweite einer heutigen Boeing 747.",
+    "funfact": "Am 18. Dezember 1958 startete mit SCORE der erste Kommunikationssatellit der Welt; am Tag darauf strahlte er eine auf Band aufgenommene Weihnachtsbotschaft von US-Präsident Eisenhower aus – die erste menschliche Stimme, die aus dem All gesendet wurde.",
     "wissen": [
       {
         "bereich": "Geschichte",
-        "fakt": "Am 17. Dezember 2010 zündete sich der tunesische Gemüsehändler Mohamed Bouazizi in Sidi Bouzid an – der Auslöser der Proteste, aus denen der „Arabische Frühling“ wurde."
+        "fakt": "Am 18. Dezember 1865 erklärte US-Außenminister William Seward den 13. Zusatzartikel zur Verfassung für ratifiziert – damit war die Sklaverei in den gesamten Vereinigten Staaten abgeschafft."
       },
       {
         "bereich": "Wirtschaft",
-        "fakt": "Die EZB hat drei Leitzinsen: den Hauptrefinanzierungssatz, den Spitzenrefinanzierungssatz und den Einlagensatz. Seit September 2024 liegt der Hauptrefinanzierungssatz nur noch 15 Basispunkte über dem Einlagensatz, der die Geldmarktzinsen faktisch steuert."
+        "fakt": "Beim großen Verfall an der Eurex wird der Schlusskurs für Dax-Optionen und -Futures in einer Xetra-Intraday-Auktion ab 13:00 Uhr ermittelt; deshalb kommt es oft gerade zur Mittagszeit zu ungewöhnlich großen Umsätzen."
       },
       {
         "bereich": "Allgemeinwissen",
-        "fakt": "Die Bank of England wurde 1694 gegründet, um Krieg gegen Frankreich zu finanzieren – sie ist nach der schwedischen Riksbank (1668) die zweitälteste noch bestehende Zentralbank der Welt."
+        "fakt": "Der Yen wurde 1871 mit dem Neuen Münzgesetz der Meiji-Regierung eingeführt; die 1882 gegründete Bank of Japan gibt seit 1885 eigene Banknoten aus."
       }
     ],
     "steuerrecht": {
-      "frage": "Muss ich als dualer Student eine Steuererklärung abgeben, wenn nur Lohnsteuer abgezogen wurde?",
-      "antwort": "In der Regel nicht verpflichtend, solange nur ein Arbeitsverhältnis mit Steuerklasse I besteht und keine weiteren Einkünfte über 410 € oder Lohnersatzleistungen hinzukommen. Freiwillig lohnt sie sich oft, weil Werbungskosten (z. B. Fahrten zur Hochschule, Fachliteratur, Laptop) über den Pauschbetrag von 1.230 € hinaus zu einer Erstattung führen können; dafür hat man vier Jahre Zeit.",
-      "norm": "§ 46 Abs. 2 EStG; § 9a Satz 1 Nr. 1a EStG; § 169 Abs. 2 AO"
+      "frage": "Sind Weihnachtsgeld, Weihnachtsfeier und Geschenke vom Arbeitgeber steuerfrei?",
+      "antwort": "Weihnachtsgeld ist als sonstiger Bezug voll lohnsteuer- und sozialversicherungspflichtig. Für die Weihnachtsfeier gilt ein Freibetrag von 110 € je Teilnehmer und Veranstaltung (höchstens zwei Feiern im Jahr). Sachgeschenke bleiben steuerfrei, wenn sie zusammen mit anderen Sachbezügen des Monats die Freigrenze von 50 € nicht überschreiten; alternativ kann der Arbeitgeber sie pauschal mit 30 % versteuern.",
+      "norm": "§ 19 Abs. 1 Satz 1 Nr. 1a EStG; § 8 Abs. 2 Satz 11 EStG; § 37b EStG"
     }
   },
   "mehr": {
     "schlagzeilen": {
-      "lage": "Die Chip-Rally an der Wall Street (S&P 500 +1,2 %, Halbleiterindex +6 %) steht gegen steigende Renditen (10 J. 4,90 %), einen Dollar auf dem Hoch seit April 2025 und neue Tankerangriffe im Golf. Heute entscheiden BoE und EZB, abends berichten Micron und Nike – nach fünf Verlusttagen in Europa ist das der Test, ob die Erholung trägt.",
+      "lage": "Die Chip-Rally vom Donnerstag (Nasdaq +4,1 %, Nvidia +11,75 %) wird vom vorsichtigen Micron-Ausblick gebremst, US-Futures liegen früh im Minus. Die BoJ hat wie erwartet auf 1,50 % erhöht, nach EZB (2,75 %) und der BoE-Pause. Heute zählen der große Verfall, die Bundesbank-Prognose und die US-Verbraucherstimmung um 16:00 Uhr.",
       "meldungen": [
+        {
+          "tag": "Geldpolitik",
+          "titel": "Bank of England hält Leitzins überraschend bei 4 % – 5:4-Abstimmung, Erhöhung im Februar möglich",
+          "warum": "Der Markt hatte zu rund 80 % mit einer Erhöhung gerechnet; das Pfund fällt, kurze Gilt-Renditen sinken.",
+          "quelle": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
+          "zeit": "17.12., 13:45",
+          "medien": [
+            "Euronews",
+            "Reuters",
+            "CNBC"
+          ]
+        },
+        {
+          "tag": "Geldpolitik",
+          "titel": "EZB erhöht Einlagensatz zum dritten Mal in diesem Jahr auf 2,75 % – Inflationsprognose 2027 auf 3,1 %",
+          "warum": "Die höheren Projektionen halten eine weitere Erhöhung im Frühjahr offen, einen Zinspfad gibt die EZB nicht vor.",
+          "quelle": "ZDFheute",
+          "url": "https://zdfheute.de/wirtschaft/ezb-leitzins-anhebung-100.html",
+          "zeit": "17.12., 14:19",
+          "medien": [
+            "ZDFheute",
+            "Reuters",
+            "CNBC"
+          ]
+        },
+        {
+          "tag": "Energie",
+          "titel": "Ölpreise ziehen weiter an: Brent +2,1 % auf 87,99 $ – Revolutionsgarden melden vier brennende Tanker in Hormus",
+          "warum": "Iran ruft eine „neue Phase der Kontrolle“ der Meerenge aus; die Kriegsprämie kehrt ausgerechnet am Zinstag von EZB und BoE zurück.",
+          "quelle": "Reuters",
+          "url": "https://www.brecorder.com/news/40454053/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns",
+          "zeit": "17.12., 05:32",
+          "medien": [
+            "Reuters",
+            "CNBC",
+            "Bloomberg"
+          ]
+        },
+        {
+          "tag": "Unternehmen",
+          "titel": "US-Gericht verlangt von Clearstream Herausgabe von 1,98 Mrd. $ an Iran-Geldern – Deutsche Börse −2,5 %",
+          "warum": "Clearstream geht in Berufung und sieht keinen Bedarf für eine Rückstellung, die Vollstreckung ist bis dahin ausgesetzt.",
+          "quelle": "Reuters",
+          "url": "https://www.onvista.de/news/2026/12-17-schlappe-fuer-clearstream-im-iran-streit-vor-us-gericht-0-20-26593676",
+          "zeit": "17.12., 09:10",
+          "medien": [
+            "Reuters",
+            "dpa"
+          ]
+        },
         {
           "tag": "Halbleiter",
           "titel": "Samsung erhöht US-Chipinvestitionen um 96 Mrd. $ auf 133 Mrd. $ – drei weitere Fabriken in Taylor, Texas",
@@ -4403,60 +4353,11 @@
             "Reuters",
             "Bloomberg"
           ]
-        },
-        {
-          "tag": "Unternehmen",
-          "titel": "Jabil springt um 19 %: Umsatz +51 %, Jahresziel auf 50,4 Mrd. $ angehoben, KI-Umsatz soll auf 27,6 Mrd. $ steigen",
-          "warum": "Der Auftragsfertiger liefert einen harten Beleg für anhaltende KI-Investitionen – Rückenwind für Micron heute Abend.",
-          "quelle": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/16/why-jabil-rocketed-over-20-today/",
-          "zeit": "16.12.",
-          "medien": [
-            "Reuters",
-            "CNBC",
-            "Bloomberg"
-          ]
-        },
-        {
-          "tag": "Autos",
-          "titel": "US-Senat beschließt einstimmig Verbot chinesischer Autos für mindestens 15 Jahre – Ausnahme schützt Mercedes-Benz",
-          "warum": "Das Repräsentantenhaus muss erneut abstimmen; chinesischen Herstellern bleibt der US-Markt dauerhaft verschlossen.",
-          "quelle": "Forbes",
-          "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/16/senate-passes-sweeping-ban-on-chinese-cars-ahead-of-house-vote/",
-          "zeit": "17.12., 01:58",
-          "medien": [
-            "Forbes",
-            "Reuters"
-          ]
-        },
-        {
-          "tag": "Märkte",
-          "titel": "Dax schließt 1,3 % tiefer bei 24.823 Punkten unter der 200-Tage-Linie – MDax −1,0 %, KI-Zweifel, Zinsen und schwache Einkaufsmanager belasten",
-          "warum": "Der Bruch der 200-Tage-Linie ist ein charttechnisches Warnsignal, das am Tag vor EZB- und BoE-Erhöhung weitere Verkäufe auslösen kann.",
-          "quelle": "dpa-AFX",
-          "url": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-rutscht-weiter-ab-12243852",
-          "zeit": "16.12., 17:50",
-          "medien": [
-            "dpa",
-            "Handelsblatt"
-          ]
-        },
-        {
-          "tag": "Konjunktur",
-          "titel": "US-Einzelhandel im November unverändert, Kontrollgruppe aber +0,7 % (Konsens 0,4 %) – Oktober auf +0,3 % revidiert",
-          "warum": "Billigeres Benzin drückt die Gesamtzahl, der Kernkonsum ist stärker als erwartet – das stützt die eingepreiste Fed-Erhöhung im Januar und den Dollar.",
-          "quelle": "Reuters",
-          "url": "https://kfgo.com/2026/12/16/us-retail-sales-unchanged-in-november-as-expected/",
-          "zeit": "16.12.",
-          "medien": [
-            "Reuters",
-            "Investing.com"
-          ]
         }
       ]
     },
     "watch": {
-      "lage": "Oracle nach starken Zahlen, Bristol Myers nach Studienflop, Baker Hughes nach dem Expro-Deal und Puma nach der Gewinnwarnung stehen im Fokus; in Asien belasten Chipwerte, in Japan die nahe BoJ-Erhöhung.",
+      "lage": "Im Fokus stehen die Chipwerte nach Microns Ausblick (Micron, Nvidia, AMD, Infineon), der Tabak-Bieterkampf um Imperial Brands (Altria, Japan Tobacco) und die Gewinner der BoJ-Erhöhung wie MUFG.",
       "meldungen": [
         {
           "tag": "Nvidia",
@@ -4557,7 +4458,7 @@
       ]
     },
     "devisen": {
-      "lage": "Der Dollar-Index steigt auf 105,35 (höchster Stand seit März 2025), der Euro fällt unter 1,08 $, das Pfund auf 1,29 $. Der Yen notiert bei 161,5 je Dollar und damit im Bereich früherer Interventionen.",
+      "lage": "Die BoJ-Erhöhung auf 1,50 % stützt den Yen nur leicht (161,2 je Dollar nach 162,25 am Mittwoch), weil sie eingepreist war; Ueda spricht um 07:30 Uhr. Das Pfund steht nach der überraschenden BoE-Pause unter Druck, der Euro profitiert kaum von der EZB-Erhöhung auf 2,75 %.",
       "meldungen": [
         {
           "tag": "Dollar",
@@ -4653,7 +4554,7 @@
       ]
     },
     "rohstoffe": {
-      "lage": "Brent schloss am Montag bei 84,47 $ (−0,3 %) und liegt rund 9 % unter dem Vormonat, TTF bei rund 72 €/MWh nahe dem Zweimonatstief. Chinas schwache Novemberdaten belasten Industriemetalle, Gold bleibt durch Geopolitik und Aktienschwäche gestützt.",
+      "lage": "Brent hält sich bei rund 87,5 $, gestützt vom Rekord im Tankerkrieg (acht Treffer an einem Tag), gebremst vom erwarteten Überangebot 2027. TTF sprang um rund 5 % auf knapp 70 €/MWh, Gold gibt früh 0,4 % auf 3.679 $ nach.",
       "meldungen": [
         {
           "tag": "Gold",
@@ -4754,7 +4655,7 @@
       ]
     },
     "anleihen": {
-      "lage": "Die Fed hat auf 4,00–4,25 % erhöht und signalisiert für 2027 weitere Schritte; die zehnjährige US-Rendite liegt knapp unter 5 % bei 4,96 %, die Kurve wird flacher. Heute entscheidet die US-Inflation, ob die 5-%-Marke wieder fällt; EZB und BoE dürften am 17.12. nachziehen.",
+      "lage": "Nach EZB (2,75 %) und BoJ (1,50 %) steigen die Renditen weltweit: Bund 10 J. 3,18 % (+8 bp), US-Treasury 4,98 %, JGB 2,69 % (höchster Stand seit Jahrzehnten). Märkte erwarten 2027 rund 28 bp weitere EZB-Erhöhungen; der deutsche Haushalt 2027 mit rund 210 Mrd. € neuen Krediten liegt heute im Bundesrat.",
       "meldungen": [
         {
           "tag": "Fed",
@@ -4855,7 +4756,7 @@
       ]
     },
     "indizes": {
-      "lage": "Dow (47.713) und Nasdaq (23.106) haben ihre Jahresgewinne 2026 abgegeben, der S&P 500 liegt nur noch 0,7 % im Plus; in Asien fiel der Kospi wieder unter 5.000 Punkte. Entscheidend sind jetzt die Zinsentscheide von EZB, BoE und BoJ bis Freitag und der große Verfall am 18.12.",
+      "lage": "Der S&P 500 (7.196,60) und der Nasdaq (24.420) erholten sich am Donnerstag mit +3,2 % und +4,1 % kräftig, der Dax schloss 1,4 % fester bei 25.175 Punkten. Früh am Freitag drehen die US-Futures nach dem Micron-Ausblick ins Minus (Nasdaq 100 −0,9 %), Bitcoin fällt um 3,2 % auf rund 44.500 $; heute ist großer Verfall.",
       "meldungen": [
         {
           "tag": "Börse",
@@ -5037,7 +4938,7 @@
       ]
     },
     "unternehmen": {
-      "lage": "Heute Abend sind Micron und Nike die großen Termine, am Freitag folgen Carnival und der große Verfall. Lennar enttäuschte, Jabil begeisterte – die Spreizung zwischen KI-Profiteuren und zinssensiblen Branchen wird größer.",
+      "lage": "Micron übertraf die Erwartungen, enttäuschte aber mit dem Ausblick (nachbörslich −8 %), Nike verfehlte sie (−2,4 %). Heute folgen vorbörslich Carnival und Darden, am 22.12. Paychex und Hornbach; danach wird es feiertagsbedingt ruhig.",
       "meldungen": [
         {
           "tag": "Autos",
@@ -5136,8 +5037,33 @@
       ]
     },
     "welt": {
-      "lage": "Der EU-Gipfel setzt mit dem neuen EZB-Chef, dem Indien-Abkommen und dem Ukraine-Beitrittsfahrplan Akzente, während der Tankerkrieg im Golf eskaliert. Vor der Weihnachts-Waffenruhe in der Ukraine laufen Gespräche unter US-Aufsicht, das Verhältnis USA–China hängt am Handelsfrieden bis 10. Januar.",
+      "lage": "Der Golf bleibt der wichtigste Krisenherd: Iran trifft so viele Tanker wie nie, die USA halten an der Seeblockade fest. In Asien erhöht die Bank of Japan auf 1,50 %, in Europa hat der EU-Gipfel einen neuen EZB-Chef bestimmt und das Indien-Abkommen unterzeichnet.",
       "meldungen": [
+        {
+          "tag": "Hormus",
+          "titel": "Tanker „Lilac“ sinkt nach Geschosstreffer vor Dschibuti – vier Seeleute vermisst, weitere Treffer vor Basra und Fudschaira",
+          "warum": "Erstmals seit Wochen wird ein Tanker versenkt; der Seekrieg greift vom Golf auf den Golf von Aden über.",
+          "quelle": "gCaptain",
+          "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
+          "zeit": "16.12., 18:29",
+          "medien": [
+            "AFP",
+            "Reuters",
+            "ZDF"
+          ]
+        },
+        {
+          "tag": "Ukraine",
+          "titel": "Gespräche von Ukraine, Russland und USA an der belarussischen Grenze – Witkoff und Kushner überwachen größten Gefangenenaustausch",
+          "warum": "Insgesamt 1.002 Gefangene je Seite kamen frei; besprochen wurden weitere humanitäre Schritte, ein Durchbruch blieb aus.",
+          "quelle": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukrainian-russian-us-officials-hold-talks-on-belarusian-border-amid-pow-exchange/",
+          "zeit": "16.12., 13:50",
+          "medien": [
+            "Kyiv Independent",
+            "Reuters"
+          ]
+        },
         {
           "tag": "G20",
           "titel": "G20 endet mit „Doral-Erklärung“: Weltwirtschaft „widerstandsfähig trotz Kriegen“ – der Ukraine-Krieg wird nicht namentlich erwähnt",
@@ -5213,37 +5139,25 @@
             "t-online",
             "AFP"
           ]
-        },
-        {
-          "tag": "Belgien",
-          "titel": "Belgiens Regierung zerbricht am Haushalt – König nimmt Rücktritt von Premier De Wever an",
-          "warum": "Die Koalition fand keine Einigung auf 10 Mrd. € Einsparungen bis 2029 bei über 5 % Defizit; De Wever bleibt geschäftsführend, möglich sind neue Koalition oder Neuwahl – Belgien (Sitz von EU und Euroclear) droht monatelanger Stillstand.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
-          "zeit": "12.12.",
-          "medien": [
-            "Al Jazeera",
-            "AFP",
-            "Reuters"
-          ]
-        },
-        {
-          "tag": "Ukraine",
-          "titel": "Trump wirft Selenskyj laut FT Blockade vor und drängt ihn zu Verhandlungen nach Moskau",
-          "warum": "Der Druck aus Washington wächst kurz vor dem Gefangenenaustausch – Kiew fürchtet einen Frieden zu russischen Bedingungen.",
-          "quelle": "Reuters",
-          "url": "https://srnnews.com/trump-urges-zelenskiy-to-go-to-moscow-for-peace-negotiations-ft-reports/",
-          "zeit": "12.12., 18:59",
-          "medien": [
-            "Reuters",
-            "Financial Times"
-          ]
         }
       ]
     },
     "usa": {
-      "lage": "Der Kongress arbeitet die letzten Gesetze des Jahres ab (China-Autoverbot, Verteidigungsgesetz), der Supreme Court nimmt den Fall Carroll an. Außenpolitisch dominieren der Konflikt mit Iran um die Seeblockade und die Chip-Signale an China.",
+      "lage": "Der Kongress setzt sich vor der Weihnachtspause gegen Trump durch: Das Veto gegen das Epstein-Gesetz wurde mit 415:5 und 98:1 überstimmt. Parallel eskaliert der Streit um Nvidias China-Geschäft, Handelsminister Lutnick droht mit Strafen; das Verteidigungsgesetz hängt weiter im Repräsentantenhaus fest.",
       "meldungen": [
+        {
+          "tag": "Tech",
+          "titel": "Google zahlt 1 Mrd. $ im Vergleich mit der FTC – Schulen und Eltern dürfen KI-Funktionen abschalten",
+          "warum": "Rekordstrafe unter dem Kinderschutzgesetz COPPA; die Trump-FTC zeigt, dass sie auch gegen KI-Anbieter vorgeht.",
+          "quelle": "Bloomberg",
+          "url": "https://www.claimsjournal.com/news/national/2026/12/16/341890.htm",
+          "zeit": "16.12., 20:30",
+          "medien": [
+            "Bloomberg",
+            "Axios",
+            "UPI"
+          ]
+        },
         {
           "tag": "China",
           "titel": "Xinhua: Trump sagt Xi beim Abendessen mehr Chip-Exporte zu – beide vereinbaren Kooperation bei Halbleitern, Details fehlen",
@@ -5330,25 +5244,36 @@
             "Reuters",
             "Yahoo Finance"
           ]
-        },
-        {
-          "tag": "Kongress",
-          "titel": "Repräsentantenhaus verlangt mit 213:208 Abzug aus dem Iran-Krieg ohne Kongress-Mandat",
-          "warum": "Vier Republikaner stimmen mit den Demokraten; ob der Senat die Resolution aufgreift, ist offen – Ölpreise fallen.",
-          "quelle": "CBS News",
-          "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
-          "zeit": "10.12., 23:47",
-          "medien": [
-            "CBS News",
-            "The Hill",
-            "Reuters"
-          ]
         }
       ]
     },
     "deutschland": {
-      "lage": "Die SPD hat mit Schwesig und Heil ihre neue Doppelspitze nominiert, Merz sieht die Koalition nicht in Gefahr. Bei Steuerreform und EU-Finanzrahmen hakt es, der Haushaltsausschuss gab zum Jahresende 22,7 Mrd. € für Rüstung frei.",
+      "lage": "Der Bundesrat schließt heute das Gesetzgebungsjahr mit dem Haushalt 2027 (rund 210 Mrd. € neue Kredite) und der Stromsteuersenkung ab. Der Bundestag hat die Reserve der Bundeswehr neu geregelt, die SPD stellt sich mit Schwesig und Heil neu auf.",
       "meldungen": [
+        {
+          "tag": "Koalition",
+          "titel": "Merz sieht die Koalition trotz SPD-Führungswechsel nicht in Gefahr – „keine Alternative zu Schwarz-Rot“",
+          "warum": "Mit Manuela Schwesig dürfte eine Kritikerin der Koalition SPD-Chefin werden; Merz sagt, er habe den Eindruck, die SPD-Führung wolle an der Regierung festhalten.",
+          "quelle": "dpa-AFX",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-merz-sieht-koalition-nicht-in-gefahr-16119416",
+          "zeit": "15.12., 21:15",
+          "medien": [
+            "dpa",
+            "t-online"
+          ]
+        },
+        {
+          "tag": "Steuern",
+          "titel": "Steuerreform hängt fest: Union knüpft Entlastungen an lockereren Kündigungsschutz und längere Befristungen – Verabschiedung vor Weihnachten unwahrscheinlich",
+          "warum": "Arbeitgeber müssen im Januar vorerst nach 2026er-Regeln abrechnen, während die höheren Beitragsbemessungsgrenzen (KV/PV 6.375 €) sofort greifen; Merz schlägt vor, die Reform aufzuteilen.",
+          "quelle": "Berliner Zeitung",
+          "url": "https://berliner-zeitung.de/article/steuerreform-sozialabgaben-koalitionsstreit-arbeitnehmer-10703351",
+          "zeit": "15.12., 13:55",
+          "medien": [
+            "Berliner Zeitung",
+            "Tichys Einblick"
+          ]
+        },
         {
           "tag": "SPD",
           "titel": "Suche nach der SPD-Doppelspitze: Schwesig darf Co-Chef vorschlagen – Heil und Leipzigs OB Jung im Gespräch, Wahl am 16./17. Januar in Bremen",
@@ -5423,37 +5348,11 @@
             "dpa",
             "Merkur"
           ]
-        },
-        {
-          "tag": "Sachsen-Anhalt",
-          "titel": "CDU leitet Parteiausschluss gegen Mike Mohring ein – er soll Staatssekretär unter Siegmund werden",
-          "warum": "Der Bundesvorstand entschied einstimmig; Siegmund stellte sein Kabinett mit AfD-Ministern für Inneres und Soziales vor. Am Abend protestierten Hunderte in Magdeburg.",
-          "quelle": "Volksstimme",
-          "url": "https://www.volksstimme.de/panorama/cdu-leitet-parteiausschluss-mohrings-ein-4370622",
-          "zeit": "08.12., 20:37",
-          "medien": [
-            "dpa",
-            "ZDFheute",
-            "Volksstimme"
-          ]
-        },
-        {
-          "tag": "Energie",
-          "titel": "Koalition einigt sich auf EEG-Novelle und Netzpaket – Bundestag soll noch diese Woche abstimmen",
-          "warum": "Feste Einspeisevergütung für kleine Dachsolaranlagen bleibt bis Ende 2030 (7 ct/kWh in 2027), Pachtdeckel für Windräder sinkt auf 3,5 %; die EU-Beihilfegenehmigung läuft Ende Dezember aus.",
-          "quelle": "Reuters",
-          "url": "https://www.onvista.de/news/2026/12-08-insider-koalition-einigt-sich-bei-oekostrom-reform-bundestag-noch-in-dieser-woche-0-20-26588550",
-          "zeit": "08.12., 09:07",
-          "medien": [
-            "Reuters",
-            "ZDFheute",
-            "t-online"
-          ]
         }
       ]
     },
     "termine": {
-      "lage": "Heute endet der G20-Gipfel mit dem Abendessen Trump–Xi, am 15./16.12. sollen Russland und die Ukraine Gefangene tauschen. Am Donnerstag folgen EU-Gipfel und die Zinsentscheide von BoE und EZB, ab 24.12. gilt die Weihnachts-Waffenruhe.",
+      "lage": "Nach dem Bundesrat heute beginnt die Feiertagsphase mit den Waffenruhen in der Ukraine (24.–26.12., 31.12.–2.1.). Im Januar folgen der neue US-Kongress (3.1.), der Spritpreisdeckel (6.1.), das Auslaufen des US-China-Handelsfriedens (10.1.) und der SPD-Parteitag (16./17.1.).",
       "meldungen": [
         {
           "tag": "Sachsen-Anhalt",
@@ -5629,8 +5528,19 @@
       ]
     },
     "konflikte": {
-      "lage": "Die Golfregion bleibt der größte Risikoherd: Nach Irans Angriff in Kuwait droht Trump mit neuen Schlägen. In der Ukraine gibt es mit der Weihnachts-Waffenruhe (24.–26.12.) ein erstes Signal Richtung Verhandlungen, in Sudan trägt die RSF den Krieg mit Drohnen wieder nach Khartum.",
+      "lage": "Der Golf bleibt der größte Risikoherd: Iran traf binnen eines Tages acht Tanker und kündigt eine „neue Phase“ in Hormus an. In der Ukraine ist die Front vor der Weihnachts-Waffenruhe weitgehend statisch, im Sudan verlagert sich der Krieg auf Drohnenangriffe tief in Darfur.",
       "meldungen": [
+        {
+          "titel": "Iran beschleunigt Angriffe: Tanker vor Basra, Fudschaira und Ras al-Chafdschi getroffen – sieben Schiffe in vier Tagen",
+          "warum": "15 Schiffe in den ersten 14 Dezembertagen, im November waren es zehn im gleichen Zeitraum.",
+          "quelle": "Maritime Executive",
+          "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks",
+          "zeit": "16.12.",
+          "medien": [
+            "Reuters",
+            "Gulf News"
+          ]
+        },
         {
           "tag": "Hormus",
           "titel": "Tanker vor Basra, Fudschaira und Ras al-Chafdschi getroffen – Iran beschleunigt Angriffe",
@@ -5710,16 +5620,6 @@
           "zeit": "07.12.",
           "medien": [
             "Al Jazeera"
-          ]
-        },
-        {
-          "titel": "Explosionen im russischen Hafen Temryuk nach mutmaßlichem ukrainischem Drohnenangriff – Frachtschiff offenbar beschädigt",
-          "warum": "Temryuk ist Umschlagplatz für Flüssiggas und Schüttgut und seit dem Teileinsturz der Kertsch-Brücke wichtiger für die Versorgung der Krim.",
-          "quelle": "Kyiv Independent",
-          "url": "https://kyivindependent.com/explosions-reported-at-temryuk-port-amid-ukrainian-drone-attack/",
-          "zeit": "04.12., 01:54",
-          "medien": [
-            "Kyiv Independent"
           ]
         }
       ]
@@ -5803,7 +5703,7 @@
       ]
     },
     "front": {
-      "lage": "Laut ISW gelangen Russland zuletzt keine bestätigten Vorstöße, während die Ukraine im Nordosten von Kostjantyniwka vorrückte. Russland konzentriert sich darauf, die Front vor Jahresende zu begradigen, und greift weiter das Energienetz an.",
+      "lage": "Laut ISW gelingen Russland nur kleine Vorstöße bei Nowopawliwka und Datschne, während die Ukraine bei Kostjantyniwka und östlich von Slowjansk Boden gutmacht. Beide Seiten setzen verstärkt auf Langstreckenschläge, etwa die Ukraine auf die Pulverfabrik in Perm.",
       "meldungen": [
         {
           "tag": "ISW",
@@ -6098,7 +5998,7 @@
       ]
     },
     "konfliktmarkt": {
-      "lage": "Die Konflikte schlagen wieder auf die Preise durch: Brent stieg am 1.12. um 4,35 $ auf 94,79 $, Versicherungsprämien für Golf-Fahrten steigen. Gold fiel dagegen wegen des starken Dollars auf rund 3.580 $.",
+      "lage": "Der Tankerkrieg treibt vor allem Fracht- und Versicherungskosten: Brent hält sich bei 87,5 $, TTF stieg um rund 5 % auf knapp 70 €/MWh. Rüstungswerte schwanken mit den Waffenruhe-Signalen aus der Ukraine.",
       "meldungen": [
         {
           "tag": "Fracht",
@@ -6260,7 +6160,7 @@
       ]
     },
     "energie_oel": {
-      "lage": "Der Ölmarkt schwankt zwischen Überangebot und Kriegsrisiko: Brent hält sich um 84,5 $, obwohl Iran die US-Basis in Kuwait angriff und Trump mit neuen Schlägen droht. Die IEA erwartet für 2027 ein deutliches Überangebot.",
+      "lage": "Brent pendelt um 87,5 $: Der Rekord von acht Tankertreffern an einem Tag und sinkende US-Lager stehen gegen das von IEA und OPEC für 2027 erwartete Überangebot.",
       "meldungen": [
         {
           "tag": "Energie",
@@ -6432,8 +6332,20 @@
       ]
     },
     "energie_gas": {
-      "lage": "TTF notiert bei rund 76,70 €/MWh nahe dem Zweimonatstief, weil US-LNG nach Europa strömt. Die Speicher sind niedrig, kaltes Wetter bleibt das größte Risiko.",
+      "lage": "TTF notiert nach einem Sprung von rund 5 % wieder knapp unter 70 €/MWh: Die Tankerangriffe am Golf gefährden katarisches LNG, während Europas Speicher mit 56,75 % auf Rekordtief sind. Rekordimporte von US-LNG und mildes Wetter dämpfen bislang.",
       "meldungen": [
+        {
+          "tag": "Speicher",
+          "titel": "Deutsche Gasspeicher nach windstiller Woche auf Rekordtief von 45 % – europäische Preise fallen dennoch",
+          "warum": "Zeigt die Abhängigkeit von LNG-Zuflüssen: Speicher leer, Preise dank Importen trotzdem moderat.",
+          "quelle": "IntelliNews",
+          "url": "https://finance.yahoo.com/energy/articles/germanys-gas-stores-sink-record-142136887.html",
+          "zeit": "14.12., 15:21",
+          "medien": [
+            "Reuters",
+            "Bloomberg"
+          ]
+        },
         {
           "tag": "TTF",
           "titel": "Europäische Gaspreise nahe Zweimonatstief – LNG-Flut dämpft Hormus-Prämie",
@@ -6518,7 +6430,7 @@
       ]
     },
     "energie_co2": {
-      "lage": "Der EUA-Dezemberkontrakt erlebte die schärfste Wochenkorrektur seit Februar (−7,8 % auf 81 €/t), erholte sich aber auf 83,75 €. Kälte und Kohleverstromung stützen, fehlende Compliance-Nachfrage bremst.",
+      "lage": "Der CO₂-Preis schwankt um 80 €/t (Auktion 14.12.: 80,86 €), deutlich unter den Herbsthochs von rund 87 €. Billigeres Gas und die Debatte über die ETS-Reform und den Start des ETS2 2028 drücken auf die Preise.",
       "meldungen": [
         {
           "tag": "Schifffahrt",
@@ -6689,6 +6601,30 @@
       "lage": "Öl fällt trotz Hormus, weil der Markt ein Überangebot erwartet; Gas ist wegen leerer Speicher, Kälte und der Katar-Force-Majeure teuer. Der CO₂-Preis hat nach einem scharfen Wochenverlust wieder angezogen.",
       "meldungen": [
         {
+          "tag": "Gas",
+          "titel": "TTF fällt um 2,1 % auf 70,20 €/MWh – Rekord-LNG-Importe und mildes Wetter",
+          "warum": "Trotz historisch niedriger Speicher dominiert das Angebot.",
+          "quelle": "Investing.com",
+          "url": "https://finance.yahoo.com/energy/articles/european-gas-slides-over-2-104300307.html",
+          "zeit": "16.12., 11:43",
+          "medien": [
+            "Reuters",
+            "Bloomberg"
+          ]
+        },
+        {
+          "tag": "Gas",
+          "titel": "Ungarn und die Slowakei beziehen vor dem EU-Verbot weiter russisches Gas",
+          "warum": "Das Importverbot ab 1. Januar trifft beide Länder am stärksten.",
+          "quelle": "Kyiv Independent",
+          "url": "https://kyivindependent.com/hungary-and-slovakia-cling-to-russian-gas-despite-coming-eu-ban-report-says/",
+          "zeit": "16.12., 08:01",
+          "medien": [
+            "Kyiv Independent",
+            "Euronews"
+          ]
+        },
+        {
           "tag": "Öl",
           "titel": "UKMTO: Tanker beim Verlassen der Straße von Hormus von unbekanntem Projektil getroffen – Feuer an Bord",
           "warum": "Vorfall um 1:05 Uhr Berliner Zeit rund 11 Seemeilen nordöstlich von Limah (Oman); keine Verletzten. Ein belegter Angriff wiegt für Versicherer schwerer als die strittigen Minenmeldungen.",
@@ -6758,31 +6694,6 @@
           "medien": [
             "Gulf News",
             "Al Jazeera"
-          ]
-        },
-        {
-          "tag": "Wind",
-          "titel": "Vestas stürzt um rund 15 % ab – zweiter Rotorblattbruch einer V236-Turbine binnen fünf Monaten",
-          "warum": "Betroffen ist der niederländische Offshore-Park Hollandse Kust West; im Juli war es He Dreiht in Deutschland.",
-          "quelle": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/vestas-shares-plunge-after-another-wind-turbine-blade-breaks",
-          "zeit": "07.12.",
-          "medien": [
-            "Bloomberg",
-            "OilPrice",
-            "Reuters"
-          ]
-        },
-        {
-          "tag": "Öl",
-          "titel": "Iran: Zwei Tanker laufen in der Straße von Hormus auf Minen",
-          "warum": "Neue Treffer trotz US-Minenräumung halten die Versicherungsprämien für Golfrouten hoch.",
-          "quelle": "AFP",
-          "url": "https://www.gmanetwork.com/news/topstories/world/1011856/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz/story/",
-          "zeit": "06.12., 22:07",
-          "medien": [
-            "AFP",
-            "Al Arabiya"
           ]
         }
       ]
@@ -6942,7 +6853,7 @@
       ]
     },
     "deals": {
-      "lage": "Die Deal-Welle geht weiter: Baker Hughes verkauft seine Unterwasser-Sparte für 3,5 Mrd. $ an Expro, Samsung kauft Modexus für 14,5 Mrd. $. Offen bleiben die Großprüfungen CrowdStrike/Zscaler und Schneider/PTC sowie die FTC-Klage gegen Cintas/UniFirst.",
+      "lage": "Neben der Chip- und KI-Welle (Anthropic–Nvidia, Apple–Micron) rückt nun der Tabaksektor in den Fokus: Imperial Brands lehnt das dritte Gebot von Altria und Japan Tobacco ab, die Frist läuft bis 24.12. Laut Mergermarket stieg das weltweite M&A-Volumen 2026 auf 5,61 Bio. $.",
       "meldungen": [
         {
           "tag": "Unternehmen",
@@ -7044,7 +6955,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 17.12., 20:03 Uhr",
+    "stand": "Stand 18.12., 05:40 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7183,6 +7094,18 @@
         "lage": "Trump hat beim G20 eine Weihnachts-Waffenruhe vom 24. bis 26.12. verkündet, Moskau bestätigt sie; dazu kommen Pausen vom 31.12. bis 2.1. und 6. bis 8.1. Der größte Gefangenenaustausch des Krieges (1.002 je Seite) ist abgeschlossen, an der belarussischen Grenze gab es Gespräche unter US-Aufsicht. Der EU-Gipfel will bis Jahresende alle Beitrittscluster öffnen, während Russland Charkiw und Kiew weiter angreift.",
         "meldungen": [
           {
+            "tag": "Front",
+            "titel": "ISW: Russische Vorstöße bei Nowopawliwka und Datschne, Ukraine rückt bei Kostjantyniwka und östlich von Slowjansk vor",
+            "warum": "Die Front bleibt weitgehend statisch; Russland steht laut ISW rund 25 km südlich von Saporischschja.",
+            "quelle": "ISW / Critical Threats",
+            "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-16-2026",
+            "zeit": "17.12.",
+            "medien": [
+              "Kyiv Independent",
+              "Reuters"
+            ]
+          },
+          {
             "titel": "EU-Gipfel: alle Beitrittscluster für Ukraine und Moldau bis Jahresende öffnen – Ungarn und Slowakei letzte Blockierer",
             "warum": "Ein politisches Signal vor der Waffenruhe; zugleich fordern die 27 eine Energie-Waffenruhe und sichere Schifffahrt im Schwarzen Meer.",
             "quelle": "Kyiv Independent",
@@ -7226,18 +7149,6 @@
               "Kyiv Independent",
               "Reuters"
             ]
-          },
-          {
-            "titel": "Größter Gefangenenaustausch abgeschlossen: am zweiten Tag erneut 502 Gefangene je Seite in Belarus – Witkoff und Kushner vor Ort",
-            "warum": "Der Austausch gilt als greifbarstes Ergebnis von Trumps Vermittlung, doch die eigentlichen Friedensgespräche stocken weiter.",
-            "quelle": "Euronews",
-            "url": "https://www.euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys",
-            "zeit": "16.12., 14:22",
-            "medien": [
-              "Euronews",
-              "AP",
-              "ABC News"
-            ]
           }
         ]
       },
@@ -7247,19 +7158,31 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Iran fordert die US-Seeblockade seiner Häfen mit einer Serie von Angriffen heraus: Sieben Schiffe wurden in vier Tagen in Hormus getroffen, am 16.12. Tanker vor Basra, bei Fudschaira und östlich von Ras al-Chafdschi; vor Dschibuti sank der Tanker „Lilac“. Teheran droht mit präventiven Schlägen gegen US-Schiffe, US-Finanzminister Bessent nennt das Regime „tot“.",
+        "lage": "Iran fordert die US-Seeblockade seiner Häfen mit der schwersten Angriffsserie des Krieges heraus: Binnen eines Tages wurden mindestens acht Öltanker getroffen, vor allem auf der omanischen Seite der Straße von Hormus. Die Revolutionsgarden sprechen von einer „neuen Phase“ der Kontrolle über die Meerenge und drohen mit präventiven Schlägen gegen US-Schiffe; Präsident Peseschkian schwört die Bevölkerung auf eine lange Energiekrise ein.",
         "meldungen": [
           {
             "tag": "Hormus",
-            "titel": "Iran trifft binnen 24 Stunden mindestens acht Öltanker – Rekord seit Kriegsbeginn, sechs mit Rohöl beladen",
-            "warum": "Angriffe vor Basra, Fudschaira, in Hormus und vor Dschibuti zielen auf die Ausweichrouten der Golfstaaten; Iran droht zudem mit präventiven Schlägen gegen US-Blockadeschiffe.",
-            "quelle": "Modern Diplomacy",
-            "url": "https://moderndiplomacy.eu/2026/12/17/iran-strikes-eight-oil-tankers-in-a-single-day-raising-fears-for-global-shipping/",
-            "zeit": "17.12., 16:37",
+            "titel": "Peseschkian: US-„Wirtschaftskrieg“ schadet mehr als die Angriffe – Appell zum Durchhalten in der Energiekrise",
+            "warum": "Zeigt, wie stark die Blockade Irans Wirtschaft trifft; Teheran setzt dennoch auf Eskalation in Hormus.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
+            "zeit": "18.12., 01:40",
             "medien": [
-              "Reuters",
               "Al Jazeera",
-              "Washington Times"
+              "Reuters"
+            ]
+          },
+          {
+            "tag": "Hormus",
+            "titel": "Iran trifft binnen 24 Stunden mindestens acht Öltanker – Rekord seit Kriegsbeginn",
+            "warum": "Die meisten Ziele lagen auf der omanischen Seite der Meerenge, die bisher als sicherer galt.",
+            "quelle": "Japan Times",
+            "url": "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
+            "zeit": "18.12.",
+            "medien": [
+              "Japan Times",
+              "Reuters",
+              "Al Jazeera"
             ]
           },
           {
@@ -7293,17 +7216,6 @@
               "Reuters",
               "ZDF"
             ]
-          },
-          {
-            "titel": "Iran beschleunigt Angriffe: Tanker vor Basra, Fudschaira und Ras al-Chafdschi getroffen – sieben Schiffe in vier Tagen",
-            "warum": "15 Schiffe in den ersten 14 Dezembertagen, im November waren es zehn im gleichen Zeitraum.",
-            "quelle": "Maritime Executive",
-            "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks",
-            "zeit": "16.12.",
-            "medien": [
-              "Reuters",
-              "Gulf News"
-            ]
           }
         ]
       },
@@ -7313,8 +7225,32 @@
         "name": "Sudan: Armee gegen RSF",
         "stufe": 3,
         "seit": "15.04.2023",
-        "lage": "Die Kämpfe zwischen Armee und RSF in Kordofan und Blauer Nil gehen ohne große Geländegewinne weiter; Orte wie Abu Zaeima in Nordkordofan wechseln mehrfach den Besitzer. Armeechef Burhan schließt eine Versöhnung mit der RSF aus. Drohnenangriffe treffen weiter Zivilisten, in Blauer Nil sind laut IOM binnen eines Jahres rund 257.000 Menschen geflohen.",
+        "lage": "Armee und RSF kämpfen in Kordofan und Blauer Nil ohne große Geländegewinne; die Armee setzt verstärkt auf Drohnen- und Luftangriffe tief in Darfur, etwa auf das RSF-Hauptquartier in Nyala und den Grenzort Adikong. Hilfsorganisationen warnen vor dem Auslaufen der Vereinbarung über den Grenzübergang Adré am 31.12.",
         "meldungen": [
+          {
+            "tag": "Darfur",
+            "titel": "Armee-Drohne trifft Markt in Adikong an der Grenze zum Tschad – zivile Opfer, RSF-Treibstoffmarkt zerstört",
+            "warum": "Juristen sprechen von einem möglichen Kriegsverbrechen; Hilfskorridore über den Tschad sind bedroht, die Adré-Vereinbarung läuft am 31.12. aus.",
+            "quelle": "Sudan Tribune",
+            "url": "https://sudantribune.com/article/322485",
+            "zeit": "18.12.",
+            "medien": [
+              "Sudan Tribune",
+              "Al Jazeera"
+            ]
+          },
+          {
+            "tag": "Darfur",
+            "titel": "Armee bombardiert RSF-Hauptquartier in Nyala – laut Armeequelle mindestens 150 Kämpfer getötet",
+            "warum": "Der Schlag galt laut Armee Truppen, die nach Kordofan und Blauer Nil verlegt werden sollten.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala",
+            "zeit": "15.12.",
+            "medien": [
+              "Al Jazeera",
+              "Reuters"
+            ]
+          },
           {
             "tag": "Khartum",
             "titel": "Drohnenangriff auf Khartum tötet eine Frau – Armee: RSF-Drohnen starteten aus Äthiopien",
@@ -7349,29 +7285,6 @@
             "medien": [
               "Al Jazeera",
               "Sudan Tribune"
-            ]
-          },
-          {
-            "tag": "Darfur",
-            "titel": "Armee meldet Zerstörung eines Frachtflugzeugs mit RSF-Nachschub am Flughafen Nyala",
-            "warum": "Nyala ist das wichtigste RSF-Zentrum in Darfur; die Angabe ist nicht unabhängig überprüft.",
-            "quelle": "The Defense Post",
-            "url": "https://thedefensepost.com/2026/12/06/sudan-army-says-it-destroyed-cargo-plane-carrying-rsf-supplies-at-nyala-airport/",
-            "zeit": "06.12., 15:23",
-            "medien": [
-              "The Defense Post",
-              "Sudan Tribune"
-            ]
-          },
-          {
-            "tag": "Politik",
-            "titel": "Armeechef Burhan fordert Entwaffnung der RSF und ein Ende der Unterstützung durch die VAE",
-            "warum": "Die Bedingungen machen eine baldige Waffenruhe unwahrscheinlich.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/sudans-army-chief-demands-rsf-disarm-and-uae-end-its-support",
-            "zeit": "07.12.",
-            "medien": [
-              "Al Jazeera"
             ]
           }
         ]
@@ -7504,9 +7417,45 @@
       }
     ],
     "front": {
-      "stand": "16.12.",
-      "lage": "Laut ISW (15.12.) gab es zuletzt kaum bestätigte russische Vorstöße: Angriffe im Norden von Sumy und Charkiw, bei Kupjansk, Lyman, Slowjansk, Nowopawliwka und Huljajpole blieben ohne Erfolg, die Ukraine griff nordöstlich von Sumy und Charkiw sowie bei Lyman und Borowa an. Russland versucht, sich auf Dnipro-Inseln bei Cherson festzusetzen; die gemeldete Einnahme von Tawrijske und Vorstöße bei Orichiw nennt das ISW „stark übertrieben“.",
+      "stand": "18.12.",
+      "lage": "Laut ISW (16.12.) rückten russische Truppen südöstlich von Nowopawliwka und nördlich von Datschne vor und nahmen laut Militärbloggern Solodke westlich von Uspeniwka; Angriffe bei Lyman, Kupjansk, Borowa, Dobropillja, Huljajpole und Orichiw blieben ohne Erfolg. Die Ukraine rückte im Nordwesten von Kostjantyniwka und nördlich von Rai-Oleksandriwka östlich von Slowjansk vor, geht bei Oleksandriwka aber von Gegenangriffen zum Halten über. Insgesamt bleibt die Front weitgehend statisch.",
       "punkte": [
+        {
+          "tag": "RU-Vorstoß",
+          "titel": "Nowopawliwka/Datschne: russische Truppen rücken südöstlich und nördlich vor, Solodke laut Bloggern eingenommen",
+          "warum": "Einer der wenigen bestätigten russischen Geländegewinne der Woche.",
+          "quelle": "ISW / Critical Threats",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-16-2026",
+          "zeit": "17.12.",
+          "medien": [
+            "Kyiv Independent",
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "UA-Gegenangriff",
+          "titel": "Kostjantyniwka und Rai-Oleksandriwka: ukrainische Vorstöße im Nordwesten der Stadt und östlich von Slowjansk",
+          "warum": "Die Ukraine verteidigt den Raum Kostjantyniwka–Slowjansk aktiv.",
+          "quelle": "ISW / Critical Threats",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-16-2026",
+          "zeit": "17.12.",
+          "medien": [
+            "Kyiv Independent",
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "Luftkrieg",
+          "titel": "Perm und Taganrog: ukrainische Drohnen treffen Pulverfabrik und Rüstungsbetrieb Atlant Aero",
+          "warum": "Langstreckenschläge rund 1.500 km tief in Russland zielen auf die Munitionsproduktion.",
+          "quelle": "ISW / Critical Threats",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-16-2026",
+          "zeit": "17.12.",
+          "medien": [
+            "Kyiv Independent",
+            "Reuters"
+          ]
+        },
         {
           "tag": "Luftkrieg",
           "titel": "Charkiw: Russische Raketen- und Drohnenangriffe am Tag töten mindestens vier Menschen",
@@ -7529,41 +7478,6 @@
           "medien": [
             "Kyiv Independent",
             "Reuters"
-          ]
-        },
-        {
-          "tag": "UA-Gegenangriff",
-          "titel": "Kostjantyniwka: ukrainische Truppen rücken im Nordosten der Stadt vor",
-          "warum": "Russland meldet die Einnahme seit Monaten, ohne sie zu kontrollieren.",
-          "quelle": "ISW / Critical Threats",
-          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-13-2026",
-          "zeit": "13.12.",
-          "medien": [
-            "Kyiv Post",
-            "Critical Threats"
-          ]
-        },
-        {
-          "tag": "Luftkrieg",
-          "titel": "105 russische Drohnen in einer Nacht, Wärmekraftwerk Cherson wohl für den Winter ausgefallen",
-          "warum": "26.000 Menschen in Cherson ohne zentrale Heizung – Russland zielt weiter auf die Energieversorgung.",
-          "quelle": "ISW / Critical Threats",
-          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-13-2026",
-          "zeit": "13.12.",
-          "medien": [
-            "Kyiv Post",
-            "Critical Threats"
-          ]
-        },
-        {
-          "tag": "RU-Vorstoß",
-          "titel": "Charkiw-Nord: russische Truppen rücken vor",
-          "warum": "Moskau hält Druck an der Nordflanke aufrecht.",
-          "quelle": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/92548",
-          "zeit": "10.12.",
-          "medien": [
-            "Kyiv Post"
           ]
         }
       ],
@@ -7703,11 +7617,11 @@
       }
     ],
     "markt": {
-      "lage": "Brent stieg am Mittwoch um rund 3 % und notiert früh bei 86,68 $, weil Iran die Angriffe auf Tanker ausweitet und vor Dschibuti ein Tanker sank; TTF bleibt dank Rekord-LNG-Importen bei rund 70 €/MWh. Gold verlor wegen des starken Dollars 2,65 % auf rund 3.618 $, Rheinmetall fiel um 5,2 %.",
+      "lage": "Brent schloss am Donnerstag bei rund 87,5 $ (+1,5 %), WTI bei 80,6 $, nachdem Iran so viele Tanker traf wie nie an einem Tag; TTF stieg um rund 5 % auf knapp 70 €/MWh. Gold gibt früh 0,4 % auf 3.679 $ nach, Rüstungs- und Tankerwerte bleiben gefragt.",
       "routen": [
         {
           "route": "Straße von Hormus",
-          "status": "stark eingeschränkt, US-Blockade iranischer Häfen; sieben Schiffe in vier Tagen getroffen, am 16.12. Tanker vor Basra, Fudschaira und Ras al-Chafdschi"
+          "status": "stark eingeschränkt, US-Blockade iranischer Häfen; am 16./17.12. mindestens acht Tanker an einem Tag getroffen, auch auf omanischer Seite"
         },
         {
           "route": "Rotes Meer / Bab al-Mandab",
@@ -7812,245 +7726,265 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "17.12., 20:03 Uhr",
+    "stand": "18.12., 05:40 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
-        "text": "Die Bank of England überrascht und hält den Leitzins bei 4,00 % (5:4 Stimmen, eingepreist war zu rund 80 % eine Erhöhung), das Pfund fällt; die EZB erhöht den Einlagensatz wie erwartet auf 2,75 % und hebt die Inflationsprognose für 2026 und 2027 auf je 3,1 % – in der Nacht zu Freitag (ca. 04:00 Uhr) folgt die BoJ, erwartet wird 1,50 %.",
-        "quelle": "ZDFheute",
-        "url": "https://zdfheute.de/wirtschaft/ezb-leitzins-anhebung-100.html"
+        "text": "Die Bank of Japan erhöht den Leitzins mit 7:2 Stimmen auf 1,50 %, den höchsten Stand seit 1995, und kündigt weitere Schritte an; die Kerninflation stieg im November auf 2,6 % – der Yen legt nur leicht auf 161,2 je Dollar zu, die 10-jährige JGB-Rendite steigt auf 2,69 %.",
+        "quelle": "Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/"
       },
       {
         "tag": "Märkte",
-        "text": "Die Chip-Rally wird zur breiten Erholung: Der Nasdaq liegt am US-Nachmittag rund 3,6 % im Plus, der S&P 500 2,8 % und der Dow 2 %, Nvidia steigt um gut 10 % (Anthropic-Finanzierung, Lutnick-Anhörung), die 10-jährige US-Rendite klettert auf 4,98 % – um 22:05 Uhr entscheiden die Micron-Zahlen, ob die Erholung trägt; der Dax hatte 1,4 % fester bei 25.175 Punkten geschlossen.",
-        "quelle": "Motley Fool",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/"
+        "text": "Micron meldet Rekordzahlen (Umsatz 63,6 Mrd. $, EPS 39,93 $ statt 38,44 $), doch der Ausblick von 68 Mrd. $ liegt unter den höchsten Schätzungen: Die Aktie fällt nachbörslich um 8 %, Nasdaq-Futures geben 0,9 % nach – nach dem Rallytag mit S&P 500 +3,2 % und Nasdaq +4,1 %.",
+        "quelle": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
       },
       {
         "tag": "Konflikte",
-        "text": "Iran hat binnen 24 Stunden mindestens acht Öltanker getroffen, so viele wie nie an einem Tag seit Kriegsbeginn im Februar (sechs davon mit Rohöl beladen); die Revolutionsgarden sprechen von einer „neuen Phase“ der Kontrolle über Hormus und drohen mit präventiven Schlägen gegen US-Schiffe der Ölblockade – Brent bleibt nahe 88 $.",
-        "quelle": "Modern Diplomacy",
-        "url": "https://moderndiplomacy.eu/2026/12/17/iran-strikes-eight-oil-tankers-in-a-single-day-raising-fears-for-global-shipping/"
+        "text": "Iran hat binnen eines Tages mindestens acht Öltanker getroffen, vor allem auf der omanischen Seite der Straße von Hormus – Rekord seit Kriegsbeginn; Präsident Peseschkian ruft die Bevölkerung zum Durchhalten in der Energiekrise auf, Brent hält sich bei rund 87,5 $.",
+        "quelle": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/"
       },
       {
-        "tag": "Unternehmen",
-        "text": "Heute Abend berichten Micron (22:05 Uhr, Konsens EPS 38,25 $) und Nike (22:15 Uhr); Accenture verdiente 4,06 $ je Aktie (Konsens 3,95 $) und bestätigte den Ausblick ohne Währungseffekte, Cintas hob die Jahresziele an.",
-        "quelle": "Accenture",
-        "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
+        "tag": "Deutschland",
+        "text": "Der Bundesrat entscheidet heute über den Haushalt 2027 (556 Mrd. € Ausgaben, rund 210 Mrd. € neue Kredite) und die befristete Stromsteuersenkung ab Januar; um 10:00 Uhr legt die Bundesbank ihre neue Konjunkturprognose vor.",
+        "quelle": "Bundesrat",
+        "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
       },
       {
         "tag": "Politik",
-        "text": "Der EU-Gipfel ernennt den Spanier Pablo Hernández de Cos ab Februar zum EZB-Präsidenten (Brunnermeier und Boone ins Direktorium), unterzeichnet das Freihandelsabkommen mit Indien und will der Ukraine bis Jahresende alle Beitrittscluster öffnen.",
-        "quelle": "Axios",
-        "url": "https://www.axios.com/2026/12/16/ecb-president-hernandez-de-cos-lagarde"
+        "text": "Der US-Kongress überstimmt Trumps Veto gegen das zweite Epstein-Transparenzgesetz mit 415:5 und 98:1 Stimmen; Handelsminister Lutnick droht Nvidia mit hohen Strafen, falls die Kundenprüfung im Chip-Schmuggelfall versagt hat – die Aktie gibt nachbörslich rund 3 % ab.",
+        "quelle": "Time",
+        "url": "https://time.com/article/2026/12/17/the-five-republicans-who-voted-against-overriding-trump-s-epstein-files-veto/"
       }
     ],
     "details": [
       {
         "tag": "Zinsen",
-        "titel": "BoE überrascht mit Pause, EZB erhöht auf 2,75 % – BoJ in der Nacht",
-        "text": "Die Bank of England hat den Leitzins entgegen den Erwartungen bei 4,00 % belassen. Im geldpolitischen Ausschuss stimmten fünf Mitglieder für eine Pause, darunter Gouverneur Bailey, vier für eine Erhöhung auf 4,25 %. Der Markt hatte zuvor rund 80 % für eine Erhöhung eingepreist. Zugleich hält die BoE eine Erhöhung „schon im Februar“ für möglich; Futures sehen dafür nun rund 60 %. Das Pfund verlor mehr als einen halben Cent zum Dollar, die zweijährige Gilt-Rendite fiel um rund 5 Basispunkte.\n\nDie EZB erhöhte den Einlagensatz zum dritten Mal in diesem Jahr um 25 Basispunkte auf 2,75 % (Hauptrefinanzierungssatz 2,90 %). Die Inflationsprognose steigt für 2026 und 2027 auf jeweils 3,1 % (September: 3,0 % und 2,5 %), vor allem wegen anhaltend hoher Energiepreise. Einen Zinspfad gab die EZB nicht vor, die Risiken für die Inflation seien „ausgewogener“ geworden. Vor der Sitzung preisten Märkte eine weitere Erhöhung bis März zu rund 70 % ein; es war Lagardes letzte Sitzung vor der Übergabe an Hernández de Cos.\n\nIn der Nacht zu Freitag (ca. 04:00 Uhr) entscheidet die Bank of Japan, erwartet wird eine Erhöhung auf 1,50 %. Der Yen hatte am Mittwoch mit 162,25 je Dollar den schwächsten Stand seit Juli erreicht.",
+        "titel": "Bank of Japan erhöht auf 1,50 % – höchster Leitzins seit 1995",
+        "text": "Die Bank of Japan hat den Leitzins in der Nacht zu Freitag um 25 Basispunkte auf rund 1,50 % angehoben, die dritte Erhöhung 2026 nach Juni und September. Zwei Mitglieder (Asada und Sato) stimmten dagegen und wollten erst die Wirkung der bisherigen Schritte abwarten. Die Notenbank schreibt, sie werde die Zinsen „weiter erhöhen“, gibt aber keinen Zeitplan vor; die neue Rate gilt ab dem 21. Dezember. Gouverneur Ueda erläutert die Entscheidung heute um 07:30 Uhr in der Pressekonferenz.\n\nDie landesweite Kerninflation (ohne frische Lebensmittel) stieg im November wie erwartet auf 2,6 % nach 2,2 % im Oktober; treibend sind Energiepreise und der schwache Yen. Ohne Energie lag die Rate unverändert bei 2,2 %.\n\nDie Reaktion blieb verhalten, weil der Schritt zu über 90 % eingepreist war: Der Yen stieg um 0,2 % auf rund 161,2 je Dollar, die zehnjährige JGB-Rendite kletterte um 3,5 Basispunkte auf 2,69 %. Für die nächste Sitzung am 21./22. Januar sehen Geldmarktpreise nur etwa 12 % für eine weitere Erhöhung; viele Analysten erwarten 1,75 % bis zum Frühjahr.",
         "wirkung": [
           {
-            "markt": "GBP/USD",
-            "richtung": "faellt",
-            "warum": "Die überraschende Pause verringert den Zinsvorteil des Pfunds; nur ein klares Februar-Signal in den nächsten Daten würde es stützen."
-          },
-          {
-            "markt": "EUR/USD",
-            "richtung": "unsicher",
-            "warum": "Die höheren Inflationsprognosen halten weitere Erhöhungen offen und stützen den Euro. Spricht Lagarde in der Pressekonferenz von einem Zinsgipfel: weiterer Druck Richtung Jahrestief."
-          },
-          {
-            "markt": "Bund-Rendite 10 J.",
-            "richtung": "steigt",
-            "warum": "Inflation 2027 bei 3,1 % statt 2,5 % spricht gegen baldige Senkungen und hält die Renditen hoch."
-          },
-          {
             "markt": "USD/JPY",
-            "richtung": "faellt",
-            "warum": "Eine BoJ-Erhöhung auf 1,50 % verringert den Zinsabstand zu den USA leicht und dürfte den Yen von seinem Jahrestief stützen."
+            "richtung": "unsicher",
+            "warum": "Bestätigt Ueda um 07:30 Uhr weitere Schritte, kann der Yen von seinem Halbjahrestief deutlich zulegen. Bleibt er vage, dürfte der Dollar wieder über 162 Yen steigen."
+          },
+          {
+            "markt": "JGB-Rendite 10 J.",
+            "richtung": "steigt",
+            "warum": "Der Ausblick auf weitere Erhöhungen und die Kerninflation von 2,6 % halten den Druck auf japanische Renditen hoch."
+          },
+          {
+            "markt": "Japanische Banken (MUFG)",
+            "richtung": "steigt",
+            "warum": "Höhere Zinsen verbessern die Zinsmarge der Banken, das stützt die Finanzwerte im Nikkei."
+          },
+          {
+            "markt": "Carry Trades",
+            "richtung": "unsicher",
+            "warum": "Ein höherer Yen-Zins verteuert Yen-finanzierte Positionen; bei einem starken Yen-Anstieg drohen Verkäufe auch in US-Tech-Werten."
           }
         ],
-        "quelle": "ZDFheute",
-        "url": "https://zdfheute.de/wirtschaft/ezb-leitzins-anhebung-100.html",
-        "zeit": "17.12., 14:19"
+        "quelle": "Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/",
+        "zeit": "18.12."
       },
       {
         "tag": "Märkte",
-        "titel": "Chip-Rally weitet sich aus: Nasdaq +3,6 %, Nvidia +10 % – Micron-Zahlen um 22:05 Uhr",
-        "text": "Nach fünf Verlusttagen hat der Dax 1,4 % fester bei 25.175 Punkten geschlossen. An der Wall Street wurde aus der Chip-Erholung am Nachmittag eine breite Rally: Gegen 17:35 Uhr lag der Nasdaq Composite 3,5 % höher bei rund 24.270 Punkten, der S&P 500 2,6 % bei rund 7.158 und der Dow 1,8 %; später weiteten die Indizes die Gewinne auf rund 3,6 %, 2,8 % und 2,0 % aus. Fast alle Sektoren stiegen, Tech und Energie führten.\n\nNvidia gewann gut 10 %, getrieben vom Bloomberg-Bericht über eine 17-Mrd.-$-Finanzierung von Anthropic für Nvidia-Chips und von der Senatsanhörung von Handelsminister Lutnick, die Anleger eher beruhigte. Micron stieg vor den Zahlen um rund 5 % und kündigte eine 25-Mrd.-$-Packaging-Fabrik in New York an; Wolfspeed sprang nach einer Entwicklungspartnerschaft mit Micron um rund 37 %, Moderna nach Studiendaten zu einer Blasenkrebs-Impfung um rund 25 %. Analysten nennen als Treiber auch überverkaufte Kurse und den großen Verfall am Freitag.\n\nGegenwind kommt von den Anleihen: Die 10-jährige US-Rendite stieg um 8 Basispunkte auf 4,98 %. Um 22:05 Uhr legt Micron die Zahlen vor (Konsens EPS 38,25 $), sie gelten als Test, ob die Erholung der Chipwerte trägt.",
+        "titel": "Micron: Rekordquartal, aber der Ausblick bremst die Chip-Rally",
+        "text": "Micron hat im ersten Geschäftsquartal 63,6 Mrd. $ umgesetzt (Konsens 62,2 Mrd. $) und bereinigt 39,93 $ je Aktie verdient (Konsens 38,44 $). Für das laufende Quartal stellt der Speicherhersteller 68 Mrd. $ Umsatz (±1,5 Mrd.), eine Bruttomarge von rund 87 % und 43,50 $ je Aktie in Aussicht – einigen Analysten war das zu wenig, sie hatten mehr als 70 Mrd. $ erwartet. Die Aktie, die im regulären Handel um 7,2 % auf 859,81 $ gestiegen war, fiel nachbörslich um gut 8 %.\n\nDer Donnerstag war der stärkste Börsentag seit Wochen: Der S&P 500 stieg um 3,2 % auf 7.196,60 Punkte, der Nasdaq Composite um 4,1 % auf 24.420 und der Dow um 2,2 % auf 48.974. Der Halbleiterindex legte 8,7 % zu, Nvidia 11,75 %, AMD 11,6 %. Die zehnjährige US-Rendite stieg dennoch auf 4,98 %.\n\nIn Asien setzte sich die Erholung fort (MSCI Asien-Pazifik +0,8 %, Hang Seng +1 %), doch die US-Futures drehen ins Minus: S&P 500 −0,4 %, Nasdaq 100 −0,9 %. Heute ist zudem großer Verfall an den Terminbörsen, was die Schwankungen erhöhen kann.",
         "wirkung": [
           {
-            "markt": "Halbleiter (Nvidia, Micron, SOX)",
-            "richtung": "unsicher",
-            "warum": "Micron-Ausblick über Konsens: Rally kann sich fortsetzen. Enttäuscht er, droht nach dem steilen Anstieg schnelle Gewinnmitnahme."
+            "markt": "Nasdaq 100",
+            "richtung": "faellt",
+            "warum": "Der vorsichtige Micron-Ausblick und Gewinnmitnahmen nach dem 4-%-Sprung belasten die Chipwerte zum Handelsstart."
+          },
+          {
+            "markt": "Infineon, Aixtron (DAX/MDAX)",
+            "richtung": "faellt",
+            "warum": "Europäische Chipwerte waren gestern die größten Gewinner (Infineon +6,1 %) und dürften der Micron-Reaktion folgen."
           },
           {
             "markt": "US-Renditen 10 J.",
-            "richtung": "steigt",
-            "warum": "Risikofreude und niedrige Erstanträge (181.000) drücken auf Anleihekurse, die Rendite nähert sich 5 %."
+            "richtung": "seitwaerts",
+            "warum": "Die Rendite liegt mit 4,98 % knapp unter 5 %; ohne wichtige US-Daten heute dürfte sie sich wenig bewegen."
           },
           {
-            "markt": "Dax-Eröffnung Freitag",
+            "markt": "Volatilität am Verfallstag",
             "richtung": "steigt",
-            "warum": "Die Wall Street hat nach Xetra-Schluss deutlich zugelegt, das dürfte den Dax mitziehen – Hexensabbat kann für Schwankungen sorgen."
-          },
-          {
-            "markt": "BoJ-Entscheid Nacht",
-            "richtung": "unsicher",
-            "warum": "Erhöhung auf 1,50 % ist zu rund 93 % eingepreist; ein Verzicht würde den Yen schwächen."
+            "warum": "Am großen Verfall laufen Optionen und Futures aus, rund um die Abrechnung um 13:00 Uhr kann es zu Kurssprüngen kommen."
           }
         ],
-        "quelle": "Motley Fool",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/",
-        "zeit": "17.12., 18:22"
+        "quelle": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+        "zeit": "17.12."
       },
       {
         "tag": "Konflikte",
-        "titel": "Tankerkrieg im Golf eskaliert: mindestens acht Tanker an einem Tag getroffen",
-        "text": "Iran hat nach Angaben von Sicherheitskreisen binnen 24 Stunden mindestens acht Öltanker im Nahen Osten getroffen, so viele wie an keinem Tag seit Beginn des Kriegs mit den USA und Israel im Februar; sechs davon hatten Rohöl geladen. Drohnen trafen zwei Tanker nahe dem irakischen Ölhafen Basra, einer geriet in Brand. Mindestens zwei Schiffe wurden bei Umladungen vor Fudschaira im Golf von Oman beschädigt, ein weiterer am Donnerstagmorgen bei der Durchfahrt durch Hormus. Vor Dschibuti brannte der Tanker Lilac, 19 Menschen wurden gerettet, sieben werden vermisst; hier gelten die Huthis als mögliche Urheber.\n\nDie Revolutionsgarden erklären eine „neue Phase“ der Kontrolle über die Meerenge, Irans Militär droht mit präventiven Schlägen gegen US-Schiffe, die die Ölblockade gegen Iran durchsetzen. Die Angriffe treffen gezielt die Ausweichrouten der Golfstaaten (Fudschaira, Basra, Rotes Meer).",
+        "titel": "Rekord im Tankerkrieg: Iran trifft acht Schiffe an einem Tag",
+        "text": "Iran hat nach Angaben aus Schifffahrtskreisen binnen 24 Stunden mindestens acht Öltanker getroffen, so viele wie nie an einem Tag seit Beginn des Krieges mit den USA und Israel im Februar. Die Angriffe zielten auf Schiffe auf der omanischen Seite der Straße von Hormus; Teheran stellt sie als Vergeltung für die US-Seeblockade seiner Häfen dar. Die Revolutionsgarden hatten zuvor eine „neue Phase“ der Kontrolle über die Meerenge ausgerufen.\n\nPräsident Peseschkian rief die Iraner auf, die Regierung durch die Energiekrise zu tragen; der „Wirtschaftskrieg“ der USA richte mehr Schaden an als die militärischen Angriffe.\n\nAm Ölmarkt bleibt die Reaktion begrenzt, weil die IEA für 2027 ein Überangebot erwartet: Brent schloss nahe 87,5 $ (+1,5 %), WTI bei rund 81 $. Teurer werden vor allem Fracht und Kriegsrisikoprämien für den Golf.",
         "wirkung": [
           {
             "markt": "Brent",
             "richtung": "steigt",
-            "warum": "Die Häufung der Treffer und der erste versenkte Tanker seit Wochen bringen eine Risikoprämie zurück; Fracht- und Versicherungskosten steigen."
+            "warum": "Jeder weitere Tankertreffer erhöht die Risikoprämie; das erwartete Überangebot 2027 bremst den Anstieg."
           },
           {
-            "markt": "Tankerreedereien / Versicherer",
-            "richtung": "unsicher",
-            "warum": "Höhere Charterraten nützen Reedereien, Kriegsrisikoprämien belasten Versicherer – je nach Ausmaß weiterer Treffer."
+            "markt": "Tankerfrachtraten",
+            "richtung": "steigt",
+            "warum": "Weniger einsatzbereite Schiffe und höhere Versicherungsprämien verteuern Transporte aus dem Golf."
           },
           {
             "markt": "TTF-Gas",
-            "richtung": "unsicher",
-            "warum": "Rekord-LNG-Importe und mildes Wetter drücken den Preis auf rund 70 €/MWh; ein Treffer auf einen katarischen LNG-Tanker würde ihn schnell steigen lassen."
-          },
-          {
-            "markt": "Inflationserwartungen",
             "richtung": "steigt",
-            "warum": "Ein Ölpreis über 85 $ erschwert den Notenbanken die Entwarnung am heutigen Zinstag."
+            "warum": "Die Angriffe gefährden auch LNG-Lieferungen aus Katar, während Europas Speicher auf Rekordtief sind."
           }
         ],
-        "quelle": "Modern Diplomacy",
-        "url": "https://moderndiplomacy.eu/2026/12/17/iran-strikes-eight-oil-tankers-in-a-single-day-raising-fears-for-global-shipping/",
-        "zeit": "17.12., 16:37"
+        "quelle": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
+        "zeit": "18.12."
       },
       {
-        "tag": "Unternehmen",
-        "titel": "Micron und Nike heute Abend – Accenture schlägt Erwartungen, Lennar enttäuscht",
-        "text": "Micron legt heute um 22:00 Uhr die Zahlen zum ersten Geschäftsquartal 2027 vor. Analysten erwarten einen Umsatz von rund 62 Mrd. $ (mehr als das Vierfache des Vorjahres) und einen Gewinn je Aktie von rund 38 $; die Aktie stieg am Mittwoch schon um 7,8 %. Entscheidend sind der Ausblick auf die Preise für Speicherchips (HBM, DRAM) und die Investitionspläne – ein Gradmesser für die gesamte KI-Lieferkette.\n\nNike (22:15 Uhr) soll laut Konsens rund 0,38 $ je Aktie verdienen; im Fokus stehen China und die Bruttomarge. Lennar verfehlte am Abend alle Erwartungen: Gewinn je Aktie 0,79 $ statt 1,43 $, Umsatz 7,65 Mrd. $ statt 8,73 Mrd. $, die Marge soll im ersten Quartal auf rund 11 % fallen – die Aktie verlor nachbörslich 9 %.\n\nJabil hatte am Mittwoch gezeigt, wie stark die KI-Nachfrage ist: Umsatz +51 % auf 12,55 Mrd. $, das Jahresziel stieg auf 50,4 Mrd. $, der KI-Umsatz soll um 92 % auf 27,6 Mrd. $ wachsen. Die Aktie stieg um knapp 19 %.\n\nUpdate 15 Uhr: Accenture verdiente im ersten Geschäftsquartal 4,06 $ je Aktie (Konsens 3,95 $) bei 19,44 Mrd. $ Umsatz (+4 %), Neuaufträge 21,45 Mrd. $; die Gewinnspanne für das Gesamtjahr sinkt nur wegen des starken Dollars auf 14,11 bis 14,53 $, der Rest des Ausblicks bleibt. Cintas steigerte den Umsatz um 9,5 % auf 3,07 Mrd. $ und hob die Jahresziele an; General Mills verdiente bereinigt 1,06 $ je Aktie, verfehlte beim Umsatz (4,66 Mrd. $) aber die Erwartungen.",
+        "tag": "Deutschland",
+        "titel": "Bundesrat: Haushalt 2027 und Stromsteuer – Bundesbank-Prognose um 10 Uhr",
+        "text": "Der Bundesrat berät in seiner letzten Sitzung des Jahres 67 Punkte, darunter 35 Gesetze des Bundestags. Im Mittelpunkt steht der Haushalt 2027 mit Ausgaben von rund 556 Mrd. € und einer Neuverschuldung von insgesamt rund 210 Mrd. € (inklusive Sondervermögen). Das Haushaltsbegleitgesetz senkt die Stromsteuer ab Januar für ein Jahr auf das EU-Minimum, führt ab 2028 eine Zuckersteuer auf Softdrinks ein, erhöht die Branntweinsteuer und kürzt den Bundeszuschuss zur Rente um 3 Mrd. €. Außerdem stehen der Spritpreisdeckel (Wirtschaftsausschuss empfiehlt den Vermittlungsausschuss), die Geheimdienstreform, die Widerspruchslösung bei der Organspende ab 2030 und die EEG-Novelle auf der Tagesordnung.\n\nDer Bundestag hatte am späten Donnerstagabend noch verpflichtende Wehrübungen für Reservisten beschlossen: Die Reserve soll bis 2033 von rund 60.000 auf mindestens 200.000 Personen wachsen.\n\nUm 10:00 Uhr veröffentlicht die Bundesbank ihre halbjährliche Prognose für Wachstum und Inflation – nach der EZB-Erhöhung und den angehobenen Inflationsprojektionen ein wichtiges Signal für die Zinserwartungen.",
         "wirkung": [
           {
-            "markt": "Micron",
-            "richtung": "unsicher",
-            "warum": "Liegt der Ausblick über dem Konsens, kann die Rally weitergehen. Nach +7,8 % am Vortag reicht ein nur solider Bericht womöglich nicht."
-          },
-          {
-            "markt": "Chipwerte Asien (SK Hynix, Samsung)",
-            "richtung": "unsicher",
-            "warum": "Microns Aussagen zu Speicherpreisen bewegen am Freitag die koreanischen Speicherhersteller direkt mit."
-          },
-          {
-            "markt": "IT-Dienstleister (Capgemini, Cognizant)",
+            "markt": "Bund-Rendite 10 J.",
             "richtung": "steigt",
-            "warum": "Accentures solide Aufträge und bestätigter Ausblick nehmen Sorgen, KI verdränge das Beratungsgeschäft."
+            "warum": "Die hohe Neuverschuldung und die gestrige EZB-Erhöhung halten die Rendite über 3,15 %."
           },
           {
-            "markt": "Adidas / Puma",
+            "markt": "Versorger (E.ON, RWE)",
             "richtung": "unsicher",
-            "warum": "Nikes China-Zahlen und Ausblick geben die Richtung für europäische Sportartikler vor."
+            "warum": "Die Stromsteuersenkung entlastet Kunden; ruft der Bundesrat beim Spritpreisdeckel den Vermittlungsausschuss an, verzögert sich das Paket."
+          },
+          {
+            "markt": "DAX",
+            "richtung": "seitwaerts",
+            "warum": "Die Bundesbank-Prognose dürfte nur eine langsame Erholung zeigen; der Verfall und die US-Futures sind heute wichtiger."
           }
         ],
-        "quelle": "Investing.com",
-        "url": "https://uk.investing.com/news/earnings/lennar-stock-drops-9-after-q4-earnings-and-revenue-miss-5040606",
-        "zeit": "16.12., 22:56"
+        "quelle": "Bundesrat",
+        "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html",
+        "zeit": "18.12."
       },
       {
         "tag": "Politik",
-        "titel": "EU-Gipfel: neuer EZB-Chef, Indien-Abkommen und Beitrittscluster für die Ukraine",
-        "text": "Die Staats- und Regierungschefs haben am Mittwochabend Pablo Hernández de Cos, bisher Chef der BIZ und früher Gouverneur der spanischen Notenbank, zum Nachfolger von Christine Lagarde bestimmt. Er übernimmt im Februar, neun Monate vor dem regulären Ende von Lagardes Amtszeit. Ins EZB-Direktorium rücken der deutsche Ökonom Markus Brunnermeier und die Französin Laurence Boone.\n\nAm Rande unterzeichneten EU und Indien ihr Freihandelsabkommen für einen Markt von rund zwei Milliarden Menschen, nach fast 20 Jahren Verhandlungen. Zur Ukraine beschloss der Gipfel, die letzten beiden Beitrittscluster für die Ukraine und Moldau bis Jahresende zu öffnen; Ungarn und die Slowakei blockieren noch, Polens Premier Tusk will sie umstimmen.\n\nIn Washington verabschiedete der Senat einstimmig ein Verbot chinesischer Autos für mindestens 15 Jahre. Weil der Senat das Gesetz änderte (Ausnahme für Konzerne mit chinesischen Minderheitsaktionären wie Mercedes-Benz), muss das Repräsentantenhaus erneut abstimmen.",
+        "titel": "Kongress überstimmt Trump beim Epstein-Gesetz – Lutnick droht Nvidia",
+        "text": "Repräsentantenhaus (415:5) und Senat (98:1) haben Trumps Veto gegen das zweite Epstein-Transparenzgesetz überstimmt; damit tritt es trotz Veto in Kraft. Justizminister Blanche kündigte an, das Ministerium wolle rechtlich dagegen vorgehen. Es ist eine der deutlichsten Niederlagen Trumps im Kongress.\n\nIm Senat sagte Handelsminister Lutnick, Nvidia drohten hohe Strafen, falls die Prüfung von Kunden im Fall des mutmaßlichen Chip-Schmuggels über die Firma Megaspeed unzureichend war; eine Anklage gegen eine frühere Managerin erwarte er „sehr bald“. Generalstaatsanwalt Blanche sagte dagegen, ihm seien keine bevorstehenden Anklagen bekannt. Der Ausschuss lud Nvidias Chefjustiziar und Aufsichtsräte vor.\n\nIn Europa verhängte die EU-Kommission eine Rekordstrafe von 1,91 Mrd. € gegen TikTok wegen süchtig machenden Designs nach dem Digital Services Act; TikTok will klagen.",
         "wirkung": [
           {
-            "markt": "EZB-Kurs 2027",
+            "markt": "Nvidia",
             "richtung": "unsicher",
-            "warum": "De Cos gilt als pragmatisch; Märkte werden seine ersten Aussagen auf Hinweise zu Zinsgipfel und Bilanzabbau abklopfen."
+            "warum": "Nach +11,75 % am Donnerstag belastet das Strafrisiko. Bleibt es bei Drohungen ohne Verfahren, dürfte die Erholung halten."
           },
           {
-            "markt": "DAX-Autowerte",
-            "richtung": "unsicher",
-            "warum": "Das Indien-Abkommen öffnet langfristig einen Wachstumsmarkt (Zollsenkungen auf Autos), das US-Verbot schützt Mercedes durch die Ausnahme."
-          },
-          {
-            "markt": "China-Autowerte (BYD, Geely)",
+            "markt": "Big Tech (Regulierung EU)",
             "richtung": "faellt",
-            "warum": "Ein Marktverbot in den USA für mindestens 15 Jahre schließt den zweitgrößten Automarkt dauerhaft aus."
+            "warum": "Die TikTok-Strafe zeigt, dass Brüssel den DSA hart durchsetzt; ähnliche Verfahren laufen gegen Meta."
+          },
+          {
+            "markt": "US-Dollar",
+            "richtung": "seitwaerts",
+            "warum": "Der politische Streit in Washington hat bislang kaum Einfluss auf Zins- und Währungserwartungen."
           }
         ],
-        "quelle": "Axios",
-        "url": "https://www.axios.com/2026/12/16/ecb-president-hernandez-de-cos-lagarde",
-        "zeit": "17.12., 00:32"
+        "quelle": "Time",
+        "url": "https://time.com/article/2026/12/17/the-five-republicans-who-voted-against-overriding-trump-s-epstein-files-veto/",
+        "zeit": "17.12., 19:43"
+      },
+      {
+        "tag": "Unternehmen",
+        "titel": "Nike enttäuscht, Imperial lehnt 28,8-Mrd.-£-Gebot ab – Carnival und Darden heute",
+        "text": "Nike verdiente im zweiten Geschäftsquartal 0,37 $ je Aktie (Konsens 0,39 $) bei einem um 11 % auf 11,0 Mrd. $ gesunkenen Umsatz; vor allem China bremst. Den Ausblick für das Geschäftsjahr (Umsatz im hohen einstelligen Prozentbereich rückläufig, EPS 1,15 bis 1,35 $) bestätigte der Konzern, die Aktie fiel nachbörslich um 2,4 %.\n\nDer britische Tabakkonzern Imperial Brands lehnte das dritte Übernahmeangebot von Altria und Japan Tobacco über 38 £ je Aktie (insgesamt rund 28,8 Mrd. £) als zu niedrig ab. Die Bieter müssen bis 24. Dezember ein verbindliches Angebot vorlegen oder sich zurückziehen.\n\nHeute legen vor US-Börsenstart die Kreuzfahrtreederei Carnival (Konsens 0,22 $ je Aktie) und die Restaurantkette Darden (2,28 $) Zahlen vor.",
+        "wirkung": [
+          {
+            "markt": "Sportartikel (Adidas, Puma)",
+            "richtung": "faellt",
+            "warum": "Nikes schwaches China-Geschäft und der Umsatzrückgang belasten auch die Konkurrenz."
+          },
+          {
+            "markt": "Imperial Brands",
+            "richtung": "steigt",
+            "warum": "Die Ablehnung erhöht die Chance auf ein viertes, höheres Gebot vor der Frist am 24.12."
+          },
+          {
+            "markt": "Reise- und Freizeitwerte",
+            "richtung": "unsicher",
+            "warum": "Bestätigt Carnival die starke Buchungslage, profitieren Reisewerte. Belasten teurer Treibstoff und Golfkrieg den Ausblick: Druck auf die Branche."
+          }
+        ],
+        "quelle": "Investing.com",
+        "url": "https://www.investing.com/news/stock-market-news/nike-shares-fall-after-q2-miss-and-weak-fiscal-2027-outlook-5093615",
+        "zeit": "17.12., 22:25"
       }
     ],
     "begriffe": [
       {
-        "begriff": "Einlagensatz (Einlagefazilität)",
-        "erklaerung": "Zins, den Banken für Übernacht-Einlagen bei der EZB erhalten. Weil das Bankensystem viel Überschussliquidität hat, steuert die EZB über ihn die Geldmarktzinsen – er ist faktisch ihr Leitzins."
+        "begriff": "Kerninflation (Japan, Core-CPI)",
+        "erklaerung": "In Japan heißt „Core-CPI“ die Teuerung ohne frische Lebensmittel, aber mit Energie; „Core-Core“ lässt auch Energie weg. Die BoJ achtet besonders auf den unterliegenden Trend ohne Energie, der derzeit bei 2,2 % liegt."
       },
       {
-        "begriff": "Makroökonomische Projektionen",
-        "erklaerung": "Vierteljährliche Prognosen der EZB-Experten zu Wachstum und Inflation für die nächsten Jahre (im Dezember und Juni vom Eurosystem). Sie sind die Grundlage der Zinsentscheidung; eine höhere Inflationsprognose deutet auf weitere Erhöhungen."
+        "begriff": "Großer Verfall („Hexensabbat“)",
+        "erklaerung": "Am dritten Freitag im März, Juni, September und Dezember laufen Optionen und Futures auf Indizes und Aktien gleichzeitig aus. Weil große Positionen abgerechnet oder gerollt werden, schwanken die Kurse rund um die Abrechnung oft stärker."
       },
       {
-        "begriff": "Abstimmungsverhältnis (MPC-Vote)",
-        "erklaerung": "Die neun Mitglieder des geldpolitischen Ausschusses der BoE stimmen einzeln ab, das Ergebnis (z. B. 6:3) wird veröffentlicht. Märkte lesen daraus, wie viel Rückhalt weitere Zinsschritte haben."
+        "begriff": "Guidance (Ausblick)",
+        "erklaerung": "Die Prognose eines Unternehmens für das nächste Quartal oder Jahr. Börsen reagieren oft stärker auf die Guidance als auf die Zahlen selbst – liegt sie unter den höchsten Analystenschätzungen, kann die Aktie trotz Rekordergebnis fallen."
       },
       {
-        "begriff": "HBM (High Bandwidth Memory)",
-        "erklaerung": "Gestapelte DRAM-Speicherchips mit sehr hoher Datenrate, die direkt neben KI-Prozessoren sitzen. Hersteller wie Micron, SK Hynix und Samsung verdienen damit derzeit hohe Margen."
+        "begriff": "Veto-Override",
+        "erklaerung": "Der US-Kongress kann ein Veto des Präsidenten mit Zweidrittelmehrheit in beiden Kammern überstimmen (Art. I, Abschnitt 7 der Verfassung). Das Gesetz tritt dann ohne Unterschrift des Präsidenten in Kraft."
       },
       {
-        "begriff": "Kriegsrisikoprämie (Seeversicherung)",
-        "erklaerung": "Zusatzprämie, die Reeder für Fahrten durch als gefährlich eingestufte Gebiete wie Hormus oder das Rote Meer zahlen, meist als Prozentsatz des Schiffswerts pro Fahrt. Steigt sie, verteuern sich Fracht und Energieimporte."
+        "begriff": "Haushaltsbegleitgesetz",
+        "erklaerung": "Gesetz, das parallel zum Haushaltsgesetz die nötigen Änderungen in Fachgesetzen beschließt, etwa Steuersätze oder Zuschüsse. Der Haushalt selbst ist ein Einspruchsgesetz, der Bundesrat kann ihn nur verzögern."
       },
       {
-        "begriff": "Beitrittscluster",
-        "erklaerung": "Die EU bündelt die 33 Verhandlungskapitel mit Beitrittskandidaten in sechs Themengruppen (Cluster). Jedes Cluster muss einstimmig von allen Mitgliedstaaten geöffnet werden – daher können Ungarn oder die Slowakei blockieren."
+        "begriff": "Digital Services Act (DSA)",
+        "erklaerung": "EU-Verordnung, die große Plattformen zu Risikobewertung, Jugendschutz und Transparenz verpflichtet. Bei Verstößen kann die Kommission Strafen bis 6 % des weltweiten Jahresumsatzes verhängen."
       },
       {
-        "begriff": "Carry Trade",
-        "erklaerung": "Anleger leihen sich Geld in einer Niedrigzinswährung (klassisch Yen) und legen es in höher verzinsten Währungen an. Erhöht die BoJ die Zinsen, kann die Auflösung solcher Positionen den Yen sprunghaft steigen lassen und Märkte erschüttern."
+        "begriff": "„Put up or shut up“-Frist",
+        "erklaerung": "Nach dem britischen Takeover Code muss ein potenzieller Bieter innerhalb von 28 Tagen nach Bekanntwerden seines Interesses ein festes Angebot ankündigen oder sich für sechs Monate zurückziehen (Rule 2.6)."
+      },
+      {
+        "begriff": "Bruttomarge",
+        "erklaerung": "Umsatz minus Herstellkosten, im Verhältnis zum Umsatz. Microns angepeilte rund 87 % zeigen, wie knapp KI-Speicher derzeit ist – in normalen Zyklen liegen Speicherhersteller oft bei 30 bis 50 %."
       }
     ],
     "literatur": [
       {
-        "titel": "Eurosystem staff macroeconomic projections",
-        "autor": "Europäische Zentralbank, laufend",
-        "url": "https://www.ecb.europa.eu/press/projections/html/index.en.html",
-        "warum": "Die Projektionen, die heute um 14:15 Uhr aktualisiert werden – mit Archiv zum Vergleich der Prognoserevisionen."
+        "titel": "Outlook for Economic Activity and Prices",
+        "autor": "Bank of Japan, vierteljährlich",
+        "url": "https://www.boj.or.jp/en/mopo/outlook/index.htm",
+        "warum": "Der Bericht zeigt, mit welchen Inflations- und Wachstumsannahmen die BoJ ihre Zinserhöhungen begründet."
       },
       {
-        "titel": "Monetary Policy Report",
-        "autor": "Bank of England, vierteljährlich",
-        "url": "https://www.bankofengland.co.uk/monetary-policy-report",
-        "warum": "Erklärt die Sicht der BoE auf Inflation, Löhne und Wachstum, die hinter der heutigen Entscheidung steht."
+        "titel": "Monatsberichte der Deutschen Bundesbank",
+        "autor": "Deutsche Bundesbank, laufend",
+        "url": "https://www.bundesbank.de/de/publikationen/berichte/monatsberichte",
+        "warum": "Hier erscheint die heutige Deutschland-Prognose ausführlich mit Annahmen zu Energiepreisen und Staatsfinanzen."
       },
       {
-        "titel": "The Prize: The Epic Quest for Oil, Money & Power",
-        "autor": "Daniel Yergin, 1990",
-        "warum": "Klassiker zur Geschichte des Öls, der zeigt, warum Engpässe wie Hormus seit Jahrzehnten Preise und Politik bestimmen."
+        "titel": "The Takeover Code",
+        "autor": "The Takeover Panel (UK), laufend",
+        "url": "https://www.thetakeoverpanel.org.uk/the-code",
+        "warum": "Erklärt die Regeln, nach denen Altria und Japan Tobacco bis zum 24.12. bieten oder aufgeben müssen."
       },
       {
         "titel": "Chip War: The Fight for the World's Most Critical Technology",
         "autor": "Chris Miller, 2022",
-        "warum": "Hintergrund zum Chip-Poker zwischen Trump und Xi und zur Rolle von Speicherherstellern wie Micron."
+        "warum": "Hintergrund zur Macht der Speicher- und Chiphersteller und zum Streit um Exportkontrollen nach China."
       }
     ]
   },
   "energie": {
-    "stand": "17.12. 20:03",
+    "stand": "18.12. 05:40",
     "oel": {
-      "lage": "Brent notiert am Donnerstag nahe 88 $ (+2 %), WTI bei rund 80 $: Irans Revolutionsgarden erklären eine „neue Phase“ der Kontrolle über Hormus und melden zwei weitere Tanker nach Minentreffern östlich der Meerenge, dazu kam ein überraschender Abbau der US-Rohöllager um 2,1 Mio. Barrel. Das von der IEA für 2027 erwartete Überangebot und der starke Dollar bremsen die Erholung.",
+      "lage": "Brent schloss am Donnerstag nahe 87,5 $ (+1,5 %), WTI bei rund 80,6 $ und gibt früh leicht nach: Iran traf binnen eines Tages mindestens acht Tanker in und um Hormus, dazu kam ein Abbau der US-Rohöllager um 2,1 Mio. Barrel. Das von der IEA für 2027 erwartete Überangebot bremst den Anstieg.",
       "foerderung": [
         {
           "land": "USA",
@@ -8158,16 +8092,16 @@
       }
     },
     "gas": {
-      "lage": "TTF fiel am Mittwoch um 2,1 % auf rund 70,20 €/MWh, nahe dem tiefsten Stand seit Oktober: Europa steuert auf Rekord-LNG-Importe im Dezember zu, dazu kommt mildes Wetter. Risiko bleibt der Speicher, der EU-weit nur zu rund 57 % gefüllt ist – so wenig wie seit mindestens zehn Jahren nicht zu dieser Jahreszeit.",
+      "lage": "TTF stieg am Donnerstag um rund 5 % auf knapp 70 €/MWh (17.12.), weil die Tankerangriffe am Golf das Risiko für katarisches LNG erhöhen. EU-Speicher sind nur zu rund 56,8 % gefüllt (Deutschland knapp 45 %), so wenig wie seit Beginn der Aufzeichnungen nicht zu dieser Jahreszeit; Rekord-LNG-Importe aus den USA dämpfen den Druck.",
       "ttf": {
-        "wert": 70.2,
-        "datum": "16.12.",
-        "veraenderung": -2.1
+        "wert": 69.79,
+        "datum": "17.12.",
+        "veraenderung": null
       },
       "speicher": {
-        "eu": 66.0,
-        "de": 54,
-        "datum": "27.11."
+        "eu": 56.75,
+        "de": 44.8,
+        "datum": "16.12."
       },
       "lng": [
         {
@@ -8213,13 +8147,13 @@
       "quelle": "Ember, BDEW/ZSW"
     },
     "routen": {
-      "stand": "17.12.",
+      "stand": "18.12.",
       "quelle": "EIA (Normalwerte H1 2025), Kpler, IMF PortWatch",
       "liste": [
         {
           "route": "Straße von Hormus",
           "normal": "20,9 Mio. b/d",
-          "lage": "Stark eingeschränkt, US-Blockade iranischer Häfen; Iran fordert sie heraus: sieben Schiffe in vier Tagen getroffen, am 16.12. Tanker vor Basra, Fudschaira und Ras al-Chafdschi",
+          "lage": "Stark eingeschränkt, US-Blockade iranischer Häfen; Iran traf am 16./17.12. mindestens acht Tanker an einem Tag",
           "status": "rot"
         },
         {
@@ -8315,25 +8249,21 @@
       "quelle": "UBA, EEA, UNFCCC-NDCs, Climate Action Tracker; Stände gerundet"
     },
     "eua": {
-      "wert": 82.22,
-      "datum": "10.12."
+      "wert": 79.99,
+      "datum": "14.12."
     },
     "termine": [
       {
-        "datum": "17.12.",
-        "was": "EZB- und BoE-Zinsentscheid (Einfluss auf Energiefinanzierung)"
-      },
-      {
         "datum": "18.12.",
-        "was": "Bundesrat: Spritpreisdeckel (Start Anfang Januar)"
-      },
-      {
-        "datum": "24.12.",
-        "was": "Weihnachts-Waffenruhe Russland–Ukraine (24.–26.12.), Test für Angriffe auf Energieanlagen"
+        "was": "Bundesrat: Stromsteuersenkung, EEG-Novelle und Spritpreisdeckel"
       },
       {
         "datum": "23.12.",
         "was": "EIA-Wochenbericht zu US-Rohöllagern (wegen Feiertag Mittwoch 16:30 Uhr)"
+      },
+      {
+        "datum": "24.12.",
+        "was": "Weihnachts-Waffenruhe Russland–Ukraine (24.–26.12.), Test für Angriffe auf Energieanlagen"
       },
       {
         "datum": "31.12.",
@@ -8341,10 +8271,51 @@
       },
       {
         "datum": "01.01.",
-        "was": "EU-Importverbot für russisches Gas tritt in Kraft"
+        "was": "EU-Importverbot für russisches Gas tritt in Kraft; Stromsteuersenkung (bei Zustimmung des Bundesrats)"
+      },
+      {
+        "datum": "06.01.",
+        "was": "Spritpreisdeckel soll erstmals greifen"
       }
     ],
     "news": [
+      {
+        "tag": "Öl",
+        "titel": "Rekord im Tankerkrieg: Iran trifft acht Öltanker an einem Tag, vor allem auf omanischer Seite",
+        "warum": "Ausweichrouten im Golf werden unsicher, Frachtraten und Kriegsrisikoprämien steigen.",
+        "quelle": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
+        "zeit": "18.12.",
+        "medien": [
+          "Japan Times",
+          "Reuters",
+          "Al Jazeera"
+        ]
+      },
+      {
+        "tag": "Strom",
+        "titel": "Bundesrat entscheidet über befristete Stromsteuersenkung auf EU-Minimum ab Januar",
+        "warum": "Entlastet Haushalte und Betriebe für ein Jahr; Teil des Haushaltsbegleitgesetzes 2027.",
+        "quelle": "Bundesrat",
+        "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html",
+        "zeit": "18.12.",
+        "medien": [
+          "Tagesschau",
+          "Handelsblatt"
+        ]
+      },
+      {
+        "tag": "Gas",
+        "titel": "Europas Gaspreis zieht an: Tankerangriffe bei Fudschaira und Hormus wecken LNG-Sorgen",
+        "warum": "EU-Speicher auf Rekordtief von 56,75 % – jede Störung bei Katar-LNG trifft Europa direkt.",
+        "quelle": "Investing.com",
+        "url": "https://ng.investing.com/news/commodities-news/europe-gas-edges-up-as-fujairah-and-hormuz-tanker-strikes-revive-gulf-risk-2865712",
+        "zeit": "17.12., 16:54",
+        "medien": [
+          "Reuters",
+          "Bloomberg"
+        ]
+      },
       {
         "tag": "Öl",
         "titel": "Iran trifft binnen 24 Stunden mindestens acht Öltanker – Rekord seit Kriegsbeginn, sechs mit Rohöl beladen",
@@ -8393,42 +8364,6 @@
           "AFP",
           "Reuters",
           "ZDF"
-        ]
-      },
-      {
-        "tag": "Hormus",
-        "titel": "Tanker vor Basra und bei Fudschaira getroffen – Iran beschleunigt Angriffe auf die Schifffahrt",
-        "warum": "Auch Iraks Ölexporte über Basra geraten ins Visier.",
-        "quelle": "Maritime Executive",
-        "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks",
-        "zeit": "16.12.",
-        "medien": [
-          "Reuters",
-          "Gulf News"
-        ]
-      },
-      {
-        "tag": "Gas",
-        "titel": "TTF fällt um 2,1 % auf 70,20 €/MWh – Rekord-LNG-Importe und mildes Wetter",
-        "warum": "Trotz historisch niedriger Speicher dominiert das Angebot.",
-        "quelle": "Investing.com",
-        "url": "https://finance.yahoo.com/energy/articles/european-gas-slides-over-2-104300307.html",
-        "zeit": "16.12., 11:43",
-        "medien": [
-          "Reuters",
-          "Bloomberg"
-        ]
-      },
-      {
-        "tag": "Gas",
-        "titel": "Ungarn und die Slowakei beziehen vor dem EU-Verbot weiter russisches Gas",
-        "warum": "Das Importverbot ab 1. Januar trifft beide Länder am stärksten.",
-        "quelle": "Kyiv Independent",
-        "url": "https://kyivindependent.com/hungary-and-slovakia-cling-to-russian-gas-despite-coming-eu-ban-report-says/",
-        "zeit": "16.12., 08:01",
-        "medien": [
-          "Kyiv Independent",
-          "Euronews"
         ]
       }
     ]
