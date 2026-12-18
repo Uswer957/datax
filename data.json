@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "18.12.2026, 12:03 Uhr",
+  "aktualisiert": "18.12.2026, 15:05 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -24,6 +24,19 @@
           "Japan Times",
           "Bloomberg",
           "Reuters"
+        ]
+      },
+      {
+        "tag": "Steuern",
+        "titel": "Bundesrat billigt Stromsteuersenkung für alle: EU-Minimum ab 1. Januar, befristet bis Ende 2027",
+        "warum": "Entlastet Haushalte und Mittelstand bei den Stromkosten, kostet aber rund 5 Mrd. € Steuereinnahmen.",
+        "quelle": "Handelsblatt",
+        "url": "https://handelsblatt.com/politik/deutschland/bundespolitik-bundesrat-macht-weg-fuer-mehr-geheimdienst-befugnisse-frei/100137034.html",
+        "zeit": "18.12.",
+        "medien": [
+          "Handelsblatt",
+          "dpa",
+          "Stuttgarter Zeitung"
         ]
       },
       {
@@ -89,19 +102,6 @@
           "Bloomberg",
           "Fortune",
           "NBC News"
-        ]
-      },
-      {
-        "tag": "Regulierung",
-        "titel": "EU verhängt Rekordstrafe von 1,91 Mrd. € gegen TikTok wegen süchtig machenden Designs",
-        "warum": "Erste große DSA-Strafe: TikTok soll Endlos-Scrollen abschalten und Nutzungslimits einführen, der Konzern will klagen.",
-        "quelle": "France 24",
-        "url": "https://www.france24.com/en/europe/20261217-eu-fines-tiktok-record-1-9-billion-euros-over-harmful-addictive-design",
-        "zeit": "17.12.",
-        "medien": [
-          "Al Jazeera",
-          "Reuters",
-          "Euronews"
         ]
       }
     ],
@@ -390,7 +390,7 @@
       ]
     },
     "kalender": {
-      "stand": "18.12., 12:03 Uhr",
+      "stand": "18.12., 15:05 Uhr",
       "termine": [
         {
           "zeit": "2026-12-17T10:00:00+01:00",
@@ -1192,15 +1192,28 @@
       },
       {
         "tag": "Bundesrat",
-        "titel": "Bundesrat entscheidet über Haushalt 2027 mit rund 210 Mrd. € neuen Krediten und die Stromsteuersenkung",
-        "warum": "Letzte Sitzung des Jahres mit 35 Gesetzen, darunter Spritpreisdeckel, Geheimdienstreform und Organspende-Widerspruchslösung.",
-        "quelle": "Bundesrat",
-        "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html",
+        "titel": "Bundesrat billigt Stromsteuersenkung für alle: EU-Minimum ab 1. Januar, befristet bis Ende 2027",
+        "warum": "Entlastet Haushalte und Mittelstand bei den Stromkosten, kostet aber rund 5 Mrd. € Steuereinnahmen.",
+        "quelle": "Handelsblatt",
+        "url": "https://handelsblatt.com/politik/deutschland/bundespolitik-bundesrat-macht-weg-fuer-mehr-geheimdienst-befugnisse-frei/100137034.html",
         "zeit": "18.12.",
         "medien": [
-          "Tagesschau",
           "Handelsblatt",
-          "dpa"
+          "dpa",
+          "Stuttgarter Zeitung"
+        ]
+      },
+      {
+        "tag": "Bundesrat",
+        "titel": "Bundesrat billigt Reform des Nachrichtendienstrechts – mehr Befugnisse für BND und Verfassungsschutz",
+        "warum": "Erweiterte Telekommunikationsüberwachung und biometrischer Datenabgleich; kein Vermittlungsausschuss, die Regierung spricht von einer „Jahrhundertreform“.",
+        "quelle": "Handelsblatt",
+        "url": "https://handelsblatt.com/politik/deutschland/bundespolitik-bundesrat-macht-weg-fuer-mehr-geheimdienst-befugnisse-frei/100137034.html",
+        "zeit": "18.12.",
+        "medien": [
+          "Handelsblatt",
+          "dpa",
+          "Stuttgarter Zeitung"
         ]
       },
       {
@@ -1228,19 +1241,6 @@
           "Tagesspiegel",
           "ZDF",
           "Spiegel"
-        ]
-      },
-      {
-        "tag": "Verteidigung",
-        "titel": "Haushälter billigen 17 Rüstungsprojekte für 22,7 Mrd. € – Weltraumprogramm stark gekürzt, Boxer-Projekt verschoben",
-        "warum": "2026 summieren sich die Freigaben auf knapp 61 Mrd. €; der Ausschuss will Vorlagen künftig vier Wochen vorher und weniger Anzahlungen.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/deutschland/verteidigung-haushaelter-billigen-ruestungsprojekte-fuer-23-milliarden-euro/100278210.html",
-        "zeit": "16.12., 15:18",
-        "medien": [
-          "Handelsblatt",
-          "Berliner Zeitung",
-          "ZDF"
         ]
       }
     ],
@@ -1288,9 +1288,35 @@
     ],
     "recht": [
       {
+        "tag": "Bundesrat",
+        "titel": "Bundesrat billigt Stromsteuersenkung für alle: EU-Minimum ab 1. Januar, befristet bis Ende 2027",
+        "warum": "Entlastet Haushalte und Mittelstand bei den Stromkosten, kostet aber rund 5 Mrd. € Steuereinnahmen.",
+        "quelle": "Handelsblatt",
+        "url": "https://handelsblatt.com/politik/deutschland/bundespolitik-bundesrat-macht-weg-fuer-mehr-geheimdienst-befugnisse-frei/100137034.html",
+        "zeit": "18.12.",
+        "medien": [
+          "Handelsblatt",
+          "dpa",
+          "Stuttgarter Zeitung"
+        ]
+      },
+      {
+        "tag": "Bundesrat",
+        "titel": "Bundesrat billigt Reform des Nachrichtendienstrechts – mehr Befugnisse für BND und Verfassungsschutz",
+        "warum": "Erweiterte Telekommunikationsüberwachung und biometrischer Datenabgleich; kein Vermittlungsausschuss, die Regierung spricht von einer „Jahrhundertreform“.",
+        "quelle": "Handelsblatt",
+        "url": "https://handelsblatt.com/politik/deutschland/bundespolitik-bundesrat-macht-weg-fuer-mehr-geheimdienst-befugnisse-frei/100137034.html",
+        "zeit": "18.12.",
+        "medien": [
+          "Handelsblatt",
+          "dpa",
+          "Stuttgarter Zeitung"
+        ]
+      },
+      {
         "tag": "Bundestag",
         "titel": "Reservistengesetz beschlossen: verpflichtende Wehrübungen, Ende der doppelten Freiwilligkeit",
-        "warum": "Größter Umbau der Reserve seit Jahrzehnten; der Bundesrat entscheidet heute zudem über Haushalt 2027 und Geheimdienstreform.",
+        "warum": "Größter Umbau der Reserve seit Jahrzehnten; am 18.12. billigte der Bundesrat zudem die Geheimdienstreform.",
         "quelle": "dpa-AFX",
         "url": "https://www.ariva.de/news/bundestag-beschliesst-pflichtuebungen-fuer-reservisten-12245596",
         "zeit": "17.12., 22:51",
@@ -1310,30 +1336,6 @@
         "medien": [
           "Tagesschau",
           "BR"
-        ]
-      },
-      {
-        "tag": "Bundestag",
-        "titel": "Wohngeldreform beschlossen: Anpassung zum 1.1.2027 ausgesetzt, Verfahren vereinfacht",
-        "warum": "Union und SPD stimmten zu, AfD, Grüne und Linke dagegen; Bundesrat am 18.12.",
-        "quelle": "ZDFheute",
-        "url": "https://www.zdfheute.de/politik/deutschland/wohngeld-reform-bundestag-beschluss-100.html",
-        "zeit": "11.12., 16:46",
-        "medien": [
-          "ZDFheute",
-          "dpa"
-        ]
-      },
-      {
-        "tag": "Bundestag",
-        "titel": "Rechtsgrundlage für Spritpreisdeckel beschlossen – befristet bis Ende 2027",
-        "warum": "Verordnungen gelten je vier Monate und sind verlängerbar; angehängt an ein Kassengesetz, was die Opposition kritisiert.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/deutschland/spritpreise-bundestag-beschliesst-spritpreisdeckel/100277074.html",
-        "zeit": "11.12., 12:26",
-        "medien": [
-          "Handelsblatt",
-          "dpa"
         ]
       }
     ],
@@ -6973,7 +6975,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 18.12., 12:03 Uhr",
+    "stand": "Stand 18.12., 15:05 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7112,6 +7114,18 @@
         "lage": "Trump hat beim G20 eine Weihnachts-Waffenruhe vom 24. bis 26.12. verkündet, Moskau bestätigt sie; dazu kommen Pausen vom 31.12. bis 2.1. und 6. bis 8.1. Der größte Gefangenenaustausch des Krieges (1.002 je Seite) ist abgeschlossen, an der belarussischen Grenze gab es Gespräche unter US-Aufsicht. Der EU-Gipfel will bis Jahresende alle Beitrittscluster öffnen, während Russland Charkiw und Kiew weiter angreift.",
         "meldungen": [
           {
+            "tag": "Wirtschaft",
+            "titel": "Reuters: Russland gibt 2026 rund 54 % mehr für das Militär aus als im Haushalt geplant",
+            "warum": "Die Überziehung belastet den Staatshaushalt und erhöht den Druck auf Steuern und Notenbank in Moskau.",
+            "quelle": "Kyiv Independent",
+            "url": "https://kyivindependent.com/russia-overspends-on-military-by-54-in-2026-reuters-reports/",
+            "zeit": "18.12., 02:11",
+            "medien": [
+              "Kyiv Independent",
+              "Reuters"
+            ]
+          },
+          {
             "tag": "Front",
             "titel": "ISW: Russische Vorstöße bei Nowopawliwka und Datschne, Ukraine rückt bei Kostjantyniwka und östlich von Slowjansk vor",
             "warum": "Die Front bleibt weitgehend statisch; Russland steht laut ISW rund 25 km südlich von Saporischschja.",
@@ -7152,17 +7166,6 @@
             "quelle": "Kyiv Independent",
             "url": "https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/",
             "zeit": "16.12., 16:04",
-            "medien": [
-              "Kyiv Independent",
-              "Reuters"
-            ]
-          },
-          {
-            "titel": "Ukrainischer Angriff auf Schießpulverfabrik in Perm – fünf Verletzte, Werk in Brand",
-            "warum": "Kiew trifft weiter die russische Rüstungsindustrie weit hinter der Front.",
-            "quelle": "Kyiv Independent",
-            "url": "https://kyivindependent.com/5-injured-in-attack-on-russias-perm-gunpowder-factory-reportedly-on-fire/",
-            "zeit": "16.12., 04:59",
             "medien": [
               "Kyiv Independent",
               "Reuters"
@@ -7744,7 +7747,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "18.12., 12:03 Uhr",
+    "stand": "18.12., 15:05 Uhr",
     "saetze": [
       {
         "tag": "Zinsen",
@@ -7754,7 +7757,7 @@
       },
       {
         "tag": "Märkte",
-        "text": "Micron meldet Rekordzahlen (Umsatz 63,6 Mrd. $, EPS 39,93 $ statt 38,44 $), doch der Ausblick von 68 Mrd. $ enttäuscht hohe Erwartungen: Die Aktie verliert in Frankfurt rund 7 %, der Dax startet am großen Verfallstag kaum verändert bei rund 25.240 Punkten.",
+        "text": "Micron meldet Rekordzahlen (Umsatz 63,6 Mrd. $), doch der Ausblick von 68 Mrd. $ enttäuscht: Die Aktie verliert vorbörslich rund 5 %, die US-Futures notieren gemischt (Nasdaq 100 −0,25 %); der Dax hält sich am großen Verfallstag mit +0,4 % bei rund 25.280 Punkten, um 16:00 Uhr folgt die Uni-Michigan-Stimmung.",
         "quelle": "wallstreet-online",
         "url": "https://www.wallstreet-online.de/nachricht/21857925-aktien-frankfurt-eroeffnung-dax-hexensabbat-stabil-terminmarkt-negative-vorgaben-kompensieren"
       },
@@ -7766,9 +7769,9 @@
       },
       {
         "tag": "Deutschland",
-        "text": "Die Bundesbank hebt ihre Prognosen an: Wachstum 2027 nun 1,1 % (Juni: 0,8 %), Inflation 2027 aber 3,2 % – nach Erzeugerpreisen von +8,5 % und einem GfK-Konsumklima von −31,2; der Bundesrat billigt den Spritpreisdeckel ab 6. Januar.",
-        "quelle": "Bundesbank",
-        "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294"
+        "text": "Die Bundesbank hebt ihre Prognosen an (Wachstum 2027: 1,1 %, Inflation 2027: 3,2 %); der Bundesrat billigt den Spritpreisdeckel ab 6. Januar, die Stromsteuersenkung für alle auf EU-Minimum ab 1. Januar (Ausfall rund 5 Mrd. €) und mehr Befugnisse für BND und Verfassungsschutz.",
+        "quelle": "Handelsblatt",
+        "url": "https://handelsblatt.com/politik/deutschland/bundespolitik-bundesrat-macht-weg-fuer-mehr-geheimdienst-befugnisse-frei/100137034.html"
       },
       {
         "tag": "Politik",
@@ -7865,8 +7868,8 @@
       },
       {
         "tag": "Deutschland",
-        "titel": "Bundesbank: mehr Wachstum, aber 3,2 % Inflation 2027 – Bundesrat billigt Spritpreisdeckel",
-        "text": "Die Bundesbank hat um 10:00 Uhr ihre Halbjahresprognose vorgelegt und beide Kennzahlen angehoben: Das reale Wachstum soll 2026 bei 1,0 %, 2027 bei 1,1 % (Juni: 0,8 %) und 2028 bei 1,0 % liegen. Treiber sind höhere Staatsausgaben, steigende Exporte und eine langsam anziehende Binnennachfrage. Die Inflation (HVPI) bleibt dagegen länger hoch: 2,7 % in diesem Jahr, 3,2 % im Jahr 2027, erst 2028 sinkt sie auf 2,6 %. Präsident Nagel verweist auf die höheren Energiepreise und deren Durchwirkung auf andere Güter. Das Staatsdefizit sieht die Bundesbank 2026 bei 4,1 % des BIP, die Schuldenquote steigt bis 2029 auf 71,4 %.\n\nAm Morgen kamen zwei schwache Signale: Die Erzeugerpreise stiegen im November um 8,5 % zum Vorjahr (Energie +19,5 %), das GfK-Konsumklima fiel auf −31,2 Punkte (erwartet: −29,6).\n\nDer Bundesrat hat in seiner letzten Sitzung des Jahres den Spritpreisdeckel gebilligt: Nach Zusagen des Bundes zur umstrittenen Länderöffnungsklausel verzichteten die Länder auf den Vermittlungsausschuss. Die Markttransparenzstelle berechnet ab 6. Januar werktags Höchstpreise für Super E5, E10 und Diesel; die 12-Uhr-Regel und der Tankrabatt enden zum 31. Dezember. Außerdem steht der Haushalt 2027 (Ausgaben rund 556 Mrd. €, Neuverschuldung inklusive Sondervermögen rund 210 Mrd. €) mit der Stromsteuersenkung auf der Tagesordnung.",
+        "titel": "Bundesbank: mehr Wachstum, aber 3,2 % Inflation 2027 – Bundesrat billigt Spritpreisdeckel und Stromsteuersenkung",
+        "text": "Die Bundesbank hat um 10:00 Uhr ihre Halbjahresprognose vorgelegt und beide Kennzahlen angehoben: Das reale Wachstum soll 2026 bei 1,0 %, 2027 bei 1,1 % (Juni: 0,8 %) und 2028 bei 1,0 % liegen. Treiber sind höhere Staatsausgaben, steigende Exporte und eine langsam anziehende Binnennachfrage. Die Inflation (HVPI) bleibt dagegen länger hoch: 2,7 % in diesem Jahr, 3,2 % im Jahr 2027, erst 2028 sinkt sie auf 2,6 %. Präsident Nagel verweist auf die höheren Energiepreise und deren Durchwirkung auf andere Güter. Das Staatsdefizit sieht die Bundesbank 2026 bei 4,1 % des BIP, die Schuldenquote steigt bis 2029 auf 71,4 %.\n\nAm Morgen kamen zwei schwache Signale: Die Erzeugerpreise stiegen im November um 8,5 % zum Vorjahr (Energie +19,5 %), das GfK-Konsumklima fiel auf −31,2 Punkte (erwartet: −29,6).\n\nDer Bundesrat hat in seiner letzten Sitzung des Jahres den Spritpreisdeckel gebilligt: Nach Zusagen des Bundes zur umstrittenen Länderöffnungsklausel verzichteten die Länder auf den Vermittlungsausschuss. Die Markttransparenzstelle berechnet ab 6. Januar werktags Höchstpreise für Super E5, E10 und Diesel; die 12-Uhr-Regel und der Tankrabatt enden zum 31. Dezember. Gebilligt hat die Länderkammer auch das Begleitgesetz zum Etat 2027: Die Stromsteuer sinkt vom 1. Januar bis Ende 2027 für alle Haushalte und die gesamte Wirtschaft auf das europäische Mindestmaß (bisher nur für das produzierende Gewerbe sowie Land- und Forstwirtschaft), die Ausfälle werden auf rund 5 Mrd. € geschätzt. Dazu passierten das Jahressteuergesetz, die EEG-Reform mit einem Netzpaket und die Reform des Nachrichtendienstrechts, die BND und Verfassungsschutz mehr Befugnisse bei Telekommunikationsüberwachung und biometrischem Abgleich gibt.",
         "wirkung": [
           {
             "markt": "Bund-Rendite 10 J.",
@@ -7885,8 +7888,8 @@
           },
           {
             "markt": "DAX-Konsumwerte",
-            "richtung": "faellt",
-            "warum": "Steigende Erzeugerpreise und die schwache Kauflaune drücken Margen und Absatz von Handel und Konsumgüterherstellern."
+            "richtung": "unsicher",
+            "warum": "Steigende Erzeugerpreise und die schwache Kauflaune drücken; die Stromsteuersenkung ab Januar entlastet Haushalte etwas. Überwiegt die Entlastung: stabil. Sonst: fallen."
           }
         ],
         "quelle": "Bundesbank",
@@ -8005,7 +8008,7 @@
     ]
   },
   "energie": {
-    "stand": "18.12. 12:03",
+    "stand": "18.12. 15:05",
     "oel": {
       "lage": "Brent gibt am Freitagvormittag leicht auf rund 89,1 $ nach (WTI 81,0 $), steuert aber auf ein Wochenplus von rund 5,5 % zu: Iran traf binnen eines Tages mindestens acht Tanker in und um Hormus, die Revolutionsgarden rufen eine „neue Phase“ der Kontrolle über die Meerenge aus. Das von der IEA für 2027 erwartete Überangebot bremst den Anstieg.",
       "foerderung": [
@@ -8117,9 +8120,9 @@
     "gas": {
       "lage": "TTF stieg am Donnerstag um rund 5 % auf knapp 70 €/MWh (17.12.), weil die Tankerangriffe am Golf das Risiko für katarisches LNG erhöhen. EU-Speicher sind nur zu rund 56,8 % gefüllt (Deutschland knapp 45 %), so wenig wie seit Beginn der Aufzeichnungen nicht zu dieser Jahreszeit; Rekord-LNG-Importe aus den USA dämpfen den Druck.",
       "ttf": {
-        "wert": 69.79,
+        "wert": 69.8,
         "datum": "17.12.",
-        "veraenderung": null
+        "veraenderung": 4.2
       },
       "speicher": {
         "eu": 56.75,
@@ -8316,6 +8319,19 @@
         ]
       },
       {
+        "tag": "Strom",
+        "titel": "Bundesrat billigt Stromsteuersenkung für alle: EU-Minimum ab 1. Januar, befristet bis Ende 2027",
+        "warum": "Entlastet Haushalte und Mittelstand bei den Stromkosten, kostet aber rund 5 Mrd. € Steuereinnahmen.",
+        "quelle": "Handelsblatt",
+        "url": "https://handelsblatt.com/politik/deutschland/bundespolitik-bundesrat-macht-weg-fuer-mehr-geheimdienst-befugnisse-frei/100137034.html",
+        "zeit": "18.12.",
+        "medien": [
+          "Handelsblatt",
+          "dpa",
+          "Stuttgarter Zeitung"
+        ]
+      },
+      {
         "tag": "Öl",
         "titel": "Rekord im Tankerkrieg: Iran trifft acht Öltanker an einem Tag, vor allem auf omanischer Seite",
         "warum": "Ausweichrouten im Golf werden unsicher, Frachtraten und Kriegsrisikoprämien steigen.",
@@ -8326,18 +8342,6 @@
           "Japan Times",
           "Reuters",
           "Al Jazeera"
-        ]
-      },
-      {
-        "tag": "Strom",
-        "titel": "Bundesrat entscheidet über befristete Stromsteuersenkung auf EU-Minimum ab Januar",
-        "warum": "Entlastet Haushalte und Betriebe für ein Jahr; Teil des Haushaltsbegleitgesetzes 2027.",
-        "quelle": "Bundesrat",
-        "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html",
-        "zeit": "18.12.",
-        "medien": [
-          "Tagesschau",
-          "Handelsblatt"
         ]
       },
       {
