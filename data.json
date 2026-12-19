@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "19.12.2026, 09:03 Uhr",
+  "aktualisiert": "19.12.2026, 12:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -39,6 +39,19 @@
           "dpa",
           "Bloomberg",
           "Handelsblatt"
+        ]
+      },
+      {
+        "tag": "Rüstung",
+        "titel": "Bund steigt mit 50 % beim Panzerbauer KNDS ein – KfW unterzeichnet Kaufvertrag, Frankreich hält die andere Hälfte",
+        "warum": "Der Staat übernimmt den Anteil der Familie hinter Krauss-Maffei Wegmann und sichert Leopard- und Boxer-Produktion ab; für den geplanten Börsengang und börsennotierte Rivalen wie Rheinmetall verändert das die Lage im Sektor.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/deutschland/verteidigung-bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein/100279065.html",
+        "zeit": "18.12., 17:20",
+        "medien": [
+          "Handelsblatt",
+          "dpa",
+          "Wirtschaftswoche"
         ]
       },
       {
@@ -87,19 +100,6 @@
         "zeit": "18.12., 10:00",
         "medien": [
           "dpa"
-        ]
-      },
-      {
-        "tag": "Geldpolitik",
-        "titel": "Bank of Japan erhöht Leitzins auf 1,50 % – höchster Stand seit 1995, weitere Schritte angekündigt",
-        "warum": "Die dritte Erhöhung 2026 (7:2 Stimmen) verringert den Zinsabstand zu den USA; der Yen reagiert mit 161,2 je Dollar nur verhalten.",
-        "quelle": "Japan Times",
-        "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/",
-        "zeit": "18.12.",
-        "medien": [
-          "Japan Times",
-          "Bloomberg",
-          "Reuters"
         ]
       }
     ],
@@ -670,7 +670,7 @@
       ]
     },
     "deals": {
-      "stand": "Stand 19.12., 05:40 Uhr",
+      "stand": "19.12., 12:03 Uhr",
       "deals": [
         {
           "art": "Übernahme",
@@ -697,6 +697,24 @@
           ],
           "quelle": "Bloomberg",
           "url": "https://www.bloomberg.com/news/articles/2026-12-17/imperial-brands-rejects-takeover-bid-from-altria-japan-tobacco"
+        },
+        {
+          "art": "Staatsbeteiligung",
+          "status": "angekuendigt",
+          "datum": "18.12.",
+          "kaeufer": "Bund (über KfW)",
+          "ziel": "KNDS (50 %)",
+          "volumen": "nicht genannt",
+          "konditionen": "KfW unterzeichnete im Auftrag der Bundesregierung den Kaufvertrag über 50 % der KNDS N.V., bisher bei der Familie hinter Krauss-Maffei Wegmann; die andere Hälfte behält der französische Staat.",
+          "wirkung": "Staatlicher Ankeraktionär bei Europas größtem Landsystemhersteller; stützt die Bewertung der Branche und könnte Konsolidierung und Börsenpläne beeinflussen.",
+          "aktien": [
+            {
+              "name": "Rheinmetall",
+              "symbol": "XETR:RHM"
+            }
+          ],
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/verteidigung-bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein/100279065.html"
         },
         {
           "art": "Übernahme",
@@ -917,28 +935,6 @@
           ],
           "quelle": "MarketBeat / Yahoo Finance",
           "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-snow-said-q3-earnings-011257404.html"
-        },
-        {
-          "art": "Übernahme",
-          "status": "klage",
-          "datum": "02.12.",
-          "kaeufer": "Cintas",
-          "ziel": "UniFirst",
-          "volumen": "5,5 Mrd. $",
-          "konditionen": "155 $ bar plus 0,772 Cintas-Aktien je UniFirst-Aktie; FTC und mehrere US-Bundesstaaten klagen in Boston auf Untersagung, auch Kanadas Wettbewerbsbehörde ist dagegen. Abbruchgebühr 350 Mio. $.",
-          "wirkung": "UniFirst knapp −10 %, Cintas kaum verändert; Signal, dass die US-Kartellwächter große Branchenfusionen weiter angreifen.",
-          "aktien": [
-            {
-              "name": "Cintas",
-              "symbol": "NASDAQ:CTAS"
-            },
-            {
-              "name": "UniFirst",
-              "symbol": "NYSE:UNF"
-            }
-          ],
-          "quelle": "Reuters via AktienCheck",
-          "url": "https://aktiencheck.de/artikel/cintas-aktie-ftc-klage-unifirst-2026-12-03"
         }
       ]
     }
@@ -956,6 +952,19 @@
           "Al Jazeera",
           "Reuters",
           "Japan Times"
+        ]
+      },
+      {
+        "tag": "Libanon",
+        "titel": "UN-Sicherheitsrat beschließt schrittweisen Abzug der UNIFIL-Blauhelme aus dem Südlibanon – Mandat endet am 31. Dezember",
+        "warum": "Nach fast 50 Jahren endet die Mission; über eine mögliche Nachfolgetruppe soll erst bis Ende März 2027 entschieden werden, während Israel eine Pufferzone im Süden hält.",
+        "quelle": "Middle East Eye",
+        "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-security-council-adopts-resolution-gradual-withdrawal-peacekeepers",
+        "zeit": "18.12., 18:32",
+        "medien": [
+          "Middle East Eye",
+          "Al Jazeera",
+          "ZDF"
         ]
       },
       {
@@ -992,18 +1001,6 @@
         "zeit": "18.12.",
         "medien": [
           "BBC",
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Nahost",
-        "titel": "Israelische Granate tötet vier nepalesische UN-Blauhelme in Syrien – Israel stoppt Artilleriefeuer",
-        "warum": "Der Treffer auf die UNDOF-Stellung am Golan-Waffenstillstandslinie fällt genau auf den Tag der Mandatsverlängerung im Sicherheitsrat; Nepal und Syrien fordern eine Untersuchung.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria",
-        "zeit": "17.12.",
-        "medien": [
-          "Al Jazeera",
           "Reuters"
         ]
       }
@@ -1079,6 +1076,19 @@
     ],
     "deutschland": [
       {
+        "tag": "Verteidigung",
+        "titel": "Bund steigt mit 50 % beim Panzerbauer KNDS ein – KfW unterzeichnet Kaufvertrag, Frankreich hält die andere Hälfte",
+        "warum": "Der Staat übernimmt den Anteil der Familie hinter Krauss-Maffei Wegmann und sichert Leopard- und Boxer-Produktion ab; für den geplanten Börsengang und börsennotierte Rivalen wie Rheinmetall verändert das die Lage im Sektor.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/deutschland/verteidigung-bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein/100279065.html",
+        "zeit": "18.12., 17:20",
+        "medien": [
+          "Handelsblatt",
+          "dpa",
+          "Wirtschaftswoche"
+        ]
+      },
+      {
         "tag": "Bundesrat",
         "titel": "Bundesrat macht Weg für Spritpreisdeckel frei – erste Höchstpreise ab 6. Januar",
         "warum": "Nach Zusagen des Bundes zur Länderöffnungsklausel kein Vermittlungsausschuss; 12-Uhr-Regel und Tankrabatt enden zum Jahresende.",
@@ -1127,19 +1137,6 @@
           "Handelsblatt",
           "dpa",
           "Stuttgarter Zeitung"
-        ]
-      },
-      {
-        "tag": "Bundeswehr",
-        "titel": "Bundestag beschließt Pflichtübungen für Reservisten – Reserve soll bis 2033 auf 200.000 wachsen",
-        "warum": "Die „doppelte Freiwilligkeit“ entfällt; Arbeitgeber müssen Reservisten künftig drei bis zwölf Wochen im Jahr freistellen.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/bundestag-beschliesst-pflichtuebungen-fuer-reservisten-12245596",
-        "zeit": "17.12., 22:51",
-        "medien": [
-          "dpa",
-          "Tagesschau",
-          "Welt"
         ]
       }
     ],
@@ -6832,7 +6829,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 19.12., 09:03 Uhr",
+    "stand": "Stand 19.12., 12:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7041,6 +7038,18 @@
         "meldungen": [
           {
             "tag": "Hormus",
+            "titel": "Irans Marine: Zwei weitere Tanker östlich von Hormus auf Minen gelaufen und in Brand",
+            "warum": "Teheran wirft beiden Schiffen vor, ohne Ortungssignal ein Sperrgebiet befahren zu haben; unabhängig bestätigt ist das nicht, die Serie hält Versicherungsprämien und Ölrisiko vor Montag hoch.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons",
+            "zeit": "19.12.",
+            "medien": [
+              "Al Jazeera",
+              "Tasnim"
+            ]
+          },
+          {
+            "tag": "Hormus",
             "titel": "UKMTO: Verkehr durch Hormus rund 80 % unter Vorkriegsniveau – 12 Zwischenfälle in einer Woche, Huthi-Geschoss trifft Umspannwerk in Dschasan",
             "warum": "Nur noch 174 Passagen in sieben Tagen (119 Tanker) zeigen, wie stark das Angebot aus dem Golf eingeschränkt bleibt.",
             "quelle": "Gulf News",
@@ -7086,19 +7095,6 @@
             "medien": [
               "Al Jazeera",
               "Reuters"
-            ]
-          },
-          {
-            "tag": "Hormus",
-            "titel": "Iran trifft binnen 24 Stunden mindestens acht Öltanker – Rekord seit Kriegsbeginn",
-            "warum": "Die meisten Ziele lagen auf der omanischen Seite der Meerenge, die bisher als sicherer galt.",
-            "quelle": "Japan Times",
-            "url": "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
-            "zeit": "18.12.",
-            "medien": [
-              "Japan Times",
-              "Reuters",
-              "Al Jazeera"
             ]
           }
         ]
@@ -7182,6 +7178,19 @@
         "lage": "Seit April gilt formal eine Waffenruhe, doch Israel hält eine rund 10 km tiefe Pufferzone im Südlibanon und greift weiter an; das UN-Menschenrechtsbüro wirft Israel Kriegsverbrechen vor. Die Regierung in Beirut überwies erstmals einen Hisbollah-Sprengstofffall an den Justizrat, Anhänger protestierten.",
         "meldungen": [
           {
+            "tag": "UNIFIL",
+            "titel": "UN-Sicherheitsrat beschließt schrittweisen Abzug der UNIFIL-Blauhelme aus dem Südlibanon – Mandat endet am 31. Dezember",
+            "warum": "Nach fast 50 Jahren endet die Mission; über eine mögliche Nachfolgetruppe soll erst bis Ende März 2027 entschieden werden, während Israel eine Pufferzone im Süden hält.",
+            "quelle": "Middle East Eye",
+            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-security-council-adopts-resolution-gradual-withdrawal-peacekeepers",
+            "zeit": "18.12., 18:32",
+            "medien": [
+              "Middle East Eye",
+              "Al Jazeera",
+              "ZDF"
+            ]
+          },
+          {
             "tag": "Golan/Syrien",
             "titel": "Israelische Granate tötet vier UN-Blauhelme aus Nepal an der Golan-Linie – Artillerie- und Mörserfeuer vorerst gestoppt",
             "warum": "Israels Armee spricht von einem Versehen; der Vorfall belastet die Fronten zu Syrien und Libanon und die UNDOF-Mandatsverlängerung.",
@@ -7226,17 +7235,6 @@
             "medien": [
               "CBS News",
               "Al Jazeera"
-            ]
-          },
-          {
-            "tag": "Libanon",
-            "titel": "Israelische Angriffe in der Pufferzone im Südlibanon",
-            "warum": "Libanesische Medien melden Explosionen in mehreren Dörfern der rund 10 km tiefen Zone, trotz formaler Waffenruhe seit April.",
-            "quelle": "Times of Israel",
-            "url": "https://www.timesofisrael.com/liveblog-november-24-2026/",
-            "zeit": "24.11.",
-            "medien": [
-              "Times of Israel"
             ]
           }
         ]
@@ -7610,7 +7608,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "19.12., 09:03 Uhr",
+    "stand": "19.12., 12:03 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
@@ -7626,7 +7624,7 @@
       },
       {
         "tag": "Konflikte",
-        "text": "Brent schließt bei 90,02 $ (Woche +6 %), nachdem Iran an einem Tag mindestens acht Tanker traf; die USA legen mit neuen Sanktionen gegen Irans Ölprodukte-Handel nach, der Hormus-Verkehr liegt rund 80 % unter Vorkriegsniveau – das größte Risiko für die Ölpreise zum Wochenstart.",
+        "text": "Brent schließt bei 90,02 $ (Woche +6 %), nachdem Iran an einem Tag mindestens acht Tanker traf; in der Nacht meldete Irans Marine zwei weitere brennende Tanker nach Minentreffern östlich von Hormus, der Verkehr liegt rund 80 % unter Vorkriegsniveau – das größte Risiko für die Ölpreise zum Wochenstart.",
         "quelle": "Reuters",
         "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/"
       },
@@ -7707,7 +7705,7 @@
       {
         "tag": "Konflikte",
         "titel": "Rekord im Tankerkrieg: Iran trifft acht Schiffe an einem Tag",
-        "text": "Iran hat nach Angaben aus Schifffahrtskreisen binnen 24 Stunden mindestens acht Öltanker getroffen, so viele wie nie an einem Tag seit Beginn des Krieges mit den USA und Israel im Februar. Die Angriffe zielten auf Schiffe auf der omanischen Seite der Straße von Hormus; Teheran stellt sie als Vergeltung für die US-Seeblockade seiner Häfen dar. Die Revolutionsgarden hatten zuvor eine „neue Phase“ der Kontrolle über die Meerenge ausgerufen.\n\nPräsident Peseschkian rief die Iraner auf, die Regierung durch die Energiekrise zu tragen; der „Wirtschaftskrieg“ der USA richte mehr Schaden an als die militärischen Angriffe.\n\nAm Ölmarkt bleibt die Reaktion begrenzt, weil die IEA für 2027 ein Überangebot erwartet: Brent schloss nahe 87,5 $ (+1,5 %), WTI bei rund 81 $. Teurer werden vor allem Fracht und Kriegsrisikoprämien für den Golf.\n\nAm Freitagvormittag riefen die Revolutionsgarden eine „neue Phase der Steuerung und Kontrolle des Seeverkehrs“ in der Meerenge aus. Ihre Marine erklärte, vier Tanker seien auf „gefälschten, nicht genehmigten Routen“ auf Minen gelaufen und explodiert; das US-Zentralkommando wies die Minen-Version zurück, bestritt die Treffer aber nicht. Brent gab am Vormittag leicht auf 89,1 $ nach (WTI 81,0 $), liegt aber rund 5,5 % über dem Wochenbeginn.\n\nAm Freitag schloss Brent bei 90,02 $ (+0,4 %), WTI bei 81,25 $; auf Wochensicht ist das ein Plus von rund 6 % bzw. 5 %. Gebremst wird der Anstieg dadurch, dass die Exporte aus der Golfregion laut JPMorgan noch bei rund 110 % des Vorkriegsniveaus liegen und für 2027 ein Überangebot erwartet wird.\n\nAm Freitagabend verhängte das US-Außenministerium zudem neue Sanktionen gegen Händler, Schiffsmanager und Makler, die Irans Handel mit Ölprodukten und Petrochemie ermöglichen, darunter Firmen aus Indien, Pakistan und der Türkei. Laut UKMTO passierten in der Woche bis 16.12. nur 174 Schiffe die Meerenge, rund 80 % weniger als vor dem Krieg.",
+        "text": "Iran hat nach Angaben aus Schifffahrtskreisen binnen 24 Stunden mindestens acht Öltanker getroffen, so viele wie nie an einem Tag seit Beginn des Krieges mit den USA und Israel im Februar. Die Angriffe zielten auf Schiffe auf der omanischen Seite der Straße von Hormus; Teheran stellt sie als Vergeltung für die US-Seeblockade seiner Häfen dar. Die Revolutionsgarden hatten zuvor eine „neue Phase“ der Kontrolle über die Meerenge ausgerufen.\n\nPräsident Peseschkian rief die Iraner auf, die Regierung durch die Energiekrise zu tragen; der „Wirtschaftskrieg“ der USA richte mehr Schaden an als die militärischen Angriffe.\n\nAm Ölmarkt bleibt die Reaktion begrenzt, weil die IEA für 2027 ein Überangebot erwartet: Brent schloss nahe 87,5 $ (+1,5 %), WTI bei rund 81 $. Teurer werden vor allem Fracht und Kriegsrisikoprämien für den Golf.\n\nAm Freitagvormittag riefen die Revolutionsgarden eine „neue Phase der Steuerung und Kontrolle des Seeverkehrs“ in der Meerenge aus. Ihre Marine erklärte, vier Tanker seien auf „gefälschten, nicht genehmigten Routen“ auf Minen gelaufen und explodiert; das US-Zentralkommando wies die Minen-Version zurück, bestritt die Treffer aber nicht. Brent gab am Vormittag leicht auf 89,1 $ nach (WTI 81,0 $), liegt aber rund 5,5 % über dem Wochenbeginn.\n\nAm Freitag schloss Brent bei 90,02 $ (+0,4 %), WTI bei 81,25 $; auf Wochensicht ist das ein Plus von rund 6 % bzw. 5 %. Gebremst wird der Anstieg dadurch, dass die Exporte aus der Golfregion laut JPMorgan noch bei rund 110 % des Vorkriegsniveaus liegen und für 2027 ein Überangebot erwartet wird.\n\nAm Freitagabend verhängte das US-Außenministerium zudem neue Sanktionen gegen Händler, Schiffsmanager und Makler, die Irans Handel mit Ölprodukten und Petrochemie ermöglichen, darunter Firmen aus Indien, Pakistan und der Türkei. Laut UKMTO passierten in der Woche bis 16.12. nur 174 Schiffe die Meerenge, rund 80 % weniger als vor dem Krieg.\n\nIn der Nacht zum Samstag meldete Irans Marine zwei weitere Tanker, die östlich der Straße von Hormus auf Minen gelaufen und in Brand geraten seien; beide hätten ein Sperrgebiet mit abgeschalteten Ortungssystemen befahren. Unabhängig bestätigt ist das bislang nicht, die Meldung hält das Risiko für die Marktöffnung am Montag hoch.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -7732,7 +7730,7 @@
       {
         "tag": "Deutschland",
         "titel": "Bundesbank: mehr Wachstum, aber 3,2 % Inflation 2027 – Bundesrat billigt Spritpreisdeckel und Stromsteuersenkung",
-        "text": "Die Bundesbank hat um 10:00 Uhr ihre Halbjahresprognose vorgelegt und beide Kennzahlen angehoben: Das reale Wachstum soll 2026 bei 1,0 %, 2027 bei 1,1 % (Juni: 0,8 %) und 2028 bei 1,0 % liegen. Treiber sind höhere Staatsausgaben, steigende Exporte und eine langsam anziehende Binnennachfrage. Die Inflation (HVPI) bleibt dagegen länger hoch: 2,7 % in diesem Jahr, 3,2 % im Jahr 2027, erst 2028 sinkt sie auf 2,6 %. Präsident Nagel verweist auf die höheren Energiepreise und deren Durchwirkung auf andere Güter. Das Staatsdefizit sieht die Bundesbank 2026 bei 4,1 % des BIP, die Schuldenquote steigt bis 2029 auf 71,4 %.\n\nAm Morgen kamen zwei schwache Signale: Die Erzeugerpreise stiegen im November um 8,5 % zum Vorjahr (Energie +19,5 %), das GfK-Konsumklima fiel auf −31,2 Punkte (erwartet: −29,6).\n\nDer Bundesrat hat in seiner letzten Sitzung des Jahres den Spritpreisdeckel gebilligt: Nach Zusagen des Bundes zur umstrittenen Länderöffnungsklausel verzichteten die Länder auf den Vermittlungsausschuss. Die Markttransparenzstelle berechnet ab 6. Januar werktags Höchstpreise für Super E5, E10 und Diesel; die 12-Uhr-Regel und der Tankrabatt enden zum 31. Dezember. Gebilligt hat die Länderkammer auch das Begleitgesetz zum Etat 2027: Die Stromsteuer sinkt vom 1. Januar bis Ende 2027 für alle Haushalte und die gesamte Wirtschaft auf das europäische Mindestmaß (bisher nur für das produzierende Gewerbe sowie Land- und Forstwirtschaft), die Ausfälle werden auf rund 5 Mrd. € geschätzt. Dazu passierten das Jahressteuergesetz, die EEG-Reform mit einem Netzpaket und die Reform des Nachrichtendienstrechts, die BND und Verfassungsschutz mehr Befugnisse bei Telekommunikationsüberwachung und biometrischem Abgleich gibt.",
+        "text": "Die Bundesbank hat um 10:00 Uhr ihre Halbjahresprognose vorgelegt und beide Kennzahlen angehoben: Das reale Wachstum soll 2026 bei 1,0 %, 2027 bei 1,1 % (Juni: 0,8 %) und 2028 bei 1,0 % liegen. Treiber sind höhere Staatsausgaben, steigende Exporte und eine langsam anziehende Binnennachfrage. Die Inflation (HVPI) bleibt dagegen länger hoch: 2,7 % in diesem Jahr, 3,2 % im Jahr 2027, erst 2028 sinkt sie auf 2,6 %. Präsident Nagel verweist auf die höheren Energiepreise und deren Durchwirkung auf andere Güter. Das Staatsdefizit sieht die Bundesbank 2026 bei 4,1 % des BIP, die Schuldenquote steigt bis 2029 auf 71,4 %.\n\nAm Morgen kamen zwei schwache Signale: Die Erzeugerpreise stiegen im November um 8,5 % zum Vorjahr (Energie +19,5 %), das GfK-Konsumklima fiel auf −31,2 Punkte (erwartet: −29,6).\n\nDer Bundesrat hat in seiner letzten Sitzung des Jahres den Spritpreisdeckel gebilligt: Nach Zusagen des Bundes zur umstrittenen Länderöffnungsklausel verzichteten die Länder auf den Vermittlungsausschuss. Die Markttransparenzstelle berechnet ab 6. Januar werktags Höchstpreise für Super E5, E10 und Diesel; die 12-Uhr-Regel und der Tankrabatt enden zum 31. Dezember. Gebilligt hat die Länderkammer auch das Begleitgesetz zum Etat 2027: Die Stromsteuer sinkt vom 1. Januar bis Ende 2027 für alle Haushalte und die gesamte Wirtschaft auf das europäische Mindestmaß (bisher nur für das produzierende Gewerbe sowie Land- und Forstwirtschaft), die Ausfälle werden auf rund 5 Mrd. € geschätzt. Dazu passierten das Jahressteuergesetz, die EEG-Reform mit einem Netzpaket und die Reform des Nachrichtendienstrechts, die BND und Verfassungsschutz mehr Befugnisse bei Telekommunikationsüberwachung und biometrischem Abgleich gibt.\n\nAm Freitagabend sicherte sich der Bund über die KfW 50 % am deutsch-französischen Panzerbauer KNDS (Leopard, Boxer); die andere Hälfte hält Frankreich. Damit wird die bisherige Eigentümerfamilie von Krauss-Maffei Wegmann abgelöst – ein Signal, dass Berlin Schlüsseltechnik der Rüstung staatlich absichert.",
         "wirkung": [
           {
             "markt": "Bund-Rendite 10 J.",
@@ -7872,7 +7870,7 @@
     ]
   },
   "energie": {
-    "stand": "19.12. 09:03",
+    "stand": "19.12. 12:03",
     "oel": {
       "lage": "Brent schloss am Freitag bei 90,01 $ (+0,4 %) und gewann in der Woche rund 6 %, WTI bei 81,25 $ (+5 %): Iran traf binnen eines Tages mindestens acht Tanker, dazu kam ein überraschender Rückgang der US-Rohöllager um 2,1 Mio. Barrel. Gebremst wird der Anstieg, weil die Golfexporte laut JPMorgan noch bei rund 110 % des Vorkriegsniveaus liegen und für 2027 ein Überangebot erwartet wird.",
       "foerderung": [
