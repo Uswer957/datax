@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "19.12.2026, 05:40 Uhr",
+  "aktualisiert": "19.12.2026, 09:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -6832,7 +6832,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 19.12., 05:40 Uhr",
+    "stand": "Stand 19.12., 09:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -6971,6 +6971,18 @@
         "lage": "Trump hat beim G20 eine Weihnachts-Waffenruhe vom 24. bis 26.12. verkündet, Moskau bestätigt sie; dazu kommen Pausen vom 31.12. bis 2.1. und 6. bis 8.1. Der größte Gefangenenaustausch des Krieges (1.002 je Seite) ist abgeschlossen, an der belarussischen Grenze gab es Gespräche unter US-Aufsicht. Der EU-Gipfel will bis Jahresende alle Beitrittscluster öffnen, während Russland Charkiw und Kiew weiter angreift.",
         "meldungen": [
           {
+            "tag": "Luftkrieg",
+            "titel": "Russland greift die Ukraine in der Nacht mit 3 ballistischen Raketen und 155 Drohnen an – 126 Drohnen abgefangen, Treffer an 14 Orten",
+            "warum": "Fünf Tage vor der vereinbarten Weihnachts-Waffenruhe gehen die russischen Luftangriffe unvermindert weiter.",
+            "quelle": "LB.ua",
+            "url": "https://en.lb.ua/news/2026/12/19/55260_russia_attacks_ukraine_overnight.html",
+            "zeit": "19.12.",
+            "medien": [
+              "LB.ua",
+              "h.ua"
+            ]
+          },
+          {
             "tag": "Angriffe",
             "titel": "Ukrainische Angriffe töten vier Menschen in Luhansk und Saporischschja – Krim meldet Störungen an Brücke und Bahn",
             "warum": "Die Angriffe auf das russische Hinterland gehen kurz vor der Weihnachts-Waffenruhe weiter.",
@@ -7016,18 +7028,6 @@
               "Kyiv Independent",
               "Reuters"
             ]
-          },
-          {
-            "tag": "Front",
-            "titel": "ISW: Russische Vorstöße bei Nowopawliwka und Datschne, Ukraine rückt bei Kostjantyniwka und östlich von Slowjansk vor",
-            "warum": "Die Front bleibt weitgehend statisch; Russland steht laut ISW rund 25 km südlich von Saporischschja.",
-            "quelle": "ISW / Critical Threats",
-            "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-16-2026",
-            "zeit": "17.12.",
-            "medien": [
-              "Kyiv Independent",
-              "Reuters"
-            ]
           }
         ]
       },
@@ -7037,8 +7037,33 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Iran fordert die US-Seeblockade seiner Häfen mit der schwersten Angriffsserie des Krieges heraus: Binnen eines Tages wurden mindestens acht Öltanker getroffen, vor allem auf der omanischen Seite der Straße von Hormus. Die Revolutionsgarden sprechen von einer „neuen Phase“ der Kontrolle über die Meerenge und drohen mit präventiven Schlägen gegen US-Schiffe; Präsident Peseschkian schwört die Bevölkerung auf eine lange Energiekrise ein. Brent beendete die Woche bei rund 90 $ (+6 %).",
+        "lage": "Iran fordert die US-Seeblockade seiner Häfen mit der schwersten Angriffsserie des Krieges heraus: Binnen eines Tages wurden mindestens acht Öltanker getroffen, vor allem auf der omanischen Seite der Straße von Hormus. Die Revolutionsgarden sprechen von einer „neuen Phase“ der Kontrolle über die Meerenge und drohen mit präventiven Schlägen gegen US-Schiffe; Präsident Peseschkian schwört die Bevölkerung auf eine lange Energiekrise ein. Brent beendete die Woche bei rund 90 $ (+6 %). Die USA legten am Freitag mit neuen Sanktionen gegen Irans Handel mit Ölprodukten und Petrochemie nach; der Schiffsverkehr durch Hormus liegt laut UKMTO rund 80 % unter Vorkriegsniveau.",
         "meldungen": [
+          {
+            "tag": "Hormus",
+            "titel": "UKMTO: Verkehr durch Hormus rund 80 % unter Vorkriegsniveau – 12 Zwischenfälle in einer Woche, Huthi-Geschoss trifft Umspannwerk in Dschasan",
+            "warum": "Nur noch 174 Passagen in sieben Tagen (119 Tanker) zeigen, wie stark das Angebot aus dem Golf eingeschränkt bleibt.",
+            "quelle": "Gulf News",
+            "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327",
+            "zeit": "19.12.",
+            "medien": [
+              "Gulf News",
+              "AFP"
+            ]
+          },
+          {
+            "tag": "Sanktionen",
+            "titel": "USA verhängen neue Iran-Sanktionen gegen den Handel mit Ölprodukten und Petrochemie – Firmen aus Indien, Pakistan und der Türkei betroffen",
+            "warum": "Washington erhöht neben der Seeblockade den finanziellen Druck auf Teheran, während Iran mit Tankerangriffen antwortet – das hält das Risiko für Öl- und Frachtpreise hoch.",
+            "quelle": "Arab News",
+            "url": "https://www.arabnews.com/world/us-issues-iran-related-sanctions-targeting-petroleum-and-petrochemical-products-trade-3017008",
+            "zeit": "18.12.",
+            "medien": [
+              "Arab News",
+              "Reuters",
+              "Middle East Eye"
+            ]
+          },
           {
             "tag": "Hormus",
             "titel": "Revolutionsgarden rufen „neue Phase“ der Kontrolle über Hormus aus – USA bestreiten Minen-Version",
@@ -7074,26 +7099,6 @@
               "Japan Times",
               "Reuters",
               "Al Jazeera"
-            ]
-          },
-          {
-            "titel": "Revolutionsgarden erklären „neue Phase“ in Hormus: zwei Tanker laufen bei Umladung östlich der Meerenge auf Minen",
-            "warum": "Iran beansprucht die Kontrolle über den Schiffsverkehr auch außerhalb der Meerenge und trifft gezielt Umladungen, mit denen die US-Blockade umgangen werden soll.",
-            "quelle": "Reuters",
-            "url": "https://theprint.in/world/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase/3129458/",
-            "zeit": "17.12., 13:00",
-            "medien": [
-              "Reuters"
-            ]
-          },
-          {
-            "titel": "Irans Marine: Tanker gerät nach Minentreffer östlich der Straße von Hormus in Brand",
-            "warum": "Neben Drohnen- und Raketenangriffen setzt Iran offenbar auch Seeminen ein – das trifft gerade den Verkehr außerhalb der Meerenge, den die US-Eskorten sichern sollen.",
-            "quelle": "Reuters",
-            "url": "https://www.arabnews.pk/middle-east/irans-navy-says-oil-tanker-catches-fire-after-hitting-mine-in-strait-of-hormuz-3010258",
-            "zeit": "17.12., 10:23",
-            "medien": [
-              "Reuters"
             ]
           }
         ]
@@ -7373,6 +7378,19 @@
     },
     "diplomatie": [
       {
+        "tag": "Iran",
+        "titel": "USA verhängen neue Iran-Sanktionen gegen den Handel mit Ölprodukten und Petrochemie – Firmen aus Indien, Pakistan und der Türkei betroffen",
+        "warum": "Washington erhöht neben der Seeblockade den finanziellen Druck auf Teheran, während Iran mit Tankerangriffen antwortet – das hält das Risiko für Öl- und Frachtpreise hoch.",
+        "quelle": "Arab News",
+        "url": "https://www.arabnews.com/world/us-issues-iran-related-sanctions-targeting-petroleum-and-petrochemical-products-trade-3017008",
+        "zeit": "18.12.",
+        "medien": [
+          "Arab News",
+          "Reuters",
+          "Middle East Eye"
+        ]
+      },
+      {
         "tag": "Gaza",
         "titel": "Friedensrat und Ägypten einigen sich auf Ausbildung der neuen Gaza-Polizei in Ägypten",
         "warum": "Baustein für die zweite Phase des Waffenstillstandsplans, in der die Hamas entwaffnet werden soll.",
@@ -7418,18 +7436,6 @@
         "medien": [
           "AP",
           "Euronews"
-        ]
-      },
-      {
-        "tag": "G20",
-        "titel": "G20 endet mit „Doral-Erklärung“: Weltwirtschaft „widerstandsfähig trotz Kriegen“ – der Ukraine-Krieg wird nicht namentlich erwähnt",
-        "warum": "Die vom Weißen Haus veröffentlichte Erklärung setzt auf Deregulierung und Energie; unklar ist, ob alle G20-Staaten sie mittragen. Trump verteidigte seinen Iran-Krieg und lehnte eine globale KI-Regulierung ab.",
-        "quelle": "AFP",
-        "url": "https://www.dawn.com/news/2051541/g20-summit-declaration-avoids-mention-of-ukraine-war",
-        "zeit": "16.12., 00:03",
-        "medien": [
-          "AFP",
-          "Fox News"
         ]
       }
     ],
@@ -7604,7 +7610,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "19.12., 05:40 Uhr",
+    "stand": "19.12., 09:03 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
@@ -7620,7 +7626,7 @@
       },
       {
         "tag": "Konflikte",
-        "text": "Brent schließt bei 90,02 $ und gewinnt in der Woche rund 6 %, nachdem Iran an einem Tag mindestens acht Tanker traf; über das Wochenende bleibt Hormus das größte Risiko für die Ölpreise zum Wochenstart.",
+        "text": "Brent schließt bei 90,02 $ (Woche +6 %), nachdem Iran an einem Tag mindestens acht Tanker traf; die USA legen mit neuen Sanktionen gegen Irans Ölprodukte-Handel nach, der Hormus-Verkehr liegt rund 80 % unter Vorkriegsniveau – das größte Risiko für die Ölpreise zum Wochenstart.",
         "quelle": "Reuters",
         "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/"
       },
@@ -7701,7 +7707,7 @@
       {
         "tag": "Konflikte",
         "titel": "Rekord im Tankerkrieg: Iran trifft acht Schiffe an einem Tag",
-        "text": "Iran hat nach Angaben aus Schifffahrtskreisen binnen 24 Stunden mindestens acht Öltanker getroffen, so viele wie nie an einem Tag seit Beginn des Krieges mit den USA und Israel im Februar. Die Angriffe zielten auf Schiffe auf der omanischen Seite der Straße von Hormus; Teheran stellt sie als Vergeltung für die US-Seeblockade seiner Häfen dar. Die Revolutionsgarden hatten zuvor eine „neue Phase“ der Kontrolle über die Meerenge ausgerufen.\n\nPräsident Peseschkian rief die Iraner auf, die Regierung durch die Energiekrise zu tragen; der „Wirtschaftskrieg“ der USA richte mehr Schaden an als die militärischen Angriffe.\n\nAm Ölmarkt bleibt die Reaktion begrenzt, weil die IEA für 2027 ein Überangebot erwartet: Brent schloss nahe 87,5 $ (+1,5 %), WTI bei rund 81 $. Teurer werden vor allem Fracht und Kriegsrisikoprämien für den Golf.\n\nAm Freitagvormittag riefen die Revolutionsgarden eine „neue Phase der Steuerung und Kontrolle des Seeverkehrs“ in der Meerenge aus. Ihre Marine erklärte, vier Tanker seien auf „gefälschten, nicht genehmigten Routen“ auf Minen gelaufen und explodiert; das US-Zentralkommando wies die Minen-Version zurück, bestritt die Treffer aber nicht. Brent gab am Vormittag leicht auf 89,1 $ nach (WTI 81,0 $), liegt aber rund 5,5 % über dem Wochenbeginn.\n\nAm Freitag schloss Brent bei 90,02 $ (+0,4 %), WTI bei 81,25 $; auf Wochensicht ist das ein Plus von rund 6 % bzw. 5 %. Gebremst wird der Anstieg dadurch, dass die Exporte aus der Golfregion laut JPMorgan noch bei rund 110 % des Vorkriegsniveaus liegen und für 2027 ein Überangebot erwartet wird.",
+        "text": "Iran hat nach Angaben aus Schifffahrtskreisen binnen 24 Stunden mindestens acht Öltanker getroffen, so viele wie nie an einem Tag seit Beginn des Krieges mit den USA und Israel im Februar. Die Angriffe zielten auf Schiffe auf der omanischen Seite der Straße von Hormus; Teheran stellt sie als Vergeltung für die US-Seeblockade seiner Häfen dar. Die Revolutionsgarden hatten zuvor eine „neue Phase“ der Kontrolle über die Meerenge ausgerufen.\n\nPräsident Peseschkian rief die Iraner auf, die Regierung durch die Energiekrise zu tragen; der „Wirtschaftskrieg“ der USA richte mehr Schaden an als die militärischen Angriffe.\n\nAm Ölmarkt bleibt die Reaktion begrenzt, weil die IEA für 2027 ein Überangebot erwartet: Brent schloss nahe 87,5 $ (+1,5 %), WTI bei rund 81 $. Teurer werden vor allem Fracht und Kriegsrisikoprämien für den Golf.\n\nAm Freitagvormittag riefen die Revolutionsgarden eine „neue Phase der Steuerung und Kontrolle des Seeverkehrs“ in der Meerenge aus. Ihre Marine erklärte, vier Tanker seien auf „gefälschten, nicht genehmigten Routen“ auf Minen gelaufen und explodiert; das US-Zentralkommando wies die Minen-Version zurück, bestritt die Treffer aber nicht. Brent gab am Vormittag leicht auf 89,1 $ nach (WTI 81,0 $), liegt aber rund 5,5 % über dem Wochenbeginn.\n\nAm Freitag schloss Brent bei 90,02 $ (+0,4 %), WTI bei 81,25 $; auf Wochensicht ist das ein Plus von rund 6 % bzw. 5 %. Gebremst wird der Anstieg dadurch, dass die Exporte aus der Golfregion laut JPMorgan noch bei rund 110 % des Vorkriegsniveaus liegen und für 2027 ein Überangebot erwartet wird.\n\nAm Freitagabend verhängte das US-Außenministerium zudem neue Sanktionen gegen Händler, Schiffsmanager und Makler, die Irans Handel mit Ölprodukten und Petrochemie ermöglichen, darunter Firmen aus Indien, Pakistan und der Türkei. Laut UKMTO passierten in der Woche bis 16.12. nur 174 Schiffe die Meerenge, rund 80 % weniger als vor dem Krieg.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -7866,7 +7872,7 @@
     ]
   },
   "energie": {
-    "stand": "19.12. 05:40",
+    "stand": "19.12. 09:03",
     "oel": {
       "lage": "Brent schloss am Freitag bei 90,01 $ (+0,4 %) und gewann in der Woche rund 6 %, WTI bei 81,25 $ (+5 %): Iran traf binnen eines Tages mindestens acht Tanker, dazu kam ein überraschender Rückgang der US-Rohöllager um 2,1 Mio. Barrel. Gebremst wird der Anstieg, weil die Golfexporte laut JPMorgan noch bei rund 110 % des Vorkriegsniveaus liegen und für 2027 ein Überangebot erwartet wird.",
       "foerderung": [
