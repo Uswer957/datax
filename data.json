@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "19.12.2026, 18:03 Uhr",
+  "aktualisiert": "19.12.2026, 20:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -2975,13 +2975,6 @@
           "naechste": [
             {
               "datum": "Sa 19.12.",
-              "zeit": "18:00",
-              "heim": "AC Mailand",
-              "gast": "Como",
-              "info": "16. Spieltag"
-            },
-            {
-              "datum": "Sa 19.12.",
               "zeit": "20:45",
               "heim": "Roma",
               "gast": "Juventus",
@@ -3010,6 +3003,13 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "Sa 19.12.",
+              "heim": "AC Mailand",
+              "gast": "Como",
+              "ergebnis": "1:1",
+              "info": "16. Spieltag"
+            },
             {
               "datum": "Sa 19.12.",
               "heim": "Sassuolo",
@@ -3055,12 +3055,6 @@
               "gast": "Torino",
               "ergebnis": "3:3",
               "info": "15. Spieltag"
-            },
-            {
-              "datum": "So 13.12.",
-              "heim": "Lazio",
-              "gast": "Roma",
-              "ergebnis": "2:1"
             }
           ]
         }
@@ -6762,7 +6756,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 19.12., 15:03 Uhr",
+    "stand": "Stand 19.12., 20:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -6971,6 +6965,18 @@
         "meldungen": [
           {
             "tag": "Hormus",
+            "titel": "Revolutionsgarden: Vier Tanker nach Explosionen beim Umladen in der Straße von Hormus in Brand – Reuters kann die Angaben nicht prüfen",
+            "warum": "Die Angriffsserie reißt auch am Wochenende nicht ab und erhöht das Risiko eines weiteren Ölpreissprungs zum Handelsstart am Montag.",
+            "quelle": "Irish Times",
+            "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/",
+            "zeit": "19.12., 17:16",
+            "medien": [
+              "Irish Times",
+              "Reuters"
+            ]
+          },
+          {
+            "tag": "Hormus",
             "titel": "Irans Marine: Zwei weitere Tanker östlich von Hormus auf Minen gelaufen und in Brand",
             "warum": "Teheran wirft beiden Schiffen vor, ohne Ortungssignal ein Sperrgebiet befahren zu haben; unabhängig bestätigt ist das nicht, die Serie hält Versicherungsprämien und Ölrisiko vor Montag hoch.",
             "quelle": "Al Jazeera",
@@ -7015,18 +7021,6 @@
             "zeit": "18.12., 10:36",
             "medien": [
               "Euronews",
-              "Reuters"
-            ]
-          },
-          {
-            "tag": "Hormus",
-            "titel": "Peseschkian: US-„Wirtschaftskrieg“ schadet mehr als die Angriffe – Appell zum Durchhalten in der Energiekrise",
-            "warum": "Zeigt, wie stark die Blockade Irans Wirtschaft trifft; Teheran setzt dennoch auf Eskalation in Hormus.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
-            "zeit": "18.12., 01:40",
-            "medien": [
-              "Al Jazeera",
               "Reuters"
             ]
           }
@@ -7542,7 +7536,7 @@
     "humanitaer_quelle": "UN-Menschenrechtsmission Ukraine (via ISW 25.11.), OCHA, WFP, Helferschätzung Sudan laut Al Jazeera (14.12.); Stand 15.12."
   },
   "briefing": {
-    "stand": "19.12., 15:03 Uhr",
+    "stand": "19.12., 20:03 Uhr",
     "saetze": [
       {
         "tag": "Märkte",
@@ -7558,9 +7552,9 @@
       },
       {
         "tag": "Konflikte",
-        "text": "Brent schließt bei 90,02 $ (Woche +6 %), nachdem Iran an einem Tag mindestens acht Tanker traf; in der Nacht meldete Irans Marine zwei weitere brennende Tanker nach Minentreffern östlich von Hormus, der Verkehr liegt rund 80 % unter Vorkriegsniveau – das größte Risiko für die Ölpreise zum Wochenstart.",
-        "quelle": "Reuters",
-        "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/"
+        "text": "Brent schließt bei 90,02 $ (Woche +6 %), nachdem Iran an einem Tag mindestens acht Tanker traf; am Samstag meldeten die Revolutionsgarden vier brennende Tanker nach Explosionen beim Umladen in der Straße von Hormus (unbestätigt), der Verkehr liegt rund 80 % unter Vorkriegsniveau – das größte Risiko für die Ölpreise zum Wochenstart.",
+        "quelle": "Irish Times",
+        "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/"
       },
       {
         "tag": "Deutschland",
@@ -7804,7 +7798,7 @@
     ]
   },
   "energie": {
-    "stand": "19.12. 12:03",
+    "stand": "19.12. 20:03",
     "oel": {
       "lage": "Brent schloss am Freitag bei 90,01 $ (+0,4 %) und gewann in der Woche rund 6 %, WTI bei 81,25 $ (+5 %): Iran traf binnen eines Tages mindestens acht Tanker, dazu kam ein überraschender Rückgang der US-Rohöllager um 2,1 Mio. Barrel. Gebremst wird der Anstieg, weil die Golfexporte laut JPMorgan noch bei rund 110 % des Vorkriegsniveaus liegen und für 2027 ein Überangebot erwartet wird.",
       "foerderung": [
@@ -8099,6 +8093,18 @@
     "news": [
       {
         "tag": "Öl",
+        "titel": "Revolutionsgarden: Vier Tanker nach Explosionen beim Umladen in der Straße von Hormus in Brand – Reuters kann die Angaben nicht prüfen",
+        "warum": "Die Angriffsserie reißt auch am Wochenende nicht ab und erhöht das Risiko eines weiteren Ölpreissprungs zum Handelsstart am Montag.",
+        "quelle": "Irish Times",
+        "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/",
+        "zeit": "19.12., 17:16",
+        "medien": [
+          "Irish Times",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Öl",
         "titel": "Ölpreise mit Wochenplus von 5 bis 6 %: Brent 90,01 $, WTI 81,25 $ – Brent-WTI-Abstand weitet sich auf 8,76 $",
         "warum": "Die Tankerangriffe am Golf treiben die Risikoprämie vor allem für internationale Sorten.",
         "quelle": "EnergyNow",
@@ -8171,17 +8177,6 @@
           "Reuters",
           "Al Jazeera",
           "Washington Times"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "Iran meldet zwei Tanker nach Minentreffern bei Umladung östlich von Hormus – „neue Phase“ der Kontrolle",
-        "warum": "Treffer bei Ship-to-Ship-Transfers bedrohen den Ausweichweg für iranisches und anderes Öl und halten Brent nahe 88 $.",
-        "quelle": "Reuters",
-        "url": "https://theprint.in/world/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase/3129458/",
-        "zeit": "17.12., 13:00",
-        "medien": [
-          "Reuters"
         ]
       }
     ]
