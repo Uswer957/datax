@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "20.12.2026, 12:03 Uhr",
+  "aktualisiert": "20.12.2026, 15:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -889,6 +889,19 @@
     "welt": [
       {
         "tag": "Jemen",
+        "titel": "Houthi-Drohne trifft Flüssiggasanlage von Khazeen Gas in Dschidda – erster Angriff nach der Drohung gegen saudische Rotmeerhäfen",
+        "warum": "Nur Stunden nach der Drohung setzen die Houthis sie um; die Koalition kündigt eine harte Antwort an. Damit steigt das Risiko für Saudi-Arabiens Rotmeer-Exportroute, über die das Königreich Hormus umgeht.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
+        "zeit": "20.12., 10:24",
+        "medien": [
+          "Al Jazeera",
+          "AFP",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Jemen",
         "titel": "Houthis erklären Dschidda und alle saudischen Rotmeerhäfen zu Zielen – Beschäftigte und Reedereien sollen abziehen",
         "warum": "Vergeltung für saudische Angriffe auf den Ölhafen Ras Isa; damit gerät auch die Ausweichroute für Golföl über die Ost-West-Pipeline zum Roten Meer ins Visier.",
         "quelle": "The Defense Post",
@@ -936,19 +949,6 @@
           "Breitbart",
           "AP",
           "Al Jazeera"
-        ]
-      },
-      {
-        "tag": "Libanon",
-        "titel": "UN-Sicherheitsrat beschließt schrittweisen Abzug der UNIFIL-Blauhelme aus dem Südlibanon – Mandat endet am 31. Dezember",
-        "warum": "Nach fast 50 Jahren endet die Mission; über eine mögliche Nachfolgetruppe soll erst bis Ende März 2027 entschieden werden, während Israel eine Pufferzone im Süden hält.",
-        "quelle": "Middle East Eye",
-        "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-security-council-adopts-resolution-gradual-withdrawal-peacekeepers",
-        "zeit": "18.12., 18:32",
-        "medien": [
-          "Middle East Eye",
-          "Al Jazeera",
-          "ZDF"
         ]
       }
     ],
@@ -2932,13 +2932,6 @@
           "naechste": [
             {
               "datum": "So 20.12.",
-              "zeit": "12:30",
-              "heim": "Florenz",
-              "gast": "Bologna",
-              "info": "16. Spieltag"
-            },
-            {
-              "datum": "So 20.12.",
               "zeit": "15:00",
               "heim": "Torino",
               "gast": "Cagliari",
@@ -2989,6 +2982,13 @@
           ],
           "letzte": [
             {
+              "datum": "So 20.12.",
+              "heim": "Florenz",
+              "gast": "Bologna",
+              "ergebnis": "1:3",
+              "info": "16. Spieltag"
+            },
+            {
               "datum": "Sa 19.12.",
               "heim": "Roma",
               "gast": "Juventus",
@@ -3034,12 +3034,6 @@
               "heim": "Neapel",
               "gast": "AC Mailand",
               "ergebnis": "1:1"
-            },
-            {
-              "datum": "So 13.12.",
-              "heim": "Parma",
-              "gast": "Florenz",
-              "ergebnis": "1:0"
             }
           ]
         }
@@ -6818,7 +6812,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 20.12., 05:13 Uhr",
+    "stand": "Stand 20.12., 15:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -6967,6 +6961,31 @@
         "lage": "Trump hat beim G20 eine Weihnachts-Waffenruhe vom 24. bis 26.12. verkündet, Moskau bestätigt sie; dazu kommen Pausen vom 31.12. bis 2.1. und 6. bis 8.1. Der größte Gefangenenaustausch des Krieges (1.002 je Seite) ist abgeschlossen, an der belarussischen Grenze gab es Gespräche unter US-Aufsicht. Der EU-Gipfel will bis Jahresende alle Beitrittscluster öffnen, während Russland Charkiw und Kiew weiter angreift.",
         "meldungen": [
           {
+            "tag": "Ukraine",
+            "titel": "Erneuter ukrainischer Angriff auf die Krim-Brücke – Zugverkehr eingestellt, Russland spricht von über 200 Drohnen und Raketen",
+            "warum": "Kiew veröffentlicht ein Video, das einen Flamingo-Marschflugkörper beim Einschlag zeigen soll (nicht unabhängig geprüft); die Brücke ist die wichtigste Nachschubader zur Krim und wurde zuletzt mehrfach getroffen.",
+            "quelle": "Tagesspiegel",
+            "url": "https://www.tagesspiegel.de/internationales/liveblog/zugverkehr-eingestellt-russland-meldet-erneuten-ukrainischen-angriff-auf-krim-brucke-16206302.html",
+            "zeit": "20.12., 07:05",
+            "medien": [
+              "Tagesspiegel",
+              "AFP",
+              "Reuters"
+            ]
+          },
+          {
+            "tag": "Ukraine",
+            "titel": "Selenskyj: Vier Tote und 65 Verletzte binnen 24 Stunden in Saporischschja – Angriffe auf sieben Regionen",
+            "warum": "Russland traf in der Nacht unter anderem die Bahn in Nikopol und ein Umspannwerk in Saporischschja – trotz der für 24. bis 26.12. vereinbarten Weihnachts-Waffenruhe geht der Beschuss bis dahin weiter.",
+            "quelle": "Tagesspiegel",
+            "url": "https://www.tagesspiegel.de/internationales/liveblog/zugverkehr-eingestellt-russland-meldet-erneuten-ukrainischen-angriff-auf-krim-brucke-16206302.html",
+            "zeit": "20.12., 09:55",
+            "medien": [
+              "Tagesspiegel",
+              "Reuters"
+            ]
+          },
+          {
             "tag": "UA-Vorstoß",
             "titel": "ISW: Ukrainische Vorstöße Richtung Schereber bei Lyman und südöstlich von Komar – Russland ohne bestätigte Geländegewinne",
             "warum": "Ukrainische Schläge drosseln laut ISW den Militär- und Güterverkehr auf der Landbrücke zur Krim um 89 %; Russland verstärkt mechanisierte Angriffe bei Dobropillja.",
@@ -7000,30 +7019,6 @@
             "medien": [
               "Al Jazeera",
               "AP"
-            ]
-          },
-          {
-            "tag": "Luftkrieg",
-            "titel": "Russland greift die Ukraine in der Nacht mit 3 ballistischen Raketen und 155 Drohnen an – 126 Drohnen abgefangen, Treffer an 14 Orten",
-            "warum": "Fünf Tage vor der vereinbarten Weihnachts-Waffenruhe gehen die russischen Luftangriffe unvermindert weiter.",
-            "quelle": "LB.ua",
-            "url": "https://en.lb.ua/news/2026/12/19/55260_russia_attacks_ukraine_overnight.html",
-            "zeit": "19.12.",
-            "medien": [
-              "LB.ua",
-              "h.ua"
-            ]
-          },
-          {
-            "tag": "Angriffe",
-            "titel": "Ukrainische Angriffe töten vier Menschen in Luhansk und Saporischschja – Krim meldet Störungen an Brücke und Bahn",
-            "warum": "Die Angriffe auf das russische Hinterland gehen kurz vor der Weihnachts-Waffenruhe weiter.",
-            "quelle": "Reuters",
-            "url": "https://www.reuters.com/world/europe/ukrainian-attacks-kill-four-russian-controlled-luhansk-zaporizhzhia-regions-2026-12-18/",
-            "zeit": "18.12.",
-            "medien": [
-              "Reuters",
-              "BBC"
             ]
           }
         ]
@@ -7106,8 +7101,21 @@
         "name": "Jemen: Houthis gegen Saudi-Arabien",
         "stufe": 3,
         "seit": "Juli 2026 (Ende der Waffenruhe)",
-        "lage": "Seit dem Zusammenbruch der vierjährigen Waffenruhe im Juli liefern sich die Houthis und die saudisch geführte Koalition immer heftigere Angriffe. Nach saudischen Schlägen auf den Ölhafen Ras Isa und auf Sanaa erklärten die Houthis Dschidda und alle saudischen Rotmeerhäfen zu Zielen und melden Treffer auf Kraftwerke in Dschasan.",
+        "lage": "Seit dem Zusammenbruch der vierjährigen Waffenruhe im Juli liefern sich die Houthis und die saudisch geführte Koalition immer heftigere Angriffe. Nach saudischen Schlägen auf den Ölhafen Ras Isa erklärten die Houthis Dschidda und alle saudischen Rotmeerhäfen zu Zielen; am Sonntag traf eine Houthi-Drohne laut Koalition eine Flüssiggasanlage in Dschidda, die Koalition kündigt Vergeltung an.",
         "meldungen": [
+          {
+            "tag": "Jemen",
+            "titel": "Houthi-Drohne trifft Flüssiggasanlage von Khazeen Gas in Dschidda – erster Angriff nach der Drohung gegen saudische Rotmeerhäfen",
+            "warum": "Nur Stunden nach der Drohung setzen die Houthis sie um; die Koalition kündigt eine harte Antwort an. Damit steigt das Risiko für Saudi-Arabiens Rotmeer-Exportroute, über die das Königreich Hormus umgeht.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
+            "zeit": "20.12., 10:24",
+            "medien": [
+              "Al Jazeera",
+              "AFP",
+              "Reuters"
+            ]
+          },
           {
             "tag": "Jemen",
             "titel": "Houthis erklären Dschidda und alle saudischen Rotmeerhäfen zu Zielen – Beschäftigte und Reedereien sollen abziehen",
@@ -7666,7 +7674,7 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, libanesisches Gesundheitsministerium, Houthi-Behörden laut AFP/Reuters; Stand 20.12.2026"
   },
   "briefing": {
-    "stand": "20.12., 12:03 Uhr",
+    "stand": "20.12., 15:03 Uhr",
     "saetze": [
       {
         "tag": "Konflikte",
@@ -7676,9 +7684,9 @@
       },
       {
         "tag": "Energie",
-        "text": "Die Houthis erklären Dschidda und alle saudischen Rotmeerhäfen zu Zielen, nachdem Saudi-Arabien den Ölhafen Ras Isa angriff – damit gerät die wichtigste Hormus-Umgehung, die Ost-West-Pipeline zum Roten Meer (zuletzt rund 5,8 Mio. b/d), in Gefahr.",
-        "quelle": "The Defense Post",
-        "url": "https://thedefensepost.com/2026/12/19/houthis-declare-jeddah-saudi-red-sea-ports-targets-urge-evacuation/"
+        "text": "Die Houthis machen ihre Drohung wahr: Eine Drohne traf am Sonntag laut saudischer Koalition eine Flüssiggasanlage in Dschidda – damit gerät die wichtigste Hormus-Umgehung, die Ost-West-Pipeline zu den Rotmeerhäfen (zuletzt rund 5,8 Mio. b/d), direkt ins Visier.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
       },
       {
         "tag": "Unternehmen",
@@ -7732,8 +7740,8 @@
       },
       {
         "tag": "Energie",
-        "titel": "Houthis drohen Saudi-Arabiens Rotmeerhäfen – die Hormus-Umgehung wird zum Ziel",
-        "text": "Die Houthis haben Dschidda und alle saudischen Häfen am Roten Meer zu Zielen erklärt und Beschäftigte sowie Reedereien aufgefordert, sie sofort zu verlassen. Sie begründen das mit einem Angriff der saudisch geführten Koalition auf den Houthi-Ölhafen Ras Isa in der Provinz Hodeida, bei dem die Koalition nach eigenen Angaben „lebenswichtige Ressourcen“ und drei Schiffe traf. Die Houthis melden Treffer auf drei Kraftwerke in der Region Dschasan; das saudische Energieministerium bestätigte, dass am Freitag ein Geschoss das Kraftwerk Al-Madaya traf und kurz den Strom für wenige Kunden unterbrach. Die Koalition fing nach eigenen Angaben einen Marschflugkörper und eine Drohne Richtung Riad ab.\n\nIn Sanaa starben laut Houthi-Behörden sieben bis zehn Menschen bei saudischen Luftangriffen auf eine Hauptstraße und eine Tankstelle, die Houthis sprechen von 130 Luftangriffen in 24 Stunden. Seit dem Zusammenbruch der vierjährigen Waffenruhe im Juli eskaliert der Konflikt.\n\nMarktrelevant ist die Geografie: Saudi-Arabien leitet einen großen Teil seiner Exporte über die Ost-West-Pipeline nach Yanbu am Roten Meer um, um Hormus zu umgehen (zuletzt rund 5,8 Mio. b/d). Werden die Rotmeerhäfen tatsächlich angegriffen, wären beide Exportwege der Golfregion gleichzeitig gestört.",
+        "titel": "Houthis greifen Dschidda an – die Hormus-Umgehung wird zum Ziel",
+        "text": "Am Sonntag traf laut saudisch geführter Koalition eine Houthi-Drohne die Flüssiggasanlage von Khazeen Gas in Dschidda, eine Tochter der National Gas and Industrialization Company. Verletzte wurden nicht gemeldet, die Houthis haben den Angriff zunächst nicht reklamiert; die Koalition kündigt eine harte Antwort an. Nur Stunden zuvor hatte Houthi-Sprecher Saree Reedereien und Beschäftigte aufgefordert, Dschidda und alle saudischen Rotmeerhäfen zu verlassen – Vergeltung für saudische Schläge auf den Ölhafen Ras Isa.\n\nIn Sanaa starben laut Houthi-Behörden sieben bis zehn Menschen bei saudischen Luftangriffen auf eine Hauptstraße und eine Tankstelle, die Houthis sprechen von 130 Luftangriffen in 24 Stunden. Seit dem Zusammenbruch der vierjährigen Waffenruhe im Juli eskaliert der Konflikt.\n\nMarktrelevant ist die Geografie: Saudi-Arabien leitet einen großen Teil seiner Exporte über die Ost-West-Pipeline nach Yanbu am Roten Meer um, um Hormus zu umgehen (zuletzt rund 5,8 Mio. b/d). Weiten sich die Angriffe auf Yanbu und die Ölterminals aus, wären beide Exportwege der Golfregion gleichzeitig gestört.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -7751,9 +7759,9 @@
             "warum": "Reedereien dürften saudische Häfen meiden, Umwege und Versicherungsprämien verteuern Transporte."
           }
         ],
-        "quelle": "The Defense Post",
-        "url": "https://thedefensepost.com/2026/12/19/houthis-declare-jeddah-saudi-red-sea-ports-targets-urge-evacuation/",
-        "zeit": "20.12., 02:08"
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
+        "zeit": "20.12., 10:24"
       },
       {
         "tag": "Unternehmen",
@@ -7928,7 +7936,7 @@
     ]
   },
   "energie": {
-    "stand": "20.12. 05:13",
+    "stand": "20.12. 15:03",
     "oel": {
       "lage": "Brent schloss am Freitag bei 90,01 $ und gewann in der Woche rund 6 %, WTI bei 81,25 $ (+5 %), nachdem Iran binnen eines Tages mindestens acht Tanker traf. Am Wochenende meldeten die Revolutionsgarden vier weitere Tankerexplosionen und die Houthis bedrohen Saudi-Arabiens Rotmeerhäfen – zum Handelsstart am Montag steigt damit das Risiko für beide Exportwege der Golfregion.",
       "foerderung": [
@@ -8222,6 +8230,19 @@
     ],
     "news": [
       {
+        "tag": "Gas",
+        "titel": "Houthi-Drohne trifft Flüssiggasanlage von Khazeen Gas in Dschidda – erster Angriff nach der Drohung gegen saudische Rotmeerhäfen",
+        "warum": "Nur Stunden nach der Drohung setzen die Houthis sie um; die Koalition kündigt eine harte Antwort an. Damit steigt das Risiko für Saudi-Arabiens Rotmeer-Exportroute, über die das Königreich Hormus umgeht.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
+        "zeit": "20.12., 10:24",
+        "medien": [
+          "Al Jazeera",
+          "AFP",
+          "Reuters"
+        ]
+      },
+      {
         "tag": "Öl",
         "titel": "Houthis erklären Dschidda und alle saudischen Rotmeerhäfen zu Zielen – Beschäftigte und Reedereien sollen abziehen",
         "warum": "Vergeltung für saudische Angriffe auf den Ölhafen Ras Isa; damit gerät auch die Ausweichroute für Golföl über die Ost-West-Pipeline zum Roten Meer ins Visier.",
@@ -8295,19 +8316,6 @@
           "Handelsblatt",
           "dpa",
           "Stuttgarter Zeitung"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "Rekord im Tankerkrieg: Iran trifft acht Öltanker an einem Tag, vor allem auf omanischer Seite",
-        "warum": "Ausweichrouten im Golf werden unsicher, Frachtraten und Kriegsrisikoprämien steigen.",
-        "quelle": "Japan Times",
-        "url": "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
-        "zeit": "18.12.",
-        "medien": [
-          "Japan Times",
-          "Reuters",
-          "Al Jazeera"
         ]
       }
     ]
