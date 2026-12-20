@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "20.12.2026, 05:13 Uhr",
+  "aktualisiert": "20.12.2026, 09:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -3211,18 +3211,69 @@
           "naechste": [
             {
               "datum": "So 20.12.",
+              "zeit": "19:00",
+              "heim": "Green Bay Packers",
+              "gast": "Miami Dolphins",
+              "info": "Week 15"
+            },
+            {
+              "datum": "So 20.12.",
+              "zeit": "19:00",
+              "heim": "Tennessee Titans",
+              "gast": "Indianapolis Colts",
+              "info": "Week 15"
+            },
+            {
+              "datum": "So 20.12.",
+              "zeit": "19:00",
               "heim": "Pittsburgh Steelers",
               "gast": "Baltimore Ravens",
               "info": "Week 15"
             },
             {
               "datum": "So 20.12.",
-              "heim": "Green Bay Packers",
-              "gast": "Miami Dolphins",
+              "zeit": "19:00",
+              "heim": "Tampa Bay Buccaneers",
+              "gast": "New Orleans Saints",
               "info": "Week 15"
+            },
+            {
+              "datum": "So 20.12.",
+              "zeit": "19:00",
+              "heim": "Washington Commanders",
+              "gast": "Atlanta Falcons",
+              "info": "Week 15"
+            },
+            {
+              "datum": "So 20.12.",
+              "zeit": "19:00",
+              "heim": "Carolina Panthers",
+              "gast": "Cincinnati Bengals",
+              "info": "Week 15"
+            },
+            {
+              "datum": "So 20.12.",
+              "zeit": "19:00",
+              "heim": "Houston Texans",
+              "gast": "Jacksonville Jaguars",
+              "info": "Week 15"
+            },
+            {
+              "datum": "Mo 21.12.",
+              "zeit": "02:20",
+              "heim": "Minnesota Vikings",
+              "gast": "Detroit Lions",
+              "info": "Week 15, Sunday Night"
             }
           ],
           "letzte": [
+            {
+              "datum": "So 20.12.",
+              "heim": "Buffalo Bills",
+              "gast": "Chicago Bears",
+              "ergebnis": "34:28",
+              "info": "Week 15, Bills sichern AFC East"
+            },
             {
               "datum": "Sa 19.12.",
               "heim": "Philadelphia Eagles",
@@ -3271,16 +3322,8 @@
               "gast": "Tampa Bay Buccaneers",
               "ergebnis": "32:33",
               "info": "Week 14"
-            },
-            {
-              "datum": "So 13.12.",
-              "heim": "Cincinnati Bengals",
-              "gast": "Kansas City Chiefs",
-              "ergebnis": "30:20",
-              "info": "Week 14"
             }
-          ],
-          "hinweis": "Bills – Bears (Samstagabend) wird nach belegtem Endstand im nächsten Lauf nachgetragen."
+          ]
         }
       },
       {
@@ -3450,6 +3493,12 @@
           "naechste": [],
           "letzte": [
             {
+              "datum": "So 20.12.",
+              "heim": "Nuggets",
+              "gast": "Lakers",
+              "ergebnis": "106:114"
+            },
+            {
               "datum": "Sa 19.12.",
               "heim": "Wizards",
               "gast": "Knicks",
@@ -3490,15 +3539,9 @@
               "heim": "Raptors",
               "gast": "Spurs",
               "ergebnis": "93:106"
-            },
-            {
-              "datum": "Mi 16.12.",
-              "heim": "Magic",
-              "gast": "Cavaliers",
-              "ergebnis": "112:130"
             }
           ],
-          "hinweis": "Ergebnisse der Nacht zum Sonntag (u. a. Nuggets – Lakers, Mavericks – Bulls, Hawks – Magic, Hornets – Trail Blazers) und die nächsten Ansetzungen folgen im nächsten Lauf."
+          "hinweis": "Weitere Ergebnisse der Nacht zum Sonntag (Mavericks – Bulls, Hawks – Magic, Hornets – Trail Blazers) sind noch nicht mit Endstand belegt und folgen im nächsten Lauf; Ansetzungen ebenso."
         }
       },
       {
@@ -3650,57 +3693,58 @@
           "naechste": [],
           "letzte": [
             {
-              "datum": "Sa 19.12.",
-              "heim": "Devils",
-              "gast": "Bruins",
-              "ergebnis": "5:2"
+              "datum": "So 20.12.",
+              "heim": "Canucks",
+              "gast": "Sharks",
+              "ergebnis": "1:2"
             },
             {
-              "datum": "Sa 19.12.",
-              "heim": "Senators",
-              "gast": "Blackhawks",
+              "datum": "So 20.12.",
+              "heim": "Jets",
+              "gast": "Stars",
+              "ergebnis": "4:2"
+            },
+            {
+              "datum": "So 20.12.",
+              "heim": "Wild",
+              "gast": "Canadiens",
+              "ergebnis": "3:4",
+              "info": "OT"
+            },
+            {
+              "datum": "So 20.12.",
+              "heim": "Blue Jackets",
+              "gast": "Kings",
+              "ergebnis": "6:5",
+              "info": "SO"
+            },
+            {
+              "datum": "So 20.12.",
+              "heim": "Capitals",
+              "gast": "Blues",
+              "ergebnis": "2:5"
+            },
+            {
+              "datum": "So 20.12.",
+              "heim": "Maple Leafs",
+              "gast": "Lightning",
               "ergebnis": "1:5"
             },
             {
-              "datum": "Do 17.12.",
-              "heim": "Penguins",
-              "gast": "Kings",
-              "ergebnis": "2:3",
+              "datum": "So 20.12.",
+              "heim": "Oilers",
+              "gast": "Mammoth",
+              "ergebnis": "3:2",
               "info": "OT"
             },
             {
-              "datum": "Mi 16.12.",
-              "heim": "Avalanche",
-              "gast": "Islanders",
-              "ergebnis": "5:3"
-            },
-            {
-              "datum": "Mi 16.12.",
-              "heim": "Wild",
-              "gast": "Maple Leafs",
-              "ergebnis": "3:2"
-            },
-            {
-              "datum": "Mi 16.12.",
-              "heim": "Bruins",
-              "gast": "Panthers",
-              "ergebnis": "4:3",
-              "info": "OT"
-            },
-            {
-              "datum": "Mi 16.12.",
-              "heim": "Devils",
-              "gast": "Rangers",
-              "ergebnis": "2:3"
-            },
-            {
-              "datum": "Mi 16.12.",
-              "heim": "Penguins",
-              "gast": "Lightning",
-              "ergebnis": "6:2"
+              "datum": "So 20.12.",
+              "heim": "Panthers",
+              "gast": "Flames",
+              "ergebnis": "4:1"
             }
           ],
-          "hinweis": "Weitere Ergebnisse der Nacht (u. a. Maple Leafs – Lightning, Oilers – Mammoth) und die nächsten Ansetzungen folgen im nächsten Lauf."
+          "hinweis": "Ansetzungen der kommenden Tage folgen im nächsten Lauf."
         }
       },
       {
@@ -7565,7 +7609,7 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, libanesisches Gesundheitsministerium, Houthi-Behörden laut AFP/Reuters; Stand 20.12.2026"
   },
   "briefing": {
-    "stand": "20.12., 05:13 Uhr",
+    "stand": "20.12., 09:03 Uhr",
     "saetze": [
       {
         "tag": "Konflikte",
@@ -7581,7 +7625,7 @@
       },
       {
         "tag": "Unternehmen",
-        "text": "Anthropic wird heute, Montag, vor Handelsbeginn in den Nasdaq-100 aufgenommen; nach dem Sprung über 2 Billionen Dollar Börsenwert schätzt JPMorgan die Indexkäufe auf rund 18,7 Mrd. Dollar – Umschichtungen zulasten anderer Schwergewichte möglich.",
+        "text": "Anthropic wird morgen, Montag, vor Handelsbeginn in den Nasdaq-100 aufgenommen; nach dem Sprung über 2 Billionen Dollar Börsenwert schätzt JPMorgan die Indexkäufe auf rund 18,7 Mrd. Dollar – Umschichtungen zulasten anderer Schwergewichte möglich.",
         "quelle": "Quartz",
         "url": "https://qz.com/anthropic-stock-2-trillion-market-cap-121826"
       },
