@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "21.12.2026, 18:03 Uhr",
+  "aktualisiert": "21.12.2026, 20:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -616,8 +616,30 @@
       ]
     },
     "deals": {
-      "stand": "Stand 21.12., 12:03 Uhr",
+      "stand": "Stand 21.12., 20:03 Uhr",
       "deals": [
+        {
+          "art": "Übernahme",
+          "status": "angekuendigt",
+          "datum": "21.12.",
+          "kaeufer": "Capital One",
+          "ziel": "Cars.com",
+          "volumen": "rund 993 Mio. $",
+          "konditionen": "17 $ je Aktie in bar, 33 % über dem Schlusskurs vom Freitag; Verwaltungsrat einstimmig dafür, Übernahmeangebot an die Aktionäre, Abschluss im 1. Quartal 2027 erwartet.",
+          "wirkung": "Cars.com-Aktie springt um gut 30 % an den Angebotspreis; Capital One baut sein Autokreditgeschäft mit Zugang zu über 24 Mio. monatlichen Nutzern aus – Druck auf Konkurrenten wie CarGurus.",
+          "aktien": [
+            {
+              "name": "Capital One",
+              "symbol": "NYSE:COF"
+            },
+            {
+              "name": "Cars.com",
+              "symbol": "NYSE:CARS"
+            }
+          ],
+          "quelle": "Capital One (Pflichtmitteilung 8-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm"
+        },
         {
           "art": "Übernahme",
           "status": "verhandlung",
@@ -7666,7 +7688,7 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, libanesisches Gesundheitsministerium, Houthi-Behörden laut AFP/Reuters; Stand 20.12.2026"
   },
   "briefing": {
-    "stand": "21.12., 18:03 Uhr",
+    "stand": "21.12., 20:03 Uhr",
     "saetze": [
       {
         "tag": "Konflikte",
