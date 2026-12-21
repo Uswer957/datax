@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "21.12.2026, 12:03 Uhr",
+  "aktualisiert": "21.12.2026, 15:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -12,6 +12,17 @@
         "medien": [
           "dpa",
           "Reuters"
+        ]
+      },
+      {
+        "tag": "Tech",
+        "titel": "China droht vor der Abstimmung im Repräsentantenhaus mit „entschlossenen Maßnahmen“ gegen die US-Chipgesetze",
+        "warum": "Peking wirft Washington Missbrauch von Exportkontrollen vor; das Haus stimmt am Montagabend US-Zeit (Nacht zum Dienstag in Berlin) mit Zwei-Drittel-Hürde ab – Gegenmaßnahmen etwa bei Seltenen Erden wären ein Risiko für Chip- und Autowerte.",
+        "quelle": "AFP",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/21/china-vows-resolute-measures-in-response-to-us-chip-legislation",
+        "zeit": "21.12., 09:16",
+        "medien": [
+          "AFP"
         ]
       },
       {
@@ -90,19 +101,6 @@
           "Reuters",
           "Bloomberg",
           "CNBC"
-        ]
-      },
-      {
-        "tag": "Energie",
-        "titel": "Revolutionsgarden: Vier weitere Tanker an einem Tag bei Hormus explodiert – zwei auf Minen, zwei beim Umladen von Rohöl",
-        "warum": "Mögliche Ölpreis-Reaktion zum Wochenstart: Brent hatte die Woche schon mit +6 % bei 90 $ beendet.",
-        "quelle": "The Defense Post",
-        "url": "https://thedefensepost.com/2026/12/19/irans-guards-say-four-more-tankers-exploded-in-hormuz-in-one-day/",
-        "zeit": "20.12., 02:08",
-        "medien": [
-          "AFP",
-          "Reuters",
-          "Tasnim"
         ]
       }
     ],
@@ -6769,7 +6767,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 21.12., 09:03 Uhr",
+    "stand": "Stand 21.12., 15:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7003,8 +7001,20 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Iran fordert die US-Seeblockade mit der schwersten Angriffsserie des Krieges heraus: Nach acht getroffenen Tankern an einem Tag meldete UKMTO in der Nacht zum 21.12. zwei weitere Treffer in Hormus, am 20.12. traf eine Drohne zwei Tanker vor Basra. Der Verkehr durch die Meerenge liegt rund 80 % unter Vorkriegsniveau; im Iran selbst zwingt die Gasknappheit die Regierung zu landesweiten Behördenschließungen.",
+        "lage": "Iran fordert die US-Seeblockade mit der schwersten Angriffsserie des Krieges heraus: Nach acht getroffenen Tankern an einem Tag meldete UKMTO in der Nacht zum 21.12. zwei weitere Treffer in Hormus, am Mittag einen Tanker vor Omans Hafen Sohar, am 20.12. traf eine Drohne zwei Tanker vor Basra. Der Verkehr durch die Meerenge liegt rund 80 % unter Vorkriegsniveau; im Iran selbst zwingt die Gasknappheit die Regierung zu landesweiten Behördenschließungen.",
         "meldungen": [
+          {
+            "tag": "Iran",
+            "titel": "Wieder ein Tanker getroffen – diesmal außerhalb der Meerenge, acht Seemeilen nördlich von Sohar (Oman)",
+            "warum": "UKMTO meldet den Treffer durch ein unbekanntes Geschoss um 10:55 Uhr; Irans Außenamtssprecher Baghaei kündigte am selben Tag eine weitere Eskalation in Hormus an.",
+            "quelle": "Middle East Eye",
+            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-struck-projectile-north-omans-sohar",
+            "zeit": "21.12., 13:17",
+            "medien": [
+              "Reuters",
+              "Al Jazeera"
+            ]
+          },
           {
             "tag": "Iran",
             "titel": "UKMTO: Zwei weitere Schiffe in der Straße von Hormus von Geschossen getroffen – Massengutfrachter und Tanker in Brand",
@@ -7056,18 +7066,6 @@
               "AFP",
               "Reuters",
               "Tasnim"
-            ]
-          },
-          {
-            "tag": "Hormus",
-            "titel": "Revolutionsgarden: Vier Tanker nach Explosionen beim Umladen in der Straße von Hormus in Brand – Reuters kann die Angaben nicht prüfen",
-            "warum": "Die Angriffsserie reißt auch am Wochenende nicht ab und erhöht das Risiko eines weiteren Ölpreissprungs zum Handelsstart am Montag.",
-            "quelle": "Irish Times",
-            "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/",
-            "zeit": "19.12., 17:16",
-            "medien": [
-              "Irish Times",
-              "Reuters"
             ]
           }
         ]
@@ -7667,11 +7665,11 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, libanesisches Gesundheitsministerium, Houthi-Behörden laut AFP/Reuters; Stand 20.12.2026"
   },
   "briefing": {
-    "stand": "21.12., 12:03 Uhr",
+    "stand": "21.12., 15:03 Uhr",
     "saetze": [
       {
         "tag": "Konflikte",
-        "text": "Kein Ende der Tankerangriffe: UKMTO meldet zwei weitere von Geschossen getroffene Schiffe in Hormus, am Sonntag traf eine Drohne zwei Tanker vor Iraks Exporthafen Basra – Brent gibt mittags trotzdem um 1 % auf 89,7 $ nach, TTF-Gas fällt um 4,4 % auf 68,53 €/MWh.",
+        "text": "Kein Ende der Tankerangriffe: Nach zwei Treffern in Hormus in der Nacht traf mittags ein Geschoss einen Tanker vor Omans Hafen Sohar, Iran kündigt weitere Eskalation an – Brent notierte mittags trotzdem 1 % leichter bei 89,7 $, TTF-Gas fiel um 4,4 % auf 68,53 €/MWh.",
         "quelle": "Reuters",
         "url": "https://business-standard.com/amp/world-news/two-vessels-struck-by-projectiles-in-strait-of-hormuz-says-ukmto-126122100057_1.html"
       },
@@ -7695,7 +7693,7 @@
       },
       {
         "tag": "Politik",
-        "text": "Der US-Senat hat einstimmig schärfere Exportkontrollen für KI-Chips und Fertigungsanlagen nach China und Iran beschlossen; das Repräsentantenhaus könnte schon heute abstimmen – Gegenwind für Nvidia mitten in der Huang-Affäre.",
+        "text": "Das US-Repräsentantenhaus stimmt in der Nacht zum Dienstag (Berliner Zeit) über die vom Senat einstimmig beschlossenen schärferen Exportkontrollen für KI-Chips ab; China droht vorab mit „entschlossenen Maßnahmen“ – Gegenwind für Nvidia und Chipausrüster.",
         "quelle": "Washington Post",
         "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/"
       }
@@ -7824,7 +7822,7 @@
       {
         "tag": "Politik",
         "titel": "Senat verschärft Chip-Exportkontrollen – Druck auf Nvidia wächst",
-        "text": "Der US-Senat hat am Samstag einstimmig ein Gesetzespaket verabschiedet, das Texte aus dem AI Overwatch Act, dem Chip Security Act und dem Match Act bündelt. Es soll den Export der leistungsfähigsten KI-Chips an Gegner wie China und Iran blockieren, den Verkauf von Chip-Fertigungsanlagen an Firmen aus diesen Ländern verbieten und Unternehmen verpflichten, den Verbleib ihrer Spitzenchips nachzuweisen. Die Inhalte waren zuvor Teil des gescheiterten Verteidigungsgesetzes. Das Repräsentantenhaus könnte laut TechCrunch bereits am Montag abstimmen.\n\nAuslöser ist die Affäre um Nvidia-Chef Jensen Huang und eine mutmaßliche chinesische Spionin, die Chinas Zugang zu US-Chips erneut ins Zentrum gerückt hat. Abgeordnete versuchen weiter, Finanzminister Bessent zu einer Aussage zur „Nvidia-Saga“ zu bewegen. Laut Citi stehen Halbleiter unter den KI-Werten derzeit am stärksten unter Druck, obwohl Nvidia in der Vorwoche rund 10 % zulegte.\n\nAußenpolitisch bleibt Trumps Kurs gegenüber Asien im Fokus: Er will Kim Jong Un 2027 treffen und droht Südkorea mit dem Abzug von 28.500 Soldaten ohne Handelsdeal.",
+        "text": "Der US-Senat hat am Samstag einstimmig ein Gesetzespaket verabschiedet, das Texte aus dem AI Overwatch Act, dem Chip Security Act und dem Match Act bündelt. Es soll den Export der leistungsfähigsten KI-Chips an Gegner wie China und Iran blockieren, den Verkauf von Chip-Fertigungsanlagen an Firmen aus diesen Ländern verbieten und Unternehmen verpflichten, den Verbleib ihrer Spitzenchips nachzuweisen. Die Inhalte waren zuvor Teil des gescheiterten Verteidigungsgesetzes. Das Repräsentantenhaus könnte laut TechCrunch bereits am Montag abstimmen.\n\nAuslöser ist die Affäre um Nvidia-Chef Jensen Huang und eine mutmaßliche chinesische Spionin, die Chinas Zugang zu US-Chips erneut ins Zentrum gerückt hat. Abgeordnete versuchen weiter, Finanzminister Bessent zu einer Aussage zur „Nvidia-Saga“ zu bewegen. Laut Citi stehen Halbleiter unter den KI-Werten derzeit am stärksten unter Druck, obwohl Nvidia in der Vorwoche rund 10 % zulegte.\n\nAußenpolitisch bleibt Trumps Kurs gegenüber Asien im Fokus: Er will Kim Jong Un 2027 treffen und droht Südkorea mit dem Abzug von 28.500 Soldaten ohne Handelsdeal.\n\nAm Montag legte Peking nach: Außenamtssprecher Guo Jiakun kündigte „entschlossene Maßnahmen“ an und warf den USA vor, das Konzept der nationalen Sicherheit zu überdehnen. Das Repräsentantenhaus will das Paket am Montagabend US-Zeit im beschleunigten Verfahren (Zwei-Drittel-Mehrheit) beschließen.",
         "wirkung": [
           {
             "markt": "Nvidia",
