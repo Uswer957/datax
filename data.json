@@ -1,17 +1,30 @@
 {
-  "aktualisiert": "21.12.2026, 09:03 Uhr",
+  "aktualisiert": "21.12.2026, 12:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
         "tag": "Märkte",
-        "titel": "Dax startet freundlich in die Weihnachtswoche: +0,4 % auf rund 25.590 Punkte – Tech-Werte wie SAP und Infineon gefragt",
-        "warum": "Nach +1,2 % am Freitag und Rekorden an der Wall Street (S&P 500 7.301) setzt der Markt auf eine Jahresendrally, im Blick bleiben PCE-Daten am Mittwoch und die IG-Metall-Entscheidung zu VW-Warnstreiks.",
+        "titel": "Weihnachtsrally nimmt Form an: Dax mittags +0,9 % auf rund 25.690 Punkte – MTU erholt sich um 7 %, Salzgitter +7,8 %",
+        "warum": "Gewinne in Asien und stabilere KI-Werte tragen den Markt; MTU holt einen Teil des Melrose-Einbruchs vom Freitag auf, Thyssenkrupp zieht wegen des Bieterkampfs um TK Elevator an, im Blick bleiben die PCE-Daten am Mittwoch.",
         "quelle": "dpa-AFX",
-        "url": "https://www.wallstreet-online.de/nachricht/21867852-aktien-frankfurt-eroeffnung-dax-hoeher-erwartet-ki-comeback-laesst-weihnachtsrally-aufleben",
-        "zeit": "21.12., 08:11",
+        "url": "https://www.ariva.de/news/aktien-frankfurt-weihnachtsrally-nimmt-form-an-12248119",
+        "zeit": "21.12., 11:32",
         "medien": [
           "dpa",
           "Reuters"
+        ]
+      },
+      {
+        "tag": "Unternehmen",
+        "titel": "Russland stoppt Import von Zuckerrübensaatgut – KWS Saat senkt Prognose, Aktie bricht um bis zu 13 % ein",
+        "warum": "Das organische Umsatzwachstum soll nur noch 2 bis 4 % statt 3 bis 5 % betragen, die EBITDA-Marge von 19 bis 20 % wird wohl verfehlt; dazu kommen rund 13 Mio. € Abschreibungen auf russische Anlagen – ein Beispiel, wie Moskau westliche Agrarfirmen unter Druck setzt.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/importstopp-russland-stoppt-import-von-zuckerruebensaat-kws-senkt-prognose/100279393.html",
+        "zeit": "21.12., 11:06",
+        "medien": [
+          "Handelsblatt",
+          "Reuters",
+          "dpa"
         ]
       },
       {
@@ -90,18 +103,6 @@
           "AFP",
           "Reuters",
           "Tasnim"
-        ]
-      },
-      {
-        "tag": "Konjunktur",
-        "titel": "Kurze Börsenwoche: PCE-Kernrate soll im November nur um 0,2 % steigen – BIP Q3 dürfte bei 4,3 % bestätigt werden",
-        "warum": "Der Mittwoch bündelt PCE, BIP, Auftragseingänge und Neubauverkäufe; Wall Street schließt Heiligabend früher und bleibt am 25.12. zu.",
-        "quelle": "Trading Economics",
-        "url": "https://tradingeconomics.com/articles/12182026183700.htm",
-        "zeit": "18.12., 19:37",
-        "medien": [
-          "Trading Economics",
-          "Reuters"
         ]
       }
     ],
@@ -617,7 +618,7 @@
       ]
     },
     "deals": {
-      "stand": "Stand 20.12., 05:13 Uhr",
+      "stand": "Stand 21.12., 12:03 Uhr",
       "deals": [
         {
           "art": "Übernahme",
@@ -666,12 +667,12 @@
         {
           "art": "Übernahme",
           "status": "verhandlung",
-          "datum": "18.12.",
+          "datum": "21.12.",
           "kaeufer": "Advent / Bain Capital (MTU prüft Gegengebot)",
           "ziel": "Melrose Industries",
           "volumen": "rund 8,8 Mrd. £ (ca. 11,3 Mrd. $)",
           "konditionen": "Bedingtes Angebot der Finanzinvestoren über bis zu 705,4 Pence je Aktie inkl. 5,4 Pence Dividende, gut 31 % Aufschlag; Melrose ist geneigt anzunehmen. Festes Angebot bis 6. Januar. MTU Aero Engines prüft laut eigener Bestätigung ein Gegenangebot, eventuell mit Finanzpartner.",
-          "wirkung": "MTU fiel um 8,8 % (schwächster DAX-Wert), Melrose stieg auf rund 703 Pence; ein Bieterkampf würde den Preis für Europas Triebwerkszulieferer treiben.",
+          "wirkung": "MTU fiel am Freitag um 8,8 % und holte am Montag rund 7 % wieder auf; Melrose notiert nahe dem Angebotspreis, ein Bieterkampf würde den Preis für Europas Triebwerkszulieferer treiben.",
           "aktien": [
             {
               "name": "Melrose Industries",
@@ -684,6 +685,28 @@
           ],
           "quelle": "Bloomberg",
           "url": "https://www.investing.com/news/stock-market-news/mtu-aero-engines-weighs-rival-bid-for-melrose-industries-bloomberg-reports-5095312"
+        },
+        {
+          "art": "Abspaltung",
+          "status": "verhandlung",
+          "datum": "21.12.",
+          "kaeufer": "Diehl, Blackstone, CVC, EQT, PAI, I Squared (Interessenten)",
+          "ziel": "TK Elevator (Europa-Geschäft)",
+          "volumen": "rund 5 Mrd. €",
+          "konditionen": "Kone muss für die Kartellfreigabe der im April vereinbarten 29-Mrd.-€-Übernahme von TK Elevator das Europageschäft abgeben; laut Financial Times bietet auch die Nürnberger Familie Diehl mit.",
+          "wirkung": "Thyssenkrupp (noch an TKE beteiligt) stieg am Montag um rund 1,9 %; ein Bieterwettstreit würde den Erlös und damit die Kone-Finanzierung stützen.",
+          "aktien": [
+            {
+              "name": "Kone",
+              "symbol": "OMXHEX:KNEBV"
+            },
+            {
+              "name": "Thyssenkrupp",
+              "symbol": "XETR:TKA"
+            }
+          ],
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/aufzughersteller-diehl-offenbar-an-europa-geschaeft-von-tk-elevator-interessiert/100279140.html"
         },
         {
           "art": "Vertrag",
@@ -856,32 +879,6 @@
           ],
           "quelle": "MT Newswires (via MarketScreener)",
           "url": "https://www.marketscreener.com/news/theon-shares-gain-as-safran-moves-to-buy-majority-stake-ce7851dddb8fff22"
-        },
-        {
-          "art": "Vertrag",
-          "status": "angekuendigt",
-          "datum": "02.12.",
-          "kaeufer": "Snowflake",
-          "ziel": "Microsoft",
-          "volumen": "mehrere Mrd. $",
-          "konditionen": "Ausgeweitete Azure-Ausgabenverpflichtung über rund fünf Jahre, dazu kommen Oracle und Nebius als Cloud-Partner; vorgestellt mit den Q3-Zahlen (Produktumsatz +45 % auf 1,68 Mrd. $).",
-          "wirkung": "Snowflake nachbörslich rund +7 bis +8 %; stützt Cloud-Anbieter und KI-Datenwerte, während Salesforce und klassische Anwendungssoftware unter Druck stehen.",
-          "aktien": [
-            {
-              "name": "Snowflake",
-              "symbol": "NYSE:SNOW"
-            },
-            {
-              "name": "Microsoft",
-              "symbol": "NASDAQ:MSFT"
-            },
-            {
-              "name": "Oracle",
-              "symbol": "NYSE:ORCL"
-            }
-          ],
-          "quelle": "MarketBeat / Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-snow-said-q3-earnings-011257404.html"
         }
       ]
     }
@@ -7670,11 +7667,11 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, libanesisches Gesundheitsministerium, Houthi-Behörden laut AFP/Reuters; Stand 20.12.2026"
   },
   "briefing": {
-    "stand": "21.12., 09:03 Uhr",
+    "stand": "21.12., 12:03 Uhr",
     "saetze": [
       {
         "tag": "Konflikte",
-        "text": "Kein Ende der Tankerangriffe: UKMTO meldet zwei weitere von Geschossen getroffene Schiffe in Hormus, am Sonntag traf eine Drohne zwei Tanker vor Iraks Exporthafen Basra – Brent hält sich über 90 $, während TTF-Gas um 4,4 % auf 68,53 €/MWh fällt.",
+        "text": "Kein Ende der Tankerangriffe: UKMTO meldet zwei weitere von Geschossen getroffene Schiffe in Hormus, am Sonntag traf eine Drohne zwei Tanker vor Iraks Exporthafen Basra – Brent gibt mittags trotzdem um 1 % auf 89,7 $ nach, TTF-Gas fällt um 4,4 % auf 68,53 €/MWh.",
         "quelle": "Reuters",
         "url": "https://business-standard.com/amp/world-news/two-vessels-struck-by-projectiles-in-strait-of-hormuz-says-ukmto-126122100057_1.html"
       },
@@ -7767,7 +7764,7 @@
       {
         "tag": "Unternehmen",
         "titel": "Anthropic heute im Nasdaq-100 – MTU im Bieterpoker um Melrose",
-        "text": "Anthropic wird heute vor Handelsbeginn in den Nasdaq-100 aufgenommen und damit Teil des 467 Mrd. $ schweren Invesco QQQ. Am selben Tag nimmt FTSE Russell den Titel in fünf globale Indizes auf, darunter den FTSE All-World – damit muss auch der Vanguard Total World Stock ETF kaufen. Möglich macht das Nasdaqs seit Mai geltende Schnellaufnahme-Regel nach 15 Handelstagen; S&P hält für den S&P 500 an einer zwölfmonatigen Wartefrist fest. Finanzbeamte aus fünf US-Bundesstaaten hatten die schnelle Aufnahme kritisiert. JPMorgan schätzt die Indexkäufe auf rund 18,7 Mrd. $; die Aktie hat sich seit dem Börsengang am 19. November in vier Wochen etwa verdoppelt.\n\nAnalysten warnen vor einem „Index-Effekt“ mit Gegenbewegung: Wer auf die Aufnahme spekuliert hat, könnte am Tag der Aufnahme verkaufen – Tesla fiel nach seiner S&P-500-Aufnahme im Dezember 2020 zunächst deutlich.\n\nIn Frankfurt bleibt MTU Aero Engines im Fokus: Der Triebwerksbauer prüft ein Gegengebot für den britischen Zulieferer Melrose, für den Advent und Bain bereits bis zu 705,4 Pence je Aktie (rund 8,8 Mrd. £) bieten; die Aktie fiel am Freitag um 8,8 %. Frist für ein festes Angebot ist der 6. Januar.",
+        "text": "Anthropic wird heute vor Handelsbeginn in den Nasdaq-100 aufgenommen und damit Teil des 467 Mrd. $ schweren Invesco QQQ. Am selben Tag nimmt FTSE Russell den Titel in fünf globale Indizes auf, darunter den FTSE All-World – damit muss auch der Vanguard Total World Stock ETF kaufen. Möglich macht das Nasdaqs seit Mai geltende Schnellaufnahme-Regel nach 15 Handelstagen; S&P hält für den S&P 500 an einer zwölfmonatigen Wartefrist fest. Finanzbeamte aus fünf US-Bundesstaaten hatten die schnelle Aufnahme kritisiert. JPMorgan schätzt die Indexkäufe auf rund 18,7 Mrd. $; die Aktie hat sich seit dem Börsengang am 19. November in vier Wochen etwa verdoppelt.\n\nAnalysten warnen vor einem „Index-Effekt“ mit Gegenbewegung: Wer auf die Aufnahme spekuliert hat, könnte am Tag der Aufnahme verkaufen – Tesla fiel nach seiner S&P-500-Aufnahme im Dezember 2020 zunächst deutlich.\n\nIn Frankfurt bleibt MTU Aero Engines im Fokus: Der Triebwerksbauer prüft ein Gegengebot für den britischen Zulieferer Melrose, für den Advent und Bain bereits bis zu 705,4 Pence je Aktie (rund 8,8 Mrd. £) bieten; die Aktie fiel am Freitag um 8,8 % und erholte sich am Montagmittag um gut 7 %. Frist für ein festes Angebot ist der 6. Januar.",
         "wirkung": [
           {
             "markt": "Anthropic",
@@ -7931,9 +7928,9 @@
     ]
   },
   "energie": {
-    "stand": "21.12. 09:03",
+    "stand": "21.12. 12:03",
     "oel": {
-      "lage": "Brent stieg im frühen Montagshandel um 0,6 bis 0,8 % auf rund 90,6 bis 90,8 $ und liegt seit Jahresbeginn 49 % im Plus, WTI bei 81,7 $; Treiber sind neue Tankerangriffe in Hormus und vor Basra sowie Houthi-Schläge auf Saudi-Arabiens Rotmeerhäfen. Dagegen steht die IEA-Prognose eines Überangebots von rund 2,5 Mio. b/d im Jahr 2027 – Fonds haben ihre Wetten auf steigende Preise binnen einer Woche dennoch mehr als verdreifacht.",
+      "lage": "Brent gab am Montagmittag nach der Vorwochenrallye um rund 1 % auf 89,66 $ (Februar) nach, nachdem es im frühen Handel noch bis 90,8 $ gestiegen war; seit Jahresbeginn liegt es knapp 50 % im Plus. Treiber bleiben die Tankerangriffe in Hormus und vor Basra sowie die Houthi-Schläge auf Saudi-Arabiens Rotmeerhäfen, dagegen steht die IEA-Prognose eines Überangebots von rund 2,5 Mio. b/d für 2027.",
       "foerderung": [
         {
           "land": "USA",
@@ -8041,7 +8038,7 @@
       }
     },
     "gas": {
-      "lage": "TTF stieg am Donnerstag um rund 5 % auf knapp 70 €/MWh (17.12.), weil die Tankerangriffe am Golf das Risiko für katarisches LNG erhöhen. EU-Speicher sind nur zu rund 56,8 % gefüllt (Deutschland knapp 45 %), so wenig wie seit Beginn der Aufzeichnungen nicht zu dieser Jahreszeit; Rekord-LNG-Importe aus den USA dämpfen den Druck.",
+      "lage": "TTF fiel zum Wochenstart um 4,4 % auf 68,53 €/MWh, nachdem der Januar-Kontrakt am Freitag noch über 70 € geschlossen hatte. EU-Speicher sind nur zu rund 56,8 % gefüllt (Deutschland knapp 45 %), so wenig wie nie zu dieser Jahreszeit; Rekord-LNG-Importe aus den USA dämpfen den Druck, die Angriffe am Golf halten das Risiko für katarisches LNG hoch.",
       "ttf": {
         "wert": 68.53,
         "datum": "21.12.",
