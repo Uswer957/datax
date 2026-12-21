@@ -1,7 +1,31 @@
 {
-  "aktualisiert": "21.12.2026, 05:40 Uhr",
+  "aktualisiert": "21.12.2026, 09:03 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Märkte",
+        "titel": "Dax startet freundlich in die Weihnachtswoche: +0,4 % auf rund 25.590 Punkte – Tech-Werte wie SAP und Infineon gefragt",
+        "warum": "Nach +1,2 % am Freitag und Rekorden an der Wall Street (S&P 500 7.301) setzt der Markt auf eine Jahresendrally, im Blick bleiben PCE-Daten am Mittwoch und die IG-Metall-Entscheidung zu VW-Warnstreiks.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.wallstreet-online.de/nachricht/21867852-aktien-frankfurt-eroeffnung-dax-hoeher-erwartet-ki-comeback-laesst-weihnachtsrally-aufleben",
+        "zeit": "21.12., 08:11",
+        "medien": [
+          "dpa",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Energie",
+        "titel": "Gaspreis gibt deutlich nach: TTF fällt um 4,4 % auf 68,53 €/MWh – Januar-Kontrakt schloss Freitag noch über 70 €",
+        "warum": "Trotz Angriffen auf Tanker und saudische Gasanlagen entspannt sich der europäische Gasmarkt kurzfristig, was Strompreise und Industrie entlastet.",
+        "quelle": "ANSA",
+        "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/il-gas-scende-sotto-i-69-euro-sulla-piazza-ttf-di-amsterdam_ee31cefa-57fc-411d-b523-3828384e7a07.html",
+        "zeit": "21.12., 08:09",
+        "medien": [
+          "ANSA",
+          "Reuters"
+        ]
+      },
       {
         "tag": "Märkte",
         "titel": "Asiens Börsen legen vor PCE-Daten zu: Nikkei +1,5 %, Kospi +1 % – Brent steigt auf 90,77 $, Fed-Erhöhung im Januar zu 83 % eingepreist",
@@ -69,19 +93,6 @@
         ]
       },
       {
-        "tag": "Energie",
-        "titel": "Houthis erklären Dschidda und alle saudischen Rotmeerhäfen zu Zielen – Beschäftigte und Reedereien sollen abziehen",
-        "warum": "Bedroht die wichtigste Hormus-Umgehung über die saudische Ost-West-Pipeline nach Yanbu.",
-        "quelle": "The Defense Post",
-        "url": "https://thedefensepost.com/2026/12/19/houthis-declare-jeddah-saudi-red-sea-ports-targets-urge-evacuation/",
-        "zeit": "20.12., 02:08",
-        "medien": [
-          "AFP",
-          "Reuters",
-          "Gulf News"
-        ]
-      },
-      {
         "tag": "Konjunktur",
         "titel": "Kurze Börsenwoche: PCE-Kernrate soll im November nur um 0,2 % steigen – BIP Q3 dürfte bei 4,3 % bestätigt werden",
         "warum": "Der Mittwoch bündelt PCE, BIP, Auftragseingänge und Neubauverkäufe; Wall Street schließt Heiligabend früher und bleibt am 25.12. zu.",
@@ -91,19 +102,6 @@
         "medien": [
           "Trading Economics",
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Märkte",
-        "titel": "Wall Street mit bester Dreitagesserie seit April 2025: S&P 500 +1,5 % auf 7.301, Nasdaq +1,9 % – Micron −6,2 %, Nike −6,6 %",
-        "warum": "Starke Unternehmenszahlen und der große Verfall drehen die Woche ins Plus; Kreuzfahrtwerte legen nach Carnival um bis zu 7 % zu.",
-        "quelle": "AP",
-        "url": "https://www.thenewpulsefm.com/2026/12/18/20112/",
-        "zeit": "18.12., 23:32",
-        "medien": [
-          "AP",
-          "Reuters",
-          "CNBC"
         ]
       }
     ],
@@ -3110,13 +3108,6 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Mo 21.12.",
-              "zeit": "02:20",
-              "heim": "Minnesota Vikings",
-              "gast": "Detroit Lions",
-              "info": "Week 15, Sunday Night"
-            },
-            {
               "datum": "Di 22.12.",
               "zeit": "02:15",
               "heim": "Kansas City Chiefs",
@@ -3125,6 +3116,13 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "So 20.12.",
+              "heim": "Minnesota Vikings",
+              "gast": "Detroit Lions",
+              "ergebnis": "24:27",
+              "info": "Week 15, Sunday Night – Lions gleichauf mit den Bears an der NFC-North-Spitze"
+            },
             {
               "datum": "So 20.12.",
               "heim": "Los Angeles Rams",
@@ -3173,16 +3171,9 @@
               "gast": "Miami Dolphins",
               "ergebnis": "28:7",
               "info": "Week 15"
-            },
-            {
-              "datum": "So 20.12.",
-              "heim": "Tampa Bay Buccaneers",
-              "gast": "New Orleans Saints",
-              "ergebnis": "20:32",
-              "info": "Week 15"
             }
           ],
-          "hinweis": "Weitere Sonntagsergebnisse: Giants – Browns 21:13, Titans – Colts 20:14, Commanders – Falcons 21:22. Vikings – Lions (Sunday Night) folgt im nächsten Lauf."
+          "hinweis": "Weitere Sonntagsergebnisse: Giants – Browns 21:13, Titans – Colts 20:14, Commanders – Falcons 21:22."
         }
       },
       {
@@ -3351,37 +3342,79 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Mo 21.12.",
-              "zeit": "00:00",
-              "heim": "Cavaliers",
-              "gast": "Jazz"
+              "datum": "Di 22.12.",
+              "zeit": "01:00",
+              "heim": "Hornets",
+              "gast": "76ers"
             },
             {
-              "datum": "Mo 21.12.",
-              "zeit": "00:00",
-              "heim": "Heat",
+              "datum": "Di 22.12.",
+              "zeit": "01:00",
+              "heim": "Magic",
               "gast": "Kings"
             },
             {
-              "datum": "Mo 21.12.",
+              "datum": "Di 22.12.",
               "zeit": "01:00",
-              "heim": "Hawks",
-              "gast": "Thunder"
+              "heim": "Cavaliers",
+              "gast": "Knicks"
             },
             {
-              "datum": "Mo 21.12.",
-              "zeit": "01:00",
-              "heim": "Pelicans",
-              "gast": "Spurs"
+              "datum": "Di 22.12.",
+              "zeit": "01:30",
+              "heim": "Nets",
+              "gast": "Trail Blazers"
             },
             {
-              "datum": "Mo 21.12.",
+              "datum": "Di 22.12.",
+              "zeit": "01:30",
+              "heim": "Heat",
+              "gast": "Bulls"
+            },
+            {
+              "datum": "Di 22.12.",
               "zeit": "02:00",
-              "heim": "Celtics",
-              "gast": "Pistons"
+              "heim": "Pelicans",
+              "gast": "Grizzlies"
+            },
+            {
+              "datum": "Di 22.12.",
+              "zeit": "02:00",
+              "heim": "Timberwolves",
+              "gast": "Suns"
+            },
+            {
+              "datum": "Di 22.12.",
+              "zeit": "02:00",
+              "heim": "Spurs",
+              "gast": "Bucks"
             }
           ],
           "letzte": [
+            {
+              "datum": "So 20.12.",
+              "heim": "Celtics",
+              "gast": "Pistons",
+              "ergebnis": "118:115"
+            },
+            {
+              "datum": "So 20.12.",
+              "heim": "Hawks",
+              "gast": "Thunder",
+              "ergebnis": "110:120"
+            },
+            {
+              "datum": "So 20.12.",
+              "heim": "Heat",
+              "gast": "Kings",
+              "ergebnis": "119:107"
+            },
+            {
+              "datum": "So 20.12.",
+              "heim": "Cavaliers",
+              "gast": "Jazz",
+              "ergebnis": "119:115"
+            },
             {
               "datum": "So 20.12.",
               "heim": "Nets",
@@ -3405,33 +3438,9 @@
               "heim": "Nuggets",
               "gast": "Lakers",
               "ergebnis": "106:114"
-            },
-            {
-              "datum": "Sa 19.12.",
-              "heim": "Wizards",
-              "gast": "Knicks",
-              "ergebnis": "108:105"
-            },
-            {
-              "datum": "Sa 19.12.",
-              "heim": "Spurs",
-              "gast": "Bulls",
-              "ergebnis": "107:111"
-            },
-            {
-              "datum": "Sa 19.12.",
-              "heim": "Bucks",
-              "gast": "Suns",
-              "ergebnis": "113:119"
-            },
-            {
-              "datum": "Sa 19.12.",
-              "heim": "Pelicans",
-              "gast": "Kings",
-              "ergebnis": "112:123"
             }
           ],
-          "hinweis": "Spiele der Nacht zum Montag (u. a. Celtics – Pistons, Bucks – Warriors, Cavaliers – Jazz) folgen mit belegtem Endstand im nächsten Lauf."
+          "hinweis": "Pelicans – Spurs (Nacht zum Montag) folgt mit belegtem Endstand im nächsten Lauf. Später in der Nacht zum Dienstag: Lakers – Pacers (04:00), Clippers – Nuggets (04:30)."
         }
       },
       {
@@ -3580,7 +3589,50 @@
         ],
         "stand": "Osten 28.11.2026 (ESPN), Westen 23.11.2026",
         "spiele": {
-          "naechste": [],
+          "naechste": [
+            {
+              "datum": "Mo 21.12.",
+              "zeit": "20:00",
+              "heim": "Maple Leafs",
+              "gast": "Capitals"
+            },
+            {
+              "datum": "Di 22.12.",
+              "zeit": "01:00",
+              "heim": "Flyers",
+              "gast": "Blue Jackets"
+            },
+            {
+              "datum": "Di 22.12.",
+              "zeit": "03:00",
+              "heim": "Canucks",
+              "gast": "Mammoth"
+            },
+            {
+              "datum": "Mi 23.12.",
+              "zeit": "01:00",
+              "heim": "Lightning",
+              "gast": "Blues"
+            },
+            {
+              "datum": "Mi 23.12.",
+              "zeit": "01:00",
+              "heim": "Blue Jackets",
+              "gast": "Canadiens"
+            },
+            {
+              "datum": "Mi 23.12.",
+              "zeit": "02:00",
+              "heim": "Wild",
+              "gast": "Kings"
+            },
+            {
+              "datum": "Mi 23.12.",
+              "zeit": "03:30",
+              "heim": "Ducks",
+              "gast": "Golden Knights"
+            }
+          ],
           "letzte": [
             {
               "datum": "So 20.12.",
@@ -3635,7 +3687,7 @@
               "info": "OT"
             }
           ],
-          "hinweis": "Ansetzungen der kommenden Tage folgen im nächsten Lauf."
+          "hinweis": "Auswahl: national übertragene Spiele laut NHL; Weihnachtspause 24./25.12., weiter ab 26.12."
         }
       },
       {
@@ -6720,7 +6772,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 21.12., 05:40 Uhr",
+    "stand": "Stand 21.12., 09:03 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7618,11 +7670,11 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, libanesisches Gesundheitsministerium, Houthi-Behörden laut AFP/Reuters; Stand 20.12.2026"
   },
   "briefing": {
-    "stand": "21.12., 05:40 Uhr",
+    "stand": "21.12., 09:03 Uhr",
     "saetze": [
       {
         "tag": "Konflikte",
-        "text": "Kein Ende der Tankerangriffe: UKMTO meldet in der Nacht zwei weitere von Geschossen getroffene Schiffe in Hormus, am Sonntag traf eine Drohne zwei Tanker vor Iraks Exporthafen Basra – Brent steigt im frühen Handel um 0,8 % auf 90,77 $.",
+        "text": "Kein Ende der Tankerangriffe: UKMTO meldet zwei weitere von Geschossen getroffene Schiffe in Hormus, am Sonntag traf eine Drohne zwei Tanker vor Iraks Exporthafen Basra – Brent hält sich über 90 $, während TTF-Gas um 4,4 % auf 68,53 €/MWh fällt.",
         "quelle": "Reuters",
         "url": "https://business-standard.com/amp/world-news/two-vessels-struck-by-projectiles-in-strait-of-hormuz-says-ukmto-126122100057_1.html"
       },
@@ -7879,7 +7931,7 @@
     ]
   },
   "energie": {
-    "stand": "21.12. 05:40",
+    "stand": "21.12. 09:03",
     "oel": {
       "lage": "Brent stieg im frühen Montagshandel um 0,6 bis 0,8 % auf rund 90,6 bis 90,8 $ und liegt seit Jahresbeginn 49 % im Plus, WTI bei 81,7 $; Treiber sind neue Tankerangriffe in Hormus und vor Basra sowie Houthi-Schläge auf Saudi-Arabiens Rotmeerhäfen. Dagegen steht die IEA-Prognose eines Überangebots von rund 2,5 Mio. b/d im Jahr 2027 – Fonds haben ihre Wetten auf steigende Preise binnen einer Woche dennoch mehr als verdreifacht.",
       "foerderung": [
@@ -7991,9 +8043,9 @@
     "gas": {
       "lage": "TTF stieg am Donnerstag um rund 5 % auf knapp 70 €/MWh (17.12.), weil die Tankerangriffe am Golf das Risiko für katarisches LNG erhöhen. EU-Speicher sind nur zu rund 56,8 % gefüllt (Deutschland knapp 45 %), so wenig wie seit Beginn der Aufzeichnungen nicht zu dieser Jahreszeit; Rekord-LNG-Importe aus den USA dämpfen den Druck.",
       "ttf": {
-        "wert": 69.8,
-        "datum": "17.12.",
-        "veraenderung": 4.2
+        "wert": 68.53,
+        "datum": "21.12.",
+        "veraenderung": -4.4
       },
       "speicher": {
         "eu": 56.75,
@@ -8173,6 +8225,18 @@
     ],
     "news": [
       {
+        "tag": "Gas",
+        "titel": "Gaspreis gibt deutlich nach: TTF fällt um 4,4 % auf 68,53 €/MWh – Januar-Kontrakt schloss Freitag noch über 70 €",
+        "warum": "Trotz Angriffen auf Tanker und saudische Gasanlagen entspannt sich der europäische Gasmarkt kurzfristig, was Strompreise und Industrie entlastet.",
+        "quelle": "ANSA",
+        "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/il-gas-scende-sotto-i-69-euro-sulla-piazza-ttf-di-amsterdam_ee31cefa-57fc-411d-b523-3828384e7a07.html",
+        "zeit": "21.12., 08:09",
+        "medien": [
+          "ANSA",
+          "Reuters"
+        ]
+      },
+      {
         "tag": "Öl",
         "titel": "Brent steigt zum Wochenstart um 0,6 bis 0,8 % über 90 $ – Iran greift Umlade-Tanker an, Houthis treffen Pier in Dschasan",
         "warum": "Brent liegt seit Jahresbeginn 49 % im Plus; Fonds haben ihre Wetten auf steigende Preise binnen einer Woche mehr als verdreifacht.",
@@ -8210,19 +8274,6 @@
           "AFP",
           "Al Jazeera",
           "ZDFheute"
-        ]
-      },
-      {
-        "tag": "Gas",
-        "titel": "Houthi-Drohne trifft Flüssiggasanlage von Khazeen Gas in Dschidda – Koalition kündigt „entschlossene Antwort“ an",
-        "warum": "Erster Angriff nach der Drohung gegen die saudischen Rotmeerhäfen; über sie läuft die wichtigste Umgehung von Hormus.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
-        "zeit": "20.12., 10:24",
-        "medien": [
-          "Al Jazeera",
-          "Euronews",
-          "Reuters"
         ]
       },
       {
