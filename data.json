@@ -1,10 +1,36 @@
 {
-  "aktualisiert": "22.12.2026, 18:06 Uhr",
+  "aktualisiert": "22.12.2026, 20:05 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
+        "tag": "Technologie",
+        "titel": "S&P senkt Nvidias Bonitätsnote auf AA- und lässt den Ausblick negativ",
+        "warum": "Die Agentur bemängelt Führung und Kontrolle sowie Risiken aus Exportermittlungen; weitere Abstufungen könnten die Finanzierung verteuern.",
+        "quelle": "Reuters",
+        "url": "https://www.marketscreener.com/news/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-ce7959dad980ff21",
+        "zeit": "22.12., 19:38",
+        "medien": [
+          "Reuters",
+          "CNBC",
+          "Bloomberg"
+        ]
+      },
+      {
+        "tag": "Technologie",
+        "titel": "Chipwerte belasten die Wall Street: Nasdaq 100 −1,5 %, Nvidia −4,2 %, Dow unverändert",
+        "warum": "Applied Materials, KLA und Lam Research verlieren je über 6 %, weil das Chipgesetz vor allem ihr China-Geschäft trifft; Trumps Unterschrift steht noch aus.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-new-york-dow-stabil-erschwerte-us-chip-exporte-belasten-techwerte-1036850892",
+        "zeit": "22.12., 19:52",
+        "medien": [
+          "dpa",
+          "AP",
+          "Reuters"
+        ]
+      },
+      {
         "tag": "Energie",
-        "titel": "Brent steigt den fünften Tag in Folge: +3,2 % auf 93,44 $",
+        "titel": "Brent steigt den fünften Tag in Folge: rund +3 % auf gut 93 $",
         "warum": "Vor einer Woche waren es zeitweise nur 82,61 $; Angriffe auf Tanker und saudische Anlagen treiben die Risikoprämie, obwohl die Exporte durch Hormus laut Bericht widerstandsfähig bleiben.",
         "quelle": "dpa-AFX",
         "url": "https://www.finanzen.net/nachricht/rohstoffe/oelpreise-legen-deutlich-zu-und-steigen-den-fuenften-tag-in-folge-16129175",
@@ -41,18 +67,6 @@
         ]
       },
       {
-        "tag": "Technologie",
-        "titel": "Chipwerte ziehen die Wall Street nach unten: Nvidia −3,9 %, Applied Materials −6,5 %, Lam Research −6,4 %",
-        "warum": "Der Nasdaq 100 fiel im frühen Handel um 1,6 %, der Dow hielt sich mit +0,1 %; das Chipgesetz trifft vor allem das China-Geschäft der Ausrüster.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/roundup-aktien-new-york-nasdaq-schwach-erschwerte-12249694",
-        "zeit": "22.12., 16:38",
-        "medien": [
-          "dpa",
-          "AP"
-        ]
-      },
-      {
         "tag": "Banken",
         "titel": "Commerzbank-Chefin Orlopp und drei weitere Vorstände bieten Rückzug an – Unicredit verzichtet auf Misstrauensvotum",
         "warum": "Unicredit hält knapp 50 % und macht damit den Weg zum Führungswechsel frei; auf der Hauptversammlung am 4. Februar will sie neun Aufsichtsräte stellen.",
@@ -77,28 +91,15 @@
         ]
       },
       {
-        "tag": "Übernahme",
-        "titel": "Imperial Brands lehnt auch viertes Gebot von Altria und Japan Tobacco ab: 39,77 £ je Aktie, knapp 30 Mrd. £",
-        "warum": "Imperial fiel um fast 5 % auf 34,01 £, weil Anleger ein Scheitern fürchten; der Verwaltungsrat spricht nur noch über ein höheres Gebot vor der Frist am Donnerstag.",
+        "tag": "Technologie",
+        "titel": "Intel soll in China Zusagen für über 2 Mio. KI-Chips haben – möglicher Wert über 20 Mrd. $",
+        "warum": "ByteDance, Alibaba und Tencent sollen dabei sein, feste Bestellungen gibt es laut einem Insider noch nicht; das Chipgesetz könnte das Geschäft stoppen, die Aktie fiel zeitweise um fast 6 %.",
         "quelle": "Reuters",
-        "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-submit-fourth-sweetened-bid-for-uks-imperial-brands-5097561",
-        "zeit": "21.12., 18:06",
+        "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/22/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters-reuters-exclusive/",
+        "zeit": "22.12., 11:49",
         "medien": [
           "Reuters",
-          "Bloomberg",
-          "Euronews"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "SAP will französisches KI-Start-up Pigment kaufen – exklusive Gespräche mit den Eigentümern",
-        "warum": "Pigment wurde im Oktober mit 2,3 Mrd. $ bewertet; SAP stärkt damit die KI-gestützte Unternehmensplanung, Preis und Details bleiben offen.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/sap-will-ki-planungsspezialisten-pigment-uebernehmen-12249288",
-        "zeit": "22.12., 10:48",
-        "medien": [
-          "dpa",
-          "CNBC"
+          "TrendForce"
         ]
       }
     ],
@@ -305,7 +306,7 @@
       ]
     },
     "notenbanken": {
-      "stand": "Markterwartung 22.12., 05:15 Uhr",
+      "stand": "Markterwartung 22.12., 17:30 Uhr",
       "banken": [
         {
           "kuerzel": "Fed",
@@ -315,16 +316,16 @@
           "szenarien": [
             {
               "was": "+25 bp",
-              "p": 84
+              "p": 85
             },
             {
               "was": "Halten",
-              "p": 16
+              "p": 15
             }
           ],
-          "notiz": "Terminmärkte sehen eine Erhöhung am 27. Januar bei 84 % (MUFG: rund 80 %), für März einen weiteren Schritt bei über 50 %. Die 10-jährige Rendite liegt wieder über 5 %, nächster Test sind die PCE-Daten am Mittwoch.",
-          "quelle": "CME FedWatch laut aktiencheck.de, 21.12.",
-          "url": "https://aktiencheck.de/en/artikel/us-staatsanleihen-zehnjaehrige-steigt-auf-501-prozent-wie-viel-fed-erhoehung"
+          "notiz": "Terminmärkte sehen eine Erhöhung am 27. Januar bei 85 %, für März einen weiteren Schritt bei knapp zwei Dritteln. Das schwache Verbrauchervertrauen (92,2) änderte daran nichts; nächster Test sind die PCE-Daten am Mittwoch.",
+          "quelle": "CME FedWatch laut Handelsblatt, 22.12.",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-im-minus-gewinnserie-bei-chipwerten-endet/100279719.html"
         },
         {
           "kuerzel": "EZB",
@@ -387,7 +388,7 @@
       ]
     },
     "kalender": {
-      "stand": "22.12., 18:06 Uhr",
+      "stand": "22.12., 20:05 Uhr",
       "termine": [
         {
           "zeit": "2026-12-21T02:00:00+01:00",
@@ -528,7 +529,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "22.12., 18:06 Uhr",
+      "stand": "22.12., 20:05 Uhr",
       "termine": [
         {
           "zeit": "2026-12-21T15:30:00+01:00",
@@ -1006,15 +1007,15 @@
       },
       {
         "tag": "Israel",
-        "titel": "Trump empfängt heute Israels neuen Premier Eisenkot in Mar-a-Lago – Iran, Gaza und Libanon auf dem Tisch",
-        "warum": "Erstes Treffen seit Eisenkots Amtsantritt am 10. Dezember; er würde eine neue Iran-Offensive nur in Abstimmung mit Trump unterstützen – für den Ölpreis der wichtigste politische Termin des Tages.",
-        "quelle": "ZDFheute",
-        "url": "https://www.zdfheute.de/politik/ausland/trump-eisenkot-treffen-iran-100.html",
-        "zeit": "22.12., 02:59",
+        "titel": "Eisenkot will bei Trump vom Regimewechsel in Iran abrücken – Treffen um 23:00 Uhr in Mar-a-Lago",
+        "warum": "Laut einem Insider hält er einen Sturz aus der Luft für unmöglich und setzt auf die Verhinderung einer Atombombe; zudem bittet er, die 3,8 Mrd. $ US-Militärhilfe pro Jahr fortzuführen.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
+        "zeit": "22.12., 16:30",
         "medien": [
-          "ZDFheute",
-          "Time",
-          "Washington Post"
+          "CBS News",
+          "Fox News",
+          "Breitbart"
         ]
       },
       {
@@ -4191,6 +4192,31 @@
       "lage": "Die Wall Street hat vier Gewinntage in Folge geschafft (S&P 500 7.349), doch die 10-jährige US-Rendite liegt wieder über 5 %. Das vom Kongress beschlossene Chipgesetz belastet Asiens Technologiewerte; entscheidend werden Trumps Unterschrift und die PCE-Daten am Mittwoch.",
       "meldungen": [
         {
+          "tag": "Unternehmen",
+          "titel": "SAP will französisches KI-Start-up Pigment kaufen – exklusive Gespräche mit den Eigentümern",
+          "warum": "Pigment wurde im Oktober mit 2,3 Mrd. $ bewertet; SAP stärkt damit die KI-gestützte Unternehmensplanung, Preis und Details bleiben offen.",
+          "quelle": "dpa-AFX",
+          "url": "https://www.ariva.de/news/sap-will-ki-planungsspezialisten-pigment-uebernehmen-12249288",
+          "zeit": "22.12., 10:48",
+          "medien": [
+            "dpa",
+            "CNBC"
+          ]
+        },
+        {
+          "tag": "Übernahme",
+          "titel": "Imperial Brands lehnt auch viertes Gebot von Altria und Japan Tobacco ab: 39,77 £ je Aktie, knapp 30 Mrd. £",
+          "warum": "Imperial fiel um fast 5 % auf 34,01 £, weil Anleger ein Scheitern fürchten; der Verwaltungsrat spricht nur noch über ein höheres Gebot vor der Frist am Donnerstag.",
+          "quelle": "Reuters",
+          "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-submit-fourth-sweetened-bid-for-uks-imperial-brands-5097561",
+          "zeit": "21.12., 18:06",
+          "medien": [
+            "Reuters",
+            "Bloomberg",
+            "Euronews"
+          ]
+        },
+        {
           "tag": "Auto",
           "titel": "EU-Automarkt wächst im November um 7,8 % – E-Autos bei 24,2 % Marktanteil, BYD überholt Tesla im laufenden Jahr",
           "warum": "Der VW-Konzern verliert bis November leicht, während BYD seine Zulassungen um 145 % auf 271.471 steigert: Das Wachstum am Heimatmarkt landet zunehmend bei der chinesischen Konkurrenz.",
@@ -4261,29 +4287,6 @@
           "zeit": "21.12., 21:00",
           "medien": [
             "AP"
-          ]
-        },
-        {
-          "tag": "Märkte",
-          "titel": "Weihnachtsrally läuft: Dax schließt 1,26 % höher bei 25.786,97 Punkten – Auto- und Industriewerte gefragt",
-          "warum": "Gewinne in Asien und eine festere Wall Street tragen den Markt; MDax +1,28 %, EuroStoxx 50 +0,65 %, im Blick bleiben die PCE-Daten am Mittwoch und die Abstimmung über US-Chipgesetze.",
-          "quelle": "dpa-AFX",
-          "url": "https://www.ariva.de/news/aktien-frankfurt-schluss-die-weihnachtsrally-laeuft-12248671",
-          "zeit": "21.12., 17:45",
-          "medien": [
-            "dpa",
-            "Reuters"
-          ]
-        },
-        {
-          "tag": "Unternehmen",
-          "titel": "Anthropic fällt am ersten Tag im Nasdaq-100 um bis zu 11 % – Gewinnmitnahmen nach Index-Rally",
-          "warum": "Lehrbuchhafter Index-Effekt: Nach 28 % Plus seit der Ankündigung verkaufen Spekulanten in die passiven Käufe von geschätzt 12,8 Mrd. $; für andere Neuaufnahmen ein Warnsignal.",
-          "quelle": "Reuters",
-          "url": "https://www.marketscreener.com/news/anthropic-slumps-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test-ce7850d3db8ef523",
-          "zeit": "21.12., 16:51",
-          "medien": [
-            "Reuters"
           ]
         }
       ]
@@ -5514,6 +5517,19 @@
       "lage": "Der Golf bleibt der größte Risikoherd: US-Schlag im Irak, gemeldete Raketen auf Kuwait und neue Luftangriffe im Jemen an einem Tag. In der Ukraine steigt vor der Waffenruhe der Druck auf Saporischschja, im Sudan kündigt die Armee eine neue Offensive an.",
       "meldungen": [
         {
+          "tag": "Luftkrieg",
+          "titel": "Russland zielt auf die Dnipro-Brücken von Saporischschja – Selenskyj spricht von „extrem schwieriger Lage“",
+          "warum": "Militärblogger halten die Schrägseilbrücke für stark beschädigt und die Staudammstraße für unpassierbar; damit ist der Nachschub für die Südfront in Gefahr.",
+          "quelle": "dpa-AFX",
+          "url": "https://www.ariva.de/news/russische-angriffe-auf-dnipro-bruecken-von-saporischschja-12248475",
+          "zeit": "21.12., 15:20",
+          "medien": [
+            "dpa",
+            "Tagesspiegel",
+            "ZDFheute"
+          ]
+        },
+        {
           "tag": "UA-Gegenangriff",
           "titel": "Operation „Vivaldi“: Ukraine meldet weitere 100 km² im Donbass zurückerobert, insgesamt rund 400 km²",
           "warum": "Ein russischer Brückenkopf zwischen Schwarzem Scherebez und Nitrius sei beseitigt, der Weg nach Slowjansk und Kramatorsk damit versperrt; unabhängig geprüft sind die Angaben nicht.",
@@ -5598,20 +5614,6 @@
           "zeit": "20.12., 16:13",
           "medien": [
             "Reuters",
-            "Al Jazeera",
-            "ZDFheute"
-          ]
-        },
-        {
-          "tag": "Iran",
-          "titel": "Iran schließt am Dienstag landesweit die Behörden, um Gas zu sparen – dritte Zwangspause binnen Wochen",
-          "warum": "Die Energiekrise im Iran verschärft sich unter Blockade und Sanktionen; Außenminister Araghchi sagt, „niemand im Iran wird vor dem Feind knien“.",
-          "quelle": "CBS News",
-          "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/",
-          "zeit": "20.12., 15:09",
-          "medien": [
-            "CBS News",
-            "AFP",
             "Al Jazeera",
             "ZDFheute"
           ]
@@ -7064,7 +7066,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 22.12., 18:06 Uhr",
+    "stand": "Stand 22.12., 20:05 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7231,8 +7233,20 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Zwei Tage vor der vereinbarten Weihnachts-Waffenruhe (24. bis 26.12.) meldet die Ukraine sieben Tote und 71 Verletzte binnen eines Tages sowie 154 Drohnen in der Nacht. Schwerpunkt ist Saporischschja, wo Russland auf die Dnipro-Brücken und das Stromnetz zielt; umgekehrt haben ukrainische Schläge den regulären Zugverkehr über die Krim-Brücke unterbrochen. Der Kreml hält trotzdem an der Feiertagspause fest; Selenskyj sprach am Dienstag mit Trump und erwartet bald neue Abfangraketen.",
+        "lage": "Zwei Tage vor der vereinbarten Weihnachts-Waffenruhe (24. bis 26.12.) meldet die Ukraine sieben Tote und 71 Verletzte binnen eines Tages sowie 154 Drohnen in der Nacht. Am Dienstagabend trafen Drohnen zwei Wohnhäuser in Kiew, drei Menschen wurden verletzt. Schwerpunkt bleibt Saporischschja, wo Russland auf die Dnipro-Brücken und das Stromnetz zielt; umgekehrt haben ukrainische Schläge den regulären Zugverkehr über die Krim-Brücke unterbrochen. Der Kreml hält trotzdem an der Feiertagspause fest; Selenskyj sprach am Dienstag mit Trump und erwartet bald neue Abfangraketen.",
         "meldungen": [
+          {
+            "tag": "Luftkrieg",
+            "titel": "Russische Drohnen treffen am Abend zwei Wohnhäuser in Kiew – drei Verletzte, sechs Menschen gerettet",
+            "warum": "Zwei Tage vor der Weihnachts-Waffenruhe trifft es die Hauptstadt; die strahlgetriebenen Drohnen sind für die ukrainische Abwehr schwer zu fangen.",
+            "quelle": "Kyiv Independent",
+            "url": "https://kyivindependent.com/russian-evening-drone-attack-on-kyiv-injures-3-residents-rescued-from-building/",
+            "zeit": "22.12., 19:23",
+            "medien": [
+              "Kyiv Independent",
+              "Reuters"
+            ]
+          },
           {
             "tag": "Ukraine",
             "titel": "Selenskyj telefoniert mit Trump: neue Abfangraketen sollen bald kommen, Kiew hofft auf Rückkehr von 700 Gefangenen",
@@ -7281,19 +7295,6 @@
               "Kyiv Post",
               "ZDFheute",
               "Kyiv Independent"
-            ]
-          },
-          {
-            "tag": "Luftkrieg",
-            "titel": "Russland zielt auf die Dnipro-Brücken von Saporischschja – Selenskyj spricht von „extrem schwieriger Lage“",
-            "warum": "Militärblogger halten die Schrägseilbrücke für stark beschädigt und die Staudammstraße für unpassierbar; damit ist der Nachschub für die Südfront in Gefahr.",
-            "quelle": "dpa-AFX",
-            "url": "https://www.ariva.de/news/russische-angriffe-auf-dnipro-bruecken-von-saporischschja-12248475",
-            "zeit": "21.12., 15:20",
-            "medien": [
-              "dpa",
-              "Tagesspiegel",
-              "ZDFheute"
             ]
           }
         ]
@@ -7733,15 +7734,15 @@
       },
       {
         "tag": "Israel",
-        "titel": "Trump empfängt heute Israels neuen Premier Eisenkot in Mar-a-Lago – Iran, Gaza und Libanon auf dem Tisch",
-        "warum": "Erstes Treffen seit Eisenkots Amtsantritt am 10. Dezember; er würde eine neue Iran-Offensive nur in Abstimmung mit Trump unterstützen – für den Ölpreis der wichtigste politische Termin des Tages.",
-        "quelle": "ZDFheute",
-        "url": "https://www.zdfheute.de/politik/ausland/trump-eisenkot-treffen-iran-100.html",
-        "zeit": "22.12., 02:59",
+        "titel": "Eisenkot will bei Trump vom Regimewechsel in Iran abrücken – Treffen um 23:00 Uhr in Mar-a-Lago",
+        "warum": "Laut einem Insider hält er einen Sturz aus der Luft für unmöglich und setzt auf die Verhinderung einer Atombombe; zudem bittet er, die 3,8 Mrd. $ US-Militärhilfe pro Jahr fortzuführen.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
+        "zeit": "22.12., 16:30",
         "medien": [
-          "ZDFheute",
-          "Time",
-          "Washington Post"
+          "CBS News",
+          "Fox News",
+          "Breitbart"
         ]
       },
       {
@@ -7960,19 +7961,19 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, libanesisches Gesundheitsministerium, Houthi-Behörden laut AFP/Reuters; Stand 20.12.2026"
   },
   "briefing": {
-    "stand": "22.12., 18:06 Uhr",
+    "stand": "22.12., 20:05 Uhr",
     "saetze": [
       {
-        "tag": "Konflikte",
-        "text": "Vor dem Irak und den Emiraten sind mindestens vier Tanker getroffen worden, Brent steigt den fünften Tag in Folge um gut 3 % auf 93,44 $ – um 23:00 Uhr trifft Trump Israels Premier Eisenkot, Hauptthema ist Iran.",
+        "tag": "Politik",
+        "text": "Doppelschlag für Nvidia: S&P senkt die Bonitätsnote auf AA- mit negativem Ausblick, dazu drückt das US-Chipgesetz die Kurse – die Aktie verliert am Abend gut 4 %, der Nasdaq 100 rund 1,5 %; ob Trump unterschreibt, ist offen.",
         "quelle": "Reuters",
-        "url": "https://www.investing.com/news/commodities-news/several-tankers-hit-off-iraq-and-uae-in-latest-gulf-escalation-5100526"
+        "url": "https://www.marketscreener.com/news/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-ce7959dad980ff21"
       },
       {
-        "tag": "Politik",
-        "text": "Das US-Chipgesetz drückt die Wall Street: Der Nasdaq 100 verliert zum europäischen Handelsschluss fast 2 %, Nvidia rund 4 %, Applied Materials und Lam Research je gut 6 % – Trumps Unterschrift steht weiter aus.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/roundup-aktien-new-york-nasdaq-schwach-erschwerte-12249694"
+        "tag": "Konflikte",
+        "text": "Um 23:00 Uhr trifft Trump Israels Premier Eisenkot, der laut CBS vom Ziel eines Regimewechsels in Iran abrücken will; nach Treffern auf mindestens vier Tanker kostet Brent rund 93 $, knapp 3 % mehr als am Vortag.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
       },
       {
         "tag": "Daten",
@@ -7988,7 +7989,7 @@
       },
       {
         "tag": "Märkte",
-        "text": "Der Dax schließt am vierten Gewinntag in Folge 0,59 % höher bei 25.940 Punkten, getragen von Bayer und den Autowerten; Infineon ist mit −2,3 % Schlusslicht.",
+        "text": "Geteilte Börsen: Der Dow hält sich am Abend unverändert, der S&P 500 verliert 0,5 %. Der Dax schloss am vierten Gewinntag in Folge 0,59 % höher bei 25.940 Punkten, getragen von Bayer und den Autowerten.",
         "quelle": "dpa-AFX",
         "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-weihnachtsrally-geht-munter-weiter-16129684"
       }
@@ -7996,8 +7997,8 @@
     "details": [
       {
         "tag": "Politik",
-        "titel": "331:0 für das Chipgesetz – Chipwerte brechen an der Wall Street ein",
-        "text": "Das Repräsentantenhaus hat am Montag den Export Controls Modernization Act (S. 6088) ohne Gegenstimme angenommen, einen Tag nach dem Senat. Das Gesetz teilt KI-Chips nach Leistung in zwei Klassen: „Restricted“ sind Spitzenchips wie Nvidias Blackwell-Reihe, „covered“ ältere Modelle wie der H200. Es bündelt drei Vorhaben: Der AI Overwatch Act gibt dem Kongress mehr Kontrolle über Exportlizenzen, der Chip Security Act verlangt Standortnachweise gegen Schmuggel, und der Match Act soll Verbündete zu denselben Regeln für Fertigungsanlagen drängen.\n\nOb Trump unterschreibt, ist offen. Er hat sich als Verteidiger von Nvidia und Konzernchef Jensen Huang gezeigt. Eine Besonderheit des US-Verfassungsrechts spielt ihm in die Hände: Ist der Kongress vertagt und unterschreibt der Präsident nicht innerhalb von zehn Tagen, verfällt ein Gesetz ohne Veto. Dieses „Pocket Veto“ kann das Parlament nicht überstimmen, der neue Kongress müsste ab Januar von vorn beginnen.\n\nDer Widerstand wächst: China wirft den USA vor, den Begriff der nationalen Sicherheit zu überdehnen, und droht mit Gegenmaßnahmen; der Handelsfrieden läuft ohnehin am 10. Januar aus. EU-Ratspräsident Costa sieht die eigenständige Exportpolitik Europas verletzt, der niederländische Premier Jetten nennt den Match Act „unnötig und unklug“. ASML sorgt sich um die Wartung seiner Maschinen in China, will die Kapazität für ältere DUV-Anlagen 2027 aber weiter um 30 % ausbauen. Am Montag hielt sich Nvidia noch mit +0,2 %. Am Dienstag folgte der Ausverkauf: Im frühen Handel verlor Nvidia 3,9 %, Applied Materials 6,5 %, Lam Research 6,4 % und KLA 5,8 %, AMD zeitweise rund 8 %. Der Halbleiterindex SOX lag zeitweise gut 6 % im Minus, der Nasdaq 100 zum europäischen Handelsschluss fast 2 %.",
+        "titel": "S&P stuft Nvidia herab, Chipgesetz liegt bei Trump – Chipwerte unter Druck",
+        "text": "Am Dienstagabend kam für Nvidia der zweite Schlag: S&P Global Ratings senkte die Bonitätsnote von AA auf AA- und beließ den Ausblick negativ. Die Agentur bemängelt die Aufsicht im Management und verweist auf Ermittlungen zu möglichen Verstößen gegen Exportregeln; ein Verstoß ist bisher nicht festgestellt. Die Finanzierung sieht S&P nicht unmittelbar gefährdet, weitere Abstufungen könnten Kredite aber verteuern. Gegen 19:50 Uhr lag die Aktie 4,2 % im Minus, Applied Materials, KLA und Lam Research verloren je über 6 %, der Nasdaq 100 1,5 %.\n\nDas Repräsentantenhaus hat am Montag den Export Controls Modernization Act (S. 6088) ohne Gegenstimme angenommen, einen Tag nach dem Senat. Das Gesetz teilt KI-Chips nach Leistung in zwei Klassen: „Restricted“ sind Spitzenchips wie Nvidias Blackwell-Reihe, „covered“ ältere Modelle wie der H200. Es bündelt drei Vorhaben: Der AI Overwatch Act gibt dem Kongress mehr Kontrolle über Exportlizenzen, der Chip Security Act verlangt Standortnachweise gegen Schmuggel, und der Match Act soll Verbündete zu denselben Regeln für Fertigungsanlagen drängen. Ob Trump unterschreibt, ist offen. Er hat sich als Verteidiger von Nvidia und Konzernchef Jensen Huang gezeigt. Eine Besonderheit des US-Verfassungsrechts spielt ihm in die Hände: Ist der Kongress vertagt und unterschreibt der Präsident nicht innerhalb von zehn Tagen (Sonntage zählen nicht mit), verfällt ein Gesetz ohne Veto. Geht es ihm erst ab Mittwoch förmlich zu, endet die Frist nach dem Ende dieses Kongresses am 3. Januar; ob kurze Pro-forma-Sitzungen des Senats das verhindern, ist umstritten. Dieses „Pocket Veto“ kann das Parlament nicht überstimmen, der neue Kongress müsste ab Januar von vorn beginnen.\n\nDer Widerstand wächst: China wirft den USA vor, den Begriff der nationalen Sicherheit zu überdehnen, und droht mit Gegenmaßnahmen; der Handelsfrieden läuft ohnehin am 10. Januar aus. EU-Ratspräsident Costa sieht die eigenständige Exportpolitik Europas verletzt, der niederländische Premier Jetten nennt den Match Act „unnötig und unklug“. ASML sorgt sich um die Wartung seiner Maschinen in China, will die Kapazität für ältere DUV-Anlagen 2027 aber weiter um 30 % ausbauen.",
         "wirkung": [
           {
             "markt": "Chip-Ausrüster (ASML, Applied Materials)",
@@ -8007,7 +8008,7 @@
           {
             "markt": "Nvidia",
             "richtung": "unsicher",
-            "warum": "Im frühen US-Handel −3,9 %. Unterschreibt Trump: weiterer Druck durch wegfallendes China-Geschäft. Lässt er das Gesetz verfallen: Erleichterung, aber neuer Anlauf im Januar."
+            "warum": "Am Abend −4,2 %, die Herabstufung belastet zusätzlich. Unterschreibt Trump: weiterer Druck durch wegfallendes China-Geschäft. Lässt er das Gesetz verfallen: Erleichterung, aber neuer Anlauf im Januar."
           },
           {
             "markt": "Seltene Erden & Autozulieferer",
@@ -8020,14 +8021,14 @@
             "warum": "Speicher- und Auftragsfertiger hängen an der Chip-Lieferkette; der Kospi verlor am Dienstag schon 2,2 %, die US-Verluste dürften am Mittwoch nachwirken."
           }
         ],
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/roundup-aktien-new-york-nasdaq-schwach-erschwerte-12249694",
-        "zeit": "22.12., 16:38"
+        "quelle": "Reuters",
+        "url": "https://www.marketscreener.com/news/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-ce7959dad980ff21",
+        "zeit": "22.12., 19:38"
       },
       {
         "tag": "Konflikte",
         "titel": "Tanker vor dem Irak und den Emiraten getroffen: der Golfkrieg erreicht wieder den Ölpreis",
-        "text": "Die Angriffe auf die Schifffahrt weiten sich aus. Laut Reuters wurden in dieser Woche mindestens vier Tanker vor dem Irak und den Emiraten getroffen: am Dienstag die „Ophelia1“ im Hafen von Basra (nur Glasschäden) und die „Trident 9“, auf deren Deck ein mutmaßlicher Blindgänger liegt, am Montag ein Schiff vor Faw. Auf einem Flüssiggastanker vor Khor Fakkan (Emirate) wurde ein Brand gelöscht. Bekannt hat sich niemand. Irans Meldung über vier brennende Tanker in Hormus ist weiterhin nicht unabhängig bestätigt.\n\nVorausgegangen war ein US-Schlag im Südirak, bei dem ein Milizkommandeur und mehrere Iraner starben; Iraks Premier al-Zaidi verurteilte ihn als Völkerrechtsbruch. Die Houthis meldeten zugleich Angriffe auf Aramco-Anlagen in Riad und das Gaswerk Uthmaniyah. Die saudisch geführte Koalition spricht von einer abgefangenen Rakete in Richtung Osten, zwei Drohnen Richtung Riad und einer zerstörten Drohne im Westen.\n\nBrent stieg den fünften Tag in Folge und kostete am Nachmittag 93,44 $ (+3,2 %), vor einer Woche waren es zeitweise nur 82,61 $. Dämpfend wirkt, dass Saudi-Arabien im Oktober mit 6,27 Mio. Barrel am Tag so viel exportierte wie seit Februar nicht. Um 23:00 Uhr Berliner Zeit empfängt Trump Israels Premier Eisenkot in Mar-a-Lago. Laut „Axios“ erwägt Trump neue großangelegte Kampfhandlungen im neuen Jahr, Eisenkot sieht laut dpa-AFX derzeit keinen Anlass für einen Militärschlag.",
+        "text": "Die Angriffe auf die Schifffahrt weiten sich aus. Laut Reuters wurden in dieser Woche mindestens vier Tanker vor dem Irak und den Emiraten getroffen: am Dienstag die „Ophelia1“ im Hafen von Basra (nur Glasschäden) und die „Trident 9“, auf deren Deck ein mutmaßlicher Blindgänger liegt, am Montag ein Schiff vor Faw. Auf einem Flüssiggastanker vor Khor Fakkan (Emirate) wurde ein Brand gelöscht. Bekannt hat sich niemand. Irans Meldung über vier brennende Tanker in Hormus ist weiterhin nicht unabhängig bestätigt.\n\nVorausgegangen war ein US-Schlag im Südirak, bei dem ein Milizkommandeur und mehrere Iraner starben; Iraks Premier al-Zaidi verurteilte ihn als Völkerrechtsbruch. Die Houthis meldeten zugleich Angriffe auf Aramco-Anlagen in Riad und das Gaswerk Uthmaniyah. Die saudisch geführte Koalition spricht von einer abgefangenen Rakete in Richtung Osten, zwei Drohnen Richtung Riad und einer zerstörten Drohne im Westen.\n\nBrent stieg den fünften Tag in Folge und kostete am frühen Abend 93,26 $ (+2,9 %), vor einer Woche waren es zeitweise nur 82,61 $. Dämpfend wirkt, dass Saudi-Arabien im Oktober mit 6,27 Mio. Barrel am Tag so viel exportierte wie seit Februar nicht. Um 23:00 Uhr Berliner Zeit empfängt Trump Israels Premier Eisenkot in Mar-a-Lago. Laut „CBS News“ will er vom Ziel eines Regimewechsels in Iran abrücken, weil sich die Führung aus der Luft nicht stürzen lasse, und stattdessen eine iranische Atombombe verhindern. Laut „Axios“ erwägt Trump neue großangelegte Kampfhandlungen im neuen Jahr, Eisenkot sieht laut dpa-AFX derzeit keinen Anlass für einen Militärschlag.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -8050,14 +8051,14 @@
             "warum": "Die Krise stützt, doch Renditen über 5 % drücken; am Dienstag fiel Gold zeitweise auf rund 3.590 $, den tiefsten Stand seit dem 2. Dezember."
           }
         ],
-        "quelle": "Reuters",
-        "url": "https://www.investing.com/news/commodities-news/several-tankers-hit-off-iraq-and-uae-in-latest-gulf-escalation-5100526",
-        "zeit": "22.12., 15:37"
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
+        "zeit": "22.12., 16:30"
       },
       {
         "tag": "Zinsen",
         "titel": "US-Verbrauchervertrauen stürzt auf 92,2 – jetzt entscheidet der PCE-Test",
-        "text": "Das Verbrauchervertrauen des Conference Board ist im Dezember um 10,2 Punkte auf 92,2 gefallen, erwartet waren laut Reuters 102,0. Der Novemberwert wurde von 103,3 auf 102,4 gesenkt, der Aufschwung nach den Zwischenwahlen ist damit fast ganz verpufft. Der Erwartungsindex sank auf 73,8, die Bewertung der aktuellen Lage auf 119,9. Nur noch 26,3 % der Befragten nennen Jobs „reichlich vorhanden“ (November: 30,1 %).\n\nFür die Fed ist das unbequem: Die Stimmung kippt, während die Inflation hoch bleibt. Die Verbraucher erwarten für die nächsten zwölf Monate 5,4 % Teuerung, etwas weniger als zuvor. Am Anleihemarkt blieb die große Reaktion aus: Die zehnjährige US-Rendite lag am Vormittag New Yorker Zeit bei 5,01 %, auch weil teures Öl die Inflationssorgen nährt. Vor den Daten sahen die Märkte eine Fed-Erhöhung am 27. Januar bei 84 %. Die Bundrendite stieg auf 3,23 %.\n\nMorgen um 14:30 Uhr folgt der PCE-Preisindex: Die Kernrate soll im Monat um 0,2 % steigen. Zum Vorjahr nennen Umfragen 3,3 %, Reuters 3,4 %. Zeitgleich kommen die dritte BIP-Schätzung (erwartet 4,3 %) und die Aufträge für langlebige Güter (erwartet −0,7 %). Der dünne Handel vor Weihnachten kann die Ausschläge verstärken.",
+        "text": "Das Verbrauchervertrauen des Conference Board ist im Dezember um 10,2 Punkte auf 92,2 gefallen, erwartet waren laut Reuters 102,0. Der Novemberwert wurde von 103,3 auf 102,4 gesenkt, der Aufschwung nach den Zwischenwahlen ist damit fast ganz verpufft. Der Erwartungsindex sank auf 73,8, die Bewertung der aktuellen Lage auf 119,9. Nur noch 26,3 % der Befragten nennen Jobs „reichlich vorhanden“ (November: 30,1 %).\n\nFür die Fed ist das unbequem: Die Stimmung kippt, während die Inflation hoch bleibt. Die Verbraucher erwarten für die nächsten zwölf Monate 5,4 % Teuerung, etwas weniger als zuvor. Am Anleihemarkt blieb die große Reaktion aus: Die zehnjährige US-Rendite lag am Vormittag New Yorker Zeit bei 5,01 %, auch weil teures Öl die Inflationssorgen nährt. Eine Fed-Erhöhung am 27. Januar sehen die Märkte laut CME FedWatch auch danach bei 85 %. Die Bundrendite stieg auf 3,23 %.\n\nMorgen um 14:30 Uhr folgt der PCE-Preisindex: Die Kernrate soll im Monat um 0,2 % steigen. Zum Vorjahr nennen Umfragen 3,3 %, Reuters 3,4 %. Zeitgleich kommen die dritte BIP-Schätzung (erwartet 4,3 %) und die Aufträge für langlebige Güter (erwartet −0,7 %). Der dünne Handel vor Weihnachten kann die Ausschläge verstärken.",
         "wirkung": [
           {
             "markt": "US-Renditen 10 J.",
@@ -8067,7 +8068,7 @@
           {
             "markt": "Fed-Erhöhung 27.1.",
             "richtung": "unsicher",
-            "warum": "Hohe PCE-Daten festigen die Erwartung von zuletzt 84 %. Ein schwacher Wert würde nach dem eingebrochenen Verbrauchervertrauen die Tür für eine Pause öffnen."
+            "warum": "Hohe PCE-Daten festigen die Erwartung von zuletzt 85 %. Ein schwacher Wert würde nach dem eingebrochenen Verbrauchervertrauen die Tür für eine Pause öffnen."
           },
           {
             "markt": "EUR/USD",
@@ -8117,7 +8118,7 @@
       {
         "tag": "Märkte",
         "titel": "Dax schließt knapp unter 26.000 – Autos und Bayer stützen, Chips bremsen",
-        "text": "Der Dax hat den vierten Gewinntag in Folge geschafft: +0,59 % auf 25.940 Punkte. Das Tageshoch von 26.069 konnte er nicht halten, das Hoch seit Mitte November verfehlte er knapp. Seit Jahresbeginn steht ein Plus von rund 6 %. Der MDax gewann 0,75 % auf 30.832 Punkte, der EuroStoxx 50 nur 0,21 %.\n\nBayer stieg um 1,5 % und ist mit fast 50 % Plus der stärkste Dax-Wert des Jahres. Auch Mercedes, VW und BMW waren gefragt, nachdem EU und Großbritannien die ab Januar drohenden 10-%-Zölle auf E-Autos vorerst abgewendet haben. Infineon verlor 2,3 %. Im SDax fiel PVA Tepla um 4,4 %, weil der Chipausrüster sein Gewinnziel voraussichtlich verfehlt.\n\nAn der Wall Street ist die Lage zweigeteilt: Der Dow lag zum europäischen Handelsschluss nur leicht im Minus, der Nasdaq 100 fast 2 %. Am Vormittag waren neun von elf S&P-Sektoren im Plus. Geld fließt also eher um als ab. Hält das Minus im S&P 500, endet dort eine Serie von vier Gewinntagen.",
+        "text": "Der Dax hat den vierten Gewinntag in Folge geschafft: +0,59 % auf 25.940 Punkte. Das Tageshoch von 26.069 konnte er nicht halten, das Hoch seit Mitte November verfehlte er knapp. Seit Jahresbeginn steht ein Plus von rund 6 %. Der MDax gewann 0,75 % auf 30.832 Punkte, der EuroStoxx 50 nur 0,21 %.\n\nBayer stieg um 1,5 % und ist mit fast 50 % Plus der stärkste Dax-Wert des Jahres. Auch Mercedes, VW und BMW waren gefragt, nachdem EU und Großbritannien die ab Januar drohenden 10-%-Zölle auf E-Autos vorerst abgewendet haben. Infineon verlor 2,3 %. Im SDax fiel PVA Tepla um 4,4 %, weil der Chipausrüster sein Gewinnziel voraussichtlich verfehlt.\n\nAn der Wall Street ist die Lage zweigeteilt: Gegen 19:50 Uhr lag der Dow kaum verändert bei rund 49.800 Punkten, der S&P 500 verlor 0,5 % auf 7.315 und der Nasdaq 100 1,5 % auf 27.485 Punkte. Damit haben die Indizes ihre Tagestiefs etwas hinter sich gelassen. Gilead gewann 4,1 % nach einer FDA-Zulassung. Hält das Minus im S&P 500 bis 22:00 Uhr, endet dort eine Serie von vier Gewinntagen.",
         "wirkung": [
           {
             "markt": "DAX",
@@ -8137,7 +8138,7 @@
           {
             "markt": "Nasdaq-100",
             "richtung": "faellt",
-            "warum": "Schwere Chipwerte wie Nvidia (−3,9 % im frühen Handel) ziehen den Index deutlich ins Minus."
+            "warum": "Schwere Chipwerte wie Nvidia (−4,2 % am Abend) ziehen den Index deutlich ins Minus."
           }
         ],
         "quelle": "dpa-AFX",
@@ -8237,9 +8238,9 @@
     ]
   },
   "energie": {
-    "stand": "22.12. 18:06",
+    "stand": "22.12. 20:05",
     "oel": {
-      "lage": "Brent steigt den fünften Tag in Folge und kostete am Dienstagnachmittag 93,44 $ (+3,2 %), WTI gut 84 $; vor einer Woche war Brent zeitweise für 82,61 $ zu haben. Treiber sind Treffer auf mindestens vier Tanker vor dem Irak und den Emiraten sowie gemeldete Houthi-Angriffe auf saudische Anlagen, während die saudischen Exporte mit 6,27 Mio. b/d im Oktober den höchsten Stand seit Februar erreichten.",
+      "lage": "Brent steigt den fünften Tag in Folge und kostete am frühen Dienstagabend 93,26 $ (+2,9 %), WTI gut 84 $; vor einer Woche war Brent zeitweise für 82,61 $ zu haben. Treiber sind Treffer auf mindestens vier Tanker vor dem Irak und den Emiraten sowie gemeldete Houthi-Angriffe auf saudische Anlagen, während die saudischen Exporte mit 6,27 Mio. b/d im Oktober den höchsten Stand seit Februar erreichten.",
       "foerderung": [
         {
           "land": "USA",
@@ -8559,7 +8560,7 @@
       },
       {
         "tag": "Öl",
-        "titel": "Brent steigt den fünften Tag in Folge: +3,2 % auf 93,44 $",
+        "titel": "Brent steigt den fünften Tag in Folge: rund +3 % auf gut 93 $",
         "warum": "Vor einer Woche waren es zeitweise nur 82,61 $; Angriffe auf Tanker und saudische Anlagen treiben die Risikoprämie, obwohl die Exporte durch Hormus laut Bericht widerstandsfähig bleiben.",
         "quelle": "dpa-AFX",
         "url": "https://www.finanzen.net/nachricht/rohstoffe/oelpreise-legen-deutlich-zu-und-steigen-den-fuenften-tag-in-folge-16129175",
