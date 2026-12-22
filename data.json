@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "22.12.2026, 09:06 Uhr",
+  "aktualisiert": "22.12.2026, 12:07 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -16,14 +16,38 @@
         ]
       },
       {
-        "tag": "Märkte",
-        "titel": "Wall Street steigt den vierten Tag in Folge: S&P 500 +0,7 % auf 7.349 Punkte, Nasdaq wieder über 25.000 – US-Rendite bei 5,01 %",
-        "warum": "Die längste Gewinnserie seit Oktober trotzt der ersten 10-jährigen Rendite über 5 % seit fast zwei Wochen; GM (+7,4 %) führt an, Anthropic verliert am ersten Tag im Nasdaq-100 4,2 %.",
-        "quelle": "AP",
-        "url": "https://www.wptf.com/2026/12/21/20158/",
-        "zeit": "21.12., 23:21",
+        "tag": "Technologie",
+        "titel": "Nvidia vorbörslich −4,3 %, AMD −4,7 %: Chipgesetz drückt Nasdaq-Futures um 1 %",
+        "warum": "Am Montag hatten Chipwerte die Nachricht noch weggesteckt; jetzt droht die viertägige Gewinnserie der Wall Street zu reißen, während der Dow-Future leicht steigt.",
+        "quelle": "Reuters",
+        "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-futures-slip-as-chip-exportcontrol-bill-rekindles-ai-jitters-5099842",
+        "zeit": "22.12., 11:12",
         "medien": [
-          "AP",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Banken",
+        "titel": "Commerzbank-Chefin Orlopp und drei weitere Vorstände bieten Rückzug an – Unicredit verzichtet auf Misstrauensvotum",
+        "warum": "Unicredit hält knapp 50 % und macht damit den Weg zum Führungswechsel frei; auf der Hauptversammlung am 4. Februar will sie neun Aufsichtsräte stellen.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html",
+        "zeit": "21.12., 23:20",
+        "medien": [
+          "Handelsblatt",
+          "AFP",
+          "dpa"
+        ]
+      },
+      {
+        "tag": "Börse",
+        "titel": "Dax springt zeitweise über 26.000 Punkte: +0,7 % auf 25.978 – Autowerte gewinnen bis zu 2,3 %, Infineon verliert 2,4 %",
+        "warum": "Anleger schichten von Chip- in Auto- und Bankaktien um; der Stoxx 600 steuert auf den vierten Gewinntag in Folge zu.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/aktien-frankfurt-dax-setzt-weihnachtsrally-fort-12249359",
+        "zeit": "22.12., 11:35",
+        "medien": [
+          "dpa",
           "Reuters"
         ]
       },
@@ -41,14 +65,15 @@
         ]
       },
       {
-        "tag": "Märkte",
-        "titel": "Asien gibt nach: Kospi −2 %, SK Hynix über −3 %, Nikkei −0,4 % – Chipgesetz weckt neue Zweifel am KI-Handel",
-        "warum": "Der Dämpfer trifft vor allem Speicher- und Ausrüsterwerte; DAX-Futures liegen dagegen 0,4 % im Plus, Bitcoin notiert bei rund 45.000 $ und Gold nahe einem Drei-Wochen-Tief.",
-        "quelle": "Reuters",
-        "url": "https://www.business-standard.com/amp/markets/news/asian-shares-drift-as-us-chip-curbs-revive-concerns-over-ai-trade-126122200074_1.html",
-        "zeit": "22.12., 03:09",
+        "tag": "Unternehmen",
+        "titel": "SAP will französisches KI-Start-up Pigment kaufen – exklusive Gespräche mit den Eigentümern",
+        "warum": "Pigment wurde im Oktober mit 2,3 Mrd. $ bewertet; SAP stärkt damit die KI-gestützte Unternehmensplanung, Preis und Details bleiben offen.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/sap-will-ki-planungsspezialisten-pigment-uebernehmen-12249288",
+        "zeit": "22.12., 10:48",
         "medien": [
-          "Reuters"
+          "dpa",
+          "CNBC"
         ]
       },
       {
@@ -73,32 +98,6 @@
         "zeit": "21.12., 16:40",
         "medien": [
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Handel",
-        "titel": "EU und Großbritannien wenden 10-%-Zölle auf E-Autos vorerst ab – flexiblere Batterieregeln bis Ende 2029",
-        "warum": "Ab Januar müssten sonst 55 % des Fahrzeugwerts aus der EU oder Großbritannien stammen; das Königreich nimmt 35 % der E-Auto-Exporte aus der EU ab – eine Entlastung für VW, BMW und Mercedes.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/deutschland/brexit-folge-eu-und-grossbritannien-wenden-zoelle-auf-e-autos-vorerst-ab/100279555.html",
-        "zeit": "21.12., 17:42",
-        "medien": [
-          "Handelsblatt",
-          "dpa",
-          "t-online"
-        ]
-      },
-      {
-        "tag": "Industrie",
-        "titel": "Meyer Werft und MSC besiegeln Milliardenauftrag: vier Kreuzfahrtschiffe, Option auf zwei weitere, Auslieferung ab 2030",
-        "warum": "Die Absichtserklärung nannte bis zu 10 Mrd. €; der Auftrag sichert die 2024 von Bund und Niedersachsen gerettete Werft, ein Einstieg von MSC wird ausgelotet.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/roundup-2-meyer-werft-und-msc-cruises-schliessen-12248648",
-        "zeit": "21.12., 17:32",
-        "medien": [
-          "dpa",
-          "Handelsblatt",
-          "ZDFheute"
         ]
       }
     ],
@@ -341,7 +340,7 @@
               "p": 30
             }
           ],
-          "notiz": "Am 17.12. +25 bp auf 2,75 %, Inflationsprognose 2026/2027 je 3,1 %, kein Zinspfad. Märkte sahen vor der Sitzung rund 70 % für eine weitere Erhöhung bis März; eine eigene Februar-Wahrscheinlichkeit war nicht belegt. Ab Februar leitet Hernández de Cos die EZB.",
+          "notiz": "Am 17.12. +25 bp auf 2,75 %, Inflationsprognose 2026/2027 je 3,1 %, kein Zinspfad. Vor der Sitzung sahen Märkte rund 70 % für einen weiteren Schritt bis März; laut LSEG-Daten vom 22.12. (Reuters) ist die nächste Erhöhung bis Juni eingepreist. Ab Februar leitet Hernández de Cos die EZB.",
           "quelle": "Geldmarkt laut Reuters, 17.12.",
           "url": "https://whtc.com/2026/12/17/markets-price-in-two-ecb-hikes-by-march-easing-after-summer/"
         },
@@ -387,7 +386,7 @@
       ]
     },
     "kalender": {
-      "stand": "22.12., 09:06 Uhr",
+      "stand": "22.12., 12:07 Uhr",
       "termine": [
         {
           "zeit": "2026-12-21T02:00:00+01:00",
@@ -526,7 +525,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "22.12., 09:06 Uhr",
+      "stand": "22.12., 12:07 Uhr",
       "termine": [
         {
           "zeit": "2026-12-21T15:30:00+01:00",
@@ -677,7 +676,7 @@
       ]
     },
     "deals": {
-      "stand": "Stand 22.12., 09:06 Uhr",
+      "stand": "Stand 22.12., 12:07 Uhr",
       "deals": [
         {
           "art": "Übernahme",
@@ -704,6 +703,60 @@
           ],
           "quelle": "Reuters",
           "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-submit-fourth-sweetened-bid-for-uks-imperial-brands-5097561"
+        },
+        {
+          "art": "Übernahme",
+          "status": "pruefung",
+          "datum": "21.12.",
+          "kaeufer": "Nvidia",
+          "ziel": "Hugging Face",
+          "volumen": "12,9 Mrd. $",
+          "konditionen": "Rund 11,9 Mrd. $ für die Eigentümer plus bis zu 1 Mrd. $ in Aktien für Mitarbeiter; Abschluss im 1. Halbjahr 2027 geplant. US-Justizministerium und EU-Kommission befassen sich mit dem Kauf, Senatoren um Warren und Schumer fordern eine strenge Prüfung.",
+          "wirkung": "Nvidia verliert vorbörslich 4,3 %, vor allem wegen des Chipgesetzes; die Kartellprüfung kommt als weiteres politisches Risiko hinzu.",
+          "aktien": [
+            {
+              "name": "Nvidia",
+              "symbol": "NASDAQ:NVDA"
+            }
+          ],
+          "quelle": "Reuters",
+          "url": "https://www.investing.com/news/stock-market-news/us-senator-warren-urges-doj-scrutiny-of-nvidias-13-billion-hugging-face-acquisition-5099010"
+        },
+        {
+          "art": "Übernahme",
+          "status": "angekuendigt",
+          "datum": "21.12.",
+          "kaeufer": "Unicredit",
+          "ziel": "Commerzbank",
+          "volumen": "rund 35 Mrd. € (Bewertung der Commerzbank)",
+          "konditionen": "Unicredit hält knapp 50 % und hat alle Genehmigungen; Orlopp und drei weitere Vorstände bieten Aufhebungsverträge an, Unicredit verzichtet auf das Misstrauensvotum. Hauptversammlung am 4. Februar, danach wird eine Fusion mit der HVB erwartet.",
+          "wirkung": "Commerzbank stieg am Dienstagmorgen um 0,6 %, Unicredit um 1,7 %; der geordnete Übergang senkt das Risiko eines langen Machtkampfs.",
+          "aktien": [
+            {
+              "name": "Commerzbank",
+              "symbol": "XETR:CBK"
+            }
+          ],
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html"
+        },
+        {
+          "art": "Übernahme",
+          "status": "verhandlung",
+          "datum": "22.12.",
+          "kaeufer": "SAP",
+          "ziel": "Pigment",
+          "volumen": "nicht genannt (letzte Bewertung 2,3 Mrd. $)",
+          "konditionen": "Exklusive Gespräche mit den Anteilseignern des Pariser KI-Planungsspezialisten; Betriebsrat und Behörden müssen noch beteiligt werden, Abschluss im 1. Halbjahr 2027 erwartet.",
+          "wirkung": "Die SAP-Aktie reagierte kaum (rund 190 €); SAP stärkt sein Geschäft mit KI-gestützter Unternehmensplanung.",
+          "aktien": [
+            {
+              "name": "SAP",
+              "symbol": "XETR:SAP"
+            }
+          ],
+          "quelle": "SAP",
+          "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
         },
         {
           "art": "Übernahme",
@@ -749,28 +802,6 @@
           "art": "Übernahme",
           "status": "angekuendigt",
           "datum": "21.12.",
-          "kaeufer": "Capital One",
-          "ziel": "Cars.com",
-          "volumen": "rund 993 Mio. $",
-          "konditionen": "17 $ je Aktie in bar, 33 % über dem Schlusskurs vom Freitag; Verwaltungsrat einstimmig dafür, Übernahmeangebot an die Aktionäre, Abschluss im 1. Quartal 2027 erwartet.",
-          "wirkung": "Cars.com schloss 32 % höher nahe dem Angebotspreis, Capital One 0,3 % tiefer; der Kreditkartenkonzern baut sein Autokreditgeschäft mit Zugang zu über 24 Mio. monatlichen Nutzern aus.",
-          "aktien": [
-            {
-              "name": "Capital One",
-              "symbol": "NYSE:COF"
-            },
-            {
-              "name": "Cars.com",
-              "symbol": "NYSE:CARS"
-            }
-          ],
-          "quelle": "Capital One (Pflichtmitteilung 8-K)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm"
-        },
-        {
-          "art": "Übernahme",
-          "status": "angekuendigt",
-          "datum": "21.12.",
           "kaeufer": "DuPont",
           "ziel": "Nelipak (von Kohlberg)",
           "volumen": "1,63 Mrd. $",
@@ -784,19 +815,6 @@
           ],
           "quelle": "DuPont (Mitteilung)",
           "url": "https://www.dupont.com/news/dupont-to-acquire-nelipak-healthcare-packaging.html"
-        },
-        {
-          "art": "Vertrag",
-          "status": "angekuendigt",
-          "datum": "21.12.",
-          "kaeufer": "MSC Cruises",
-          "ziel": "Meyer Werft",
-          "volumen": "mehrere Mrd. € (Absichtserklärung: bis 10 Mrd. €)",
-          "konditionen": "Vier Kreuzfahrtschiffe der Klasse „New Frontier“ plus Option auf zwei weitere, ab 2030 eines pro Jahr. Bezahlt wird nach Baufortschritt, Bund und Niedersachsen bürgen für den Großteil der Kredite.",
-          "wirkung": "Keine direkte Kursreaktion, da beide nicht börsennotiert sind; der Auftrag sichert die Staatsbeteiligung von je 40 % ab und Arbeit für Zulieferer in Norddeutschland.",
-          "aktien": [],
-          "quelle": "dpa-AFX",
-          "url": "https://www.ariva.de/news/roundup-2-meyer-werft-und-msc-cruises-schliessen-12248648"
         },
         {
           "art": "Staatsbeteiligung",
@@ -879,28 +897,6 @@
           "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic"
         },
         {
-          "art": "Vertrag",
-          "status": "angekuendigt",
-          "datum": "16.12.",
-          "kaeufer": "Apple",
-          "ziel": "Micron",
-          "volumen": "8,5 Mrd. $",
-          "konditionen": "Mehrjähriger Liefervertrag über gemeinsam entwickelten LPDDR5X-Speicher für Apples eigene 5G-Modems; Micron fertigt ab 2028 im Werk Manassas (Virginia) und investiert dort zusätzlich über 1 Mrd. $. Teil von Apples 600-Mrd.-$-US-Investitionszusage.",
-          "wirkung": "Micron stieg nach der Ankündigung um fast 8 % und führte die Chip-Rally an; der Vertrag sichert Nachfrage ab 2028 und stärkt die US-Fertigung gegenüber asiatischen Anbietern.",
-          "aktien": [
-            {
-              "name": "Micron",
-              "symbol": "NASDAQ:MU"
-            },
-            {
-              "name": "Apple",
-              "symbol": "NASDAQ:AAPL"
-            }
-          ],
-          "quelle": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory"
-        },
-        {
           "art": "Übernahme",
           "status": "angekuendigt",
           "datum": "15.12.",
@@ -941,6 +937,18 @@
         ]
       },
       {
+        "tag": "Iran",
+        "titel": "Iran meldet zwei weitere Tanker auf Minen in der Straße von Hormus – einer brennt, einer explodiert",
+        "warum": "Nach Darstellung der Revolutionsgarden fuhren die Schiffe auf nicht genehmigten Routen; das US-Zentralkommando hat solche Meldungen oft bestritten, unabhängig bestätigt ist der Vorfall nicht.",
+        "quelle": "Oilprice.com",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
+        "zeit": "22.12., 10:45",
+        "medien": [
+          "Oilprice.com",
+          "Anadolu"
+        ]
+      },
+      {
         "tag": "Kuwait",
         "titel": "Irans Revolutionsgarden melden Raketenangriff auf US-Patriot-Stellung in Kuwait – angeblich Antwort auf US-Vorstoß bei Dschask",
         "warum": "Kuwaits Armee bestätigt Abwehrfeuer gegen Raketen und Drohnen, Schäden sind nicht belegt; der Tankerkrieg wird wieder zum direkten Schlagabtausch zwischen Iran und den USA.",
@@ -963,19 +971,6 @@
           "New York Times",
           "AP",
           "Euronews"
-        ]
-      },
-      {
-        "tag": "Luftkrieg",
-        "titel": "Russland zielt auf die Dnipro-Brücken von Saporischschja – Selenskyj spricht von „extrem schwieriger Lage“",
-        "warum": "Militärblogger halten die Schrägseilbrücke für stark beschädigt und die Staudammstraße für unpassierbar; damit ist der Nachschub für die Südfront in Gefahr.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/russische-angriffe-auf-dnipro-bruecken-von-saporischschja-12248475",
-        "zeit": "21.12., 15:20",
-        "medien": [
-          "dpa",
-          "Tagesspiegel",
-          "ZDFheute"
         ]
       },
       {
@@ -1020,6 +1015,18 @@
         ]
       },
       {
+        "tag": "Kartellrecht",
+        "titel": "Senatoren um Warren und Schumer fordern Prüfung von Nvidias 13-Mrd.-$-Kauf von Hugging Face",
+        "warum": "Sie fürchten, dass Nvidia Entwickler auf seine Chips lenkt; das Justizministerium untersucht den Deal bereits, auch die EU-Kommission zieht die Prüfung an sich.",
+        "quelle": "Reuters",
+        "url": "https://www.investing.com/news/stock-market-news/us-senator-warren-urges-doj-scrutiny-of-nvidias-13-billion-hugging-face-acquisition-5099010",
+        "zeit": "21.12.",
+        "medien": [
+          "Reuters",
+          "Washington Post"
+        ]
+      },
+      {
         "tag": "Kongress",
         "titel": "Verteidigungsgesetz scheitert vor der Winterpause im Senat – erstmals seit 65 Jahren droht ein Jahr ohne NDAA",
         "warum": "Die Entscheidung fällt damit dem neuen, demokratisch kontrollierten Kongress ab 3. Januar zu; Trump gibt den Demokraten die Schuld.",
@@ -1042,21 +1049,21 @@
           "NBC News",
           "Axios"
         ]
-      },
-      {
-        "tag": "Korea",
-        "titel": "Trump will Kim Jong Un 2027 treffen – und droht Südkorea mit dem Abzug der 28.500 US-Soldaten ohne Handels- und Kostenabkommen",
-        "warum": "Beim Treffen mit Präsident Lee in Mar-a-Lago verknüpft Trump Sicherheit und Handel; der Kongress hat Truppenreduzierungen im Verteidigungsgesetz allerdings eingeschränkt.",
-        "quelle": "AP",
-        "url": "https://baynews9.com/fl/tampa/international/2026/12/19/trump-kim-jong-un-meeting-2027",
-        "zeit": "19.12., 16:09",
-        "medien": [
-          "AP",
-          "Bay News 9"
-        ]
       }
     ],
     "deutschland": [
+      {
+        "tag": "Ukraine",
+        "titel": "Merz: „Dieser Winter wird brutal hart“ – Chance auf Frieden in der Ukraine eher im Frühjahr",
+        "warum": "Der Kanzler sieht bei Putin und Lawrow „erkennbare Unsicherheiten“, warnt aber, Moskau könnte die Feuerpausen zur Neuaufstellung nutzen.",
+        "quelle": "Tagesspiegel",
+        "url": "https://www.tagesspiegel.de/politik/dpa-merz-hofft-auf-frieden-fur-die-ukraine-im-fruhjahr-16442775.html",
+        "zeit": "22.12., 06:55",
+        "medien": [
+          "Tagesspiegel",
+          "dpa"
+        ]
+      },
       {
         "tag": "AfD",
         "titel": "Merz lehnt Bund-Länder-Arbeitsgruppe zum AfD-Verbot ab: Der Bundesrat könne selbst einen Antrag stellen",
@@ -1093,19 +1100,6 @@
         "zeit": "21.12., 07:11",
         "medien": [
           "Handelsblatt"
-        ]
-      },
-      {
-        "tag": "Industrie",
-        "titel": "Meyer Werft und MSC besiegeln Milliardenauftrag: vier Kreuzfahrtschiffe, Option auf zwei weitere, Auslieferung ab 2030",
-        "warum": "Die Absichtserklärung nannte bis zu 10 Mrd. €; der Auftrag sichert die 2024 von Bund und Niedersachsen gerettete Werft, ein Einstieg von MSC wird ausgelotet.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/roundup-2-meyer-werft-und-msc-cruises-schliessen-12248648",
-        "zeit": "21.12., 17:32",
-        "medien": [
-          "dpa",
-          "Handelsblatt",
-          "ZDFheute"
         ]
       },
       {
@@ -4193,6 +4187,55 @@
       "lage": "Die Wall Street hat vier Gewinntage in Folge geschafft (S&P 500 7.349), doch die 10-jährige US-Rendite liegt wieder über 5 %. Das vom Kongress beschlossene Chipgesetz belastet Asiens Technologiewerte; entscheidend werden Trumps Unterschrift und die PCE-Daten am Mittwoch.",
       "meldungen": [
         {
+          "tag": "Märkte",
+          "titel": "Asien gibt nach: Kospi −2 %, SK Hynix über −3 %, Nikkei −0,4 % – Chipgesetz weckt neue Zweifel am KI-Handel",
+          "warum": "Der Dämpfer trifft vor allem Speicher- und Ausrüsterwerte; DAX-Futures liegen dagegen 0,4 % im Plus, Bitcoin notiert bei rund 45.000 $ und Gold nahe einem Drei-Wochen-Tief.",
+          "quelle": "Reuters",
+          "url": "https://www.business-standard.com/amp/markets/news/asian-shares-drift-as-us-chip-curbs-revive-concerns-over-ai-trade-126122200074_1.html",
+          "zeit": "22.12., 03:09",
+          "medien": [
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "Märkte",
+          "titel": "Wall Street steigt den vierten Tag in Folge: S&P 500 +0,7 % auf 7.349 Punkte, Nasdaq wieder über 25.000 – US-Rendite bei 5,01 %",
+          "warum": "Die längste Gewinnserie seit Oktober trotzt der ersten 10-jährigen Rendite über 5 % seit fast zwei Wochen; GM (+7,4 %) führt an, Anthropic verliert am ersten Tag im Nasdaq-100 4,2 %.",
+          "quelle": "AP",
+          "url": "https://www.wptf.com/2026/12/21/20158/",
+          "zeit": "21.12., 23:21",
+          "medien": [
+            "AP",
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "Handel",
+          "titel": "EU und Großbritannien wenden 10-%-Zölle auf E-Autos vorerst ab – flexiblere Batterieregeln bis Ende 2029",
+          "warum": "Ab Januar müssten sonst 55 % des Fahrzeugwerts aus der EU oder Großbritannien stammen; das Königreich nimmt 35 % der E-Auto-Exporte aus der EU ab – eine Entlastung für VW, BMW und Mercedes.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/brexit-folge-eu-und-grossbritannien-wenden-zoelle-auf-e-autos-vorerst-ab/100279555.html",
+          "zeit": "21.12., 17:42",
+          "medien": [
+            "Handelsblatt",
+            "dpa",
+            "t-online"
+          ]
+        },
+        {
+          "tag": "Industrie",
+          "titel": "Meyer Werft und MSC besiegeln Milliardenauftrag: vier Kreuzfahrtschiffe, Option auf zwei weitere, Auslieferung ab 2030",
+          "warum": "Die Absichtserklärung nannte bis zu 10 Mrd. €; der Auftrag sichert die 2024 von Bund und Niedersachsen gerettete Werft, ein Einstieg von MSC wird ausgelotet.",
+          "quelle": "dpa-AFX",
+          "url": "https://www.ariva.de/news/roundup-2-meyer-werft-und-msc-cruises-schliessen-12248648",
+          "zeit": "21.12., 17:32",
+          "medien": [
+            "dpa",
+            "Handelsblatt",
+            "ZDFheute"
+          ]
+        },
+        {
           "tag": "Unternehmen",
           "titel": "GM springt am ersten Tag im Nasdaq-100 um rund 7 % – Goldman erwartet 20 % mehr Gewinn für die Autobranche 2027",
           "warum": "Dazu kommen eine Hochstufung durch HSBC und das geplante US-Verbot chinesischer Autos; der Kontrast zu Anthropic zeigt, dass die Indexaufnahme allein keine Richtung vorgibt.",
@@ -4237,55 +4280,6 @@
             "Handelsblatt",
             "Reuters",
             "dpa"
-          ]
-        },
-        {
-          "tag": "China",
-          "titel": "Weltbank hebt Chinas Wachstumsprognose 2026 auf 4,5 % an, erwartet 2027 aber nur 4,3 %",
-          "warum": "Die Bank rechnet mit einer weiteren Abkühlung; für deutsche Exporteure bleibt China ein schwacher Nachfragemotor.",
-          "quelle": "Weltbank",
-          "url": "https://thedocs.worldbank.org/en/doc/6e7eeab953424bb554f67350d048e50f-0070012026/original/CEU-December-2026-EN.pdf",
-          "zeit": "21.12.",
-          "medien": [
-            "ANI",
-            "Global Times"
-          ]
-        },
-        {
-          "tag": "Atomkraft",
-          "titel": "Amazon bindet sich 20 Jahre an Vistras Atomkraftwerk Beaver Valley und prüft dort zwölf X-energy-Reaktoren mit 960 MW",
-          "warum": "Der Strombedarf der KI-Rechenzentren finanziert neue Kernkraft: Vistra schloss 6,5 %, X-energy 9,3 % höher.",
-          "quelle": "Quartz",
-          "url": "https://qz.com/amazon-vistra-pennsylvania-nuclear-deal-study-reactors-122126",
-          "zeit": "21.12., 15:20",
-          "medien": [
-            "AP"
-          ]
-        },
-        {
-          "tag": "Energie",
-          "titel": "Brent steigt zum Wochenstart um 0,6 bis 0,8 % über 90 $ – Iran greift Umlade-Tanker an, Houthis treffen Pier in Dschasan",
-          "warum": "Brent liegt seit Jahresbeginn 49 % im Plus; Fonds haben ihre Wetten auf steigende Preise binnen einer Woche mehr als verdreifacht.",
-          "quelle": "The Nation",
-          "url": "https://www.nationthailand.com/news/world/40074861",
-          "zeit": "21.12., 01:50",
-          "medien": [
-            "The Nation",
-            "Reuters",
-            "Bloomberg"
-          ]
-        },
-        {
-          "tag": "KI",
-          "titel": "Anthropic steigt um 12 % und schließt erstmals über 2 Billionen Dollar Börsenwert – Aufnahme in den Nasdaq-100 am Montag",
-          "warum": "Die Indexaufnahme zwingt ETFs zu Käufen von geschätzt 18,7 Mrd. $ und verschiebt Gewichte im Nasdaq-100.",
-          "quelle": "Quartz",
-          "url": "https://qz.com/anthropic-stock-2-trillion-market-cap-121826",
-          "zeit": "18.12., 23:10",
-          "medien": [
-            "CNBC",
-            "Bloomberg",
-            "Reuters"
           ]
         }
       ]
@@ -4993,6 +4987,19 @@
       "lage": "Der Krieg am Golf zieht mit dem US-Schlag im Irak und dem gemeldeten Raketenangriff auf Kuwait weitere Kreise. In Europa belastet der Sabotageverdacht in Serbien das Verhältnis zu Moskau, kurz vor der Weihnachts-Waffenruhe in der Ukraine.",
       "meldungen": [
         {
+          "tag": "Luftkrieg",
+          "titel": "Russland zielt auf die Dnipro-Brücken von Saporischschja – Selenskyj spricht von „extrem schwieriger Lage“",
+          "warum": "Militärblogger halten die Schrägseilbrücke für stark beschädigt und die Staudammstraße für unpassierbar; damit ist der Nachschub für die Südfront in Gefahr.",
+          "quelle": "dpa-AFX",
+          "url": "https://www.ariva.de/news/russische-angriffe-auf-dnipro-bruecken-von-saporischschja-12248475",
+          "zeit": "21.12., 15:20",
+          "medien": [
+            "dpa",
+            "Tagesspiegel",
+            "ZDFheute"
+          ]
+        },
+        {
           "tag": "Libanon",
           "titel": "Macron besucht Blauhelme im Südlibanon und fordert neue internationale Truppe als UNIFIL-Ersatz",
           "warum": "Er verlangt zugleich Israels Rückzug; mit dem Ende des Mandats zum Jahreswechsel droht sonst ein Sicherheitsvakuum zwischen Israel und Hisbollah.",
@@ -5082,25 +5089,24 @@
             "Al Jazeera",
             "ZDFheute"
           ]
-        },
-        {
-          "tag": "Jemen",
-          "titel": "Houthi-Drohne trifft Flüssiggasanlage von Khazeen Gas in Dschidda – erster Angriff nach der Drohung gegen saudische Rotmeerhäfen",
-          "warum": "Nur Stunden nach der Drohung setzen die Houthis sie um; die Koalition kündigt eine harte Antwort an. Damit steigt das Risiko für Saudi-Arabiens Rotmeer-Exportroute, über die das Königreich Hormus umgeht.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
-          "zeit": "20.12., 10:24",
-          "medien": [
-            "Al Jazeera",
-            "AFP",
-            "Reuters"
-          ]
         }
       ]
     },
     "usa": {
       "lage": "Der Kongress ist in der Winterpause: Das Chipgesetz liegt beim Präsidenten, das Verteidigungsgesetz ist vorerst gescheitert. Ab 3. Januar übernehmen die Demokraten die Mehrheit in beiden Kammern, was Trumps Spielraum deutlich verkleinert.",
       "meldungen": [
+        {
+          "tag": "Korea",
+          "titel": "Trump will Kim Jong Un 2027 treffen – und droht Südkorea mit dem Abzug der 28.500 US-Soldaten ohne Handels- und Kostenabkommen",
+          "warum": "Beim Treffen mit Präsident Lee in Mar-a-Lago verknüpft Trump Sicherheit und Handel; der Kongress hat Truppenreduzierungen im Verteidigungsgesetz allerdings eingeschränkt.",
+          "quelle": "AP",
+          "url": "https://baynews9.com/fl/tampa/international/2026/12/19/trump-kim-jong-un-meeting-2027",
+          "zeit": "19.12., 16:09",
+          "medien": [
+            "AP",
+            "Bay News 9"
+          ]
+        },
         {
           "tag": "Bundesgericht",
           "titel": "Bundesrichterin kippt Trumps Auflagen für Familienplanungszentren (Title X)",
@@ -5193,23 +5199,25 @@
             "Axios",
             "Washington Post"
           ]
-        },
-        {
-          "titel": "Senat stoppt Trumps Kandidaten für den Botschafterposten in Kolumbien und bremst die Saudi-Nominierung",
-          "warum": "Seltener Rückschlag für Trump im eigenen Senat, kurz nach dem überstimmten Epstein-Veto.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination",
-          "zeit": "20.12.",
-          "medien": [
-            "Al Jazeera",
-            "Reuters"
-          ]
         }
       ]
     },
     "deutschland": {
       "lage": "Die Koalition streitet über die Prüfung eines AfD-Verbots und über leere Gasspeicher, und die Union erwägt für das Frühjahr ein Reform-Ultimatum an die SPD. In Berlin steht die Linke vor der Übernahme des Rathauses, im Januar wählt die SPD ihre neue Spitze.",
       "meldungen": [
+        {
+          "tag": "Industrie",
+          "titel": "Meyer Werft und MSC besiegeln Milliardenauftrag: vier Kreuzfahrtschiffe, Option auf zwei weitere, Auslieferung ab 2030",
+          "warum": "Die Absichtserklärung nannte bis zu 10 Mrd. €; der Auftrag sichert die 2024 von Bund und Niedersachsen gerettete Werft, ein Einstieg von MSC wird ausgelotet.",
+          "quelle": "dpa-AFX",
+          "url": "https://www.ariva.de/news/roundup-2-meyer-werft-und-msc-cruises-schliessen-12248648",
+          "zeit": "21.12., 17:32",
+          "medien": [
+            "dpa",
+            "Handelsblatt",
+            "ZDFheute"
+          ]
+        },
         {
           "tag": "Verteidigung",
           "titel": "Bund steigt mit 50 % beim Panzerbauer KNDS ein – KfW unterzeichnet Kaufvertrag, Frankreich hält die andere Hälfte",
@@ -5291,19 +5299,6 @@
           "tag": "Bundesrat",
           "titel": "Bundesrat billigt Stromsteuersenkung für alle: EU-Minimum ab 1. Januar, befristet bis Ende 2027",
           "warum": "Entlastet Haushalte und Mittelstand bei den Stromkosten, kostet aber rund 5 Mrd. € Steuereinnahmen.",
-          "quelle": "Handelsblatt",
-          "url": "https://handelsblatt.com/politik/deutschland/bundespolitik-bundesrat-macht-weg-fuer-mehr-geheimdienst-befugnisse-frei/100137034.html",
-          "zeit": "18.12.",
-          "medien": [
-            "Handelsblatt",
-            "dpa",
-            "Stuttgarter Zeitung"
-          ]
-        },
-        {
-          "tag": "Bundesrat",
-          "titel": "Bundesrat billigt Reform des Nachrichtendienstrechts – mehr Befugnisse für BND und Verfassungsschutz",
-          "warum": "Erweiterte Telekommunikationsüberwachung und biometrischer Datenabgleich; kein Vermittlungsausschuss, die Regierung spricht von einer „Jahrhundertreform“.",
           "quelle": "Handelsblatt",
           "url": "https://handelsblatt.com/politik/deutschland/bundespolitik-bundesrat-macht-weg-fuer-mehr-geheimdienst-befugnisse-frei/100137034.html",
           "zeit": "18.12.",
@@ -6683,6 +6678,19 @@
       "lage": "Der Gaspreis entspannt sich trotz leerer Speicher, Öl bleibt wegen der Angriffe am Golf teuer. Zum Jahreswechsel greifen das EU-Verbot für russisches Gas und die Stromsteuersenkung.",
       "meldungen": [
         {
+          "tag": "Öl",
+          "titel": "Brent steigt zum Wochenstart um 0,6 bis 0,8 % über 90 $ – Iran greift Umlade-Tanker an, Houthis treffen Pier in Dschasan",
+          "warum": "Brent liegt seit Jahresbeginn 49 % im Plus; Fonds haben ihre Wetten auf steigende Preise binnen einer Woche mehr als verdreifacht.",
+          "quelle": "The Nation",
+          "url": "https://www.nationthailand.com/news/world/40074861",
+          "zeit": "21.12., 01:50",
+          "medien": [
+            "The Nation",
+            "Reuters",
+            "Bloomberg"
+          ]
+        },
+        {
           "tag": "Gas",
           "titel": "Iran schließt am Dienstag landesweit die Behörden, um Gas zu sparen – dritte Zwangspause binnen Wochen",
           "warum": "Die Energiekrise im Iran verschärft sich unter Blockade und Sanktionen; Außenminister Araghchi sagt, „niemand im Iran wird vor dem Feind knien“.",
@@ -6770,19 +6778,6 @@
             "Tagesspiegel",
             "dpa",
             "Handelsblatt"
-          ]
-        },
-        {
-          "tag": "Strom",
-          "titel": "Bundesrat billigt Stromsteuersenkung für alle: EU-Minimum ab 1. Januar, befristet bis Ende 2027",
-          "warum": "Entlastet Haushalte und Mittelstand bei den Stromkosten, kostet aber rund 5 Mrd. € Steuereinnahmen.",
-          "quelle": "Handelsblatt",
-          "url": "https://handelsblatt.com/politik/deutschland/bundespolitik-bundesrat-macht-weg-fuer-mehr-geheimdienst-befugnisse-frei/100137034.html",
-          "zeit": "18.12.",
-          "medien": [
-            "Handelsblatt",
-            "dpa",
-            "Stuttgarter Zeitung"
           ]
         }
       ]
@@ -7059,7 +7054,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 22.12., 09:06 Uhr",
+    "stand": "Stand 22.12., 12:07 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7226,7 +7221,7 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Zwei Tage vor der vereinbarten Weihnachts-Waffenruhe (24. bis 26.12.) meldet die Ukraine sieben Tote und 71 Verletzte binnen eines Tages sowie 154 Drohnen in der Nacht. Schwerpunkt ist Saporischschja, wo Russland auf die Dnipro-Brücken und das Stromnetz zielt. Am Boden meldet Kiew rund 400 km² Geländegewinn im Donbass, was unabhängig nicht geprüft ist.",
+        "lage": "Zwei Tage vor der vereinbarten Weihnachts-Waffenruhe (24. bis 26.12.) meldet die Ukraine sieben Tote und 71 Verletzte binnen eines Tages sowie 154 Drohnen in der Nacht. Schwerpunkt ist Saporischschja, wo Russland auf die Dnipro-Brücken und das Stromnetz zielt; umgekehrt haben ukrainische Schläge den regulären Zugverkehr über die Krim-Brücke unterbrochen. Kanzler Merz sieht eine Friedenschance eher im Frühjahr.",
         "meldungen": [
           {
             "tag": "Ukraine",
@@ -7238,6 +7233,19 @@
             "medien": [
               "Kyiv Independent",
               "Ukrinform"
+            ]
+          },
+          {
+            "tag": "Krim",
+            "titel": "Nach Schlägen auf die Krim-Brücke: Russland will Bahnreisende per Fähre auf die Krim bringen",
+            "warum": "Die Straßenverbindung ist seit dem Treffer im November unterbrochen, nun fällt auch der reguläre Fernzugverkehr aus; das erschwert den Nachschub für die Südfront.",
+            "quelle": "Kyiv Independent",
+            "url": "https://kyivindependent.com/russia-to-transport-passengers-to-occupied-crimea-by-ferry-following-ukrainian-attack-on-crimean-bridge/",
+            "zeit": "21.12., 12:29",
+            "medien": [
+              "Kyiv Independent",
+              "Moscow Times",
+              "Reuters"
             ]
           },
           {
@@ -7277,17 +7285,6 @@
               "Kyiv Independent",
               "Tagesspiegel"
             ]
-          },
-          {
-            "tag": "Luftkrieg",
-            "titel": "Russischer Tagesangriff in der Region Winnyzja tötet 16-Jährigen, 18 Verletzte",
-            "warum": "Der Angriff trifft eine Region weit hinter der Front.",
-            "quelle": "Kyiv Independent",
-            "url": "https://kyivindependent.com/russian-daytime-strike-kills-16-year-old-boy-in-vinnytsia-oblast/",
-            "zeit": "21.12., 16:54",
-            "medien": [
-              "Kyiv Independent"
-            ]
           }
         ]
       },
@@ -7297,7 +7294,7 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Der Tankerkrieg wird wieder zum direkten Schlagabtausch: Nach dem US-Schlag im Südirak mit drei getöteten Iranern droht Irans Sicherheitschef Resaei mit Rache, die Revolutionsgarden melden Raketen auf eine Patriot-Stellung in Kuwait. Laut UKMTO passieren rund 33 statt früher 138 Schiffe am Tag die Straße von Hormus. Heute beraten Trump und Israels Premier Eisenkot über das weitere Vorgehen.",
+        "lage": "Nach dem US-Schlag im Südirak mit drei getöteten Iranern droht Irans Sicherheitschef Resaei mit Rache, die Revolutionsgarden melden Raketen auf eine Patriot-Stellung in Kuwait; am Dienstag sprachen sie zudem von zwei weiteren Tankern, die in Hormus auf Minen gelaufen seien (unbestätigt). Laut UKMTO passieren rund 33 statt früher 138 Schiffe am Tag die Meerenge. Heute um 23:00 Uhr beraten Trump und Israels Premier Eisenkot über das weitere Vorgehen.",
         "meldungen": [
           {
             "tag": "Iran",
@@ -7310,6 +7307,18 @@
               "Reuters",
               "Times of Israel",
               "Al Jazeera"
+            ]
+          },
+          {
+            "tag": "Iran",
+            "titel": "Iran meldet zwei weitere Tanker auf Minen in der Straße von Hormus – einer brennt, einer explodiert",
+            "warum": "Nach Darstellung der Revolutionsgarden fuhren die Schiffe auf nicht genehmigten Routen; das US-Zentralkommando hat solche Meldungen oft bestritten, unabhängig bestätigt ist der Vorfall nicht.",
+            "quelle": "Oilprice.com",
+            "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
+            "zeit": "22.12., 10:45",
+            "medien": [
+              "Oilprice.com",
+              "Anadolu"
             ]
           },
           {
@@ -7333,18 +7342,6 @@
             "medien": [
               "NBC News",
               "Axios"
-            ]
-          },
-          {
-            "tag": "Iran",
-            "titel": "Rubio: USA sind einem Ende des Iran-Kriegs nicht näher – „die Welt hat sich angepasst“",
-            "warum": "Laut UKMTO passieren rund 33 statt früher 138 Schiffe am Tag die Straße von Hormus, Rubio selbst nennt 80 % des Normalverkehrs – die Angaben gehen weit auseinander.",
-            "quelle": "Military.com",
-            "url": "https://www.military.com/rubio-says-us-is-not-closer-to-ending-iran-war-as-strait-of-hormuz-tanker-attacks-continue",
-            "zeit": "21.12., 22:51",
-            "medien": [
-              "CNBC",
-              "Fox News"
             ]
           },
           {
@@ -7942,44 +7939,44 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, libanesisches Gesundheitsministerium, Houthi-Behörden laut AFP/Reuters; Stand 20.12.2026"
   },
   "briefing": {
-    "stand": "22.12., 09:06 Uhr",
+    "stand": "22.12., 12:07 Uhr",
     "saetze": [
       {
         "tag": "Politik",
-        "text": "Der US-Kongress hat schärfere Exportkontrollen für KI-Chips beschlossen (Repräsentantenhaus 331:0), jetzt liegt das Gesetz bei Trump – ob er unterschreibt, lässt das Weiße Haus offen, Chipwerte wie Infineon stehen heute unter Druck.",
-        "quelle": "ABC News",
-        "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+        "text": "Das einstimmig beschlossene US-Chipgesetz trifft jetzt die Kurse: Nvidia verliert vorbörslich 4,3 %, AMD 4,7 %, der Nasdaq-Future 1 % – ob Trump unterschreibt, ist weiter offen, und China droht mit Gegenmaßnahmen.",
+        "quelle": "Reuters",
+        "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-futures-slip-as-chip-exportcontrol-bill-rekindles-ai-jitters-5099842"
       },
       {
         "tag": "Konflikte",
-        "text": "Irans Sicherheitschef Resaei droht nach dem US-Schlag im Südirak mit drei toten Iranern offen mit Rache – heute trifft Trump Israels Premier Eisenkot in Mar-a-Lago, Brent hält sich bei rund 90,50 $.",
-        "quelle": "Reuters",
-        "url": "https://whtc.com/2026/12/22/irans-security-chief-promises-revenge-for-hasty-assassinations/"
+        "text": "Brent steigt den fünften Tag in Folge auf rund 91,7 $: Iran droht nach dem US-Schlag im Irak mit Rache und meldet zwei weitere Tanker auf Minen in Hormus – heute um 23:00 Uhr trifft Trump Israels Premier Eisenkot.",
+        "quelle": "Oilprice.com",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html"
       },
       {
         "tag": "Zinsen",
-        "text": "Die 10-jährige US-Rendite liegt bei rund 5,01 %; heute um 16:00 Uhr kommt das US-Verbrauchervertrauen (erwartet 101,5 nach 103,3), morgen um 14:30 Uhr die PCE-Inflation – eine Fed-Erhöhung im Januar ist zu 84 % eingepreist.",
-        "quelle": "Reuters",
-        "url": "https://www.business-standard.com/amp/markets/news/asian-shares-drift-as-us-chip-curbs-revive-concerns-over-ai-trade-126122200074_1.html"
+        "text": "Die US-Rendite liegt bei rund 5,01 %, die Bundrendite steigt auf 3,23 %; heute um 16:00 Uhr kommt das US-Verbrauchervertrauen (erwartet 101,5 nach 103,3), morgen um 14:30 Uhr die PCE-Inflation – eine Fed-Erhöhung im Januar war zuletzt zu 84 % eingepreist.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.finanzen.net/nachricht/anleihen/deutsche-anleihen-weitere-kursverluste-kursgewinne-an-aktienmaerkten-belasten-16128874"
       },
       {
         "tag": "Unternehmen",
-        "text": "Imperial Brands lehnt auch das vierte Gebot von Altria und Japan Tobacco über 39,77 £ je Aktie (knapp 30 Mrd. £) ab, die Aktie fiel um fast 5 % – bis Donnerstag müssen die Bieter nachlegen oder aussteigen.",
-        "quelle": "Reuters",
-        "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-submit-fourth-sweetened-bid-for-uks-imperial-brands-5097561"
+        "text": "Commerzbank-Chefin Orlopp und drei weitere Vorstände bieten ihren Rückzug an, Unicredit (knapp 50 %) verzichtet dafür auf das Misstrauensvotum am 4. Februar – der Machtkampf ist damit praktisch entschieden.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html"
       },
       {
         "tag": "Märkte",
-        "text": "Der DAX dürfte nach dem Plus von 1,3 % am Montag (25.787 Punkte) heute erneut leicht höher starten, getragen von Rüstungs- und Technologiewerten – die Marke von 26.000 Punkten rückt näher.",
-        "quelle": "Reuters",
-        "url": "https://www.onvista.de/news/2026/12-22-dax-hoeher-erwartet-us-besuch-von-eisenkot-und-deutsche-schulden-im-blick-0-20-26595814"
+        "text": "Der Dax hat zeitweise die 26.000 Punkte übersprungen und liegt 0,7 % im Plus bei 25.978 Punkten: Autowerte gewinnen bis zu 2,3 %, Infineon verliert 2,4 %.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/aktien-frankfurt-dax-setzt-weihnachtsrally-fort-12249359"
       }
     ],
     "details": [
       {
         "tag": "Politik",
-        "titel": "331:0 – der Kongress schickt Trump ein Chipgesetz, das er kaum wollen kann",
-        "text": "Das Repräsentantenhaus hat am Montag den Export Controls Modernization Act (S. 6088) ohne Gegenstimme angenommen, einen Tag nach dem Senat. Das Gesetz teilt KI-Chips nach Leistung in zwei Klassen: „Restricted“ sind Spitzenchips wie Nvidias Blackwell-Reihe, „covered“ ältere Modelle wie der H200. Es bündelt drei Vorhaben: Der AI Overwatch Act gibt dem Kongress mehr Kontrolle über Exportlizenzen, der Chip Security Act verlangt Standortnachweise gegen Schmuggel, und der Match Act soll Verbündete zu denselben Regeln für Fertigungsanlagen drängen.\n\nOb Trump unterschreibt, ist offen. Er hat sich als Verteidiger von Nvidia und Konzernchef Jensen Huang gezeigt. Eine Besonderheit des US-Verfassungsrechts spielt ihm in die Hände: Ist der Kongress vertagt und unterschreibt der Präsident nicht innerhalb von zehn Tagen, verfällt ein Gesetz ohne Veto. Dieses „Pocket Veto“ kann das Parlament nicht überstimmen, der neue Kongress müsste ab Januar von vorn beginnen.\n\nChinas Außenministerium kündigt „entschlossene Maßnahmen“ an. Kritik kommt auch aus der EU, denn der Match Act träfe Ausrüster wie ASML. An der Wall Street verloren Applied Materials und Lam Research am Montag jeweils rund 3 %, Nvidia hielt sich mit +0,2 %.",
+        "titel": "331:0 für das Chipgesetz – und jetzt reagieren die Kurse",
+        "text": "Das Repräsentantenhaus hat am Montag den Export Controls Modernization Act (S. 6088) ohne Gegenstimme angenommen, einen Tag nach dem Senat. Das Gesetz teilt KI-Chips nach Leistung in zwei Klassen: „Restricted“ sind Spitzenchips wie Nvidias Blackwell-Reihe, „covered“ ältere Modelle wie der H200. Es bündelt drei Vorhaben: Der AI Overwatch Act gibt dem Kongress mehr Kontrolle über Exportlizenzen, der Chip Security Act verlangt Standortnachweise gegen Schmuggel, und der Match Act soll Verbündete zu denselben Regeln für Fertigungsanlagen drängen.\n\nOb Trump unterschreibt, ist offen. Er hat sich als Verteidiger von Nvidia und Konzernchef Jensen Huang gezeigt. Eine Besonderheit des US-Verfassungsrechts spielt ihm in die Hände: Ist der Kongress vertagt und unterschreibt der Präsident nicht innerhalb von zehn Tagen, verfällt ein Gesetz ohne Veto. Dieses „Pocket Veto“ kann das Parlament nicht überstimmen, der neue Kongress müsste ab Januar von vorn beginnen.\n\nChina kündigt Gegenmaßnahmen an; der Handelsfrieden mit den USA läuft ohnehin am 10. Januar aus. Kritik kommt auch aus der EU, denn der Match Act träfe Ausrüster wie ASML. Am Montag hielt sich Nvidia noch mit +0,2 %, am Dienstag ist die Gelassenheit vorbei: Vorbörslich fallen Nvidia um 4,3 %, AMD um 4,7 % und Broadcom um 3,5 %, der Nasdaq-Future verliert 1 %. In Europa geben ASML 2,8 % und Aixtron gut 4 % nach.",
         "wirkung": [
           {
             "markt": "Chip-Ausrüster (ASML, Applied Materials)",
@@ -7989,7 +7986,7 @@
           {
             "markt": "Nvidia",
             "richtung": "unsicher",
-            "warum": "Unterschreibt Trump: Druck durch wegfallendes China-Geschäft. Lässt er das Gesetz verfallen: Erleichterung, aber neuer Anlauf im Januar."
+            "warum": "Vorbörslich −4,3 %. Unterschreibt Trump: weiterer Druck durch wegfallendes China-Geschäft. Lässt er das Gesetz verfallen: Erleichterung, aber neuer Anlauf im Januar."
           },
           {
             "markt": "Seltene Erden & Autozulieferer",
@@ -8009,12 +8006,12 @@
       {
         "tag": "Konflikte",
         "titel": "US-Schlag im Irak, Raketen auf Kuwait: der Golfkrieg wird wieder direkt",
-        "text": "An der Straße zwischen Bagdad und Basra traf am Montag ein Angriff ein Fahrzeug. Getötet wurden ein Kommandeur einer irantreuen Miliz und mehrere Iraner, die Angaben zur Zahl der Toten schwanken zwischen zwei und vier. Ein US-Vertreter bestätigte der „Jerusalem Post“, dass die USA dahinterstehen. Am späten Abend meldeten Irans Revolutionsgarden Raketen auf eine Patriot-Stellung auf dem Stützpunkt Ali al-Salem in Kuwait, als Antwort auf einen angeblichen US-Vorstoß bei Dschask. Kuwait bestätigt Abwehrfeuer, Schäden sind nicht belegt. Am Dienstagmorgen drohte Irans Sicherheitschef Resaei mit Rache für „übereilte Attentate“: Im Irak starben drei Iraner, westlich von Teheran kamen ein Spezialist und sein Fahrer bei einer Autoexplosion um.\n\nAuch im Jemen dreht sich die Spirale weiter: Die saudisch geführte Koalition bombardierte Houthi-Lager in Taiz, Saudi-Arabien fing Drohnen Richtung Riad ab. US-Außenminister Rubio sagte in einem Interview, ein Kriegsende sei nicht näher gerückt, die Welt habe sich aber angepasst.\n\nWie stark der Ölfluss leidet, ist umstritten: Laut UKMTO passieren nur rund 33 statt 138 Schiffe am Tag die Straße von Hormus, Rubio spricht von 80 % des normalen Verkehrs. Heute empfängt Trump Israels Premier Eisenkot in Mar-a-Lago. Eisenkot will eine neue Offensive gegen Iran nur in Abstimmung mit Washington.",
+        "text": "An der Straße zwischen Bagdad und Basra traf am Montag ein Angriff ein Fahrzeug. Getötet wurden ein Kommandeur einer irantreuen Miliz und mehrere Iraner, die Angaben zur Zahl der Toten schwanken zwischen zwei und vier. Ein US-Vertreter bestätigte der „Jerusalem Post“, dass die USA dahinterstehen. Am späten Abend meldeten Irans Revolutionsgarden Raketen auf eine Patriot-Stellung auf dem Stützpunkt Ali al-Salem in Kuwait, als Antwort auf einen angeblichen US-Vorstoß bei Dschask. Kuwait bestätigt Abwehrfeuer, Schäden sind nicht belegt. Am Dienstagmorgen drohte Irans Sicherheitschef Resaei mit Rache für „übereilte Attentate“: Im Irak starben drei Iraner, westlich von Teheran kamen ein Spezialist und sein Fahrer bei einer Autoexplosion um.\n\nAuch im Jemen dreht sich die Spirale weiter: Die saudisch geführte Koalition bombardierte Houthi-Lager in Taiz, Saudi-Arabien fing Drohnen Richtung Riad ab. US-Außenminister Rubio sagte in einem Interview, ein Kriegsende sei nicht näher gerückt, die Welt habe sich aber angepasst.\n\nWie stark der Ölfluss leidet, ist umstritten: Laut UKMTO passieren nur rund 33 statt 138 Schiffe am Tag die Straße von Hormus, Rubio spricht von 80 % des normalen Verkehrs. Am Dienstag meldeten die Revolutionsgarden zwei weitere Tanker, die auf nicht genehmigten Routen auf Minen gelaufen seien; das US-Militär hat solche Angaben oft bestritten. Brent stieg am Mittag auf rund 91,7 $. Um 23:00 Uhr Berliner Zeit empfängt Trump Israels Premier Eisenkot in Mar-a-Lago, Analysten erwarten eher keine großen Ankündigungen. Eisenkot will eine neue Offensive gegen Iran nur in Abstimmung mit Washington.",
         "wirkung": [
           {
             "markt": "Brent",
             "richtung": "unsicher",
-            "warum": "Signale für eine neue Iran-Offensive: Preis steigt über das Zwei-Wochen-Hoch. Setzen Trump und Eisenkot auf Druck ohne Angriff: Entspannung unter 90 $."
+            "warum": "Signale für eine neue Iran-Offensive: Der Preis steigt über das heutige Hoch von rund 92 $ hinaus. Setzen Trump und Eisenkot auf Druck ohne Angriff: Entspannung Richtung 90 $."
           },
           {
             "markt": "Tankerfracht & Versicherung",
@@ -8039,7 +8036,7 @@
       {
         "tag": "Zinsen",
         "titel": "US-Rendite über 5 % – Verbrauchervertrauen heute, PCE-Test morgen",
-        "text": "Die Rendite zehnjähriger US-Anleihen ist erstmals seit fast zwei Wochen über 5 % gestiegen und lag am frühen Morgen bei rund 5,02 %. Laut CME FedWatch rechnen die Märkte zu 84 % mit einer Fed-Erhöhung am 27. Januar auf 4,25 bis 4,50 %. Auch in Europa ziehen die Renditen an: Bundesanleihen auf 3,21 %, britische Gilts auf 5,03 %. Das britische Wachstum im dritten Quartal wurde am Dienstag von 0,7 auf 0,6 % gesenkt, was die Bank of England vor einer Erhöhung im Februar eher bremst.\n\nHeute um 16:00 Uhr erscheint das Verbrauchervertrauen des Conference Board, erwartet werden 101,5 nach 103,3 Punkten. Wichtiger ist morgen um 14:30 Uhr der PCE-Preisindex: Die Kernrate soll im Monat um 0,2 % steigen. Zum Vorjahr nennen Umfragen 3,3 %, Reuters 3,4 %. Zeitgleich kommen die dritte BIP-Schätzung (erwartet 4,3 %) und die Aufträge für langlebige Güter (erwartet −0,7 %).\n\nVor den Feiertagen handeln weniger Marktteilnehmer. Dadurch können schon kleine Überraschungen große Kursbewegungen auslösen. Frankfurt handelt bis Mittwoch, die Wall Street am Donnerstag verkürzt.",
+        "text": "Die Rendite zehnjähriger US-Anleihen ist erstmals seit fast zwei Wochen über 5 % gestiegen und lag am frühen Morgen bei rund 5,02 %. Laut CME FedWatch rechnen die Märkte zu 84 % mit einer Fed-Erhöhung am 27. Januar auf 4,25 bis 4,50 %. Auch in Europa ziehen die Renditen an: Bundesanleihen auf 3,23 %, britische Gilts auf 5,03 %. Das britische Wachstum im dritten Quartal wurde am Dienstag von 0,7 auf 0,6 % gesenkt, was die Bank of England vor einer Erhöhung im Februar eher bremst.\n\nHeute um 16:00 Uhr erscheint das Verbrauchervertrauen des Conference Board, erwartet werden 101,5 nach 103,3 Punkten. Wichtiger ist morgen um 14:30 Uhr der PCE-Preisindex: Die Kernrate soll im Monat um 0,2 % steigen. Zum Vorjahr nennen Umfragen 3,3 %, Reuters 3,4 %. Zeitgleich kommen die dritte BIP-Schätzung (erwartet 4,3 %) und die Aufträge für langlebige Güter (erwartet −0,7 %).\n\nVor den Feiertagen handeln weniger Marktteilnehmer. Dadurch können schon kleine Überraschungen große Kursbewegungen auslösen. Frankfurt handelt bis Mittwoch, die Wall Street am Donnerstag verkürzt.",
         "wirkung": [
           {
             "markt": "US-Renditen 10 J.",
@@ -8068,63 +8065,68 @@
       },
       {
         "tag": "Unternehmen",
-        "titel": "Imperial Brands pokert: viertes Gebot abgelehnt, Frist am Donnerstag",
-        "text": "Der Verwaltungsrat von Imperial Brands hat das vierte Gebot von Altria und Japan Tobacco einstimmig zurückgewiesen. Es umfasst 38,50 £ in bar plus bis zu 1,27 £ an Dividenden und bewertet den Konzern mit 29,87 Mrd. £. Das sind gut 31 % mehr als der Kurs vom 25. November. Der Verwaltungsrat signalisierte aber, vor Ablauf der Frist über ein höheres Angebot zu sprechen.\n\nNach britischem Übernahmerecht müssen die Bieter bis Donnerstag ein festes Angebot vorlegen oder sich zurückziehen; die Frist ließe sich nur mit Zustimmung von Imperial verlängern. Die Aktie fiel um fast 5 % auf 34,01 £ und liegt damit rund 14 % unter dem Gebot. Ein so großer Abstand zeigt, dass viele Anleger ein Scheitern für möglich halten.\n\nParallel läuft der nächste britische Übernahmepoker: Für den Luftfahrtzulieferer Melrose müssen Advent und Bain bis 6. Januar ein festes Angebot abgeben, MTU Aero Engines prüft ein Gegengebot.",
+        "titel": "Commerzbank: Die Spitze geht, Unicredit übernimmt die Regie",
+        "text": "Vorstandschefin Bettina Orlopp, ihr Stellvertreter Michael Kotzbauer, Finanzvorstand Carsten Schmitt und Personalvorständin Sabine Mlnarsky haben dem Aufsichtsrat verbindlich Aufhebungsvereinbarungen angeboten. Im Gegenzug zieht Unicredit den Antrag zurück, auf der außerordentlichen Hauptversammlung am 4. Februar dem gesamten Vorstand das Vertrauen zu entziehen. Alle vier bleiben, bis Nachfolger im Amt sind.\n\nMit knapp 50 % der Aktien hätte Unicredit die Abstimmung ohnehin gewonnen, denn auf Hauptversammlungen ist in der Regel nicht das gesamte Kapital vertreten. Die Italiener wollen neun der zehn Aufsichtsräte der Kapitalseite stellen, Unicredit-Chef Andrea Orcel soll Jens Weidmann als Vorsitzenden ablösen. Der Bund, der gut 13 % hält, hat seinen Widerstand aufgegeben: Finanzminister Klingbeil hat mit Orcel vereinbart, dass die Commerzbank eine börsennotierte AG mit Sitz in Frankfurt bleibt.\n\nErwartet wird nun ein Zusammenschluss mit der Hypovereinsbank, bei dem rund 7.000 Stellen wegfallen sollen. Im zweiten großen Übernahmepoker, dem um Imperial Brands, läuft am Donnerstag die Frist für ein festes Angebot von Altria und Japan Tobacco ab; das vierte Gebot über 39,77 £ je Aktie hatte Imperial am Montag abgelehnt.",
         "wirkung": [
+          {
+            "markt": "Commerzbank",
+            "richtung": "seitwaerts",
+            "warum": "Unicredit kontrolliert die Bank faktisch bereits; der Kurs folgt vor allem der Unicredit-Aktie und der Hoffnung auf Abfindungen der übrigen Aktionäre."
+          },
+          {
+            "markt": "Unicredit",
+            "richtung": "steigt",
+            "warum": "Ein geordneter Übergang macht Einsparungen aus der Fusion mit der HVB früher planbar; die Aktie gewann am Morgen 1,7 %."
+          },
+          {
+            "markt": "Europäische Bankaktien",
+            "richtung": "steigt",
+            "warum": "Die Übernahme zeigt, dass grenzüberschreitende Fusionen in Europa möglich sind, und stützt die Fantasie für weitere; der Sektor legte am Morgen 1,5 % zu."
+          },
           {
             "markt": "Imperial Brands",
             "richtung": "unsicher",
-            "warum": "Höheres oder festes Gebot: Kurs springt Richtung 40 £. Rückzug: Die Übernahmeprämie verschwindet."
-          },
-          {
-            "markt": "Altria und Japan Tobacco",
-            "richtung": "unsicher",
-            "warum": "Ein teurerer Kauf belastet Bilanz und Dividendenfantasie, ein Ausstieg würde die Aktien eher entlasten."
-          },
-          {
-            "markt": "British American Tobacco",
-            "richtung": "steigt",
-            "warum": "Ein Zustandekommen würde die Bewertung der verbliebenen Tabakkonzerne stützen."
+            "warum": "Festes oder höheres Gebot bis Donnerstag: Kurs springt Richtung 40 £. Rückzug: Die Übernahmeprämie verschwindet."
           }
         ],
-        "quelle": "Reuters",
-        "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-submit-fourth-sweetened-bid-for-uks-imperial-brands-5097561",
-        "zeit": "21.12., 18:06"
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html",
+        "zeit": "21.12., 23:20"
       },
       {
         "tag": "Märkte",
-        "titel": "Vierter Gewinntag an der Wall Street – aber der Chipsektor zieht nicht mehr mit",
-        "text": "Der S&P 500 stieg am Montag um 0,7 % auf 7.349 Punkte, der Dow um 0,5 % auf 49.800, und der Nasdaq übersprang wieder die Marke von 25.000. Es ist die längste Gewinnserie seit Oktober. Getragen wurde sie nicht von Chips, sondern von anderen Namen: Alphabet gewann 2,6 %, General Motors nach der Aufnahme in den Nasdaq-100 sogar 7,4 %. Anthropic verringerte sein Minus am ersten Index-Tag von 11 auf 4,2 %.\n\nBewegung gab es auch bei Energieversorgern: Vistra schloss 6,5 % höher, weil Amazon für 20 Jahre Strom aus dem Atomkraftwerk Beaver Valley kauft und dort neue Reaktoren prüft.\n\nIn Frankfurt schloss der DAX 1,3 % höher bei 25.787 Punkten, vorbörslich wurde er am Dienstag rund 0,3 % höher bei 25.854 Punkten erwartet. Autowerte könnten Rückenwind behalten: Die EU und Großbritannien haben die ab Januar drohenden 10-%-Zölle auf E-Autos vorerst abgewendet. Der EU-Automarkt wuchs im November um 7,8 %, allerdings verlor der VW-Konzern laut Acea seit Jahresbeginn leicht, während BYD Tesla überholte.",
+        "titel": "Dax über 26.000 Punkten – Autos und Banken ziehen, Chips bremsen",
+        "text": "Der Dax übersprang am Dienstagvormittag die 26.000 Punkte (Hoch 26.069) und lag am Mittag 0,7 % höher bei 25.978 Punkten. Autowerte gewannen bis zu 2,3 %, nachdem die EU und Großbritannien die ab Januar drohenden 10-%-Zölle auf E-Autos vorerst abgewendet haben und der EU-Automarkt im November um 7,8 % gewachsen ist. Schlusslicht ist Infineon mit −2,4 %.\n\nEuropaweit zeigt sich dasselbe Bild: Im Stoxx 600 stiegen am Morgen Autowerte um 1,6 % und Banken um 1,5 %, Technologie verlor 1,2 %. Der Schweizer Stromversorger BKW brach um rund 10 % ein, weil er sein Ziel für das operative Ergebnis von 650 bis 750 auf 490 bis 550 Mio. Franken senkte.\n\nAn der Wall Street war der S&P 500 am Montag um 0,7 % auf 7.349 Punkte gestiegen, der vierte Gewinntag in Folge. Diese Serie wackelt: Der S&P-Future gibt 0,3 % nach, der Nasdaq-Future 1 %, nur der Dow-Future liegt leicht im Plus. Geld fließt also eher um als ab.",
         "wirkung": [
           {
             "markt": "DAX",
-            "richtung": "steigt",
-            "warum": "Feste US-Vorgaben und Futures im Plus sprechen für einen freundlichen Start; US-Rendite und Chipgesetz bremsen."
+            "richtung": "unsicher",
+            "warum": "Hält sich die Umschichtung in Autos und Banken, bleibt die 26.000 in Reichweite. Eröffnet die Wall Street deutlich schwächer, dürften Gewinne mitgenommen werden."
           },
           {
             "markt": "Autowerte (VW, BMW, Mercedes)",
             "richtung": "steigt",
-            "warum": "Die Zollgefahr im Geschäft mit Großbritannien ist vorerst vom Tisch."
+            "warum": "Die Zollgefahr im Geschäft mit Großbritannien ist vorerst vom Tisch, und der Sektor hat dieses Jahr viel Rückstand."
           },
           {
-            "markt": "US-Versorger mit Kernkraft",
-            "richtung": "steigt",
-            "warum": "Langfristige Verträge mit Tech-Konzernen machen ihre Gewinne planbarer."
+            "markt": "Chipwerte (Infineon, ASML, Nvidia)",
+            "richtung": "faellt",
+            "warum": "Das Chipgesetz belastet das China-Geschäft; bis zu Trumps Entscheidung bleibt die Unsicherheit."
           },
           {
-            "markt": "Anthropic",
-            "richtung": "unsicher",
-            "warum": "Hält die Erholung vom Tagestief an, ist der Index-Effekt verdaut; sonst drohen weitere Gewinnmitnahmen."
+            "markt": "Nasdaq-100",
+            "richtung": "faellt",
+            "warum": "Schwere Chipwerte ziehen den Index vorbörslich ins Minus, Microsoft und Apple mit je +0,7 % federn nur etwas ab."
           }
         ],
-        "quelle": "AP",
-        "url": "https://www.wptf.com/2026/12/21/20158/",
-        "zeit": "21.12., 23:21"
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/aktien-frankfurt-dax-setzt-weihnachtsrally-fort-12249359",
+        "zeit": "22.12., 11:35"
       },
       {
         "tag": "Energie",
         "titel": "Gas so billig wie seit August – obwohl die Speicher so leer sind wie nie",
-        "text": "Der europäische Gaspreis fiel am Montag zeitweise auf gut 66 € je Megawattstunde und notiert nun bei gut 69 €. Zwei Gründe überwiegen: das milde Wetter und Importe von Flüssiggas, die im Dezember laut Kpler mit 13 Mio. Tonnen auf einen Rekord zusteuern.\n\nDie Vorsorge ist trotzdem dünn. Die EU-Speicher sind zu 55,7 % gefüllt, die deutschen zu 44,6 %, der niedrigste Stand zu dieser Jahreszeit seit Beginn der Aufzeichnungen 2011. CDU-Politiker fordern deshalb, Finanzminister Klingbeil solle den Staatskonzern Uniper zum Einspeichern bewegen.\n\nIn diese Lage platzt ein Vorstoß aus Washington: Laut „Wall Street Journal“ wirbt Trumps Gesandter Jared Kushner dafür, wieder russisches Gas durch die Ukraine zu leiten, was die Preise um 30 % senken könne. EU-Vertreter bezweifeln das. Am 1. Januar tritt zudem das nächste EU-Importverbot für russisches Gas in Kraft.",
+        "text": "Der europäische Gaspreis fiel am Montag zeitweise auf gut 66 € je Megawattstunde und notiert nun wieder bei knapp 70 €. Zwei Gründe überwiegen: das milde Wetter und Importe von Flüssiggas, die im Dezember laut Kpler mit 13 Mio. Tonnen auf einen Rekord zusteuern.\n\nDie Vorsorge ist trotzdem dünn. Die EU-Speicher sind zu 55,7 % gefüllt, die deutschen zu 44,6 %, der niedrigste Stand zu dieser Jahreszeit seit Beginn der Aufzeichnungen 2011. CDU-Politiker fordern deshalb, Finanzminister Klingbeil solle den Staatskonzern Uniper zum Einspeichern bewegen.\n\nIn diese Lage platzt ein Vorstoß aus Washington: Laut „Wall Street Journal“ wirbt Trumps Gesandter Jared Kushner dafür, wieder russisches Gas durch die Ukraine zu leiten, was die Preise um 30 % senken könne. EU-Vertreter bezweifeln das. Am 1. Januar tritt zudem das nächste EU-Importverbot für russisches Gas in Kraft.",
         "wirkung": [
           {
             "markt": "TTF-Gas",
@@ -8214,9 +8216,9 @@
     ]
   },
   "energie": {
-    "stand": "22.12. 09:06",
+    "stand": "22.12. 12:07",
     "oel": {
-      "lage": "Brent gibt am Dienstagmorgen leicht auf rund 90,5 $ nach (−0,2 %), WTI auf etwa 81,5 $; am Montag hatte Brent mit 90,61 $ auf einem Zwei-Wochen-Hoch geschlossen. Die Angriffe in Hormus, Kuwait und dem Irak stützen, dagegen stiegen Saudi-Arabiens Exporte im Oktober auf 6,27 Mio. b/d, den höchsten Stand seit Februar.",
+      "lage": "Brent steigt am Dienstagmittag um gut 1 % auf rund 91,7 $, WTI auf etwa 82,7 $ – der fünfte Gewinntag in Folge. Treiber sind die Angriffe am Golf und Irans Meldung über zwei weitere Tanker auf Minen in Hormus; Saudi-Arabiens höhere Exporte (6,27 Mio. b/d im Oktober) bremsen den Anstieg.",
       "foerderung": [
         {
           "land": "USA",
@@ -8324,11 +8326,11 @@
       }
     },
     "gas": {
-      "lage": "TTF steigt am Dienstagmorgen um rund 1 % auf gut 69 €/MWh, nachdem der Preis am Montag zeitweise auf ein Vier-Monats-Tief von gut 66 € gefallen war: Mildes Wetter und LNG-Importe auf Rekordkurs entspannen den Markt. Die EU-Speicher sind mit rund 55,5 % (Deutschland rund 44 %) aber so leer wie nie zu dieser Jahreszeit seit 2011.",
+      "lage": "TTF erholt sich am Dienstag um rund 2 % auf knapp 70 €/MWh, nachdem der Preis am Montag zeitweise auf ein Vier-Monats-Tief von gut 66 € gefallen war; mildes Wetter und LNG-Importe auf Rekordkurs begrenzen den Anstieg. Die EU-Speicher sind mit rund 55,5 % (Deutschland rund 44 %) so leer wie nie zu dieser Jahreszeit seit 2011.",
       "ttf": {
-        "wert": 69.13,
+        "wert": 69.8,
         "datum": "22.12.",
-        "veraenderung": 1.04
+        "veraenderung": 2.01
       },
       "speicher": {
         "eu": 55.7,
@@ -8512,6 +8514,18 @@
     ],
     "news": [
       {
+        "tag": "Öl",
+        "titel": "Iran meldet zwei weitere Tanker auf Minen in der Straße von Hormus – einer brennt, einer explodiert",
+        "warum": "Nach Darstellung der Revolutionsgarden fuhren die Schiffe auf nicht genehmigten Routen; das US-Zentralkommando hat solche Meldungen oft bestritten, unabhängig bestätigt ist der Vorfall nicht.",
+        "quelle": "Oilprice.com",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
+        "zeit": "22.12., 10:45",
+        "medien": [
+          "Oilprice.com",
+          "Anadolu"
+        ]
+      },
+      {
         "tag": "Energie",
         "titel": "US-Notreserve fällt auf 259,4 Mio. Barrel – niedrigster Stand seit Beginn der Statistik 1982",
         "warum": "Der Puffer schrumpft um weitere 3,7 Mio. Barrel in einer Woche, während die Angriffe am Golf weitergehen; das begrenzt Washingtons Spielraum bei einem neuen Preisschock.",
@@ -8566,19 +8580,6 @@
         "medien": [
           "ANSA",
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "Brent steigt zum Wochenstart um 0,6 bis 0,8 % über 90 $ – Iran greift Umlade-Tanker an, Houthis treffen Pier in Dschasan",
-        "warum": "Brent liegt seit Jahresbeginn 49 % im Plus; Fonds haben ihre Wetten auf steigende Preise binnen einer Woche mehr als verdreifacht.",
-        "quelle": "The Nation",
-        "url": "https://www.nationthailand.com/news/world/40074861",
-        "zeit": "21.12., 01:50",
-        "medien": [
-          "The Nation",
-          "Reuters",
-          "Bloomberg"
         ]
       },
       {
