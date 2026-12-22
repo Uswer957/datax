@@ -1,7 +1,18 @@
 {
-  "aktualisiert": "22.12.2026, 12:07 Uhr",
+  "aktualisiert": "22.12.2026, 15:10 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Energie",
+        "titel": "Brent springt um rund 3 % auf 93,35 $ – Houthis melden Angriffe auf Aramco, Iran vier brennende Tanker in Hormus",
+        "warum": "Zwischenzeitlich stieg der Preis um fast 4 % auf den höchsten Stand seit knapp drei Wochen; im dünnen Feiertagshandel fallen die Ausschläge größer aus.",
+        "quelle": "Reuters",
+        "url": "https://www.brecorder.com/news/40454754/oil-prices-jump-more-than-3-on-escalating-middle-east-attacks",
+        "zeit": "22.12., 14:47",
+        "medien": [
+          "Reuters"
+        ]
+      },
       {
         "tag": "Tech",
         "titel": "Repräsentantenhaus billigt Chip-Exportkontrollen mit 331:0 – Gesetz liegt jetzt bei Trump",
@@ -17,13 +28,14 @@
       },
       {
         "tag": "Technologie",
-        "titel": "Nvidia vorbörslich −4,3 %, AMD −4,7 %: Chipgesetz drückt Nasdaq-Futures um 1 %",
-        "warum": "Am Montag hatten Chipwerte die Nachricht noch weggesteckt; jetzt droht die viertägige Gewinnserie der Wall Street zu reißen, während der Dow-Future leicht steigt.",
-        "quelle": "Reuters",
-        "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-futures-slip-as-chip-exportcontrol-bill-rekindles-ai-jitters-5099842",
-        "zeit": "22.12., 11:12",
+        "titel": "Chipwerte brechen vorbörslich ein: Nvidia knapp −6 %, Lam Research −7,4 %, Applied Materials knapp −7 %",
+        "warum": "Der Nasdaq 100 wird 1,7 % tiefer erwartet, der Dow nur 0,1 %; am härtesten trifft das Gesetz die Ausrüster, ASML verliert im US-Handel 5,1 %.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.onvista.de/news/2026/12-22-aktien-new-york-ausblick-schaerfere-chip-gesetze-belasten-us-techbranche-0-10-26596022",
+        "zeit": "22.12., 13:41",
         "medien": [
-          "Reuters"
+          "dpa",
+          "AP"
         ]
       },
       {
@@ -41,14 +53,13 @@
       },
       {
         "tag": "Börse",
-        "titel": "Dax springt zeitweise über 26.000 Punkte: +0,7 % auf 25.978 – Autowerte gewinnen bis zu 2,3 %, Infineon verliert 2,4 %",
-        "warum": "Anleger schichten von Chip- in Auto- und Bankaktien um; der Stoxx 600 steuert auf den vierten Gewinntag in Folge zu.",
+        "titel": "Dax gibt einen Teil der Gewinne ab: nach 26.069 noch +0,35 % bei 25.877 – Bayer vorn, Infineon −2,6 %",
+        "warum": "Der EuroStoxx 50 hat sein Plus am Nachmittag ganz verloren, weil die Stimmung im Techsektor nach dem US-Chipgesetz kippt.",
         "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/aktien-frankfurt-dax-setzt-weihnachtsrally-fort-12249359",
-        "zeit": "22.12., 11:35",
+        "url": "https://www.ariva.de/news/aktien-frankfurt-schwung-der-weihnachtsrally-laesst-etwas-12249507",
+        "zeit": "22.12., 14:17",
         "medien": [
-          "dpa",
-          "Reuters"
+          "dpa"
         ]
       },
       {
@@ -87,17 +98,6 @@
           "Handelsblatt",
           "dpa",
           "Stuttgarter Zeitung"
-        ]
-      },
-      {
-        "tag": "Energie",
-        "titel": "US-Notreserve fällt auf 259,4 Mio. Barrel – niedrigster Stand seit Beginn der Statistik 1982",
-        "warum": "Der Puffer schrumpft um weitere 3,7 Mio. Barrel in einer Woche, während die Angriffe am Golf weitergehen; das begrenzt Washingtons Spielraum bei einem neuen Preisschock.",
-        "quelle": "Reuters",
-        "url": "https://boereport.com/2026/12/21/oil-stocks-in-us-strategic-petroleum-reserve-fall-to-lowest-level-on-record-2/",
-        "zeit": "21.12., 16:40",
-        "medien": [
-          "Reuters"
         ]
       }
     ],
@@ -205,7 +205,7 @@
     ],
     "renditen_stand": "Stand 22.12., 05:15 Uhr: USA 5,02 % (Reuters, 22.12. früh); Deutschland 3,21 % (dpa-AFX, 21.12.); UK 5,03 % (Trading Economics, 21.12.); Japan 2,69 % (18.12., Bloomberg); übrige Werte Stand 10.12. bzw. 08.12. – die Seite lädt Renditen live.",
     "watchlist": {
-      "stand": "Stand 22.12., 05:15 Uhr",
+      "stand": "Stand 22.12., 15:10 Uhr",
       "maerkte": [
         {
           "markt": "USA",
@@ -214,12 +214,12 @@
             {
               "name": "Nvidia",
               "symbol": "NASDAQ:NVDA",
-              "grund": "Das Chipgesetz ging mit 331:0 durch und liegt bei Trump; Blackwell-Chips dürften dann vorerst nicht mehr nach China. Am Montag hielt sich die Aktie noch bei +0,2 %."
+              "grund": "Fällt vorbörslich um knapp 6 %: Nach dem 331:0 für das Chipgesetz dürften Blackwell-Chips vorerst nicht mehr nach China, falls Trump unterschreibt."
             },
             {
               "name": "Applied Materials",
               "symbol": "NASDAQ:AMAT",
-              "grund": "Verlor am Montag 3,2 %, Lam Research 3,1 %: Der Match Act verschärft die Regeln für Chip-Fertigungsanlagen."
+              "grund": "Verliert vorbörslich knapp 7 %, Lam Research 7,4 %, KLA knapp 7 %: Der Match Act verschärft die Regeln für Chip-Fertigungsanlagen."
             },
             {
               "name": "Anthropic",
@@ -250,7 +250,7 @@
             {
               "name": "ASML",
               "symbol": "NASDAQ:ASML",
-              "grund": "Der Match Act soll Verbündete binnen 150 Tagen zu denselben Exportregeln drängen; für ASML steht das China-Geschäft auf dem Spiel, die EU kritisiert das Gesetz."
+              "grund": "Liegt im US-Handel vorbörslich 5,1 % im Minus; ASML warnt, dass der Match Act die Wartung von Maschinen in China erschwert, rund ein Fünftel des Umsatzes hängt an dem Land."
             },
             {
               "name": "Imperial Brands",
@@ -281,7 +281,7 @@
             {
               "name": "Tokyo Electron",
               "symbol": "OTC:TOELY",
-              "grund": "Japans größter Chip-Ausrüster wäre vom Match Act direkt betroffen, der Verbündete zu US-Exportregeln verpflichten soll."
+              "grund": "Fiel am Dienstag um rund 3 %: Als Japans größter Chip-Ausrüster wäre der Konzern vom Match Act direkt betroffen, Handelsminister Akazawa kritisiert das Gesetz."
             }
           ]
         },
@@ -386,7 +386,7 @@
       ]
     },
     "kalender": {
-      "stand": "22.12., 12:07 Uhr",
+      "stand": "22.12., 15:10 Uhr",
       "termine": [
         {
           "zeit": "2026-12-21T02:00:00+01:00",
@@ -525,7 +525,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "22.12., 12:07 Uhr",
+      "stand": "22.12., 15:10 Uhr",
       "termine": [
         {
           "zeit": "2026-12-21T15:30:00+01:00",
@@ -564,10 +564,11 @@
           "wichtig": 1,
           "was": "Paychex: Zahlen Q2 GJ 2027",
           "prognose": "EPS 1,28 $",
-          "vorher": null,
-          "ist": null,
+          "vorher": "EPS 1,26 $",
+          "ist": "EPS 1,30 $",
           "ohne_zeit": true,
-          "lesart": "Umsatz von rund 1,62 Mrd. $ erwartet; Gradmesser für Beschäftigung in kleinen US-Betrieben."
+          "lesart": "Umsatz +4 % auf 1,63 Mrd. $; Gewinnprognose auf +8 bis 9 % je Aktie angehoben, das Wachstumsziel der größeren Sparte Management Solutions aber auf 4 bis 4,5 % gesenkt.",
+          "abweichung": "hoeher"
         },
         {
           "zeit": "2026-12-22T14:00:00+01:00",
@@ -676,7 +677,7 @@
       ]
     },
     "deals": {
-      "stand": "Stand 22.12., 12:07 Uhr",
+      "stand": "Stand 22.12., 15:10 Uhr",
       "deals": [
         {
           "art": "Übernahme",
@@ -712,7 +713,7 @@
           "ziel": "Hugging Face",
           "volumen": "12,9 Mrd. $",
           "konditionen": "Rund 11,9 Mrd. $ für die Eigentümer plus bis zu 1 Mrd. $ in Aktien für Mitarbeiter; Abschluss im 1. Halbjahr 2027 geplant. US-Justizministerium und EU-Kommission befassen sich mit dem Kauf, Senatoren um Warren und Schumer fordern eine strenge Prüfung.",
-          "wirkung": "Nvidia verliert vorbörslich 4,3 %, vor allem wegen des Chipgesetzes; die Kartellprüfung kommt als weiteres politisches Risiko hinzu.",
+          "wirkung": "Nvidia verliert vorbörslich knapp 6 %, vor allem wegen des Chipgesetzes; die Kartellprüfung kommt als weiteres politisches Risiko hinzu.",
           "aktien": [
             {
               "name": "Nvidia",
@@ -924,6 +925,30 @@
   "politik": {
     "welt": [
       {
+        "tag": "Jemen",
+        "titel": "Houthis melden Angriffe auf Hafen Dschasan, Gasanlage Uthmaniyah und Aramco-Anlagen in Riad",
+        "warum": "Damit rücken neben den Rotmeerhäfen auch Anlagen im Osten und in der Hauptstadt ins Visier; Riad äußerte sich zunächst nicht, die Koalition meldet nur eine abgefangene Drohne.",
+        "quelle": "Reuters",
+        "url": "https://www.jpost.com/middle-east/article-919017",
+        "zeit": "22.12.",
+        "medien": [
+          "Reuters",
+          "Jerusalem Post"
+        ]
+      },
+      {
+        "tag": "Iran",
+        "titel": "Irans Revolutionsgarden: Vier Öltanker brennen nach Explosionen in der Straße von Hormus",
+        "warum": "Zwei Schiffe sollen beim Umladen von Öl explodiert, zwei auf Minen gelaufen sein; sie hätten gegen Irans Fahrregeln verstoßen. Unabhängig bestätigt ist das nicht.",
+        "quelle": "TASS",
+        "url": "https://tass.com/world/2239397",
+        "zeit": "22.12.",
+        "medien": [
+          "TASS",
+          "Reuters"
+        ]
+      },
+      {
         "tag": "Iran",
         "titel": "Irans Sicherheitschef Resaei kündigt Rache für „übereilte Attentate“ an – drei Iraner bei Drohnenschlag im Irak getötet",
         "warum": "Auch westlich von Teheran starben ein iranischer Spezialist und sein Fahrer durch eine Autoexplosion. Die Drohung erhöht das Risiko weiterer Angriffe auf US-Stützpunkte am Golf.",
@@ -937,18 +962,6 @@
         ]
       },
       {
-        "tag": "Iran",
-        "titel": "Iran meldet zwei weitere Tanker auf Minen in der Straße von Hormus – einer brennt, einer explodiert",
-        "warum": "Nach Darstellung der Revolutionsgarden fuhren die Schiffe auf nicht genehmigten Routen; das US-Zentralkommando hat solche Meldungen oft bestritten, unabhängig bestätigt ist der Vorfall nicht.",
-        "quelle": "Oilprice.com",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "zeit": "22.12., 10:45",
-        "medien": [
-          "Oilprice.com",
-          "Anadolu"
-        ]
-      },
-      {
         "tag": "Kuwait",
         "titel": "Irans Revolutionsgarden melden Raketenangriff auf US-Patriot-Stellung in Kuwait – angeblich Antwort auf US-Vorstoß bei Dschask",
         "warum": "Kuwaits Armee bestätigt Abwehrfeuer gegen Raketen und Drohnen, Schäden sind nicht belegt; der Tankerkrieg wird wieder zum direkten Schlagabtausch zwischen Iran und den USA.",
@@ -957,20 +970,6 @@
         "zeit": "22.12., 01:48",
         "medien": [
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Serbien",
-        "titel": "US-Dienste sehen Russlands GRU hinter der Explosion in serbischer Sprengstofffabrik mit 16 Toten – Moskau bestreitet das, EU-Ermittler reisen an",
-        "warum": "Das Werk Prva Iskra war einer der letzten TNT-Hersteller Europas; bestätigt sich der Verdacht, wäre es Sabotage an Europas Munitionsnachschub. Belgrad nennt die Ursache weiter offen.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe",
-        "zeit": "21.12., 15:34",
-        "medien": [
-          "Al Jazeera",
-          "New York Times",
-          "AP",
-          "Euronews"
         ]
       },
       {
@@ -1053,6 +1052,19 @@
     ],
     "deutschland": [
       {
+        "tag": "Sicherheit",
+        "titel": "Anschlagsversuch auf Drohnenzulieferer in Südbaden: Zwei Letten in Untersuchungshaft",
+        "warum": "Nahe der Firma, die Teile für in der Ukraine genutzte Drohnen baut, lagen Bestandteile für Brandsätze; das LKA schließt Hintermänner in Russland nicht aus.",
+        "quelle": "Wirtschaftswoche",
+        "url": "https://www.wiwo.de/politik/deutschland/ruestungsfirma-im-visier-anschlagsversuch-zwei-letten-in-haft-wegen-terrorverdachts/100279708.html",
+        "zeit": "22.12., 12:38",
+        "medien": [
+          "Wirtschaftswoche",
+          "dpa",
+          "t-online"
+        ]
+      },
+      {
         "tag": "Ukraine",
         "titel": "Merz: „Dieser Winter wird brutal hart“ – Chance auf Frieden in der Ukraine eher im Frühjahr",
         "warum": "Der Kanzler sieht bei Putin und Lawrow „erkennbare Unsicherheiten“, warnt aber, Moskau könnte die Feuerpausen zur Neuaufstellung nutzen.",
@@ -1089,17 +1101,6 @@
           "Tagesspiegel",
           "dpa",
           "ZDFheute"
-        ]
-      },
-      {
-        "tag": "Energie",
-        "titel": "CDU-Politiker fordern: Klingbeil soll Staatskonzern Uniper zum Gas-Einspeichern bewegen",
-        "warum": "Deutschlands Speicher sind nur zu rund 45 % gefüllt; der Streit zwischen Finanz- und Wirtschaftsministerium zeigt, wie nervös die Koalition vor einem kalten Januar ist.",
-        "quelle": "Handelsblatt",
-        "url": "https://handelsblatt.com/politik/deutschland/energie-cdu-fordert-klingbeil-zum-handeln-gegen-gas-krise-auf/100278508.html",
-        "zeit": "21.12., 07:11",
-        "medien": [
-          "Handelsblatt"
         ]
       },
       {
@@ -1451,6 +1452,18 @@
     },
     "recht_eu": [
       {
+        "tag": "Rat",
+        "titel": "EU und Niederlande protestieren gegen US-Chipgesetz – Jetten nennt es „unnötig und unklug“",
+        "warum": "Der Match Act würde ASML Verkauf und Wartung älterer Maschinen in China erschweren; EU-Ratspräsident Costa pocht auf eigene Entscheidungen bei Exportkontrollen.",
+        "quelle": "AP",
+        "url": "https://www.clickorlando.com/business/2026/12/22/european-union-and-the-netherlands-push-back-on-new-us-chip-restrictions-in-latest-trade-dispute/",
+        "zeit": "22.12., 09:46",
+        "medien": [
+          "AP",
+          "AFP"
+        ]
+      },
+      {
         "tag": "Kommission",
         "titel": "EU und Großbritannien wenden 10-%-Zölle auf E-Autos vorerst ab – flexiblere Batterieregeln bis Ende 2029",
         "warum": "Ab Januar müssten sonst 55 % des Fahrzeugwerts aus der EU oder Großbritannien stammen; das Königreich nimmt 35 % der E-Auto-Exporte aus der EU ab – eine Entlastung für VW, BMW und Mercedes.",
@@ -1487,19 +1500,6 @@
           "AP",
           "Euronews",
           "Washington Times"
-        ]
-      },
-      {
-        "tag": "EU-Parlament",
-        "titel": "EU-Parlament stimmt für Lockerung des Verbrenner-Aus 2035 (363:189) – Flottenziel nur noch −87,5 % statt −100 %",
-        "warum": "Grüner Stahl kann bis zu 7,5 Prozentpunkte ausgleichen, E-Fuel-Fahrzeuge zählen ab 2030 als emissionsfrei; in Kraft tritt nichts ohne Einigung mit den Mitgliedstaaten, die noch uneins sind – Autowerte (BMW +1,9 %) legten zu.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/international/autoindustrie-eu-parlament-beschliesst-lockerung-von-verbrenner-aus/100277712.html",
-        "zeit": "15.12., 13:28",
-        "medien": [
-          "Handelsblatt",
-          "ZDFheute",
-          "dpa"
         ]
       }
     ],
@@ -4187,6 +4187,17 @@
       "lage": "Die Wall Street hat vier Gewinntage in Folge geschafft (S&P 500 7.349), doch die 10-jährige US-Rendite liegt wieder über 5 %. Das vom Kongress beschlossene Chipgesetz belastet Asiens Technologiewerte; entscheidend werden Trumps Unterschrift und die PCE-Daten am Mittwoch.",
       "meldungen": [
         {
+          "tag": "Energie",
+          "titel": "US-Notreserve fällt auf 259,4 Mio. Barrel – niedrigster Stand seit Beginn der Statistik 1982",
+          "warum": "Der Puffer schrumpft um weitere 3,7 Mio. Barrel in einer Woche, während die Angriffe am Golf weitergehen; das begrenzt Washingtons Spielraum bei einem neuen Preisschock.",
+          "quelle": "Reuters",
+          "url": "https://boereport.com/2026/12/21/oil-stocks-in-us-strategic-petroleum-reserve-fall-to-lowest-level-on-record-2/",
+          "zeit": "21.12., 16:40",
+          "medien": [
+            "Reuters"
+          ]
+        },
+        {
           "tag": "Märkte",
           "titel": "Asien gibt nach: Kospi −2 %, SK Hynix über −3 %, Nikkei −0,4 % – Chipgesetz weckt neue Zweifel am KI-Handel",
           "warum": "Der Dämpfer trifft vor allem Speicher- und Ausrüsterwerte; DAX-Futures liegen dagegen 0,4 % im Plus, Bitcoin notiert bei rund 45.000 $ und Gold nahe einem Drei-Wochen-Tief.",
@@ -4267,19 +4278,6 @@
           "zeit": "21.12., 16:51",
           "medien": [
             "Reuters"
-          ]
-        },
-        {
-          "tag": "Unternehmen",
-          "titel": "Russland stoppt Import von Zuckerrübensaatgut – KWS Saat senkt Prognose, Aktie bricht um bis zu 13 % ein",
-          "warum": "Das organische Umsatzwachstum soll nur noch 2 bis 4 % statt 3 bis 5 % betragen, die EBITDA-Marge von 19 bis 20 % wird wohl verfehlt; dazu kommen rund 13 Mio. € Abschreibungen auf russische Anlagen – ein Beispiel, wie Moskau westliche Agrarfirmen unter Druck setzt.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/importstopp-russland-stoppt-import-von-zuckerruebensaat-kws-senkt-prognose/100279393.html",
-          "zeit": "21.12., 11:06",
-          "medien": [
-            "Handelsblatt",
-            "Reuters",
-            "dpa"
           ]
         }
       ]
@@ -4987,6 +4985,20 @@
       "lage": "Der Krieg am Golf zieht mit dem US-Schlag im Irak und dem gemeldeten Raketenangriff auf Kuwait weitere Kreise. In Europa belastet der Sabotageverdacht in Serbien das Verhältnis zu Moskau, kurz vor der Weihnachts-Waffenruhe in der Ukraine.",
       "meldungen": [
         {
+          "tag": "Serbien",
+          "titel": "US-Dienste sehen Russlands GRU hinter der Explosion in serbischer Sprengstofffabrik mit 16 Toten – Moskau bestreitet das, EU-Ermittler reisen an",
+          "warum": "Das Werk Prva Iskra war einer der letzten TNT-Hersteller Europas; bestätigt sich der Verdacht, wäre es Sabotage an Europas Munitionsnachschub. Belgrad nennt die Ursache weiter offen.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe",
+          "zeit": "21.12., 15:34",
+          "medien": [
+            "Al Jazeera",
+            "New York Times",
+            "AP",
+            "Euronews"
+          ]
+        },
+        {
           "tag": "Luftkrieg",
           "titel": "Russland zielt auf die Dnipro-Brücken von Saporischschja – Selenskyj spricht von „extrem schwieriger Lage“",
           "warum": "Militärblogger halten die Schrägseilbrücke für stark beschädigt und die Staudammstraße für unpassierbar; damit ist der Nachschub für die Südfront in Gefahr.",
@@ -5073,20 +5085,6 @@
             "Al Jazeera",
             "Washington Post",
             "ABC News",
-            "ZDFheute"
-          ]
-        },
-        {
-          "tag": "Iran",
-          "titel": "Iran schließt am Dienstag landesweit die Behörden, um Gas zu sparen – dritte Zwangspause binnen Wochen",
-          "warum": "Die Energiekrise im Iran verschärft sich unter Blockade und Sanktionen; Außenminister Araghchi sagt, „niemand im Iran wird vor dem Feind knien“.",
-          "quelle": "CBS News",
-          "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/",
-          "zeit": "20.12., 15:09",
-          "medien": [
-            "CBS News",
-            "AFP",
-            "Al Jazeera",
             "ZDFheute"
           ]
         }
@@ -5206,6 +5204,17 @@
       "lage": "Die Koalition streitet über die Prüfung eines AfD-Verbots und über leere Gasspeicher, und die Union erwägt für das Frühjahr ein Reform-Ultimatum an die SPD. In Berlin steht die Linke vor der Übernahme des Rathauses, im Januar wählt die SPD ihre neue Spitze.",
       "meldungen": [
         {
+          "tag": "Energie",
+          "titel": "CDU-Politiker fordern: Klingbeil soll Staatskonzern Uniper zum Gas-Einspeichern bewegen",
+          "warum": "Deutschlands Speicher sind nur zu rund 45 % gefüllt; der Streit zwischen Finanz- und Wirtschaftsministerium zeigt, wie nervös die Koalition vor einem kalten Januar ist.",
+          "quelle": "Handelsblatt",
+          "url": "https://handelsblatt.com/politik/deutschland/energie-cdu-fordert-klingbeil-zum-handeln-gegen-gas-krise-auf/100278508.html",
+          "zeit": "21.12., 07:11",
+          "medien": [
+            "Handelsblatt"
+          ]
+        },
+        {
           "tag": "Industrie",
           "titel": "Meyer Werft und MSC besiegeln Milliardenauftrag: vier Kreuzfahrtschiffe, Option auf zwei weitere, Auslieferung ab 2030",
           "warum": "Die Absichtserklärung nannte bis zu 10 Mrd. €; der Auftrag sichert die 2024 von Bund und Niedersachsen gerettete Werft, ein Einstieg von MSC wird ausgelotet.",
@@ -5293,19 +5302,6 @@
             "Tagesspiegel",
             "dpa",
             "Handelsblatt"
-          ]
-        },
-        {
-          "tag": "Bundesrat",
-          "titel": "Bundesrat billigt Stromsteuersenkung für alle: EU-Minimum ab 1. Januar, befristet bis Ende 2027",
-          "warum": "Entlastet Haushalte und Mittelstand bei den Stromkosten, kostet aber rund 5 Mrd. € Steuereinnahmen.",
-          "quelle": "Handelsblatt",
-          "url": "https://handelsblatt.com/politik/deutschland/bundespolitik-bundesrat-macht-weg-fuer-mehr-geheimdienst-befugnisse-frei/100137034.html",
-          "zeit": "18.12.",
-          "medien": [
-            "Handelsblatt",
-            "dpa",
-            "Stuttgarter Zeitung"
           ]
         }
       ]
@@ -5897,6 +5893,17 @@
       "lage": "Die Ukraine beklagt zu wenige Abfangraketen, und in den USA ist das Verteidigungsgesetz vorerst gescheitert. Die Explosion im serbischen TNT-Werk trifft zudem Europas Munitionsnachschub, während der Bund mit dem KNDS-Einstieg die Panzerfertigung absichert.",
       "meldungen": [
         {
+          "tag": "Ukraine",
+          "titel": "Koalition berät am 16.12. über Luftverteidigung der Ukraine",
+          "warum": "Kyjiw wartet auf zugesagte Patriot-Raketen; Russland setzt die Luftangriffe fort.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+          "zeit": "10.12.",
+          "medien": [
+            "Al Jazeera"
+          ]
+        },
+        {
           "tag": "Serbien",
           "titel": "US-Dienste sehen Russlands GRU hinter der Explosion in serbischer Sprengstofffabrik mit 16 Toten – Moskau bestreitet das, EU-Ermittler reisen an",
           "warum": "Das Werk Prva Iskra war einer der letzten TNT-Hersteller Europas; bestätigt sich der Verdacht, wäre es Sabotage an Europas Munitionsnachschub. Belgrad nennt die Ursache weiter offen.",
@@ -5979,17 +5986,6 @@
           "medien": [
             "Ukrainska Pravda",
             "European Pravda"
-          ]
-        },
-        {
-          "tag": "Ukraine",
-          "titel": "Ramstein: Zehn F-16 aus Belgien und zwei Mirage aus Frankreich bis Jahresende",
-          "warum": "Dänemark legt 645 Mio. € nach, Norwegen rund 800 Mio. $, Großbritannien 240 Mio. £ für Luftabwehr.",
-          "quelle": "Ukrainska Pravda",
-          "url": "https://www.pravda.com.ua/eng/news/2026/11/18/8063389/",
-          "zeit": "18.11.",
-          "medien": [
-            "Ukrainska Pravda"
           ]
         }
       ]
@@ -6678,6 +6674,18 @@
       "lage": "Der Gaspreis entspannt sich trotz leerer Speicher, Öl bleibt wegen der Angriffe am Golf teuer. Zum Jahreswechsel greifen das EU-Verbot für russisches Gas und die Stromsteuersenkung.",
       "meldungen": [
         {
+          "tag": "Gas",
+          "titel": "Gaspreis gibt deutlich nach: TTF fällt um 4,4 % auf 68,53 €/MWh – Januar-Kontrakt schloss Freitag noch über 70 €",
+          "warum": "Trotz Angriffen auf Tanker und saudische Gasanlagen entspannt sich der europäische Gasmarkt kurzfristig, was Strompreise und Industrie entlastet.",
+          "quelle": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/il-gas-scende-sotto-i-69-euro-sulla-piazza-ttf-di-amsterdam_ee31cefa-57fc-411d-b523-3828384e7a07.html",
+          "zeit": "21.12., 08:09",
+          "medien": [
+            "ANSA",
+            "Reuters"
+          ]
+        },
+        {
           "tag": "Öl",
           "titel": "Brent steigt zum Wochenstart um 0,6 bis 0,8 % über 90 $ – Iran greift Umlade-Tanker an, Houthis treffen Pier in Dschasan",
           "warum": "Brent liegt seit Jahresbeginn 49 % im Plus; Fonds haben ihre Wetten auf steigende Preise binnen einer Woche mehr als verdreifacht.",
@@ -6765,19 +6773,6 @@
           "medien": [
             "Reuters",
             "Bloomberg"
-          ]
-        },
-        {
-          "tag": "Kraftstoffe",
-          "titel": "Bundesrat billigt Spritpreisdeckel: werktägliche Höchstpreise für Benzin und Diesel ab 6. Januar",
-          "warum": "Ersetzt Tankrabatt und 12-Uhr-Regel zum Jahreswechsel; Bußgelder bis 100.000 € bei Verstößen.",
-          "quelle": "Tagesspiegel",
-          "url": "https://www.tagesspiegel.de/politik/dpa-bundesrat-macht-weg-fur-spritpreisdeckel-frei-16425453.html",
-          "zeit": "18.12., 10:47",
-          "medien": [
-            "Tagesspiegel",
-            "dpa",
-            "Handelsblatt"
           ]
         }
       ]
@@ -7054,7 +7049,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 22.12., 12:07 Uhr",
+    "stand": "Stand 22.12., 15:10 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7221,8 +7216,21 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Zwei Tage vor der vereinbarten Weihnachts-Waffenruhe (24. bis 26.12.) meldet die Ukraine sieben Tote und 71 Verletzte binnen eines Tages sowie 154 Drohnen in der Nacht. Schwerpunkt ist Saporischschja, wo Russland auf die Dnipro-Brücken und das Stromnetz zielt; umgekehrt haben ukrainische Schläge den regulären Zugverkehr über die Krim-Brücke unterbrochen. Kanzler Merz sieht eine Friedenschance eher im Frühjahr.",
+        "lage": "Zwei Tage vor der vereinbarten Weihnachts-Waffenruhe (24. bis 26.12.) meldet die Ukraine sieben Tote und 71 Verletzte binnen eines Tages sowie 154 Drohnen in der Nacht. Schwerpunkt ist Saporischschja, wo Russland auf die Dnipro-Brücken und das Stromnetz zielt; umgekehrt haben ukrainische Schläge den regulären Zugverkehr über die Krim-Brücke unterbrochen. Der Kreml hält trotzdem an der Feiertagspause fest; Selenskyj meldet den ersten erfolgreichen Treffer mit der eigenen ballistischen Rakete FP-7.",
         "meldungen": [
+          {
+            "tag": "Ukraine",
+            "titel": "Selenskyj meldet ersten erfolgreichen Treffer mit der eigenen ballistischen Rakete FP-7",
+            "warum": "Die Rakete soll bis zu 250 km weit fliegen und macht Kiew unabhängiger von westlichen Waffen; Ziel nannte er nicht, unabhängig bestätigt ist der Treffer nicht.",
+            "quelle": "Meduza",
+            "url": "https://meduza.io/en/news/2026/12/22/zelensky-says-ukraine-s-fp-7-ballistic-missile-hit-a-target-successfully-for-the-first-time",
+            "zeit": "22.12.",
+            "medien": [
+              "Meduza",
+              "Washington Post",
+              "Tagesspiegel"
+            ]
+          },
           {
             "tag": "Ukraine",
             "titel": "Sieben Tote und 71 Verletzte binnen eines Tages – nachts 154 russische Drohnen, 112 davon mit Strahltriebwerk",
@@ -7233,19 +7241,6 @@
             "medien": [
               "Kyiv Independent",
               "Ukrinform"
-            ]
-          },
-          {
-            "tag": "Krim",
-            "titel": "Nach Schlägen auf die Krim-Brücke: Russland will Bahnreisende per Fähre auf die Krim bringen",
-            "warum": "Die Straßenverbindung ist seit dem Treffer im November unterbrochen, nun fällt auch der reguläre Fernzugverkehr aus; das erschwert den Nachschub für die Südfront.",
-            "quelle": "Kyiv Independent",
-            "url": "https://kyivindependent.com/russia-to-transport-passengers-to-occupied-crimea-by-ferry-following-ukrainian-attack-on-crimean-bridge/",
-            "zeit": "21.12., 12:29",
-            "medien": [
-              "Kyiv Independent",
-              "Moscow Times",
-              "Reuters"
             ]
           },
           {
@@ -7294,8 +7289,20 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Nach dem US-Schlag im Südirak mit drei getöteten Iranern droht Irans Sicherheitschef Resaei mit Rache, die Revolutionsgarden melden Raketen auf eine Patriot-Stellung in Kuwait; am Dienstag sprachen sie zudem von zwei weiteren Tankern, die in Hormus auf Minen gelaufen seien (unbestätigt). Laut UKMTO passieren rund 33 statt früher 138 Schiffe am Tag die Meerenge. Heute um 23:00 Uhr beraten Trump und Israels Premier Eisenkot über das weitere Vorgehen.",
+        "lage": "Irans Revolutionsgarden meldeten am Dienstag vier brennende Tanker in der Straße von Hormus (unbestätigt), nachdem Sicherheitschef Resaei Rache für den US-Schlag im Südirak angekündigt hatte. Laut UKMTO passieren rund 33 statt früher 138 Schiffe am Tag die Meerenge. Heute um 23:00 Uhr beraten Trump und Israels Premier Eisenkot über das weitere Vorgehen.",
         "meldungen": [
+          {
+            "tag": "Iran",
+            "titel": "Irans Revolutionsgarden: Vier Öltanker brennen nach Explosionen in der Straße von Hormus",
+            "warum": "Zwei Schiffe sollen beim Umladen von Öl explodiert, zwei auf Minen gelaufen sein; sie hätten gegen Irans Fahrregeln verstoßen. Unabhängig bestätigt ist das nicht.",
+            "quelle": "TASS",
+            "url": "https://tass.com/world/2239397",
+            "zeit": "22.12.",
+            "medien": [
+              "TASS",
+              "Reuters"
+            ]
+          },
           {
             "tag": "Iran",
             "titel": "Irans Sicherheitschef Resaei kündigt Rache für „übereilte Attentate“ an – drei Iraner bei Drohnenschlag im Irak getötet",
@@ -7307,18 +7314,6 @@
               "Reuters",
               "Times of Israel",
               "Al Jazeera"
-            ]
-          },
-          {
-            "tag": "Iran",
-            "titel": "Iran meldet zwei weitere Tanker auf Minen in der Straße von Hormus – einer brennt, einer explodiert",
-            "warum": "Nach Darstellung der Revolutionsgarden fuhren die Schiffe auf nicht genehmigten Routen; das US-Zentralkommando hat solche Meldungen oft bestritten, unabhängig bestätigt ist der Vorfall nicht.",
-            "quelle": "Oilprice.com",
-            "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-            "zeit": "22.12., 10:45",
-            "medien": [
-              "Oilprice.com",
-              "Anadolu"
             ]
           },
           {
@@ -7364,8 +7359,20 @@
         "name": "Jemen: Houthis gegen Saudi-Arabien",
         "stufe": 3,
         "seit": "Juli 2026 (Ende der Waffenruhe)",
-        "lage": "Seit dem Zusammenbruch der Waffenruhe im Juli eskaliert der Schlagabtausch: Die saudisch geführte Koalition bombardierte in der Nacht Houthi-Lager in Taiz, zugleich fing Saudi-Arabien Drohnen Richtung Riad und eine Rakete Richtung Ostprovinz ab. Beim Angriff auf den Hafen Dschasan wurde am Sonntag ein Arbeiter getötet; die Rotmeerhäfen bleiben im Visier.",
+        "lage": "Seit dem Zusammenbruch der Waffenruhe im Juli eskaliert der Schlagabtausch: Die Houthis meldeten am Dienstag Angriffe auf den Hafen Dschasan, die Gasanlage Uthmaniyah und Aramco-Anlagen in Riad, von saudischer Seite gibt es dafür bislang keine Bestätigung. In der Nacht hatte die saudisch geführte Koalition Houthi-Lager in Taiz bombardiert.",
         "meldungen": [
+          {
+            "tag": "Jemen",
+            "titel": "Houthis melden Angriffe auf Hafen Dschasan, Gasanlage Uthmaniyah und Aramco-Anlagen in Riad",
+            "warum": "Damit rücken neben den Rotmeerhäfen auch Anlagen im Osten und in der Hauptstadt ins Visier; Riad äußerte sich zunächst nicht, die Koalition meldet nur eine abgefangene Drohne.",
+            "quelle": "Reuters",
+            "url": "https://www.jpost.com/middle-east/article-919017",
+            "zeit": "22.12.",
+            "medien": [
+              "Reuters",
+              "Jerusalem Post"
+            ]
+          },
           {
             "tag": "Jemen",
             "titel": "Saudische Koalition bombardiert Houthi-Lager in Taiz – Drohnen Richtung Riad und Rakete Richtung Ostprovinz abgefangen",
@@ -7765,6 +7772,18 @@
     ],
     "ruestung": [
       {
+        "tag": "Ukraine",
+        "titel": "EU überweist der Ukraine knapp 10 Mrd. € – 8,37 Mrd. € davon für Drohnen, Munition und Flugabwehr",
+        "warum": "Letzte große Rate 2026 aus dem 90-Mrd.-€-Darlehen; für 2027 schlägt die Kommission bis zu 45 Mrd. € vor, Kiew hatte 70 Mrd. € Bedarf genannt.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/eu-zahlt-kiew-fast-10-milliarden-euro-aus-12249494",
+        "zeit": "22.12., 14:06",
+        "medien": [
+          "dpa",
+          "Tagesspiegel"
+        ]
+      },
+      {
         "tag": "Belgien",
         "titel": "US-Botschafter verknüpft Belgiens F-35-Kauf mit dessen Fähigkeit, die Ukraine zu bewaffnen",
         "warum": "Washington nutzt Rüstungsverkäufe als Hebel gegenüber europäischen Ukraine-Unterstützern.",
@@ -7810,21 +7829,10 @@
           "Kyiv Post",
           "Financial Times"
         ]
-      },
-      {
-        "tag": "Ukraine",
-        "titel": "Koalition berät am 16.12. über Luftverteidigung der Ukraine",
-        "warum": "Kyjiw wartet auf zugesagte Patriot-Raketen; Russland setzt die Luftangriffe fort.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
-        "zeit": "10.12.",
-        "medien": [
-          "Al Jazeera"
-        ]
       }
     ],
     "markt": {
-      "lage": "Brent schloss am Montag 0,7 % höher bei 90,61 $, WTI bei 81,67 $ – der vierte Gewinntag in Folge und der höchste Schluss seit dem 8. Dezember. TTF-Gas liegt dagegen mit rund 68,4 €/MWh nahe einem Vier-Monats-Tief, Gold fällt mit steigenden Renditen auf etwa 3.627 $.",
+      "lage": "Brent springt am Dienstag nach den gemeldeten Angriffen auf saudische Energieanlagen und Tanker um rund 3 % auf 93,35 $, WTI auf 84,30 $ – der fünfte Gewinntag in Folge. TTF-Gas liegt mit rund 70 €/MWh noch nahe seinem Vier-Monats-Tief vom Montag, Gold fiel zeitweise auf rund 3.590 $.",
       "routen": [
         {
           "route": "Straße von Hormus",
@@ -7832,7 +7840,7 @@
         },
         {
           "route": "Rotes Meer / Bab al-Mandab",
-          "status": "Houthis greifen Dschasan (1 Toter) und Dschidda an, Saudi-Arabien bombardiert Taiz"
+          "status": "Houthis greifen Dschasan (1 Toter am Sonntag) und Dschidda an und melden Angriffe auf Aramco in Riad; Saudi-Arabien bombardiert Taiz"
         },
         {
           "route": "Suezkanal",
@@ -7939,23 +7947,23 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, libanesisches Gesundheitsministerium, Houthi-Behörden laut AFP/Reuters; Stand 20.12.2026"
   },
   "briefing": {
-    "stand": "22.12., 12:07 Uhr",
+    "stand": "22.12., 15:10 Uhr",
     "saetze": [
       {
-        "tag": "Politik",
-        "text": "Das einstimmig beschlossene US-Chipgesetz trifft jetzt die Kurse: Nvidia verliert vorbörslich 4,3 %, AMD 4,7 %, der Nasdaq-Future 1 % – ob Trump unterschreibt, ist weiter offen, und China droht mit Gegenmaßnahmen.",
+        "tag": "Konflikte",
+        "text": "Brent springt um rund 3 % auf 93,35 $, zeitweise fast +4 %: Die Houthis melden Angriffe auf Aramco-Anlagen in Riad und das Gaswerk Uthmaniyah, Iran vier brennende Tanker in Hormus – um 23:00 Uhr trifft Trump Israels Premier Eisenkot.",
         "quelle": "Reuters",
-        "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-futures-slip-as-chip-exportcontrol-bill-rekindles-ai-jitters-5099842"
+        "url": "https://www.brecorder.com/news/40454754/oil-prices-jump-more-than-3-on-escalating-middle-east-attacks"
       },
       {
-        "tag": "Konflikte",
-        "text": "Brent steigt den fünften Tag in Folge auf rund 91,7 $: Iran droht nach dem US-Schlag im Irak mit Rache und meldet zwei weitere Tanker auf Minen in Hormus – heute um 23:00 Uhr trifft Trump Israels Premier Eisenkot.",
-        "quelle": "Oilprice.com",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html"
+        "tag": "Politik",
+        "text": "Das US-Chipgesetz drückt die Chipwerte vorbörslich immer tiefer: Nvidia knapp −6 %, Lam Research −7,4 %, der Nasdaq 100 wird 1,7 % tiefer erwartet – Trumps Unterschrift steht aus, EU, Niederlande und China protestieren.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.onvista.de/news/2026/12-22-aktien-new-york-ausblick-schaerfere-chip-gesetze-belasten-us-techbranche-0-10-26596022"
       },
       {
         "tag": "Zinsen",
-        "text": "Die US-Rendite liegt bei rund 5,01 %, die Bundrendite steigt auf 3,23 %; heute um 16:00 Uhr kommt das US-Verbrauchervertrauen (erwartet 101,5 nach 103,3), morgen um 14:30 Uhr die PCE-Inflation – eine Fed-Erhöhung im Januar war zuletzt zu 84 % eingepreist.",
+        "text": "Heute um 16:00 Uhr kommt das US-Verbrauchervertrauen (erwartet 101,5 nach 103,3), morgen um 14:30 Uhr die PCE-Inflation; bei einer US-Rendite von rund 5 % ist eine Fed-Erhöhung im Januar zu gut 84 % eingepreist, und teureres Öl nährt die Inflationssorgen.",
         "quelle": "dpa-AFX",
         "url": "https://www.finanzen.net/nachricht/anleihen/deutsche-anleihen-weitere-kursverluste-kursgewinne-an-aktienmaerkten-belasten-16128874"
       },
@@ -7967,16 +7975,16 @@
       },
       {
         "tag": "Märkte",
-        "text": "Der Dax hat zeitweise die 26.000 Punkte übersprungen und liegt 0,7 % im Plus bei 25.978 Punkten: Autowerte gewinnen bis zu 2,3 %, Infineon verliert 2,4 %.",
+        "text": "Die Dax-Rally verliert Schwung: Nach einem Hoch bei 26.069 Punkten bleiben am Nachmittag +0,35 % bei 25.877, der EuroStoxx 50 hat seine Gewinne schon abgegeben.",
         "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/aktien-frankfurt-dax-setzt-weihnachtsrally-fort-12249359"
+        "url": "https://www.ariva.de/news/aktien-frankfurt-schwung-der-weihnachtsrally-laesst-etwas-12249507"
       }
     ],
     "details": [
       {
         "tag": "Politik",
-        "titel": "331:0 für das Chipgesetz – und jetzt reagieren die Kurse",
-        "text": "Das Repräsentantenhaus hat am Montag den Export Controls Modernization Act (S. 6088) ohne Gegenstimme angenommen, einen Tag nach dem Senat. Das Gesetz teilt KI-Chips nach Leistung in zwei Klassen: „Restricted“ sind Spitzenchips wie Nvidias Blackwell-Reihe, „covered“ ältere Modelle wie der H200. Es bündelt drei Vorhaben: Der AI Overwatch Act gibt dem Kongress mehr Kontrolle über Exportlizenzen, der Chip Security Act verlangt Standortnachweise gegen Schmuggel, und der Match Act soll Verbündete zu denselben Regeln für Fertigungsanlagen drängen.\n\nOb Trump unterschreibt, ist offen. Er hat sich als Verteidiger von Nvidia und Konzernchef Jensen Huang gezeigt. Eine Besonderheit des US-Verfassungsrechts spielt ihm in die Hände: Ist der Kongress vertagt und unterschreibt der Präsident nicht innerhalb von zehn Tagen, verfällt ein Gesetz ohne Veto. Dieses „Pocket Veto“ kann das Parlament nicht überstimmen, der neue Kongress müsste ab Januar von vorn beginnen.\n\nChina kündigt Gegenmaßnahmen an; der Handelsfrieden mit den USA läuft ohnehin am 10. Januar aus. Kritik kommt auch aus der EU, denn der Match Act träfe Ausrüster wie ASML. Am Montag hielt sich Nvidia noch mit +0,2 %, am Dienstag ist die Gelassenheit vorbei: Vorbörslich fallen Nvidia um 4,3 %, AMD um 4,7 % und Broadcom um 3,5 %, der Nasdaq-Future verliert 1 %. In Europa geben ASML 2,8 % und Aixtron gut 4 % nach.",
+        "titel": "331:0 für das Chipgesetz – der Kursrutsch weitet sich aus",
+        "text": "Das Repräsentantenhaus hat am Montag den Export Controls Modernization Act (S. 6088) ohne Gegenstimme angenommen, einen Tag nach dem Senat. Das Gesetz teilt KI-Chips nach Leistung in zwei Klassen: „Restricted“ sind Spitzenchips wie Nvidias Blackwell-Reihe, „covered“ ältere Modelle wie der H200. Es bündelt drei Vorhaben: Der AI Overwatch Act gibt dem Kongress mehr Kontrolle über Exportlizenzen, der Chip Security Act verlangt Standortnachweise gegen Schmuggel, und der Match Act soll Verbündete zu denselben Regeln für Fertigungsanlagen drängen.\n\nOb Trump unterschreibt, ist offen. Er hat sich als Verteidiger von Nvidia und Konzernchef Jensen Huang gezeigt. Eine Besonderheit des US-Verfassungsrechts spielt ihm in die Hände: Ist der Kongress vertagt und unterschreibt der Präsident nicht innerhalb von zehn Tagen, verfällt ein Gesetz ohne Veto. Dieses „Pocket Veto“ kann das Parlament nicht überstimmen, der neue Kongress müsste ab Januar von vorn beginnen.\n\nDer Widerstand wächst: China wirft den USA vor, den Begriff der nationalen Sicherheit zu überdehnen, und droht mit Gegenmaßnahmen; der Handelsfrieden läuft ohnehin am 10. Januar aus. EU-Ratspräsident Costa sieht die eigenständige Exportpolitik Europas verletzt, der niederländische Premier Jetten nennt den Match Act „unnötig und unklug“. ASML sorgt sich um die Wartung seiner Maschinen in China, will die Kapazität für ältere DUV-Anlagen 2027 aber weiter um 30 % ausbauen. Am Montag hielt sich Nvidia noch mit +0,2 %. Am Dienstag wurden die Verluste vorbörslich von Stunde zu Stunde größer: Nvidia knapp −6 %, Applied Materials und KLA je knapp −7 %, Lam Research −7,4 %. Der Nasdaq 100 wird 1,7 % tiefer erwartet, der Dow nur 0,1 %.",
         "wirkung": [
           {
             "markt": "Chip-Ausrüster (ASML, Applied Materials)",
@@ -7986,7 +7994,7 @@
           {
             "markt": "Nvidia",
             "richtung": "unsicher",
-            "warum": "Vorbörslich −4,3 %. Unterschreibt Trump: weiterer Druck durch wegfallendes China-Geschäft. Lässt er das Gesetz verfallen: Erleichterung, aber neuer Anlauf im Januar."
+            "warum": "Vorbörslich knapp −6 %. Unterschreibt Trump: weiterer Druck durch wegfallendes China-Geschäft. Lässt er das Gesetz verfallen: Erleichterung, aber neuer Anlauf im Januar."
           },
           {
             "markt": "Seltene Erden & Autozulieferer",
@@ -8005,18 +8013,18 @@
       },
       {
         "tag": "Konflikte",
-        "titel": "US-Schlag im Irak, Raketen auf Kuwait: der Golfkrieg wird wieder direkt",
-        "text": "An der Straße zwischen Bagdad und Basra traf am Montag ein Angriff ein Fahrzeug. Getötet wurden ein Kommandeur einer irantreuen Miliz und mehrere Iraner, die Angaben zur Zahl der Toten schwanken zwischen zwei und vier. Ein US-Vertreter bestätigte der „Jerusalem Post“, dass die USA dahinterstehen. Am späten Abend meldeten Irans Revolutionsgarden Raketen auf eine Patriot-Stellung auf dem Stützpunkt Ali al-Salem in Kuwait, als Antwort auf einen angeblichen US-Vorstoß bei Dschask. Kuwait bestätigt Abwehrfeuer, Schäden sind nicht belegt. Am Dienstagmorgen drohte Irans Sicherheitschef Resaei mit Rache für „übereilte Attentate“: Im Irak starben drei Iraner, westlich von Teheran kamen ein Spezialist und sein Fahrer bei einer Autoexplosion um.\n\nAuch im Jemen dreht sich die Spirale weiter: Die saudisch geführte Koalition bombardierte Houthi-Lager in Taiz, Saudi-Arabien fing Drohnen Richtung Riad ab. US-Außenminister Rubio sagte in einem Interview, ein Kriegsende sei nicht näher gerückt, die Welt habe sich aber angepasst.\n\nWie stark der Ölfluss leidet, ist umstritten: Laut UKMTO passieren nur rund 33 statt 138 Schiffe am Tag die Straße von Hormus, Rubio spricht von 80 % des normalen Verkehrs. Am Dienstag meldeten die Revolutionsgarden zwei weitere Tanker, die auf nicht genehmigten Routen auf Minen gelaufen seien; das US-Militär hat solche Angaben oft bestritten. Brent stieg am Mittag auf rund 91,7 $. Um 23:00 Uhr Berliner Zeit empfängt Trump Israels Premier Eisenkot in Mar-a-Lago, Analysten erwarten eher keine großen Ankündigungen. Eisenkot will eine neue Offensive gegen Iran nur in Abstimmung mit Washington.",
+        "titel": "Angriffe auf Aramco, brennende Tanker: der Golfkrieg erreicht wieder den Ölpreis",
+        "text": "Am Dienstagnachmittag kamen zwei Meldungen fast gleichzeitig: Die Houthis erklärten, den Hafen Dschasan, die Gasanlage Uthmaniyah im Osten Saudi-Arabiens und Aramco-Anlagen in Riad angegriffen zu haben. Irans Revolutionsgarden meldeten vier brennende Tanker in der Straße von Hormus, zwei nach Explosionen beim Umladen, zwei nach Minentreffern. Beides ist nicht unabhängig bestätigt; Riad äußerte sich zunächst nicht, die Koalition meldete nur eine abgefangene Drohne. Vor Basra wurde laut Berichten zudem ein Tanker unter Panama-Flagge getroffen.\n\nVorausgegangen war ein US-Schlag im Südirak, bei dem ein Kommandeur einer irantreuen Miliz und mehrere Iraner starben. Die Revolutionsgarden meldeten daraufhin Raketen auf eine Patriot-Stellung in Kuwait, Irans Sicherheitschef Resaei drohte mit Rache. Laut UKMTO passieren nur rund 33 statt 138 Schiffe am Tag die Meerenge, US-Außenminister Rubio spricht dagegen von 80 % des normalen Verkehrs.\n\nBrent stieg um rund 3 % auf 93,35 $ (14:29 Uhr) und war zeitweise so teuer wie seit knapp drei Wochen nicht. Der dünne Handel vor Weihnachten verstärkt solche Ausschläge. Um 23:00 Uhr Berliner Zeit empfängt Trump Israels Premier Eisenkot in Mar-a-Lago, wichtigstes Thema ist Iran.",
         "wirkung": [
           {
             "markt": "Brent",
             "richtung": "unsicher",
-            "warum": "Signale für eine neue Iran-Offensive: Der Preis steigt über das heutige Hoch von rund 92 $ hinaus. Setzen Trump und Eisenkot auf Druck ohne Angriff: Entspannung Richtung 90 $."
+            "warum": "Bestätigt Riad Schäden an Aramco-Anlagen oder planen Trump und Eisenkot eine neue Offensive: weiterer Anstieg über das Tageshoch von gut 94 $. Bleiben die Meldungen unbestätigt: ein Teil des Sprungs dürfte verpuffen."
           },
           {
             "markt": "Tankerfracht & Versicherung",
             "richtung": "steigt",
-            "warum": "Jeder weitere Angriff vor Oman, dem Irak und Kuwait vergrößert die Hochrisikozone."
+            "warum": "Jeder weitere Angriff in Hormus, vor dem Irak und auf saudische Häfen vergrößert die Hochrisikozone."
           },
           {
             "markt": "US-Benzinpreise",
@@ -8026,12 +8034,12 @@
           {
             "markt": "Gold",
             "richtung": "seitwaerts",
-            "warum": "Die Krise stützt, doch Renditen über 5 % drücken; zuletzt fiel Gold auf rund 3.627 $."
+            "warum": "Die Krise stützt, doch Renditen über 5 % drücken; am Dienstag fiel Gold zeitweise auf rund 3.590 $, den tiefsten Stand seit dem 2. Dezember."
           }
         ],
         "quelle": "Reuters",
-        "url": "https://whtc.com/2026/12/22/irans-security-chief-promises-revenge-for-hasty-assassinations/",
-        "zeit": "22.12."
+        "url": "https://www.brecorder.com/news/40454754/oil-prices-jump-more-than-3-on-escalating-middle-east-attacks",
+        "zeit": "22.12., 14:47"
       },
       {
         "tag": "Zinsen",
@@ -8095,8 +8103,8 @@
       },
       {
         "tag": "Märkte",
-        "titel": "Dax über 26.000 Punkten – Autos und Banken ziehen, Chips bremsen",
-        "text": "Der Dax übersprang am Dienstagvormittag die 26.000 Punkte (Hoch 26.069) und lag am Mittag 0,7 % höher bei 25.978 Punkten. Autowerte gewannen bis zu 2,3 %, nachdem die EU und Großbritannien die ab Januar drohenden 10-%-Zölle auf E-Autos vorerst abgewendet haben und der EU-Automarkt im November um 7,8 % gewachsen ist. Schlusslicht ist Infineon mit −2,4 %.\n\nEuropaweit zeigt sich dasselbe Bild: Im Stoxx 600 stiegen am Morgen Autowerte um 1,6 % und Banken um 1,5 %, Technologie verlor 1,2 %. Der Schweizer Stromversorger BKW brach um rund 10 % ein, weil er sein Ziel für das operative Ergebnis von 650 bis 750 auf 490 bis 550 Mio. Franken senkte.\n\nAn der Wall Street war der S&P 500 am Montag um 0,7 % auf 7.349 Punkte gestiegen, der vierte Gewinntag in Folge. Diese Serie wackelt: Der S&P-Future gibt 0,3 % nach, der Nasdaq-Future 1 %, nur der Dow-Future liegt leicht im Plus. Geld fließt also eher um als ab.",
+        "titel": "Dax scheitert vorerst an 26.000 – Autos stützen, Chips bremsen",
+        "text": "Der Dax übersprang am Dienstagvormittag die 26.000 Punkte (Hoch 26.069), am Nachmittag blieben 0,35 % Plus bei 25.877 Punkten. Spitzenreiter ist Bayer mit +1,9 %, auch Mercedes, VW und BMW sind gefragt, nachdem EU und Großbritannien die ab Januar drohenden 10-%-Zölle auf E-Autos vorerst abgewendet haben. Infineon verliert 2,6 %, Aixtron im MDax 4,4 %.\n\nDer EuroStoxx 50 gab seine Gewinne am Nachmittag ganz ab. Der Schweizer Stromversorger BKW brach am Morgen um rund 10 % ein, weil er sein Ziel für das operative Ergebnis von 650 bis 750 auf 490 bis 550 Mio. Franken senkte.\n\nAn der Wall Street war der S&P 500 am Montag um 0,7 % auf 7.349 Punkte gestiegen, der vierte Gewinntag in Folge. Diese Serie dürfte reißen: Der Nasdaq 100 wird 1,7 % tiefer erwartet, der Dow fast unverändert. Geld fließt also eher um als ab.",
         "wirkung": [
           {
             "markt": "DAX",
@@ -8116,12 +8124,12 @@
           {
             "markt": "Nasdaq-100",
             "richtung": "faellt",
-            "warum": "Schwere Chipwerte ziehen den Index vorbörslich ins Minus, Microsoft und Apple mit je +0,7 % federn nur etwas ab."
+            "warum": "Schwere Chipwerte wie Nvidia (knapp −6 %) ziehen den Index vorbörslich deutlich ins Minus."
           }
         ],
         "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/aktien-frankfurt-dax-setzt-weihnachtsrally-fort-12249359",
-        "zeit": "22.12., 11:35"
+        "url": "https://www.ariva.de/news/aktien-frankfurt-schwung-der-weihnachtsrally-laesst-etwas-12249507",
+        "zeit": "22.12., 14:17"
       },
       {
         "tag": "Energie",
@@ -8216,9 +8224,9 @@
     ]
   },
   "energie": {
-    "stand": "22.12. 12:07",
+    "stand": "22.12. 15:10",
     "oel": {
-      "lage": "Brent steigt am Dienstagmittag um gut 1 % auf rund 91,7 $, WTI auf etwa 82,7 $ – der fünfte Gewinntag in Folge. Treiber sind die Angriffe am Golf und Irans Meldung über zwei weitere Tanker auf Minen in Hormus; Saudi-Arabiens höhere Exporte (6,27 Mio. b/d im Oktober) bremsen den Anstieg.",
+      "lage": "Brent springt am Dienstagnachmittag um rund 3 % auf 93,35 $, WTI auf 84,30 $, zeitweise waren es fast 4 % und der höchste Stand seit knapp drei Wochen. Auslöser sind gemeldete Houthi-Angriffe auf Aramco-Anlagen in Riad und die Gasanlage Uthmaniyah sowie vier brennende Tanker in Hormus; beides ist nicht unabhängig bestätigt.",
       "foerderung": [
         {
           "land": "USA",
@@ -8387,7 +8395,7 @@
         {
           "route": "Straße von Hormus",
           "normal": "20,9 Mio. b/d",
-          "lage": "laut UKMTO rund 33 statt 138 Schiffe am Tag; am 21.12. zwei weitere getroffen, Angriffe auch vor Sohar und Basra",
+          "lage": "laut UKMTO rund 33 statt 138 Schiffe am Tag; Iran meldet am 22.12. vier brennende Tanker (unbestätigt), Angriffe auch vor Sohar und Basra",
           "status": "rot"
         },
         {
@@ -8483,7 +8491,7 @@
       "quelle": "UBA, EEA, UNFCCC-NDCs, Climate Action Tracker; Stände gerundet"
     },
     "eua": {
-      "wert": 86.41,
+      "wert": 86.0,
       "datum": "22.12."
     },
     "termine": [
@@ -8514,15 +8522,38 @@
     ],
     "news": [
       {
-        "tag": "Öl",
-        "titel": "Iran meldet zwei weitere Tanker auf Minen in der Straße von Hormus – einer brennt, einer explodiert",
-        "warum": "Nach Darstellung der Revolutionsgarden fuhren die Schiffe auf nicht genehmigten Routen; das US-Zentralkommando hat solche Meldungen oft bestritten, unabhängig bestätigt ist der Vorfall nicht.",
-        "quelle": "Oilprice.com",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
-        "zeit": "22.12., 10:45",
+        "tag": "Gas & Öl",
+        "titel": "Houthis melden Angriffe auf Hafen Dschasan, Gasanlage Uthmaniyah und Aramco-Anlagen in Riad",
+        "warum": "Damit rücken neben den Rotmeerhäfen auch Anlagen im Osten und in der Hauptstadt ins Visier; Riad äußerte sich zunächst nicht, die Koalition meldet nur eine abgefangene Drohne.",
+        "quelle": "Reuters",
+        "url": "https://www.jpost.com/middle-east/article-919017",
+        "zeit": "22.12.",
         "medien": [
-          "Oilprice.com",
-          "Anadolu"
+          "Reuters",
+          "Jerusalem Post"
+        ]
+      },
+      {
+        "tag": "Öl",
+        "titel": "Brent springt um rund 3 % auf 93,35 $ – Houthis melden Angriffe auf Aramco, Iran vier brennende Tanker in Hormus",
+        "warum": "Zwischenzeitlich stieg der Preis um fast 4 % auf den höchsten Stand seit knapp drei Wochen; im dünnen Feiertagshandel fallen die Ausschläge größer aus.",
+        "quelle": "Reuters",
+        "url": "https://www.brecorder.com/news/40454754/oil-prices-jump-more-than-3-on-escalating-middle-east-attacks",
+        "zeit": "22.12., 14:47",
+        "medien": [
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Öl",
+        "titel": "Irans Revolutionsgarden: Vier Öltanker brennen nach Explosionen in der Straße von Hormus",
+        "warum": "Zwei Schiffe sollen beim Umladen von Öl explodiert, zwei auf Minen gelaufen sein; sie hätten gegen Irans Fahrregeln verstoßen. Unabhängig bestätigt ist das nicht.",
+        "quelle": "TASS",
+        "url": "https://tass.com/world/2239397",
+        "zeit": "22.12.",
+        "medien": [
+          "TASS",
+          "Reuters"
         ]
       },
       {
@@ -8568,31 +8599,6 @@
         "zeit": "21.12., 15:20",
         "medien": [
           "AP"
-        ]
-      },
-      {
-        "tag": "Gas",
-        "titel": "Gaspreis gibt deutlich nach: TTF fällt um 4,4 % auf 68,53 €/MWh – Januar-Kontrakt schloss Freitag noch über 70 €",
-        "warum": "Trotz Angriffen auf Tanker und saudische Gasanlagen entspannt sich der europäische Gasmarkt kurzfristig, was Strompreise und Industrie entlastet.",
-        "quelle": "ANSA",
-        "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/il-gas-scende-sotto-i-69-euro-sulla-piazza-ttf-di-amsterdam_ee31cefa-57fc-411d-b523-3828384e7a07.html",
-        "zeit": "21.12., 08:09",
-        "medien": [
-          "ANSA",
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "Drohne trifft zwei Tanker im Umladegebiet vor Basra – Schornstein der „SHT2“ stürzt ins Meer",
-        "warum": "Erstmals seit Tagen trifft es wieder irakische Gewässer: Basra ist Iraks wichtigster Exporthafen, Bagdad sucht mit besseren Konditionen für Exxon und Chevron Wege an Hormus vorbei.",
-        "quelle": "Reuters",
-        "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
-        "zeit": "20.12., 16:13",
-        "medien": [
-          "Reuters",
-          "Al Jazeera",
-          "ZDFheute"
         ]
       }
     ]
