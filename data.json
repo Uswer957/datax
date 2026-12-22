@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "22.12.2026, 05:15 Uhr",
+  "aktualisiert": "22.12.2026, 09:06 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -52,6 +52,19 @@
         ]
       },
       {
+        "tag": "Auto",
+        "titel": "EU-Automarkt wächst im November um 7,8 % – E-Autos bei 24,2 % Marktanteil, BYD überholt Tesla im laufenden Jahr",
+        "warum": "Der VW-Konzern verliert bis November leicht, während BYD seine Zulassungen um 145 % auf 271.471 steigert: Das Wachstum am Heimatmarkt landet zunehmend bei der chinesischen Konkurrenz.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/mobilitaet/elektromobilitaet/industrie-e-autos-in-der-eu-gefragt-byd-und-tesla-legen-stark-zu/100279641.html",
+        "zeit": "22.12., 06:43",
+        "medien": [
+          "Handelsblatt",
+          "dpa",
+          "Stuttgarter Zeitung"
+        ]
+      },
+      {
         "tag": "Energie",
         "titel": "US-Notreserve fällt auf 259,4 Mio. Barrel – niedrigster Stand seit Beginn der Statistik 1982",
         "warum": "Der Puffer schrumpft um weitere 3,7 Mio. Barrel in einer Woche, während die Angriffe am Golf weitergehen; das begrenzt Washingtons Spielraum bei einem neuen Preisschock.",
@@ -73,17 +86,6 @@
           "Handelsblatt",
           "dpa",
           "t-online"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "GM springt am ersten Tag im Nasdaq-100 um rund 7 % – Goldman erwartet 20 % mehr Gewinn für die Autobranche 2027",
-        "warum": "Dazu kommen eine Hochstufung durch HSBC und das geplante US-Verbot chinesischer Autos; der Kontrast zu Anthropic zeigt, dass die Indexaufnahme allein keine Richtung vorgibt.",
-        "quelle": "Benzinga",
-        "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64357589/gm-stock-jumps-on-goldmans-auto-profit-call-and-nasdaq-100-debut-whats-going-on",
-        "zeit": "21.12., 21:00",
-        "medien": [
-          "AP"
         ]
       },
       {
@@ -358,7 +360,7 @@
               "p": 40
             }
           ],
-          "notiz": "Am 17.12. überraschend gehalten (5:4 Stimmen, Bailey für Pause, vier Mitglieder für +25 bp); die BoE hält eine Erhöhung im Februar für möglich, Futures preisen sie zu rund 60 % ein.",
+          "notiz": "Am 17.12. überraschend gehalten (5:4 Stimmen, Bailey für Pause, vier Mitglieder für +25 bp); die BoE hält eine Erhöhung im Februar für möglich, Futures preisen sie zu rund 60 % ein. Das Q3-Wachstum wurde am 22.12. auf 0,6 % gesenkt.",
           "quelle": "Futures laut Reuters, 17.12.",
           "url": "https://wkzo.com/2026/12/17/bank-of-england-wrong-foots-investors-by-holding-rates-but-could-move-in-february/"
         },
@@ -385,7 +387,7 @@
       ]
     },
     "kalender": {
-      "stand": "22.12., 05:15 Uhr",
+      "stand": "22.12., 09:06 Uhr",
       "termine": [
         {
           "zeit": "2026-12-21T02:00:00+01:00",
@@ -416,7 +418,9 @@
           "was": "BIP Q3 (endgültig, Q/Q)",
           "prognose": "0,7 %",
           "vorher": "0,5 % (Q2)",
-          "ist": null
+          "ist": "0,6 %",
+          "abweichung": "tiefer",
+          "lesart": "Von 0,7 % nach unten korrigiert; schwächeres Wachstum spricht eher gegen eine BoE-Erhöhung im Februar."
         },
         {
           "zeit": "2026-12-22T16:00:00+01:00",
@@ -522,7 +526,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "22.12., 05:15 Uhr",
+      "stand": "22.12., 09:06 Uhr",
       "termine": [
         {
           "zeit": "2026-12-21T15:30:00+01:00",
@@ -542,7 +546,8 @@
           "was": "Acea: Pkw-Neuzulassungen EU Nov.",
           "prognose": null,
           "vorher": null,
-          "ist": null
+          "ist": "+7,8 % (956.606)",
+          "lesart": "E-Autos bis November mit 24,2 % Marktanteil (Vorjahr 16,9 %); BYD und Tesla wachsen stark, der VW-Konzern liegt leicht im Minus."
         },
         {
           "zeit": "2026-12-22T07:00:00+01:00",
@@ -550,8 +555,9 @@
           "wichtig": 1,
           "was": "Hornbach: Zahlen Q3 (ausführlich)",
           "prognose": null,
-          "vorher": null,
-          "ist": null
+          "vorher": "EPS 0,64 €",
+          "ist": "EPS 0,48 €",
+          "lesart": "Umsatz +7,8 % auf 1,66 Mrd. €, bereinigtes EBIT +23 % auf 33,7 Mio. €, unbereinigt aber −8 %. Die am 8.12. angehobene Prognose gilt weiter."
         },
         {
           "zeit": "2026-12-22T12:00:00+01:00",
@@ -671,7 +677,7 @@
       ]
     },
     "deals": {
-      "stand": "Stand 22.12., 05:15 Uhr",
+      "stand": "Stand 22.12., 09:06 Uhr",
       "deals": [
         {
           "art": "Übernahme",
@@ -760,6 +766,24 @@
           ],
           "quelle": "Capital One (Pflichtmitteilung 8-K)",
           "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm"
+        },
+        {
+          "art": "Übernahme",
+          "status": "angekuendigt",
+          "datum": "21.12.",
+          "kaeufer": "DuPont",
+          "ziel": "Nelipak (von Kohlberg)",
+          "volumen": "1,63 Mrd. $",
+          "konditionen": "Vollständig in bar, rund das 15-Fache des für 2026 erwarteten bereinigten EBITDA (12-Fache mit Synergien). Abschluss im zweiten Halbjahr 2027 erwartet, Behörden müssen zustimmen.",
+          "wirkung": "DuPont baut mit Verpackungen für Medizintechnik sein Gesundheitsgeschäft aus, das weniger konjunkturabhängig ist als klassische Chemie.",
+          "aktien": [
+            {
+              "name": "DuPont",
+              "symbol": "NYSE:DD"
+            }
+          ],
+          "quelle": "DuPont (Mitteilung)",
+          "url": "https://www.dupont.com/news/dupont-to-acquire-nelipak-healthcare-packaging.html"
         },
         {
           "art": "Vertrag",
@@ -897,30 +921,25 @@
           ],
           "quelle": "Reuters",
           "url": "https://www.investing.com/news/stock-market-news/astrazeneca-agrees-to-acquire-obesity-drugmaker-rhythm-for-112-billion-5086581"
-        },
-        {
-          "art": "Übernahme",
-          "status": "angekuendigt",
-          "datum": "08.12.",
-          "kaeufer": "Samsung Electronics",
-          "ziel": "Modexus Solutions",
-          "volumen": "rund 14,5 Mrd. $",
-          "konditionen": "Samsung zahlt 267,35 $ je Aktie in bar aus vorhandenen Mitteln, ohne Finanzierungsvorbehalt. Nötig sind zwei Drittel der Aktionärsstimmen, Kartellfreigabe (HSR) und die Freigabe durch CFIUS; Abschluss Mitte 2027 erwartet.",
-          "wirkung": "Modexus schoss am Mittwoch um rund 23 % hoch; Kühltechnik für KI-Rechenzentren wird zum Übernahmeziel (Vertiv, Schneider Electric im Blick).",
-          "aktien": [
-            {
-              "name": "Modexus Solutions",
-              "symbol": "NYSE:MOD"
-            }
-          ],
-          "quelle": "Modexus (Unternehmensmitteilung)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm"
         }
       ]
     }
   },
   "politik": {
     "welt": [
+      {
+        "tag": "Iran",
+        "titel": "Irans Sicherheitschef Resaei kündigt Rache für „übereilte Attentate“ an – drei Iraner bei Drohnenschlag im Irak getötet",
+        "warum": "Auch westlich von Teheran starben ein iranischer Spezialist und sein Fahrer durch eine Autoexplosion. Die Drohung erhöht das Risiko weiterer Angriffe auf US-Stützpunkte am Golf.",
+        "quelle": "Reuters",
+        "url": "https://whtc.com/2026/12/22/irans-security-chief-promises-revenge-for-hasty-assassinations/",
+        "zeit": "22.12.",
+        "medien": [
+          "Reuters",
+          "Times of Israel",
+          "Al Jazeera"
+        ]
+      },
       {
         "tag": "Kuwait",
         "titel": "Irans Revolutionsgarden melden Raketenangriff auf US-Patriot-Stellung in Kuwait – angeblich Antwort auf US-Vorstoß bei Dschask",
@@ -970,19 +989,6 @@
           "Al Jazeera",
           "The National",
           "RTE"
-        ]
-      },
-      {
-        "tag": "Libanon",
-        "titel": "Macron besucht Blauhelme im Südlibanon und fordert neue internationale Truppe als UNIFIL-Ersatz",
-        "warum": "Er verlangt zugleich Israels Rückzug; mit dem Ende des Mandats zum Jahreswechsel droht sonst ein Sicherheitsvakuum zwischen Israel und Hisbollah.",
-        "quelle": "The Journal",
-        "url": "https://www.thejournal.ie/macron-lebanon-visit-7266489-Dec2026/",
-        "zeit": "21.12., 22:40",
-        "medien": [
-          "Al Jazeera",
-          "Euronews",
-          "The National"
         ]
       }
     ],
@@ -1053,13 +1059,27 @@
     "deutschland": [
       {
         "tag": "AfD",
-        "titel": "CSU-Landesgruppenchef Hoffmann: Länder sollen AfD-Verbot ohne den Bund prüfen",
-        "warum": "Die Union schiebt die heikle Prüfung den Ländern zu, die SPD drängt auf den Bund; damit bleibt der Vorstoß des Bundesrats vorerst ohne gemeinsame Arbeitsgruppe.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-gruene-werfen-klingbeil-haushaltstrickserei-vor/100137034.html",
-        "zeit": "21.12., 20:51",
+        "titel": "Merz lehnt Bund-Länder-Arbeitsgruppe zum AfD-Verbot ab: Der Bundesrat könne selbst einen Antrag stellen",
+        "warum": "Zwölf von 16 Ländern hatten die Prüfung am Freitag verlangt, darunter fünf mit CDU-Regierungschefs. Der Konflikt läuft damit auch quer durch die Union.",
+        "quelle": "t-online",
+        "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101588328/afd-verbot-merz-lehnt-bund-laender-kommission-klar-ab.html",
+        "zeit": "22.12., 04:25",
         "medien": [
-          "Handelsblatt",
+          "t-online",
+          "Tagesspiegel",
+          "taz",
+          "NIUS"
+        ]
+      },
+      {
+        "tag": "Soziales",
+        "titel": "DGB und Verdi rufen für den 23. Januar zu Großkundgebungen in Berlin, München und Dortmund auf",
+        "warum": "Im September kamen laut Gewerkschaften 175.000 Menschen; der Protest erhöht den Druck auf die SPD bei den Sozialreformen der Koalition.",
+        "quelle": "Tagesspiegel",
+        "url": "https://www.tagesspiegel.de/berlin/dpa-kritik-an-der-regierung-gewerkschaften-rufen-zu-sozialprotesten-im-januar-auf-16442675.html",
+        "zeit": "22.12., 03:31",
+        "medien": [
+          "Tagesspiegel",
           "dpa",
           "ZDFheute"
         ]
@@ -1098,19 +1118,6 @@
         "medien": [
           "Tagesspiegel",
           "taz"
-        ]
-      },
-      {
-        "tag": "Verteidigung",
-        "titel": "Bund steigt mit 50 % beim Panzerbauer KNDS ein – KfW unterzeichnet Kaufvertrag, Frankreich hält die andere Hälfte",
-        "warum": "Der Staat übernimmt den Anteil der Familie hinter Krauss-Maffei Wegmann und sichert Leopard- und Boxer-Produktion ab; für den geplanten Börsengang und börsennotierte Rivalen wie Rheinmetall verändert das die Lage im Sektor.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/deutschland/verteidigung-bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein/100279065.html",
-        "zeit": "18.12., 17:20",
-        "medien": [
-          "Handelsblatt",
-          "dpa",
-          "Wirtschaftswoche"
         ]
       }
     ],
@@ -3227,8 +3234,8 @@
                 "5",
                 "Kansas City Chiefs",
                 "9",
-                "4",
-                ".692"
+                "5",
+                ".643"
               ],
               [
                 "6",
@@ -3247,9 +3254,9 @@
               [
                 "8",
                 "New England Patriots",
-                "7",
+                "8",
                 "6",
-                ".538"
+                ".571"
               ]
             ]
           },
@@ -3322,7 +3329,7 @@
             ]
           }
         ],
-        "stand": "22.12.2026, Playoff-Setzliste nach Week 15 (Bleacher Report, CBS Sports), ohne Chiefs – Patriots; Giants und Steelers je 8-5-1",
+        "stand": "22.12.2026, Playoff-Setzliste nach Week 15 (Bleacher Report, CBS Sports), Bilanzen inkl. Chiefs – Patriots; Reihenfolge Browns/Patriots (beide 8-6) vorläufig; Giants und Steelers je 8-5-1",
         "spiele": {
           "naechste": [
             {
@@ -3384,6 +3391,13 @@
           ],
           "letzte": [
             {
+              "datum": "Mo 21.12.",
+              "heim": "Kansas City Chiefs",
+              "gast": "New England Patriots",
+              "ergebnis": "20:23",
+              "info": "Week 15, Monday Night – Patriots drehen das Spiel in den letzten gut zwei Minuten"
+            },
+            {
               "datum": "So 20.12.",
               "heim": "Minnesota Vikings",
               "gast": "Detroit Lions",
@@ -3431,16 +3445,9 @@
               "gast": "Baltimore Ravens",
               "ergebnis": "13:13",
               "info": "Week 15, Unentschieden n.V."
-            },
-            {
-              "datum": "So 20.12.",
-              "heim": "Green Bay Packers",
-              "gast": "Miami Dolphins",
-              "ergebnis": "28:7",
-              "info": "Week 15"
             }
           ],
-          "hinweis": "Weitere Sonntagsergebnisse aus Week 15: Bills – Bears 34:28, Giants – Browns 21:13, Titans – Colts 20:14, Commanders – Falcons 21:22. Chiefs – Patriots (Monday Night) folgt mit belegtem Endstand im nächsten Lauf."
+          "hinweis": "Weitere Sonntagsergebnisse aus Week 15: Packers – Dolphins 28:7, Bills – Bears 34:28, Giants – Browns 21:13, Titans – Colts 20:14, Commanders – Falcons 21:22."
         }
       },
       {
@@ -3660,6 +3667,18 @@
           "letzte": [
             {
               "datum": "Mo 21.12.",
+              "heim": "Lakers",
+              "gast": "Pacers",
+              "ergebnis": "109:108"
+            },
+            {
+              "datum": "Mo 21.12.",
+              "heim": "Clippers",
+              "gast": "Nuggets",
+              "ergebnis": "88:126"
+            },
+            {
+              "datum": "Mo 21.12.",
               "heim": "Hornets",
               "gast": "76ers",
               "ergebnis": "107:96"
@@ -3693,21 +3712,9 @@
               "heim": "Timberwolves",
               "gast": "Suns",
               "ergebnis": "113:119"
-            },
-            {
-              "datum": "Mo 21.12.",
-              "heim": "Spurs",
-              "gast": "Bucks",
-              "ergebnis": "118:103"
-            },
-            {
-              "datum": "Mo 21.12.",
-              "heim": "Pelicans",
-              "gast": "Grizzlies",
-              "ergebnis": "90:102"
             }
           ],
-          "hinweis": "Lakers – Pacers und Clippers – Nuggets (Nacht zum Dienstag) folgen im nächsten Lauf. Weihnachtsspiele am 25.12.: Knicks – Spurs 18:00, Celtics – Heat 20:30, Lakers – 76ers 23:00, Timberwolves – Thunder 02:00, Warriors – Nuggets 04:30."
+          "hinweis": "Weihnachtsspiele am 25.12.: Knicks – Spurs 18:00, Celtics – Heat 20:30, Lakers – 76ers 23:00, Timberwolves – Thunder 02:00, Warriors – Nuggets 04:30."
         }
       },
       {
@@ -3885,6 +3892,12 @@
           "letzte": [
             {
               "datum": "Mo 21.12.",
+              "heim": "Canucks",
+              "gast": "Mammoth",
+              "ergebnis": "5:1"
+            },
+            {
+              "datum": "Mo 21.12.",
               "heim": "Flyers",
               "gast": "Blue Jackets",
               "ergebnis": "3:4"
@@ -3927,15 +3940,9 @@
               "gast": "Kings",
               "ergebnis": "6:5",
               "info": "SO"
-            },
-            {
-              "datum": "So 20.12.",
-              "heim": "Capitals",
-              "gast": "Blues",
-              "ergebnis": "2:5"
             }
           ],
-          "hinweis": "Auswahl: national übertragene Spiele laut NHL; Weihnachtspause 24./25.12., weiter ab 26.12. Canucks – Mammoth (Nacht zum Dienstag) folgt im nächsten Lauf."
+          "hinweis": "Auswahl: national übertragene Spiele laut NHL; Weihnachtspause 24./25.12., weiter ab 26.12."
         }
       },
       {
@@ -4186,6 +4193,17 @@
       "lage": "Die Wall Street hat vier Gewinntage in Folge geschafft (S&P 500 7.349), doch die 10-jährige US-Rendite liegt wieder über 5 %. Das vom Kongress beschlossene Chipgesetz belastet Asiens Technologiewerte; entscheidend werden Trumps Unterschrift und die PCE-Daten am Mittwoch.",
       "meldungen": [
         {
+          "tag": "Unternehmen",
+          "titel": "GM springt am ersten Tag im Nasdaq-100 um rund 7 % – Goldman erwartet 20 % mehr Gewinn für die Autobranche 2027",
+          "warum": "Dazu kommen eine Hochstufung durch HSBC und das geplante US-Verbot chinesischer Autos; der Kontrast zu Anthropic zeigt, dass die Indexaufnahme allein keine Richtung vorgibt.",
+          "quelle": "Benzinga",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64357589/gm-stock-jumps-on-goldmans-auto-profit-call-and-nasdaq-100-debut-whats-going-on",
+          "zeit": "21.12., 21:00",
+          "medien": [
+            "AP"
+          ]
+        },
+        {
           "tag": "Märkte",
           "titel": "Weihnachtsrally läuft: Dax schließt 1,26 % höher bei 25.786,97 Punkten – Auto- und Industriewerte gefragt",
           "warum": "Gewinne in Asien und eine festere Wall Street tragen den Markt; MDax +1,28 %, EuroStoxx 50 +0,65 %, im Blick bleiben die PCE-Daten am Mittwoch und die Abstimmung über US-Chipgesetze.",
@@ -4268,19 +4286,6 @@
             "CNBC",
             "Bloomberg",
             "Reuters"
-          ]
-        },
-        {
-          "tag": "Übernahmen",
-          "titel": "MTU prüft Gegengebot für Melrose – Aktie fällt um 8,8 % und ist schwächster DAX-Wert",
-          "warum": "Advent und Bain bieten bereits 705,4 Pence je Aktie (8,8 Mrd. £); Anleger fürchten einen teuren Bieterwettstreit.",
-          "quelle": "dpa-AFX",
-          "url": "https://www.finanzen.net/nachricht/aktien/aktie-im-fokus-mtu-sacken-ab-moegliches-gegengebot-fuer-melrose-bestaetigt-00-16125356",
-          "zeit": "18.12., 17:15",
-          "medien": [
-            "dpa",
-            "Bloomberg",
-            "Handelsblatt"
           ]
         }
       ]
@@ -4988,6 +4993,19 @@
       "lage": "Der Krieg am Golf zieht mit dem US-Schlag im Irak und dem gemeldeten Raketenangriff auf Kuwait weitere Kreise. In Europa belastet der Sabotageverdacht in Serbien das Verhältnis zu Moskau, kurz vor der Weihnachts-Waffenruhe in der Ukraine.",
       "meldungen": [
         {
+          "tag": "Libanon",
+          "titel": "Macron besucht Blauhelme im Südlibanon und fordert neue internationale Truppe als UNIFIL-Ersatz",
+          "warum": "Er verlangt zugleich Israels Rückzug; mit dem Ende des Mandats zum Jahreswechsel droht sonst ein Sicherheitsvakuum zwischen Israel und Hisbollah.",
+          "quelle": "The Journal",
+          "url": "https://www.thejournal.ie/macron-lebanon-visit-7266489-Dec2026/",
+          "zeit": "21.12., 22:40",
+          "medien": [
+            "Al Jazeera",
+            "Euronews",
+            "The National"
+          ]
+        },
+        {
           "tag": "Irak",
           "titel": "USA treffen Fahrzeug im Südirak: Milizkommandeur und mehrere Iraner tot",
           "warum": "Ein US-Vertreter bestätigt den Angriff an der Straße Bagdad–Basra; die Zahl der Toten schwankt zwischen zwei und vier. Der Schlag gegen Kataib Hezbollah zieht den Irak tiefer in den Krieg.",
@@ -5035,19 +5053,6 @@
             "Al Jazeera",
             "Euronews",
             "AFP"
-          ]
-        },
-        {
-          "tag": "Sudan",
-          "titel": "Drohnen der Armee treffen Vertriebenenlager und Markt in Nyala – UN: Dutzende Tote, Hunderte Verletzte",
-          "warum": "Die RSF-nahe Verwaltung spricht von mindestens 120 Toten; Drohnen verursachen inzwischen fast drei Viertel der zivilen Opfer im Sudan.",
-          "quelle": "The National",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/",
-          "zeit": "20.12.",
-          "medien": [
-            "The National",
-            "Reuters",
-            "ZDFheute"
           ]
         },
         {
@@ -5206,6 +5211,32 @@
       "lage": "Die Koalition streitet über die Prüfung eines AfD-Verbots und über leere Gasspeicher, und die Union erwägt für das Frühjahr ein Reform-Ultimatum an die SPD. In Berlin steht die Linke vor der Übernahme des Rathauses, im Januar wählt die SPD ihre neue Spitze.",
       "meldungen": [
         {
+          "tag": "Verteidigung",
+          "titel": "Bund steigt mit 50 % beim Panzerbauer KNDS ein – KfW unterzeichnet Kaufvertrag, Frankreich hält die andere Hälfte",
+          "warum": "Der Staat übernimmt den Anteil der Familie hinter Krauss-Maffei Wegmann und sichert Leopard- und Boxer-Produktion ab; für den geplanten Börsengang und börsennotierte Rivalen wie Rheinmetall verändert das die Lage im Sektor.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/verteidigung-bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein/100279065.html",
+          "zeit": "18.12., 17:20",
+          "medien": [
+            "Handelsblatt",
+            "dpa",
+            "Wirtschaftswoche"
+          ]
+        },
+        {
+          "tag": "AfD",
+          "titel": "CSU-Landesgruppenchef Hoffmann: Länder sollen AfD-Verbot ohne den Bund prüfen",
+          "warum": "Die Union schiebt die heikle Prüfung den Ländern zu, die SPD drängt auf den Bund; damit bleibt der Vorstoß des Bundesrats vorerst ohne gemeinsame Arbeitsgruppe.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-gruene-werfen-klingbeil-haushaltstrickserei-vor/100137034.html",
+          "zeit": "21.12., 20:51",
+          "medien": [
+            "Handelsblatt",
+            "dpa",
+            "ZDFheute"
+          ]
+        },
+        {
           "tag": "Handel",
           "titel": "EU und Großbritannien wenden 10-%-Zölle auf E-Autos vorerst ab – flexiblere Batterieregeln bis Ende 2029",
           "warum": "Ab Januar müssten sonst 55 % des Fahrzeugwerts aus der EU oder Großbritannien stammen; das Königreich nimmt 35 % der E-Auto-Exporte aus der EU ab – eine Entlastung für VW, BMW und Mercedes.",
@@ -5257,18 +5288,6 @@
           ]
         },
         {
-          "tag": "Koalition",
-          "titel": "Union diskutiert Reform-Ultimatum an die SPD – Merz soll den Partner im Frühjahr vor die Wahl stellen",
-          "warum": "Nach der Verschiebung von Arbeitsmarkt-, Steuer- und Rentenreform wächst der Frust in der Unionsfraktion; der SPD-Führungswechsel im Januar könnte den Streit verschärfen.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-in-der-union-diskutieren-sie-nun-ueber-ein-reform-ultimatum/100278204.html",
-          "zeit": "17.12., 08:21",
-          "medien": [
-            "Handelsblatt",
-            "Merkur"
-          ]
-        },
-        {
           "tag": "Bundesrat",
           "titel": "Bundesrat billigt Stromsteuersenkung für alle: EU-Minimum ab 1. Januar, befristet bis Ende 2027",
           "warum": "Entlastet Haushalte und Mittelstand bei den Stromkosten, kostet aber rund 5 Mrd. € Steuereinnahmen.",
@@ -5292,20 +5311,6 @@
             "Handelsblatt",
             "dpa",
             "Stuttgarter Zeitung"
-          ]
-        },
-        {
-          "tag": "SPD",
-          "titel": "Heil als SPD-Co-Chef neben Schwesig nominiert – Wahl auf dem Parteitag Mitte Januar in Bremen",
-          "warum": "Damit endet der seit Oktober schwelende Machtkampf; Klüssendorf soll Generalsekretär bleiben.",
-          "quelle": "dpa",
-          "url": "https://www.tagesspiegel.de/politik/dpa-heil-als-spd-co-chef-neben-schwesig-nominiert-16419706.html",
-          "zeit": "16.12., 21:46",
-          "medien": [
-            "dpa",
-            "Tagesspiegel",
-            "ZDF",
-            "Spiegel"
           ]
         }
       ]
@@ -7054,7 +7059,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 22.12., 05:15 Uhr",
+    "stand": "Stand 22.12., 09:06 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7221,8 +7226,20 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Zwei Tage vor der vereinbarten Weihnachts-Waffenruhe (24. bis 26.12.) greift Russland Saporischschja so heftig an wie selten und zielt auf die Dnipro-Brücken und das Stromnetz. Selenskyj warnt vor einer neuen Raketenwelle. Am Boden meldet Kiew rund 400 km² Geländegewinn im Donbass, was unabhängig nicht geprüft ist.",
+        "lage": "Zwei Tage vor der vereinbarten Weihnachts-Waffenruhe (24. bis 26.12.) meldet die Ukraine sieben Tote und 71 Verletzte binnen eines Tages sowie 154 Drohnen in der Nacht. Schwerpunkt ist Saporischschja, wo Russland auf die Dnipro-Brücken und das Stromnetz zielt. Am Boden meldet Kiew rund 400 km² Geländegewinn im Donbass, was unabhängig nicht geprüft ist.",
         "meldungen": [
+          {
+            "tag": "Ukraine",
+            "titel": "Sieben Tote und 71 Verletzte binnen eines Tages – nachts 154 russische Drohnen, 112 davon mit Strahltriebwerk",
+            "warum": "Die Flugabwehr fing 114 Drohnen ab; der hohe Anteil schneller Jet-Drohnen erschwert die Abwehr, Schwerpunkt bleibt Saporischschja.",
+            "quelle": "Kyiv Independent",
+            "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-71-across-ukraine-over-past-day-as-russian-forces-launch-6-missile-strikes-on-zaporizhzhia-oblast/",
+            "zeit": "22.12., 07:54",
+            "medien": [
+              "Kyiv Independent",
+              "Ukrinform"
+            ]
+          },
           {
             "tag": "Ukraine",
             "titel": "Selenskyj warnt vor neuer russischer Raketenwelle vor Weihnachten – Flugabwehr reicht nicht",
@@ -7271,19 +7288,6 @@
             "medien": [
               "Kyiv Independent"
             ]
-          },
-          {
-            "tag": "Ukraine",
-            "titel": "Selenskyj: Fast 180 russische Angriffe auf Energieanlagen in einer Woche – „Saporischschja wird gequält“",
-            "warum": "Vier Tage vor der vereinbarten Weihnachts-Waffenruhe nimmt Russland gezielt das Stromnetz in Charkiw und Saporischschja ins Visier.",
-            "quelle": "Kyiv Independent",
-            "url": "https://kyivindependent.com/russia-tormenting-zaporizhzhia-as-energy-strikes-mount-zelensky-says-2/",
-            "zeit": "20.12., 17:11",
-            "medien": [
-              "Kyiv Independent",
-              "ZDFheute",
-              "Reuters"
-            ]
           }
         ]
       },
@@ -7293,8 +7297,21 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Der Tankerkrieg wird wieder zum direkten Schlagabtausch: Die USA töteten im Südirak einen Milizkommandeur und mehrere Iraner, die Revolutionsgarden melden Raketen auf eine Patriot-Stellung in Kuwait. Laut UKMTO passieren rund 33 statt früher 138 Schiffe am Tag die Straße von Hormus. Heute beraten Trump und Israels Premier Eisenkot über das weitere Vorgehen.",
+        "lage": "Der Tankerkrieg wird wieder zum direkten Schlagabtausch: Nach dem US-Schlag im Südirak mit drei getöteten Iranern droht Irans Sicherheitschef Resaei mit Rache, die Revolutionsgarden melden Raketen auf eine Patriot-Stellung in Kuwait. Laut UKMTO passieren rund 33 statt früher 138 Schiffe am Tag die Straße von Hormus. Heute beraten Trump und Israels Premier Eisenkot über das weitere Vorgehen.",
         "meldungen": [
+          {
+            "tag": "Iran",
+            "titel": "Irans Sicherheitschef Resaei kündigt Rache für „übereilte Attentate“ an – drei Iraner bei Drohnenschlag im Irak getötet",
+            "warum": "Auch westlich von Teheran starben ein iranischer Spezialist und sein Fahrer durch eine Autoexplosion. Die Drohung erhöht das Risiko weiterer Angriffe auf US-Stützpunkte am Golf.",
+            "quelle": "Reuters",
+            "url": "https://whtc.com/2026/12/22/irans-security-chief-promises-revenge-for-hasty-assassinations/",
+            "zeit": "22.12.",
+            "medien": [
+              "Reuters",
+              "Times of Israel",
+              "Al Jazeera"
+            ]
+          },
           {
             "tag": "Kuwait",
             "titel": "Irans Revolutionsgarden melden Raketenangriff auf US-Patriot-Stellung in Kuwait – angeblich Antwort auf US-Vorstoß bei Dschask",
@@ -7340,19 +7357,6 @@
             "medien": [
               "Reuters",
               "Al Jazeera"
-            ]
-          },
-          {
-            "tag": "Iran",
-            "titel": "UKMTO: Zwei weitere Schiffe in der Straße von Hormus von Geschossen getroffen – Massengutfrachter und Tanker in Brand",
-            "warum": "Die Angriffsserie reißt auch nach der Sturm-Sperre nicht ab; der Tanker-Brand ist gelöscht, Opfer gab es laut UKMTO keine.",
-            "quelle": "Reuters",
-            "url": "https://business-standard.com/amp/world-news/two-vessels-struck-by-projectiles-in-strait-of-hormuz-says-ukmto-126122100057_1.html",
-            "zeit": "21.12., 03:24",
-            "medien": [
-              "Reuters",
-              "Al Jazeera",
-              "AP"
             ]
           }
         ]
@@ -7938,23 +7942,23 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, libanesisches Gesundheitsministerium, Houthi-Behörden laut AFP/Reuters; Stand 20.12.2026"
   },
   "briefing": {
-    "stand": "22.12., 05:15 Uhr",
+    "stand": "22.12., 09:06 Uhr",
     "saetze": [
       {
         "tag": "Politik",
-        "text": "Das US-Repräsentantenhaus hat die schärferen Exportkontrollen für KI-Chips mit 331:0 gebilligt, jetzt liegt das Gesetz bei Trump, der Nvidia bisher verteidigt hat – Asiens Chipwerte geben nach, der Kospi verliert 2 %.",
+        "text": "Der US-Kongress hat schärfere Exportkontrollen für KI-Chips beschlossen (Repräsentantenhaus 331:0), jetzt liegt das Gesetz bei Trump – ob er unterschreibt, lässt das Weiße Haus offen, Chipwerte wie Infineon stehen heute unter Druck.",
         "quelle": "ABC News",
         "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
       },
       {
         "tag": "Konflikte",
-        "text": "Der Krieg am Golf weitet sich aus: Die USA töteten im Südirak einen Milizkommandeur und mehrere Iraner, Iran meldet Raketen auf eine US-Stellung in Kuwait – am späten Abend trifft Trump Israels Premier Eisenkot, Brent steht bei 90,61 $.",
-        "quelle": "Gulf News",
-        "url": "https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062"
+        "text": "Irans Sicherheitschef Resaei droht nach dem US-Schlag im Südirak mit drei toten Iranern offen mit Rache – heute trifft Trump Israels Premier Eisenkot in Mar-a-Lago, Brent hält sich bei rund 90,50 $.",
+        "quelle": "Reuters",
+        "url": "https://whtc.com/2026/12/22/irans-security-chief-promises-revenge-for-hasty-assassinations/"
       },
       {
         "tag": "Zinsen",
-        "text": "Die 10-jährige US-Rendite ist auf rund 5,02 % gestiegen; heute um 16:00 Uhr kommt das US-Verbrauchervertrauen (erwartet 101,5 nach 103,3), morgen um 14:30 Uhr die PCE-Inflation – eine Fed-Erhöhung im Januar ist zu 84 % eingepreist.",
+        "text": "Die 10-jährige US-Rendite liegt bei rund 5,01 %; heute um 16:00 Uhr kommt das US-Verbrauchervertrauen (erwartet 101,5 nach 103,3), morgen um 14:30 Uhr die PCE-Inflation – eine Fed-Erhöhung im Januar ist zu 84 % eingepreist.",
         "quelle": "Reuters",
         "url": "https://www.business-standard.com/amp/markets/news/asian-shares-drift-as-us-chip-curbs-revive-concerns-over-ai-trade-126122200074_1.html"
       },
@@ -7966,9 +7970,9 @@
       },
       {
         "tag": "Märkte",
-        "text": "Die Wall Street stieg den vierten Tag in Folge (S&P 500 +0,7 % auf 7.349), der DAX schloss 1,3 % höher bei 25.787 Punkten, und die Futures deuten für heute auf einen leicht festeren Start hin.",
-        "quelle": "AP",
-        "url": "https://www.wptf.com/2026/12/21/20158/"
+        "text": "Der DAX dürfte nach dem Plus von 1,3 % am Montag (25.787 Punkte) heute erneut leicht höher starten, getragen von Rüstungs- und Technologiewerten – die Marke von 26.000 Punkten rückt näher.",
+        "quelle": "Reuters",
+        "url": "https://www.onvista.de/news/2026/12-22-dax-hoeher-erwartet-us-besuch-von-eisenkot-und-deutsche-schulden-im-blick-0-20-26595814"
       }
     ],
     "details": [
@@ -8005,7 +8009,7 @@
       {
         "tag": "Konflikte",
         "titel": "US-Schlag im Irak, Raketen auf Kuwait: der Golfkrieg wird wieder direkt",
-        "text": "An der Straße zwischen Bagdad und Basra traf am Montag ein Angriff ein Fahrzeug. Getötet wurden ein Kommandeur einer irantreuen Miliz und mehrere Iraner, die Angaben zur Zahl der Toten schwanken zwischen zwei und vier. Ein US-Vertreter bestätigte der „Jerusalem Post“, dass die USA dahinterstehen. Am späten Abend meldeten Irans Revolutionsgarden Raketen auf eine Patriot-Stellung auf dem Stützpunkt Ali al-Salem in Kuwait, als Antwort auf einen angeblichen US-Vorstoß bei Dschask. Kuwait bestätigt Abwehrfeuer, Schäden sind nicht belegt.\n\nAuch im Jemen dreht sich die Spirale weiter: Die saudisch geführte Koalition bombardierte Houthi-Lager in Taiz, Saudi-Arabien fing Drohnen Richtung Riad ab. US-Außenminister Rubio sagte in einem Interview, ein Kriegsende sei nicht näher gerückt, die Welt habe sich aber angepasst.\n\nWie stark der Ölfluss leidet, ist umstritten: Laut UKMTO passieren nur rund 33 statt 138 Schiffe am Tag die Straße von Hormus, Rubio spricht von 80 % des normalen Verkehrs. Heute empfängt Trump Israels Premier Eisenkot in Mar-a-Lago. Eisenkot will eine neue Offensive gegen Iran nur in Abstimmung mit Washington.",
+        "text": "An der Straße zwischen Bagdad und Basra traf am Montag ein Angriff ein Fahrzeug. Getötet wurden ein Kommandeur einer irantreuen Miliz und mehrere Iraner, die Angaben zur Zahl der Toten schwanken zwischen zwei und vier. Ein US-Vertreter bestätigte der „Jerusalem Post“, dass die USA dahinterstehen. Am späten Abend meldeten Irans Revolutionsgarden Raketen auf eine Patriot-Stellung auf dem Stützpunkt Ali al-Salem in Kuwait, als Antwort auf einen angeblichen US-Vorstoß bei Dschask. Kuwait bestätigt Abwehrfeuer, Schäden sind nicht belegt. Am Dienstagmorgen drohte Irans Sicherheitschef Resaei mit Rache für „übereilte Attentate“: Im Irak starben drei Iraner, westlich von Teheran kamen ein Spezialist und sein Fahrer bei einer Autoexplosion um.\n\nAuch im Jemen dreht sich die Spirale weiter: Die saudisch geführte Koalition bombardierte Houthi-Lager in Taiz, Saudi-Arabien fing Drohnen Richtung Riad ab. US-Außenminister Rubio sagte in einem Interview, ein Kriegsende sei nicht näher gerückt, die Welt habe sich aber angepasst.\n\nWie stark der Ölfluss leidet, ist umstritten: Laut UKMTO passieren nur rund 33 statt 138 Schiffe am Tag die Straße von Hormus, Rubio spricht von 80 % des normalen Verkehrs. Heute empfängt Trump Israels Premier Eisenkot in Mar-a-Lago. Eisenkot will eine neue Offensive gegen Iran nur in Abstimmung mit Washington.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -8028,14 +8032,14 @@
             "warum": "Die Krise stützt, doch Renditen über 5 % drücken; zuletzt fiel Gold auf rund 3.627 $."
           }
         ],
-        "quelle": "Gulf News",
-        "url": "https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062",
-        "zeit": "22.12., 01:48"
+        "quelle": "Reuters",
+        "url": "https://whtc.com/2026/12/22/irans-security-chief-promises-revenge-for-hasty-assassinations/",
+        "zeit": "22.12."
       },
       {
         "tag": "Zinsen",
         "titel": "US-Rendite über 5 % – Verbrauchervertrauen heute, PCE-Test morgen",
-        "text": "Die Rendite zehnjähriger US-Anleihen ist erstmals seit fast zwei Wochen über 5 % gestiegen und lag am frühen Morgen bei rund 5,02 %. Laut CME FedWatch rechnen die Märkte zu 84 % mit einer Fed-Erhöhung am 27. Januar auf 4,25 bis 4,50 %. Auch in Europa ziehen die Renditen an: Bundesanleihen auf 3,21 %, britische Gilts auf 5,03 %.\n\nHeute um 16:00 Uhr erscheint das Verbrauchervertrauen des Conference Board, erwartet werden 101,5 nach 103,3 Punkten. Wichtiger ist morgen um 14:30 Uhr der PCE-Preisindex: Die Kernrate soll im Monat um 0,2 % steigen. Zum Vorjahr nennen Umfragen 3,3 %, Reuters 3,4 %. Zeitgleich kommen die dritte BIP-Schätzung (erwartet 4,3 %) und die Aufträge für langlebige Güter (erwartet −0,7 %).\n\nVor den Feiertagen handeln weniger Marktteilnehmer. Dadurch können schon kleine Überraschungen große Kursbewegungen auslösen. Frankfurt handelt bis Mittwoch, die Wall Street am Donnerstag verkürzt.",
+        "text": "Die Rendite zehnjähriger US-Anleihen ist erstmals seit fast zwei Wochen über 5 % gestiegen und lag am frühen Morgen bei rund 5,02 %. Laut CME FedWatch rechnen die Märkte zu 84 % mit einer Fed-Erhöhung am 27. Januar auf 4,25 bis 4,50 %. Auch in Europa ziehen die Renditen an: Bundesanleihen auf 3,21 %, britische Gilts auf 5,03 %. Das britische Wachstum im dritten Quartal wurde am Dienstag von 0,7 auf 0,6 % gesenkt, was die Bank of England vor einer Erhöhung im Februar eher bremst.\n\nHeute um 16:00 Uhr erscheint das Verbrauchervertrauen des Conference Board, erwartet werden 101,5 nach 103,3 Punkten. Wichtiger ist morgen um 14:30 Uhr der PCE-Preisindex: Die Kernrate soll im Monat um 0,2 % steigen. Zum Vorjahr nennen Umfragen 3,3 %, Reuters 3,4 %. Zeitgleich kommen die dritte BIP-Schätzung (erwartet 4,3 %) und die Aufträge für langlebige Güter (erwartet −0,7 %).\n\nVor den Feiertagen handeln weniger Marktteilnehmer. Dadurch können schon kleine Überraschungen große Kursbewegungen auslösen. Frankfurt handelt bis Mittwoch, die Wall Street am Donnerstag verkürzt.",
         "wirkung": [
           {
             "markt": "US-Renditen 10 J.",
@@ -8090,7 +8094,7 @@
       {
         "tag": "Märkte",
         "titel": "Vierter Gewinntag an der Wall Street – aber der Chipsektor zieht nicht mehr mit",
-        "text": "Der S&P 500 stieg am Montag um 0,7 % auf 7.349 Punkte, der Dow um 0,5 % auf 49.800, und der Nasdaq übersprang wieder die Marke von 25.000. Es ist die längste Gewinnserie seit Oktober. Getragen wurde sie nicht von Chips, sondern von anderen Namen: Alphabet gewann 2,6 %, General Motors nach der Aufnahme in den Nasdaq-100 sogar 7,4 %. Anthropic verringerte sein Minus am ersten Index-Tag von 11 auf 4,2 %.\n\nBewegung gab es auch bei Energieversorgern: Vistra schloss 6,5 % höher, weil Amazon für 20 Jahre Strom aus dem Atomkraftwerk Beaver Valley kauft und dort neue Reaktoren prüft.\n\nIn Frankfurt schloss der DAX 1,3 % höher bei 25.787 Punkten, die Futures lagen am frühen Morgen weitere 0,4 % im Plus. Autowerte könnten Rückenwind behalten: Die EU und Großbritannien haben die ab Januar drohenden 10-%-Zölle auf E-Autos vorerst abgewendet.",
+        "text": "Der S&P 500 stieg am Montag um 0,7 % auf 7.349 Punkte, der Dow um 0,5 % auf 49.800, und der Nasdaq übersprang wieder die Marke von 25.000. Es ist die längste Gewinnserie seit Oktober. Getragen wurde sie nicht von Chips, sondern von anderen Namen: Alphabet gewann 2,6 %, General Motors nach der Aufnahme in den Nasdaq-100 sogar 7,4 %. Anthropic verringerte sein Minus am ersten Index-Tag von 11 auf 4,2 %.\n\nBewegung gab es auch bei Energieversorgern: Vistra schloss 6,5 % höher, weil Amazon für 20 Jahre Strom aus dem Atomkraftwerk Beaver Valley kauft und dort neue Reaktoren prüft.\n\nIn Frankfurt schloss der DAX 1,3 % höher bei 25.787 Punkten, vorbörslich wurde er am Dienstag rund 0,3 % höher bei 25.854 Punkten erwartet. Autowerte könnten Rückenwind behalten: Die EU und Großbritannien haben die ab Januar drohenden 10-%-Zölle auf E-Autos vorerst abgewendet. Der EU-Automarkt wuchs im November um 7,8 %, allerdings verlor der VW-Konzern laut Acea seit Jahresbeginn leicht, während BYD Tesla überholte.",
         "wirkung": [
           {
             "markt": "DAX",
@@ -8120,7 +8124,7 @@
       {
         "tag": "Energie",
         "titel": "Gas so billig wie seit August – obwohl die Speicher so leer sind wie nie",
-        "text": "Der europäische Gaspreis fiel am Montag zeitweise auf gut 66 € je Megawattstunde und notiert nun bei rund 68,4 €. Zwei Gründe überwiegen: das milde Wetter und Importe von Flüssiggas, die im Dezember laut Kpler mit 13 Mio. Tonnen auf einen Rekord zusteuern.\n\nDie Vorsorge ist trotzdem dünn. Die EU-Speicher sind zu 55,7 % gefüllt, die deutschen zu 44,6 %, der niedrigste Stand zu dieser Jahreszeit seit Beginn der Aufzeichnungen 2011. CDU-Politiker fordern deshalb, Finanzminister Klingbeil solle den Staatskonzern Uniper zum Einspeichern bewegen.\n\nIn diese Lage platzt ein Vorstoß aus Washington: Laut „Wall Street Journal“ wirbt Trumps Gesandter Jared Kushner dafür, wieder russisches Gas durch die Ukraine zu leiten, was die Preise um 30 % senken könne. EU-Vertreter bezweifeln das. Am 1. Januar tritt zudem das nächste EU-Importverbot für russisches Gas in Kraft.",
+        "text": "Der europäische Gaspreis fiel am Montag zeitweise auf gut 66 € je Megawattstunde und notiert nun bei gut 69 €. Zwei Gründe überwiegen: das milde Wetter und Importe von Flüssiggas, die im Dezember laut Kpler mit 13 Mio. Tonnen auf einen Rekord zusteuern.\n\nDie Vorsorge ist trotzdem dünn. Die EU-Speicher sind zu 55,7 % gefüllt, die deutschen zu 44,6 %, der niedrigste Stand zu dieser Jahreszeit seit Beginn der Aufzeichnungen 2011. CDU-Politiker fordern deshalb, Finanzminister Klingbeil solle den Staatskonzern Uniper zum Einspeichern bewegen.\n\nIn diese Lage platzt ein Vorstoß aus Washington: Laut „Wall Street Journal“ wirbt Trumps Gesandter Jared Kushner dafür, wieder russisches Gas durch die Ukraine zu leiten, was die Preise um 30 % senken könne. EU-Vertreter bezweifeln das. Am 1. Januar tritt zudem das nächste EU-Importverbot für russisches Gas in Kraft.",
         "wirkung": [
           {
             "markt": "TTF-Gas",
@@ -8210,9 +8214,9 @@
     ]
   },
   "energie": {
-    "stand": "22.12. 05:15",
+    "stand": "22.12. 09:06",
     "oel": {
-      "lage": "Brent schloss am Montag bei 90,61 $ (+0,7 %), der höchste Stand seit zwei Wochen und das vierte Plus in Folge; WTI ging bei 81,67 $ aus dem Handel. Neue Angriffe in Hormus, Kuwait und dem Irak stützen den Preis, während die US-Notreserve mit 259,4 Mio. Barrel auf ein Rekordtief fällt; das für 2027 erwartete Überangebot bremst.",
+      "lage": "Brent gibt am Dienstagmorgen leicht auf rund 90,5 $ nach (−0,2 %), WTI auf etwa 81,5 $; am Montag hatte Brent mit 90,61 $ auf einem Zwei-Wochen-Hoch geschlossen. Die Angriffe in Hormus, Kuwait und dem Irak stützen, dagegen stiegen Saudi-Arabiens Exporte im Oktober auf 6,27 Mio. b/d, den höchsten Stand seit Februar.",
       "foerderung": [
         {
           "land": "USA",
@@ -8320,11 +8324,11 @@
       }
     },
     "gas": {
-      "lage": "TTF notiert bei rund 68,4 €/MWh, nachdem der Preis am Montag zeitweise auf ein Vier-Monats-Tief von gut 66 € gefallen war: Mildes Wetter und LNG-Importe auf Rekordkurs (13 Mio. Tonnen im Dezember laut Kpler) entspannen den Markt. Die EU-Speicher sind mit 55,7 % (Deutschland 44,6 %) aber so leer wie nie zu dieser Jahreszeit seit 2011.",
+      "lage": "TTF steigt am Dienstagmorgen um rund 1 % auf gut 69 €/MWh, nachdem der Preis am Montag zeitweise auf ein Vier-Monats-Tief von gut 66 € gefallen war: Mildes Wetter und LNG-Importe auf Rekordkurs entspannen den Markt. Die EU-Speicher sind mit rund 55,5 % (Deutschland rund 44 %) aber so leer wie nie zu dieser Jahreszeit seit 2011.",
       "ttf": {
-        "wert": 68.44,
+        "wert": 69.13,
         "datum": "22.12.",
-        "veraenderung": 0.02
+        "veraenderung": 1.04
       },
       "speicher": {
         "eu": 55.7,
@@ -8477,8 +8481,8 @@
       "quelle": "UBA, EEA, UNFCCC-NDCs, Climate Action Tracker; Stände gerundet"
     },
     "eua": {
-      "wert": 86.53,
-      "datum": "21.12."
+      "wert": 86.41,
+      "datum": "22.12."
     },
     "termine": [
       {
