@@ -1,7 +1,20 @@
 {
-  "aktualisiert": "23.12.2026, 12:07 Uhr",
+  "aktualisiert": "23.12.2026, 15:06 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Geldpolitik",
+        "titel": "US-Inflation: PCE-Rate bei 3,8 % höher als erwartet, Kernrate steigt auf 3,4 %",
+        "warum": "Eine Fed-Erhöhung am 27. Januar ist nun zu rund 85 % eingepreist; Firmen geben die gesunkenen Energiekosten laut Reuters kaum an die Kunden weiter.",
+        "quelle": "Reuters",
+        "url": "https://finance.yahoo.com/economy/policy/articles/monthly-us-inflation-slows-expected-134312995.html",
+        "zeit": "23.12., 14:45",
+        "medien": [
+          "Reuters",
+          "CNBC",
+          "Fox Business"
+        ]
+      },
       {
         "tag": "Rohstoffe",
         "titel": "China erwägt als Vergeltung für das US-Chipgesetz schärfere Ausfuhrkontrollen für Seltene Erden – bis hin zum Exportverbot",
@@ -12,6 +25,18 @@
         "medien": [
           "Handelsblatt",
           "Reuters"
+        ]
+      },
+      {
+        "tag": "Unternehmen",
+        "titel": "Altria und Japan Tobacco legen „letztes“ Gebot für Imperial Brands vor: bis zu 41,70 £ je Aktie, zusammen 31,3 Mrd. £",
+        "warum": "Die Aktie sprang um 6,7 % auf 36,58 £. Bis Donnerstag, 18 Uhr, braucht es ein festes Angebot oder eine Fristverlängerung.",
+        "quelle": "Reuters",
+        "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-launch-final-bid-for-imperial-brands-as-takeover-deadline-looms-5102380",
+        "zeit": "23.12., 14:31",
+        "medien": [
+          "Reuters",
+          "Business Wire"
         ]
       },
       {
@@ -30,26 +55,27 @@
       },
       {
         "tag": "Börse",
-        "titel": "Dax steigt den fünften Tag in Folge und klettert mit 26.181 Punkten auf den höchsten Stand seit Mitte November",
+        "titel": "Dax steigt den fünften Tag in Folge: +1,3 % auf 26.285 Punkte, höchster Stand seit Mitte November",
         "warum": "Techwerte haben im Dax wenig Gewicht, deshalb schadet ihm der Streit um Chipexporte kaum; die Umsätze sind vor den Feiertagen aber dünn.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-steigt-ueber-26.000-punkte/100279912.html",
-        "zeit": "23.12., 09:25",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/aktien-frankfurt-deutliche-gewinne-weihnachtsrally-setzt-sich-fort/70697096",
+        "zeit": "23.12., 12:03",
         "medien": [
+          "dpa",
           "Handelsblatt",
-          "dpa"
+          "Reuters"
         ]
       },
       {
-        "tag": "Börse",
-        "titel": "Wall Street beendet Gewinnserie: Nasdaq 100 −1,33 %, Nvidia −4,6 %, Cadence fast −14 % – Dow hält sich",
-        "warum": "Der Verkauf blieb auf Chips und Chipsoftware konzentriert; der S&P 500 verlor nur 0,42 % auf 7.318 Punkte, Energie- und Bankwerte legten zu.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-erschwerte-us-chipexporte-12249919",
-        "zeit": "22.12., 22:42",
+        "tag": "Öl",
+        "titel": "Brent fällt um rund 1 % auf 92,92 $: Trump dämpft die Erwartung neuer Schläge gegen Iran",
+        "warum": "Bis zum frühen Nachmittag weitete sich das Minus auf 2,7 % aus (91,35 $). Der Verband API meldete steigende US-Rohölvorräte (+2,5 Mio. Barrel); die amtlichen Daten folgen um 16:30 Uhr.",
+        "quelle": "finanzen.net",
+        "url": "https://www.finanzen.net/nachricht/rohstoffe/nahost-konflikt-oelpreis-gibt-nach-trump-daempft-erwartungen-an-neue-militaerschlaege-gegen-iran-00-16130398",
+        "zeit": "23.12., 08:17",
         "medien": [
-          "dpa",
-          "AP",
+          "finanzen.net",
+          "dpa-AFX",
           "Reuters"
         ]
       },
@@ -65,30 +91,6 @@
           "Jerusalem Post",
           "Iran International",
           "Quartz"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "Brent fällt um rund 1 % auf 92,92 $: Trump dämpft die Erwartung neuer Schläge gegen Iran",
-        "warum": "Es ist der erste Rückgang nach fünf Gewinntagen, gegen 10 Uhr kostete Brent nur noch rund 91,30 $. Der Verband API meldete zudem steigende US-Rohölvorräte (+2,5 Mio. Barrel); die amtlichen Daten folgen um 16:30 Uhr.",
-        "quelle": "finanzen.net",
-        "url": "https://www.finanzen.net/nachricht/rohstoffe/nahost-konflikt-oelpreis-gibt-nach-trump-daempft-erwartungen-an-neue-militaerschlaege-gegen-iran-00-16130398",
-        "zeit": "23.12., 08:17",
-        "medien": [
-          "finanzen.net",
-          "dpa-AFX",
-          "Reuters"
-        ]
-      },
-      {
-        "tag": "Dollar",
-        "titel": "Dollar nahe 21-Monats-Hoch: Euro bei 1,0698 $, Yen bei 161,61 – US-Rendite 5,02 %",
-        "warum": "Eine Fed-Erhöhung im Januar ist zu 82,7 % eingepreist; heute um 14:30 Uhr entscheidet die PCE-Inflation, ob das so bleibt.",
-        "quelle": "Reuters",
-        "url": "https://za.investing.com/news/economy-news/dollar-steadies-near-21month-high-as-us-inflation-test-looms-4641906",
-        "zeit": "23.12.",
-        "medien": [
-          "Reuters"
         ]
       },
       {
@@ -208,7 +210,7 @@
     ],
     "renditen_stand": "Stand 23.12., 04:00 Uhr: USA 5,02 % (Reuters, 23.12. früh); Deutschland 3,23 % (dpa-AFX, 22.12.); UK 5,03 % (Trading Economics, 21.12.); Japan 2,69 % (18.12., Bloomberg); übrige Werte Stand 10.12. bzw. 08.12. – die Seite lädt Renditen live.",
     "watchlist": {
-      "stand": "Stand 23.12., 05:17 Uhr",
+      "stand": "Stand 23.12., 15:06 Uhr",
       "maerkte": [
         {
           "markt": "USA",
@@ -258,7 +260,7 @@
             {
               "name": "Imperial Brands",
               "symbol": "OTC:IMBBY",
-              "grund": "Letzter voller Handelstag vor dem Ablauf der Bieterfrist für Altria und Japan Tobacco am Donnerstag."
+              "grund": "Sprang um 6,7 % auf 36,58 £: Altria und Japan Tobacco bieten „final“ bis zu 41,70 £ je Aktie, die Frist endet am Donnerstag um 18 Uhr."
             },
             {
               "name": "Reckitt",
@@ -279,7 +281,7 @@
             {
               "name": "Japan Tobacco",
               "symbol": "OTC:JAPAY",
-              "grund": "Muss mit Altria bis Donnerstag entscheiden: festes Angebot für Imperial Brands oder Rückzug."
+              "grund": "Legte mit Altria das letzte Gebot für Imperial Brands vor, bis zu 31,3 Mrd. £; bis Donnerstag fällt die Entscheidung oder die Frist wird verlängert."
             },
             {
               "name": "Toyota",
@@ -307,7 +309,7 @@
       ]
     },
     "notenbanken": {
-      "stand": "Markterwartung 23.12., 10:00 Uhr",
+      "stand": "Markterwartung 23.12., 15:06 Uhr",
       "banken": [
         {
           "kuerzel": "Fed",
@@ -317,16 +319,16 @@
           "szenarien": [
             {
               "was": "+25 bp",
-              "p": 83
+              "p": 85
             },
             {
               "was": "Halten",
-              "p": 17
+              "p": 15
             }
           ],
-          "notiz": "Terminmärkte sehen eine Erhöhung am 27. Januar laut Reuters bei 82,7 %, laut Bloomberg bei rund 85 %. Das Verbrauchervertrauen (92,2) enttäuschte; heute um 14:30 Uhr folgt mit den PCE-Daten der wichtigste Test vor der Sitzung.",
-          "quelle": "CME FedWatch laut Reuters, 23.12.",
-          "url": "https://za.investing.com/news/economy-news/dollar-steadies-near-21month-high-as-us-inflation-test-looms-4641906"
+          "notiz": "Nach den PCE-Daten (Gesamtrate 3,8 % statt erwarteter 3,7 %, Kernrate 3,4 %) sehen Terminmärkte eine Erhöhung am 27. Januar bei rund 85 % nach 82,7 % zuvor. Die Dezember-Projektionen der Fed sehen für 2027 weitere 50 Basispunkte vor.",
+          "quelle": "CME FedWatch laut FXStreet, 23.12.",
+          "url": "https://www.fxstreet.com/news/euro-slips-as-us-economic-data-keeps-fed-rate-hike-expectations-intact-202612231359"
         },
         {
           "kuerzel": "EZB",
@@ -389,7 +391,7 @@
       ]
     },
     "kalender": {
-      "stand": "23.12., 12:07 Uhr",
+      "stand": "23.12., 15:06 Uhr",
       "termine": [
         {
           "zeit": "2026-12-22T08:00:00+01:00",
@@ -440,8 +442,9 @@
           "was": "PCE-Kernrate Nov. (M/M), dazu Einkommen und Konsumausgaben",
           "prognose": "+0,2 %",
           "vorher": "+0,3 %",
-          "ist": null,
-          "lesart": "Zum Vorjahr erwarten Umfragen 3,3 %, Reuters 3,4 % (zuvor 3,3 %); über 0,2 % im Monat würde die zu 83 % eingepreiste Januar-Erhöhung festigen. Einkommen +0,3 % und Konsum +0,4 % erwartet."
+          "ist": "+0,2 %",
+          "lesart": "Zum Vorjahr 3,4 % nach 3,3 %; Einkommen +0,3 %, Konsum +0,4 %. Hält den Druck auf die Fed hoch, eine Januar-Erhöhung ist zu rund 85 % eingepreist.",
+          "abweichung": "gleich"
         },
         {
           "zeit": "2026-12-23T14:30:00+01:00",
@@ -449,8 +452,10 @@
           "wichtig": 2,
           "was": "PCE-Gesamtindex Nov. (J/J)",
           "prognose": "3,7 %",
-          "vorher": "3,8 %",
-          "ist": null
+          "vorher": "3,9 %",
+          "ist": "3,8 %",
+          "abweichung": "hoeher",
+          "lesart": "Zum Vormonat nur +0,1 % dank billigerer Energie, zum Vorjahr aber über der Prognose; stützt Renditen und Dollar."
         },
         {
           "zeit": "2026-12-23T14:30:00+01:00",
@@ -459,7 +464,9 @@
           "was": "BIP Q3 (3. Schätzung, annualisiert)",
           "prognose": "4,3 %",
           "vorher": "4,3 % (2. Schätzung)",
-          "ist": null
+          "ist": "4,3 %",
+          "abweichung": "gleich",
+          "lesart": "Schnellstes Wachstum seit Q3 2023; der Konsum wurde nach unten, Investitionen und Exporte nach oben korrigiert."
         },
         {
           "zeit": "2026-12-23T14:30:00+01:00",
@@ -468,7 +475,9 @@
           "was": "Aufträge langlebiger Güter Nov. (M/M)",
           "prognose": "−0,5 bis −0,7 %",
           "vorher": "+0,2 %",
-          "ist": null
+          "ist": "−1,6 %",
+          "abweichung": "tiefer",
+          "lesart": "Vor allem Flugzeuge (−20,2 %); auch die Kerninvestitionsgüter fielen um 1,5 %, ein Dämpfer für die Investitionen im vierten Quartal."
         },
         {
           "zeit": "2026-12-23T14:30:00+01:00",
@@ -477,8 +486,9 @@
           "was": "Erstanträge auf Arbeitslosenhilfe (Woche)",
           "prognose": "190.000",
           "vorher": "181.000",
-          "ist": null,
-          "lesart": "Wegen Heiligabend laut Dow Jones auf Mittwoch vorgezogen; nach dem schwachen Verbrauchervertrauen achten Anleger auf Risse am Arbeitsmarkt."
+          "ist": "181.000",
+          "lesart": "Unverändert zur Vorwoche und nahe den niedrigsten Ständen seit 1969; der Arbeitsmarkt gibt der Fed keinen Grund für eine Pause.",
+          "abweichung": "tiefer"
         },
         {
           "zeit": "2026-12-23T16:00:00+01:00",
@@ -529,7 +539,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "23.12., 12:07 Uhr",
+      "stand": "23.12., 15:06 Uhr",
       "termine": [
         {
           "zeit": "2026-12-22T06:00:00+01:00",
@@ -585,15 +595,14 @@
           "ohne_zeit": true
         },
         {
-          "zeit": "2026-12-24T12:00:00+01:00",
-          "ohne_zeit": true,
+          "zeit": "2026-12-24T18:00:00+01:00",
           "land": "UK",
           "wichtig": 2,
           "was": "Imperial Brands: Frist für festes Angebot von Altria/Japan Tobacco",
           "prognose": null,
           "vorher": null,
           "ist": null,
-          "lesart": "Viertes Gebot über 39,77 £ je Aktie einstimmig abgelehnt; die Bieter müssen bis morgen ein festes Angebot machen oder sich zurückziehen, sofern die Frist nicht verlängert wird."
+          "lesart": "Fünftes und „letztes“ Gebot vom 23.12.: 40 £ in bar, mit Dividenden bis zu 41,70 £ je Aktie. Die Bieter bitten um eine Fristverlängerung, die der Verwaltungsrat beantragen müsste."
         },
         {
           "zeit": "2026-12-25T12:00:00+01:00",
@@ -671,17 +680,17 @@
       ]
     },
     "deals": {
-      "stand": "Stand 23.12., 09:06 Uhr",
+      "stand": "Stand 23.12., 15:06 Uhr",
       "deals": [
         {
           "art": "Übernahme",
           "status": "verhandlung",
-          "datum": "21.12.",
+          "datum": "23.12.",
           "kaeufer": "Altria / Japan Tobacco",
           "ziel": "Imperial Brands",
-          "volumen": "29,9 Mrd. £ (ca. 38 Mrd. $)",
-          "konditionen": "Viertes Gebot über 39,77 £ je Aktie (38,50 £ in bar plus bis zu 1,27 £ Dividenden), 31 % Aufschlag, vom Verwaltungsrat einstimmig abgelehnt. Bis morgen, 24.12., müssen die Bieter ein festes Angebot vorlegen oder sich zurückziehen; Imperial bleibt für ein höheres Gebot gesprächsbereit.",
-          "wirkung": "Imperial fiel um fast 5 % auf 34,01 £ und liegt damit weit unter dem Gebot – der Markt hält ein Scheitern für möglich; Altria gab rund 1 % nach.",
+          "volumen": "31,3 Mrd. £ (ca. 40 Mrd. $)",
+          "konditionen": "Fünftes, „bestes und letztes“ Gebot: 40 £ je Aktie in bar, mit Dividenden bis zu 41,70 £, 37,6 % über dem Kurs vom 25.11. Noch kein verbindliches Angebot; Frist bis 24.12., 18 Uhr, die Bieter wünschen eine Verlängerung.",
+          "wirkung": "Imperial sprang um 6,7 % auf 36,58 £, bleibt aber deutlich unter dem Gebot: Der Markt sieht weiter ein Risiko, dass der Verwaltungsrat ablehnt.",
           "aktien": [
             {
               "name": "Altria",
@@ -697,7 +706,20 @@
             }
           ],
           "quelle": "Reuters",
-          "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-submit-fourth-sweetened-bid-for-uks-imperial-brands-5097561"
+          "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-launch-final-bid-for-imperial-brands-as-takeover-deadline-looms-5102380"
+        },
+        {
+          "art": "Übernahme",
+          "status": "angekuendigt",
+          "datum": "23.12.",
+          "kaeufer": "Emirates NBD",
+          "ziel": "Dubai Islamic Bank (Mehrheit)",
+          "volumen": "nicht genannt",
+          "konditionen": "Emirates NBD übernimmt vom Staatsfonds ICD rund 2,02 Mrd. Aktien gegen rund 469 Mio. neue eigene Aktien, bar fließt nichts. Zusammen hält sie danach rund 51,4 % an der um Emirates Islamic vergrößerten Bank; Aufsicht und Aktionäre müssen zustimmen.",
+          "wirkung": "Dubai bündelt seine Großbanken unter einem Dach; eine Kursreaktion ist noch nicht gemeldet.",
+          "aktien": [],
+          "quelle": "Gulf News",
+          "url": "https://gulfnews.com/business/banking/emirates-nbd-to-acquire-majority-stake-in-dubai-islamic-bank-1.500794181"
         },
         {
           "art": "Übernahme",
@@ -816,24 +838,6 @@
           "url": "https://qz.com/amazon-vistra-pennsylvania-nuclear-deal-study-reactors-122126"
         },
         {
-          "art": "Übernahme",
-          "status": "angekuendigt",
-          "datum": "21.12.",
-          "kaeufer": "DuPont",
-          "ziel": "Nelipak (von Kohlberg)",
-          "volumen": "1,63 Mrd. $",
-          "konditionen": "Vollständig in bar, rund das 15-Fache des für 2026 erwarteten bereinigten EBITDA (12-Fache mit Synergien). Abschluss im zweiten Halbjahr 2027 erwartet, Behörden müssen zustimmen.",
-          "wirkung": "DuPont baut mit Verpackungen für Medizintechnik sein Gesundheitsgeschäft aus, das weniger konjunkturabhängig ist als klassische Chemie.",
-          "aktien": [
-            {
-              "name": "DuPont",
-              "symbol": "NYSE:DD"
-            }
-          ],
-          "quelle": "DuPont (Mitteilung)",
-          "url": "https://www.dupont.com/news/dupont-to-acquire-nelipak-healthcare-packaging.html"
-        },
-        {
           "art": "Staatsbeteiligung",
           "status": "angekuendigt",
           "datum": "18.12.",
@@ -924,16 +928,16 @@
     "welt": [
       {
         "tag": "Ukraine",
-        "titel": "Mindestens zehn Tote bei russischen Angriffen vor der Weihnachts-Waffenruhe – Selenskyj: fast 30 Raketen, Hunderttausende Haushalte ohne Strom",
-        "warum": "Getroffen wurden vor allem Kiew und Saporischschja; die Angriffswelle zeigt, wie brüchig die Feuerpause ab heute Abend ist.",
-        "quelle": "Euronews",
-        "url": "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say",
-        "zeit": "23.12., 07:38",
+        "titel": "Mindestens 14 Tote bei russischen Angriffen vor der Weihnachts-Waffenruhe – neun davon in Saporischschja",
+        "warum": "Getroffen wurden vor allem Energieanlagen und Logistik; die Angriffswelle zeigt, wie brüchig die Feuerpause ab heute Abend ist.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+        "zeit": "23.12.",
         "medien": [
+          "Al Jazeera",
           "Euronews",
-          "AFP",
-          "ABC News",
-          "Tagesspiegel"
+          "AP",
+          "AFP"
         ]
       },
       {
@@ -4674,6 +4678,19 @@
       "lage": "Der S&P 500 schloss 0,4 % tiefer bei 7.318 Punkten, der Dax 0,6 % höher bei 25.940. In Asien steigen Hongkong und Seoul, Tokio und Taipeh geben nach. Bitcoin sprang in der Nacht zeitweise über 49.000 $.",
       "meldungen": [
         {
+          "tag": "Börse",
+          "titel": "Wall Street beendet Gewinnserie: Nasdaq 100 −1,33 %, Nvidia −4,6 %, Cadence fast −14 % – Dow hält sich",
+          "warum": "Der Verkauf blieb auf Chips und Chipsoftware konzentriert; der S&P 500 verlor nur 0,42 % auf 7.318 Punkte, Energie- und Bankwerte legten zu.",
+          "quelle": "dpa-AFX",
+          "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-erschwerte-us-chipexporte-12249919",
+          "zeit": "22.12., 22:42",
+          "medien": [
+            "dpa",
+            "AP",
+            "Reuters"
+          ]
+        },
+        {
           "tag": "Krypto",
           "titel": "Bitcoin springt zeitweise über 49.000 $ – Forschungsnotizen zu Quantenrisiken lösen Rally aus",
           "warum": "Anthropic veröffentlichte vorläufige Notizen zu einem Schutz gegen Quantencomputer; Wetten auf fallende Kurse über rund 340 Mio. $ wurden aufgelöst, was den Anstieg verstärkte.",
@@ -4753,18 +4770,6 @@
             "Reuters",
             "CNBC",
             "Bloomberg"
-          ]
-        },
-        {
-          "tag": "Konjunktur",
-          "titel": "Kurze Börsenwoche: PCE-Kernrate soll im November nur um 0,2 % steigen – BIP Q3 dürfte bei 4,3 % bestätigt werden",
-          "warum": "Der Mittwoch bündelt PCE, BIP, Auftragseingänge und Neubauverkäufe; Wall Street schließt Heiligabend früher und bleibt am 25.12. zu.",
-          "quelle": "Trading Economics",
-          "url": "https://tradingeconomics.com/articles/12182026183700.htm",
-          "zeit": "18.12., 19:37",
-          "medien": [
-            "Trading Economics",
-            "Reuters"
           ]
         }
       ]
@@ -5479,6 +5484,17 @@
       "lage": "Die Weihnachts-Waffenruhe in der Ukraine beginnt unter dem Eindruck schwerer Angriffe auf Kiew. Am Golf ist ein neuer US-Angriff vorerst vom Tisch, die Attacken auf Tanker gehen weiter; mit Kuba kommt ein neuer Krisenherd hinzu.",
       "meldungen": [
         {
+          "tag": "Golf",
+          "titel": "Mindestens vier Tanker vor dem Irak und den Emiraten getroffen – zwei davon am Dienstag in irakischen Gewässern",
+          "warum": "Die Angriffszone reicht damit weit über Hormus hinaus; Verletzte wurden nicht gemeldet, bekannt hat sich niemand.",
+          "quelle": "Reuters",
+          "url": "https://www.investing.com/news/commodities-news/several-tankers-hit-off-iraq-and-uae-in-latest-gulf-escalation-5100526",
+          "zeit": "22.12., 15:37",
+          "medien": [
+            "Reuters"
+          ]
+        },
+        {
           "tag": "Iran",
           "titel": "Irans Revolutionsgarden: Vier Öltanker brennen nach Explosionen in der Straße von Hormus",
           "warum": "Zwei Schiffe sollen beim Umladen von Öl explodiert, zwei auf Minen gelaufen sein; sie hätten gegen Irans Fahrregeln verstoßen. Unabhängig bestätigt ist das nicht.",
@@ -5564,19 +5580,6 @@
           "zeit": "22.12., 12:15",
           "medien": [
             "dpa",
-            "ZDFheute"
-          ]
-        },
-        {
-          "tag": "Luftkrieg",
-          "titel": "Russland zielt auf die Dnipro-Brücken von Saporischschja – Selenskyj spricht von „extrem schwieriger Lage“",
-          "warum": "Militärblogger halten die Schrägseilbrücke für stark beschädigt und die Staudammstraße für unpassierbar; damit ist der Nachschub für die Südfront in Gefahr.",
-          "quelle": "dpa-AFX",
-          "url": "https://www.ariva.de/news/russische-angriffe-auf-dnipro-bruecken-von-saporischschja-12248475",
-          "zeit": "21.12., 15:20",
-          "medien": [
-            "dpa",
-            "Tagesspiegel",
             "ZDFheute"
           ]
         }
@@ -5790,6 +5793,18 @@
       "lage": "Washington macht Garantien für die Ukraine von einer Einigung Europas mit Moskau abhängig, die EU verlangt zuerst eine Waffenruhe. Am Golf lässt Trump Iran bis Januar Zeit.",
       "meldungen": [
         {
+          "tag": "Russland/NATO",
+          "titel": "„WSJ“: Moskau fordert den Abzug von Nato-Truppen aus 16 Mitgliedstaaten",
+          "warum": "Die Maximalforderung erinnert an das Ultimatum von Ende 2021 und dämpft die Hoffnung, dass aus der Weihnachts-Waffenruhe mehr wird.",
+          "quelle": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/internationales/liveblog/mindestens-funf-tote-russland-uberzieht-saporischschja-mit-schweren-luftangriffen-16206302.html",
+          "zeit": "21.12., 09:28",
+          "medien": [
+            "Tagesspiegel",
+            "Wall Street Journal"
+          ]
+        },
+        {
           "tag": "Ukraine",
           "titel": "Selenskyj drängt Trump, die Feiertagswaffenruhen über den 8. Januar hinaus zu verlängern – neue Gespräche in Abu Dhabi nach Neujahr vorgeschlagen",
           "warum": "Aus drei 48-Stunden-Pausen könnte eine dauerhafte Waffenruhe werden; Kiew will dafür die von den USA vermittelten Dreiergespräche fortsetzen, Moskau zögert bisher.",
@@ -5875,19 +5890,6 @@
             "Al Jazeera",
             "Euronews",
             "The National"
-          ]
-        },
-        {
-          "tag": "Israel",
-          "titel": "Regierung meldet dem Kongress Waffenverkäufe über 7,7 Mrd. $ – fast 7 Mrd. $ davon für Israel, Demokraten sprechen von Umgehung",
-          "warum": "Laut NYT gehören 40.000 Bomben à 2.000 Pfund und bunkerbrechende Sprengköpfe dazu; die Meldung kommt kurz vor Trumps Treffen mit Israels Premier Eisenkot.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel",
-          "zeit": "19.12.",
-          "medien": [
-            "Al Jazeera",
-            "New York Times",
-            "Al-Monitor"
           ]
         }
       ]
@@ -7138,7 +7140,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 23.12., 12:07 Uhr",
+    "stand": "Stand 23.12., 15:06 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7311,20 +7313,32 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Wenige Stunden vor der Weihnachts-Waffenruhe hat Russland die Ukraine mit fast 30 Raketen und rund 140 Drohnen und Gleitbomben angegriffen, mindestens zehn Menschen starben. In Kiew fielen für Hunderttausende Haushalte Strom und vielerorts auch Wärme und Wasser aus, in Saporischschja starben sechs Menschen. Die Feuerpause soll heute gegen 22 Uhr Berliner Zeit beginnen; für die Zeit nach dem Krieg macht Washington Sicherheitsgarantien von einer Einigung Europas mit Moskau abhängig.",
+        "lage": "Wenige Stunden vor der Weihnachts-Waffenruhe hat Russland die Ukraine mit fast 30 Raketen und rund 140 Drohnen und Gleitbomben angegriffen, mindestens 14 Menschen starben, neun davon in Saporischschja. In Kiew fielen für Hunderttausende Haushalte Strom und vielerorts auch Wärme und Wasser aus. Die 48-stündige Feuerpause soll heute um 22:01 Uhr Berliner Zeit beginnen; der Kreml droht bei Verstößen mit sofortiger Antwort.",
         "meldungen": [
           {
             "tag": "Luftkrieg",
-            "titel": "Mindestens zehn Tote bei russischen Angriffen vor der Weihnachts-Waffenruhe – Selenskyj: fast 30 Raketen, Hunderttausende Haushalte ohne Strom",
-            "warum": "Getroffen wurden vor allem Kiew und Saporischschja; die Angriffswelle zeigt, wie brüchig die Feuerpause ab heute Abend ist.",
-            "quelle": "Euronews",
-            "url": "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say",
-            "zeit": "23.12., 07:38",
+            "titel": "Mindestens 14 Tote bei russischen Angriffen vor der Weihnachts-Waffenruhe – neun davon in Saporischschja",
+            "warum": "Getroffen wurden vor allem Energieanlagen und Logistik; die Angriffswelle zeigt, wie brüchig die Feuerpause ab heute Abend ist.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+            "zeit": "23.12.",
             "medien": [
+              "Al Jazeera",
               "Euronews",
-              "AFP",
-              "ABC News",
-              "Tagesspiegel"
+              "AP",
+              "AFP"
+            ]
+          },
+          {
+            "tag": "Waffenruhe",
+            "titel": "Kreml droht bei Verstößen gegen die Weihnachts-Waffenruhe mit sofortiger Antwort",
+            "warum": "Peskow nennt eine Einigung mit Europa einen notwendigen Teil der Lösung, lehnt Europa als Vermittler aber ab. Die Pause gilt 48 Stunden ab 22:01 Uhr.",
+            "quelle": "Anadolu",
+            "url": "https://www.anews.com.tr/europe/2026/12/23/kremlin-vows-immediate-response-to-christmas-ceasefire-violations-in-ukraine",
+            "zeit": "23.12.",
+            "medien": [
+              "Anadolu",
+              "A News"
             ]
           },
           {
@@ -7364,18 +7378,6 @@
               "Washington Post",
               "Tagesspiegel"
             ]
-          },
-          {
-            "tag": "Ukraine",
-            "titel": "Sieben Tote und 71 Verletzte binnen eines Tages – nachts 154 russische Drohnen, 112 davon mit Strahltriebwerk",
-            "warum": "Die Flugabwehr fing 114 Drohnen ab; der hohe Anteil schneller Jet-Drohnen erschwert die Abwehr, Schwerpunkt bleibt Saporischschja.",
-            "quelle": "Kyiv Independent",
-            "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-71-across-ukraine-over-past-day-as-russian-forces-launch-6-missile-strikes-on-zaporizhzhia-oblast/",
-            "zeit": "22.12., 07:54",
-            "medien": [
-              "Kyiv Independent",
-              "Ukrinform"
-            ]
           }
         ]
       },
@@ -7385,8 +7387,20 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Trump hat nach dem Treffen mit Israels Premier Eisenkot „keinen unmittelbaren Plan“ für neue Angriffe auf Iran und will im Januar entscheiden. Auf See geht die Gewalt weiter: Nach Drohnenangriffen auf mindestens sieben Tanker vor dem Irak schickt Bagdad eine Delegation nach Teheran, und das US-Militär stoppte im Golf von Oman ein Schiff, das die Blockade iranischer Häfen brechen wollte. Teheran droht nach der Tötung von vier Iranern im Irak mit einer „harten Antwort“.",
+        "lage": "Trump hat nach dem Treffen mit Israels Premier Eisenkot „keinen unmittelbaren Plan“ für neue Angriffe auf Iran und will im Januar entscheiden. Auf See geht die Gewalt weiter: Die Revolutionsgarden melden drei Tanker, die in der Straße von Hormus auf Minen gelaufen seien (nicht unabhängig bestätigt), und nach Drohnenangriffen auf mindestens sieben Tanker vor dem Irak schickt Bagdad eine Delegation nach Teheran. Teheran droht nach der Tötung von vier Iranern im Irak mit einer „harten Antwort“.",
         "meldungen": [
+          {
+            "tag": "Hormus",
+            "titel": "Irans Revolutionsgarden melden drei brennende Tanker in der Straße von Hormus und den Abschuss einer US-Drohne",
+            "warum": "Die Schiffe sollen auf Minen gelaufen sein; unabhängig bestätigt ist das nicht, frühere Minen-Meldungen hat das US-Militär bestritten. Der Ölpreis fiel trotzdem.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+            "zeit": "23.12.",
+            "medien": [
+              "Al Jazeera",
+              "Euronews"
+            ]
+          },
           {
             "tag": "Tanker",
             "titel": "Irak schickt nach Tankerangriffen eine Delegation nach Teheran und gibt Ermittlern 24 Stunden",
@@ -7437,17 +7451,6 @@
             "medien": [
               "ZDFheute",
               "Shipping Telegraph"
-            ]
-          },
-          {
-            "tag": "Golf",
-            "titel": "Mindestens vier Tanker vor dem Irak und den Emiraten getroffen – zwei davon am Dienstag in irakischen Gewässern",
-            "warum": "Die Angriffszone reicht damit weit über Hormus hinaus; Verletzte wurden nicht gemeldet, bekannt hat sich niemand.",
-            "quelle": "Reuters",
-            "url": "https://www.investing.com/news/commodities-news/several-tankers-hit-off-iraq-and-uae-in-latest-gulf-escalation-5100526",
-            "zeit": "22.12., 15:37",
-            "medien": [
-              "Reuters"
             ]
           }
         ]
@@ -7862,6 +7865,18 @@
     },
     "diplomatie": [
       {
+        "tag": "Ukraine",
+        "titel": "Kreml droht bei Verstößen gegen die Weihnachts-Waffenruhe mit sofortiger Antwort",
+        "warum": "Peskow nennt eine Einigung mit Europa einen notwendigen Teil der Lösung, lehnt Europa als Vermittler aber ab. Die Pause gilt 48 Stunden ab 22:01 Uhr.",
+        "quelle": "Anadolu",
+        "url": "https://www.anews.com.tr/europe/2026/12/23/kremlin-vows-immediate-response-to-christmas-ceasefire-violations-in-ukraine",
+        "zeit": "23.12.",
+        "medien": [
+          "Anadolu",
+          "A News"
+        ]
+      },
+      {
         "tag": "Irak",
         "titel": "Irak schickt nach Tankerangriffen eine Delegation nach Teheran und gibt Ermittlern 24 Stunden",
         "warum": "Experten vermuten laut AFP Iran hinter den Drohnenangriffen auf mindestens sieben Tanker vor dem Irak; Bagdad beschuldigt Teheran bisher nicht direkt.",
@@ -7910,18 +7925,6 @@
         "medien": [
           "Kyiv Independent",
           "AFP"
-        ]
-      },
-      {
-        "tag": "Russland/NATO",
-        "titel": "„WSJ“: Moskau fordert den Abzug von Nato-Truppen aus 16 Mitgliedstaaten",
-        "warum": "Die Maximalforderung erinnert an das Ultimatum von Ende 2021 und dämpft die Hoffnung, dass aus der Weihnachts-Waffenruhe mehr wird.",
-        "quelle": "Tagesspiegel",
-        "url": "https://www.tagesspiegel.de/internationales/liveblog/mindestens-funf-tote-russland-uberzieht-saporischschja-mit-schweren-luftangriffen-16206302.html",
-        "zeit": "21.12., 09:28",
-        "medien": [
-          "Tagesspiegel",
-          "Wall Street Journal"
         ]
       }
     ],
@@ -8108,13 +8111,19 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, libanesisches Gesundheitsministerium, Houthi-Behörden laut AFP/Reuters, UN-Angaben zu Kuba laut Al Jazeera; Stand 23.12.2026"
   },
   "briefing": {
-    "stand": "23.12., 12:07 Uhr",
+    "stand": "23.12., 15:06 Uhr",
     "saetze": [
       {
         "tag": "Daten",
-        "text": "Heute um 14:30 Uhr kommt die PCE-Inflation, der wichtigste Test vor der Fed-Sitzung am 27. Januar: Reuters erwartet zum Vorjahr 3,7 % insgesamt und 3,4 % im Kern, eine Zinserhöhung ist zu gut 80 % eingepreist.",
+        "text": "Die US-Inflation bleibt hartnäckig: Die PCE-Rate lag im November bei 3,8 % (erwartet 3,7 %), die Kernrate stieg wie von Volkswirten erwartet auf 3,4 %. Eine Fed-Erhöhung am 27. Januar ist nun zu rund 85 % eingepreist.",
         "quelle": "Reuters",
-        "url": "https://za.investing.com/news/economy-news/dollar-steadies-near-21month-high-as-us-inflation-test-looms-4641906"
+        "url": "https://finance.yahoo.com/economy/policy/articles/monthly-us-inflation-slows-expected-134312995.html"
+      },
+      {
+        "tag": "Unternehmen",
+        "text": "Altria und Japan Tobacco bieten „final“ bis zu 41,70 £ je Aktie für Imperial Brands, insgesamt 31,3 Mrd. £; die Frist endet morgen um 18 Uhr, die Aktie springt um fast 7 %.",
+        "quelle": "Reuters",
+        "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-launch-final-bid-for-imperial-brands-as-takeover-deadline-looms-5102380"
       },
       {
         "tag": "Politik",
@@ -8124,53 +8133,77 @@
       },
       {
         "tag": "Konflikte",
-        "text": "Kurz vor der Weihnachts-Waffenruhe, die heute gegen 22 Uhr beginnen soll, tötet Russland mit fast 30 Raketen und vielen Drohnen mindestens zehn Menschen; in Kiew sind Hunderttausende Haushalte ohne Strom.",
-        "quelle": "Euronews",
-        "url": "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say"
+        "text": "Kurz vor der Weihnachts-Waffenruhe, die heute um 22:01 Uhr beginnen soll, tötet Russland in der Ukraine mindestens 14 Menschen; der Kreml droht bei Verstößen mit sofortiger Antwort.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
       },
       {
         "tag": "Energie",
-        "text": "Brent fällt am Vormittag um 1,9 % auf 92,16 $, weil Trump keinen unmittelbaren Plan für neue Angriffe auf Iran hat; um 16:30 Uhr folgen die US-Lagerdaten, die Branchenzahlen zeigten steigende Vorräte.",
-        "quelle": "Bloomberg",
-        "url": "https://www.swissinfo.ch/eng/us-stock-futures-steady-ahead-of-inflation-report:-markets-wrap/92586361"
-      },
-      {
-        "tag": "Märkte",
-        "text": "Der Dax steigt am letzten Handelstag vor Weihnachten den fünften Tag in Folge, um 0,9 % auf 26.181 Punkte, und steht so hoch wie zuletzt Mitte November.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-steigt-ueber-26.000-punkte/100279912.html"
+        "text": "Brent fällt um 2,7 % auf 91,35 $, weil Trump vorerst keine Angriffe auf Iran plant, obwohl Irans Revolutionsgarden drei brennende Tanker in der Straße von Hormus melden; um 16:30 Uhr folgen die US-Lagerdaten.",
+        "quelle": "Invezz",
+        "url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/"
       }
     ],
     "details": [
       {
         "tag": "Daten",
-        "titel": "PCE-Tag: Die Inflation entscheidet, ob die Fed im Januar erneut erhöht",
-        "text": "Um 14:30 Uhr erscheint in den USA das bevorzugte Inflationsmaß der Fed. Zum Vormonat erwarten Volkswirte im Kern ein Plus von 0,2 % nach 0,3 % im Oktober. Zum Vorjahr gehen die Prognosen auseinander: Reuters nennt 3,4 % für die Kernrate, andere Umfragen 3,3 %. Die Gesamtrate dürfte von 3,8 auf 3,7 % sinken. Damit läge die Teuerung weiter deutlich über dem Ziel von 2 %.\n\nZeitgleich kommen die dritte BIP-Schätzung (erwartet 4,3 %), die Aufträge für langlebige Güter (−0,5 bis −0,7 %) und die Erstanträge auf Arbeitslosenhilfe (190.000), um 16:00 Uhr folgen die Neubauverkäufe. Die Wirtschaft wächst also kräftig, doch das Verbrauchervertrauen ist im Dezember auf 92,2 eingebrochen, weil sich mehr Menschen um ihren Job sorgen.\n\nDie Terminmärkte sehen eine Erhöhung am 27. Januar bei 82,7 %, Bloomberg nennt rund 85 %. Die zehnjährige US-Rendite liegt bei 5,02 %, der Dollar-Index nahe seinem 21-Monats-Hoch. Weil vor Weihnachten wenig gehandelt wird, können schon kleine Überraschungen große Ausschläge auslösen.",
+        "titel": "PCE: Inflation mit 3,8 % höher als erwartet, die Fed-Erhöhung im Januar rückt näher",
+        "text": "Das bevorzugte Inflationsmaß der Fed stieg im November zum Vormonat um 0,1 %, im Kern um 0,2 %, jeweils nach 0,3 % im Oktober. Das entsprach den Erwartungen. Zum Vorjahr lag die Gesamtrate mit 3,8 % aber über den prognostizierten 3,7 %, und die Kernrate zog von 3,3 auf 3,4 % an. Der Monatswert fiel vor allem wegen billigerer Energie niedrig aus. Laut Reuters geben Firmen die gesunkenen Energiekosten kaum an die Kunden weiter, deshalb bleibt die Kernrate hoch.\n\nDie Wirtschaft liefert der Fed wenig Grund zum Abwarten: Das BIP wuchs im dritten Quartal unverändert um 4,3 %, der Konsum legte im November um 0,4 % zu, und die Erstanträge auf Arbeitslosenhilfe blieben mit 181.000 unter den erwarteten 190.000. Schwach waren nur die Aufträge für langlebige Güter mit −1,6 %, vor allem wegen Flugzeugen. Auch die Investitionsgüter ohne Rüstung und Flugzeuge verloren 1,5 %.\n\nDie Märkte reagierten verhalten: Die zehnjährige US-Rendite liegt bei 5,03 %, der Euro fiel um 0,3 % auf rund 1,067 $, Gold hielt sich knapp unter 3.600 $. Eine Erhöhung im Januar sehen Händler nun bei rund 85 %. Um 16:00 Uhr folgen noch die Neubauverkäufe.",
         "wirkung": [
           {
             "markt": "US-Renditen 10 J.",
-            "richtung": "unsicher",
-            "warum": "PCE-Kernrate über 0,2 % zum Vormonat: Die Rendite setzt sich über 5 % fest. Bei 0,1 bis 0,2 %: Rückfall unter die Marke möglich."
+            "richtung": "steigt",
+            "warum": "Die höhere Jahresrate und der robuste Arbeitsmarkt sprechen gegen einen schnellen Rückfall unter 5 %; die ersten Ausschläge blieben aber klein."
           },
           {
             "markt": "Fed-Erhöhung 27.1.",
-            "richtung": "unsicher",
-            "warum": "Ein hoher Wert festigt die Erwartung von 83 %. Ein schwacher würde nach dem eingebrochenen Verbrauchervertrauen Zweifel wecken."
+            "richtung": "steigt",
+            "warum": "Die Wahrscheinlichkeit stieg von knapp 83 auf rund 85 %; kippen könnte das vor allem ein schwacher Arbeitsmarktbericht im Januar."
           },
           {
             "markt": "EUR/USD",
-            "richtung": "seitwaerts",
-            "warum": "Der Zinsvorsprung der USA begrenzt jede Erholung des Euro (rund 1,068 $); viel ist aber schon eingepreist."
+            "richtung": "faellt",
+            "warum": "Der Zinsvorsprung der USA bleibt groß; der Dollar-Index steht mit 106,4 nahe seinem 21-Monats-Hoch von 106,65."
           },
           {
             "markt": "Gold",
             "richtung": "unsicher",
-            "warum": "Höhere Realzinsen belasten das Metall bei knapp 3.600 $; eine schwache Kernrate gäbe ihm Luft."
+            "warum": "Hohe Realzinsen belasten, die geopolitischen Risiken stützen. Setzt sich die Rendite über 5 % fest, dürfte der Druck überwiegen."
           }
         ],
         "quelle": "Reuters",
-        "url": "https://za.investing.com/news/economy-news/dollar-steadies-near-21month-high-as-us-inflation-test-looms-4641906",
-        "zeit": "23.12."
+        "url": "https://finance.yahoo.com/economy/policy/articles/monthly-us-inflation-slows-expected-134312995.html",
+        "zeit": "23.12., 14:45"
+      },
+      {
+        "tag": "Unternehmen",
+        "titel": "Letztes Wort im Tabakpoker: 41,70 £ für Imperial Brands – Unicredit übernimmt die Regie bei der Commerzbank",
+        "text": "Im größten Bieterkampf Europas haben Altria und Japan Tobacco am Mittwoch ihr fünftes und „bestes und letztes“ Gebot für Imperial Brands vorgelegt: 40 £ je Aktie in bar, mit Dividenden bis zu 41,70 £, zusammen bis zu 31,3 Mrd. £ (rund 40 Mrd. $). Das sind 37,6 % mehr als der Kurs vor Bekanntwerden des Interesses. Erhöhen dürfen die Bieter nur noch in Ausnahmefällen, etwa bei einem Konkurrenzgebot. Verbindlich ist auch dieser Vorschlag nicht: Bis Donnerstag, 18 Uhr Berliner Zeit, brauchen sie ein festes Angebot oder eine Fristverlängerung, um die sie den Verwaltungsrat bitten. Imperial äußerte sich zunächst nicht, die Aktie stieg um 6,7 % auf 36,58 £.\n\nBei der Commerzbank ist der Machtkampf entschieden. Vorstandschefin Bettina Orlopp und drei weitere Vorstände haben Aufhebungsverträge angeboten, im Gegenzug verzichtet Unicredit auf das Misstrauensvotum. Die Italiener halten knapp 50 % und wollen auf der Hauptversammlung am 4. Februar neun der zehn Aufsichtsräte der Kapitalseite stellen. Der Bund mit gut 13 % hat seinen Widerstand aufgegeben.\n\nErwartet wird danach ein Zusammenschluss mit der Hypovereinsbank, bei dem rund 7.000 Stellen wegfallen sollen. In der Luftfahrt läuft bis 6. Januar die Frist für Advent und Bain bei Melrose, MTU prüft ein Gegengebot.",
+        "wirkung": [
+          {
+            "markt": "Imperial Brands",
+            "richtung": "unsicher",
+            "warum": "Empfiehlt der Verwaltungsrat das Gebot oder verlängert die Frist: Der Kurs nähert sich 40 £. Lehnt er ab: Die Übernahmeprämie dürfte schnell verschwinden."
+          },
+          {
+            "markt": "Altria",
+            "richtung": "unsicher",
+            "warum": "Bei einem Scheitern entfällt die Milliardenbelastung für die Bilanz; kommt die Übernahme, wächst der Konzern stark im Ausland, verschuldet sich aber höher."
+          },
+          {
+            "markt": "Commerzbank",
+            "richtung": "seitwaerts",
+            "warum": "Unicredit kontrolliert die Bank faktisch bereits; der Kurs folgt vor allem der Unicredit-Aktie und der Hoffnung auf Abfindungen der übrigen Aktionäre."
+          },
+          {
+            "markt": "Europäische Bankaktien",
+            "richtung": "steigt",
+            "warum": "Die Übernahme zeigt, dass grenzüberschreitende Fusionen in Europa möglich sind, und stützt die Fantasie für weitere; der Bankensektor legte am Dienstagmorgen 1,5 % zu."
+          }
+        ],
+        "quelle": "Reuters",
+        "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-launch-final-bid-for-imperial-brands-as-takeover-deadline-looms-5102380",
+        "zeit": "23.12., 14:31"
       },
       {
         "tag": "Politik",
@@ -8204,8 +8237,8 @@
       },
       {
         "tag": "Konflikte",
-        "titel": "Zehn Tote vor der Waffenruhe: Der Test beginnt heute Abend",
-        "text": "Seit Dienstagabend hat Russland die Ukraine in mehreren Wellen angegriffen, laut Präsident Selenskyj mit fast 30 Raketen und rund 140 Drohnen und Gleitbomben. Landesweit starben mindestens zehn Menschen, sechs davon in Saporischschja. In Kiew fiel für Hunderttausende Haushalte der Strom aus, in mehreren Stadtteilen auch Wärme und Wasser. Ziel waren vor allem Energieanlagen und Logistik. Selenskyj wirft Russland vor, alle Brücken in Saporischschja zerstören zu wollen.\n\nHeute um 22:01 Uhr Berliner Zeit (0:01 Uhr Moskauer Zeit) soll die erste von drei Feiertagspausen beginnen, die Trump vermittelt hat. Weitere sind zu Neujahr und zum orthodoxen Weihnachtsfest geplant. Beide Seiten haben zugesagt, sie einzuhalten. Kiew hofft außerdem auf die Rückkehr von 700 Gefangenen.\n\nDer Weg zu einem dauerhaften Frieden bleibt weit. Trumps Gesandter Jared Kushner verlangt laut „Politico“, dass sich zuerst Europa und Russland auf eine Sicherheitsordnung einigen; erst danach wollen die USA über Garantien für die Ukraine entscheiden. Die EU besteht auf der umgekehrten Reihenfolge: erst Waffenruhe, dann Gespräche.",
+        "titel": "14 Tote vor der Waffenruhe: Der Test beginnt heute Abend",
+        "text": "Seit Dienstagabend hat Russland die Ukraine in mehreren Wellen angegriffen, laut Präsident Selenskyj mit fast 30 Raketen und rund 140 Drohnen und Gleitbomben. Mindestens 14 Menschen starben, neun davon in Saporischschja, zwei in Kiew und drei in der Region Dnipropetrowsk. In Kiew fiel für Hunderttausende Haushalte der Strom aus, in mehreren Stadtteilen auch Wärme und Wasser. Ziel waren vor allem Energieanlagen und Logistik.\n\nHeute um 22:01 Uhr Berliner Zeit (0:01 Uhr Moskauer Zeit) soll die erste von drei Feiertagspausen beginnen, sie dauert 48 Stunden. Weitere sind zu Neujahr und zum orthodoxen Weihnachtsfest geplant. Kremlsprecher Peskow kündigte an, auf jeden Verstoß „sofort“ und massiv zu antworten. Kiew hofft außerdem auf die Rückkehr von 700 Gefangenen.\n\nDer Weg zu einem dauerhaften Frieden bleibt weit. Trumps Gesandter Jared Kushner verlangt laut „Politico“, dass sich zuerst Europa und Russland auf eine Sicherheitsordnung einigen; erst danach wollen die USA über Garantien für die Ukraine entscheiden. Die EU besteht auf der umgekehrten Reihenfolge: erst Waffenruhe, dann Gespräche. Peskow nannte eine Einigung mit Europa einen notwendigen Teil der Lösung, lehnt Europa als Vermittler aber ab.",
         "wirkung": [
           {
             "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
@@ -8223,14 +8256,14 @@
             "warum": "Ohne Aussicht auf einen dauerhaften Frieden dürfte der Effekt gering bleiben; die US-Daten sind heute wichtiger."
           }
         ],
-        "quelle": "Euronews",
-        "url": "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say",
-        "zeit": "23.12., 07:38"
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+        "zeit": "23.12."
       },
       {
         "tag": "Energie",
         "titel": "Trump vertagt die Iran-Entscheidung, Öl und Gas geben nach",
-        "text": "Nach zwei Stunden mit Israels Premier Eisenkot in Mar-a-Lago sagte Trump, es gebe „keinen unmittelbaren Plan“ für neue Angriffe auf Iran. Eine Entscheidung kündigt er für Januar an: Wenn Teheran nicht „praktisch kapituliert“, werde er handeln. Eisenkot sieht laut „Axios“ keine akute Bedrohung, die neue Schläge rechtfertigt.\n\nBrent gab am Vormittag zeitweise um 1,9 % auf 92,16 $ nach, gegen 10 Uhr kostete das Fass noch rund 91,30 $. Es ist der erste Rückgang nach fünf Gewinntagen. Auf See bleibt die Lage gefährlich: Nach Drohnenangriffen auf mindestens sieben Tanker vor dem Irak schickt Bagdad eine Delegation nach Teheran. Direkt beschuldigt der Irak den Nachbarn nicht, Fachleute halten Iran laut AFP aber für den wahrscheinlichen Urheber. Um 16:30 Uhr folgen die US-Lagerdaten, erwartet wird ein Rückgang um 0,3 bis 0,8 Mio. Barrel. Der Verband API hatte dagegen ein Plus von 2,5 Mio. Barrel gemeldet.\n\nAuch Gas wird billiger: TTF fällt um rund 2,7 % auf gut 68 €/MWh, weil es mild bleibt und viel Flüssiggas ankommt. Die EU-Speicher sind mit 55,2 % aber ungewöhnlich leer, die deutschen sind nur zu rund 44 % gefüllt.",
+        "text": "Nach zwei Stunden mit Israels Premier Eisenkot in Mar-a-Lago sagte Trump, es gebe „keinen unmittelbaren Plan“ für neue Angriffe auf Iran. Eine Entscheidung kündigt er für Januar an: Wenn Teheran nicht „praktisch kapituliert“, werde er handeln. Eisenkot sieht laut „Axios“ keine akute Bedrohung, die neue Schläge rechtfertigt.\n\nBrent fiel bis 13:56 Uhr um 2,7 % auf 91,35 $, das Tagestief lag bei 90,40 $. Es ist der erste Rückgang nach fünf Gewinntagen. Auf See bleibt die Lage gefährlich: Irans Revolutionsgarden melden, in der Nacht seien drei Tanker in der Straße von Hormus auf Seeminen gelaufen und in Brand geraten. Unabhängig bestätigt ist das nicht, das US-Militär hat sich zunächst nicht geäußert; frühere Minen-Meldungen hatte es bestritten. Der Irak schickt nach Drohnenangriffen auf mindestens sieben Tanker eine Delegation nach Teheran. Um 16:30 Uhr folgen die US-Lagerdaten, erwartet wird ein Rückgang um 0,3 bis 0,8 Mio. Barrel. Der Verband API hatte dagegen ein Plus von 2,5 Mio. Barrel gemeldet.\n\nAuch Gas wird billiger: TTF fällt um rund 2,7 % auf gut 68 €/MWh, weil es mild bleibt und viel Flüssiggas ankommt. Die EU-Speicher sind mit 55,2 % aber ungewöhnlich leer, die deutschen sind nur zu rund 44 % gefüllt.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -8240,7 +8273,7 @@
           {
             "markt": "Tankerfracht & Versicherung",
             "richtung": "steigt",
-            "warum": "Die Treffer reichen inzwischen vom Irak bis zur Ostküste der Emirate und vergrößern die Hochrisikozone."
+            "warum": "Die Treffer reichen vom Irak bis zur Ostküste der Emirate; bestätigen sich die Minen-Meldungen aus Hormus, steigen die Prämien weiter."
           },
           {
             "markt": "TTF-Gas",
@@ -8253,19 +8286,19 @@
             "warum": "Öl über 90 $ verteuert Treibstoff und Rohstoffe, die Kosten lassen sich nur teilweise weitergeben."
           }
         ],
-        "quelle": "Bloomberg",
-        "url": "https://www.swissinfo.ch/eng/us-stock-futures-steady-ahead-of-inflation-report:-markets-wrap/92586361",
-        "zeit": "23.12., 09:41"
+        "quelle": "Invezz",
+        "url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/",
+        "zeit": "23.12."
       },
       {
         "tag": "Märkte",
         "titel": "Dax über 26.000: Weihnachtsrally trotz Chipsorgen",
-        "text": "Der Dax steigt am letzten Handelstag vor den Feiertagen um 0,9 % auf 26.181 Punkte. Es wäre der fünfte Gewinntag in Folge und der höchste Stand seit Mitte November. Der MDax legt um 1,1 % zu, der Euro Stoxx 50 um 0,7 %. Zykliker wie die Autobauer führen die Erholung an, Techwerte haben im Dax wenig Gewicht. Freenet gewinnt nach einem Zehnjahresvertrag mit Telefónica Deutschland mehr als 3 %. Die Umsätze sind dünn; ab Heiligabend ist Frankfurt geschlossen, weiter geht es am Montag, 28. Dezember.\n\nIn New York riss die Gewinnserie: S&P 500 −0,42 % auf 7.318, Nasdaq 100 −1,33 % auf 27.528, der Dow blieb mit 49.781 Punkten fast unverändert. Der Verkauf blieb auf Chips und Chipsoftware beschränkt, ein gleich gewichteter S&P 500 verlor nur 0,1 %. Die US-Futures zeigten sich am Vormittag kaum verändert, Anleger warten auf die Inflationsdaten um 14:30 Uhr.\n\nIn Asien gab der breite MSCI-Index 0,6 % nach, vor allem wegen Chipwerten wie TSMC. Bitcoin fiel nach dem nächtlichen Sprung auf rund 47.300 $ zurück. Die zehnjährige US-Rendite liegt bei 5,02 %, die deutsche bei 3,25 %, der Euro bei 1,0678 $.",
+        "text": "Der Dax stieg am letzten Handelstag vor den Feiertagen bis zum Mittag um 1,3 % auf 26.285 Punkte und hielt sich auch nach den US-Daten bei rund 26.280. Es wäre der fünfte Gewinntag in Folge und der höchste Stand seit Mitte November. Der MDax legte um 1,2 % zu, der Euro Stoxx 50 um 1 %. Siemens Energy führte den Dax mit 2,8 % an, Freenet gewann nach einem Zehnjahresvertrag mit Telefónica Deutschland 2,9 %. Die Umsätze sind dünn; ab Heiligabend ist Frankfurt geschlossen, weiter geht es am Montag, 28. Dezember.\n\nIn New York riss die Gewinnserie: S&P 500 −0,42 % auf 7.318, Nasdaq 100 −1,33 % auf 27.528, der Dow blieb mit 49.781 Punkten fast unverändert. Der Verkauf blieb auf Chips und Chipsoftware beschränkt, ein gleich gewichteter S&P 500 verlor nur 0,1 %. Nach den Inflationsdaten bröckelten die Gewinne der US-Futures: Der Dow lag kurz nach 14:30 Uhr noch 0,35 % im Plus, der S&P 500 0,14 %, der Nasdaq 100 leicht im Minus. New York öffnet um 15:30 Uhr.\n\nIn Asien gab der breite MSCI-Index 0,6 % nach, vor allem wegen Chipwerten wie TSMC. Bitcoin fiel nach dem nächtlichen Sprung auf rund 47.300 $ zurück. Die zehnjährige US-Rendite liegt bei 5,03 %, der Euro bei rund 1,067 $.",
         "wirkung": [
           {
             "markt": "DAX",
-            "richtung": "unsicher",
-            "warum": "Moderate PCE-Daten sprechen für einen Schluss über 26.000. Steigen die US-Renditen, dürften Anleger vor den Feiertagen Gewinne mitnehmen."
+            "richtung": "steigt",
+            "warum": "Die US-Daten haben die Rally nicht gestoppt, ein Schluss über 26.000 ist wahrscheinlich; vor den Feiertagen sind aber Gewinnmitnahmen möglich."
           },
           {
             "markt": "Nasdaq-100",
@@ -8283,39 +8316,9 @@
             "warum": "Der Sprung beruhte teils auf aufgelösten Wetten gegen den Kurs; ohne neue Käufer kann er schnell verpuffen."
           }
         ],
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-steigt-ueber-26.000-punkte/100279912.html",
-        "zeit": "23.12., 09:25"
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "Übernahmen: Frist für Imperial Brands läuft morgen ab, Unicredit übernimmt die Regie bei der Commerzbank",
-        "text": "Im größten Bieterkampf Europas müssen Altria und Japan Tobacco bis Donnerstag ein festes Angebot für Imperial Brands vorlegen oder sich zurückziehen. Das vierte Gebot über 39,77 £ je Aktie hatte der Verwaltungsrat am Montag einstimmig abgelehnt. Die Aktie lag danach mit rund 34 £ weit unter dem Gebot: Viele Anleger rechnen mit einem Scheitern. Möglich ist auch eine Verlängerung der Frist, wenn Imperial zustimmt.\n\nBei der Commerzbank ist der Machtkampf entschieden. Vorstandschefin Bettina Orlopp und drei weitere Vorstände haben Aufhebungsverträge angeboten, im Gegenzug verzichtet Unicredit auf das Misstrauensvotum. Die Italiener halten knapp 50 % und wollen auf der Hauptversammlung am 4. Februar neun der zehn Aufsichtsräte der Kapitalseite stellen. Der Bund mit gut 13 % hat seinen Widerstand aufgegeben.\n\nErwartet wird danach ein Zusammenschluss mit der Hypovereinsbank, bei dem rund 7.000 Stellen wegfallen sollen. In der Luftfahrt läuft bis 6. Januar die Frist für Advent und Bain bei Melrose, MTU prüft ein Gegengebot.",
-        "wirkung": [
-          {
-            "markt": "Imperial Brands",
-            "richtung": "unsicher",
-            "warum": "Festes oder höheres Gebot bis Donnerstag: Der Kurs springt Richtung 40 £. Rückzug: Die Übernahmeprämie verschwindet."
-          },
-          {
-            "markt": "Altria",
-            "richtung": "unsicher",
-            "warum": "Ein Rückzug entlastet die Bilanz und dürfte der Aktie helfen, ein teureres Gebot würde sie belasten."
-          },
-          {
-            "markt": "Commerzbank",
-            "richtung": "seitwaerts",
-            "warum": "Unicredit kontrolliert die Bank faktisch bereits; der Kurs folgt vor allem der Unicredit-Aktie und der Hoffnung auf Abfindungen der übrigen Aktionäre."
-          },
-          {
-            "markt": "Europäische Bankaktien",
-            "richtung": "steigt",
-            "warum": "Die Übernahme zeigt, dass grenzüberschreitende Fusionen in Europa möglich sind, und stützt die Fantasie für weitere; der Bankensektor legte am Dienstagmorgen 1,5 % zu."
-          }
-        ],
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html",
-        "zeit": "21.12., 23:20"
+        "quelle": "dpa-AFX",
+        "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/aktien-frankfurt-deutliche-gewinne-weihnachtsrally-setzt-sich-fort/70697096",
+        "zeit": "23.12., 12:03"
       }
     ],
     "begriffe": [
@@ -8325,7 +8328,7 @@
       },
       {
         "begriff": "FedWatch-Wahrscheinlichkeit",
-        "erklaerung": "Aus den Preisen von Fed-Funds-Futures abgeleitete Wahrscheinlichkeit für einen Zinsschritt. 83 % bedeutet: So wetten die Händler derzeit; es ist keine Aussage der Notenbank."
+        "erklaerung": "Aus den Preisen von Fed-Funds-Futures abgeleitete Wahrscheinlichkeit für einen Zinsschritt. 85 % bedeutet: So wetten die Händler derzeit; es ist keine Aussage der Notenbank."
       },
       {
         "begriff": "Pocket Veto",
@@ -8385,9 +8388,9 @@
     ]
   },
   "energie": {
-    "stand": "23.12. 12:07",
+    "stand": "23.12. 15:06",
     "oel": {
-      "lage": "Brent (Februar) gab am Mittwochvormittag weiter nach, zeitweise um 1,9 % auf 92,16 $ und gegen 10 Uhr auf rund 91,30 $, weil Trump keinen unmittelbaren Plan für neue Angriffe auf Iran hat; zuvor war der Preis fünf Handelstage in Folge gestiegen. Der Verband API meldete ein Plus der US-Rohölvorräte von 2,5 Mio. Barrel, die amtlichen Lagerdaten folgen um 16:30 Uhr (erwartet −0,3 bis −0,8 Mio.), während Angriffe auf Tanker vor dem Irak und den Emiraten die Risikoprämie hoch halten.",
+      "lage": "Brent (Februar) fiel am Mittwoch bis 13:56 Uhr um 2,7 % auf 91,35 $ (Tagestief 90,40 $), weil Trump keinen unmittelbaren Plan für neue Angriffe auf Iran hat; zuvor war der Preis fünf Handelstage in Folge gestiegen. Der Verband API meldete ein Plus der US-Rohölvorräte von 2,5 Mio. Barrel, die amtlichen Lagerdaten folgen um 16:30 Uhr (erwartet −0,3 bis −0,8 Mio.), während unbestätigte iranische Meldungen über drei Minentreffer in Hormus die Risikoprämie stützen.",
       "foerderung": [
         {
           "land": "USA",
@@ -8652,8 +8655,8 @@
       "quelle": "UBA, EEA, UNFCCC-NDCs, Climate Action Tracker; Stände gerundet"
     },
     "eua": {
-      "wert": 86.43,
-      "datum": "22.12."
+      "wert": 86.63,
+      "datum": "23.12."
     },
     "termine": [
       {
@@ -8683,9 +8686,21 @@
     ],
     "news": [
       {
+        "tag": "Hormus",
+        "titel": "Irans Revolutionsgarden melden drei brennende Tanker in der Straße von Hormus und den Abschuss einer US-Drohne",
+        "warum": "Die Schiffe sollen auf Minen gelaufen sein; unabhängig bestätigt ist das nicht, frühere Minen-Meldungen hat das US-Militär bestritten. Der Ölpreis fiel trotzdem.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+        "zeit": "23.12.",
+        "medien": [
+          "Al Jazeera",
+          "Euronews"
+        ]
+      },
+      {
         "tag": "Öl",
         "titel": "Brent fällt um rund 1 % auf 92,92 $: Trump dämpft die Erwartung neuer Schläge gegen Iran",
-        "warum": "Es ist der erste Rückgang nach fünf Gewinntagen. Der Verband API meldete zudem steigende US-Rohölvorräte (+2,5 Mio. Barrel); die amtlichen Daten folgen um 16:30 Uhr.",
+        "warum": "Bis zum frühen Nachmittag weitete sich das Minus auf 2,7 % aus (91,35 $). Der Verband API meldete steigende US-Rohölvorräte (+2,5 Mio. Barrel); die amtlichen Daten folgen um 16:30 Uhr.",
         "quelle": "finanzen.net",
         "url": "https://www.finanzen.net/nachricht/rohstoffe/nahost-konflikt-oelpreis-gibt-nach-trump-daempft-erwartungen-an-neue-militaerschlaege-gegen-iran-00-16130398",
         "zeit": "23.12., 08:17",
@@ -8753,17 +8768,6 @@
         "medien": [
           "Reuters",
           "Jerusalem Post"
-        ]
-      },
-      {
-        "tag": "Energie",
-        "titel": "US-Notreserve fällt auf 259,4 Mio. Barrel – niedrigster Stand seit Beginn der Statistik 1982",
-        "warum": "Der Puffer schrumpft um weitere 3,7 Mio. Barrel in einer Woche, während die Angriffe am Golf weitergehen; das begrenzt Washingtons Spielraum bei einem neuen Preisschock.",
-        "quelle": "Reuters",
-        "url": "https://boereport.com/2026/12/21/oil-stocks-in-us-strategic-petroleum-reserve-fall-to-lowest-level-on-record-2/",
-        "zeit": "21.12., 16:40",
-        "medien": [
-          "Reuters"
         ]
       }
     ]
