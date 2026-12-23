@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "23.12.2026, 18:07 Uhr",
+  "aktualisiert": "23.12.2026, 20:06 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -56,6 +56,18 @@
       },
       {
         "tag": "Börse",
+        "titel": "Dow steigt wieder über 50.000 Punkte – Chip- und KI-Werte erholen sich vom Kursrutsch",
+        "warum": "Gegen 19:55 Uhr lag der Dow 0,5 % im Plus, der Nasdaq 100 0,9 %; Nvidia gewann 2,8 %. Die Inflationsdaten bewegten kaum, weil eine Fed-Erhöhung im Januar schon weitgehend eingepreist ist.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.finanzen.net/nachricht/aktien/aktien-new-york-weiter-aufwaerts-dow-steigt-ueber-50-000-punkte-16131694",
+        "zeit": "23.12., 19:55",
+        "medien": [
+          "dpa",
+          "finanzen.net"
+        ]
+      },
+      {
+        "tag": "Börse",
         "titel": "Dax schließt 1,4 % höher bei 26.306 Punkten – fünf Gewinntage bringen 6,2 %",
         "warum": "Bis zum Rekordhoch von Mitte November fehlen noch knapp 700 Punkte. Rheinmetall gewann 3,6 %; gehandelt wird erst am 28. Dezember wieder.",
         "quelle": "dpa-AFX",
@@ -88,20 +100,6 @@
         "medien": [
           "Reuters",
           "Investing.com"
-        ]
-      },
-      {
-        "tag": "Technologie",
-        "titel": "US-Geheimdienste finden Nvidia-Chips in iranischen Drohnen, die US-Truppen angriffen",
-        "warum": "Die Chips kamen laut „New York Times“ über Mittelsmänner in Südostasien und China nach Iran. Das stützt die Befürworter des Chipgesetzes, über das Trump noch entscheidet.",
-        "quelle": "New York Times",
-        "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-        "zeit": "22.12.",
-        "medien": [
-          "New York Times",
-          "Jerusalem Post",
-          "Iran International",
-          "Quartz"
         ]
       }
     ],
@@ -390,7 +388,7 @@
       ]
     },
     "kalender": {
-      "stand": "23.12., 18:07 Uhr",
+      "stand": "23.12., 20:06 Uhr",
       "termine": [
         {
           "zeit": "2026-12-22T08:00:00+01:00",
@@ -540,7 +538,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "23.12., 18:07 Uhr",
+      "stand": "23.12., 20:06 Uhr",
       "termine": [
         {
           "zeit": "2026-12-22T06:00:00+01:00",
@@ -929,12 +927,13 @@
     "welt": [
       {
         "tag": "Ukraine",
-        "titel": "17 Tote bei russischen Angriffen kurz vor der Weihnachts-Waffenruhe – je sieben in Kiew und Saporischschja",
-        "warum": "In Kiew starben fünf Menschen erst bei Angriffen am Mittwoch bei Tageslicht. Die Feuerpause soll um 22:01 Uhr Berliner Zeit beginnen und 48 Stunden dauern.",
-        "quelle": "AP",
-        "url": "https://abcnews.com/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296",
+        "titel": "Mindestens 19 Tote bei russischen Angriffen wenige Stunden vor der Weihnachts-Waffenruhe",
+        "warum": "Allein in Saporischschja starben laut örtlichen Behörden neun Menschen. Die Feuerpause soll um 22:01 Uhr Berliner Zeit beginnen und 48 Stunden dauern.",
+        "quelle": "Reuters",
+        "url": "https://krro.com/2026/12/23/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire/",
         "zeit": "23.12.",
         "medien": [
+          "Reuters",
           "AP",
           "ABC News",
           "Al Jazeera",
@@ -4185,6 +4184,20 @@
       "lage": "Der Dax geht nach fünf Gewinntagen mit 26.306 Punkten in die Weihnachtspause, die Wall Street hält sich nach der hohen PCE-Inflation knapp im Plus. Offen ist vor allem, ob Trump das Chipgesetz unterschreibt.",
       "meldungen": [
         {
+          "tag": "Technologie",
+          "titel": "US-Geheimdienste finden Nvidia-Chips in iranischen Drohnen, die US-Truppen angriffen",
+          "warum": "Die Chips kamen laut „New York Times“ über Mittelsmänner in Südostasien und China nach Iran. Das stützt die Befürworter des Chipgesetzes, über das Trump noch entscheidet.",
+          "quelle": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+          "zeit": "22.12.",
+          "medien": [
+            "New York Times",
+            "Jerusalem Post",
+            "Iran International",
+            "Quartz"
+          ]
+        },
+        {
           "tag": "Konjunktur",
           "titel": "US-Verbrauchervertrauen fällt im Dezember auf 92,2 – erwartet waren 102,0",
           "warum": "Jobsorgen und fallende Techaktien drücken die Stimmung; das bremst den Konsum, während die hohe Inflation der Fed wenig Spielraum lässt.",
@@ -4266,18 +4279,6 @@
           "zeit": "22.12., 11:06",
           "medien": [
             "dpa"
-          ]
-        },
-        {
-          "tag": "Tech",
-          "titel": "US-Handelsministerium will chinesische Firmen vom Fernzugriff auf KI-Rechenzentren in den USA ausschließen",
-          "warum": "Ein Entwurf liegt dem Weißen Haus vor; damit würde eine Lücke geschlossen, über die Chinas Konzerne US-Chips mieten.",
-          "quelle": "Quartz",
-          "url": "https://qz.com/commerce-bar-chinese-firms-ai-data-centers-rule-122226",
-          "zeit": "22.12.",
-          "medien": [
-            "Quartz",
-            "Bloomberg"
           ]
         }
       ]
@@ -5488,6 +5489,30 @@
       "lage": "Die Weihnachts-Waffenruhe in der Ukraine beginnt unter dem Eindruck schwerer Angriffe auf Kiew. Am Golf ist ein neuer US-Angriff vorerst vom Tisch, die Attacken auf Tanker gehen weiter; mit Kuba kommt ein neuer Krisenherd hinzu.",
       "meldungen": [
         {
+          "tag": "Jemen",
+          "titel": "Saudische Koalition bombardiert Houthi-Lager in Taiz – Drohnen Richtung Riad und Rakete Richtung Ostprovinz abgefangen",
+          "warum": "Die Houthis zielen wieder auf die Hauptstadt und die Ölregion am Golf; beim Angriff auf den Hafen Dschasan starb am Sonntag ein philippinischer Arbeiter.",
+          "quelle": "Iran International",
+          "url": "https://www.iranintl.com/en/liveblog/202612126297",
+          "zeit": "22.12., 00:34",
+          "medien": [
+            "Gulf News",
+            "Iran International"
+          ]
+        },
+        {
+          "tag": "Golan/Syrien",
+          "titel": "Israelische Granate tötet vier UN-Blauhelme aus Nepal an der Golan-Linie – Artillerie- und Mörserfeuer vorerst gestoppt",
+          "warum": "Israels Armee spricht von einem Versehen; der Vorfall belastet die Fronten zu Syrien und Libanon und die UNDOF-Mandatsverlängerung.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria",
+          "zeit": "17.12.",
+          "medien": [
+            "Al Jazeera",
+            "Reuters"
+          ]
+        },
+        {
           "tag": "Golf",
           "titel": "Mindestens vier Tanker vor dem Irak und den Emiraten getroffen – zwei davon am Dienstag in irakischen Gewässern",
           "warum": "Die Angriffszone reicht damit weit über Hormus hinaus; Verletzte wurden nicht gemeldet, bekannt hat sich niemand.",
@@ -5561,30 +5586,6 @@
             "Politico",
             "Meduza",
             "Ukrinform"
-          ]
-        },
-        {
-          "tag": "Gaza",
-          "titel": "Israelische Angriffe töten fünf Menschen in Gaza – Verteidigungsminister Liberman macht Wiederaufbau von Hamas-Entwaffnung abhängig",
-          "warum": "Israel hat dem „Board of Peace“ eine Frist von 90 Tagen gesetzt, die Hamas zu entwaffnen; danach droht ein neuer Militäreinsatz.",
-          "quelle": "The National",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/22/five-killed-in-gaza-as-israel-warns-it-will-not-let-hamas-buy-time/",
-          "zeit": "22.12., 17:49",
-          "medien": [
-            "The National",
-            "Arab News"
-          ]
-        },
-        {
-          "tag": "Serbien",
-          "titel": "Zahl der Toten nach der Explosion in der serbischen Sprengstofffabrik steigt auf 20",
-          "warum": "Mehr als 1.700 Menschen wurden verletzt, die Ursache ist offiziell ungeklärt; US-Dienste vermuten den russischen Geheimdienst GRU dahinter.",
-          "quelle": "dpa-AFX",
-          "url": "https://www.finanzen.net/nachricht/aktien/nach-explosion-in-serbien-zahl-der-toten-auf-20-gestiegen-16128923",
-          "zeit": "22.12., 12:15",
-          "medien": [
-            "dpa",
-            "ZDFheute"
           ]
         }
       ]
@@ -7144,7 +7145,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 23.12., 18:07 Uhr",
+    "stand": "Stand 23.12., 20:06 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7322,16 +7323,17 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Kurz vor der Weihnachts-Waffenruhe hat Russland die Ukraine mit 76 Raketen und Marschflugkörpern sowie mehr als 240 Drohnen angegriffen, mindestens 17 Menschen starben, je sieben in Kiew und Saporischschja. Die 48-stündige Feuerpause soll heute um 22:01 Uhr Berliner Zeit beginnen. Der Kreml will sie einhalten, wenn Kiew es auch tut, und droht bei Verstößen mit sofortiger Antwort.",
+        "lage": "Kurz vor der Weihnachts-Waffenruhe hat Russland die Ukraine mit 76 Raketen und Marschflugkörpern sowie mehr als 240 Drohnen angegriffen, mindestens 19 Menschen starben, allein neun in Saporischschja. Die 48-stündige Feuerpause soll heute um 22:01 Uhr Berliner Zeit beginnen. Der Kreml will sie einhalten, wenn Kiew es auch tut, und droht bei Verstößen mit sofortiger Antwort.",
         "meldungen": [
           {
             "tag": "Luftkrieg",
-            "titel": "17 Tote bei russischen Angriffen kurz vor der Weihnachts-Waffenruhe – je sieben in Kiew und Saporischschja",
-            "warum": "In Kiew starben fünf Menschen erst bei Angriffen am Mittwoch bei Tageslicht. Die Feuerpause soll um 22:01 Uhr Berliner Zeit beginnen und 48 Stunden dauern.",
-            "quelle": "AP",
-            "url": "https://abcnews.com/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296",
+            "titel": "Mindestens 19 Tote bei russischen Angriffen wenige Stunden vor der Weihnachts-Waffenruhe",
+            "warum": "Allein in Saporischschja starben laut örtlichen Behörden neun Menschen. Die Feuerpause soll um 22:01 Uhr Berliner Zeit beginnen und 48 Stunden dauern.",
+            "quelle": "Reuters",
+            "url": "https://krro.com/2026/12/23/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire/",
             "zeit": "23.12.",
             "medien": [
+              "Reuters",
               "AP",
               "ABC News",
               "Al Jazeera",
@@ -7470,8 +7472,19 @@
         "name": "Jemen: Houthis gegen Saudi-Arabien",
         "stufe": 3,
         "seit": "Juli 2026 (Ende der Waffenruhe)",
-        "lage": "Seit dem Zusammenbruch der Waffenruhe im Juli eskaliert der Schlagabtausch: Die Houthis meldeten am Dienstag Angriffe auf den Hafen Dschasan, die Gasanlage Uthmaniyah und Aramco in Riad, die Koalition meldet abgefangene Drohnen und eine Rakete. Am Boden wehrten regierungstreue Kräfte laut ISW einen Vorstoß der Houthis südlich von Taiz ab. Bei einem Angriff auf eine Armensiedlung bei Sanaa starben am Dienstag laut Houthis mindestens 17 Menschen, beide Seiten weisen sich die Schuld zu.",
+        "lage": "Seit dem Zusammenbruch der Waffenruhe im Juli eskaliert der Schlagabtausch: Die Houthis meldeten am Dienstag Angriffe auf den Hafen Dschasan, die Gasanlage Uthmaniyah und Aramco in Riad, die Koalition meldet abgefangene Drohnen und eine Rakete. Am Boden wehrten regierungstreue Kräfte laut ISW einen Vorstoß der Houthis südlich von Taiz ab. Bei einem Angriff auf eine Armensiedlung bei Sanaa starben am Dienstag laut Houthis mindestens 17 Menschen, beide Seiten weisen sich die Schuld zu. Am Mittwoch trafen neue Luftangriffe Sanaa, Saada und Taiz, zwei Menschen starben.",
         "meldungen": [
+          {
+            "tag": "Jemen",
+            "titel": "Neue Luftangriffe treffen Sanaa, Saada und Taiz – zwei Tote, darunter ein Kind",
+            "warum": "Die Houthis machen Saudi-Arabien verantwortlich, unabhängig prüfen konnte AP das nicht. Es sind die nächsten zivilen Opfer nur einen Tag nach dem Angriff auf eine Armensiedlung bei Sanaa.",
+            "quelle": "AP",
+            "url": "https://www.ksat.com/news/world/2026/12/23/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/",
+            "zeit": "23.12.",
+            "medien": [
+              "AP"
+            ]
+          },
           {
             "tag": "Luftkrieg",
             "titel": "Koalition fängt Marschflugkörper und Drohne der Houthis im Westen Saudi-Arabiens ab",
@@ -7517,18 +7530,6 @@
             "medien": [
               "Reuters",
               "Jerusalem Post"
-            ]
-          },
-          {
-            "tag": "Jemen",
-            "titel": "Saudische Koalition bombardiert Houthi-Lager in Taiz – Drohnen Richtung Riad und Rakete Richtung Ostprovinz abgefangen",
-            "warum": "Die Houthis zielen wieder auf die Hauptstadt und die Ölregion am Golf; beim Angriff auf den Hafen Dschasan starb am Sonntag ein philippinischer Arbeiter.",
-            "quelle": "Iran International",
-            "url": "https://www.iranintl.com/en/liveblog/202612126297",
-            "zeit": "22.12., 00:34",
-            "medien": [
-              "Gulf News",
-              "Iran International"
             ]
           }
         ]
@@ -7608,8 +7609,20 @@
         "name": "Israel – Hisbollah (Libanon)",
         "stufe": 2,
         "seit": "02.03.2026",
-        "lage": "Formal gilt seit April eine Waffenruhe, doch Israel hält eine Pufferzone im Südlibanon. Mit dem UNIFIL-Mandatsende am 31.12. droht eine Lücke, Macron wirbt für eine neue multinationale Truppe. Im Streit um ihre Entwaffnung verliert die Hisbollah laut ISW an Rückhalt; Israel macht unterdessen Druck auf die Hamas in Gaza.",
+        "lage": "Hisbollah-Anhänger blockierten am Mittwoch Straßen in und um Beirut sowie die Zufahrt zum Flughafen; sie protestieren seit über drei Wochen gegen die Entwaffnung der Miliz. Formal gilt seit April eine Waffenruhe, doch Israel hält eine Pufferzone im Südlibanon, und mit dem UNIFIL-Mandatsende am 31.12. droht eine Lücke. In Zentral-Gaza starben am Mittwoch laut palästinensischen Behörden drei Menschen bei israelischen Angriffen.",
         "meldungen": [
+          {
+            "tag": "Libanon",
+            "titel": "Hisbollah-Anhänger blockieren Straßen in Beirut und die Zufahrt zum Flughafen – Weihnachtsbaum angezündet",
+            "warum": "Die Proteste gegen die Entwaffnung der Miliz dauern seit über drei Wochen; Premier Salam wirft den Demonstranten vor, Zwietracht zu säen. Ein Hisbollah-nahes Komitee bestreitet die Brandstiftung.",
+            "quelle": "AP",
+            "url": "https://www.wsls.com/news/world/2026/12/23/a-beirut-christmas-tree-was-torched-as-hezbollah-supporters-block-roads/",
+            "zeit": "23.12.",
+            "medien": [
+              "AP",
+              "Washington Post"
+            ]
+          },
           {
             "tag": "Libanon",
             "titel": "ISW: Zur Hisbollah-Kundgebung in Beirut kamen rund 150.000 Menschen – weniger als bei früheren Großkundgebungen",
@@ -7658,18 +7671,6 @@
               "Middle East Eye",
               "Al Jazeera",
               "ZDF"
-            ]
-          },
-          {
-            "tag": "Golan/Syrien",
-            "titel": "Israelische Granate tötet vier UN-Blauhelme aus Nepal an der Golan-Linie – Artillerie- und Mörserfeuer vorerst gestoppt",
-            "warum": "Israels Armee spricht von einem Versehen; der Vorfall belastet die Fronten zu Syrien und Libanon und die UNDOF-Mandatsverlängerung.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria",
-            "zeit": "17.12.",
-            "medien": [
-              "Al Jazeera",
-              "Reuters"
             ]
           }
         ]
@@ -8120,7 +8121,7 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, libanesisches Gesundheitsministerium, Houthi-Behörden laut AFP/Reuters, UN-Angaben zu Kuba laut Al Jazeera; Stand 23.12.2026"
   },
   "briefing": {
-    "stand": "23.12., 18:07 Uhr",
+    "stand": "23.12., 20:06 Uhr",
     "saetze": [
       {
         "tag": "Daten",
@@ -8136,15 +8137,15 @@
       },
       {
         "tag": "Konflikte",
-        "text": "Kurz vor der Weihnachts-Waffenruhe, die heute um 22:01 Uhr beginnen soll, tötet Russland in der Ukraine mindestens 17 Menschen, je sieben in Kiew und Saporischschja; Moskau will die Pause einhalten, wenn Kiew es auch tut.",
-        "quelle": "AP",
-        "url": "https://abcnews.com/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296"
+        "text": "Kurz vor der Weihnachts-Waffenruhe, die heute um 22:01 Uhr beginnen soll, tötet Russland in der Ukraine mindestens 19 Menschen, allein neun in Saporischschja; Moskau will die Pause einhalten, wenn Kiew es auch tut.",
+        "quelle": "Reuters",
+        "url": "https://krro.com/2026/12/23/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire/"
       },
       {
         "tag": "Energie",
-        "text": "Brent fällt um mehr als 3 % auf rund 91 $: Trump plant vorerst keine Angriffe auf Iran, und die US-Rohölvorräte stiegen überraschend um 0,8 Mio. Barrel. Auch Gas gibt um gut 5 % auf rund 66 €/MWh nach.",
+        "text": "Brent fällt um knapp 3 % auf rund 91 $: Trump plant vorerst keine Angriffe auf Iran, und die US-Rohölvorräte stiegen überraschend um 0,8 Mio. Barrel. Auch Gas gibt um gut 5 % auf rund 66 €/MWh nach.",
         "quelle": "Reuters",
-        "url": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/"
+        "url": "https://live.euronext.com/en/financial-news/oil-prices-drop-about-3-after-trump-rules-out-immediate-military-action-against-iran"
       },
       {
         "tag": "Unternehmen",
@@ -8217,7 +8218,7 @@
       {
         "tag": "Politik",
         "titel": "„Großer Handelskrieg“: Trump deutet Veto gegen das Chipgesetz an, Peking droht mit Seltenen Erden",
-        "text": "China prüft laut Reuters, die Ausfuhr Seltener Erden stark einzuschränken oder ganz zu verbieten, falls das US-Chipgesetz in Kraft tritt. Die Kontrollen könnten auch ausländische Chipmaschinen erfassen, in denen chinesische Seltene Erden stecken. Reuters beruft sich auf zwei Insider; ob Peking schon entschieden hat und welche Länder es träfe, ist offen. Der Hebel ist groß: 2024 kamen laut IEA 91 % der raffinierten Seltenen Erden für Magnete und 94 % der Hochleistungsmagnete aus China. Bisher brauchen 7 von 17 Elementen eine Ausfuhrlizenz. Schärfere Regeln vom Oktober 2025 sind nur bis zum 10. Januar ausgesetzt, über eine Verlängerung wird verhandelt.\n\nAuslöser ist der Export Controls Modernization Act. Er verbietet den Verkauf von Spitzenchips wie Nvidias Blackwell nach China und setzt Verbündete wie die Niederlande und Japan unter Druck, weniger Chipmaschinen zu liefern. In einer nächtlichen Nachricht an das „Wall Street Journal“ warnte Trump, das Gesetz werde „wahrscheinlich einen großen Handelskrieg“ auslösen, „und Schlimmeres“. Schützen solle man nur Blackwell und künftige Spitzenchips. Ein Veto hat er nicht angekündigt, er prüfe das Gesetz genau. Legt er es ein, reichten die Stimmen im Kongress laut „Axios“ wohl, um ihn zu überstimmen; offen ist, wann das ginge, denn der neue Kongress tritt erst am 3. Januar zusammen. Lässt Trump die Zehntagesfrist verstreichen, kann das Gesetz je nach Auslegung der Winterpause auch ohne Veto verfallen.\n\nEuropa steht dazwischen: ASML bereitet sich nach eigenen Angaben seit Anfang 2024 auf chinesische Beschränkungen vor, und die EU-Handelskammer in China warnt, Firmen drohten Strafen aus Washington oder Vergeltung aus Peking. An der Börse hatte es am Dienstag Nvidia (−4,6 %), Cadence (−14 %) und Synopsys (−11 %) getroffen, während der Förderer MP Materials um 14 % sprang.",
+        "text": "China prüft laut Reuters, die Ausfuhr Seltener Erden stark einzuschränken oder ganz zu verbieten, falls das US-Chipgesetz in Kraft tritt. Die Kontrollen könnten auch ausländische Chipmaschinen erfassen, in denen chinesische Seltene Erden stecken. Reuters beruft sich auf zwei Insider; ob Peking schon entschieden hat und welche Länder es träfe, ist offen. Der Hebel ist groß: 2024 kamen laut IEA 91 % der raffinierten Seltenen Erden für Magnete und 94 % der Hochleistungsmagnete aus China. Bisher brauchen 7 von 17 Elementen eine Ausfuhrlizenz. Schärfere Regeln vom Oktober 2025 sind nur bis zum 10. Januar ausgesetzt, über eine Verlängerung wird verhandelt.\n\nAuslöser ist der Export Controls Modernization Act. Er verbietet den Verkauf von Spitzenchips wie Nvidias Blackwell nach China und setzt Verbündete wie die Niederlande und Japan unter Druck, weniger Chipmaschinen zu liefern. In einer nächtlichen Nachricht an das „Wall Street Journal“ warnte Trump, das Gesetz werde „wahrscheinlich einen großen Handelskrieg“ auslösen, „und Schlimmeres“. Schützen solle man nur Blackwell und künftige Spitzenchips. Ein Veto hat er nicht angekündigt, er prüfe das Gesetz genau. Legt er es ein, reichten die Stimmen im Kongress laut „Axios“ wohl, um ihn zu überstimmen; offen ist, wann das ginge, denn der neue Kongress tritt erst am 3. Januar zusammen. Lässt Trump die Zehntagesfrist verstreichen, kann das Gesetz je nach Auslegung der Winterpause auch ohne Veto verfallen.\n\nEuropa steht dazwischen: ASML bereitet sich nach eigenen Angaben seit Anfang 2024 auf chinesische Beschränkungen vor, und die EU-Handelskammer in China warnt, Firmen drohten Strafen aus Washington oder Vergeltung aus Peking. An der Börse hatte es am Dienstag Nvidia (−4,6 %), Cadence (−14 %) und Synopsys (−11 %) getroffen, während der Förderer MP Materials um 14 % sprang. Am Mittwochabend lag Nvidia wieder 2,8 % im Plus, MP Materials gewann weitere 10 %.",
         "wirkung": [
           {
             "markt": "Nvidia",
@@ -8246,8 +8247,8 @@
       },
       {
         "tag": "Konflikte",
-        "titel": "17 Tote vor der Waffenruhe: Der Test beginnt heute um 22:01 Uhr",
-        "text": "Seit Dienstagabend hat Russland die Ukraine in mehreren Wellen angegriffen, laut Präsident Selenskyj mit 36 ballistischen Raketen, 40 Marschflugkörpern und anderen Raketen sowie mehr als 240 Drohnen. Mindestens 17 Menschen starben, je sieben in Kiew und Saporischschja und drei in Dnipro und Umgebung. In Kiew kamen fünf der Opfer erst bei Angriffen am Mittwoch bei Tageslicht ums Leben. Dort fielen auch Strom und in mehreren Stadtteilen Wärme und Wasser aus.\n\nHeute um 22:01 Uhr Berliner Zeit (0:01 Uhr Moskauer Zeit) soll die erste von drei Feiertagspausen beginnen, sie dauert 48 Stunden. Weitere sind zu Neujahr und zum orthodoxen Weihnachtsfest geplant. Kremlsprecher Peskow sagte, die Pause halte, wenn auch Kiew sich daran halte; zugleich kündigte er an, auf jeden Verstoß „sofort“ und massiv zu antworten. Kiew hofft außerdem auf die Rückkehr von 700 Gefangenen.\n\nDer Weg zu einem dauerhaften Frieden bleibt weit. Trumps Gesandter Jared Kushner verlangt laut „Politico“, dass sich zuerst Europa und Russland auf eine Sicherheitsordnung einigen; erst danach wollen die USA über Garantien für die Ukraine entscheiden. Die EU besteht auf der umgekehrten Reihenfolge: erst Waffenruhe, dann Gespräche. Peskow nannte eine Einigung mit Europa einen notwendigen Teil der Lösung, lehnt Europa als Vermittler aber ab.",
+        "titel": "19 Tote vor der Waffenruhe: Der Test beginnt heute um 22:01 Uhr",
+        "text": "Seit Dienstagabend hat Russland die Ukraine in mehreren Wellen angegriffen, laut Präsident Selenskyj mit 36 ballistischen Raketen, 40 Marschflugkörpern und anderen Raketen sowie mehr als 240 Drohnen. Laut Reuters starben mindestens 19 Menschen, davon neun in Saporischschja und drei in der Region Dnipropetrowsk; aus Kiew wurden sieben Tote gemeldet. In Kiew kamen fünf der Opfer erst bei Angriffen am Mittwoch bei Tageslicht ums Leben. Dort fielen auch Strom und in mehreren Stadtteilen Wärme und Wasser aus.\n\nHeute um 22:01 Uhr Berliner Zeit (0:01 Uhr Moskauer Zeit) soll die erste von drei Feiertagspausen beginnen, sie dauert 48 Stunden. Weitere sind zu Neujahr und zum orthodoxen Weihnachtsfest geplant. Kremlsprecher Peskow sagte, die Pause halte, wenn auch Kiew sich daran halte; zugleich kündigte er an, auf jeden Verstoß „sofort“ und massiv zu antworten. Kiew hofft außerdem auf die Rückkehr von 700 Gefangenen.\n\nDer Weg zu einem dauerhaften Frieden bleibt weit. Trumps Gesandter Jared Kushner verlangt laut „Politico“, dass sich zuerst Europa und Russland auf eine Sicherheitsordnung einigen; erst danach wollen die USA über Garantien für die Ukraine entscheiden. Die EU besteht auf der umgekehrten Reihenfolge: erst Waffenruhe, dann Gespräche. Peskow nannte eine Einigung mit Europa einen notwendigen Teil der Lösung, lehnt Europa als Vermittler aber ab.",
         "wirkung": [
           {
             "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
@@ -8265,14 +8266,14 @@
             "warum": "Ohne Aussicht auf einen dauerhaften Frieden dürfte der Effekt gering bleiben; die US-Daten sind heute wichtiger."
           }
         ],
-        "quelle": "AP",
-        "url": "https://abcnews.com/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296",
+        "quelle": "Reuters",
+        "url": "https://krro.com/2026/12/23/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire/",
         "zeit": "23.12."
       },
       {
         "tag": "Energie",
         "titel": "Trump vertagt die Iran-Entscheidung, wachsende US-Lager drücken Öl zusätzlich",
-        "text": "Nach zwei Stunden mit Israels Premier Eisenkot in Mar-a-Lago sagte Trump, es gebe „keinen unmittelbaren Plan“ für neue Angriffe auf Iran. Eine Entscheidung kündigt er für Januar an: Wenn Teheran nicht „praktisch kapituliert“, werde er handeln. Eisenkot sieht laut „Axios“ keine akute Bedrohung, die neue Schläge rechtfertigt.\n\nBrent lag am frühen Abend mit rund 91 $ gut 3 % im Minus, WTI fiel auf gut 81 $. Es wäre der erste Rückgang nach fünf Gewinntagen. Zusätzlichen Druck brachten die amtlichen US-Lagerdaten: Die Rohölvorräte stiegen um 0,8 Mio. Barrel auf 423,3 Mio., erwartet war ein Rückgang um 0,8 Mio. Auf See bleibt die Lage gefährlich: Irans Revolutionsgarden melden, in der Nacht seien drei Tanker in der Straße von Hormus auf Seeminen gelaufen und in Brand geraten. Unabhängig bestätigt ist das nicht; frühere Minen-Meldungen hatte das US-Militär bestritten. Der Irak schickt nach Drohnenangriffen auf mindestens sieben Tanker eine Delegation nach Teheran.\n\nAuch Gas wird billiger: TTF fiel am Nachmittag um gut 5 % auf rund 66 €/MWh, weil es mild bleibt und viel Flüssiggas ankommt. Die EU-Speicher sind mit 55,2 % aber ungewöhnlich leer, die deutschen sind nur zu rund 44 % gefüllt.",
+        "text": "Nach zwei Stunden mit Israels Premier Eisenkot in Mar-a-Lago sagte Trump, es gebe „keinen unmittelbaren Plan“ für neue Angriffe auf Iran. Eine Entscheidung kündigt er für Januar an: Wenn Teheran nicht „praktisch kapituliert“, werde er handeln. Eisenkot sieht laut „Axios“ keine akute Bedrohung, die neue Schläge rechtfertigt.\n\nBrent lag gegen 18 Uhr mit 91,17 $ knapp 3 % im Minus, WTI fiel um 3,2 % auf 81,61 $. Es wäre der erste Rückgang nach fünf Gewinntagen. Zusätzlichen Druck brachten die amtlichen US-Lagerdaten: Die Rohölvorräte stiegen um 0,8 Mio. Barrel auf 423,3 Mio., erwartet war ein Rückgang um 0,8 Mio. Barrel. Auch der stärkere Dollar belastet. Auf See bleibt die Lage gefährlich: Irans Revolutionsgarden melden, in der Nacht seien drei Tanker in der Straße von Hormus auf Seeminen gelaufen und in Brand geraten. Unabhängig bestätigt ist das nicht; frühere Minen-Meldungen hatte das US-Militär bestritten. Der Irak schickt nach Drohnenangriffen auf mindestens sieben Tanker eine Delegation nach Teheran.\n\nAuch Gas wird billiger: TTF fiel am Nachmittag um gut 5 % auf rund 66 €/MWh, weil es mild bleibt und viel Flüssiggas ankommt. Die EU-Speicher sind mit 55,2 % aber ungewöhnlich leer, die deutschen sind nur zu rund 44 % gefüllt.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -8302,7 +8303,7 @@
       {
         "tag": "Märkte",
         "titel": "Dax schließt bei 26.306 Punkten: fünf Gewinntage, noch 700 Punkte bis zum Rekord",
-        "text": "Der Dax ging mit einem Plus von 1,4 % bei 26.306 Punkten in die Weihnachtspause. In fünf Gewinntagen hat er 6,2 % oder gut 1.500 Punkte aufgeholt, zum Rekordhoch von Mitte November fehlen noch knapp 700 Punkte. Gefragt waren vor allem Bank-, Bau- und Autowerte. Rheinmetall führte den Dax mit 3,6 % an, liegt im Jahresverlauf aber noch rund 47 % im Minus. Der MDax gewann 1,3 %, der Euro Stoxx 50 rund 1,1 %. Weiter geht es in Frankfurt am Montag, 28. Dezember.\n\nNew York erholt sich nur zaghaft vom Kursrutsch der Chipwerte am Dienstag: Gegen 17:50 Uhr lagen S&P 500 (7.330 Punkte) und Dow (49.866) jeweils 0,2 % im Plus, der Nasdaq 100 stieg um 0,5 % auf 27.654. Der Handel ist ruhig, denn an Heiligabend schließt die Wall Street früher und am 25. Dezember ganz.\n\nIn Asien war das Bild gemischt: Der Nikkei verlor 1,3 %, Hongkong gewann 1,6 %. Bitcoin notiert bei rund 46.800 $. Die zehnjährige US-Rendite liegt bei 5,04 %, der Euro bei rund 1,067 $.",
+        "text": "Der Dax ging mit einem Plus von 1,4 % bei 26.306 Punkten in die Weihnachtspause. In fünf Gewinntagen hat er 6,2 % oder gut 1.500 Punkte aufgeholt, zum Rekordhoch von Mitte November fehlen noch knapp 700 Punkte. Gefragt waren vor allem Bank-, Bau- und Autowerte. Rheinmetall führte den Dax mit 3,6 % an, liegt im Jahresverlauf aber noch rund 47 % im Minus. Der MDax gewann 1,3 %, der Euro Stoxx 50 rund 1,1 %. Weiter geht es in Frankfurt am Montag, 28. Dezember.\n\nNew York macht einen Teil des Kursrutsches vom Dienstag wett: Der Dow stieg am Abend um 0,5 % auf 50.043 Punkte und damit erstmals seit knapp zwei Wochen wieder über 50.000. Der S&P 500 gewann 0,5 % auf 7.357, der Nasdaq 100 0,9 % auf 27.769 Punkte (Stand 19:55 Uhr). Chip- und KI-Werte führen die Erholung an: Nvidia legte 2,8 % zu, Anthropic 10,2 %, der Seltene-Erden-Förderer MP Materials ebenfalls 10,2 %. An Heiligabend schließt die Wall Street früher, am 25. Dezember bleibt sie zu.\n\nIn Asien war das Bild gemischt: Der Nikkei verlor 1,3 %, Hongkong gewann 1,6 %. Bitcoin notiert bei rund 46.800 $. Die zehnjährige US-Rendite liegt bei 5,04 %, der Euro bei rund 1,067 $.",
         "wirkung": [
           {
             "markt": "DAX",
@@ -8397,9 +8398,9 @@
     ]
   },
   "energie": {
-    "stand": "23.12. 18:07",
+    "stand": "23.12. 20:06",
     "oel": {
-      "lage": "Brent (Februar) lag am Mittwoch gegen 17:40 Uhr mit rund 91 $ gut 3 % im Minus, weil Trump keinen unmittelbaren Plan für neue Angriffe auf Iran hat; zuvor war der Preis fünf Handelstage in Folge gestiegen. Die US-Rohölvorräte stiegen laut EIA überraschend um 0,8 Mio. auf 423,3 Mio. Barrel (erwartet −0,8 Mio.), während unbestätigte iranische Meldungen über drei Minentreffer in Hormus die Risikoprämie stützen.",
+      "lage": "Brent (Februar) lag am Mittwoch gegen 18 Uhr mit 91,17 $ knapp 3 % im Minus, weil Trump keinen unmittelbaren Plan für neue Angriffe auf Iran hat; zuvor war der Preis fünf Handelstage in Folge gestiegen. Die US-Rohölvorräte stiegen laut EIA überraschend um 0,8 Mio. auf 423,3 Mio. Barrel (erwartet −0,8 Mio.), während unbestätigte iranische Meldungen über drei Minentreffer in Hormus die Risikoprämie stützen.",
       "foerderung": [
         {
           "land": "USA",
