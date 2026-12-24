@@ -1,11 +1,25 @@
 {
-  "aktualisiert": "24.12.2026, 18:12 Uhr",
+  "aktualisiert": "24.12.2026, 20:05 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
         "tag": "Handel",
+        "titel": "Trump will das Chipgesetz unterschreiben: „Es kann viele Probleme verursachen, aber ich werde es unterschreiben“",
+        "warum": "Damit dürften schärfere Regeln für den Export von KI-Chips und Chipmaschinen nach China kommen. Peking hat mit „entschlossenen Gegenmaßnahmen“ gedroht und prüft laut Reuters ein Exportverbot für Seltene Erden.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+        "zeit": "24.12., 19:32",
+        "medien": [
+          "CBS News",
+          "NBC News",
+          "Reuters",
+          "The Hill"
+        ]
+      },
+      {
+        "tag": "Handel",
         "titel": "USA und China verlängern ihren Handelsfrieden um sechs Monate bis zum 10. Juli 2027",
-        "warum": "Höhere Zölle und schärfere chinesische Exportkontrollen für Seltene Erden bleiben ausgesetzt. Peking hat die Verlängerung am Donnerstag bestätigt; der Streit um das US-Chipgesetz ist damit nicht gelöst.",
+        "warum": "Höhere Zölle und schärfere chinesische Exportkontrollen für Seltene Erden bleiben ausgesetzt. Exportkontrollen deckt die Verlängerung laut einem US-Regierungsvertreter nicht ab, das Chipgesetz wird damit zur Belastungsprobe.",
         "quelle": "Handelsblatt",
         "url": "https://www.handelsblatt.com/politik/international/zollstreit-handelsstreit-pause-zwischen-usa-und-china-bis-juli-2027-verlaengert/100280069.html",
         "zeit": "23.12., 23:45",
@@ -19,16 +33,15 @@
       },
       {
         "tag": "Börsen",
-        "titel": "Wall Street legt vor der Weihnachtspause zu: Dow plus 0,8 % auf rund 50.500 Punkte, Seltene-Erden-Aktien fallen",
-        "warum": "Der verlängerte Handelsfrieden mit China stützt die großen Tech-Werte, nimmt aber den US-Förderern Seltener Erden die Knappheitsfantasie: MP Materials verlor zeitweise 7,1 %. Der Handel endet heute schon um 19 Uhr.",
+        "titel": "Wall Street schließt vor Weihnachten im Plus: Dow 50.539 Punkte (+0,9 %), S&P 500 7.431 (+0,7 %)",
+        "warum": "Auf Wochensicht gewann der S&P 500 1,8 %. Der Umsatz war mit 10,4 Mrd. Aktien dünn, und Trumps Zusage zum Chipgesetz wurde erst rund um den Handelsschluss bekannt; die Reaktion darauf steht also noch aus.",
         "quelle": "Reuters",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jumps-400-points-wall-160424751.html",
-        "zeit": "24.12., 17:04",
+        "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
+        "zeit": "24.12., 19:50",
         "medien": [
           "Reuters",
-          "New York Post",
           "AP",
-          "dpa-AFX"
+          "CNBC"
         ]
       },
       {
@@ -94,19 +107,6 @@
           "Bloomberg",
           "Financial Times",
           "Nikkei Asia"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "Drohnen treffen drei weitere Tanker vor Basra – widersprüchliche Angaben, ob Iraks Ölexporte stocken",
-        "warum": "Eine Sicherheitsquelle sagte Al Jazeera, der Irak habe am Mittwoch kein Öl ausführen können; das Ölministerium meldet dagegen unveränderte Exporte. Ein echter Ausfall würde den Ölpreis rasch wieder steigen lassen.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
-        "zeit": "23.12.",
-        "medien": [
-          "Al Jazeera",
-          "Reuters",
-          "TASS"
         ]
       }
     ],
@@ -223,7 +223,7 @@
             {
               "name": "Nvidia",
               "symbol": "NASDAQ:NVDA",
-              "grund": "Holte am Mittwoch mit +4,4 % fast den ganzen Vortagesverlust auf; bis 1. Januar muss Trump über das Chipgesetz entscheiden."
+              "grund": "Plus 0,7 % am Donnerstag; Trump kündigte am selben Tag an, das Chipgesetz zu unterschreiben, das Exporte nach China weiter beschränkt."
             },
             {
               "name": "Anthropic",
@@ -264,7 +264,7 @@
             {
               "name": "ASML",
               "symbol": "NASDAQ:ASML",
-              "grund": "Das US-Chipgesetz würde Verkauf und Wartung älterer Maschinen in China erschweren; Trumps Frist läuft am 1. Januar ab."
+              "grund": "Das US-Chipgesetz würde Verkauf und Wartung älterer Maschinen in China erschweren; Trump will es nun unterschreiben."
             },
             {
               "name": "Shell",
@@ -855,7 +855,7 @@
           "ziel": "Intel (KI-Chip Crescent Island)",
           "volumen": "über 20 Mrd. $ (möglich)",
           "konditionen": "Kaufzusagen für mehr als 2 Mio. KI-Chips zu 8.000 bis 11.000 $ je Stück, laut Reuters-Insidern aber noch keine festen Bestellungen. Massenproduktion ab dem zweiten Quartal 2027 geplant.",
-          "wirkung": "Intel könnte Nvidias ausgesetztes China-Geschäft teilweise übernehmen; ob das Chipgesetz die Exporte träfe, falls Trump unterschreibt, ist offen.",
+          "wirkung": "Intel könnte Nvidias ausgesetztes China-Geschäft teilweise übernehmen; ob das Chipgesetz, das Trump unterschreiben will, diese Exporte träfe, ist offen.",
           "aktien": [
             {
               "name": "Intel",
@@ -1042,6 +1042,20 @@
     ],
     "usa": [
       {
+        "tag": "Kongress",
+        "titel": "Trump will das Chipgesetz unterschreiben: „Es kann viele Probleme verursachen, aber ich werde es unterschreiben“",
+        "warum": "Damit dürften schärfere Regeln für den Export von KI-Chips und Chipmaschinen nach China kommen. Peking hat mit „entschlossenen Gegenmaßnahmen“ gedroht und prüft laut Reuters ein Exportverbot für Seltene Erden.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+        "zeit": "24.12., 19:32",
+        "medien": [
+          "CBS News",
+          "NBC News",
+          "Reuters",
+          "The Hill"
+        ]
+      },
+      {
         "tag": "Kuba",
         "titel": "„Wall Street Journal“: Trump lässt Angriffe auf Kuba prüfen, bis hin zur Tötung oder Festnahme der Führung – Berater mahnen zur Vorsicht",
         "warum": "Die Gespräche sind laut Bericht in einem frühen Stadium, entschieden ist nichts. Auch Außenminister Rubio bremst; der republikanische Senator Moran verlangt vorab die Zustimmung des Kongresses.",
@@ -1077,19 +1091,6 @@
         "medien": [
           "The Pioneer",
           "ANI"
-        ]
-      },
-      {
-        "tag": "Kongress",
-        "titel": "Chipgesetz: Trump muss bis zum 1. Januar entscheiden – Handelsfrieden mit China erhöht den Druck",
-        "warum": "Das Gesetz ging am 21. Dezember an ihn und könnte die Vereinbarung mit Peking belasten; China hat für den Fall des Inkrafttretens Gegenmaßnahmen angekündigt.",
-        "quelle": "investingLive",
-        "url": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/",
-        "zeit": "23.12., 23:08",
-        "medien": [
-          "investingLive",
-          "Newsweek",
-          "CNN"
         ]
       },
       {
@@ -1192,7 +1193,7 @@
       },
       {
         "datum": "01.01.",
-        "was": "USA: Frist für Trumps Entscheidung über das Chipgesetz (Export Controls Modernization Act)",
+        "was": "USA: Fristende für Trumps Unterschrift unter das Chipgesetz (Export Controls Modernization Act), er hat sie angekündigt",
         "art": "Gesetz"
       },
       {
@@ -1561,6 +1562,20 @@
     ],
     "recht_usa": [
       {
+        "tag": "Kongress",
+        "titel": "Trump will das Chipgesetz unterschreiben: „Es kann viele Probleme verursachen, aber ich werde es unterschreiben“",
+        "warum": "Damit dürften schärfere Regeln für den Export von KI-Chips und Chipmaschinen nach China kommen. Peking hat mit „entschlossenen Gegenmaßnahmen“ gedroht und prüft laut Reuters ein Exportverbot für Seltene Erden.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+        "zeit": "24.12., 19:32",
+        "medien": [
+          "CBS News",
+          "NBC News",
+          "Reuters",
+          "The Hill"
+        ]
+      },
+      {
         "tag": "Bundesgericht",
         "titel": "Bundesrichter stoppt vorläufig die Ausweisung von mehr als 4.400 somalischen Flüchtlingen",
         "warum": "Die Anordnung gilt mindestens bis zum 8. Januar. Außenminister Rubio stützt die Ausweisung auf eine selten genutzte Klausel; die Kläger halten es für verfassungswidrig, eine ganze Nationalität ohne Einzelprüfung auszuweisen.",
@@ -1597,19 +1612,6 @@
           "CNBC",
           "Washington Post",
           "The Hill"
-        ]
-      },
-      {
-        "tag": "Kongress",
-        "titel": "Chipgesetz: Trump muss bis zum 1. Januar entscheiden – Handelsfrieden mit China erhöht den Druck",
-        "warum": "Das Gesetz ging am 21. Dezember an ihn und könnte die Vereinbarung mit Peking belasten; China hat für den Fall des Inkrafttretens Gegenmaßnahmen angekündigt.",
-        "quelle": "investingLive",
-        "url": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/",
-        "zeit": "23.12., 23:08",
-        "medien": [
-          "investingLive",
-          "Newsweek",
-          "CNN"
         ]
       }
     ]
@@ -4220,8 +4222,21 @@
   },
   "mehr": {
     "schlagzeilen": {
-      "lage": "Der verlängerte Handelsfrieden zwischen den USA und China gibt den Börsen vor den Feiertagen Rückenwind. Offen bleibt, ob Trump das Chipgesetz bis zum 1. Januar unterschreibt. Gehandelt wird heute nur verkürzt, in Frankfurt gar nicht.",
+      "lage": "Der verlängerte Handelsfrieden zwischen den USA und China gibt den Börsen vor den Feiertagen Rückenwind. Trump will aber das Chipgesetz unterschreiben, China droht mit Gegenmaßnahmen. New York und Frankfurt handeln erst am Montag wieder.",
       "meldungen": [
+        {
+          "tag": "Öl",
+          "titel": "Drohnen treffen drei weitere Tanker vor Basra – widersprüchliche Angaben, ob Iraks Ölexporte stocken",
+          "warum": "Eine Sicherheitsquelle sagte Al Jazeera, der Irak habe am Mittwoch kein Öl ausführen können; das Ölministerium meldet dagegen unveränderte Exporte. Ein echter Ausfall würde den Ölpreis rasch wieder steigen lassen.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+          "zeit": "23.12.",
+          "medien": [
+            "Al Jazeera",
+            "Reuters",
+            "TASS"
+          ]
+        },
         {
           "tag": "Öl",
           "titel": "Brent schließt 3,5 % tiefer bei 90,65 $ – Trumps Absage an schnelle Iran-Angriffe wiegt schwerer als neue Tankertreffer",
@@ -4304,18 +4319,6 @@
           "medien": [
             "dpa",
             "finanzen.net"
-          ]
-        },
-        {
-          "tag": "Konjunktur",
-          "titel": "US-Neubauverkäufe brechen um 11,1 % ein – tiefster Stand seit September 2022",
-          "warum": "Mit 562.000 (Jahresrate) lagen sie weit unter den erwarteten 650.000; das Angebot reicht nun 10,1 Monate. Der Häusermarkt spürt die hohen Zinsen am stärksten.",
-          "quelle": "Reuters",
-          "url": "https://whtc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november/",
-          "zeit": "23.12., 16:51",
-          "medien": [
-            "Reuters",
-            "Bloomberg"
           ]
         }
       ]
@@ -5124,7 +5127,7 @@
       ]
     },
     "usa": {
-      "lage": "Trump hat den Handelsfrieden mit China verlängert und das Agrargesetz unterschrieben; über das Chipgesetz muss er bis zum 1. Januar entscheiden. Ab 3. Januar kontrollieren die Demokraten beide Kammern.",
+      "lage": "Trump hat den Handelsfrieden mit China verlängert und das Agrargesetz unterschrieben; auch das Chipgesetz will er trotz Bedenken unterschreiben. Ab 3. Januar kontrollieren die Demokraten beide Kammern.",
       "meldungen": [
         {
           "tag": "Kuba",
@@ -5333,8 +5336,22 @@
       ]
     },
     "termine": {
-      "lage": "Bis Freitagabend gilt die Weihnachts-Waffenruhe in der Ukraine. Bis 1. Januar entscheidet Trump über das Chipgesetz, am 3. Januar tritt der neue US-Kongress zusammen, am 4. Januar wollen Linke, SPD und Grüne in Berlin ihren Koalitionsvertrag vorstellen, am 16./17. Januar folgt der SPD-Parteitag.",
+      "lage": "Bis Freitagabend gilt die Weihnachts-Waffenruhe in der Ukraine. Bis 1. Januar läuft die Frist für das Chipgesetz, das Trump unterschreiben will, am 3. Januar tritt der neue US-Kongress zusammen, am 4. Januar wollen Linke, SPD und Grüne in Berlin ihren Koalitionsvertrag vorstellen, am 16./17. Januar folgt der SPD-Parteitag.",
       "meldungen": [
+        {
+          "tag": "Kongress",
+          "titel": "Trump will das Chipgesetz unterschreiben: „Es kann viele Probleme verursachen, aber ich werde es unterschreiben“",
+          "warum": "Damit dürften schärfere Regeln für den Export von KI-Chips und Chipmaschinen nach China kommen. Peking hat mit „entschlossenen Gegenmaßnahmen“ gedroht und prüft laut Reuters ein Exportverbot für Seltene Erden.",
+          "quelle": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+          "zeit": "24.12., 19:32",
+          "medien": [
+            "CBS News",
+            "NBC News",
+            "Reuters",
+            "The Hill"
+          ]
+        },
         {
           "tag": "Ukraine",
           "titel": "Selenskyj ist bereit, die Waffenruhe über den 8. Januar hinaus zu verlängern",
@@ -5346,19 +5363,6 @@
             "Reuters",
             "Axios",
             "Arab News"
-          ]
-        },
-        {
-          "tag": "Kongress",
-          "titel": "Chipgesetz: Trump muss bis zum 1. Januar entscheiden – Handelsfrieden mit China erhöht den Druck",
-          "warum": "Das Gesetz ging am 21. Dezember an ihn und könnte die Vereinbarung mit Peking belasten; China hat für den Fall des Inkrafttretens Gegenmaßnahmen angekündigt.",
-          "quelle": "investingLive",
-          "url": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/",
-          "zeit": "23.12., 23:08",
-          "medien": [
-            "investingLive",
-            "Newsweek",
-            "CNN"
           ]
         },
         {
@@ -5439,7 +5443,7 @@
       ]
     },
     "recht": {
-      "lage": "In den USA muss Trump bis zum 1. Januar über das Chipgesetz entscheiden, die Lebensmittelhilfe verschärft er per Dekret. Der Supreme Court hat neue Grundsatzfälle angenommen. In Deutschland rücken KI-Training und Metas Datensammlung vor die obersten Richter.",
+      "lage": "In den USA will Trump das Chipgesetz unterschreiben, die Lebensmittelhilfe verschärft er per Dekret. Der Supreme Court hat neue Grundsatzfälle angenommen. In Deutschland rücken KI-Training und Metas Datensammlung vor die obersten Richter.",
       "meldungen": [
         {
           "tag": "Bundesgericht",
@@ -7208,7 +7212,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 24.12., 18:12 Uhr",
+    "stand": "Stand 24.12., 20:05 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -8211,25 +8215,25 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, libanesisches Gesundheitsministerium, Houthi-Behörden laut AFP/Reuters, UN-Angaben zu Kuba laut Al Jazeera; UN News 7.12.; Stand 24.12.2026"
   },
   "briefing": {
-    "stand": "24.12., 18:12 Uhr",
+    "stand": "24.12., 20:05 Uhr",
     "saetze": [
+      {
+        "tag": "Politik",
+        "text": "Trump will das Chipgesetz trotz eigener Bedenken unterschreiben, „bald“, wie er NBC News sagte. Es verschärft den Export von KI-Chips und Chipmaschinen nach China; Peking droht mit Gegenmaßnahmen und prüft laut Reuters ein Exportverbot für Seltene Erden.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+      },
+      {
+        "tag": "Märkte",
+        "text": "Die Wall Street geht mit Gewinnen in die Weihnachtspause: Der Dow schloss 0,9 % höher bei 50.539 Punkten, der S&P 500 gewann 0,7 % auf 7.431 und damit 1,8 % in der Woche. Um 00:30 Uhr folgen Tokios Verbraucherpreise (Kernrate erwartet 3,2 % nach 2,9 %); New York handelt erst am Montag wieder.",
+        "quelle": "Reuters",
+        "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+      },
       {
         "tag": "Konflikte",
         "text": "Die Weihnachts-Waffenruhe hält weitgehend: Selenskyj nennt die meisten Frontabschnitte „ruhig“, meldet aber Tote durch Artillerie und Drohnen. Sie endet morgen um 22:01 Uhr, eine Verlängerung ist für den Kreml bisher kein Thema.",
         "quelle": "dpa-AFX",
         "url": "https://www.onvista.de/news/2026/12-24-roundup-selenskyj-will-verlaengerung-der-waffenruhe-kreml-bremst-0-10-26596787"
-      },
-      {
-        "tag": "Märkte",
-        "text": "Die Wall Street legt vor der Weihnachtspause zu: Der Dow stand gegen 17 Uhr 0,8 % höher bei rund 50.500 Punkten, der S&P 500 gewann 0,7 %. Treiber ist der bis 10. Juli 2027 verlängerte Handelsfrieden mit China. Handelsschluss ist um 19 Uhr; um 00:30 Uhr folgen Tokios Verbraucherpreise (Kernrate erwartet 3,2 % nach 2,9 %).",
-        "quelle": "Reuters",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jumps-400-points-wall-160424751.html"
-      },
-      {
-        "tag": "Jemen",
-        "text": "Die Houthis erobern den höchsten Gipfel über Taiz und melden Angriffe auf drei saudische Energieanlagen, darunter Yanbu, den wichtigsten Ölhafen am Roten Meer. In Taiz sind laut UN rund eine Million Menschen eingeschlossen.",
-        "quelle": "The New Arab",
-        "url": "https://www.newarab.com/news/yemens-houthis-seize-key-peak-overlooking-taiz"
       },
       {
         "tag": "Unternehmen",
@@ -8239,12 +8243,72 @@
       },
       {
         "tag": "Energie",
-        "text": "Europas Gaspreis fiel zeitweise um 3,8 % auf rund 64 €/MWh, den tiefsten Stand seit August, obwohl die EU-Speicher nur zu 55 % gefüllt sind. Auch Öl gibt nach (Brent März unter 88 $), trotz eines weiteren Treffers auf ein Schiff vor Oman mit zwei vermissten Seeleuten.",
+        "text": "Europas Gaspreis fiel zeitweise um 3,8 % auf rund 64 €/MWh, den tiefsten Stand seit August, obwohl die EU-Speicher nur zu 55 % gefüllt sind. Auch Öl gab leicht nach, obwohl vor Oman erneut ein Schiff getroffen wurde und die Houthis Angriffe auf den saudischen Ölhafen Yanbu melden.",
         "quelle": "Bloomberg",
         "url": "https://www.energyconnects.com/news/utilities/2026/december/european-gas-set-for-longest-run-of-weekly-declines-since-2023/"
       }
     ],
     "details": [
+      {
+        "tag": "Politik",
+        "titel": "Trump will das Chipgesetz unterschreiben: Der Handelsfrieden mit China steht vor der ersten Probe",
+        "text": "Donald Trump hat sich festgelegt: „Ich glaube, es ist ein Gesetz, das viele Probleme verursachen kann, aber ich werde es unterschreiben“, sagte er NBC News am Donnerstag am Telefon. Das solle „bald“ geschehen, sobald es ihm vorliege; einen Termin nannte das Weiße Haus nicht. Noch am Dienstag hatte er vor einem „großen Handelskrieg“ gewarnt. Beide Kammern hatten den Export Controls Modernization Act laut Reuters einstimmig verabschiedet, ein Veto hätte der Kongress also wohl überstimmt.\n\nDas Gesetz gibt dem Kongress mehr Mitsprache beim Export von Spitzenchips, verpflichtet Firmen, ihre Chips gegen Schmuggel nachzuverfolgen, und verlangt von Verbündeten wie den Niederlanden und Japan strengere Grenzen für Chipmaschinen. Chinas Außenministerium kündigte „entschlossene Gegenmaßnahmen“ an. Laut Reuters prüft Peking weitreichende Exportbeschränkungen für Seltene Erden bis hin zu einem Verbot.\n\nErst am Mittwoch hatten beide Seiten ihre Handelspause bis zum 10. Juli 2027 verlängert. Exportkontrollen deckt diese laut einem US-Regierungsvertreter aber nicht ab. Für Europa ist das heikel: Autobauer und Maschinenbauer hängen an chinesischen Magneten, ASML am China-Geschäft. Die Börsen konnten kaum noch reagieren, weil Trumps Aussage erst rund um den verkürzten Handelsschluss in New York bekannt wurde.",
+        "wirkung": [
+          {
+            "markt": "Chipwerte (Nvidia, AMD, Broadcom)",
+            "richtung": "unsicher",
+            "warum": "Das Gesetz engt das China-Geschäft ein. Fällt Pekings Antwort hart aus: Druck am Montag. Bleibt sie maßvoll: Vieles war nach der einstimmigen Abstimmung schon erwartet."
+          },
+          {
+            "markt": "ASML",
+            "richtung": "faellt",
+            "warum": "Verbündete sollen Lieferungen von Chipmaschinen nach China stärker begrenzen; das trifft ASML direkt."
+          },
+          {
+            "markt": "Förderer Seltener Erden (MP Materials, Lynas)",
+            "richtung": "unsicher",
+            "warum": "Am Donnerstag fielen die Kurse wegen des Handelsfriedens. Verhängt China nun ein Exportverbot: Knappheit treibt sie wieder. Bleibt es aus: weiter Druck."
+          },
+          {
+            "markt": "DAX-Exporteure",
+            "richtung": "unsicher",
+            "warum": "Der Handelsfrieden hilft, ein Stopp bei Seltenen Erden würde Auto- und Maschinenbauer aber hart treffen. Frankfurt handelt erst am Montag wieder."
+          }
+        ],
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+        "zeit": "24.12., 19:32"
+      },
+      {
+        "tag": "Märkte",
+        "titel": "Dow schließt bei 50.539, Dax in der Weihnachtspause: Der Handelsfrieden trägt die Kurse",
+        "text": "Die Wall Street geht mit Gewinnen in die Feiertage. Der Dow schloss 0,86 % höher bei 50.539 Punkten, der S&P 500 gewann 0,71 % auf 7.431 und der Nasdaq Composite 0,63 % auf 25.187. Vorn lagen Meta und Alphabet, Nvidia legte 0,7 % zu, Förderer Seltener Erden gaben nach. Der Angstindex VIX fiel zeitweise auf den tiefsten Stand seit mehr als zwei Monaten. In der Woche gewann der S&P 500 1,8 %, der Chipindex SOX verlor dagegen 4,4 %. Trumps Zusage, das Chipgesetz zu unterschreiben, wurde erst rund um den Handelsschluss um 19 Uhr bekannt.\n\nIn Asien half der Handelsfrieden ebenfalls: Taiwan gewann 2,1 %, der Nikkei schloss 0,8 % höher bei 60.615 Punkten. In London schloss der FTSE 100 um 0,4 % höher bei 10.946 Punkten, der sechste Gewinntag in Folge. Der Dax war am Mittwoch mit 26.306 Punkten in die Pause gegangen und handelt erst am Montag wieder. Am Freitag ruht der Handel fast überall. Bei so dünnen Umsätzen können einzelne Nachrichten die Kurse stärker bewegen als sonst.\n\nUm 00:30 Uhr kommen die Verbraucherpreise für Tokio; die Kernrate dürfte von 2,9 auf 3,2 % steigen. Am Freitag soll zudem das Kabinett in Tokio den Rekordhaushalt von 151,7 Bio. ¥ beschließen.",
+        "wirkung": [
+          {
+            "markt": "S&P 500",
+            "richtung": "unsicher",
+            "warum": "Antwortet China hart auf das Chipgesetz: Druck auf die Tech-Werte am Montag. Bleibt es ruhig: Der Handelsfrieden stützt weiter."
+          },
+          {
+            "markt": "DAX",
+            "richtung": "unsicher",
+            "warum": "Hält die gute Stimmung bis Montag, rückt das Rekordhoch näher. Nach 6 % Plus in fünf Tagen und mit neuem Streit um das Chipgesetz sind aber auch Gewinnmitnahmen denkbar."
+          },
+          {
+            "markt": "Yen",
+            "richtung": "unsicher",
+            "warum": "Liegt die Tokio-Rate über 3,2 %: Der Yen gewinnt, weil eine BoJ-Erhöhung näher rückt. Darunter: Der Dollar bleibt nahe 162 Yen."
+          },
+          {
+            "markt": "Japanische Staatsanleihen",
+            "richtung": "seitwaerts",
+            "warum": "Die begrenzten neuen Schulden beruhigen, der steigende Schuldendienst bleibt ein Risiko."
+          }
+        ],
+        "quelle": "Reuters",
+        "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
+        "zeit": "24.12., 19:50"
+      },
       {
         "tag": "Konflikte",
         "titel": "Waffenruhe hält weitgehend, aber mit Toten an der Front: Der Kreml bremst bei der Verlängerung",
@@ -8271,66 +8335,6 @@
         "zeit": "24.12., 15:33"
       },
       {
-        "tag": "Märkte",
-        "titel": "Dow bei rund 50.500, Dax in der Weihnachtspause: Der Handelsfrieden trägt die Kurse",
-        "text": "Die Wall Street baut ihre Gewinne vor den Feiertagen aus. Der Dow lag gegen 17 Uhr 0,8 % höher bei rund 50.500 Punkten, der S&P 500 gewann 0,7 % und steht so hoch wie seit dem 3. Dezember nicht mehr. Meta stieg um 1,3 %, Alphabet um 0,9 %, dazu halfen Bitcoin-Werte wie Strategy und Coinbase. Der Angstindex VIX fiel mit 15,3 auf den tiefsten Stand seit mehr als zwei Monaten. Förderer Seltener Erden gaben dagegen nach. Der S&P 500 steuert auf die zweite Gewinnwoche in Folge zu; Handelsschluss ist heute schon um 19 Uhr.\n\nIn Asien half der Handelsfrieden ebenfalls: Taiwan gewann 2,1 %, der Nikkei schloss 0,8 % höher bei 60.615 Punkten. In London schloss der FTSE 100 um 0,4 % höher bei 10.946 Punkten, der sechste Gewinntag in Folge. Der Dax war am Mittwoch mit 26.306 Punkten in die Pause gegangen und handelt erst am Montag wieder. Am Freitag ruht der Handel fast überall. Bei so dünnen Umsätzen können einzelne Nachrichten die Kurse stärker bewegen als sonst.\n\nUm 00:30 Uhr kommen die Verbraucherpreise für Tokio; die Kernrate dürfte von 2,9 auf 3,2 % steigen. Am Freitag soll zudem das Kabinett in Tokio den Rekordhaushalt von 151,7 Bio. ¥ beschließen.",
-        "wirkung": [
-          {
-            "markt": "S&P 500",
-            "richtung": "seitwaerts",
-            "warum": "Der Handelsfrieden stützt, hohe Zinsen bremsen; vor den Feiertagen dürfte wenig passieren."
-          },
-          {
-            "markt": "DAX",
-            "richtung": "unsicher",
-            "warum": "Hält die gute Stimmung bis Montag, rückt das Rekordhoch näher. Nach 6 % Plus in fünf Tagen sind aber auch Gewinnmitnahmen denkbar."
-          },
-          {
-            "markt": "Yen",
-            "richtung": "unsicher",
-            "warum": "Liegt die Tokio-Rate über 3,2 %: Der Yen gewinnt, weil eine BoJ-Erhöhung näher rückt. Darunter: Der Dollar bleibt nahe 162 Yen."
-          },
-          {
-            "markt": "Japanische Staatsanleihen",
-            "richtung": "seitwaerts",
-            "warum": "Die begrenzten neuen Schulden beruhigen, der steigende Schuldendienst bleibt ein Risiko."
-          }
-        ],
-        "quelle": "Reuters",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jumps-400-points-wall-160424751.html",
-        "zeit": "24.12., 17:04"
-      },
-      {
-        "tag": "Politik",
-        "titel": "Sechs Monate Ruhe im Zollstreit, aber das Chipgesetz bleibt die Sollbruchstelle",
-        "text": "Washington und Peking verlängern die Handelspause aus dem Busan-Abkommen von 2025 vom 10. Januar auf den 10. Juli 2027. Das teilten US-Finanzminister Scott Bessent und der Handelsbeauftragte Jamieson Greer am Mittwoch mit. Ausgesetzt bleiben damit höhere Zölle auf Waren des jeweils anderen Landes und die Ausweitung der chinesischen Exportkontrollen auf Seltene Erden. Chinas Handelsministerium bestätigte die Verlängerung am Donnerstag und will die Gespräche fortsetzen.\n\nUngelöst ist der Streit um Chips. Der Export Controls Modernization Act würde den Verkauf von Spitzenchips nach China weiter beschränken und Verbündete drängen, weniger Chipmaschinen zu liefern. Trump muss bis zum 1. Januar entscheiden. Er hat vor einem „großen Handelskrieg“ gewarnt, ein Veto aber nicht angekündigt. Laut CNN wird das Gesetz mit oder ohne seine Unterschrift fast sicher in Kraft treten, weil der Kongress ein Veto überstimmen könnte. Laut Reuters prüft China für diesen Fall ein Exportverbot für Seltene Erden.\n\nFür Europa ist die Pause eine Atempause: Autobauer und Maschinenbauer hängen an chinesischen Magneten, ASML am China-Geschäft. Die EU-Kommission kritisiert das Chipgesetz, weil es auch europäische Firmen treffen würde.",
-        "wirkung": [
-          {
-            "markt": "Chipwerte (Nvidia, TSMC)",
-            "richtung": "unsicher",
-            "warum": "Der Handelsfrieden hilft. Tritt das Chipgesetz in Kraft: neuer Druck auf das China-Geschäft. Bleibt es aus: weitere Erleichterung."
-          },
-          {
-            "markt": "Förderer Seltener Erden (MP Materials, Lynas)",
-            "richtung": "faellt",
-            "warum": "Mit der Verlängerung sinkt die Wahrscheinlichkeit eines chinesischen Exportstopps; MP Materials verlor am Donnerstag zeitweise 7,1 %, USA Rare Earth 7,3 %."
-          },
-          {
-            "markt": "DAX-Exporteure",
-            "richtung": "steigt",
-            "warum": "Weniger Risiko bei Zöllen und Magneten ist gut für Auto- und Maschinenbauer; reagieren kann Frankfurt aber erst am Montag."
-          },
-          {
-            "markt": "ASML",
-            "richtung": "unsicher",
-            "warum": "Alles hängt an Trumps Entscheidung: Kommt das Gesetz, wird die Wartung älterer Maschinen in China schwieriger."
-          }
-        ],
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/international/zollstreit-handelsstreit-pause-zwischen-usa-und-china-bis-juli-2027-verlaengert/100280069.html",
-        "zeit": "23.12., 23:45"
-      },
-      {
         "tag": "Unternehmen",
         "titel": "Imperial Brands will dem Tabakgebot zustimmen, und in Japan sucht Nissan einen Retter",
         "text": "Der Verwaltungsrat von Imperial Brands ist nach vier Absagen bereit, das Gebot von Altria und Japan Tobacco einstimmig zu empfehlen, sobald ein verbindliches Angebot vorliegt und die übrigen Bedingungen geklärt sind. Geboten sind 40 £ je Aktie in bar, rund 30 Mrd. £, dazu Dividenden von bis zu rund 1,70 £. Das sind 32 % mehr als der Schlusskurs vom 25. November. Die Frist für ein festes Angebot, die heute um 18 Uhr abgelaufen wäre, gilt nun bis zum 15. Januar. Sicher ist die Übernahme noch nicht, und der Abschluss wird erst bis 2028 erwartet. Die Aktie schloss am Donnerstag 5,0 % höher bei 38,35 £.\n\nIn Tokio sprang Nissan um bis zu 14,6 %. Laut „Financial Times“ verhandelt der Konzern wieder mit Honda über ein Zusammengehen, rund zwei Jahre nach dem ersten gescheiterten Versuch. „Nikkei“ berichtet, Toyota biete Hybridtechnik an und könne sich beteiligen. Toyota erklärte, derzeit keine Kapitalallianz zu prüfen. Nissan steht wegen schwacher Mittelzuflüsse und hoher Rückzahlungen im kommenden Jahr unter Druck und streicht rund 20.000 Stellen.\n\nEin Hindernis könnte Großaktionär Renault sein, der eine Verwässerung seines Anteils ablehnen dürfte.",
@@ -8343,7 +8347,7 @@
           {
             "markt": "Altria",
             "richtung": "unsicher",
-            "warum": "Der Zukauf wird wahrscheinlicher: Altria wächst damit im Ausland, verschuldet sich aber höher. New York handelt heute nur bis 19 Uhr."
+            "warum": "Der Zukauf wird wahrscheinlicher: Altria wächst damit im Ausland, verschuldet sich aber höher. New York handelt erst am Montag wieder."
           },
           {
             "markt": "Nissan",
