@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "24.12.2026, 09:08 Uhr",
+  "aktualisiert": "24.12.2026, 12:07 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
         "tag": "Handel",
         "titel": "USA und China verlängern ihren Handelsfrieden um sechs Monate bis zum 10. Juli 2027",
-        "warum": "Höhere Zölle und schärfere chinesische Exportkontrollen für Seltene Erden bleiben ausgesetzt; die alte Frist wäre am 10. Januar abgelaufen. Der Streit um das US-Chipgesetz ist damit nicht gelöst.",
+        "warum": "Höhere Zölle und schärfere chinesische Exportkontrollen für Seltene Erden bleiben ausgesetzt. Peking hat die Verlängerung am Donnerstag bestätigt; der Streit um das US-Chipgesetz ist damit nicht gelöst.",
         "quelle": "Handelsblatt",
         "url": "https://www.handelsblatt.com/politik/international/zollstreit-handelsstreit-pause-zwischen-usa-und-china-bis-juli-2027-verlaengert/100280069.html",
         "zeit": "23.12., 23:45",
@@ -13,8 +13,8 @@
           "Handelsblatt",
           "Reuters",
           "AP",
-          "CNN",
-          "Washington Times"
+          "NPR",
+          "SCMP"
         ]
       },
       {
@@ -27,6 +27,31 @@
         "medien": [
           "Reuters",
           "Proactive"
+        ]
+      },
+      {
+        "tag": "Börsen",
+        "titel": "FTSE 100 steigt im verkürzten Handel den sechsten Tag in Folge, Stoxx 600 legt 0,3 % zu",
+        "warum": "Der Handelsfrieden stützt, Minenwerte sind gefragt. Frankfurt, Mailand und Zürich sind geschlossen, die Umsätze entsprechend dünn.",
+        "quelle": "Investing.com",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/british-stocks-rise-christmas-eve-085037987.html",
+        "zeit": "24.12., 09:50",
+        "medien": [
+          "Investing.com",
+          "Oninvest"
+        ]
+      },
+      {
+        "tag": "Rohstoffe",
+        "titel": "Anglo American: Kupfermine Los Bronces in Chile bleibt weitere 15 Werktage geschlossen",
+        "warum": "Nach Einleitungen in Flüsse bei Santiago verlängert die Aufsicht den Stopp ab heute. Die Mine förderte 2025 rund 164.600 Tonnen Kupfer; der Preis hält sich über 12.000 $ je Tonne.",
+        "quelle": "Reuters",
+        "url": "https://www.timeslive.co.za/news/business/2026-12-24-anglo-extends-suspension-of-los-bronces-copper-mine-operations/",
+        "zeit": "24.12., 09:14",
+        "medien": [
+          "Reuters",
+          "News24",
+          "LBC"
         ]
       },
       {
@@ -57,19 +82,6 @@
         ]
       },
       {
-        "tag": "Börse",
-        "titel": "Wall Street: Dow schließt mit 50.106 Punkten wieder über 50.000, Nvidia gewinnt 4,4 %",
-        "warum": "Der S&P 500 stieg um 0,8 % auf 7.378, der Nasdaq 100 um 1,2 %. Eine Fed-Erhöhung im Januar ist laut dpa-AFX schon weitgehend eingepreist, deshalb schreckte die Inflation kaum.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-weiter-aufwaerts-dow-ueber-12250933",
-        "zeit": "23.12., 22:34",
-        "medien": [
-          "dpa-AFX",
-          "AP",
-          "Reuters"
-        ]
-      },
-      {
         "tag": "Öl",
         "titel": "Drohnen treffen drei weitere Tanker vor Basra – widersprüchliche Angaben, ob Iraks Ölexporte stocken",
         "warum": "Eine Sicherheitsquelle sagte Al Jazeera, der Irak habe am Mittwoch kein Öl ausführen können; das Ölministerium meldet dagegen unveränderte Exporte. Ein echter Ausfall würde den Ölpreis rasch wieder steigen lassen.",
@@ -92,19 +104,6 @@
         "medien": [
           "The Nation",
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Haushalt",
-        "titel": "Japan plant Rekordhaushalt von 151,7 Bio. ¥ – allein der Schuldendienst kostet 34,7 Bio. ¥",
-        "warum": "Die neuen Schulden bleiben mit 39,5 Bio. ¥ unter der zugesagten Grenze, das beruhigt den Anleihemarkt. Das Kabinett soll am Freitag zustimmen.",
-        "quelle": "Reuters",
-        "url": "https://finance.yahoo.com/economy/policy/articles/japan-eyes-record-938-billion-095956786.html",
-        "zeit": "23.12., 10:59",
-        "medien": [
-          "Reuters",
-          "Bloomberg",
-          "Japan Times"
         ]
       }
     ],
@@ -393,7 +392,7 @@
       ]
     },
     "kalender": {
-      "stand": "24.12., 09:08 Uhr",
+      "stand": "24.12., 12:07 Uhr",
       "termine": [
         {
           "zeit": "2026-12-23T08:00:00+01:00",
@@ -567,7 +566,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "24.12., 09:08 Uhr",
+      "stand": "24.12., 12:07 Uhr",
       "termine": [
         {
           "zeit": "2026-12-24T12:00:00+01:00",
@@ -716,7 +715,7 @@
       ]
     },
     "deals": {
-      "stand": "Stand 24.12., 09:08 Uhr",
+      "stand": "Stand 24.12., 12:07 Uhr",
       "deals": [
         {
           "art": "Übernahme",
@@ -968,20 +967,33 @@
     "welt": [
       {
         "tag": "Ukraine",
-        "titel": "Weihnachts-Waffenruhe in der Ukraine hält in den ersten Stunden – nur kurze Luftalarme in der Nacht",
-        "warum": "Alarm gab es in Donezk, Luhansk und auf der Krim, sonst blieb es weitgehend ruhig. Zwei weitere Pausen sind um Neujahr und zum orthodoxen Weihnachtsfest geplant.",
-        "quelle": "ORF",
-        "url": "https://orf.at/stories/3451918",
-        "zeit": "24.12., 07:36",
+        "titel": "Russland wirft der Ukraine 346 Verstöße gegen die Weihnachts-Waffenruhe vor, erklärt sie aber nicht für gebrochen",
+        "warum": "Moskau spricht von Artilleriefeuer und Drohnen; unabhängig prüfen lässt sich das nicht, eine Antwort aus Kiew lag zunächst nicht vor. Die USA überwachen die Feuerpause mit Beteiligung beider Militärgeheimdienste.",
+        "quelle": "Tagesspiegel",
+        "url": "https://www.tagesspiegel.de/internationales/liveblog/von-bruch-ist-nicht-die-rede-russland-wirft-der-ukraine-einzelne-verstosse-gegen-waffenruhe-vor-16206302.html",
+        "zeit": "24.12.",
         "medien": [
-          "ORF",
-          "LBC"
+          "Tagesspiegel",
+          "L'essentiel",
+          "TASS"
+        ]
+      },
+      {
+        "tag": "Hormus",
+        "titel": "Iran weitet Angriffe auf Schiffe aus: Durchfahrten durch Hormus brechen in einer Woche um 41 % ein",
+        "warum": "Laut Kpler und MarineTraffic sank die Zahl von 215 auf 126, noch vor den jüngsten Treffern. Am Donnerstag wurde vor Oman ein weiterer Tanker oder sein Schlepper getroffen; wer hinter den einzelnen Angriffen steckt, ist nicht unabhängig geklärt.",
+        "quelle": "The National",
+        "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
+        "zeit": "24.12., 11:23",
+        "medien": [
+          "The National",
+          "Al Jazeera"
         ]
       },
       {
         "tag": "China",
         "titel": "USA und China verlängern ihren Handelsfrieden um sechs Monate bis zum 10. Juli 2027",
-        "warum": "Höhere Zölle und schärfere chinesische Exportkontrollen für Seltene Erden bleiben ausgesetzt; die alte Frist wäre am 10. Januar abgelaufen. Der Streit um das US-Chipgesetz ist damit nicht gelöst.",
+        "warum": "Höhere Zölle und schärfere chinesische Exportkontrollen für Seltene Erden bleiben ausgesetzt. Peking hat die Verlängerung am Donnerstag bestätigt; der Streit um das US-Chipgesetz ist damit nicht gelöst.",
         "quelle": "Handelsblatt",
         "url": "https://www.handelsblatt.com/politik/international/zollstreit-handelsstreit-pause-zwischen-usa-und-china-bis-juli-2027-verlaengert/100280069.html",
         "zeit": "23.12., 23:45",
@@ -989,21 +1001,8 @@
           "Handelsblatt",
           "Reuters",
           "AP",
-          "CNN",
-          "Washington Times"
-        ]
-      },
-      {
-        "tag": "Irak",
-        "titel": "Drohnen treffen drei weitere Tanker vor Basra – widersprüchliche Angaben, ob Iraks Ölexporte stocken",
-        "warum": "Eine Sicherheitsquelle sagte Al Jazeera, der Irak habe am Mittwoch kein Öl ausführen können; das Ölministerium meldet dagegen unveränderte Exporte. Ein echter Ausfall würde den Ölpreis rasch wieder steigen lassen.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
-        "zeit": "23.12.",
-        "medien": [
-          "Al Jazeera",
-          "Reuters",
-          "TASS"
+          "NPR",
+          "SCMP"
         ]
       },
       {
@@ -1034,6 +1033,19 @@
       }
     ],
     "usa": [
+      {
+        "tag": "Bundesgericht",
+        "titel": "Bundesrichter stoppt vorläufig die Ausweisung von mehr als 4.400 somalischen Flüchtlingen",
+        "warum": "Die Anordnung gilt mindestens bis zum 8. Januar. Außenminister Rubio stützt die Ausweisung auf eine selten genutzte Klausel; die Kläger halten es für verfassungswidrig, eine ganze Nationalität ohne Einzelprüfung auszuweisen.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees",
+        "zeit": "24.12., 02:12",
+        "medien": [
+          "Al Jazeera",
+          "UPI",
+          "MPR News"
+        ]
+      },
       {
         "tag": "Kongress",
         "titel": "Chipgesetz: Trump muss bis zum 1. Januar entscheiden – Handelsfrieden mit China erhöht den Druck",
@@ -1084,23 +1096,34 @@
           "Reuters",
           "The Hill"
         ]
-      },
-      {
-        "tag": "Senat",
-        "titel": "Berufungsgericht weist Klage der Trump-Regierung gegen Mary Peltolas Senatssieg in Alaska ab",
-        "warum": "Die Regierung hatte den Fall selbst für erledigt erklärt; die Demokraten kommen im neuen Senat ab 3. Januar auf 56 von 100 Sitzen.",
-        "quelle": "NBC News",
-        "url": "https://www.nbcnews.com/politics/2026-election/appeals-court-dismisses-trump-administration-lawsuit-block-peltola-win-rcna615914",
-        "zeit": "21.12.",
-        "medien": [
-          "NBC News",
-          "AP",
-          "Washington Post",
-          "The Hill"
-        ]
       }
     ],
     "deutschland": [
+      {
+        "tag": "Ukraine",
+        "titel": "Merz und weitere europäische Spitzen fordern durchgehende Waffenruhe in der Ukraine bis zum 8. Januar",
+        "warum": "Deutschland, Frankreich, Großbritannien, Italien, Polen und die EU stützen damit Selenskyj; bisher sind nur drei Pausen von je 48 Stunden vereinbart.",
+        "quelle": "WEB.DE News",
+        "url": "https://web.de/magazine/politik/russland-krieg-ukraine/selenskyj-europaeische-spitzen-draengen-laengere-weihnachts-waffenruhe-43084958",
+        "zeit": "24.12., 10:53",
+        "medien": [
+          "WEB.DE News",
+          "Tagesspiegel",
+          "L'essentiel"
+        ]
+      },
+      {
+        "tag": "Asyl",
+        "titel": "Asylklagen dauern im Schnitt 15,5 Monate – in Sachsen sogar 20,5",
+        "warum": "2025 waren es noch 14,3 Monate. Grund ist vor allem die steigende Zahl der Klagen; neue Prüfungen syrischer Fälle könnten die Verfahren weiter verlängern.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.onvista.de/news/2026/12-24-asyl-klagen-brauchen-mehr-zeit-0-10-26596725",
+        "zeit": "24.12., 07:14",
+        "medien": [
+          "dpa-AFX",
+          "ZDFheute"
+        ]
+      },
       {
         "tag": "Bundespräsident",
         "titel": "Steinmeier ruft in seiner letzten Weihnachtsansprache zu Dankbarkeit auf: „Vielfalt ist keine Last“",
@@ -1138,31 +1161,6 @@
         "zeit": "23.12., 06:36",
         "medien": [
           "dpa-AFX",
-          "ZDFheute"
-        ]
-      },
-      {
-        "tag": "Sachsen-Anhalt",
-        "titel": "AfD-Regierung in Magdeburg leitet Kündigung der Medienstaatsverträge mit ARD, ZDF und Deutschlandradio ein",
-        "warum": "Unterschrieben ist bisher nur der Arbeitsauftrag; der Landtag muss zustimmen, das Gesetz soll im Januar kommen.",
-        "quelle": "ZDFheute",
-        "url": "https://www.zdfheute.de/politik/deutschland/siegmund-medienstaatsvertrag-kuendigung-100.html",
-        "zeit": "22.12., 14:20",
-        "medien": [
-          "ZDFheute",
-          "Berliner Zeitung"
-        ]
-      },
-      {
-        "tag": "Migration",
-        "titel": "Ab 1. Januar weniger feste Grenzkontrollen, dafür mehr mobile Fahndung bis 30 km hinter der Grenze",
-        "warum": "Die Regierung begründet das mit gesunkenen Asylzahlen; Zurückweisungen bleiben. Pendler und Speditionen dürften schneller vorankommen.",
-        "quelle": "Stuttgarter Zeitung",
-        "url": "https://www.stuttgarter-zeitung.de/politik/ab-januar-weniger-feste-kontrollen-an-deutschen-grenzen-79889138.html",
-        "zeit": "22.12., 17:42",
-        "medien": [
-          "Stuttgarter Zeitung",
-          "dpa",
           "ZDFheute"
         ]
       }
@@ -1554,6 +1552,19 @@
     ],
     "recht_usa": [
       {
+        "tag": "Bundesgericht",
+        "titel": "Bundesrichter stoppt vorläufig die Ausweisung von mehr als 4.400 somalischen Flüchtlingen",
+        "warum": "Die Anordnung gilt mindestens bis zum 8. Januar. Außenminister Rubio stützt die Ausweisung auf eine selten genutzte Klausel; die Kläger halten es für verfassungswidrig, eine ganze Nationalität ohne Einzelprüfung auszuweisen.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees",
+        "zeit": "24.12., 02:12",
+        "medien": [
+          "Al Jazeera",
+          "UPI",
+          "MPR News"
+        ]
+      },
+      {
         "tag": "Executive Order",
         "titel": "Trump verpflichtet Staaten per Dekret, zu Unrecht gezahlte Lebensmittelhilfe zu erstatten",
         "warum": "Das Agrarministerium soll Geld zurückfordern und Selbstauskünfte von Antragstellern verbieten. SNAP kostet fast 100 Mrd. $ im Jahr, Klagen der Staaten sind denkbar.",
@@ -1590,19 +1601,6 @@
           "investingLive",
           "Newsweek",
           "CNN"
-        ]
-      },
-      {
-        "tag": "Bundesgericht",
-        "titel": "Bundesrichterin kippt Trumps Auflagen für Familienplanungszentren (Title X)",
-        "warum": "23 demokratisch geführte Staaten hatten geklagt; Richterin Deborah Boardman gab ihnen recht, die Vorgaben zu Verhütung, Abtreibung und Geschlechtsangleichung seien ideologisch einengend.",
-        "quelle": "Washington Examiner",
-        "url": "https://washingtonexaminer.com/policy/healthcare/4842156/judge-trump-limit-funding-abortion-transgender-procedures",
-        "zeit": "22.12., 00:10",
-        "medien": [
-          "Washington Examiner",
-          "The Hill",
-          "Reuters"
         ]
       }
     ]
@@ -4217,6 +4215,32 @@
       "meldungen": [
         {
           "tag": "Börse",
+          "titel": "Wall Street: Dow schließt mit 50.106 Punkten wieder über 50.000, Nvidia gewinnt 4,4 %",
+          "warum": "Der S&P 500 stieg um 0,8 % auf 7.378, der Nasdaq 100 um 1,2 %. Eine Fed-Erhöhung im Januar ist laut dpa-AFX schon weitgehend eingepreist, deshalb schreckte die Inflation kaum.",
+          "quelle": "dpa-AFX",
+          "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-weiter-aufwaerts-dow-ueber-12250933",
+          "zeit": "23.12., 22:34",
+          "medien": [
+            "dpa-AFX",
+            "AP",
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "Haushalt",
+          "titel": "Japan plant Rekordhaushalt von 151,7 Bio. ¥ – allein der Schuldendienst kostet 34,7 Bio. ¥",
+          "warum": "Die neuen Schulden bleiben mit 39,5 Bio. ¥ unter der zugesagten Grenze, das beruhigt den Anleihemarkt. Das Kabinett soll am Freitag zustimmen.",
+          "quelle": "Reuters",
+          "url": "https://finance.yahoo.com/economy/policy/articles/japan-eyes-record-938-billion-095956786.html",
+          "zeit": "23.12., 10:59",
+          "medien": [
+            "Reuters",
+            "Bloomberg",
+            "Japan Times"
+          ]
+        },
+        {
+          "tag": "Börse",
           "titel": "Handelsfrieden beflügelt Asiens Börsen: Taiwan steigt um 1,5 %, Nikkei und Kospi um rund 0,5 %",
           "warum": "Die Verlängerung bis Juli nimmt kurz vor Jahresende ein großes Risiko vom Tisch; der Förderer Lynas verlor 3,4 %, weil Anleger zuvor auf chinesische Exportsperren gesetzt hatten.",
           "quelle": "Reuters",
@@ -4283,32 +4307,6 @@
           "medien": [
             "Handelsblatt",
             "Reuters"
-          ]
-        },
-        {
-          "tag": "Technologie",
-          "titel": "US-Geheimdienste finden Nvidia-Chips in iranischen Drohnen, die US-Truppen angriffen",
-          "warum": "Die Chips kamen laut „New York Times“ über Mittelsmänner in Südostasien und China nach Iran. Das stützt die Befürworter des Chipgesetzes, über das Trump noch entscheidet.",
-          "quelle": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-          "zeit": "22.12.",
-          "medien": [
-            "New York Times",
-            "Jerusalem Post",
-            "Iran International",
-            "Quartz"
-          ]
-        },
-        {
-          "tag": "Konjunktur",
-          "titel": "US-Verbrauchervertrauen fällt im Dezember auf 92,2 – erwartet waren 102,0",
-          "warum": "Jobsorgen und fallende Techaktien drücken die Stimmung; das bremst den Konsum, während die hohe Inflation der Fed wenig Spielraum lässt.",
-          "quelle": "Reuters",
-          "url": "https://www.investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579",
-          "zeit": "22.12., 16:15",
-          "medien": [
-            "Reuters",
-            "Bloomberg"
           ]
         }
       ]
@@ -5116,6 +5114,20 @@
       "lage": "Trump hat den Handelsfrieden mit China verlängert und das Agrargesetz unterschrieben; über das Chipgesetz muss er bis zum 1. Januar entscheiden. Ab 3. Januar kontrollieren die Demokraten beide Kammern.",
       "meldungen": [
         {
+          "tag": "Senat",
+          "titel": "Berufungsgericht weist Klage der Trump-Regierung gegen Mary Peltolas Senatssieg in Alaska ab",
+          "warum": "Die Regierung hatte den Fall selbst für erledigt erklärt; die Demokraten kommen im neuen Senat ab 3. Januar auf 56 von 100 Sitzen.",
+          "quelle": "NBC News",
+          "url": "https://www.nbcnews.com/politics/2026-election/appeals-court-dismisses-trump-administration-lawsuit-block-peltola-win-rcna615914",
+          "zeit": "21.12.",
+          "medien": [
+            "NBC News",
+            "AP",
+            "Washington Post",
+            "The Hill"
+          ]
+        },
+        {
           "tag": "Kongress",
           "titel": "Trump schließt ein Veto gegen das Chipgesetz nicht aus – Demokraten drängen ihn zur Unterschrift",
           "warum": "Beide Kammern könnten zum Jahresende zurückkehren und ein Veto überstimmen. EU-Handelspolitiker Bernd Lange spricht von einer „roten Linie“.",
@@ -5202,24 +5214,37 @@
             "NBC News",
             "NPR"
           ]
-        },
-        {
-          "tag": "Irak",
-          "titel": "USA treffen Fahrzeug im Südirak: Milizkommandeur und mehrere Iraner tot",
-          "warum": "Ein US-Vertreter bestätigt den Angriff an der Straße Bagdad–Basra; die Zahl der Toten schwankt zwischen zwei und vier. Der Schlag gegen Kataib Hezbollah zieht den Irak tiefer in den Krieg.",
-          "quelle": "Jerusalem Post",
-          "url": "https://www.jpost.com/middle-east/article-918909",
-          "zeit": "21.12., 17:43",
-          "medien": [
-            "NBC News",
-            "Axios"
-          ]
         }
       ]
     },
     "deutschland": {
       "lage": "Bundespräsident Steinmeier verabschiedet sich mit seiner letzten Weihnachtsansprache. Der Streit über ein AfD-Verbotsverfahren und die Einkommensteuerreform gehen ins neue Jahr. Zum 1. Januar ändern sich unter anderem Mindestlohn, Stromsteuer und Grenzkontrollen.",
       "meldungen": [
+        {
+          "tag": "Sachsen-Anhalt",
+          "titel": "AfD-Regierung in Magdeburg leitet Kündigung der Medienstaatsverträge mit ARD, ZDF und Deutschlandradio ein",
+          "warum": "Unterschrieben ist bisher nur der Arbeitsauftrag; der Landtag muss zustimmen, das Gesetz soll im Januar kommen.",
+          "quelle": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/siegmund-medienstaatsvertrag-kuendigung-100.html",
+          "zeit": "22.12., 14:20",
+          "medien": [
+            "ZDFheute",
+            "Berliner Zeitung"
+          ]
+        },
+        {
+          "tag": "Migration",
+          "titel": "Ab 1. Januar weniger feste Grenzkontrollen, dafür mehr mobile Fahndung bis 30 km hinter der Grenze",
+          "warum": "Die Regierung begründet das mit gesunkenen Asylzahlen; Zurückweisungen bleiben. Pendler und Speditionen dürften schneller vorankommen.",
+          "quelle": "Stuttgarter Zeitung",
+          "url": "https://www.stuttgarter-zeitung.de/politik/ab-januar-weniger-feste-kontrollen-an-deutschen-grenzen-79889138.html",
+          "zeit": "22.12., 17:42",
+          "medien": [
+            "Stuttgarter Zeitung",
+            "dpa",
+            "ZDFheute"
+          ]
+        },
         {
           "tag": "Neuerungen 2027",
           "titel": "Das ändert sich 2027: Mindestlohn 14,60 €, höhere Zuzahlungen, Stromsteuer fast null",
@@ -5290,31 +5315,6 @@
           "medien": [
             "Tagesspiegel",
             "dpa",
-            "ZDFheute"
-          ]
-        },
-        {
-          "tag": "Berlin",
-          "titel": "Linke, SPD und Grüne wollen Berliner Koalitionsvertrag am 4. Januar vorstellen – Wahl von Elif Eralp am 21. Januar möglich",
-          "warum": "Bis Dienstag wollten die Spitzen strittige Punkte und Geld klären, danach stimmen die Parteimitglieder ab; es wäre die erste Landesregierung unter Führung der Linken in Berlin.",
-          "quelle": "Tagesspiegel",
-          "url": "https://www.tagesspiegel.de/berlin/am-4-januar-soll-der-vertrag-stehen-bei-den-berliner-koalitionsverhandlungen-gehts-jetzt-ans-eingemachte-16428276.html",
-          "zeit": "19.12., 07:45",
-          "medien": [
-            "Tagesspiegel",
-            "taz"
-          ]
-        },
-        {
-          "tag": "Raffinerie",
-          "titel": "Bund verlängert Jobgarantie für die PCK-Raffinerie Schwedt bis Ende Juni",
-          "warum": "Die Raffinerie versorgt Berlin und den Nordosten mit Sprit und Heizöl; russisches Öl fehlt seit dem Embargo, seit Mai auch kasachisches über die Druschba.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/energie-bund-verlaengert-jobgarantie-fuer-pck-schwedt/100279727.html",
-          "zeit": "22.12., 11:45",
-          "medien": [
-            "Handelsblatt",
-            "t-online",
             "ZDFheute"
           ]
         }
@@ -5430,6 +5430,19 @@
       "lage": "In den USA muss Trump bis zum 1. Januar über das Chipgesetz entscheiden, die Lebensmittelhilfe verschärft er per Dekret. Der Supreme Court hat neue Grundsatzfälle angenommen. In Deutschland rücken KI-Training und Metas Datensammlung vor die obersten Richter.",
       "meldungen": [
         {
+          "tag": "Bundesgericht",
+          "titel": "Bundesrichterin kippt Trumps Auflagen für Familienplanungszentren (Title X)",
+          "warum": "23 demokratisch geführte Staaten hatten geklagt; Richterin Deborah Boardman gab ihnen recht, die Vorgaben zu Verhütung, Abtreibung und Geschlechtsangleichung seien ideologisch einengend.",
+          "quelle": "Washington Examiner",
+          "url": "https://washingtonexaminer.com/policy/healthcare/4842156/judge-trump-limit-funding-abortion-transgender-procedures",
+          "zeit": "22.12., 00:10",
+          "medien": [
+            "Washington Examiner",
+            "The Hill",
+            "Reuters"
+          ]
+        },
+        {
           "tag": "Supreme Court",
           "titel": "Supreme Court nimmt Trumps Streit mit E. Jean Carroll und den Fall zu großen Magazinen an",
           "warum": "Es geht darum, ob der Staat nachträglich an Trumps Stelle als Beklagter treten darf; daran hängt ein Urteil über 83,3 Mio. $. Nächste Urteile könnten am 8. Januar fallen.",
@@ -5513,19 +5526,6 @@
           "zeit": "07.12.",
           "medien": [
             "RTE"
-          ]
-        },
-        {
-          "tag": "Bundestag",
-          "titel": "Reservistengesetz beschlossen: verpflichtende Wehrübungen, Ende der doppelten Freiwilligkeit",
-          "warum": "Größter Umbau der Reserve seit Jahrzehnten; am 18.12. billigte der Bundesrat zudem die Geheimdienstreform.",
-          "quelle": "dpa-AFX",
-          "url": "https://www.ariva.de/news/bundestag-beschliesst-pflichtuebungen-fuer-reservisten-12245596",
-          "zeit": "17.12., 22:51",
-          "medien": [
-            "dpa",
-            "Tagesschau",
-            "Welt"
           ]
         }
       ]
@@ -5841,6 +5841,18 @@
       "meldungen": [
         {
           "tag": "Ukraine",
+          "titel": "Kreml droht bei Verstößen gegen die Weihnachts-Waffenruhe mit sofortiger Antwort",
+          "warum": "Peskow nennt eine Einigung mit Europa einen notwendigen Teil der Lösung, lehnt Europa als Vermittler aber ab. Die Pause gilt 48 Stunden ab 22:01 Uhr.",
+          "quelle": "Anadolu",
+          "url": "https://www.anews.com.tr/europe/2026/12/23/kremlin-vows-immediate-response-to-christmas-ceasefire-violations-in-ukraine",
+          "zeit": "23.12.",
+          "medien": [
+            "Anadolu",
+            "A News"
+          ]
+        },
+        {
+          "tag": "Ukraine",
           "titel": "Trump feiert die Waffenruhe als „Schritt in Richtung FRIEDEN“ – Austausch von 1.400 Gefangenen in Vorbereitung",
           "warum": "Weitere Pausen sind vom 31.12. bis 2.1. und vom 6. bis 8.1. geplant; die Gespräche über einen dauerhaften Frieden stocken.",
           "quelle": "Fox News",
@@ -5924,19 +5936,6 @@
           "medien": [
             "The National",
             "Arab News"
-          ]
-        },
-        {
-          "tag": "Iran",
-          "titel": "USA verhängen neue Iran-Sanktionen gegen den Handel mit Ölprodukten und Petrochemie – Firmen aus Indien, Pakistan und der Türkei betroffen",
-          "warum": "Washington erhöht neben der Seeblockade den finanziellen Druck auf Teheran, während Iran mit Tankerangriffen antwortet – das hält das Risiko für Öl- und Frachtpreise hoch.",
-          "quelle": "Arab News",
-          "url": "https://www.arabnews.com/world/us-issues-iran-related-sanctions-targeting-petroleum-and-petrochemical-products-trade-3017008",
-          "zeit": "18.12.",
-          "medien": [
-            "Arab News",
-            "Reuters",
-            "Middle East Eye"
           ]
         }
       ]
@@ -6250,6 +6249,18 @@
       "lage": "Brent steht bei rund 90,50 $, WTI bei rund 81 $. Trumps Zurückhaltung gegenüber Iran und wachsende US-Lager drücken den Preis; ob der Irak zeitweise nicht exportieren konnte, ist strittig. Für 2027 erwartet die IEA ein Überangebot.",
       "meldungen": [
         {
+          "tag": "Öl",
+          "titel": "US-Rohölvorräte steigen überraschend um 0,8 Mio. Barrel – Brent fällt um mehr als 3 % unter 91 $",
+          "warum": "Erwartet war ein Rückgang um 0,8 Mio. Barrel; auch Benzin (+0,9 Mio.) und Destillate (+1,7 Mio.) legten zu. Zuvor hatte Trump Angriffe auf Iran vorerst ausgeschlossen.",
+          "quelle": "Reuters",
+          "url": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/",
+          "zeit": "23.12., 16:56",
+          "medien": [
+            "Reuters",
+            "Investing.com"
+          ]
+        },
+        {
           "tag": "Irak",
           "titel": "ISW: Iran droht dem Irak mit weiteren Tankerangriffen, bis Bagdad den Druck auf die Milizen aufgibt",
           "warum": "Premier Zaidi hat die Bedingungen bisher abgelehnt und schickt Badr-Chef Hadi al-Ameri nach Teheran; gibt er nicht nach, dürften die Angriffe weitergehen.",
@@ -6331,19 +6342,6 @@
           "medien": [
             "NBC News",
             "Axios"
-          ]
-        },
-        {
-          "tag": "Energie",
-          "titel": "Brent steigt zum Wochenstart um 0,6 bis 0,8 % über 90 $ – Iran greift Umlade-Tanker an, Houthis treffen Pier in Dschasan",
-          "warum": "Brent liegt seit Jahresbeginn 49 % im Plus; Fonds haben ihre Wetten auf steigende Preise binnen einer Woche mehr als verdreifacht.",
-          "quelle": "The Nation",
-          "url": "https://www.nationthailand.com/news/world/40074861",
-          "zeit": "21.12., 01:50",
-          "medien": [
-            "The Nation",
-            "Reuters",
-            "Bloomberg"
           ]
         }
       ]
@@ -6796,6 +6794,18 @@
       "lage": "Der Ölpreis gab nach, die Tankerangriffe am Golf gehen weiter. In Deutschland stehen die Netzentgelte ab 2029 fest; zum Jahreswechsel greifen das EU-Verbot für russisches Gas und die Stromsteuersenkung.",
       "meldungen": [
         {
+          "tag": "Hormus",
+          "titel": "Irans Revolutionsgarden melden drei brennende Tanker in der Straße von Hormus und den Abschuss einer US-Drohne",
+          "warum": "Die Schiffe sollen auf Minen gelaufen sein; unabhängig bestätigt ist das nicht, frühere Minen-Meldungen hat das US-Militär bestritten. Der Ölpreis fiel trotzdem.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+          "zeit": "23.12.",
+          "medien": [
+            "Al Jazeera",
+            "Euronews"
+          ]
+        },
+        {
           "tag": "Atomkraft",
           "titel": "Wirtschaftsministerin Reiche hofft auf eine Rückkehr zur Atomkraft noch in dieser Legislaturperiode",
           "warum": "17 EU-Staaten wollen gemeinsam Reaktoren finanzieren; die Grünen halten Reiche leere Gasspeicher und die fehlende EU-Genehmigung für das EEG entgegen.",
@@ -6876,19 +6886,6 @@
           "medien": [
             "ANSA",
             "Reuters"
-          ]
-        },
-        {
-          "tag": "Öl",
-          "titel": "Brent steigt zum Wochenstart um 0,6 bis 0,8 % über 90 $ – Iran greift Umlade-Tanker an, Houthis treffen Pier in Dschasan",
-          "warum": "Brent liegt seit Jahresbeginn 49 % im Plus; Fonds haben ihre Wetten auf steigende Preise binnen einer Woche mehr als verdreifacht.",
-          "quelle": "The Nation",
-          "url": "https://www.nationthailand.com/news/world/40074861",
-          "zeit": "21.12., 01:50",
-          "medien": [
-            "The Nation",
-            "Reuters",
-            "Bloomberg"
           ]
         }
       ]
@@ -7197,7 +7194,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 24.12., 09:08 Uhr",
+    "stand": "Stand 24.12., 12:07 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7380,8 +7377,34 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Seit Mittwoch, 22:01 Uhr Berliner Zeit, gilt die Weihnachts-Waffenruhe; sie soll 48 Stunden halten. In den ersten Stunden hielt sie, nachts gab es nur kurze Luftalarme in Donezk, Luhansk und auf der Krim. Kurz zuvor hatte Russland mit 76 Raketen und rund 240 Drohnen angegriffen, mindestens 19 Menschen starben. Selenskyj will die Pause über den 8. Januar hinaus verlängern, die Friedensgespräche stocken.",
+        "lage": "Seit Mittwochabend gilt die Weihnachts-Waffenruhe, vereinbart sind 48 Stunden. Russland meldete am Donnerstagvormittag 346 ukrainische Verstöße, erklärte die Pause aber nicht für gebrochen; prüfen lässt sich das nicht. Europäische Regierungen und Selenskyj fordern eine durchgehende Waffenruhe bis zum 8. Januar. Laut Kommersant tauschen beide Seiten Gefallene aus: 251 gehen an die Ukraine, 22 an Russland.",
         "meldungen": [
+          {
+            "tag": "Ukraine",
+            "titel": "Russland wirft der Ukraine 346 Verstöße gegen die Weihnachts-Waffenruhe vor, erklärt sie aber nicht für gebrochen",
+            "warum": "Moskau spricht von Artilleriefeuer und Drohnen; unabhängig prüfen lässt sich das nicht, eine Antwort aus Kiew lag zunächst nicht vor. Die USA überwachen die Feuerpause mit Beteiligung beider Militärgeheimdienste.",
+            "quelle": "Tagesspiegel",
+            "url": "https://www.tagesspiegel.de/internationales/liveblog/von-bruch-ist-nicht-die-rede-russland-wirft-der-ukraine-einzelne-verstosse-gegen-waffenruhe-vor-16206302.html",
+            "zeit": "24.12.",
+            "medien": [
+              "Tagesspiegel",
+              "L'essentiel",
+              "TASS"
+            ]
+          },
+          {
+            "tag": "Ukraine",
+            "titel": "Merz und weitere europäische Spitzen fordern durchgehende Waffenruhe in der Ukraine bis zum 8. Januar",
+            "warum": "Deutschland, Frankreich, Großbritannien, Italien, Polen und die EU stützen damit Selenskyj; bisher sind nur drei Pausen von je 48 Stunden vereinbart.",
+            "quelle": "WEB.DE News",
+            "url": "https://web.de/magazine/politik/russland-krieg-ukraine/selenskyj-europaeische-spitzen-draengen-laengere-weihnachts-waffenruhe-43084958",
+            "zeit": "24.12., 10:53",
+            "medien": [
+              "WEB.DE News",
+              "Tagesspiegel",
+              "L'essentiel"
+            ]
+          },
           {
             "tag": "Ukraine",
             "titel": "Weihnachts-Waffenruhe in der Ukraine hält in den ersten Stunden – nur kurze Luftalarme in der Nacht",
@@ -7421,31 +7444,6 @@
               "Al Jazeera",
               "Kyiv Independent"
             ]
-          },
-          {
-            "tag": "Waffenruhe",
-            "titel": "Kreml droht bei Verstößen gegen die Weihnachts-Waffenruhe mit sofortiger Antwort",
-            "warum": "Peskow nennt eine Einigung mit Europa einen notwendigen Teil der Lösung, lehnt Europa als Vermittler aber ab. Die Pause gilt 48 Stunden ab 22:01 Uhr.",
-            "quelle": "Anadolu",
-            "url": "https://www.anews.com.tr/europe/2026/12/23/kremlin-vows-immediate-response-to-christmas-ceasefire-violations-in-ukraine",
-            "zeit": "23.12.",
-            "medien": [
-              "Anadolu",
-              "A News"
-            ]
-          },
-          {
-            "tag": "Ukraine",
-            "titel": "Kushner: US-Garantien für die Ukraine erst nach einer Sicherheitsvereinbarung zwischen Europa und Russland",
-            "warum": "Damit schiebt Washington die Verantwortung nach Europa; die EU verlangt zuerst eine Waffenruhe, einen Termin für neue Gespräche gibt es nicht.",
-            "quelle": "The Defense Post",
-            "url": "https://thedefensepost.com/2026/12/22/us-ukraine-security-guarantee/",
-            "zeit": "22.12., 15:22",
-            "medien": [
-              "Politico",
-              "Meduza",
-              "Ukrinform"
-            ]
           }
         ]
       },
@@ -7455,8 +7453,20 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Vor Basra trafen Drohnen am Mittwoch drei weitere Tanker; ob der Irak deshalb zeitweise kein Öl ausführen konnte, ist strittig. Laut ISW will Iran Bagdad so zwingen, den Druck auf proiranische Milizen aufzugeben. Neue US-Angriffe auf Iran plant Trump vorerst nicht, er will im Januar entscheiden; die US-Seeblockade bleibt.",
+        "lage": "Die Angriffe auf Schiffe weiten sich über Hormus hinaus bis Basra und Fudschaira aus; am Donnerstag wurde vor Oman ein Tanker oder sein Schlepper getroffen. Die Durchfahrten durch Hormus fielen vergangene Woche um 41 % auf 126. Neue US-Angriffe auf Iran plant Trump vorerst nicht, er will im Januar entscheiden; die US-Seeblockade bleibt.",
         "meldungen": [
+          {
+            "tag": "Hormus",
+            "titel": "Iran weitet Angriffe auf Schiffe aus: Durchfahrten durch Hormus brechen in einer Woche um 41 % ein",
+            "warum": "Laut Kpler und MarineTraffic sank die Zahl von 215 auf 126, noch vor den jüngsten Treffern. Am Donnerstag wurde vor Oman ein weiterer Tanker oder sein Schlepper getroffen; wer hinter den einzelnen Angriffen steckt, ist nicht unabhängig geklärt.",
+            "quelle": "The National",
+            "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
+            "zeit": "24.12., 11:23",
+            "medien": [
+              "The National",
+              "Al Jazeera"
+            ]
+          },
           {
             "tag": "Irak",
             "titel": "Drohnen treffen drei weitere Tanker vor Basra – widersprüchliche Angaben, ob Iraks Ölexporte stocken",
@@ -7495,19 +7505,6 @@
             ]
           },
           {
-            "tag": "Tanker",
-            "titel": "Irak schickt nach Tankerangriffen eine Delegation nach Teheran und gibt Ermittlern 24 Stunden",
-            "warum": "Experten vermuten laut AFP Iran hinter den Drohnenangriffen auf mindestens sieben Tanker vor dem Irak; Bagdad beschuldigt Teheran bisher nicht direkt.",
-            "quelle": "Al Arabiya",
-            "url": "https://english.alarabiya.net/News/middle-east/2026/12/23/iraq-pm-orders-delegation-to-tehran-implicitly-blaming-iran-for-oil-tanker-attacks",
-            "zeit": "23.12., 11:31",
-            "medien": [
-              "Al Arabiya",
-              "AFP",
-              "Arab News"
-            ]
-          },
-          {
             "tag": "Iran",
             "titel": "Trump nach Treffen mit Eisenkot: „kein unmittelbarer Plan“ für neue Angriffe auf Iran",
             "warum": "Entscheiden will er im Januar: Wenn Iran nicht „praktisch kapituliert“, werde er handeln. Israels Premier sieht laut Axios keine akute Bedrohung, die neue Schläge rechtfertigt.",
@@ -7528,8 +7525,20 @@
         "name": "Jemen: Houthis gegen Saudi-Arabien",
         "stufe": 3,
         "seit": "Juli 2026 (Ende der Waffenruhe)",
-        "lage": "Die Houthis versuchen laut ISW weiter, die Höhen südlich von Taiz einzunehmen, die Regierungstruppen halten bisher stand. Saudi-Arabien fing am 22. und 23. Dezember Drohnen über Riad und im Westen des Landes sowie einen Marschflugkörper ab. Neue Luftangriffe trafen am Mittwoch Sanaa, Saada und Taiz, zwei Menschen starben.",
+        "lage": "Die Houthis versuchen laut ISW weiter, die Höhen südlich von Taiz einzunehmen, die Regierungstruppen halten bisher stand. Saudi-Arabien schoss erneut eine ballistische Rakete und mehrere Drohnen ab; die Houthis melden Angriffe auf drei Energieanlagen, unter anderem bei Riad und in Yanbu. Laut UN wurden seit August mehr als 400.000 Menschen im Jemen vertrieben.",
         "meldungen": [
+          {
+            "tag": "Luftkrieg",
+            "titel": "Saudi-Arabien schießt Rakete und Drohnen ab – Houthis melden Treffer auf Energieanlagen bei Riad und in Yanbu",
+            "warum": "Yanbu ist der wichtigste saudische Ölhafen am Roten Meer. Die Houthis sprechen von einem Brand; bestätigt ist das nicht.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+            "zeit": "24.12., 05:36",
+            "medien": [
+              "Al Jazeera",
+              "TASS"
+            ]
+          },
           {
             "tag": "Jemen",
             "titel": "ISW: Houthis versuchen weiter, die Höhen südlich von Taiz zu nehmen – Regierungstruppen halten stand",
@@ -7576,17 +7585,6 @@
               "Reuters",
               "AFP"
             ]
-          },
-          {
-            "tag": "Jemen",
-            "titel": "Regierungstreue Kräfte wehren Vorstoß der Houthis südlich von Taiz ab",
-            "warum": "Laut ISW ist die Einnahme der Stadt das Hauptziel der Houthis; sie könnte spätere Angriffe auf Aden vorbereiten.",
-            "quelle": "ISW",
-            "url": "https://understandingwar.org/research/middle-east/iran-update-december-22-2026/",
-            "zeit": "22.12.",
-            "medien": [
-              "ISW"
-            ]
           }
         ]
       },
@@ -7596,8 +7594,20 @@
         "name": "Sudan: Armee gegen RSF",
         "stufe": 3,
         "seit": "15.04.2023",
-        "lage": "Armee und RSF kämpfen in Kordofan, Blauer Nil und Darfur, eine Waffenruhe ist nicht in Sicht. Bei einem Drohnenangriff in Nord-Darfur starben am Mittwoch laut einer RSF-nahen Behörde 16 Zivilisten. Im UN-Sicherheitsrat fordern Diplomaten die Veröffentlichung eines Berichts über Waffenlieferungen an die RSF. Rund 20 Mio. Menschen hungern.",
+        "lage": "Armee und RSF kämpfen in Kordofan, Blauer Nil und Darfur, eine Waffenruhe ist nicht in Sicht. Die Armee meldet zudem Drohnenangriffe aus Äthiopien auf den Grenzstaat Gedaref und verlegt Verstärkung dorthin; Äthiopien weist Vorwürfe zurück, die RSF zu unterstützen. Rund 20 Mio. Menschen hungern.",
         "meldungen": [
+          {
+            "tag": "Grenze",
+            "titel": "Sudans Armee meldet Drohnenangriffe aus Äthiopien auf Gedaref und behält sich eine Antwort vor",
+            "warum": "Getroffen wurden am 22. und 23. Dezember Basinda und Doka. Khartum wirft Addis Abeba vor, die RSF zu unterstützen; Äthiopien bestreitet das.",
+            "quelle": "Sudan Tribune",
+            "url": "https://sudantribune.com/article/322695",
+            "zeit": "24.12., 10:02",
+            "medien": [
+              "Sudan Tribune",
+              "Afreeque"
+            ]
+          },
           {
             "tag": "Darfur",
             "titel": "Drohnenangriff auf zwei Fahrzeuge in Nord-Darfur tötet laut RSF-naher Behörde 16 Zivilisten",
@@ -7642,19 +7652,6 @@
             "zeit": "21.12., 22:36",
             "medien": [
               "Sudan Tribune"
-            ]
-          },
-          {
-            "tag": "Sudan",
-            "titel": "Drohnen der Armee treffen Vertriebenenlager und Markt in Nyala – UN: Dutzende Tote, Hunderte Verletzte",
-            "warum": "Die RSF-nahe Verwaltung spricht von mindestens 120 Toten; Drohnen verursachen inzwischen fast drei Viertel der zivilen Opfer im Sudan.",
-            "quelle": "The National",
-            "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/",
-            "zeit": "20.12.",
-            "medien": [
-              "The National",
-              "Reuters",
-              "ZDFheute"
             ]
           }
         ]
@@ -7954,6 +7951,19 @@
     "diplomatie": [
       {
         "tag": "Ukraine",
+        "titel": "Merz und weitere europäische Spitzen fordern durchgehende Waffenruhe in der Ukraine bis zum 8. Januar",
+        "warum": "Deutschland, Frankreich, Großbritannien, Italien, Polen und die EU stützen damit Selenskyj; bisher sind nur drei Pausen von je 48 Stunden vereinbart.",
+        "quelle": "WEB.DE News",
+        "url": "https://web.de/magazine/politik/russland-krieg-ukraine/selenskyj-europaeische-spitzen-draengen-laengere-weihnachts-waffenruhe-43084958",
+        "zeit": "24.12., 10:53",
+        "medien": [
+          "WEB.DE News",
+          "Tagesspiegel",
+          "L'essentiel"
+        ]
+      },
+      {
+        "tag": "Ukraine",
         "titel": "Selenskyj ist bereit, die Waffenruhe über den 8. Januar hinaus zu verlängern",
         "warum": "Das Angebot liegt der US-Regierung vor; Selenskyj bezweifelt, dass Putin zustimmt. Trump habe zudem zugesagt, Patriot-Raketen schneller zu liefern.",
         "quelle": "Reuters",
@@ -7987,18 +7997,6 @@
         "medien": [
           "Al Jazeera",
           "The Defense Post"
-        ]
-      },
-      {
-        "tag": "Ukraine",
-        "titel": "Kreml droht bei Verstößen gegen die Weihnachts-Waffenruhe mit sofortiger Antwort",
-        "warum": "Peskow nennt eine Einigung mit Europa einen notwendigen Teil der Lösung, lehnt Europa als Vermittler aber ab. Die Pause gilt 48 Stunden ab 22:01 Uhr.",
-        "quelle": "Anadolu",
-        "url": "https://www.anews.com.tr/europe/2026/12/23/kremlin-vows-immediate-response-to-christmas-ceasefire-violations-in-ukraine",
-        "zeit": "23.12.",
-        "medien": [
-          "Anadolu",
-          "A News"
         ]
       },
       {
@@ -8080,11 +8078,11 @@
       "routen": [
         {
           "route": "Straße von Hormus",
-          "status": "stark eingeschränkt: laut UKMTO rund 33 statt 138 Durchfahrten am Tag; am 23.12. drei Tanker vor Basra getroffen"
+          "status": "stark eingeschränkt: vergangene Woche 126 Durchfahrten nach 215 (Kpler); am 24.12. Treffer auf Tanker oder Schlepper vor Oman"
         },
         {
           "route": "Rotes Meer / Bab al-Mandab",
-          "status": "Houthis melden Angriffe auf Dschasan und Riad (22.12.), Saudi-Arabien fängt Drohnen und einen Marschflugkörper ab; Kämpfe um Taiz"
+          "status": "Houthis melden Angriffe auf Energieanlagen in Yanbu und bei Riad (24.12.), Saudi-Arabien fängt Rakete und Drohnen ab; Kämpfe um Taiz"
         },
         {
           "route": "Suezkanal",
@@ -8197,13 +8195,19 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, libanesisches Gesundheitsministerium, Houthi-Behörden laut AFP/Reuters, UN-Angaben zu Kuba laut Al Jazeera; UN News 7.12.; Stand 24.12.2026"
   },
   "briefing": {
-    "stand": "24.12., 09:08 Uhr",
+    "stand": "24.12., 12:07 Uhr",
     "saetze": [
       {
+        "tag": "Konflikte",
+        "text": "Russland wirft der Ukraine 346 Verstöße gegen die Weihnachts-Waffenruhe vor, erklärt sie aber nicht für gebrochen. Merz und weitere europäische Spitzen fordern, die 48 Stunden bis zum 8. Januar durchlaufen zu lassen.",
+        "quelle": "Tagesspiegel",
+        "url": "https://www.tagesspiegel.de/internationales/liveblog/von-bruch-ist-nicht-die-rede-russland-wirft-der-ukraine-einzelne-verstosse-gegen-waffenruhe-vor-16206302.html"
+      },
+      {
         "tag": "Politik",
-        "text": "Die USA und China verlängern ihren Handelsfrieden bis zum 10. Juli 2027; höhere Zölle und Pekings schärfere Exportkontrollen bleiben ausgesetzt. Der nächste Prüfstein ist das Chipgesetz, über das Trump bis zum 1. Januar entscheiden muss.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/international/zollstreit-handelsstreit-pause-zwischen-usa-und-china-bis-juli-2027-verlaengert/100280069.html"
+        "text": "Peking bestätigt den verlängerten Handelsfrieden mit den USA bis zum 10. Juli 2027; höhere Zölle und schärfere Exportkontrollen bleiben ausgesetzt. Der nächste Prüfstein ist das Chipgesetz, über das Trump bis zum 1. Januar entscheiden muss.",
+        "quelle": "SCMP",
+        "url": "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill"
       },
       {
         "tag": "Unternehmen",
@@ -8212,29 +8216,48 @@
         "url": "https://www.esmmagazine.com/a-brands/imperial-brands-minded-to-back-30-1bn-takeover-offer-from-altria-japan-tobacco-329192"
       },
       {
-        "tag": "Konflikte",
-        "text": "Die Weihnachts-Waffenruhe in der Ukraine hält in den ersten Stunden: Nachts gab es nur kurze Luftalarme in Donezk, Luhansk und auf der Krim. Sie läuft vorerst 48 Stunden, Selenskyj will sie über den 8. Januar hinaus verlängern.",
-        "quelle": "ORF",
-        "url": "https://orf.at/stories/3451918"
-      },
-      {
         "tag": "Energie",
-        "text": "Brent schließt 3,5 % tiefer bei 90,65 $, weil Trump vorerst keinen Angriff auf Iran plant. Drohnen trafen aber drei weitere Tanker vor Basra, und ob der Irak zeitweise kein Öl ausführen konnte, ist strittig.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+        "text": "Brent hält sich knapp über 90 $, obwohl die Durchfahrten durch Hormus vergangene Woche um 41 % auf 126 einbrachen und heute vor Oman erneut ein Schiff getroffen wurde. Solange Trump keinen Angriff auf Iran plant, überwiegt am Markt die Entspannung.",
+        "quelle": "The National",
+        "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
       },
       {
         "tag": "Märkte",
-        "text": "Der Dow schließt mit 50.106 Punkten wieder über 50.000, der Nikkei legt um 0,8 % auf 60.615 Punkte zu. Heute ist Frankfurt geschlossen, New York handelt nur bis 19 Uhr; morgen um 00:30 Uhr folgen Tokios Verbraucherpreise (erwartet 3,2 %).",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-weiter-aufwaerts-dow-ueber-12250933"
+        "text": "Der FTSE 100 steuert mit rund 0,3 % Plus auf den sechsten Gewinntag in Folge zu, London schließt um 13:30 Uhr, New York um 19 Uhr, Frankfurt bleibt zu. Morgen um 00:30 Uhr folgen Tokios Verbraucherpreise (Kernrate erwartet 3,2 % nach 2,9 %).",
+        "quelle": "Investing.com",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/british-stocks-rise-christmas-eve-085037987.html"
       }
     ],
     "details": [
       {
+        "tag": "Konflikte",
+        "titel": "Waffenruhe mit Vorwürfen: Moskau zählt 346 Verstöße, Europa will Verlängerung",
+        "text": "Seit Mittwochabend gilt zwischen Russland und der Ukraine eine 48-stündige Waffenruhe. Die Nacht blieb laut ORF weitgehend ruhig. Am Donnerstagvormittag meldete das russische Verteidigungsministerium dann 346 ukrainische Verstöße, darunter Artilleriefeuer und Drohnen. Von einem Bruch der Vereinbarung sprach es nicht. Unabhängig prüfen lassen sich die Angaben nicht, eine Antwort aus Kiew lag zunächst nicht vor. Neu ist, dass die USA die Feuerpause überwachen und die Militärgeheimdienste beider Seiten daran mitarbeiten.\n\nDeutschland, Frankreich, Großbritannien, Italien, Polen und die EU-Spitze fordern in einer gemeinsamen Erklärung eine durchgehende Waffenruhe bis zum 8. Januar. Vereinbart sind bisher nur zwei weitere Pausen um Neujahr und zum orthodoxen Weihnachtsfest. Selenskyj will danach möglichst gar nicht zum Krieg zurückkehren. Laut Kommersant hat zudem ein Austausch von Gefallenen begonnen: 251 Tote gehen an die Ukraine, 22 an Russland. Über den Austausch von je 700 Gefangenen wird verhandelt.\n\nEin Frieden ist das nicht. Wenige Stunden vor Beginn starben bei russischen Angriffen laut Reuters mindestens 19 Menschen, und die Gespräche über ein dauerhaftes Ende stocken. Entscheidend ist, ob Moskau die gemeldeten Verstöße als Anlass für neue Angriffe nimmt.",
+        "wirkung": [
+          {
+            "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
+            "richtung": "unsicher",
+            "warum": "Hält die Pause und wird verlängert: Friedenshoffnungen drücken die Kurse. Bricht sie: Rückenwind. Die Auftragsbücher ändern sich dadurch kaum."
+          },
+          {
+            "markt": "Europäisches Gas (TTF)",
+            "richtung": "seitwaerts",
+            "warum": "Weniger Angriffe auf Energieanlagen senken das Risiko, wichtiger bleiben aber Wetter und LNG-Angebot."
+          },
+          {
+            "markt": "Euro",
+            "richtung": "seitwaerts",
+            "warum": "Zwei ruhige Tage ändern wenig; erst eine längere Waffenruhe könnte den Euro stützen."
+          }
+        ],
+        "quelle": "Tagesspiegel",
+        "url": "https://www.tagesspiegel.de/internationales/liveblog/von-bruch-ist-nicht-die-rede-russland-wirft-der-ukraine-einzelne-verstosse-gegen-waffenruhe-vor-16206302.html",
+        "zeit": "24.12."
+      },
+      {
         "tag": "Politik",
         "titel": "Sechs Monate Ruhe im Zollstreit, aber das Chipgesetz bleibt die Sollbruchstelle",
-        "text": "Washington und Peking verlängern die Handelspause aus dem Busan-Abkommen von 2025 vom 10. Januar auf den 10. Juli 2027. Das teilten US-Finanzminister Scott Bessent und der Handelsbeauftragte Jamieson Greer am Mittwoch mit. Ausgesetzt bleiben damit höhere Zölle auf Waren des jeweils anderen Landes und die Ausweitung der chinesischen Exportkontrollen auf Seltene Erden. Einzelheiten nannten sie nicht; Peking hatte eine Verlängerung Mitte Dezember angedeutet.\n\nUngelöst ist der Streit um Chips. Der Export Controls Modernization Act würde den Verkauf von Spitzenchips nach China weiter beschränken und Verbündete drängen, weniger Chipmaschinen zu liefern. Trump muss bis zum 1. Januar entscheiden. Er hat vor einem „großen Handelskrieg“ gewarnt, ein Veto aber nicht angekündigt. Laut CNN wird das Gesetz mit oder ohne seine Unterschrift fast sicher in Kraft treten, weil der Kongress ein Veto überstimmen könnte. Laut Reuters prüft China für diesen Fall ein Exportverbot für Seltene Erden.\n\nFür Europa ist die Pause eine Atempause: Autobauer und Maschinenbauer hängen an chinesischen Magneten, ASML am China-Geschäft. Die EU-Kommission kritisiert das Chipgesetz, weil es auch europäische Firmen treffen würde.",
+        "text": "Washington und Peking verlängern die Handelspause aus dem Busan-Abkommen von 2025 vom 10. Januar auf den 10. Juli 2027. Das teilten US-Finanzminister Scott Bessent und der Handelsbeauftragte Jamieson Greer am Mittwoch mit. Ausgesetzt bleiben damit höhere Zölle auf Waren des jeweils anderen Landes und die Ausweitung der chinesischen Exportkontrollen auf Seltene Erden. Chinas Handelsministerium bestätigte die Verlängerung am Donnerstag und will die Gespräche fortsetzen.\n\nUngelöst ist der Streit um Chips. Der Export Controls Modernization Act würde den Verkauf von Spitzenchips nach China weiter beschränken und Verbündete drängen, weniger Chipmaschinen zu liefern. Trump muss bis zum 1. Januar entscheiden. Er hat vor einem „großen Handelskrieg“ gewarnt, ein Veto aber nicht angekündigt. Laut CNN wird das Gesetz mit oder ohne seine Unterschrift fast sicher in Kraft treten, weil der Kongress ein Veto überstimmen könnte. Laut Reuters prüft China für diesen Fall ein Exportverbot für Seltene Erden.\n\nFür Europa ist die Pause eine Atempause: Autobauer und Maschinenbauer hängen an chinesischen Magneten, ASML am China-Geschäft. Die EU-Kommission kritisiert das Chipgesetz, weil es auch europäische Firmen treffen würde.",
         "wirkung": [
           {
             "markt": "Chipwerte (Nvidia, TSMC)",
@@ -8260,31 +8283,6 @@
         "quelle": "Handelsblatt",
         "url": "https://www.handelsblatt.com/politik/international/zollstreit-handelsstreit-pause-zwischen-usa-und-china-bis-juli-2027-verlaengert/100280069.html",
         "zeit": "23.12., 23:45"
-      },
-      {
-        "tag": "Konflikte",
-        "titel": "Die Waffen schweigen vorerst: Was die Weihnachts-Waffenruhe wert ist",
-        "text": "Seit Mittwoch, 22:01 Uhr Berliner Zeit, gilt zwischen Russland und der Ukraine eine 48-stündige Waffenruhe am Boden und in der Luft. Laut ORF hielt sie in den ersten Stunden: In Donezk, Luhansk und auf der Krim gab es nachts kurze Luftalarme, sonst blieb die Ukraine weitgehend ruhig. Beide Seiten drohen bei Verstößen mit einer Antwort. Zwei weitere Pausen sollen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar folgen. Außerdem ist der Austausch von rund 1.400 Gefangenen in Vorbereitung.\n\nUnmittelbar vorher eskalierte der Krieg noch einmal. Russland schoss 76 Raketen und Marschflugkörper sowie rund 240 Drohnen ab, laut Reuters starben mindestens 19 Menschen. Bei Orichiw griff es zudem mit rund 30 Panzern an. Selenskyj sagte „Axios“, Kiew sei bereit, die Pause über den 8. Januar hinaus zu verlängern, zweifelte aber an Putins Zustimmung.\n\nEin Frieden ist das nicht: Die Gespräche über ein dauerhaftes Ende stocken. In Finnland schossen Kampfjets am Mittwoch ein Flugobjekt ab, das aus Russland eingeflogen war. Ob es eine Drohne oder eine Rakete war, wird noch untersucht.",
-        "wirkung": [
-          {
-            "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
-            "richtung": "unsicher",
-            "warum": "Hält die Pause und wird verlängert: Friedenshoffnungen drücken die Kurse. Bricht sie: Rückenwind. Die Auftragsbücher ändern sich dadurch kaum."
-          },
-          {
-            "markt": "Europäisches Gas (TTF)",
-            "richtung": "seitwaerts",
-            "warum": "Weniger Angriffe auf Energieanlagen senken das Risiko, wichtiger bleiben aber Wetter und LNG-Angebot."
-          },
-          {
-            "markt": "Euro",
-            "richtung": "seitwaerts",
-            "warum": "Zwei ruhige Tage ändern wenig; erst eine längere Waffenruhe könnte den Euro stützen."
-          }
-        ],
-        "quelle": "ORF",
-        "url": "https://orf.at/stories/3451918",
-        "zeit": "24.12., 07:36"
       },
       {
         "tag": "Unternehmen",
@@ -8318,8 +8316,8 @@
       },
       {
         "tag": "Energie",
-        "titel": "Öl unter 91 $: Der Markt blendet die Tankerangriffe aus",
-        "text": "Brent fiel am Mittwoch um 3,25 $ oder 3,5 % auf 90,65 $, WTI um 3,6 % auf 81,29 $. Ausschlaggebend war Trumps Aussage, es gebe keinen unmittelbaren Plan für Angriffe auf Iran. Zusätzlich stiegen die US-Rohölvorräte um 0,8 Mio. Barrel, erwartet war ein ähnlich großer Rückgang.\n\nDie Lage auf See gibt weniger Anlass zur Ruhe. Vor Basra trafen Drohnen am Mittwoch drei Tanker. Eine Sicherheitsquelle sagte Al Jazeera, der Irak habe deshalb kein Öl ausführen können; das Ölministerium in Bagdad meldet dagegen unveränderte Exporte. Laut ISW will Iran den Irak so zwingen, den Druck auf proiranische Milizen aufzugeben. Bagdad schickt Badr-Chef Hadi al-Ameri nach Teheran.\n\nGas wurde ebenfalls billiger: TTF verlor 5,3 % auf 66,35 €/MWh. Mildes Wetter und viel Flüssiggas aus den USA überdecken, dass die EU-Speicher mit rund 55 % für diese Jahreszeit so leer sind wie nie.",
+        "titel": "Öl um 90 $: Der Markt blendet die Angriffe auf Schiffe aus",
+        "text": "Brent hielt sich am Donnerstagvormittag knapp über 90 $. Am Mittwoch war der Preis um 3,5 % auf 90,65 $ gefallen, WTI um 3,6 % auf 81,29 $. Ausschlaggebend war Trumps Aussage, es gebe keinen unmittelbaren Plan für Angriffe auf Iran. Zusätzlich stiegen die US-Rohölvorräte um 0,8 Mio. Barrel, erwartet war ein ähnlich großer Rückgang.\n\nDie Lage auf See gibt weniger Anlass zur Ruhe. Laut Kpler und MarineTraffic sanken die Durchfahrten durch Hormus vergangene Woche um 41 % auf 126. Am Donnerstag wurde vor Oman ein Tanker oder sein Schlepper getroffen. Vor Basra trafen Drohnen am Mittwoch drei Tanker. Eine Sicherheitsquelle sagte Al Jazeera, der Irak habe deshalb kein Öl ausführen können; das Ölministerium in Bagdad meldet dagegen unveränderte Exporte. Laut ISW will Iran den Irak so zwingen, den Druck auf proiranische Milizen aufzugeben. Bagdad schickt Badr-Chef Hadi al-Ameri nach Teheran.\n\nGas wurde am Mittwoch ebenfalls billiger und kostet seither gut 66 €/MWh (TTF). Mildes Wetter und viel Flüssiggas aus den USA überdecken, dass die EU-Speicher mit rund 55 % für diese Jahreszeit so leer sind wie nie.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -8342,14 +8340,14 @@
             "warum": "Fällt Öl weiter, sinken die Kosten; bei rund 90 $ bleibt die Entlastung vorerst klein."
           }
         ],
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
-        "zeit": "23.12."
+        "quelle": "The National",
+        "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
+        "zeit": "24.12., 11:23"
       },
       {
         "tag": "Märkte",
         "titel": "Dow über 50.000, Dax in der Weihnachtspause: Ruhiger Handel mit kleinen Umsätzen",
-        "text": "Die Wall Street setzte ihre Erholung fort. Der Dow stieg um 0,65 % auf 50.106 Punkte, der S&P 500 um 0,8 % auf 7.378 und der Nasdaq 100 um 1,2 % auf 27.865. Nvidia machte mit +4,4 % fast den ganzen Vortagesverlust wett, Anthropic sprang um 10,9 %. Seit Jahresbeginn liegt der S&P 500 damit 7,8 % im Plus. Der Dax war zuvor mit 26.306 Punkten in die Pause gegangen, 6,2 % höher als fünf Handelstage zuvor.\n\nIn Asien half der Handelsfrieden: Taiwan gewann am Morgen 1,5 %, der Nikkei schloss 0,8 % höher bei 60.615 Punkten, der Kospi 0,4 % höher. Heute bleibt Frankfurt geschlossen, London handelt bis 13:30 Uhr, New York bis 19 Uhr. Am Freitag ruht der Handel fast überall. Bei so dünnen Umsätzen können einzelne Nachrichten die Kurse stärker bewegen als sonst.\n\nMorgen um 00:30 Uhr kommen die Verbraucherpreise für Tokio; die Kernrate dürfte von 2,9 auf 3,2 % steigen. Am Freitag soll zudem das Kabinett in Tokio den Rekordhaushalt von 151,7 Bio. ¥ beschließen.",
+        "text": "Die Wall Street setzte ihre Erholung fort. Der Dow stieg um 0,65 % auf 50.106 Punkte, der S&P 500 um 0,8 % auf 7.378 und der Nasdaq 100 um 1,2 % auf 27.865. Nvidia machte mit +4,4 % fast den ganzen Vortagesverlust wett, Anthropic sprang um 10,9 %. Seit Jahresbeginn liegt der S&P 500 damit 7,8 % im Plus. Der Dax war zuvor mit 26.306 Punkten in die Pause gegangen, 6,2 % höher als fünf Handelstage zuvor.\n\nIn Asien half der Handelsfrieden: Taiwan gewann am Morgen 1,5 %, der Nikkei schloss 0,8 % höher bei 60.615 Punkten, der Kospi 0,4 % höher. In Europa stiegen FTSE 100 und Stoxx 600 am Vormittag um rund 0,3 %; für London wäre es der sechste Gewinntag in Folge. Frankfurt bleibt heute geschlossen, London handelt bis 13:30 Uhr, New York bis 19 Uhr. Am Freitag ruht der Handel fast überall. Bei so dünnen Umsätzen können einzelne Nachrichten die Kurse stärker bewegen als sonst.\n\nMorgen um 00:30 Uhr kommen die Verbraucherpreise für Tokio; die Kernrate dürfte von 2,9 auf 3,2 % steigen. Am Freitag soll zudem das Kabinett in Tokio den Rekordhaushalt von 151,7 Bio. ¥ beschließen.",
         "wirkung": [
           {
             "markt": "S&P 500",
@@ -8473,9 +8471,9 @@
     ]
   },
   "energie": {
-    "stand": "24.12. 09:08",
+    "stand": "24.12. 12:07",
     "oel": {
-      "lage": "Brent (Februar) schloss am Mittwoch 3,5 % tiefer bei 90,65 $ und lag am Donnerstagmorgen bei rund 90,50 $, weil Trump vorerst keine Angriffe auf Iran plant und die US-Lager um 0,8 Mio. Barrel wuchsen. Neue Drohnentreffer auf drei Tanker vor Basra und widersprüchliche Angaben über die irakischen Exporte halten das Risiko hoch.",
+      "lage": "Brent (Februar) lag am Donnerstagvormittag knapp über 90 $, WTI gab um 0,6 % auf rund 81 $ nach; am Mittwoch hatte Brent 3,5 % auf 90,65 $ verloren, weil Trump vorerst keine Angriffe auf Iran plant und die US-Lager wuchsen. Das Risiko bleibt hoch: Die Durchfahrten durch Hormus brachen vergangene Woche um 41 % ein, und über die irakischen Exporte gibt es weiter widersprüchliche Angaben.",
       "foerderung": [
         {
           "land": "USA",
@@ -8583,11 +8581,11 @@
       }
     },
     "gas": {
-      "lage": "TTF fiel am Mittwoch um 5,3 % auf 66,35 €/MWh ; mildes Wetter und viel LNG aus den USA drücken den Preis. Die EU-Speicher sind nur noch zu rund 55 % gefüllt, die deutschen zu rund 44 %, so wenig wie nie zu dieser Jahreszeit in der EU.",
+      "lage": "TTF bewegte sich am Donnerstagmorgen kaum und kostete rund 66,4 €/MWh, nach einem Minus von 5,3 % am Mittwoch; mildes Wetter und viel LNG aus den USA drücken den Preis. Die EU-Speicher sind nur noch zu rund 55 % gefüllt, die deutschen zu rund 44 %, so wenig wie nie zu dieser Jahreszeit in der EU.",
       "ttf": {
-        "wert": 66.35,
-        "datum": "23.12.",
-        "veraenderung": -5.3
+        "wert": 66.41,
+        "datum": "24.12.",
+        "veraenderung": -0.1
       },
       "speicher": {
         "eu": 55.2,
@@ -8644,7 +8642,7 @@
         {
           "route": "Straße von Hormus",
           "normal": "20,9 Mio. b/d",
-          "lage": "laut UKMTO rund 33 statt 138 Schiffe am Tag; am 23.12. drei Tanker vor Basra getroffen, tags zuvor ein LNG-Tanker vor Khor Fakkan",
+          "lage": "vergangene Woche 126 Durchfahrten nach 215 (Kpler/MarineTraffic); zuletzt Treffer vor Basra, Fudschaira und Oman",
           "status": "rot"
         },
         {
@@ -8767,6 +8765,30 @@
     ],
     "news": [
       {
+        "tag": "Hormus",
+        "titel": "Iran weitet Angriffe auf Schiffe aus: Durchfahrten durch Hormus brechen in einer Woche um 41 % ein",
+        "warum": "Laut Kpler und MarineTraffic sank die Zahl von 215 auf 126, noch vor den jüngsten Treffern. Am Donnerstag wurde vor Oman ein weiterer Tanker oder sein Schlepper getroffen; wer hinter den einzelnen Angriffen steckt, ist nicht unabhängig geklärt.",
+        "quelle": "The National",
+        "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
+        "zeit": "24.12., 11:23",
+        "medien": [
+          "The National",
+          "Al Jazeera"
+        ]
+      },
+      {
+        "tag": "Luftkrieg",
+        "titel": "Saudi-Arabien schießt Rakete und Drohnen ab – Houthis melden Treffer auf Energieanlagen bei Riad und in Yanbu",
+        "warum": "Yanbu ist der wichtigste saudische Ölhafen am Roten Meer. Die Houthis sprechen von einem Brand; bestätigt ist das nicht.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+        "zeit": "24.12., 05:36",
+        "medien": [
+          "Al Jazeera",
+          "TASS"
+        ]
+      },
+      {
         "tag": "Öl",
         "titel": "Ölpreis stabilisiert sich über 90 $ – RBC: Iran greift fast täglich Tanker an",
         "warum": "Brent liegt trotz des Rückgangs vom Mittwoch fast 50 % höher als zu Jahresbeginn. Am Freitag ruht der Handel mit Öl-Futures.",
@@ -8813,30 +8835,6 @@
         "medien": [
           "Solarserver",
           "ingenieur.de"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "US-Rohölvorräte steigen überraschend um 0,8 Mio. Barrel – Brent fällt um mehr als 3 % unter 91 $",
-        "warum": "Erwartet war ein Rückgang um 0,8 Mio. Barrel; auch Benzin (+0,9 Mio.) und Destillate (+1,7 Mio.) legten zu. Zuvor hatte Trump Angriffe auf Iran vorerst ausgeschlossen.",
-        "quelle": "Reuters",
-        "url": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/",
-        "zeit": "23.12., 16:56",
-        "medien": [
-          "Reuters",
-          "Investing.com"
-        ]
-      },
-      {
-        "tag": "Hormus",
-        "titel": "Irans Revolutionsgarden melden drei brennende Tanker in der Straße von Hormus und den Abschuss einer US-Drohne",
-        "warum": "Die Schiffe sollen auf Minen gelaufen sein; unabhängig bestätigt ist das nicht, frühere Minen-Meldungen hat das US-Militär bestritten. Der Ölpreis fiel trotzdem.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
-        "zeit": "23.12.",
-        "medien": [
-          "Al Jazeera",
-          "Euronews"
         ]
       },
       {
