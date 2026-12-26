@@ -1,19 +1,34 @@
 {
-  "aktualisiert": "26.12.2026, 15:06 Uhr",
+  "aktualisiert": "26.12.2026, 18:07 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
-        "tag": "Irak",
-        "titel": "Irakische Miliz Kataib Hisbollah droht: Anwohner sollen Abstand zur US-Botschaft in Bagdad halten",
-        "warum": "Ab 18 Uhr Ortszeit (16 Uhr deutscher Zeit) sollen es mindestens 250 Meter sein. Auslöser sind Festnahmen von Mitgliedern der Miliz; Iraks Innenminister lässt Sicherheitskräfte in der ganzen Hauptstadt aufziehen.",
-        "quelle": "The National",
-        "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/",
-        "zeit": "26.12., 14:12",
+        "tag": "Golf",
+        "titel": "Trümmer einer abgefangenen Houthi-Rakete töten zwei Frauen in Riad, 24 Menschen verletzt",
+        "warum": "Es sind laut AP die ersten gemeldeten Toten durch solche Angriffe in Riad seit Oktober. Die Houthis geben an, zwei Kraftwerke in der Stadt getroffen zu haben, und wollen ihre Angriffe ausweiten.",
+        "quelle": "AP",
+        "url": "https://www.click2houston.com/news/world/2026/12/26/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/",
+        "zeit": "26.12., 15:54",
         "medien": [
-          "The National",
+          "AP",
+          "dpa",
+          "Arab News",
+          "Gulf News",
+          "The Times of Israel"
+        ]
+      },
+      {
+        "tag": "Irak",
+        "titel": "Irak versetzt alle Sicherheitskräfte in höchste Alarmbereitschaft – Miliz droht rund um die US-Botschaft",
+        "warum": "Die Anti-Terror-Einheit will „mit eiserner Faust“ antworten. Kataib Hisbollah hatte Anwohner aufgefordert, ab 16 Uhr deutscher Zeit 250 Meter Abstand zur Botschaft zu halten, nachdem mehrere ihrer Mitglieder festgenommen worden waren.",
+        "quelle": "Reuters",
+        "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-nationwide-security-forces-highest-alert-after-militia-threat",
+        "zeit": "26.12.",
+        "medien": [
           "Reuters",
-          "Al Jazeera",
-          "The New Arab"
+          "CBC",
+          "The New Arab",
+          "Asharq Al-Awsat"
         ]
       },
       {
@@ -41,19 +56,6 @@
           "Business Standard",
           "The Tribune",
           "Al Jazeera"
-        ]
-      },
-      {
-        "tag": "Golf",
-        "titel": "Luftangriff trifft Schiff im jemenitischen Treibstoffhafen Ras Isa: laut Houthi-Medien zwei Tote, Betrieb ausgesetzt",
-        "warum": "Die Houthis machen Saudi-Arabien verantwortlich, Riad äußerte sich zunächst nicht. Um Taiz sind laut örtlicher Behörde rund 65.000 Menschen geflohen, 900.000 droht dort schwerer Trinkwassermangel.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
-        "zeit": "25.12.",
-        "medien": [
-          "Al Jazeera",
-          "Reuters",
-          "The Times of Israel"
         ]
       },
       {
@@ -391,7 +393,7 @@
       ]
     },
     "kalender": {
-      "stand": "26.12., 15:06 Uhr",
+      "stand": "26.12., 18:07 Uhr",
       "termine": [
         {
           "zeit": "2026-12-25T00:30:00+01:00",
@@ -529,7 +531,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "26.12., 15:06 Uhr",
+      "stand": "26.12., 18:07 Uhr",
       "termine": [
         {
           "zeit": "2026-12-25T12:00:00+01:00",
@@ -940,32 +942,45 @@
   "politik": {
     "welt": [
       {
-        "tag": "Irak",
-        "titel": "Irakische Miliz Kataib Hisbollah droht: Anwohner sollen Abstand zur US-Botschaft in Bagdad halten",
-        "warum": "Ab 18 Uhr Ortszeit (16 Uhr deutscher Zeit) sollen es mindestens 250 Meter sein. Auslöser sind Festnahmen von Mitgliedern der Miliz; Iraks Innenminister lässt Sicherheitskräfte in der ganzen Hauptstadt aufziehen.",
-        "quelle": "The National",
-        "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/",
-        "zeit": "26.12., 14:12",
+        "tag": "Saudi-Arabien",
+        "titel": "Trümmer einer abgefangenen Houthi-Rakete töten zwei Frauen in Riad, 24 Menschen verletzt",
+        "warum": "Es sind laut AP die ersten gemeldeten Toten durch solche Angriffe in Riad seit Oktober. Die Houthis geben an, zwei Kraftwerke in der Stadt getroffen zu haben, und wollen ihre Angriffe ausweiten.",
+        "quelle": "AP",
+        "url": "https://www.click2houston.com/news/world/2026/12/26/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/",
+        "zeit": "26.12., 15:54",
         "medien": [
-          "The National",
+          "AP",
+          "dpa",
+          "Arab News",
+          "Gulf News",
+          "The Times of Israel"
+        ]
+      },
+      {
+        "tag": "Irak",
+        "titel": "Irak versetzt alle Sicherheitskräfte in höchste Alarmbereitschaft – Miliz droht rund um die US-Botschaft",
+        "warum": "Die Anti-Terror-Einheit will „mit eiserner Faust“ antworten. Kataib Hisbollah hatte Anwohner aufgefordert, ab 16 Uhr deutscher Zeit 250 Meter Abstand zur Botschaft zu halten, nachdem mehrere ihrer Mitglieder festgenommen worden waren.",
+        "quelle": "Reuters",
+        "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-nationwide-security-forces-highest-alert-after-militia-threat",
+        "zeit": "26.12.",
+        "medien": [
           "Reuters",
-          "Al Jazeera",
-          "The New Arab"
+          "CBC",
+          "The New Arab",
+          "Asharq Al-Awsat"
         ]
       },
       {
         "tag": "Ukraine",
-        "titel": "Ein Toter und mindestens 13 Verletzte in Kiew: Russland greift rund eine Stunde nach Ende der Weihnachts-Waffenruhe an",
-        "warum": "Ein 52-Jähriger starb im Krankenhaus, sieben Verletzte sind laut Bürgermeister Klitschko in kritischem Zustand. Das gesamte linke Dnipro-Ufer und Teile des rechten sind ohne Wasser; die nächste Pause beginnt am 30. Dezember um 22:01 Uhr.",
+        "titel": "Selenskyj: Russland bereitet noch vor Neujahr einen neuen Großangriff vor",
+        "warum": "Er beruft sich auf den Militärgeheimdienst HUR. In Kiew sind rund 3.000 Wohnhäuser ohne Heizung, und der Ukraine fehlen Patriot-Abfangraketen gegen ballistische Geschosse.",
         "quelle": "Kyiv Post",
-        "url": "https://www.kyivpost.com/post/94002",
-        "zeit": "26.12., 08:10",
+        "url": "https://www.kyivpost.com/post/94031",
+        "zeit": "26.12., 15:32",
         "medien": [
           "Kyiv Post",
-          "BBC",
-          "Reuters",
-          "Al Jazeera",
-          "Kyiv Independent"
+          "LB.ua",
+          "dpa"
         ]
       },
       {
@@ -979,19 +994,6 @@
           "Reuters",
           "The Guardian",
           "ZDFheute"
-        ]
-      },
-      {
-        "tag": "Tschad",
-        "titel": "Tschad: 56 Soldaten bei Angriff von Boko Haram am Tschadsee getötet, 145 verletzt",
-        "warum": "Die Armee meldet zugleich mehr als 200 getötete Angreifer. Niger hat die gemeinsame Truppe der Anrainer 2025 verlassen, die Afrikanische Union fordert nun eine stärkere regionale Antwort.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
-        "zeit": "26.12.",
-        "medien": [
-          "Al Jazeera",
-          "TRT Afrika",
-          "Irish Examiner"
         ]
       },
       {
@@ -2473,27 +2475,6 @@
           "naechste": [
             {
               "datum": "Sa 26.12.",
-              "zeit": "13:30",
-              "heim": "Aston Villa",
-              "gast": "Leeds United",
-              "info": "17. Spieltag"
-            },
-            {
-              "datum": "Sa 26.12.",
-              "zeit": "16:00",
-              "heim": "Tottenham Hotspur",
-              "gast": "Bournemouth",
-              "info": "17. Spieltag"
-            },
-            {
-              "datum": "Sa 26.12.",
-              "zeit": "16:00",
-              "heim": "Fulham",
-              "gast": "Brighton & Hove Albion",
-              "info": "17. Spieltag"
-            },
-            {
-              "datum": "Sa 26.12.",
               "zeit": "18:30",
               "heim": "Hull City",
               "gast": "Liverpool",
@@ -2529,6 +2510,20 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "Sa 26.12.",
+              "heim": "Tottenham Hotspur",
+              "gast": "Bournemouth",
+              "ergebnis": "1:0",
+              "info": "17. Spieltag"
+            },
+            {
+              "datum": "Sa 26.12.",
+              "heim": "Aston Villa",
+              "gast": "Leeds United",
+              "ergebnis": "2:0",
+              "info": "17. Spieltag"
+            },
             {
               "datum": "Mo 21.12.",
               "heim": "Chelsea",
@@ -2570,23 +2565,9 @@
               "gast": "Tottenham Hotspur",
               "ergebnis": "2:1",
               "info": "16. Spieltag"
-            },
-            {
-              "datum": "Sa 19.12.",
-              "heim": "Leeds United",
-              "gast": "Fulham",
-              "ergebnis": "3:0",
-              "info": "16. Spieltag"
-            },
-            {
-              "datum": "Sa 19.12.",
-              "heim": "Manchester City",
-              "gast": "Hull City",
-              "ergebnis": "2:1",
-              "info": "16. Spieltag"
             }
           ],
-          "hinweis": "Am Boxing Day (26.12., 16:00) außerdem: Everton – Sunderland und Ipswich – Brentford."
+          "hinweis": "Fulham – Brighton, Everton – Sunderland und Ipswich – Brentford wurden am 26.12. um 16:00 Uhr angepfiffen; die Ergebnisse werden nachgetragen."
         }
       },
       {
@@ -4207,6 +4188,19 @@
       "lage": "Bis Montag ruht der Handel in New York und Frankfurt. China warnt vor „Chaos“, falls Trump das Chipgesetz unterschreibt; am Golf und in der Ukraine hat sich die Lage über Weihnachten verschärft.",
       "meldungen": [
         {
+          "tag": "Golf",
+          "titel": "Luftangriff trifft Schiff im jemenitischen Treibstoffhafen Ras Isa: laut Houthi-Medien zwei Tote, Betrieb ausgesetzt",
+          "warum": "Die Houthis machen Saudi-Arabien verantwortlich, Riad äußerte sich zunächst nicht. Um Taiz sind laut örtlicher Behörde rund 65.000 Menschen geflohen, 900.000 droht dort schwerer Trinkwassermangel.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+          "zeit": "25.12.",
+          "medien": [
+            "Al Jazeera",
+            "Reuters",
+            "The Times of Israel"
+          ]
+        },
+        {
           "tag": "Öl",
           "titel": "Irak schickt nach Angriffen auf mehr als zehn Tanker eine hochrangige Delegation nach Teheran",
           "warum": "Es geht auch um die Entwaffnung der proiranischen Milizen. Geleitet wird die Gruppe von Badr-Chef Hadi al-Amiri, der enge Verbindungen zu den Revolutionsgarden hat; Bagdad beziffert den Schaden der Drohnenangriffe auf mehr als 700 Mio. $. Laut der iranischen Agentur Fars reiste Amiri wegen der Drohungen in Bagdad noch am Samstag zurück.",
@@ -4291,19 +4285,6 @@
             "NBC News",
             "Reuters",
             "The Hill"
-          ]
-        },
-        {
-          "tag": "Handel",
-          "titel": "China wirft den USA vor, den Handel als Waffe einzusetzen, und droht erneut mit „entschlossenen Gegenmaßnahmen“",
-          "warum": "Pekings Botschaft fordert, das Chipgesetz zu stoppen. Der Yuan gab am Freitag nach, unter anderem wegen der drohenden Chip-Beschränkungen.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
-          "zeit": "25.12.",
-          "medien": [
-            "Al Jazeera",
-            "Reuters",
-            "AFP"
           ]
         }
       ]
@@ -5013,6 +4994,34 @@
       "lage": "Russland greift Kiew nach dem Ende der Waffenruhe wieder an, am Golf und im Jemen gehen die Angriffe weiter. Der UN-Sicherheitsrat will am Montag über den Sudan beraten, vor Taiwan zeigt China mit Behördenschiffen Präsenz.",
       "meldungen": [
         {
+          "tag": "Tschad",
+          "titel": "Tschad: 56 Soldaten bei Angriff von Boko Haram am Tschadsee getötet, 145 verletzt",
+          "warum": "Die Armee meldet zugleich mehr als 200 getötete Angreifer. Niger hat die gemeinsame Truppe der Anrainer 2025 verlassen, die Afrikanische Union fordert nun eine stärkere regionale Antwort.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+          "zeit": "26.12.",
+          "medien": [
+            "Al Jazeera",
+            "TRT Afrika",
+            "Irish Examiner"
+          ]
+        },
+        {
+          "tag": "Ukraine",
+          "titel": "Ein Toter und mindestens 13 Verletzte in Kiew: Russland greift rund eine Stunde nach Ende der Weihnachts-Waffenruhe an",
+          "warum": "Ein 52-Jähriger starb im Krankenhaus, sieben Verletzte sind laut Bürgermeister Klitschko in kritischem Zustand. Das gesamte linke Dnipro-Ufer und Teile des rechten sind ohne Wasser; die nächste Pause beginnt am 30. Dezember um 22:01 Uhr.",
+          "quelle": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94002",
+          "zeit": "26.12., 08:10",
+          "medien": [
+            "Kyiv Post",
+            "BBC",
+            "Reuters",
+            "Al Jazeera",
+            "Kyiv Independent"
+          ]
+        },
+        {
           "tag": "Jemen",
           "titel": "Luftangriff trifft Schiff im jemenitischen Treibstoffhafen Ras Isa: laut Houthi-Medien zwei Tote, Betrieb ausgesetzt",
           "warum": "Die Houthis machen Saudi-Arabien verantwortlich, Riad äußerte sich zunächst nicht. Um Taiz sind laut örtlicher Behörde rund 65.000 Menschen geflohen, 900.000 droht dort schwerer Trinkwassermangel.",
@@ -5088,30 +5097,6 @@
           "medien": [
             "The Defense Post",
             "Taipei Times"
-          ]
-        },
-        {
-          "tag": "Zypern",
-          "titel": "Nordzypern: Parteien, die eine Wiedervereinigung wollen, einigen sich auf eine Regierung",
-          "warum": "Erstmals seit 2019 sind Präsident und Regierungschefin für eine föderale Lösung. Das verbessert die Chancen auf neue Gespräche, die 2017 gescheitert waren.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government",
-          "zeit": "25.12.",
-          "medien": [
-            "Al Jazeera",
-            "ZDFheute"
-          ]
-        },
-        {
-          "tag": "Libanon",
-          "titel": "Israel greift auch am ersten Weihnachtstag Ziele im Südlibanon an",
-          "warum": "Getroffen wurden unter anderem Majfadun und Wadi Sibqin, dazu kamen Artillerie und Sprengdrohnen. Opfer meldet der Bericht nicht; formal gilt eine Waffenruhe.",
-          "quelle": "L'Orient Today",
-          "url": "https://today.lorientlejour.com/article/1558838/israel-continues-strikes-in-south-lebanon-on-christmas-day.html",
-          "zeit": "25.12., 10:52",
-          "medien": [
-            "L'Orient Today",
-            "TASS"
           ]
         }
       ]
@@ -5552,6 +5537,44 @@
       "lage": "Die Weihnachtspause in der Ukraine ist vorbei, Kiew wurde rund eine Stunde später beschossen. Am Golf melden Iran, Kuwait und Saudi-Arabien neue Angriffe, im Jemen traf ein Luftschlag den Hafen Ras Isa, und im Sudan droht der Krieg auf Äthiopien überzugreifen.",
       "meldungen": [
         {
+          "tag": "Jemen",
+          "titel": "Houthis erobern den höchsten Gipfel über Taiz – Regierungsvertreter sprechen von „schwerem Verlust“",
+          "warum": "Vom rund 3.000 Meter hohen Al-Arus lässt sich die belagerte Stadt beherrschen; laut UN sind dort rund eine Million Menschen eingeschlossen. Vier Regierungsvertreter bestätigten den Verlust gegenüber AFP.",
+          "quelle": "The New Arab",
+          "url": "https://www.newarab.com/news/yemens-houthis-seize-key-peak-overlooking-taiz",
+          "zeit": "24.12., 11:43",
+          "medien": [
+            "The New Arab",
+            "AFP",
+            "Naharnet",
+            "AP"
+          ]
+        },
+        {
+          "tag": "Luftkrieg",
+          "titel": "Houthis reklamieren Angriffe auf zwei saudische Raffinerien, ein Kraftwerk in Riad und die Gasanlage Shedgum",
+          "warum": "Unabhängig bestätigt ist keiner der Treffer. Die Koalition meldet eine abgefangene Rakete im Osten und vier Drohnen vor Riad.",
+          "quelle": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/24/houthis-strikes-saudi-refineries/",
+          "zeit": "24.12., 10:40",
+          "medien": [
+            "The Defense Post",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "tag": "Jemen",
+          "titel": "Regierungstruppen melden Rückeroberung von Stellungen am höchsten Gipfel über Taiz",
+          "warum": "Erst am Donnerstag war die Eroberung des Al-Arus durch die Houthis bekannt geworden. Die Angaben stammen von der Regierungsseite und sind nicht unabhängig geprüft.",
+          "quelle": "Asharq Al-Awsat",
+          "url": "https://www.arabnews.com/middle-east/simultaneous-houthi-attacks-thwarted-on-multiple-taiz-fronts-3017733",
+          "zeit": "25.12., 08:12",
+          "medien": [
+            "Asharq Al-Awsat",
+            "Arab News"
+          ]
+        },
+        {
           "tag": "Libanon",
           "titel": "Hisbollah-Anhänger blockieren Straßen in Beirut und die Zufahrt zum Flughafen – Weihnachtsbaum angezündet",
           "warum": "Die Proteste gegen die Entwaffnung der Miliz dauern seit über drei Wochen; Premier Salam wirft den Demonstranten vor, Zwietracht zu säen. Ein Hisbollah-nahes Komitee bestreitet die Brandstiftung.",
@@ -5613,43 +5636,6 @@
           "medien": [
             "The National",
             "Khaleej Times"
-          ]
-        },
-        {
-          "tag": "Gaza",
-          "titel": "Israels Armee: Der entführte Soldat Tamir Nimrodi starb wohl durch einen eigenen Luftangriff",
-          "warum": "Der 18-Jährige war laut Untersuchung am 9. Oktober 2023 in einem Gebäude im Norden Gazas getötet worden. Generalstabschef Zamir nahm die Ergebnisse an.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza",
-          "zeit": "25.12.",
-          "medien": [
-            "Al Jazeera"
-          ]
-        },
-        {
-          "tag": "Hormus",
-          "titel": "Revolutionsgarden melden zwei weitere brennende Tanker östlich der Straße von Hormus",
-          "warum": "Die Schiffe sollen nördlich der Insel Ghanam auf Minen gelaufen sein und illegal Öl transportiert haben. Belege fehlen; die USA nennen die Minenberichte eine Lüge.",
-          "quelle": "dpa",
-          "url": "https://www.anews.com.tr/middle-east/2026/12/25/two-tankers-strike-mines-in-strait-of-hormuz-iran-says",
-          "zeit": "25.12.",
-          "medien": [
-            "dpa",
-            "Al Jazeera",
-            "Gulf News",
-            "ZDFheute"
-          ]
-        },
-        {
-          "tag": "Hormus",
-          "titel": "Araghchi: Hormus öffnet erst wieder, wenn die USA ihre Angriffe und den Krieg beenden",
-          "warum": "Irans Außenminister sagte das am Freitag in Usbekistan. Eine schnelle Entspannung für Tanker und Ölmarkt ist damit nicht in Sicht.",
-          "quelle": "Iran International",
-          "url": "https://www.iranintl.com/en/202612259263",
-          "zeit": "25.12., 06:58",
-          "medien": [
-            "Iran International",
-            "Al Jazeera"
           ]
         }
       ]
@@ -6827,6 +6813,31 @@
       "lage": "Der Ölhandel ruht bis Montag, während am Golf neue Tankermeldungen eingehen. In Deutschland stehen die Netzentgelte ab 2029 fest; zum Jahreswechsel greifen das EU-Verbot für russisches Gas und die Stromsteuersenkung.",
       "meldungen": [
         {
+          "tag": "Häfen",
+          "titel": "Luftangriff trifft Schiff im jemenitischen Treibstoffhafen Ras Isa: laut Houthi-Medien zwei Tote, Betrieb ausgesetzt",
+          "warum": "Die Houthis machen Saudi-Arabien verantwortlich, Riad äußerte sich zunächst nicht. Um Taiz sind laut örtlicher Behörde rund 65.000 Menschen geflohen, 900.000 droht dort schwerer Trinkwassermangel.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+          "zeit": "25.12.",
+          "medien": [
+            "Al Jazeera",
+            "Reuters",
+            "The Times of Israel"
+          ]
+        },
+        {
+          "tag": "Öl",
+          "titel": "Iran droht mit Ausfall von 25 Mio. Barrel Öl pro Tag, falls die USA wieder angreifen",
+          "warum": "Der Sprecher der Revolutionsgarden nennt auch Erdgas und Düngemittel. Es ist eine Drohung, kein aktueller Ausfall; sie dürfte aber die Risikoprämie am Montag stützen.",
+          "quelle": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-threatens-turn-us-ai-infrastructure-ashes-if-war-resumes",
+          "zeit": "25.12., 14:16",
+          "medien": [
+            "Middle East Eye",
+            "Al Jazeera"
+          ]
+        },
+        {
           "tag": "Gas",
           "titel": "Europas Gaspreis fällt auf den tiefsten Stand seit August – sechste Woche in Folge mit Minus",
           "warum": "Rekordnahe LNG-Importe und Trumps Zurückhaltung gegenüber Iran drücken den Preis. Die Speicher sind aber ungewöhnlich leer, und ab 1. Januar entfällt russisches LNG.",
@@ -6899,30 +6910,6 @@
           "medien": [
             "The National",
             "Al Jazeera"
-          ]
-        },
-        {
-          "tag": "Netzentgelte",
-          "titel": "Bundesnetzagentur beschließt neue Netzentgelte ab 2029: Solarhaushalte und Erzeuger zahlen mit",
-          "warum": "Haushalte mit Solaranlage zahlen voraussichtlich unter 100 € mehr im Jahr, neue Kraftwerke 4 bis 7 € je Kilowatt. Der Solarverband BSB erwartet Klagen.",
-          "quelle": "Solarserver",
-          "url": "https://www.solarserver.de/2026/12/23/agnes-festlegung-der-bundesnetzagentur-erlassen",
-          "zeit": "23.12.",
-          "medien": [
-            "Solarserver",
-            "ingenieur.de"
-          ]
-        },
-        {
-          "tag": "Luftkrieg",
-          "titel": "Saudi-Arabien schießt Rakete und Drohnen ab – Houthis melden Treffer auf Energieanlagen bei Riad und in Yanbu",
-          "warum": "Yanbu ist der wichtigste saudische Ölhafen am Roten Meer. Die Houthis sprechen von einem Brand; bestätigt ist das nicht.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
-          "zeit": "24.12., 05:36",
-          "medien": [
-            "Al Jazeera",
-            "TASS"
           ]
         }
       ]
@@ -7225,7 +7212,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 26.12., 15:06 Uhr",
+    "stand": "Stand 26.12., 18:07 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7414,8 +7401,21 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Rund eine Stunde nach dem Ende der Weihnachts-Waffenruhe schlugen in der Nacht zum Samstag ballistische Raketen in Kiew ein: Ein Mensch starb, 13 wurden verletzt. Rund 3.000 Gebäude sind ohne Heizung, das linke Dnipro-Ufer und Teile des rechten ohne Wasser; 265.000 Haushalte haben wieder Strom. Eine Verlängerung hatte Moskau abgelehnt, die nächste 48-Stunden-Pause beginnt am 30. Dezember um 22:01 Uhr.",
+        "lage": "Nach dem Raketenangriff auf Kiew kurz nach Ende der Weihnachts-Waffenruhe sind rund 3.000 Wohnhäuser ohne Heizung; ein Mensch starb, 13 wurden verletzt. Selenskyj warnt, Russland sammle Raketen für einen weiteren Großangriff noch vor Neujahr. Eine durchgehende Feuerpause lehnte Moskau ab, die nächste 48-Stunden-Pause beginnt am 30. Dezember um 22:01 Uhr.",
         "meldungen": [
+          {
+            "tag": "Ukraine",
+            "titel": "Selenskyj: Russland bereitet noch vor Neujahr einen neuen Großangriff vor",
+            "warum": "Er beruft sich auf den Militärgeheimdienst HUR. In Kiew sind rund 3.000 Wohnhäuser ohne Heizung, und der Ukraine fehlen Patriot-Abfangraketen gegen ballistische Geschosse.",
+            "quelle": "Kyiv Post",
+            "url": "https://www.kyivpost.com/post/94031",
+            "zeit": "26.12., 15:32",
+            "medien": [
+              "Kyiv Post",
+              "LB.ua",
+              "dpa"
+            ]
+          },
           {
             "tag": "Ukraine",
             "titel": "Rund 3.000 Gebäude in Kiew ohne Heizung, große Teile der Stadt ohne Wasser",
@@ -7468,20 +7468,6 @@
               "Kyiv Independent",
               "t-online"
             ]
-          },
-          {
-            "tag": "Ukraine",
-            "titel": "Kreml: Die Waffenruhe hält, auch die Pausen zu Neujahr und zum orthodoxen Weihnachtsfest sollen gelingen",
-            "warum": "Beide Seiten melden weiter Tausende Verstöße: Moskau zählt 3.210, Kiew 101 Gefechte und 655 Artillerieangriffe binnen 24 Stunden. Unabhängig geprüft ist das nicht.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
-            "zeit": "25.12.",
-            "medien": [
-              "Al Jazeera",
-              "AP",
-              "AFP",
-              "TASS"
-            ]
           }
         ]
       },
@@ -7491,20 +7477,20 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "In Bagdad spitzt sich der Machtkampf zwischen Premier Zaidi und der irannahen Miliz Kataib Hisbollah zu: Nach Festnahmen fordert sie Anwohner auf, ab 16 Uhr deutscher Zeit mindestens 250 Meter Abstand zur US-Botschaft zu halten. Iran meldete am Freitag vier und am Samstag drei brennende Tanker nahe der Straße von Hormus; belegt ist das nicht, und es bleibt offen, ob sich die Angaben überschneiden. Ernsthafte Gespräche mit den USA über eine Waffenruhe gibt es laut Außenminister Araghchi nicht, die US-Seeblockade bleibt.",
+        "lage": "In Bagdad stehen sich die Regierung und die irannahe Miliz Kataib Hisbollah gegenüber: Nach Festnahmen drohte sie rund um die US-Botschaft, der Irak versetzte alle Sicherheitskräfte in höchste Alarmbereitschaft. Bis 18 Uhr lag kein Bericht über einen Angriff auf die Botschaft vor, Iran mahnt zur Zurückhaltung. Teheran meldet weiter brennende Tanker nahe der Straße von Hormus, unabhängig belegt ist das nicht; ernsthafte Gespräche mit den USA gibt es laut Außenminister Araghchi nicht.",
         "meldungen": [
           {
             "tag": "Irak",
-            "titel": "Irakische Miliz Kataib Hisbollah droht: Anwohner sollen Abstand zur US-Botschaft in Bagdad halten",
-            "warum": "Ab 18 Uhr Ortszeit (16 Uhr deutscher Zeit) sollen es mindestens 250 Meter sein. Auslöser sind Festnahmen von Mitgliedern der Miliz; Iraks Innenminister lässt Sicherheitskräfte in der ganzen Hauptstadt aufziehen.",
-            "quelle": "The National",
-            "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/",
-            "zeit": "26.12., 14:12",
+            "titel": "Irak versetzt alle Sicherheitskräfte in höchste Alarmbereitschaft – Miliz droht rund um die US-Botschaft",
+            "warum": "Die Anti-Terror-Einheit will „mit eiserner Faust“ antworten. Kataib Hisbollah hatte Anwohner aufgefordert, ab 16 Uhr deutscher Zeit 250 Meter Abstand zur Botschaft zu halten, nachdem mehrere ihrer Mitglieder festgenommen worden waren.",
+            "quelle": "Reuters",
+            "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-nationwide-security-forces-highest-alert-after-militia-threat",
+            "zeit": "26.12.",
             "medien": [
-              "The National",
               "Reuters",
-              "Al Jazeera",
-              "The New Arab"
+              "CBC",
+              "The New Arab",
+              "Asharq Al-Awsat"
             ]
           },
           {
@@ -7569,8 +7555,50 @@
         "name": "Jemen: Houthis gegen Saudi-Arabien",
         "stufe": 3,
         "seit": "Juli 2026 (Ende der Waffenruhe)",
-        "lage": "Ein Luftangriff traf am Freitag ein Schiff im Treibstoffhafen Ras Isa; Houthi-Medien melden zwei Tote und machen Saudi-Arabien verantwortlich. Um Taiz wehrten Regierungstruppen nach eigenen Angaben neue Angriffe ab, rund 65.000 Menschen sind dort geflohen. Die letzte große Straße der Stadt nach Süden ist seit dem 9. Dezember zu, laut UN droht rund 900.000 Menschen schwerer Trinkwassermangel.",
+        "lage": "Der Krieg zwischen den Houthis und Saudi-Arabien hat am Samstag Riad getroffen: Trümmer einer abgefangenen Rakete töteten zwei Frauen, 24 Menschen wurden verletzt. In Taiz starben laut Regierung sieben Menschen durch eine Houthi-Drohne auf eine Schule mit Vertriebenen. Die saudi-geführte Koalition ging nach eigenen Angaben gegen vier Schiffe in Ras Isa vor und droht weiteren Frachtern.",
         "meldungen": [
+          {
+            "tag": "Saudi-Arabien",
+            "titel": "Trümmer einer abgefangenen Houthi-Rakete töten zwei Frauen in Riad, 24 Menschen verletzt",
+            "warum": "Es sind laut AP die ersten gemeldeten Toten durch solche Angriffe in Riad seit Oktober. Die Houthis geben an, zwei Kraftwerke in der Stadt getroffen zu haben, und wollen ihre Angriffe ausweiten.",
+            "quelle": "AP",
+            "url": "https://www.click2houston.com/news/world/2026/12/26/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/",
+            "zeit": "26.12., 15:54",
+            "medien": [
+              "AP",
+              "dpa",
+              "Arab News",
+              "Gulf News",
+              "The Times of Israel"
+            ]
+          },
+          {
+            "tag": "Ras Isa",
+            "titel": "Saudi-geführte Koalition geht gegen vier Schiffe im Houthi-Hafen Ras Isa vor",
+            "warum": "Sie sollen die UN-Kontrollen umgangen und Nachschub für die Houthis gebracht haben. Wie die Koalition vorging, sagt sie nicht; jedem weiteren Schiff ohne Genehmigung droht sie dasselbe an.",
+            "quelle": "Arab News",
+            "url": "https://arabnews.com/saudi-arabia/coalition-takes-action-against-four-vessels-accused-of-smuggling-supplies-to-houthis-3017861",
+            "zeit": "26.12., 16:01",
+            "medien": [
+              "Arab News",
+              "Saudi Gazette",
+              "Xinhua"
+            ]
+          },
+          {
+            "tag": "Jemen",
+            "titel": "Sieben Tote und 60 Verletzte: Drohne trifft Schule mit Vertriebenen in Taiz",
+            "warum": "Die Regierung macht die Houthis verantwortlich. In der Schule hatten Menschen Schutz gesucht, die vor den Kämpfen um die Stadt geflohen sind.",
+            "quelle": "Reuters",
+            "url": "https://www.yahoo.com/news/articles/seven-killed-strike-school-yemens-131433161.html",
+            "zeit": "26.12.",
+            "medien": [
+              "Reuters",
+              "The Defense Post",
+              "The New Arab",
+              "Newsmax"
+            ]
+          },
           {
             "tag": "Jemen",
             "titel": "Luftangriff trifft Schiff im jemenitischen Treibstoffhafen Ras Isa: laut Houthi-Medien zwei Tote, Betrieb ausgesetzt",
@@ -7586,18 +7614,6 @@
           },
           {
             "tag": "Jemen",
-            "titel": "Regierungstruppen melden Rückeroberung von Stellungen am höchsten Gipfel über Taiz",
-            "warum": "Erst am Donnerstag war die Eroberung des Al-Arus durch die Houthis bekannt geworden. Die Angaben stammen von der Regierungsseite und sind nicht unabhängig geprüft.",
-            "quelle": "Asharq Al-Awsat",
-            "url": "https://www.arabnews.com/middle-east/simultaneous-houthi-attacks-thwarted-on-multiple-taiz-fronts-3017733",
-            "zeit": "25.12., 08:12",
-            "medien": [
-              "Asharq Al-Awsat",
-              "Arab News"
-            ]
-          },
-          {
-            "tag": "Jemen",
             "titel": "ISW: Mit dem Gipfel über Taiz haben die Houthis einen klaren Vorteil beim Angriff auf die Stadt",
             "warum": "In Taiz sind Nahrung, Wasser und Treibstoff knapp. Zugleich griffen die Houthis Energieanlagen in Riad, Yanbu und Shedgum an.",
             "quelle": "ISW / Critical Threats",
@@ -7605,32 +7621,6 @@
             "zeit": "24.12.",
             "medien": [
               "ISW / Critical Threats"
-            ]
-          },
-          {
-            "tag": "Luftkrieg",
-            "titel": "Houthis reklamieren Angriffe auf zwei saudische Raffinerien, ein Kraftwerk in Riad und die Gasanlage Shedgum",
-            "warum": "Unabhängig bestätigt ist keiner der Treffer. Die Koalition meldet eine abgefangene Rakete im Osten und vier Drohnen vor Riad.",
-            "quelle": "The Defense Post",
-            "url": "https://thedefensepost.com/2026/12/24/houthis-strikes-saudi-refineries/",
-            "zeit": "24.12., 10:40",
-            "medien": [
-              "The Defense Post",
-              "Al Jazeera"
-            ]
-          },
-          {
-            "tag": "Jemen",
-            "titel": "Houthis erobern den höchsten Gipfel über Taiz – Regierungsvertreter sprechen von „schwerem Verlust“",
-            "warum": "Vom rund 3.000 Meter hohen Al-Arus lässt sich die belagerte Stadt beherrschen; laut UN sind dort rund eine Million Menschen eingeschlossen. Vier Regierungsvertreter bestätigten den Verlust gegenüber AFP.",
-            "quelle": "The New Arab",
-            "url": "https://www.newarab.com/news/yemens-houthis-seize-key-peak-overlooking-taiz",
-            "zeit": "24.12., 11:43",
-            "medien": [
-              "The New Arab",
-              "AFP",
-              "Naharnet",
-              "AP"
             ]
           }
         ]
@@ -8131,7 +8121,7 @@
       }
     ],
     "markt": {
-      "lage": "Brent schloss am Donnerstag bei 90,80 $, in der Woche ein Plus von rund 0,9 %; erst am Montag kann der Ölmarkt auf die neuen Tankermeldungen, den Angriff auf Ras Isa und die Drohnen auf Kuwait reagieren. TTF-Gas lag zuletzt bei knapp 65 €/MWh, Gold bei rund 3.646 $, Rheinmetall ging mit 824,30 € in die Pause.",
+      "lage": "Brent schloss am Donnerstag bei 90,80 $, in der Woche ein Plus von rund 0,9 %; erst am Montag kann der Ölmarkt auf die neuen Tankermeldungen, die Rakete auf Riad, die Angriffe bei Ras Isa und die Drohnen auf Kuwait reagieren. TTF-Gas lag zuletzt bei knapp 65 €/MWh, Gold bei rund 3.646 $, Rheinmetall ging mit 824,30 € in die Pause.",
       "routen": [
         {
           "route": "Straße von Hormus",
@@ -8139,7 +8129,7 @@
         },
         {
           "route": "Rotes Meer / Bab al-Mandab",
-          "status": "Luftangriff auf ein Schiff im Houthi-Hafen Ras Isa (25.12.), Betrieb laut jemenitischen Medien ausgesetzt; Kämpfe um Taiz"
+          "status": "Koalition geht gegen vier Schiffe bei Ras Isa vor (26.12.) und droht weiteren Frachtern ohne Genehmigung; Kämpfe um Taiz"
         },
         {
           "route": "Suezkanal",
@@ -8252,31 +8242,31 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, libanesisches Gesundheitsministerium, Houthi-Behörden laut AFP/Reuters, UN-Angaben zu Kuba laut Al Jazeera; UN News 7.12.; Stand 26.12.2026; Dabanga (Sudan, 21.12.), Al Jazeera (Jemen, Ukraine, 25./26.12.)"
   },
   "briefing": {
-    "stand": "26.12., 15:06 Uhr",
+    "stand": "26.12., 18:07 Uhr",
     "saetze": [
       {
+        "tag": "Golf",
+        "text": "Der Jemen-Krieg trifft Riad: Trümmer einer abgefangenen Houthi-Rakete töten zwei Frauen und verletzen 24 Menschen. Die saudi-geführte Koalition geht zugleich gegen vier Schiffe bei Ras Isa vor. Brent schloss am Donnerstag bei 90,80 $ und reagiert erst am Montag.",
+        "quelle": "AP",
+        "url": "https://www.click2houston.com/news/world/2026/12/26/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/"
+      },
+      {
         "tag": "Konflikte",
-        "text": "In Bagdad droht eine Eskalation: Die irannahe Miliz Kataib Hisbollah fordert Anwohner auf, ab 16 Uhr deutscher Zeit mindestens 250 Meter Abstand zur US-Botschaft zu halten. Auslöser sind Festnahmen ihrer Mitglieder, Sicherheitskräfte rücken in der ganzen Stadt aus.",
-        "quelle": "The National",
-        "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/"
+        "text": "Der Irak versetzt alle Sicherheitskräfte in höchste Alarmbereitschaft, nachdem die irannahe Miliz Kataib Hisbollah rund um die US-Botschaft in Bagdad gedroht hat. Ihre Frist lief um 16 Uhr deutscher Zeit ab, bis 18 Uhr lag kein Bericht über einen Angriff vor.",
+        "quelle": "Reuters",
+        "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-nationwide-security-forces-highest-alert-after-militia-threat"
       },
       {
         "tag": "Ukraine",
-        "text": "Nach dem Raketenangriff auf Kiew kurz nach Ende der Waffenruhe sind rund 3.000 Gebäude ohne Heizung und große Teile der Stadt ohne Wasser. Ein Mensch starb, 13 wurden verletzt. Die nächste Pause beginnt erst am 30. Dezember um 22:01 Uhr.",
-        "quelle": "ITV News",
-        "url": "https://www.itv.com/news/2026-12-26/russian-missiles-and-drones-pummel-ukraine-hours-after-christmas-ceasefire-ends"
+        "text": "Selenskyj warnt vor einem neuen russischen Großangriff noch vor Neujahr. In Kiew sind nach den Raketen der vergangenen Nacht rund 3.000 Wohnhäuser ohne Heizung. Die nächste Waffenruhe beginnt am 30. Dezember um 22:01 Uhr.",
+        "quelle": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/94031"
       },
       {
         "tag": "Politik",
-        "text": "China warnt vor „Chaos“ in den weltweiten Lieferketten, falls Trump das Chipgesetz unterschreibt. Bis Samstagnachmittag war keine Unterschrift gemeldet, die Frist läuft bis 1. Januar; Peking prüft laut Reuters ein Exportverbot für Seltene Erden.",
+        "text": "China warnt vor „Chaos“ in den weltweiten Lieferketten, falls Trump das Chipgesetz unterschreibt. Bis Samstag, 18 Uhr, war keine Unterschrift gemeldet, die Frist läuft bis 1. Januar; Peking prüft laut Reuters ein Exportverbot für Seltene Erden.",
         "quelle": "Axios",
         "url": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths"
-      },
-      {
-        "tag": "Energie",
-        "text": "Katar beschwert sich beim UN-Sicherheitsrat über Irans Angriff auf den LNG-Tanker „Al Shamal“, und Iran meldet weitere brennende Tanker nahe Hormus, ohne Belege. Der Ölmarkt reagiert erst am Montag, Brent schloss am Donnerstag bei 90,80 $.",
-        "quelle": "The Peninsula",
-        "url": "https://thepeninsulaqatar.com/article/25/12/2026/qatar-sends-two-identical-letters-to-un,-unsc-over-irans-targeting-of-qatari-lng-carrier-al-shamal"
       },
       {
         "tag": "Märkte",
@@ -8287,9 +8277,34 @@
     ],
     "details": [
       {
+        "tag": "Golf",
+        "titel": "Tote in Riad, vier Schiffe bei Ras Isa: Der Krieg zwischen Houthis und Saudi-Arabien verschärft sich",
+        "text": "Trümmer eines abgefangenen Marschflugkörpers haben am Samstag in Riad zwei Frauen getötet, eine Ägypterin und eine Syrerin. 24 Menschen wurden verletzt. Laut AP sind es die ersten gemeldeten Toten durch solche Angriffe in der Hauptstadt seit Oktober. Die Houthis geben an, zwei Kraftwerke in Riad und ein Radar in Chamis Muschait angegriffen zu haben, und kündigen weitere Angriffe an. Die Behörden sprechen von begrenzten Schäden an zivilen Gebäuden.\n\nDie saudi-geführte Koalition teilte am Nachmittag mit, sie sei gegen vier Schiffe vorgegangen, die Nachschub für die Houthis nach Ras Isa gebracht haben sollen. Einzelheiten nannte sie nicht. Am Freitag hatte ein Luftangriff dort ein Schiff getroffen. Frachtern, die ohne UN-Genehmigung jemenitische Häfen anlaufen, droht sie dasselbe an. In Taiz starben laut jemenitischer Regierung sieben Menschen, als eine Houthi-Drohne eine Schule mit Vertriebenen traf; 60 wurden verletzt.\n\nFür die Märkte zählt, ob saudische Energieanlagen oder Exporthäfen Schaden nehmen. Saudi-Arabien leitet Öl über die Ost-West-Pipeline ans Rote Meer, um die Straße von Hormus zu umgehen, und genau dieser Ausweichweg liegt in Reichweite der Houthis.",
+        "wirkung": [
+          {
+            "markt": "Brent",
+            "richtung": "unsicher",
+            "warum": "Treffen die Houthis Ölanlagen oder Häfen am Roten Meer: Der Preis dürfte am Montag steigen. Bleibt es bei Schäden in Riad: Die Wirkung dürfte klein sein."
+          },
+          {
+            "markt": "Tankerfracht & Versicherung",
+            "richtung": "steigt",
+            "warum": "Schiffe im südlichen Roten Meer müssen nun mit Angriffen beider Seiten rechnen; das spricht für höhere Prämien."
+          },
+          {
+            "markt": "Gold",
+            "richtung": "unsicher",
+            "warum": "Weitet sich der Krieg aus: mehr Nachfrage nach Sicherheit. Beruhigt sich die Lage: Die hohen US-Renditen bremsen."
+          }
+        ],
+        "quelle": "AP",
+        "url": "https://www.click2houston.com/news/world/2026/12/26/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/",
+        "zeit": "26.12., 15:54"
+      },
+      {
         "tag": "Konflikte",
-        "titel": "Bagdad: Machtkampf zwischen Regierung und irannaher Miliz erreicht die US-Botschaft",
-        "text": "Kataib Hisbollah hat am Samstag Anwohner aufgefordert, ab 18 Uhr Ortszeit (16 Uhr deutscher Zeit) mindestens 250 Meter Abstand zur US-Botschaft in Bagdad zu halten. Zuvor hatten Sicherheitskräfte in der Nacht mehrere Mitglieder der Miliz festgenommen. Sie droht auch dem Umfeld von Premier Ali al-Zaidi: Kunden einer Bank, die sie ihm zurechnet, sollen binnen drei Tagen ihr Geld abziehen, Beschäftigte seiner Firmen kündigen. Das Innenministerium schickt Einheiten in die ganze Hauptstadt.\n\nZaidi will die Milizen unter staatliche Kontrolle bringen. Anfang Dezember hatte er die drei Brigaden von Kataib Hisbollah aufgelöst und den Abzug aus der Hochburg Dschurf al-Sachar südwestlich von Bagdad verlangt. Am Freitag bekannte sich die Gruppe zu einem Drohnenangriff auf eine US-Basis in Kuwait. Das sei Vergeltung für einen Angriff vom Montag, bei dem vier Mitglieder der iranischen Revolutionsgarden starben.\n\nOb es bei der Drohung bleibt, war am Nachmittag offen. Ein Angriff auf die Botschaft könnte eine amerikanische Antwort auslösen und den Irak tiefer in den Krieg zwischen den USA und Iran ziehen. Der irakische Delegationschef Hadi al-Amiri reiste laut der iranischen Agentur Fars vorzeitig aus Teheran zurück.",
+        "titel": "Bagdad: Höchste Alarmstufe nach der Drohung einer irannahen Miliz rund um die US-Botschaft",
+        "text": "Der Irak hat am Samstag alle Sicherheitskräfte und das Militär in höchste Alarmbereitschaft versetzt. Zuvor hatte Kataib Hisbollah Anwohner aufgefordert, ab 18 Uhr Ortszeit (16 Uhr deutscher Zeit) mindestens 250 Meter Abstand zur US-Botschaft in Bagdad zu halten. Die Anti-Terror-Einheit kündigte eine Antwort „mit eiserner Faust“ an. Bis 18 Uhr deutscher Zeit lag kein Bericht über einen Angriff auf die Botschaft vor.\n\nAuslöser waren Razzien, bei denen laut Asharq Al-Awsat drei Kommandeure der Miliz festgenommen wurden. Die Gruppe soll geplant haben, die Hauptstadt mit rund 2.000 Fahrzeugen lahmzulegen, davon aber abgerückt sein. Sie droht auch dem Umfeld von Premier Ali al-Zaidi: Kunden einer Bank, die sie ihm zurechnet, sollen binnen drei Tagen ihr Geld abziehen, Beschäftigte seiner Firmen kündigen. Zaidi will die Milizen unter staatliche Kontrolle bringen und hatte Anfang Dezember drei Brigaden der Gruppe aufgelöst.\n\nDie Außenminister des Irak und Irans rufen zur Mäßigung auf. Heikel bleibt die Rolle der USA: Laut Axios bestätigte ein US-Vertreter, dass die USA hinter dem Drohnenangriff stehen, bei dem im Irak Angehörige der iranischen Revolutionsgarden starben. Reuters konnte das nicht überprüfen, das Pentagon äußert sich nicht. Ein Angriff auf die Botschaft könnte den Irak tiefer in den Krieg zwischen den USA und Iran ziehen.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -8307,14 +8322,14 @@
             "warum": "Neue Angriffe auf US-Einrichtungen stützen die Erwartung höherer Ausgaben für Luft- und Drohnenabwehr."
           }
         ],
-        "quelle": "The National",
-        "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/",
-        "zeit": "26.12., 14:12"
+        "quelle": "Reuters",
+        "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-nationwide-security-forces-highest-alert-after-militia-threat",
+        "zeit": "26.12."
       },
       {
         "tag": "Ukraine",
-        "titel": "Raketen auf Kiew eine Stunde nach der Waffenruhe: 3.000 Gebäude ohne Heizung",
-        "text": "Um 22:01 Uhr deutscher Zeit lief die 48-stündige Weihnachts-Waffenruhe aus. Rund eine Stunde später meldete Kiews Bürgermeister Klitschko Explosionen und einen Angriff mit ballistischen Raketen. Getroffen wurde eine Infrastrukturanlage, laut Kyiv Independent fielen Strom und Wasser in Teilen der Stadt aus. Ein 52-Jähriger starb, 13 Menschen wurden verletzt, sieben davon sind laut Klitschko in kritischem Zustand. Das gesamte linke Dnipro-Ufer und Teile des rechten sind ohne Wasser, auch ein fünfstöckiges Wohnhaus wurde beschädigt. Rund 3.000 Gebäude haben keine Heizung, 1.000 davon seit diesem Angriff. Der Versorger DTEK brachte den Strom für 265.000 Haushalte zurück, im Osten der Stadt fehlt er teils noch. Moskau meldet einen Treffer auf ein Wärmekraftwerk. Landesweit zählte die ukrainische Luftwaffe zusätzlich 73 Drohnen, von denen sie 56 abwehrte; von den ballistischen Raketen fing sie keine ab. Schäden gab es auch in Winnyzja und Ternopil. Schon in den Tagen zuvor waren Tausende Haushalte bei Temperaturen um null Grad ohne Heizung.\n\nWährend der Pause blieben große Luftangriffe laut US-Militär auf beiden Seiten aus, an der Front wurde aber weiter gekämpft: Kiew zählte am ersten Weihnachtstag 101 russische Angriffe, Moskau warf der Ukraine mehr als 3.000 Verstöße vor. Selenskyj, fünf europäische Länder und die EU wollten eine durchgehende Feuerpause bis zum 8. Januar. Der Kreml sagt, Putin habe keine konkreten Vorschläge erhalten.\n\nZwei weitere Pausen sind geplant, ab 30. Dezember und ab 5. Januar, jeweils um 22:01 Uhr für 48 Stunden. Auf ein baldiges Kriegsende deutet wenig hin: Putin hält an seinen Gebietsforderungen fest und lässt 2027 286.000 Wehrpflichtige einziehen, 25.000 mehr als in diesem Jahr. Trump sagt, die Ukraine brauche Patriot-Raketen „dringend“, nennt aber weder Zahl noch Liefertermin.",
+        "titel": "Kiew friert, Selenskyj warnt vor dem nächsten Großangriff noch vor Neujahr",
+        "text": "Russland sammelt laut Präsident Selenskyj Raketen für einen weiteren Großangriff in den letzten Tagen des Jahres. Er beruft sich auf den Militärgeheimdienst HUR. In der Nacht zum Samstag habe Russland elf ballistische Raketen eingesetzt, ein Teil davon stamme aus Nordkorea. Der Ukraine fehlen Abfangraketen für das Patriot-System.\n\nUm 22:01 Uhr deutscher Zeit war am Freitag die 48-stündige Weihnachts-Waffenruhe ausgelaufen, rund eine Stunde später schlugen Raketen in Kiew ein. Ein 52-Jähriger starb, 13 Menschen wurden verletzt. Getroffen wurden Kraftwerke, Stromleitungen und eine Pumpstation für die Wasserversorgung. Rund 3.000 Wohnhäuser haben keine Heizung. Der Versorger DTEK brachte den Strom für 265.000 Haushalte zurück.\n\nEine durchgehende Feuerpause bis zum orthodoxen Weihnachtsfest nahm Putin laut Selenskyj nicht an. Zwei weitere Pausen sind geplant, ab 30. Dezember und ab 5. Januar, jeweils um 22:01 Uhr für 48 Stunden. Auf ein baldiges Kriegsende deutet wenig hin: Putin hält an seinen Gebietsforderungen fest und lässt 2027 286.000 Wehrpflichtige einziehen, 25.000 mehr als in diesem Jahr. Trump sagt, die Ukraine brauche Patriot-Raketen „dringend“, nennt aber weder Zahl noch Liefertermin.",
         "wirkung": [
           {
             "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
@@ -8332,14 +8347,14 @@
             "warum": "Die Rückkehr zu Luftangriffen überrascht kaum; für den Euro zählen Zinsen und das Fed-Protokoll mehr."
           }
         ],
-        "quelle": "ITV News",
-        "url": "https://www.itv.com/news/2026-12-26/russian-missiles-and-drones-pummel-ukraine-hours-after-christmas-ceasefire-ends",
-        "zeit": "26.12., 13:39"
+        "quelle": "Kyiv Post",
+        "url": "https://www.kyivpost.com/post/94031",
+        "zeit": "26.12., 15:32"
       },
       {
         "tag": "Politik",
         "titel": "China warnt vor „Chaos“: Trumps Unterschrift unter das Chipgesetz wird zum Test für den Handelsfrieden",
-        "text": "Chinas Handelsministerium hat den Ton am Freitag verschärft. Das US-Chipgesetz würde „schwere Störungen und Chaos“ in der weltweiten Produktion und in den Lieferketten auslösen, die USA müssten dafür „die volle Verantwortung“ tragen. Peking droht mit „entschlossenen Gegenmaßnahmen“. Laut Reuters prüft die Regierung weitreichende Exportbeschränkungen für Seltene Erden bis hin zu einem Verbot.\n\nDer Export Controls Modernization Act gibt dem Kongress mehr Mitsprache beim Export von Spitzenchips, verlangt von Firmen Schutz gegen Schmuggel und drängt Verbündete wie die Niederlande und Japan zu strengeren Regeln für Chipmaschinen. Beide Kammern haben ihn einstimmig verabschiedet. Trump sagte am Donnerstag, er werde unterschreiben, obwohl das Gesetz „viele Probleme“ verursachen könne. Bis Samstagnachmittag war keine Unterschrift gemeldet; die Frist läuft bis zum 1. Januar.\n\nErst am Mittwoch hatten beide Länder ihre Handelspause bis zum 10. Juli 2027 verlängert, Exportkontrollen deckt sie aber nicht ab. Für Europa steht viel auf dem Spiel: Auto- und Maschinenbauer brauchen chinesische Magnete, ASML verdient in China. DGB-Chefin Fahimi wirft der Bundesregierung zugleich vor, zu wenig gegen chinesische Dumpingprodukte zu tun.",
+        "text": "Chinas Handelsministerium hat den Ton am Freitag verschärft. Das US-Chipgesetz würde „schwere Störungen und Chaos“ in der weltweiten Produktion und in den Lieferketten auslösen, die USA müssten dafür „die volle Verantwortung“ tragen. Peking droht mit „entschlossenen Gegenmaßnahmen“. Laut Reuters prüft die Regierung weitreichende Exportbeschränkungen für Seltene Erden bis hin zu einem Verbot.\n\nDer Export Controls Modernization Act gibt dem Kongress mehr Mitsprache beim Export von Spitzenchips, verlangt von Firmen Schutz gegen Schmuggel und drängt Verbündete wie die Niederlande und Japan zu strengeren Regeln für Chipmaschinen. Beide Kammern haben ihn einstimmig verabschiedet. Trump sagte am Donnerstag, er werde unterschreiben, obwohl das Gesetz „viele Probleme“ verursachen könne. Bis Samstag, 18 Uhr, war keine Unterschrift gemeldet; die Frist läuft bis zum 1. Januar.\n\nErst am Mittwoch hatten beide Länder ihre Handelspause bis zum 10. Juli 2027 verlängert, Exportkontrollen deckt sie aber nicht ab. Für Europa steht viel auf dem Spiel: Auto- und Maschinenbauer brauchen chinesische Magnete, ASML verdient in China. DGB-Chefin Fahimi wirft der Bundesregierung zugleich vor, zu wenig gegen chinesische Dumpingprodukte zu tun.",
         "wirkung": [
           {
             "markt": "Chipwerte (Nvidia, AMD, Broadcom)",
@@ -8369,7 +8384,7 @@
       {
         "tag": "Energie",
         "titel": "Tanker, Drohnen, ein bombardierter Hafen: Am Golf und im Roten Meer wächst das Risiko, während der Ölmarkt ruht",
-        "text": "Irans Revolutionsgarden meldeten am Freitag vier brennende Tanker, zwei östlich und zwei westlich der Straße von Hormus. Sie sollen auf Seeminen gelaufen sein. Schiffsnamen oder Belege gibt es nicht, die USA nannten frühere Minenberichte eine Lüge. Bestätigt ist dagegen ein anderer Fall: Laut der britischen Meldestelle UKMTO traf ein Geschoss einen Tanker 122 km nordöstlich des saudischen Jubail. Das Feuer ist gelöscht, die Besatzung unverletzt. Am Samstag sprach Iran erneut von drei brennenden Tankern; ob sich die Angaben überschneiden, ist unklar. Eine AFP-Auswertung vom 19. Dezember fand keine Belege für Minentreffer auf Handelsschiffe.\n\nIm Jemen traf ein Luftangriff ein Schiff im Treibstoffhafen Ras Isa. Houthi-Medien melden zwei Tote und zehn Verletzte und machen Saudi-Arabien verantwortlich, Riad äußerte sich zunächst nicht. Der Hafen stellte laut jemenitischen Medien den Betrieb ein. Katar beschwerte sich am Freitag bei den UN über einen iranischen Angriff auf den LNG-Tanker „Al Shamal“. Der Irak schickte am Samstag eine hochrangige Delegation nach Teheran, weil in den vergangenen Tagen mehr als zehn Tanker vor seiner Küste angegriffen wurden; Bagdad beziffert den Schaden auf über 700 Mio. $. Für den Irak ist das heikel, weil er vom Ölexport über Basra lebt.\n\nEine schnelle Entspannung ist nicht in Sicht: Irans Außenminister Araghchi sagte der russischen Agentur Tass, es gebe derzeit keine ernsthaften Gespräche mit den USA über eine Waffenruhe. Brent schloss am Donnerstag bei 90,80 $, gehandelt wird erst am Montag wieder. Gebremst wird der Preis von wachsenden US-Lagern und Trumps Absage an schnelle neue Angriffe auf Iran. Bei Gas hält viel LNG den Preis unten: TTF lag zuletzt bei knapp 65 €/MWh, obwohl die EU-Speicher nur zu rund 55 % gefüllt sind und ab 1. Januar russisches LNG aus Langfristverträgen entfällt.",
+        "text": "Irans Revolutionsgarden meldeten am Freitag vier brennende Tanker, zwei östlich und zwei westlich der Straße von Hormus. Sie sollen auf Seeminen gelaufen sein. Schiffsnamen oder Belege gibt es nicht, die USA nannten frühere Minenberichte eine Lüge. Bestätigt ist dagegen ein anderer Fall: Laut der britischen Meldestelle UKMTO traf ein Geschoss einen Tanker 122 km nordöstlich des saudischen Jubail. Das Feuer ist gelöscht, die Besatzung unverletzt. Am Samstag sprach Iran erneut von drei brennenden Tankern; ob sich die Angaben überschneiden, ist unklar. Eine AFP-Auswertung vom 19. Dezember fand keine Belege für Minentreffer auf Handelsschiffe.\n\nIm Jemen traf ein Luftangriff ein Schiff im Treibstoffhafen Ras Isa. Houthi-Medien melden zwei Tote und zehn Verletzte und machen Saudi-Arabien verantwortlich; am Samstag meldete die saudi-geführte Koalition ein Vorgehen gegen vier Schiffe dort. Der Hafen stellte laut jemenitischen Medien den Betrieb ein. Katar beschwerte sich am Freitag bei den UN über einen iranischen Angriff auf den LNG-Tanker „Al Shamal“. Der Irak schickte am Samstag eine hochrangige Delegation nach Teheran, weil in den vergangenen Tagen mehr als zehn Tanker vor seiner Küste angegriffen wurden; Bagdad beziffert den Schaden auf über 700 Mio. $. Für den Irak ist das heikel, weil er vom Ölexport über Basra lebt.\n\nEine schnelle Entspannung ist nicht in Sicht: Irans Außenminister Araghchi sagte der russischen Agentur Tass, es gebe derzeit keine ernsthaften Gespräche mit den USA über eine Waffenruhe. Brent schloss am Donnerstag bei 90,80 $, gehandelt wird erst am Montag wieder. Gebremst wird der Preis von wachsenden US-Lagern und Trumps Absage an schnelle neue Angriffe auf Iran. Bei Gas hält viel LNG den Preis unten: TTF lag zuletzt bei knapp 65 €/MWh, obwohl die EU-Speicher nur zu rund 55 % gefüllt sind und ab 1. Januar russisches LNG aus Langfristverträgen entfällt.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -8395,31 +8410,6 @@
         "quelle": "Business Standard",
         "url": "https://www.business-standard.com/amp/world-news/iran-reports-4-tanker-explosions-near-strait-of-hormuz-blames-naval-mines-126122600041_1.html",
         "zeit": "26.12., 03:08"
-      },
-      {
-        "tag": "Sicherheit",
-        "titel": "Finnland: Erst ein Marschflugkörper, dann ein russisches Militärflugzeug",
-        "text": "Finnlands Verteidigungsminister Häkkänen meldete am Freitagabend den Verdacht auf eine weitere Verletzung des Luftraums: Ein russisches Militärflugzeug soll über dem Finnischen Meerbusen bei Porvoo in den Luftraum eingedrungen sein. Der Grenzschutz ermittelt. Am Mittwoch hatte Finnland ein Flugobjekt abgeschossen, das laut Präsident Stubb sehr wahrscheinlich ein russischer Marschflugkörper vom Typ Kh-101 mit Sprengstoff war. Laut Reuters ist es der erste gemeldete Abschuss eines Marschflugkörpers in Nordeuropa und dem Baltikum während des Ukraine-Kriegs.\n\nGeschossen wurde auch, weil die Rakete in der Nähe des Munitionsdepots Haapajärvi flog. Einen gezielten Angriff sieht Stubb bisher nicht, die russische Flugsicherung in St. Petersburg hatte vor dem Objekt gewarnt. Helsinki bestellte den russischen Botschafter ein; der Kreml will die Untersuchung abwarten. NATO-Generalsekretär Rutte sagte zu, die Ostflanke weiter zu stärken; acht nordisch-baltische Staaten machen allein Russland verantwortlich.\n\nIn Deutschland verlangt der Vorsitzende des Verteidigungsausschusses, Thomas Röwekamp (CDU), die Bedrohung offen anzusprechen. Der Fall dürfte die Debatte über Flugabwehr und den Abschuss von Raketen und Drohnen im Grenzgebiet voranbringen.",
-        "wirkung": [
-          {
-            "markt": "Rüstungsaktien (Hensoldt, Saab, Rheinmetall)",
-            "richtung": "steigt",
-            "warum": "Flugabwehr an der Ostflanke rückt in den Mittelpunkt; das stützt die Erwartung weiterer Aufträge."
-          },
-          {
-            "markt": "DAX",
-            "richtung": "seitwaerts",
-            "warum": "Solange Helsinki keinen gezielten Angriff sieht, dürfte der Vorfall den Gesamtmarkt kaum belasten."
-          },
-          {
-            "markt": "Euro",
-            "richtung": "unsicher",
-            "warum": "Zeigt die Untersuchung ein Versehen: kaum Wirkung. Gibt es Hinweise auf Absicht: Anleger könnten in Dollar und Franken ausweichen."
-          }
-        ],
-        "quelle": "Reuters",
-        "url": "https://www.spokesman.com/stories/2026/dec/25/finland-says-object-it-shot-down-was-highly-likely/",
-        "zeit": "25.12."
       },
       {
         "tag": "Märkte",
@@ -8517,9 +8507,9 @@
     ]
   },
   "energie": {
-    "stand": "26.12. 15:06",
+    "stand": "26.12. 18:07",
     "oel": {
-      "lage": "Brent schloss am Donnerstag bei 90,80 $ (+0,2 %), WTI bei 80,93 $; gehandelt wird erst am Montag wieder. Bis dahin stauen sich neue Risiken: Iran meldet immer neue brennende Tanker, in Bagdad droht eine irannahe Miliz im Umfeld der US-Botschaft, vor Jubail traf ein Geschoss ein Schiff, der Irak beziffert den Schaden durch Drohnen auf Tanker auf mehr als 700 Mio. $, und ein Luftangriff legte laut jemenitischen Medien den Hafen Ras Isa lahm.",
+      "lage": "Brent schloss am Donnerstag bei 90,80 $ (+0,2 %), WTI bei 80,93 $; gehandelt wird erst am Montag wieder. Bis dahin stauen sich neue Risiken: Iran meldet immer neue brennende Tanker, in Bagdad droht eine irannahe Miliz im Umfeld der US-Botschaft, vor Jubail traf ein Geschoss ein Schiff, der Irak beziffert den Schaden durch Drohnen auf Tanker auf mehr als 700 Mio. $, und die Houthis wollen in Riad zwei Kraftwerke getroffen haben.",
       "foerderung": [
         {
           "land": "USA",
@@ -8694,7 +8684,7 @@
         {
           "route": "Bab el-Mandeb / Rotes Meer",
           "normal": "ca. 5 Mio. b/d",
-          "lage": "Q3 2026 rund 6,3 Mio. b/d (EIA); Luftangriff auf ein Schiff im Hafen Ras Isa am 25.12.",
+          "lage": "Q3 2026 rund 6,3 Mio. b/d (EIA); Koalition geht gegen vier Schiffe bei Ras Isa vor (26.12.)",
           "status": "rot"
         },
         {
@@ -8815,6 +8805,34 @@
     ],
     "news": [
       {
+        "tag": "Strom",
+        "titel": "Trümmer einer abgefangenen Houthi-Rakete töten zwei Frauen in Riad, 24 Menschen verletzt",
+        "warum": "Es sind laut AP die ersten gemeldeten Toten durch solche Angriffe in Riad seit Oktober. Die Houthis geben an, zwei Kraftwerke in der Stadt getroffen zu haben, und wollen ihre Angriffe ausweiten.",
+        "quelle": "AP",
+        "url": "https://www.click2houston.com/news/world/2026/12/26/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/",
+        "zeit": "26.12., 15:54",
+        "medien": [
+          "AP",
+          "dpa",
+          "Arab News",
+          "Gulf News",
+          "The Times of Israel"
+        ]
+      },
+      {
+        "tag": "Häfen",
+        "titel": "Saudi-geführte Koalition geht gegen vier Schiffe im Houthi-Hafen Ras Isa vor",
+        "warum": "Sie sollen die UN-Kontrollen umgangen und Nachschub für die Houthis gebracht haben. Wie die Koalition vorging, sagt sie nicht; jedem weiteren Schiff ohne Genehmigung droht sie dasselbe an.",
+        "quelle": "Arab News",
+        "url": "https://arabnews.com/saudi-arabia/coalition-takes-action-against-four-vessels-accused-of-smuggling-supplies-to-houthis-3017861",
+        "zeit": "26.12., 16:01",
+        "medien": [
+          "Arab News",
+          "Saudi Gazette",
+          "Xinhua"
+        ]
+      },
+      {
         "tag": "LNG",
         "titel": "Katar beschwert sich beim UN-Sicherheitsrat über Irans Angriff auf den LNG-Tanker „Al Shamal“",
         "warum": "Doha spricht von einer Gefahr für die weltweite Energieversorgung und behält sich Maßnahmen nach dem Völkerrecht vor. Der Fall zeigt, dass am Golf neben Öl auch Flüssiggas betroffen ist.",
@@ -8855,19 +8873,6 @@
         ]
       },
       {
-        "tag": "Häfen",
-        "titel": "Luftangriff trifft Schiff im jemenitischen Treibstoffhafen Ras Isa: laut Houthi-Medien zwei Tote, Betrieb ausgesetzt",
-        "warum": "Die Houthis machen Saudi-Arabien verantwortlich, Riad äußerte sich zunächst nicht. Um Taiz sind laut örtlicher Behörde rund 65.000 Menschen geflohen, 900.000 droht dort schwerer Trinkwassermangel.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
-        "zeit": "25.12.",
-        "medien": [
-          "Al Jazeera",
-          "Reuters",
-          "The Times of Israel"
-        ]
-      },
-      {
         "tag": "Öl",
         "titel": "Tanker vor der saudischen Küste von Geschoss getroffen: Feuer gelöscht, Crew unverletzt",
         "warum": "Der Treffer lag laut der britischen Meldestelle UKMTO 122 km nordöstlich von Jubail, also tief im Golf und nicht nur an der Meerenge. Wer geschossen hat, ist offen.",
@@ -8890,18 +8895,6 @@
         "medien": [
           "IntelliNews",
           "Bloomberg"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "Iran droht mit Ausfall von 25 Mio. Barrel Öl pro Tag, falls die USA wieder angreifen",
-        "warum": "Der Sprecher der Revolutionsgarden nennt auch Erdgas und Düngemittel. Es ist eine Drohung, kein aktueller Ausfall; sie dürfte aber die Risikoprämie am Montag stützen.",
-        "quelle": "Middle East Eye",
-        "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-threatens-turn-us-ai-infrastructure-ashes-if-war-resumes",
-        "zeit": "25.12., 14:16",
-        "medien": [
-          "Middle East Eye",
-          "Al Jazeera"
         ]
       }
     ]
