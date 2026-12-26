@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "26.12.2026, 09:05 Uhr",
+  "aktualisiert": "26.12.2026, 12:06 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
         "tag": "Handel",
         "titel": "China warnt vor „Chaos“, falls Trump das Chipgesetz unterschreibt",
-        "warum": "Das Handelsministerium sieht weltweite Produktion und Lieferketten in Gefahr und droht mit „entschlossenen Gegenmaßnahmen“. Bis zum Abend des 25. Dezember hatte Trump nicht unterschrieben; er hat noch wenige Tage Zeit.",
+        "warum": "Das Handelsministerium sieht weltweite Produktion und Lieferketten in Gefahr und droht mit „entschlossenen Gegenmaßnahmen“. Bis Samstagmittag war keine Unterschrift Trumps gemeldet; die Frist läuft bis 1. Januar.",
         "quelle": "Axios",
         "url": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths",
         "zeit": "25.12., 22:52",
@@ -14,6 +14,20 @@
           "Reuters",
           "Al Jazeera",
           "ZDFheute"
+        ]
+      },
+      {
+        "tag": "Öl",
+        "titel": "Irak schickt nach Angriffen auf mehr als zehn Tanker eine hochrangige Delegation nach Teheran",
+        "warum": "Es geht auch um die Entwaffnung der proiranischen Milizen. Geleitet wird die Gruppe von Badr-Chef Hadi al-Amiri, der enge Verbindungen zu den Revolutionsgarden hat; Bagdad beziffert den Schaden der Drohnenangriffe auf mehr als 700 Mio. $.",
+        "quelle": "AFP",
+        "url": "https://www.arabnews.pk/middle-east/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source-3011115",
+        "zeit": "26.12., 11:52",
+        "medien": [
+          "AFP",
+          "The National",
+          "Al Jazeera",
+          "Arab News"
         ]
       },
       {
@@ -43,6 +57,18 @@
         ]
       },
       {
+        "tag": "Krypto",
+        "titel": "Coinbase bestätigt Diebstahl von Firmengeldern über einen Softwarefehler – Analysten schätzen 80 bis 86 Mio. $",
+        "warum": "Laut Coinbase ist die Lücke geschlossen, Kundengelder seien nicht betroffen. Eine Schadenssumme nennt die Börse nicht; ihr Sicherheitschef spricht von einem „kleinen Betrag“. Die Aktie kann erst am Montag reagieren.",
+        "quelle": "CoinDesk",
+        "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+        "zeit": "25.12., 15:24",
+        "medien": [
+          "CoinDesk",
+          "Cointelegraph"
+        ]
+      },
+      {
         "tag": "Unternehmen",
         "titel": "SpaceX plant laut „New York Times“, 2027 für rund 250 Mrd. $ Nvidia-Chips zu kaufen",
         "warum": "SpaceX würde damit Nvidias größter Kunde. Bestätigt ist das nicht; die Nvidia-Aktie gewann am Tag des Berichts 4,4 %.",
@@ -64,31 +90,6 @@
         "medien": [
           "dpa",
           "Handelsblatt"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "Bayers Glyphosat-Vergleich über 7,25 Mrd. $ angefochten: Dutzende Kläger legen Berufung ein",
-        "warum": "Zwei Gruppen greifen den im November genehmigten Vergleich an, eine davon die 600 Mio. $ Anwaltshonorare. Bayer hält die Genehmigung für gut begründet; bis zur Entscheidung bleibt ein Risiko für die Aktie.",
-        "quelle": "Reuters",
-        "url": "https://kfgo.com/2026/12/24/bayers-7-25-billion-roundup-settlement-faces-appeals-from-us-cancer-patients/",
-        "zeit": "24.12.",
-        "medien": [
-          "Reuters",
-          "ZDFheute"
-        ]
-      },
-      {
-        "tag": "Asien",
-        "titel": "Nikkei schließt 0,6 % tiefer, auch Shanghai gibt nach – Trumps Ja zum Chipgesetz drückt auf Tech-Werte",
-        "warum": "Peking protestiert scharf und könnte bei Seltenen Erden zurückschlagen; Aktien chinesischer Förderer stiegen am Freitag um bis zu 10 %. Die meisten anderen Börsen sind geschlossen.",
-        "quelle": "AP",
-        "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
-        "zeit": "25.12., 05:34",
-        "medien": [
-          "AP",
-          "Reuters",
-          "Investing.com"
         ]
       },
       {
@@ -941,7 +942,7 @@
       {
         "tag": "Ukraine",
         "titel": "Ein Toter und mindestens 13 Verletzte in Kiew: Russland greift rund eine Stunde nach Ende der Weihnachts-Waffenruhe an",
-        "warum": "Neben ballistischen Raketen setzte Russland laut ukrainischer Luftwaffe 73 Drohnen ein; Schäden gab es auch in Winnyzja und Ternopil. Teile Kiews sind ohne Wasser, die nächste Pause beginnt am 30. Dezember um 22:01 Uhr.",
+        "warum": "Ein 52-Jähriger starb im Krankenhaus, sieben Verletzte sind laut Bürgermeister Klitschko in kritischem Zustand. Das gesamte linke Dnipro-Ufer und Teile des rechten sind ohne Wasser; die nächste Pause beginnt am 30. Dezember um 22:01 Uhr.",
         "quelle": "Kyiv Post",
         "url": "https://www.kyivpost.com/post/94002",
         "zeit": "26.12., 08:10",
@@ -967,6 +968,32 @@
         ]
       },
       {
+        "tag": "Irak",
+        "titel": "Irak schickt nach Angriffen auf mehr als zehn Tanker eine hochrangige Delegation nach Teheran",
+        "warum": "Es geht auch um die Entwaffnung der proiranischen Milizen. Geleitet wird die Gruppe von Badr-Chef Hadi al-Amiri, der enge Verbindungen zu den Revolutionsgarden hat; Bagdad beziffert den Schaden der Drohnenangriffe auf mehr als 700 Mio. $.",
+        "quelle": "AFP",
+        "url": "https://www.arabnews.pk/middle-east/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source-3011115",
+        "zeit": "26.12., 11:52",
+        "medien": [
+          "AFP",
+          "The National",
+          "Al Jazeera",
+          "Arab News"
+        ]
+      },
+      {
+        "tag": "Sudan",
+        "titel": "„Kriegserklärung“: Sudan wirft Äthiopien vor, Angriffe der RSF von seinem Boden zuzulassen",
+        "warum": "Ein sudanesischer Regierungsberater spricht von 107 Drohnen auf fünf Städte, gestartet im äthiopischen Bahir Dar; unabhängig geprüft ist das nicht. Äthiopien weist jede Verantwortung zurück und fordert eine sofortige Waffenruhe.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
+        "zeit": "26.12.",
+        "medien": [
+          "Al Jazeera",
+          "AFP"
+        ]
+      },
+      {
         "tag": "Jemen",
         "titel": "Luftangriff trifft Schiff im jemenitischen Treibstoffhafen Ras Isa: laut Houthi-Medien zwei Tote, Betrieb ausgesetzt",
         "warum": "Die Houthis machen Saudi-Arabien verantwortlich, Riad äußerte sich zunächst nicht. Um Taiz sind laut örtlicher Behörde rund 65.000 Menschen geflohen, 900.000 droht dort schwerer Trinkwassermangel.",
@@ -977,34 +1004,6 @@
           "Al Jazeera",
           "Reuters",
           "The Times of Israel"
-        ]
-      },
-      {
-        "tag": "Irak",
-        "titel": "Irakische Miliz Kataib Hisbollah bekennt sich zum Drohnenangriff auf US-Basis in Kuwait",
-        "warum": "Sie nennt es Vergeltung für einen US-Schlag vom Montag. Es ist ihr erster reklamierter Angriff seit dem Bruch der Waffenruhe vom April; Iraks Premier Zaidi will die Miliz entwaffnen.",
-        "quelle": "AFP",
-        "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/26/iraq-s-kataeb-hezbollah-claims-thursday-attack-on-kuwait",
-        "zeit": "25.12., 22:49",
-        "medien": [
-          "AFP",
-          "Al Jazeera",
-          "Gulf News",
-          "Arab News"
-        ]
-      },
-      {
-        "tag": "Sudan",
-        "titel": "Drei Tote nach Drohnenangriff in Gedaref – Sudans Armee meldet Abwehr eines RSF-Angriffs aus Äthiopien",
-        "warum": "Laut einer Militärquelle hatte die RSF vor dem Angriff bei Gallabat viele Kämpfer in Äthiopien zusammengezogen. Äthiopiens Regierungschef Abiy hatte am Donnerstag zugesagt, dass von seinem Gebiet kein Angriff ausgeht.",
-        "quelle": "AFP",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/sudan-s-army-says-rsf-attacked-from-ethiopia-as-drones-strike-eastern-city",
-        "zeit": "25.12., 13:10",
-        "medien": [
-          "AFP",
-          "Reuters",
-          "Al Jazeera",
-          "Arab News"
         ]
       }
     ],
@@ -4207,6 +4206,31 @@
       "lage": "Bis Montag ruht der Handel in New York und Frankfurt. China warnt vor „Chaos“, falls Trump das Chipgesetz unterschreibt; am Golf und in der Ukraine hat sich die Lage über Weihnachten verschärft.",
       "meldungen": [
         {
+          "tag": "Asien",
+          "titel": "Nikkei schließt 0,6 % tiefer, auch Shanghai gibt nach – Trumps Ja zum Chipgesetz drückt auf Tech-Werte",
+          "warum": "Peking protestiert scharf und könnte bei Seltenen Erden zurückschlagen; Aktien chinesischer Förderer stiegen am Freitag um bis zu 10 %. Die meisten anderen Börsen sind geschlossen.",
+          "quelle": "AP",
+          "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
+          "zeit": "25.12., 05:34",
+          "medien": [
+            "AP",
+            "Reuters",
+            "Investing.com"
+          ]
+        },
+        {
+          "tag": "Unternehmen",
+          "titel": "Bayers Glyphosat-Vergleich über 7,25 Mrd. $ angefochten: Dutzende Kläger legen Berufung ein",
+          "warum": "Zwei Gruppen greifen den im November genehmigten Vergleich an, eine davon die 600 Mio. $ Anwaltshonorare. Bayer hält die Genehmigung für gut begründet; bis zur Entscheidung bleibt ein Risiko für die Aktie.",
+          "quelle": "Reuters",
+          "url": "https://kfgo.com/2026/12/24/bayers-7-25-billion-roundup-settlement-faces-appeals-from-us-cancer-patients/",
+          "zeit": "24.12.",
+          "medien": [
+            "Reuters",
+            "ZDFheute"
+          ]
+        },
+        {
           "tag": "Krypto",
           "titel": "Bitcoin steigt auf 49.856 $ – höchster Schlusskurs seit dem 9. Dezember",
           "warum": "Plus 1,4 % an einem Feiertag mit dünnem Handel und ohne eigenen Auslöser. Vom Hoch im September ist die Währung noch gut 42 % entfernt.",
@@ -4278,31 +4302,6 @@
             "Middle East Eye",
             "Türkiye Today",
             "TASS"
-          ]
-        },
-        {
-          "tag": "Japan",
-          "titel": "Japans Kabinett beschließt Rekordhaushalt von 151,7 Bio. ¥ – 13,4 Bio. ¥ für die Verteidigung",
-          "warum": "Die Regierung Takaichi rechnet mit 99,8 Bio. ¥ Steuereinnahmen nach rund 90 Bio. ¥ im laufenden Jahr. Bei steigenden Zinsen wächst der Druck auf den hoch verschuldeten Staat.",
-          "quelle": "AFP",
-          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/japan-govt-approves-record-budget-request-for-fiscal-2027",
-          "zeit": "25.12., 03:55",
-          "medien": [
-            "AFP",
-            "Jiji Press"
-          ]
-        },
-        {
-          "tag": "Gas",
-          "titel": "Europas Gaspreis fällt auf den tiefsten Stand seit August – sechste Woche in Folge mit Minus",
-          "warum": "Rekordnahe LNG-Importe und Trumps Zurückhaltung gegenüber Iran drücken den Preis. Die Speicher sind aber ungewöhnlich leer, und ab 1. Januar entfällt russisches LNG.",
-          "quelle": "Bloomberg",
-          "url": "https://www.energyconnects.com/news/utilities/2026/december/european-gas-set-for-longest-run-of-weekly-declines-since-2023/",
-          "zeit": "24.12., 12:00",
-          "medien": [
-            "Bloomberg",
-            "IntelliNews",
-            "Investing.com"
           ]
         }
       ]
@@ -5012,6 +5011,34 @@
       "lage": "Russland greift Kiew nach dem Ende der Waffenruhe wieder an, am Golf und im Jemen gehen die Angriffe weiter. Der UN-Sicherheitsrat will am Montag über den Sudan beraten, vor Taiwan zeigt China mit Behördenschiffen Präsenz.",
       "meldungen": [
         {
+          "tag": "Sudan",
+          "titel": "Drei Tote nach Drohnenangriff in Gedaref – Sudans Armee meldet Abwehr eines RSF-Angriffs aus Äthiopien",
+          "warum": "Laut einer Militärquelle hatte die RSF vor dem Angriff bei Gallabat viele Kämpfer in Äthiopien zusammengezogen. Äthiopiens Regierungschef Abiy hatte am Donnerstag zugesagt, dass von seinem Gebiet kein Angriff ausgeht.",
+          "quelle": "AFP",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/sudan-s-army-says-rsf-attacked-from-ethiopia-as-drones-strike-eastern-city",
+          "zeit": "25.12., 13:10",
+          "medien": [
+            "AFP",
+            "Reuters",
+            "Al Jazeera",
+            "Arab News"
+          ]
+        },
+        {
+          "tag": "Irak",
+          "titel": "Irakische Miliz Kataib Hisbollah bekennt sich zum Drohnenangriff auf US-Basis in Kuwait",
+          "warum": "Sie nennt es Vergeltung für einen US-Schlag vom Montag. Es ist ihr erster reklamierter Angriff seit dem Bruch der Waffenruhe vom April; Iraks Premier Zaidi will die Miliz entwaffnen.",
+          "quelle": "AFP",
+          "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/26/iraq-s-kataeb-hezbollah-claims-thursday-attack-on-kuwait",
+          "zeit": "25.12., 22:49",
+          "medien": [
+            "AFP",
+            "Al Jazeera",
+            "Gulf News",
+            "Arab News"
+          ]
+        },
+        {
           "tag": "Diplomatie",
           "titel": "UN-Sicherheitsrat plant für Montag eine Dringlichkeitssitzung zum Angriff aus Äthiopien auf den Sudan",
           "warum": "Ägypten verurteilt eine „eklatante Verletzung“ der sudanesischen Souveränität. Äthiopien weist den Vorwurf zurück, die RSF zu unterstützen.",
@@ -5085,31 +5112,6 @@
             "AP",
             "AFP",
             "TASS"
-          ]
-        },
-        {
-          "tag": "Golf",
-          "titel": "Tanker vor der saudischen Küste von Geschoss getroffen: Feuer gelöscht, Crew unverletzt",
-          "warum": "Der Treffer lag laut der britischen Meldestelle UKMTO 122 km nordöstlich von Jubail, also tief im Golf und nicht nur an der Meerenge. Wer geschossen hat, ist offen.",
-          "quelle": "Middle East Eye",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says",
-          "zeit": "25.12., 16:38",
-          "medien": [
-            "Middle East Eye",
-            "Türkiye Today",
-            "TASS"
-          ]
-        },
-        {
-          "tag": "Jemen",
-          "titel": "Regierungstruppen melden Rückeroberung von Stellungen am höchsten Gipfel über Taiz",
-          "warum": "Erst am Donnerstag war die Eroberung des Al-Arus durch die Houthis bekannt geworden. Die Angaben stammen von der Regierungsseite und sind nicht unabhängig geprüft.",
-          "quelle": "Asharq Al-Awsat",
-          "url": "https://www.arabnews.com/middle-east/simultaneous-houthi-attacks-thwarted-on-multiple-taiz-fronts-3017733",
-          "zeit": "25.12., 08:12",
-          "medien": [
-            "Asharq Al-Awsat",
-            "Arab News"
           ]
         }
       ]
@@ -5549,6 +5551,31 @@
       "lage": "Die Weihnachtspause in der Ukraine ist vorbei, Kiew wurde rund eine Stunde später beschossen. Am Golf melden Iran, Kuwait und Saudi-Arabien neue Angriffe, im Jemen traf ein Luftschlag den Hafen Ras Isa, und im Sudan droht der Krieg auf Äthiopien überzugreifen.",
       "meldungen": [
         {
+          "tag": "Grenze",
+          "titel": "Sudans Armee: RSF-Kämpfer greifen aus Äthiopien an – Gefechte im Grenzstaat Gedaref",
+          "warum": "Erst am Donnerstag hatte Äthiopiens Regierungschef Abiy zugesagt, dass von seinem Gebiet kein Angriff auf den Sudan ausgeht. Der Bürgerkrieg droht damit auf einen Nachbarstaat überzugreifen.",
+          "quelle": "Reuters",
+          "url": "https://www.arabnews.com/middle-east/sudans-military-says-rsf-crossed-border-from-ethiopia-and-fighting-continues-3017734",
+          "zeit": "25.12., 08:34",
+          "medien": [
+            "Reuters",
+            "Al Jazeera",
+            "Arab News"
+          ]
+        },
+        {
+          "tag": "Kuwait",
+          "titel": "Kuwait macht bewaffnete Gruppen im Irak für den Drohnenangriff vom Donnerstag verantwortlich",
+          "warum": "Das Außenministerium spricht von einer „gefährlichen Eskalation“ und fordert Bagdad auf, weitere Angriffe zu verhindern. Das erhöht den Druck auf Iraks Regierung, die Milizen zu zügeln.",
+          "quelle": "The National",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/25/kuwait-accuses-armed-groups-in-iraq-of-launching-drone-attack-on-thursday/",
+          "zeit": "25.12., 19:00",
+          "medien": [
+            "The National",
+            "Khaleej Times"
+          ]
+        },
+        {
           "tag": "Gaza",
           "titel": "Israels Armee: Der entführte Soldat Tamir Nimrodi starb wohl durch einen eigenen Luftangriff",
           "warum": "Der 18-Jährige war laut Untersuchung am 9. Oktober 2023 in einem Gebäude im Norden Gazas getötet worden. Generalstabschef Zamir nahm die Ergebnisse an.",
@@ -5619,30 +5646,6 @@
           "medien": [
             "Sudan Tribune",
             "RSF-nahes Gesundheitsministerium"
-          ]
-        },
-        {
-          "tag": "Libanon",
-          "titel": "ISW: Zur Hisbollah-Kundgebung in Beirut kamen rund 150.000 Menschen – weniger als bei früheren Großkundgebungen",
-          "warum": "Das Institut wertet das als schwindenden Rückhalt; die Regierung treibt die Entwaffnung der Miliz weiter voran.",
-          "quelle": "ISW",
-          "url": "https://understandingwar.org/research/middle-east/iran-update-december-22-2026/",
-          "zeit": "22.12.",
-          "medien": [
-            "ISW"
-          ]
-        },
-        {
-          "tag": "Libanon",
-          "titel": "Macron besucht Blauhelme im Südlibanon und fordert neue internationale Truppe als UNIFIL-Ersatz",
-          "warum": "Er verlangt zugleich Israels Rückzug; mit dem Ende des Mandats zum Jahreswechsel droht sonst ein Sicherheitsvakuum zwischen Israel und Hisbollah.",
-          "quelle": "The Journal",
-          "url": "https://www.thejournal.ie/macron-lebanon-visit-7266489-Dec2026/",
-          "zeit": "21.12., 22:40",
-          "medien": [
-            "Al Jazeera",
-            "Euronews",
-            "The National"
           ]
         }
       ]
@@ -5857,6 +5860,19 @@
       "lage": "Moskau hält an drei getrennten Pausen fest, Selenskyj und Europa wollen eine durchgehende Waffenruhe bis zum 8. Januar. Im Irak versucht Premier Zaidi, die Milizen zu entwaffnen; für die UN-Truppe im Libanon fehlt ein Nachfolger.",
       "meldungen": [
         {
+          "tag": "Ukraine",
+          "titel": "Merz und weitere europäische Spitzen fordern durchgehende Waffenruhe in der Ukraine bis zum 8. Januar",
+          "warum": "Deutschland, Frankreich, Großbritannien, Italien, Polen und die EU stützen damit Selenskyj; bisher sind nur drei Pausen von je 48 Stunden vereinbart.",
+          "quelle": "WEB.DE News",
+          "url": "https://web.de/magazine/politik/russland-krieg-ukraine/selenskyj-europaeische-spitzen-draengen-laengere-weihnachts-waffenruhe-43084958",
+          "zeit": "24.12., 10:53",
+          "medien": [
+            "WEB.DE News",
+            "Tagesspiegel",
+            "L'essentiel"
+          ]
+        },
+        {
           "tag": "Iran",
           "titel": "Araghchi: Hormus öffnet erst wieder, wenn die USA ihre Angriffe und den Krieg beenden",
           "warum": "Irans Außenminister sagte das am Freitag in Usbekistan. Eine schnelle Entspannung für Tanker und Ölmarkt ist damit nicht in Sicht.",
@@ -5938,19 +5954,6 @@
           "medien": [
             "Kyiv Independent",
             "RFE/RL"
-          ]
-        },
-        {
-          "tag": "Irak",
-          "titel": "Irak schickt nach Tankerangriffen eine Delegation nach Teheran und gibt Ermittlern 24 Stunden",
-          "warum": "Experten vermuten laut AFP Iran hinter den Drohnenangriffen auf mindestens sieben Tanker vor dem Irak; Bagdad beschuldigt Teheran bisher nicht direkt.",
-          "quelle": "Al Arabiya",
-          "url": "https://english.alarabiya.net/News/middle-east/2026/12/23/iraq-pm-orders-delegation-to-tehran-implicitly-blaming-iran-for-oil-tanker-attacks",
-          "zeit": "23.12., 11:31",
-          "medien": [
-            "Al Arabiya",
-            "AFP",
-            "Arab News"
           ]
         }
       ]
@@ -6818,6 +6821,18 @@
       "lage": "Der Ölhandel ruht bis Montag, während am Golf neue Tankermeldungen eingehen. In Deutschland stehen die Netzentgelte ab 2029 fest; zum Jahreswechsel greifen das EU-Verbot für russisches Gas und die Stromsteuersenkung.",
       "meldungen": [
         {
+          "tag": "Russland",
+          "titel": "Russlands Öl- und Gaseinnahmen fallen 2026 auf den tiefsten Stand seit 2020 – trotz Brent-Anstieg um 50 %",
+          "warum": "Reuters rechnet mit 7,94 Bio. Rubel (96 Mrd. $), 6 % weniger als 2025. Rekordsubventionen für Kraftstoff und die niedrigste Förderung seit 17 Jahren belasten die Kriegskasse.",
+          "quelle": "Reuters",
+          "url": "https://www.globalbankingandfinance.com/exclusive-russias-oil-gas-revenue-seen-six-year-low-despite/",
+          "zeit": "23.12.",
+          "medien": [
+            "Reuters",
+            "OilPrice"
+          ]
+        },
+        {
           "tag": "Verbraucher",
           "titel": "Verbraucherzentralen: „Leider wird auch 2027 ein teures Jahr“",
           "warum": "Gas, Heizöl und Lebensmittel bleiben teuer, das Deutschlandticket steigt am 1. Januar von 63 auf 66,80 €. Verbandschefin Pop will die nur für 2027 geplante Stromsteuersenkung dauerhaft.",
@@ -6902,18 +6917,6 @@
             "Al Jazeera",
             "Reuters",
             "TASS"
-          ]
-        },
-        {
-          "tag": "Öl",
-          "titel": "Brent schließt 3,5 % tiefer bei 90,65 $ – Trumps Absage an schnelle Iran-Angriffe wiegt schwerer als neue Tankertreffer",
-          "warum": "Damit ist der Anstieg vom Dienstag fast vollständig ausgelöscht; WTI fiel um 3,6 % auf 81,29 $. Auf Jahressicht bleibt es der stärkste Anstieg seit 2021.",
-          "quelle": "The Nation",
-          "url": "https://www.nationthailand.com/news/world/40075000",
-          "zeit": "24.12., 01:02",
-          "medien": [
-            "The Nation",
-            "Reuters"
           ]
         }
       ]
@@ -7216,7 +7219,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 26.12., 09:05 Uhr",
+    "stand": "Stand 26.12., 12:06 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7405,12 +7408,12 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Rund eine Stunde nach dem Ende der Weihnachts-Waffenruhe schlugen in der Nacht zum Samstag ballistische Raketen in Kiew ein: Ein Mensch starb, mindestens 13 wurden verletzt, Teile der Stadt sind ohne Wasser. Dazu kamen landesweit 73 Drohnen. Eine Verlängerung hatte Moskau abgelehnt, die nächste 48-Stunden-Pause beginnt am 30. Dezember um 22:01 Uhr. Putin lässt 2027 zudem 286.000 Wehrpflichtige einziehen, 25.000 mehr als in diesem Jahr.",
+        "lage": "Rund eine Stunde nach dem Ende der Weihnachts-Waffenruhe schlugen in der Nacht zum Samstag ballistische Raketen in Kiew ein: Ein Mensch starb, 13 wurden verletzt, sieben davon schwer; das ganze linke Dnipro-Ufer und Teile des rechten sind ohne Wasser. Dazu kamen landesweit 73 Drohnen. Eine Verlängerung hatte Moskau abgelehnt, die nächste 48-Stunden-Pause beginnt am 30. Dezember um 22:01 Uhr. Putin lässt 2027 zudem 286.000 Wehrpflichtige einziehen, 25.000 mehr als in diesem Jahr.",
         "meldungen": [
           {
             "tag": "Ukraine",
             "titel": "Ein Toter und mindestens 13 Verletzte in Kiew: Russland greift rund eine Stunde nach Ende der Weihnachts-Waffenruhe an",
-            "warum": "Neben ballistischen Raketen setzte Russland laut ukrainischer Luftwaffe 73 Drohnen ein; Schäden gab es auch in Winnyzja und Ternopil. Teile Kiews sind ohne Wasser, die nächste Pause beginnt am 30. Dezember um 22:01 Uhr.",
+            "warum": "Ein 52-Jähriger starb im Krankenhaus, sieben Verletzte sind laut Bürgermeister Klitschko in kritischem Zustand. Das gesamte linke Dnipro-Ufer und Teile des rechten sind ohne Wasser; die nächste Pause beginnt am 30. Dezember um 22:01 Uhr.",
             "quelle": "Kyiv Post",
             "url": "https://www.kyivpost.com/post/94002",
             "zeit": "26.12., 08:10",
@@ -7483,8 +7486,22 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Iran meldete am Freitag vier brennende Tanker nahe der Straße von Hormus, zwei davon westlich der Meerenge; unabhängig belegt ist das nicht. Vor dem saudischen Jubail traf ein Geschoss einen weiteren Tanker. Die irakische Miliz Kataib Hisbollah bekennt sich zum Drohnenangriff auf eine US-Basis in Kuwait, ihrem ersten reklamierten Angriff seit dem Bruch der Waffenruhe vom April; die US-Seeblockade bleibt. Ernsthafte Gespräche über eine Waffenruhe gibt es laut Außenminister Araghchi nicht.",
+        "lage": "Iran meldete am Freitag vier brennende Tanker nahe der Straße von Hormus, zwei davon westlich der Meerenge; unabhängig belegt ist das nicht. Vor dem saudischen Jubail traf ein Geschoss einen weiteren Tanker. Die irakische Miliz Kataib Hisbollah bekennt sich zum Drohnenangriff auf eine US-Basis in Kuwait, ihrem ersten reklamierten Angriff seit dem Bruch der Waffenruhe vom April; die US-Seeblockade bleibt. Eine irakische Delegation reiste am Samstag nach Teheran, um über die Angriffe auf mehr als zehn Tanker vor Iraks Küste zu sprechen. Ernsthafte Gespräche mit den USA über eine Waffenruhe gibt es laut Außenminister Araghchi nicht.",
         "meldungen": [
+          {
+            "tag": "Irak",
+            "titel": "Irak schickt nach Angriffen auf mehr als zehn Tanker eine hochrangige Delegation nach Teheran",
+            "warum": "Es geht auch um die Entwaffnung der proiranischen Milizen. Geleitet wird die Gruppe von Badr-Chef Hadi al-Amiri, der enge Verbindungen zu den Revolutionsgarden hat; Bagdad beziffert den Schaden der Drohnenangriffe auf mehr als 700 Mio. $.",
+            "quelle": "AFP",
+            "url": "https://www.arabnews.pk/middle-east/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source-3011115",
+            "zeit": "26.12., 11:52",
+            "medien": [
+              "AFP",
+              "The National",
+              "Al Jazeera",
+              "Arab News"
+            ]
+          },
           {
             "tag": "Iran",
             "titel": "Irans Außenminister Araghchi: Derzeit keine ernsthaften Gespräche mit den USA über eine Waffenruhe",
@@ -7536,18 +7553,6 @@
               "Middle East Eye",
               "Türkiye Today",
               "TASS"
-            ]
-          },
-          {
-            "tag": "Kuwait",
-            "titel": "Kuwait macht bewaffnete Gruppen im Irak für den Drohnenangriff vom Donnerstag verantwortlich",
-            "warum": "Das Außenministerium spricht von einer „gefährlichen Eskalation“ und fordert Bagdad auf, weitere Angriffe zu verhindern. Das erhöht den Druck auf Iraks Regierung, die Milizen zu zügeln.",
-            "quelle": "The National",
-            "url": "https://www.thenationalnews.com/news/gulf/2026/12/25/kuwait-accuses-armed-groups-in-iraq-of-launching-drone-attack-on-thursday/",
-            "zeit": "25.12., 19:00",
-            "medien": [
-              "The National",
-              "Khaleej Times"
             ]
           }
         ]
@@ -7630,8 +7635,20 @@
         "name": "Sudan: Armee gegen RSF",
         "stufe": 3,
         "seit": "15.04.2023",
-        "lage": "Sudans Armee hat nach eigenen Angaben am Freitag einen RSF-Angriff aus Äthiopien auf den Grenzstaat Gedaref abgewehrt und den Übergang Gallabat geschlossen. Am Abend traf eine Drohne ein Vertriebenenlager im Bundesstaat Blauer Nil, drei Menschen starben. Der UN-Sicherheitsrat will am Montag beraten; Äthiopien bestreitet, die RSF zu unterstützen.",
+        "lage": "Sudans Armee hat nach eigenen Angaben am Freitag einen RSF-Angriff aus Äthiopien auf den Grenzstaat Gedaref abgewehrt und den Übergang Gallabat geschlossen. Am Abend traf eine Drohne ein Vertriebenenlager im Bundesstaat Blauer Nil, drei Menschen starben. Außenminister Salem spricht von einer „Kriegserklärung“ Äthiopiens. Der UN-Sicherheitsrat will am Montag beraten; Äthiopien weist jede Verantwortung zurück und fordert eine Waffenruhe.",
         "meldungen": [
+          {
+            "tag": "Sudan",
+            "titel": "„Kriegserklärung“: Sudan wirft Äthiopien vor, Angriffe der RSF von seinem Boden zuzulassen",
+            "warum": "Ein sudanesischer Regierungsberater spricht von 107 Drohnen auf fünf Städte, gestartet im äthiopischen Bahir Dar; unabhängig geprüft ist das nicht. Äthiopien weist jede Verantwortung zurück und fordert eine sofortige Waffenruhe.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
+            "zeit": "26.12.",
+            "medien": [
+              "Al Jazeera",
+              "AFP"
+            ]
+          },
           {
             "tag": "Diplomatie",
             "titel": "UN-Sicherheitsrat plant für Montag eine Dringlichkeitssitzung zum Angriff aus Äthiopien auf den Sudan",
@@ -7676,19 +7693,6 @@
             "zeit": "25.12., 13:10",
             "medien": [
               "AFP",
-              "Reuters",
-              "Al Jazeera",
-              "Arab News"
-            ]
-          },
-          {
-            "tag": "Grenze",
-            "titel": "Sudans Armee: RSF-Kämpfer greifen aus Äthiopien an – Gefechte im Grenzstaat Gedaref",
-            "warum": "Erst am Donnerstag hatte Äthiopiens Regierungschef Abiy zugesagt, dass von seinem Gebiet kein Angriff auf den Sudan ausgeht. Der Bürgerkrieg droht damit auf einen Nachbarstaat überzugreifen.",
-            "quelle": "Reuters",
-            "url": "https://www.arabnews.com/middle-east/sudans-military-says-rsf-crossed-border-from-ethiopia-and-fighting-continues-3017734",
-            "zeit": "25.12., 08:34",
-            "medien": [
               "Reuters",
               "Al Jazeera",
               "Arab News"
@@ -7842,7 +7846,7 @@
         "name": "USA – Kuba",
         "stufe": 1,
         "seit": "Januar 2026 (US-Ölblockade)",
-        "lage": "Trump will „in den nächsten Wochen“ entscheiden, ob die USA militärisch gegen Kuba vorgehen; einen Angriff noch in diesem Jahr erwartet er offenbar nicht. Laut „Wall Street Journal“ reichen die Optionen von der Zerstörung kubanischer Waffen bis zur Tötung oder Festnahme der Führung, Rubio mahnt zur Vorsicht. Seit Januar gilt die US-Ölblockade, nahe Guantánamo übt das US-Militär. Am 24. Dezember wurde ein US-Kriegsschiff 12 km vor der Küste gefilmt.",
+        "lage": "Trump will „in den nächsten Wochen“ entscheiden, ob die USA militärisch gegen Kuba vorgehen; einen Angriff noch in diesem Jahr erwartet er offenbar nicht. Laut „Wall Street Journal“ reichen die Optionen von der Zerstörung kubanischer Waffen bis zur Tötung oder Festnahme der Führung, Rubio mahnt zur Vorsicht. Seit Januar gilt die US-Ölblockade, nahe Guantánamo übt das US-Militär. Am 24. Dezember wurde ein US-Kriegsschiff 12 km vor der Küste gefilmt; China fordert ein Ende der Drohungen, Russland warnt vor „voreiligen Schritten“.",
         "meldungen": [
           {
             "tag": "Kuba",
@@ -7994,6 +7998,20 @@
     },
     "diplomatie": [
       {
+        "tag": "Irak",
+        "titel": "Irak schickt nach Angriffen auf mehr als zehn Tanker eine hochrangige Delegation nach Teheran",
+        "warum": "Es geht auch um die Entwaffnung der proiranischen Milizen. Geleitet wird die Gruppe von Badr-Chef Hadi al-Amiri, der enge Verbindungen zu den Revolutionsgarden hat; Bagdad beziffert den Schaden der Drohnenangriffe auf mehr als 700 Mio. $.",
+        "quelle": "AFP",
+        "url": "https://www.arabnews.pk/middle-east/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source-3011115",
+        "zeit": "26.12., 11:52",
+        "medien": [
+          "AFP",
+          "The National",
+          "Al Jazeera",
+          "Arab News"
+        ]
+      },
+      {
         "tag": "Iran",
         "titel": "Irans Außenminister Araghchi: Derzeit keine ernsthaften Gespräche mit den USA über eine Waffenruhe",
         "warum": "Laut Araghchi hat Washington seit den Zwischenwahlen keinen ernsthaften Schritt gemacht. Eine Öffnung der Straße von Hormus rückt damit nicht näher.",
@@ -8041,19 +8059,6 @@
           "AP",
           "AFP",
           "TASS"
-        ]
-      },
-      {
-        "tag": "Ukraine",
-        "titel": "Merz und weitere europäische Spitzen fordern durchgehende Waffenruhe in der Ukraine bis zum 8. Januar",
-        "warum": "Deutschland, Frankreich, Großbritannien, Italien, Polen und die EU stützen damit Selenskyj; bisher sind nur drei Pausen von je 48 Stunden vereinbart.",
-        "quelle": "WEB.DE News",
-        "url": "https://web.de/magazine/politik/russland-krieg-ukraine/selenskyj-europaeische-spitzen-draengen-laengere-weihnachts-waffenruhe-43084958",
-        "zeit": "24.12., 10:53",
-        "medien": [
-          "WEB.DE News",
-          "Tagesspiegel",
-          "L'essentiel"
         ]
       }
     ],
@@ -8242,35 +8247,35 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, libanesisches Gesundheitsministerium, Houthi-Behörden laut AFP/Reuters, UN-Angaben zu Kuba laut Al Jazeera; UN News 7.12.; Stand 26.12.2026; Dabanga (Sudan, 21.12.), Al Jazeera (Jemen, Ukraine, 25./26.12.)"
   },
   "briefing": {
-    "stand": "26.12., 09:05 Uhr",
+    "stand": "26.12., 12:06 Uhr",
     "saetze": [
       {
         "tag": "Konflikte",
-        "text": "Rund eine Stunde nach dem Ende der Weihnachts-Waffenruhe hat Russland Kiew mit ballistischen Raketen angegriffen: ein Toter, mindestens 13 Verletzte, Teile der Stadt ohne Wasser. Eine Verlängerung hatte Moskau abgelehnt; die nächste Pause beginnt erst am 30. Dezember um 22:01 Uhr.",
-        "quelle": "Kyiv Post",
-        "url": "https://www.kyivpost.com/post/94002"
+        "text": "Rund eine Stunde nach dem Ende der Weihnachts-Waffenruhe hat Russland Kiew mit ballistischen Raketen angegriffen: ein Toter, 13 Verletzte, sieben davon schwer. Das ganze linke Dnipro-Ufer ist ohne Wasser. Die nächste Pause beginnt erst am 30. Dezember um 22:01 Uhr.",
+        "quelle": "Interfax-Ukraine",
+        "url": "https://en.interfax.com.ua/news/general/1258183.html"
       },
       {
         "tag": "Politik",
-        "text": "China warnt vor „Chaos“ in den weltweiten Lieferketten, falls Trump das Chipgesetz unterschreibt. Bis zum Abend des ersten Weihnachtstags hatte er es nicht getan, die Frist läuft bis 1. Januar; Peking prüft laut Reuters ein Exportverbot für Seltene Erden.",
+        "text": "China warnt vor „Chaos“ in den weltweiten Lieferketten, falls Trump das Chipgesetz unterschreibt. Bis Samstagmittag war keine Unterschrift gemeldet, die Frist läuft bis 1. Januar; Peking prüft laut Reuters ein Exportverbot für Seltene Erden.",
         "quelle": "Axios",
         "url": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths"
       },
       {
         "tag": "Energie",
-        "text": "Iran meldet vier brennende Tanker an einem Tag, unabhängig belegt ist das nicht. Im Jemen traf ein Luftangriff den Treibstoffhafen Ras Isa. Ernsthafte Gespräche über eine Waffenruhe gibt es laut Außenminister Araghchi nicht. Der Ölmarkt kann erst am Montag reagieren, Brent schloss am Donnerstag bei 90,80 $.",
-        "quelle": "Business Standard",
-        "url": "https://www.business-standard.com/amp/world-news/iran-reports-4-tanker-explosions-near-strait-of-hormuz-blames-naval-mines-126122600041_1.html"
+        "text": "Eine irakische Delegation ist in Teheran, um über die Angriffe auf mehr als zehn Tanker vor Iraks Küste zu sprechen; den Schaden beziffert Bagdad auf über 700 Mio. $. Mit den USA führt Iran nach eigenen Angaben keine ernsthaften Gespräche. Der Ölmarkt reagiert erst am Montag, Brent schloss am Donnerstag bei 90,80 $.",
+        "quelle": "AFP",
+        "url": "https://www.arabnews.pk/middle-east/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source-3011115"
       },
       {
         "tag": "Sicherheit",
-        "text": "Finnland vermutet eine neue Verletzung seines Luftraums durch ein russisches Militärflugzeug, zwei Tage nach dem Abschuss eines wohl russischen Marschflugkörpers. Die NATO will ihre Ostflanke weiter stärken.",
-        "quelle": "Reuters",
-        "url": "https://www.spokesman.com/stories/2026/dec/25/finland-says-object-it-shot-down-was-highly-likely/"
+        "text": "Finnland untersucht eine mutmaßliche Luftraumverletzung durch ein russisches Militärflugzeug am Freitagabend bei Porvoo. Erst am Mittwoch hatte es einen wohl russischen Marschflugkörper abgeschossen; der russische Botschafter wurde einbestellt.",
+        "quelle": "The Copenhagen Post",
+        "url": "https://cphpost.dk/2026-12-26/global/russian-warplane-suspected-of-finnish-airspace-breach/"
       },
       {
         "tag": "Märkte",
-        "text": "Die Börsen sind bis Montag zu: Der S&P 500 steht bei 7.431 Punkten, der Dax bei 26.306. Bitcoin gab am Samstagmorgen auf rund 49.040 $ nach. Wichtigster Termin der neuen Woche ist das Fed-Protokoll am Mittwoch um 20 Uhr.",
+        "text": "Die Börsen sind bis Montag zu: Der S&P 500 steht bei 7.431 Punkten, der Dax bei 26.306. Bei Coinbase stahlen Angreifer Firmengelder, Analysten schätzen über 80 Mio. $. Wichtigster Termin der neuen Woche ist das Fed-Protokoll am Mittwoch um 20 Uhr.",
         "quelle": "Reuters",
         "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
       }
@@ -8279,7 +8284,7 @@
       {
         "tag": "Konflikte",
         "titel": "Raketen auf Kiew eine Stunde nach der Waffenruhe: Der Luftkrieg ist zurück",
-        "text": "Um 22:01 Uhr deutscher Zeit lief die 48-stündige Weihnachts-Waffenruhe aus. Rund eine Stunde später meldete Kiews Bürgermeister Klitschko Explosionen und einen Angriff mit ballistischen Raketen. Getroffen wurde eine Infrastrukturanlage, laut Kyiv Independent fielen Strom und Wasser in Teilen der Stadt aus. Ein Mensch starb, mindestens 13 wurden verletzt, auch ein fünfstöckiges Wohnhaus wurde beschädigt. Landesweit zählte die ukrainische Luftwaffe zusätzlich 73 Drohnen, von denen sie 56 abwehrte; von den ballistischen Raketen fing sie keine ab. Schäden gab es auch in Winnyzja und Ternopil. Schon in den Tagen zuvor waren Tausende Haushalte bei Temperaturen um null Grad ohne Heizung.\n\nWährend der Pause blieben große Luftangriffe laut US-Militär auf beiden Seiten aus, an der Front wurde aber weiter gekämpft: Kiew zählte am ersten Weihnachtstag 101 russische Angriffe, Moskau warf der Ukraine mehr als 3.000 Verstöße vor. Selenskyj, fünf europäische Länder und die EU wollten eine durchgehende Feuerpause bis zum 8. Januar. Der Kreml sagt, Putin habe keine konkreten Vorschläge erhalten.\n\nZwei weitere Pausen sind geplant, ab 30. Dezember und ab 5. Januar, jeweils um 22:01 Uhr für 48 Stunden. Auf ein baldiges Kriegsende deutet wenig hin: Putin hält an seinen Gebietsforderungen fest und lässt 2027 286.000 Wehrpflichtige einziehen, 25.000 mehr als in diesem Jahr. Trump sagt, die Ukraine brauche Patriot-Raketen „dringend“, nennt aber weder Zahl noch Liefertermin.",
+        "text": "Um 22:01 Uhr deutscher Zeit lief die 48-stündige Weihnachts-Waffenruhe aus. Rund eine Stunde später meldete Kiews Bürgermeister Klitschko Explosionen und einen Angriff mit ballistischen Raketen. Getroffen wurde eine Infrastrukturanlage, laut Kyiv Independent fielen Strom und Wasser in Teilen der Stadt aus. Ein 52-Jähriger starb, 13 Menschen wurden verletzt, sieben davon sind laut Klitschko in kritischem Zustand. Das gesamte linke Dnipro-Ufer und Teile des rechten waren am Vormittag ohne Wasser, auch ein fünfstöckiges Wohnhaus wurde beschädigt. Landesweit zählte die ukrainische Luftwaffe zusätzlich 73 Drohnen, von denen sie 56 abwehrte; von den ballistischen Raketen fing sie keine ab. Schäden gab es auch in Winnyzja und Ternopil. Schon in den Tagen zuvor waren Tausende Haushalte bei Temperaturen um null Grad ohne Heizung.\n\nWährend der Pause blieben große Luftangriffe laut US-Militär auf beiden Seiten aus, an der Front wurde aber weiter gekämpft: Kiew zählte am ersten Weihnachtstag 101 russische Angriffe, Moskau warf der Ukraine mehr als 3.000 Verstöße vor. Selenskyj, fünf europäische Länder und die EU wollten eine durchgehende Feuerpause bis zum 8. Januar. Der Kreml sagt, Putin habe keine konkreten Vorschläge erhalten.\n\nZwei weitere Pausen sind geplant, ab 30. Dezember und ab 5. Januar, jeweils um 22:01 Uhr für 48 Stunden. Auf ein baldiges Kriegsende deutet wenig hin: Putin hält an seinen Gebietsforderungen fest und lässt 2027 286.000 Wehrpflichtige einziehen, 25.000 mehr als in diesem Jahr. Trump sagt, die Ukraine brauche Patriot-Raketen „dringend“, nennt aber weder Zahl noch Liefertermin.",
         "wirkung": [
           {
             "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
@@ -8304,7 +8309,7 @@
       {
         "tag": "Politik",
         "titel": "China warnt vor „Chaos“: Trumps Unterschrift unter das Chipgesetz wird zum Test für den Handelsfrieden",
-        "text": "Chinas Handelsministerium hat den Ton am Freitag verschärft. Das US-Chipgesetz würde „schwere Störungen und Chaos“ in der weltweiten Produktion und in den Lieferketten auslösen, die USA müssten dafür „die volle Verantwortung“ tragen. Peking droht mit „entschlossenen Gegenmaßnahmen“. Laut Reuters prüft die Regierung weitreichende Exportbeschränkungen für Seltene Erden bis hin zu einem Verbot.\n\nDer Export Controls Modernization Act gibt dem Kongress mehr Mitsprache beim Export von Spitzenchips, verlangt von Firmen Schutz gegen Schmuggel und drängt Verbündete wie die Niederlande und Japan zu strengeren Regeln für Chipmaschinen. Beide Kammern haben ihn einstimmig verabschiedet. Trump sagte am Donnerstag, er werde unterschreiben, obwohl das Gesetz „viele Probleme“ verursachen könne. Bis zum Abend des ersten Weihnachtstags war das nicht geschehen; die Frist läuft bis zum 1. Januar.\n\nErst am Mittwoch hatten beide Länder ihre Handelspause bis zum 10. Juli 2027 verlängert, Exportkontrollen deckt sie aber nicht ab. Für Europa steht viel auf dem Spiel: Auto- und Maschinenbauer brauchen chinesische Magnete, ASML verdient in China. DGB-Chefin Fahimi wirft der Bundesregierung zugleich vor, zu wenig gegen chinesische Dumpingprodukte zu tun.",
+        "text": "Chinas Handelsministerium hat den Ton am Freitag verschärft. Das US-Chipgesetz würde „schwere Störungen und Chaos“ in der weltweiten Produktion und in den Lieferketten auslösen, die USA müssten dafür „die volle Verantwortung“ tragen. Peking droht mit „entschlossenen Gegenmaßnahmen“. Laut Reuters prüft die Regierung weitreichende Exportbeschränkungen für Seltene Erden bis hin zu einem Verbot.\n\nDer Export Controls Modernization Act gibt dem Kongress mehr Mitsprache beim Export von Spitzenchips, verlangt von Firmen Schutz gegen Schmuggel und drängt Verbündete wie die Niederlande und Japan zu strengeren Regeln für Chipmaschinen. Beide Kammern haben ihn einstimmig verabschiedet. Trump sagte am Donnerstag, er werde unterschreiben, obwohl das Gesetz „viele Probleme“ verursachen könne. Bis Samstagmittag war keine Unterschrift gemeldet; die Frist läuft bis zum 1. Januar.\n\nErst am Mittwoch hatten beide Länder ihre Handelspause bis zum 10. Juli 2027 verlängert, Exportkontrollen deckt sie aber nicht ab. Für Europa steht viel auf dem Spiel: Auto- und Maschinenbauer brauchen chinesische Magnete, ASML verdient in China. DGB-Chefin Fahimi wirft der Bundesregierung zugleich vor, zu wenig gegen chinesische Dumpingprodukte zu tun.",
         "wirkung": [
           {
             "markt": "Chipwerte (Nvidia, AMD, Broadcom)",
@@ -8334,7 +8339,7 @@
       {
         "tag": "Energie",
         "titel": "Tanker, Drohnen, ein bombardierter Hafen: Am Golf und im Roten Meer wächst das Risiko, während der Ölmarkt ruht",
-        "text": "Irans Revolutionsgarden meldeten am Freitag vier brennende Tanker, zwei östlich und zwei westlich der Straße von Hormus. Sie sollen auf Seeminen gelaufen sein. Schiffsnamen oder Belege gibt es nicht, die USA nannten frühere Minenberichte eine Lüge. Bestätigt ist dagegen ein anderer Fall: Laut der britischen Meldestelle UKMTO traf ein Geschoss einen Tanker 122 km nordöstlich des saudischen Jubail. Das Feuer ist gelöscht, die Besatzung unverletzt.\n\nIm Jemen traf ein Luftangriff ein Schiff im Treibstoffhafen Ras Isa. Houthi-Medien melden zwei Tote und zehn Verletzte und machen Saudi-Arabien verantwortlich, Riad äußerte sich zunächst nicht. Der Hafen stellte laut jemenitischen Medien den Betrieb ein. Zugleich bekannte sich die irakische Miliz Kataib Hisbollah zum Drohnenangriff auf eine US-Basis in Kuwait. Es ist ihr erster reklamierter Angriff seit dem Bruch der Waffenruhe zwischen den USA und Iran vom April. Iraks Premier Zaidi will die Milizen binnen sechs Monaten entwaffnen.\n\nEine schnelle Entspannung ist nicht in Sicht: Irans Außenminister Araghchi sagte der russischen Agentur Tass, es gebe derzeit keine ernsthaften Gespräche mit den USA über eine Waffenruhe. Brent schloss am Donnerstag bei 90,80 $, gehandelt wird erst am Montag wieder. Gebremst wird der Preis von wachsenden US-Lagern und Trumps Absage an schnelle neue Angriffe auf Iran. Bei Gas hält viel LNG den Preis unten: TTF lag zuletzt bei knapp 65 €/MWh, obwohl die EU-Speicher nur zu rund 55 % gefüllt sind und ab 1. Januar russisches LNG aus Langfristverträgen entfällt.",
+        "text": "Irans Revolutionsgarden meldeten am Freitag vier brennende Tanker, zwei östlich und zwei westlich der Straße von Hormus. Sie sollen auf Seeminen gelaufen sein. Schiffsnamen oder Belege gibt es nicht, die USA nannten frühere Minenberichte eine Lüge. Bestätigt ist dagegen ein anderer Fall: Laut der britischen Meldestelle UKMTO traf ein Geschoss einen Tanker 122 km nordöstlich des saudischen Jubail. Das Feuer ist gelöscht, die Besatzung unverletzt.\n\nIm Jemen traf ein Luftangriff ein Schiff im Treibstoffhafen Ras Isa. Houthi-Medien melden zwei Tote und zehn Verletzte und machen Saudi-Arabien verantwortlich, Riad äußerte sich zunächst nicht. Der Hafen stellte laut jemenitischen Medien den Betrieb ein. Zugleich bekannte sich die irakische Miliz Kataib Hisbollah zum Drohnenangriff auf eine US-Basis in Kuwait. Es ist ihr erster reklamierter Angriff seit dem Bruch der Waffenruhe zwischen den USA und Iran vom April. Iraks Premier Zaidi will die Milizen binnen sechs Monaten entwaffnen. Seit Samstag ist eine hochrangige irakische Delegation in Teheran. Sie soll klären, warum in den vergangenen Tagen mehr als zehn Tanker vor der irakischen Küste angegriffen wurden; Bagdad beziffert den Schaden auf über 700 Mio. $. Für den Irak ist das heikel, weil er vom Ölexport über Basra lebt.\n\nEine schnelle Entspannung ist nicht in Sicht: Irans Außenminister Araghchi sagte der russischen Agentur Tass, es gebe derzeit keine ernsthaften Gespräche mit den USA über eine Waffenruhe. Brent schloss am Donnerstag bei 90,80 $, gehandelt wird erst am Montag wieder. Gebremst wird der Preis von wachsenden US-Lagern und Trumps Absage an schnelle neue Angriffe auf Iran. Bei Gas hält viel LNG den Preis unten: TTF lag zuletzt bei knapp 65 €/MWh, obwohl die EU-Speicher nur zu rund 55 % gefüllt sind und ab 1. Januar russisches LNG aus Langfristverträgen entfällt.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -8364,7 +8369,7 @@
       {
         "tag": "Sicherheit",
         "titel": "Finnland: Erst ein Marschflugkörper, dann ein russisches Militärflugzeug",
-        "text": "Finnlands Verteidigungsminister Häkkänen meldete am Freitagabend den Verdacht auf eine weitere Verletzung des Luftraums: Ein russisches Militärflugzeug soll über der Ostsee die Seegrenze überquert haben. Am Mittwoch hatte Finnland ein Flugobjekt abgeschossen, das laut Präsident Stubb sehr wahrscheinlich ein russischer Marschflugkörper vom Typ Kh-101 mit Sprengstoff war. Laut Reuters ist es der erste gemeldete Abschuss eines Marschflugkörpers in Nordeuropa und dem Baltikum während des Ukraine-Kriegs.\n\nGeschossen wurde auch, weil die Rakete in der Nähe des Munitionsdepots Haapajärvi flog. Einen gezielten Angriff sieht Stubb bisher nicht, die russische Flugsicherung in St. Petersburg hatte vor dem Objekt gewarnt. Moskau äußerte sich bis Freitag nicht. NATO-Generalsekretär Rutte sagte zu, die Ostflanke weiter zu stärken; acht nordisch-baltische Staaten machen allein Russland verantwortlich.\n\nIn Deutschland verlangt der Vorsitzende des Verteidigungsausschusses, Thomas Röwekamp (CDU), die Bedrohung offen anzusprechen. Der Fall dürfte die Debatte über Flugabwehr und den Abschuss von Raketen und Drohnen im Grenzgebiet voranbringen.",
+        "text": "Finnlands Verteidigungsminister Häkkänen meldete am Freitagabend den Verdacht auf eine weitere Verletzung des Luftraums: Ein russisches Militärflugzeug soll über dem Finnischen Meerbusen bei Porvoo in den Luftraum eingedrungen sein. Der Grenzschutz ermittelt. Am Mittwoch hatte Finnland ein Flugobjekt abgeschossen, das laut Präsident Stubb sehr wahrscheinlich ein russischer Marschflugkörper vom Typ Kh-101 mit Sprengstoff war. Laut Reuters ist es der erste gemeldete Abschuss eines Marschflugkörpers in Nordeuropa und dem Baltikum während des Ukraine-Kriegs.\n\nGeschossen wurde auch, weil die Rakete in der Nähe des Munitionsdepots Haapajärvi flog. Einen gezielten Angriff sieht Stubb bisher nicht, die russische Flugsicherung in St. Petersburg hatte vor dem Objekt gewarnt. Helsinki bestellte den russischen Botschafter ein; der Kreml will die Untersuchung abwarten. NATO-Generalsekretär Rutte sagte zu, die Ostflanke weiter zu stärken; acht nordisch-baltische Staaten machen allein Russland verantwortlich.\n\nIn Deutschland verlangt der Vorsitzende des Verteidigungsausschusses, Thomas Röwekamp (CDU), die Bedrohung offen anzusprechen. Der Fall dürfte die Debatte über Flugabwehr und den Abschuss von Raketen und Drohnen im Grenzgebiet voranbringen.",
         "wirkung": [
           {
             "markt": "Rüstungsaktien (Hensoldt, Saab, Rheinmetall)",
@@ -8414,7 +8419,7 @@
       {
         "tag": "Märkte",
         "titel": "Bis Montag geschlossen: Was sich über die Feiertage aufstaut",
-        "text": "New York schloss am Donnerstag vor Weihnachten im Plus: Der S&P 500 stieg um 0,71 % auf 7.431 Punkte, der Dow um 0,86 % auf 50.539. Der Dax ging am Mittwoch mit 26.306 Punkten in die Pause. In Asien gaben die Kurse am Freitag nach, der Nikkei um 0,6 %, Shanghai um 0,7 %. Bitcoin wird durchgehend gehandelt und schloss am Freitag bei 49.856 $, dem höchsten Stand seit dem 9. Dezember; am Samstagmorgen gab er auf rund 49.040 $ nach.\n\nFrankfurt und New York öffnen am Montag wieder, London erst am Dienstag. Bis dahin können Trumps Unterschrift, Chinas Antwort und die Lage am Golf die Stimmung drehen. Solche Nachrichten zeigen sich dann oft als Kurslücke zur Eröffnung, zumal zwischen den Jahren wenig gehandelt wird.\n\nDie Woche ist kurz: Am Mittwoch folgen die spanischen Verbraucherpreise (9 Uhr), der Chicagoer Einkaufsmanagerindex (15:45 Uhr, Prognose 56,1) und das Fed-Protokoll (20 Uhr), am Donnerstag Chinas Einkaufsmanagerindizes. Silvester bleibt Frankfurt geschlossen.",
+        "text": "New York schloss am Donnerstag vor Weihnachten im Plus: Der S&P 500 stieg um 0,71 % auf 7.431 Punkte, der Dow um 0,86 % auf 50.539. Der Dax ging am Mittwoch mit 26.306 Punkten in die Pause. In Asien gaben die Kurse am Freitag nach, der Nikkei um 0,6 %, Shanghai um 0,7 %. Bitcoin wird durchgehend gehandelt und schloss am Freitag bei 49.856 $, dem höchsten Stand seit dem 9. Dezember; am Samstagmorgen gab er auf rund 49.040 $ nach. Die Kryptobörse Coinbase bestätigte am Freitag, dass Angreifer über einen Softwarefehler Firmengelder gestohlen haben. Analysten schätzen 80 bis 86 Mio. $, Coinbase nennt keine Summe und sagt, Kundengelder seien sicher.\n\nFrankfurt und New York öffnen am Montag wieder, London erst am Dienstag. Bis dahin können Trumps Unterschrift, Chinas Antwort und die Lage am Golf die Stimmung drehen. Solche Nachrichten zeigen sich dann oft als Kurslücke zur Eröffnung, zumal zwischen den Jahren wenig gehandelt wird.\n\nDie Woche ist kurz: Am Mittwoch folgen die spanischen Verbraucherpreise (9 Uhr), der Chicagoer Einkaufsmanagerindex (15:45 Uhr, Prognose 56,1) und das Fed-Protokoll (20 Uhr), am Donnerstag Chinas Einkaufsmanagerindizes. Silvester bleibt Frankfurt geschlossen.",
         "wirkung": [
           {
             "markt": "DAX",
@@ -8507,9 +8512,9 @@
     ]
   },
   "energie": {
-    "stand": "26.12. 09:05",
+    "stand": "26.12. 12:06",
     "oel": {
-      "lage": "Brent schloss am Donnerstag bei 90,80 $ (+0,2 %), WTI bei 80,93 $; gehandelt wird erst am Montag wieder. Bis dahin stauen sich neue Risiken: Iran meldet vier brennende Tanker an einem Tag, vor Jubail traf ein Geschoss ein Schiff, und ein Luftangriff legte laut jemenitischen Medien den Hafen Ras Isa lahm.",
+      "lage": "Brent schloss am Donnerstag bei 90,80 $ (+0,2 %), WTI bei 80,93 $; gehandelt wird erst am Montag wieder. Bis dahin stauen sich neue Risiken: Iran meldet vier brennende Tanker an einem Tag, vor Jubail traf ein Geschoss ein Schiff, der Irak beziffert den Schaden durch Drohnen auf Tanker auf mehr als 700 Mio. $, und ein Luftangriff legte laut jemenitischen Medien den Hafen Ras Isa lahm.",
       "foerderung": [
         {
           "land": "USA",
@@ -8806,6 +8811,20 @@
     "news": [
       {
         "tag": "Öl",
+        "titel": "Irak schickt nach Angriffen auf mehr als zehn Tanker eine hochrangige Delegation nach Teheran",
+        "warum": "Es geht auch um die Entwaffnung der proiranischen Milizen. Geleitet wird die Gruppe von Badr-Chef Hadi al-Amiri, der enge Verbindungen zu den Revolutionsgarden hat; Bagdad beziffert den Schaden der Drohnenangriffe auf mehr als 700 Mio. $.",
+        "quelle": "AFP",
+        "url": "https://www.arabnews.pk/middle-east/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source-3011115",
+        "zeit": "26.12., 11:52",
+        "medien": [
+          "AFP",
+          "The National",
+          "Al Jazeera",
+          "Arab News"
+        ]
+      },
+      {
+        "tag": "Öl",
         "titel": "Iran meldet vier brennende Tanker an einem Tag – zwei davon westlich der Straße von Hormus",
         "warum": "Die Revolutionsgarden sprechen wieder von Seeminen und beanspruchen die Kontrolle über die ganze Meerenge. Namen oder Belege gibt es nicht; die USA nannten frühere Minenberichte eine Lüge.",
         "quelle": "Business Standard",
@@ -8878,18 +8897,6 @@
           "Bloomberg",
           "IntelliNews",
           "Investing.com"
-        ]
-      },
-      {
-        "tag": "Russland",
-        "titel": "Russlands Öl- und Gaseinnahmen fallen 2026 auf den tiefsten Stand seit 2020 – trotz Brent-Anstieg um 50 %",
-        "warum": "Reuters rechnet mit 7,94 Bio. Rubel (96 Mrd. $), 6 % weniger als 2025. Rekordsubventionen für Kraftstoff und die niedrigste Förderung seit 17 Jahren belasten die Kriegskasse.",
-        "quelle": "Reuters",
-        "url": "https://www.globalbankingandfinance.com/exclusive-russias-oil-gas-revenue-seen-six-year-low-despite/",
-        "zeit": "23.12.",
-        "medien": [
-          "Reuters",
-          "OilPrice"
         ]
       }
     ]
