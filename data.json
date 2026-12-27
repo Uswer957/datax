@@ -1,7 +1,22 @@
 {
-  "aktualisiert": "26.12.2026, 20:06 Uhr",
+  "aktualisiert": "27.12.2026, 05:12 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Libanon",
+        "titel": "Israel greift Hisbollah-Generalstabschef Bilal Abu Issa südlich von Beirut an – ob er tot ist, ist unklar",
+        "warum": "Es ist der dem Zentrum Beiruts nächste Angriff seit der Waffenruhe vom Juni. Israels Armee meldete zunächst seine Tötung, strich die Angabe dann aber wieder. Die Hisbollah äußerte sich nicht.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+        "zeit": "27.12.",
+        "medien": [
+          "Al Jazeera",
+          "Reuters",
+          "dpa",
+          "The Times of Israel",
+          "Breitbart"
+        ]
+      },
       {
         "tag": "Golf",
         "titel": "Trümmer einer abgefangenen Houthi-Rakete töten zwei Frauen in Riad, 24 Menschen verletzt",
@@ -20,7 +35,7 @@
       {
         "tag": "Irak",
         "titel": "Irak versetzt alle Sicherheitskräfte in höchste Alarmbereitschaft – Miliz droht rund um die US-Botschaft",
-        "warum": "Die Anti-Terror-Einheit will „mit eiserner Faust“ antworten. Kataib Hisbollah hatte Anwohner aufgefordert, ab 16 Uhr deutscher Zeit 250 Meter Abstand zur Botschaft zu halten, nachdem mehrere ihrer Mitglieder festgenommen worden waren.",
+        "warum": "Die Anti-Terror-Einheit will „mit eiserner Faust“ antworten. Kataib Hisbollah hatte Anwohner aufgefordert, 250 Meter Abstand zur Botschaft zu halten. Berichte der Nacht nennen keinen Angriff.",
         "quelle": "Reuters",
         "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-nationwide-security-forces-highest-alert-after-militia-threat",
         "zeit": "26.12.",
@@ -34,7 +49,7 @@
       {
         "tag": "Handel",
         "titel": "China warnt vor „Chaos“, falls Trump das Chipgesetz unterschreibt",
-        "warum": "Das Handelsministerium sieht weltweite Produktion und Lieferketten in Gefahr und droht mit „entschlossenen Gegenmaßnahmen“. Bis Samstagmittag war keine Unterschrift Trumps gemeldet; die Frist läuft bis 1. Januar.",
+        "warum": "Das Handelsministerium sieht weltweite Produktion und Lieferketten in Gefahr und droht mit „entschlossenen Gegenmaßnahmen“. Bis Sonntagmorgen war keine Unterschrift Trumps gemeldet; die Frist läuft bis 1. Januar.",
         "quelle": "Axios",
         "url": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths",
         "zeit": "25.12., 22:52",
@@ -59,6 +74,18 @@
         ]
       },
       {
+        "tag": "Industrie",
+        "titel": "BDI: Industrieproduktion sinkt 2026 um 1,5 % und damit das fünfte Jahr in Folge",
+        "warum": "Laut dem Verband gehen in der Industrie jeden Monat 15.000 Stellen verloren. Hauptgeschäftsführerin Gönner verlangt von der Bundesregierung bessere Standortbedingungen.",
+        "quelle": "dpa",
+        "url": "https://www.handelsblatt.com/politik/deutschland/industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280305.html",
+        "zeit": "26.12., 10:25",
+        "medien": [
+          "dpa",
+          "Handelsblatt"
+        ]
+      },
+      {
         "tag": "Krypto",
         "titel": "Coinbase bestätigt Diebstahl von Firmengeldern über einen Softwarefehler – Analysten schätzen 80 bis 86 Mio. $",
         "warum": "Laut Coinbase ist die Lücke geschlossen, Kundengelder seien nicht betroffen. Eine Schadenssumme nennt die Börse nicht; ihr Sicherheitschef spricht von einem „kleinen Betrag“. Die Aktie kann erst am Montag reagieren.",
@@ -80,31 +107,6 @@
         "medien": [
           "Proactive",
           "New York Times"
-        ]
-      },
-      {
-        "tag": "Handel",
-        "titel": "DGB-Chefin Fahimi wirft der Koalition „planloses“ Vorgehen gegen chinesische Dumpingprodukte vor",
-        "warum": "Sie fordert, dass große ausländische Investoren Gemeinschaftsfirmen mit europäischen Partnern gründen müssen. Am 21./22. Januar verhandeln die EU-Staaten erneut über den Haushalt.",
-        "quelle": "dpa",
-        "url": "https://handelsblatt.com/politik/deutschland/wirtschaftspolitik-dgb-chefin-warnt-vor-chinesischen-dumpingprodukten/100280277.html",
-        "zeit": "26.12., 04:20",
-        "medien": [
-          "dpa",
-          "Handelsblatt"
-        ]
-      },
-      {
-        "tag": "Börsen",
-        "titel": "Wall Street schließt vor Weihnachten im Plus: Dow 50.539 Punkte (+0,9 %), S&P 500 7.431 (+0,7 %)",
-        "warum": "Auf Wochensicht gewann der S&P 500 1,8 %. Der Umsatz war mit 10,4 Mrd. Aktien dünn, und Trumps Zusage zum Chipgesetz wurde erst rund um den Handelsschluss bekannt; die Reaktion darauf steht also noch aus.",
-        "quelle": "Reuters",
-        "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
-        "zeit": "24.12., 19:50",
-        "medien": [
-          "Reuters",
-          "AP",
-          "CNBC"
         ]
       }
     ],
@@ -152,8 +154,8 @@
         "was": "Börse London geschlossen (Ersatzfeiertag Boxing Day)"
       },
       {
-        "datum": "31.12.",
-        "was": "Silvester: Börse Frankfurt geschlossen, New York regulär"
+        "datum": "30.12.",
+        "was": "Börse Frankfurt: letzter Handelstag bis 14 Uhr, Silvester geschlossen (New York regulär)"
       },
       {
         "datum": "06.01.",
@@ -212,7 +214,7 @@
     ],
     "renditen_stand": "Stand 23.12., abends (Japan 24.12., 03:26 Uhr), Quelle: CNBC – die Seite lädt Renditen live.",
     "watchlist": {
-      "stand": "Stand 26.12., 05:13 Uhr (Börsen geschlossen; Handel in New York und Frankfurt wieder am Montag)",
+      "stand": "Stand 27.12., 05:12 Uhr (Börsen geschlossen; Handel in New York und Frankfurt wieder am Montag)",
       "maerkte": [
         {
           "markt": "USA",
@@ -231,7 +233,7 @@
             {
               "name": "MP Materials",
               "symbol": "NYSE:MP",
-              "grund": "China droht für den Fall von Trumps Unterschrift mit Gegenmaßnahmen und prüft laut Reuters ein Exportverbot für Seltene Erden; das würde westlichen Förderern helfen."
+              "grund": "China prüft laut Reuters weitreichende Ausfuhrbeschränkungen für Seltene Erden, falls Trump das Chipgesetz unterschreibt; das würde westlichen Förderern helfen."
             },
             {
               "name": "SpaceX",
@@ -239,9 +241,9 @@
               "grund": "Schloss am Donnerstag bei 155,15 $; der Bericht über den Kauf von Nvidia-Chips für rund 250 Mrd. $ wirft die Frage der Finanzierung auf, bestätigt ist er nicht."
             },
             {
-              "name": "Marvell",
-              "symbol": "NASDAQ:MRVL",
-              "grund": "Verlor am Donnerstag 2,4 %; der Chipindex SOX gab in der Woche 4,4 % ab, obwohl der Gesamtmarkt stieg."
+              "name": "Coinbase",
+              "symbol": "NASDAQ:COIN",
+              "grund": "Bestätigte am 25. Dezember den Diebstahl von Firmengeldern über einen Softwarefehler, Analysten schätzen 80 bis 86 Mio. $; am Montag kann die Aktie erstmals reagieren."
             },
             {
               "name": "Altria",
@@ -267,12 +269,12 @@
             {
               "name": "Shell",
               "symbol": "NYSE:SHEL",
-              "grund": "Brent schloss am Donnerstag bei 90,80 $; seither gab es neue Tankermeldungen und einen Luftangriff auf den Hafen Ras Isa. Am 8. Januar folgt der Ausblick auf das vierte Quartal."
+              "grund": "Brent schloss am Donnerstag bei 90,80 $; seither kamen Tote in Riad, die Krise in Bagdad und Israels Schlag bei Beirut hinzu. Am 8. Januar folgt der Ausblick auf das vierte Quartal."
             },
             {
               "name": "Rheinmetall",
               "symbol": "XETR:RHM",
-              "grund": "Ging mit 824,30 € in die Weihnachtspause; Russland griff Kiew rund eine Stunde nach Ende der Waffenruhe wieder an, die Friedenshoffnung bekommt damit einen Dämpfer."
+              "grund": "Ging mit 824,30 € in die Weihnachtspause; Russland greift wieder an, Selenskyj erwartet einen Großangriff vor Neujahr, und in Ostpolen stürzte eine russische Drohne ab."
             }
           ]
         },
@@ -299,7 +301,7 @@
             {
               "name": "TSMC",
               "symbol": "NYSE:TSM",
-              "grund": "China führt seit Mittwoch einen Einsatz auf See östlich von Taiwan durch; zugleich rückt das US-Chipgesetz die ganze Lieferkette in den Blick."
+              "grund": "Laut einer Studie fahren siebenmal so viele chinesische Behördenschiffe um Taiwan wie im Vorjahr; zugleich rückt das US-Chipgesetz die ganze Lieferkette in den Blick."
             },
             {
               "name": "Alibaba",
@@ -393,30 +395,8 @@
       ]
     },
     "kalender": {
-      "stand": "26.12., 20:06 Uhr",
+      "stand": "27.12., 05:12 Uhr",
       "termine": [
-        {
-          "zeit": "2026-12-25T00:30:00+01:00",
-          "land": "JP",
-          "wichtig": 2,
-          "was": "Verbraucherpreise Tokio Dez., Kernrate (J/J)",
-          "prognose": "3,2 %",
-          "vorher": "2,9 %",
-          "ist": "3,1 %",
-          "lesart": "Höchster Wert seit Juni 2025, aber knapp unter der Prognose; ohne frische Lebensmittel und Energie 2,6 %. Das spricht für weitere BoJ-Schritte, aber nicht schon im Januar.",
-          "abweichung": "tiefer"
-        },
-        {
-          "zeit": "2026-12-25T00:30:00+01:00",
-          "land": "JP",
-          "wichtig": 1,
-          "was": "Arbeitslosenquote Japan Nov.",
-          "prognose": "2,4 %",
-          "vorher": "2,4 %",
-          "ist": "2,5 %",
-          "abweichung": "hoeher",
-          "lesart": "Auf 100 Bewerber kommen 120 offene Stellen; der Arbeitsmarkt bleibt eng."
-        },
         {
           "zeit": "2026-12-28T00:50:00+01:00",
           "land": "JP",
@@ -531,19 +511,8 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "26.12., 20:06 Uhr",
+      "stand": "27.12., 05:12 Uhr",
       "termine": [
-        {
-          "zeit": "2026-12-25T12:00:00+01:00",
-          "land": "US",
-          "wichtig": 2,
-          "was": "1. Weihnachtstag: Börsen weltweit geschlossen (Tokio und Shanghai handeln)",
-          "prognose": null,
-          "vorher": null,
-          "ist": "erledigt",
-          "zeit_text": "ganztägig",
-          "ohne_zeit": true
-        },
         {
           "zeit": "2026-12-28T12:00:00+01:00",
           "ohne_zeit": true,
@@ -551,6 +520,15 @@
           "land": "UK",
           "wichtig": 1,
           "was": "Börse London geschlossen (Ersatzfeiertag für Boxing Day)",
+          "prognose": null,
+          "vorher": null,
+          "ist": null
+        },
+        {
+          "zeit": "2026-12-30T14:00:00+01:00",
+          "land": "DE",
+          "wichtig": 1,
+          "was": "Börse Frankfurt: letzter Handelstag 2026, Schluss schon um 14 Uhr",
           "prognose": null,
           "vorher": null,
           "ist": null
@@ -678,7 +656,7 @@
       ]
     },
     "deals": {
-      "stand": "Stand 26.12., 05:13 Uhr",
+      "stand": "Stand 27.12., 05:12 Uhr",
       "deals": [
         {
           "art": "Vertrag",
@@ -942,6 +920,21 @@
   "politik": {
     "welt": [
       {
+        "tag": "Libanon",
+        "titel": "Israel greift Hisbollah-Generalstabschef Bilal Abu Issa südlich von Beirut an – ob er tot ist, ist unklar",
+        "warum": "Es ist der dem Zentrum Beiruts nächste Angriff seit der Waffenruhe vom Juni. Israels Armee meldete zunächst seine Tötung, strich die Angabe dann aber wieder. Die Hisbollah äußerte sich nicht.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+        "zeit": "27.12.",
+        "medien": [
+          "Al Jazeera",
+          "Reuters",
+          "dpa",
+          "The Times of Israel",
+          "Breitbart"
+        ]
+      },
+      {
         "tag": "Saudi-Arabien",
         "titel": "Trümmer einer abgefangenen Houthi-Rakete töten zwei Frauen in Riad, 24 Menschen verletzt",
         "warum": "Es sind laut AP die ersten gemeldeten Toten durch solche Angriffe in Riad seit Oktober. Die Houthis geben an, zwei Kraftwerke in der Stadt getroffen zu haben, und wollen ihre Angriffe ausweiten.",
@@ -959,7 +952,7 @@
       {
         "tag": "Irak",
         "titel": "Irak versetzt alle Sicherheitskräfte in höchste Alarmbereitschaft – Miliz droht rund um die US-Botschaft",
-        "warum": "Die Anti-Terror-Einheit will „mit eiserner Faust“ antworten. Kataib Hisbollah hatte Anwohner aufgefordert, ab 16 Uhr deutscher Zeit 250 Meter Abstand zur Botschaft zu halten, nachdem mehrere ihrer Mitglieder festgenommen worden waren.",
+        "warum": "Die Anti-Terror-Einheit will „mit eiserner Faust“ antworten. Kataib Hisbollah hatte Anwohner aufgefordert, 250 Meter Abstand zur Botschaft zu halten. Berichte der Nacht nennen keinen Angriff.",
         "quelle": "Reuters",
         "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-nationwide-security-forces-highest-alert-after-militia-threat",
         "zeit": "26.12.",
@@ -984,19 +977,6 @@
         ]
       },
       {
-        "tag": "Ostsee",
-        "titel": "Polnische Kampfjets fangen russisches Aufklärungsflugzeug Il-20 über der Ostsee ab",
-        "warum": "Die Maschine flog ohne Kennung und Flugplan rund 140 km nördlich von Łeba, der polnische Luftraum wurde nicht verletzt. Erst am Mittwoch hatte Finnland einen wohl russischen Marschflugkörper abgeschossen.",
-        "quelle": "Kyiv Independent",
-        "url": "https://kyivindependent.com/polish-fighter-jets-intercept-russian-aircraft-over-baltic-sea/",
-        "zeit": "26.12., 18:04",
-        "medien": [
-          "Kyiv Independent",
-          "The Defense Post",
-          "Ukrinform"
-        ]
-      },
-      {
         "tag": "Sudan",
         "titel": "„Kriegserklärung“: Sudan wirft Äthiopien vor, Angriffe der RSF von seinem Boden zuzulassen",
         "warum": "Ein sudanesischer Regierungsberater spricht von 107 Drohnen auf fünf Städte, gestartet im äthiopischen Bahir Dar; unabhängig geprüft ist das nicht. Äthiopien weist jede Verantwortung zurück und fordert eine sofortige Waffenruhe.",
@@ -1012,16 +992,29 @@
     "usa": [
       {
         "tag": "Kongress",
-        "titel": "China warnt vor „Chaos“, falls Trump das Chipgesetz unterschreibt",
-        "warum": "Das Handelsministerium sieht weltweite Produktion und Lieferketten in Gefahr und droht mit „entschlossenen Gegenmaßnahmen“. Bis zum Abend des 25. Dezember hatte Trump nicht unterschrieben; er hat noch wenige Tage Zeit.",
-        "quelle": "Axios",
-        "url": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths",
-        "zeit": "25.12., 22:52",
+        "titel": "Trump will das Chipgesetz trotz Chinas Drohung unterschreiben – das Weiße Haus nennt keinen Zeitpunkt",
+        "warum": "Firmen müssten ihre Chips nachverfolgen, Verbündete den Export von Chipmaschinen nach China verschärfen. Bis Sonntagmorgen war keine Unterschrift gemeldet, die Frist läuft bis 1. Januar.",
+        "quelle": "Reuters",
+        "url": "https://www.denvergazette.com/2026/12/26/trump-to-sign-china-ai-chip-crackdown-bill-despite-retaliation-threat/",
+        "zeit": "26.12., 19:58",
         "medien": [
-          "Axios",
           "Reuters",
-          "Al Jazeera",
-          "ZDFheute"
+          "NBC News",
+          "ABC News",
+          "Handelsblatt"
+        ]
+      },
+      {
+        "tag": "Kuba",
+        "titel": "USA verlegen mehr als ein Dutzend Tankflugzeuge nach Florida – Planungen für Kuba laut CNN intensiver",
+        "warum": "Das US-Südkommando verweist auf angekündigte Übungen in der Karibik. Entschieden hat Trump nicht; Abgeordnete verlangen, dass der Kongress einem Einsatz zustimmt.",
+        "quelle": "Business Standard",
+        "url": "https://www.business-standard.com/world-news/us-bolsters-military-presence-near-cuba-as-trump-weighs-possible-action-126122700057_1.html",
+        "zeit": "27.12., 04:11",
+        "medien": [
+          "CNN",
+          "Business Standard",
+          "Washington Post"
         ]
       },
       {
@@ -1034,19 +1027,6 @@
         "medien": [
           "Kyiv Independent",
           "Bloomberg"
-        ]
-      },
-      {
-        "tag": "Kuba",
-        "titel": "US-Kriegsschiff 12 Kilometer vor Kubas Küste gefilmt – Trinidad und Tobago zieht seine Diplomaten ab",
-        "warum": "Die „Hershel ‚Woody‘ Williams“ kann als schwimmende Basis für Hubschrauber und Spezialkräfte dienen. Reuters hat das Video vom 24. Dezember geprüft; wozu das Schiff dort ist, sagt das US-Militär nicht.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
-        "zeit": "26.12.",
-        "medien": [
-          "Al Jazeera",
-          "Reuters",
-          "The Hill"
         ]
       },
       {
@@ -1063,21 +1043,30 @@
         ]
       },
       {
-        "tag": "Wetter",
-        "titel": "Wintersturm trifft den Nordosten der USA: fast 240.000 Kunden ohne Strom, Tausende Flüge verspätet",
-        "warum": "Am Donnerstag fielen landesweit mehr als 780 Flüge aus, knapp 8.000 waren verspätet. New York erlebte den regenreichsten Heiligabend seit Beginn der Messungen; in mehreren Staaten drohen Flüsse über die Ufer zu treten.",
-        "quelle": "CBS News",
-        "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
-        "zeit": "25.12., 13:54",
+        "tag": "Kongress",
+        "titel": "Demokraten vor der größten Mehrheit im Repräsentantenhaus seit 1990: 260 zu 175 Sitze",
+        "warum": "Auch im Senat gewannen sie neun Sitze hinzu, laut NJ.com der größte Sprung bei Zwischenwahlen seit fast 70 Jahren. Der neue Kongress tritt am 3. Januar zusammen.",
+        "quelle": "NJ.com",
+        "url": "https://www.yahoo.com/news/politics/articles/democrats-shattered-decades-old-records-140125695.html",
+        "zeit": "26.12., 15:01",
         "medien": [
-          "CBS News",
-          "AP",
-          "CNN",
-          "Al Jazeera"
+          "NJ.com"
         ]
       }
     ],
     "deutschland": [
+      {
+        "tag": "Industrie",
+        "titel": "BDI: Industrieproduktion sinkt 2026 um 1,5 % und damit das fünfte Jahr in Folge",
+        "warum": "Laut dem Verband gehen in der Industrie jeden Monat 15.000 Stellen verloren. Hauptgeschäftsführerin Gönner verlangt von der Bundesregierung bessere Standortbedingungen.",
+        "quelle": "dpa",
+        "url": "https://www.handelsblatt.com/politik/deutschland/industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280305.html",
+        "zeit": "26.12., 10:25",
+        "medien": [
+          "dpa",
+          "Handelsblatt"
+        ]
+      },
       {
         "tag": "Migration",
         "titel": "Bundesinnenministerium bestätigt: Mutter und vierjährige Tochter vom Flughafen München nach Syrien zurückgebracht",
@@ -1128,19 +1117,6 @@
         "medien": [
           "dpa",
           "Wirtschaftswoche"
-        ]
-      },
-      {
-        "tag": "Außenpolitik",
-        "titel": "Wadephul sichert Finnland nach dem Abschuss „volle Solidarität“ zu",
-        "warum": "„Unsere Unterstützung für die Ukraine wankt nicht“, schreibt der Außenminister. Er fordert eine stärkere NATO-Ostflanke; deutsche Eurofighter überwachen bereits von Estland aus den Luftraum.",
-        "quelle": "WEB.DE News",
-        "url": "https://web.de/magazine/politik/russland-krieg-ukraine/abgeschossene-russische-rakete-finnland-sprengstoff-bestueckt-43086670",
-        "zeit": "25.12., 12:48",
-        "medien": [
-          "WEB.DE News",
-          "ZDFheute",
-          "Merkur"
         ]
       }
     ],
@@ -1239,7 +1215,7 @@
     ],
     "parlamente": {
       "deutschland": {
-        "stand": "Stand 26.12.2026",
+        "stand": "Stand 27.12.2026",
         "bundestag": {
           "sitze": [
             {
@@ -1386,7 +1362,7 @@
         "quelle": "Quellen: bundestagwahlumfrage.de (Sitzverteilung 21. Bundestag und Koalitionen in den Ländern, Stand 23.11.2026), news-7.de (Landtagswahlen 2026). Farbe = Partei des Regierungschefs."
       },
       "usa": {
-        "stand": "Stand 26.12.2026",
+        "stand": "Stand 27.12.2026",
         "repraesentantenhaus": {
           "sitze": [
             {
@@ -2029,10 +2005,10 @@
             "zeit": "18.12., 23:05"
           },
           {
-            "titel": "Bericht: Bayern plant neuen Anlauf bei Liverpools Rio Ngumoha (18)",
+            "titel": "Bericht: Bayern prüft Winter-Transfer von Marcus Rashford – Interesse noch in einem frühen Stadium",
             "quelle": "kicker",
-            "url": "https://www.kicker.de/naechster-bayern-anlauf-bei-ngumoha-4000000079533/transfermeldung",
-            "zeit": "21.12."
+            "url": "https://www.kicker.de/rashford-ein-kandidat-beim-fc-bayern-4000000079610/transfermeldung",
+            "zeit": "26.12."
           }
         ],
         "tabellen": [
@@ -2300,22 +2276,22 @@
         "name": "Premier League",
         "schlagzeilen": [
           {
-            "titel": "Manchester City muss am Boxing Day nach Newcastle – seit vier Auswärtsspielen ohne Sieg",
-            "quelle": "beIN Sports",
-            "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/man-city-out-to-end-away-day-blues-on-boxing-day-2026-12-24",
-            "zeit": "24.12."
+            "titel": "Haaland und Doku treffen: Manchester City gewinnt 2:1 in Newcastle und rückt bis auf drei Punkte an Arsenal heran",
+            "quelle": "NBC Sports",
+            "url": "https://www.nbcsports.com/soccer/live/newcastle-vs-manchester-city-live-updates-score-goals-highlights-stats-2026-december-26",
+            "zeit": "26.12."
+          },
+          {
+            "titel": "Liverpool kommt am Boxing Day in Hull nicht über ein 1:1 hinaus",
+            "quelle": "NBC Sports",
+            "url": "https://www.nbcsports.com/watch/watch/premier-league/pl-update-manchester-city-manage-magpies-hull-hinder-liverpool-in-draw",
+            "zeit": "26.12."
           },
           {
             "titel": "Manchester United ist an Weihnachten Letzter – zum ersten Mal seit 90 Jahren",
             "quelle": "NBC Sports",
             "url": "https://www.nbcsports.com/soccer/news/bottom-at-christmas-but-did-manchester-united-show-they-are-capable-of-a-great-escape-against-relegation",
             "zeit": "22.12."
-          },
-          {
-            "titel": "Alysson trifft doppelt: Aston Villa gewinnt 2:0 bei Chelsea trotz Platzverweis für João Gomes",
-            "quelle": "Sky Sports",
-            "url": "https://www.skysports.com/football/chelsea-vs-aston-villa/6135949337861911232",
-            "zeit": "21.12."
           }
         ],
         "tabellen": [
@@ -2338,58 +2314,58 @@
               [
                 "2",
                 "Manchester City",
-                "16",
-                "+11",
-                "31"
+                "17",
+                "+12",
+                "34"
               ],
               [
                 "3",
                 "Brighton & Hove Albion",
-                "16",
-                "+21",
-                "30"
+                "17",
+                "+25",
+                "33"
               ],
               [
                 "4",
                 "Liverpool",
-                "16",
+                "17",
                 "+7",
-                "29"
+                "30"
               ],
               [
                 "5",
-                "Leeds United",
-                "16",
-                "+10",
-                "27"
+                "Aston Villa",
+                "17",
+                "+8",
+                "28"
               ],
               [
                 "6",
-                "Brentford",
-                "16",
-                "+12",
-                "25"
+                "Leeds United",
+                "17",
+                "+8",
+                "27"
               ],
               [
                 "7",
-                "Aston Villa",
-                "16",
-                "+6",
-                "25"
+                "Brentford",
+                "17",
+                "+12",
+                "26"
               ],
               [
                 "8",
-                "Newcastle United",
-                "16",
-                "+4",
+                "Hull City",
+                "17",
+                "+6",
                 "25"
               ],
               [
                 "9",
-                "Hull City",
-                "16",
-                "+6",
-                "24"
+                "Newcastle United",
+                "17",
+                "+3",
+                "25"
               ],
               [
                 "10",
@@ -2400,17 +2376,17 @@
               ],
               [
                 "11",
-                "Bournemouth",
-                "16",
-                "0",
+                "Tottenham Hotspur",
+                "17",
+                "+1",
                 "23"
               ],
               [
                 "12",
-                "Tottenham Hotspur",
-                "16",
-                "0",
-                "20"
+                "Bournemouth",
+                "17",
+                "-1",
+                "23"
               ],
               [
                 "13",
@@ -2422,43 +2398,43 @@
               [
                 "14",
                 "Everton",
-                "16",
-                "-5",
+                "17",
+                "-7",
                 "18"
               ],
               [
                 "15",
+                "Sunderland",
+                "17",
+                "-9",
+                "17"
+              ],
+              [
+                "16",
                 "Coventry City",
                 "16",
                 "-17",
                 "16"
               ],
               [
-                "16",
-                "Sunderland",
-                "16",
-                "-11",
-                "14"
-              ],
-              [
                 "17",
                 "Fulham",
-                "16",
-                "-8",
+                "17",
+                "-12",
                 "13"
               ],
               [
                 "18",
-                "Crystal Palace",
-                "16",
-                "-16",
-                "12"
+                "Ipswich Town",
+                "17",
+                "-17",
+                "13"
               ],
               [
                 "19",
-                "Ipswich Town",
+                "Crystal Palace",
                 "16",
-                "-17",
+                "-16",
                 "12"
               ],
               [
@@ -2471,23 +2447,9 @@
             ]
           }
         ],
-        "stand": "22.12.2026, nach dem 16. Spieltag (Sportschau, ergänzt um Chelsea – Aston Villa)",
+        "stand": "27.12.2026, nach sieben Spielen des 17. Spieltags (fortgeschrieben mit den Ergebnissen vom 26.12.; drei Spiele folgen heute)",
         "spiele": {
           "naechste": [
-            {
-              "datum": "Sa 26.12.",
-              "zeit": "18:30",
-              "heim": "Hull City",
-              "gast": "Liverpool",
-              "info": "17. Spieltag"
-            },
-            {
-              "datum": "Sa 26.12.",
-              "zeit": "21:00",
-              "heim": "Newcastle United",
-              "gast": "Manchester City",
-              "info": "17. Spieltag"
-            },
             {
               "datum": "So 27.12.",
               "zeit": "15:00",
@@ -2511,6 +2473,20 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "Sa 26.12.",
+              "heim": "Newcastle United",
+              "gast": "Manchester City",
+              "ergebnis": "1:2",
+              "info": "17. Spieltag"
+            },
+            {
+              "datum": "Sa 26.12.",
+              "heim": "Hull City",
+              "gast": "Liverpool",
+              "ergebnis": "1:1",
+              "info": "17. Spieltag"
+            },
             {
               "datum": "Sa 26.12.",
               "heim": "Fulham",
@@ -2552,23 +2528,8 @@
               "gast": "Aston Villa",
               "ergebnis": "0:2",
               "info": "16. Spieltag"
-            },
-            {
-              "datum": "So 20.12.",
-              "heim": "FC Arsenal",
-              "gast": "Manchester United",
-              "ergebnis": "3:2",
-              "info": "16. Spieltag"
-            },
-            {
-              "datum": "So 20.12.",
-              "heim": "Sunderland",
-              "gast": "Crystal Palace",
-              "ergebnis": "2:2",
-              "info": "16. Spieltag"
             }
-          ],
-          "hinweis": "Hull City – Liverpool wurde am 26.12. um 18:30 Uhr angepfiffen; das Ergebnis wird nachgetragen."
+          ]
         }
       },
       {
@@ -3171,22 +3132,22 @@
         "us": true,
         "schlagzeilen": [
           {
+            "titel": "Fünf Ballgewinne und 166 Yards von Perine: Bengals schlagen die Colts 41:23 und stehen dicht vor den Playoffs",
+            "quelle": "NFL.com",
+            "url": "https://www.nfl.com/news/week-16-saturday-doubleheader-what-we-learned-from-bengals-colts-commanders-vikings",
+            "zeit": "27.12."
+          },
+          {
+            "titel": "Vikings verlieren 10:17 gegen die Commanders und verpassen die vorzeitige Playoff-Qualifikation",
+            "quelle": "FOX 9",
+            "url": "https://www.fox9.com/live-blog/sports/live-updates-vikings-host-commanders-playoff-spot-stake",
+            "zeit": "27.12."
+          },
+          {
             "titel": "Moore fängt den Siegtouchdown 70 Sekunden vor Schluss: Bills gewinnen 24:20 in Denver und haben Platz eins der AFC fast sicher",
             "quelle": "Denver Gazette",
             "url": "https://www.denvergazette.com/2026/12/25/josh-allen-bills-get-last-laugh-in-christmas-day-win-over-broncos/",
             "zeit": "26.12., 04:15"
-          },
-          {
-            "titel": "Bears schlagen die Packers 21:19 und sind in den Playoffs – Green Bay steht vor dem Aus",
-            "quelle": "Yahoo Sports",
-            "url": "https://sports.yahoo.com/nfl/live/bears-packers-score-live-updates-highlights-stats-week-16-christmas-day-163759082.html",
-            "zeit": "25.12."
-          },
-          {
-            "titel": "DeVito führt die Patriots zum 23:20 in Kansas City – New England zurück auf Playoff-Platz sieben",
-            "quelle": "NBC Sports",
-            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-tommy-devito-patriots-pull-out-dramatic-23-20-win-over-chiefs",
-            "zeit": "22.12."
           }
         ],
         "tabellen": [
@@ -3224,9 +3185,9 @@
               [
                 "4",
                 "Cincinnati Bengals",
-                "9",
+                "10",
                 "5",
-                ".643"
+                ".667"
               ],
               [
                 "5",
@@ -3307,43 +3268,29 @@
                 "6",
                 "Minnesota Vikings",
                 "10",
-                "4",
-                ".714"
+                "5",
+                ".667"
               ],
               [
                 "7",
                 "Seattle Seahawks",
-                "9",
+                "10",
                 "5",
-                ".643"
+                ".667"
               ],
               [
                 "8",
                 "Los Angeles Rams",
                 "8",
-                "6",
-                ".571"
+                "7",
+                ".533"
               ]
             ]
           }
         ],
-        "stand": "26.12.2026, nach zwei der drei Weihnachtsspiele (Bleacher Report, ergänzt um Broncos – Bills; Seahawks – Rams noch nicht eingerechnet); Giants und Steelers je 8-5-1; auch Lions (Platz 5) stehen in den Playoffs",
+        "stand": "27.12.2026, nach sechs Spielen von Week 16 (CBS Sports, ergänzt um Colts – Bengals und Vikings – Commanders); Giants und Steelers je 8-5-1; Packers wie Rams 8-7",
         "spiele": {
           "naechste": [
-            {
-              "datum": "Sa 26.12.",
-              "zeit": "22:30",
-              "heim": "Indianapolis Colts",
-              "gast": "Cincinnati Bengals",
-              "info": "Week 16"
-            },
-            {
-              "datum": "So 27.12.",
-              "zeit": "02:00",
-              "heim": "Minnesota Vikings",
-              "gast": "Washington Commanders",
-              "info": "Week 16"
-            },
             {
               "datum": "So 27.12.",
               "zeit": "19:00",
@@ -3353,13 +3300,69 @@
             },
             {
               "datum": "So 27.12.",
+              "zeit": "19:00",
+              "heim": "Baltimore Ravens",
+              "gast": "Cleveland Browns",
+              "info": "Week 16"
+            },
+            {
+              "datum": "So 27.12.",
+              "zeit": "19:00",
+              "heim": "New York Jets",
+              "gast": "New England Patriots",
+              "info": "Week 16"
+            },
+            {
+              "datum": "So 27.12.",
+              "zeit": "19:00",
+              "heim": "Atlanta Falcons",
+              "gast": "Tampa Bay Buccaneers",
+              "info": "Week 16"
+            },
+            {
+              "datum": "So 27.12.",
+              "zeit": "22:05",
+              "heim": "Las Vegas Raiders",
+              "gast": "Tennessee Titans",
+              "info": "Week 16"
+            },
+            {
+              "datum": "So 27.12.",
               "zeit": "22:25",
               "heim": "Kansas City Chiefs",
               "gast": "San Francisco 49ers",
               "info": "Week 16"
+            },
+            {
+              "datum": "Mo 28.12.",
+              "zeit": "02:20",
+              "heim": "Dallas Cowboys",
+              "gast": "Jacksonville Jaguars",
+              "info": "Week 16"
+            },
+            {
+              "datum": "Di 29.12.",
+              "zeit": "02:15",
+              "heim": "Detroit Lions",
+              "gast": "New York Giants",
+              "info": "Week 16, Monday Night"
             }
           ],
           "letzte": [
+            {
+              "datum": "So 27.12.",
+              "heim": "Minnesota Vikings",
+              "gast": "Washington Commanders",
+              "ergebnis": "10:17",
+              "info": "Week 16"
+            },
+            {
+              "datum": "Sa 26.12.",
+              "heim": "Indianapolis Colts",
+              "gast": "Cincinnati Bengals",
+              "ergebnis": "23:41",
+              "info": "Week 16"
+            },
             {
               "datum": "Sa 26.12.",
               "heim": "Seattle Seahawks",
@@ -3401,22 +3404,9 @@
               "gast": "Detroit Lions",
               "ergebnis": "24:27",
               "info": "Week 15, Sunday Night – Lions gleichauf mit den Bears an der NFC-North-Spitze"
-            },
-            {
-              "datum": "So 20.12.",
-              "heim": "Los Angeles Rams",
-              "gast": "Dallas Cowboys",
-              "ergebnis": "30:23",
-              "info": "Week 15, Cowboys ausgeschieden"
-            },
-            {
-              "datum": "So 20.12.",
-              "heim": "Las Vegas Raiders",
-              "gast": "Denver Broncos",
-              "ergebnis": "30:31",
-              "info": "Week 15"
             }
-          ]
+          ],
+          "hinweis": "Am Sonntag außerdem: Dolphins – Chargers und Saints – Cardinals (beide 19:00)."
         }
       },
       {
@@ -3437,9 +3427,9 @@
             "zeit": "25.12., 20:54"
           },
           {
-            "titel": "Gilgeous-Alexander und McCain treffen zusammen für 69 Punkte: Thunder siegen 114:107 in Minnesota",
-            "quelle": "AP",
-            "url": "https://www.clickondetroit.com/sports/2026/12/26/thunder-beat-timberwolves-114-107-behind-hot-shooting-backcourt-mates-gilgeous-alexander-and-mccain/",
+            "titel": "Hornets überraschen in Atlanta: 111:107-Sieg bei den Hawks",
+            "quelle": "NBA.com",
+            "url": "https://www.nba.com/watch/video/game-recap-hornets-111-hawks-107-dec-26",
             "zeit": "26.12."
           }
         ],
@@ -3479,22 +3469,22 @@
                 "4",
                 "Atlanta Hawks",
                 "18",
-                "11",
-                ".621"
+                "12",
+                ".600"
               ],
               [
                 "5",
                 "Detroit Pistons",
-                "17",
+                "18",
                 "13",
-                ".567"
+                ".581"
               ],
               [
                 "6",
                 "Orlando Magic",
-                "15",
+                "16",
                 "14",
-                ".517"
+                ".533"
               ],
               [
                 "7",
@@ -3560,134 +3550,131 @@
               [
                 "6",
                 "Dallas Mavericks",
-                "18",
+                "19",
                 "11",
-                ".621"
+                ".633"
               ],
               [
                 "7",
                 "Denver Nuggets",
-                "16",
+                "17",
                 "12",
-                ".571"
+                ".586"
               ],
               [
                 "8",
                 "Portland Trail Blazers",
                 "17",
-                "13",
-                ".567"
+                "14",
+                ".548"
               ]
             ]
           }
         ],
-        "stand": "26.12.2026, nach vier der fünf Weihnachtsspiele (elitegm.org, ergänzt um die Ergebnisse vom 25.12.; Warriors – Nuggets noch nicht eingerechnet)",
+        "stand": "27.12.2026 (elitegm.org, ergänzt um sieben Ergebnisse vom 26.12.; Clippers – Grizzlies noch nicht eingerechnet); Pacers wie Cavaliers 14-17, Thunder wie Trail Blazers 17-14",
         "spiele": {
           "naechste": [
-            {
-              "datum": "Sa 26.12.",
-              "zeit": "19:00",
-              "heim": "Wizards",
-              "gast": "Trail Blazers"
-            },
-            {
-              "datum": "Sa 26.12.",
-              "zeit": "21:30",
-              "heim": "Hawks",
-              "gast": "Hornets"
-            },
-            {
-              "datum": "Sa 26.12.",
-              "zeit": "23:00",
-              "heim": "Jazz",
-              "gast": "Pacers"
-            },
-            {
-              "datum": "So 27.12.",
-              "zeit": "00:00",
-              "heim": "Nets",
-              "gast": "Pelicans"
-            },
-            {
-              "datum": "So 27.12.",
-              "zeit": "01:00",
-              "heim": "Magic",
-              "gast": "Raptors"
-            },
-            {
-              "datum": "So 27.12.",
-              "zeit": "02:00",
-              "heim": "Mavericks",
-              "gast": "Suns"
-            },
-            {
-              "datum": "So 27.12.",
-              "zeit": "02:00",
-              "heim": "Bulls",
-              "gast": "Pistons"
-            },
             {
               "datum": "So 27.12.",
               "zeit": "04:30",
               "heim": "Clippers",
               "gast": "Grizzlies"
+            },
+            {
+              "datum": "So 27.12.",
+              "zeit": "21:30",
+              "heim": "Rockets",
+              "gast": "Thunder"
+            },
+            {
+              "datum": "Mo 28.12.",
+              "zeit": "00:00",
+              "heim": "Cavaliers",
+              "gast": "Wizards"
+            },
+            {
+              "datum": "Mo 28.12.",
+              "zeit": "00:00",
+              "heim": "Heat",
+              "gast": "Hornets"
+            },
+            {
+              "datum": "Mo 28.12.",
+              "zeit": "00:00",
+              "heim": "Knicks",
+              "gast": "Nets"
+            },
+            {
+              "datum": "Mo 28.12.",
+              "zeit": "00:00",
+              "heim": "Magic",
+              "gast": "Bucks"
+            },
+            {
+              "datum": "Mo 28.12.",
+              "zeit": "00:00",
+              "heim": "Kings",
+              "gast": "Jazz"
+            },
+            {
+              "datum": "Mo 28.12.",
+              "zeit": "01:00",
+              "heim": "Pistons",
+              "gast": "Trail Blazers"
             }
           ],
           "letzte": [
+            {
+              "datum": "So 27.12.",
+              "heim": "Mavericks",
+              "gast": "Suns",
+              "ergebnis": "117:109"
+            },
+            {
+              "datum": "So 27.12.",
+              "heim": "Bulls",
+              "gast": "Pistons",
+              "ergebnis": "106:115"
+            },
+            {
+              "datum": "So 27.12.",
+              "heim": "Magic",
+              "gast": "Raptors",
+              "ergebnis": "94:84"
+            },
+            {
+              "datum": "So 27.12.",
+              "heim": "Nets",
+              "gast": "Pelicans",
+              "ergebnis": "113:110"
+            },
+            {
+              "datum": "Sa 26.12.",
+              "heim": "Jazz",
+              "gast": "Pacers",
+              "ergebnis": "114:118"
+            },
+            {
+              "datum": "Sa 26.12.",
+              "heim": "Hawks",
+              "gast": "Hornets",
+              "ergebnis": "107:111"
+            },
+            {
+              "datum": "Sa 26.12.",
+              "heim": "Wizards",
+              "gast": "Trail Blazers",
+              "ergebnis": "123:113"
+            },
             {
               "datum": "Sa 26.12.",
               "heim": "Warriors",
               "gast": "Nuggets",
               "ergebnis": "108:116",
               "info": "Weihnachten"
-            },
-            {
-              "datum": "Fr 25.12.",
-              "heim": "Timberwolves",
-              "gast": "Thunder",
-              "ergebnis": "107:114",
-              "info": "Weihnachten"
-            },
-            {
-              "datum": "Fr 25.12.",
-              "heim": "Lakers",
-              "gast": "76ers",
-              "ergebnis": "104:126",
-              "info": "Weihnachten"
-            },
-            {
-              "datum": "Fr 25.12.",
-              "heim": "Celtics",
-              "gast": "Heat",
-              "ergebnis": "131:85",
-              "info": "Weihnachten"
-            },
-            {
-              "datum": "Fr 25.12.",
-              "heim": "Knicks",
-              "gast": "Spurs",
-              "ergebnis": "91:93",
-              "info": "Weihnachten"
-            },
-            {
-              "datum": "Mi 23.12.",
-              "heim": "Lakers",
-              "gast": "Nuggets",
-              "ergebnis": "110:132"
-            },
-            {
-              "datum": "Mi 23.12.",
-              "heim": "Kings",
-              "gast": "Mavericks",
-              "ergebnis": "111:117"
-            },
-            {
-              "datum": "Mi 23.12.",
-              "heim": "Clippers",
-              "gast": "Warriors",
-              "ergebnis": "114:109"
             }
-          ]
+          ],
+          "hinweis": "Clippers – Grizzlies lief beim Morgenlauf noch, das Ergebnis wird nachgetragen. In der Nacht zu Montag außerdem: Spurs – Hawks (01:00), Nuggets – Pacers (02:00), Warriors – Timberwolves (02:30), Clippers – 76ers und Lakers – Grizzlies (03:00)."
         }
       },
       {
@@ -3696,22 +3683,22 @@
         "us": true,
         "schlagzeilen": [
           {
+            "titel": "500. Punkt für Brady Tkachuk: Panthers gewinnen das Florida-Derby gegen Tampa Bay 4:1",
+            "quelle": "NHL.com",
+            "url": "https://nhl.com/news/tampa-bay-lightning-florida-panthers-game-recap-december-26-2026",
+            "zeit": "27.12."
+          },
+          {
+            "titel": "Acht Tore gegen Pittsburgh: Hurricanes siegen 8:2 und bauen die Führung im Osten aus",
+            "quelle": "Flashscore",
+            "url": "https://flashscoreusa.com/news/hockey-nhl-nhl-roundup-panthers-beat-florida-rivals-hurricanes-explode-for-8-goals/tdgrgre2",
+            "zeit": "27.12."
+          },
+          {
             "titel": "Elf Spiele am 26. Dezember: Die NHL spielt erstmals seit 2015 wieder am Boxing Day",
             "quelle": "NHL.com",
             "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-26-2026",
             "zeit": "25.12."
-          },
-          {
-            "titel": "Red Wings bieten drei Torhüter zum Tausch an – Postava ist die neue Nummer eins",
-            "quelle": "HockeyFeed",
-            "url": "https://sports.yahoo.com/nhl/articles/red-wings-three-goalies-available-172259141.html",
-            "zeit": "24.12., 18:22"
-          },
-          {
-            "titel": "Coyle trifft in der Overtime: Blue Jackets schlagen die Canadiens 4:3 und gewinnen zum vierten Mal in Folge",
-            "quelle": "NHL.com",
-            "url": "https://nhl.com/news/montreal-canadiens-columbus-blue-jackets-game-recap-december-22-2026",
-            "zeit": "23.12."
           }
         ],
         "tabellen": [
@@ -3727,13 +3714,13 @@
               [
                 "1",
                 "Carolina Hurricanes",
-                "36",
-                "57"
+                "37",
+                "59"
               ],
               [
                 "2",
                 "New Jersey Devils",
-                "38",
+                "39",
                 "54"
               ],
               [
@@ -3745,31 +3732,31 @@
               [
                 "4",
                 "Florida Panthers",
-                "37",
-                "47"
+                "38",
+                "49"
               ],
               [
                 "5",
-                "Tampa Bay Lightning",
-                "37",
-                "45"
+                "Montreal Canadiens",
+                "39",
+                "46"
               ],
               [
                 "6",
-                "Montreal Canadiens",
+                "Tampa Bay Lightning",
                 "38",
-                "44"
+                "45"
               ],
               [
                 "7",
                 "Buffalo Sabres",
-                "37",
-                "43"
+                "38",
+                "45"
               ],
               [
                 "8",
                 "New York Islanders",
-                "37",
+                "38",
                 "43"
               ]
             ]
@@ -3792,7 +3779,7 @@
               [
                 "2",
                 "Minnesota Wild",
-                "39",
+                "40",
                 "55"
               ],
               [
@@ -3804,19 +3791,19 @@
               [
                 "4",
                 "Vegas Golden Knights",
-                "37",
+                "38",
                 "49"
               ],
               [
                 "5",
-                "Dallas Stars",
-                "36",
-                "46"
+                "Nashville Predators",
+                "38",
+                "48"
               ],
               [
                 "6",
-                "Nashville Predators",
-                "37",
+                "Dallas Stars",
+                "36",
                 "46"
               ],
               [
@@ -3834,111 +3821,110 @@
             ]
           }
         ],
-        "stand": "Spiele bis 22.12.2026 (Puckfeed); Ducks – Golden Knights noch nicht eingerechnet",
+        "stand": "27.12.2026 (Puckfeed); die drei Spätspiele der Nacht noch nicht eingerechnet; Winnipeg wie Utah 45 Punkte",
         "spiele": {
           "naechste": [
             {
               "datum": "So 27.12.",
+              "zeit": "04:00",
+              "heim": "Flames",
+              "gast": "Canucks"
+            },
+            {
+              "datum": "So 27.12.",
+              "zeit": "04:00",
+              "heim": "Kings",
+              "gast": "Mammoth"
+            },
+            {
+              "datum": "So 27.12.",
+              "zeit": "04:00",
+              "heim": "Sharks",
+              "gast": "Golden Knights"
+            },
+            {
+              "datum": "So 27.12.",
+              "zeit": "21:00",
+              "heim": "Blackhawks",
+              "gast": "Flyers"
+            },
+            {
+              "datum": "So 27.12.",
+              "zeit": "23:00",
+              "heim": "Blues",
+              "gast": "Rangers"
+            },
+            {
+              "datum": "Mo 28.12.",
               "zeit": "00:00",
-              "heim": "Panthers",
-              "gast": "Lightning"
+              "heim": "Blue Jackets",
+              "gast": "Oilers"
             },
             {
-              "datum": "So 27.12.",
-              "zeit": "01:00",
-              "heim": "Bruins",
-              "gast": "Islanders"
-            },
-            {
-              "datum": "So 27.12.",
-              "zeit": "01:00",
-              "heim": "Sabres",
-              "gast": "Devils"
-            },
-            {
-              "datum": "So 27.12.",
+              "datum": "Mo 28.12.",
               "zeit": "01:00",
               "heim": "Canadiens",
-              "gast": "Maple Leafs"
+              "gast": "Stars"
             },
             {
-              "datum": "So 27.12.",
+              "datum": "Mo 28.12.",
               "zeit": "01:00",
-              "heim": "Hurricanes",
-              "gast": "Penguins"
-            },
-            {
-              "datum": "So 27.12.",
-              "zeit": "01:00",
-              "heim": "Predators",
-              "gast": "Red Wings"
-            },
-            {
-              "datum": "So 27.12.",
-              "zeit": "01:00",
-              "heim": "Wild",
-              "gast": "Jets"
-            },
-            {
-              "datum": "So 27.12.",
-              "zeit": "02:00",
-              "heim": "Capitals",
-              "gast": "Blue Jackets"
+              "heim": "Devils",
+              "gast": "Bruins"
             }
           ],
           "letzte": [
             {
-              "datum": "Di 22.12.",
-              "heim": "Ducks",
-              "gast": "Golden Knights",
+              "datum": "So 27.12.",
+              "heim": "Capitals",
+              "gast": "Blue Jackets",
+              "ergebnis": "6:4"
+            },
+            {
+              "datum": "So 27.12.",
+              "heim": "Wild",
+              "gast": "Jets",
+              "ergebnis": "2:3"
+            },
+            {
+              "datum": "So 27.12.",
+              "heim": "Predators",
+              "gast": "Red Wings",
               "ergebnis": "3:1"
             },
             {
-              "datum": "Di 22.12.",
-              "heim": "Blue Jackets",
-              "gast": "Canadiens",
-              "ergebnis": "4:3",
+              "datum": "So 27.12.",
+              "heim": "Hurricanes",
+              "gast": "Penguins",
+              "ergebnis": "8:2"
+            },
+            {
+              "datum": "So 27.12.",
+              "heim": "Canadiens",
+              "gast": "Maple Leafs",
+              "ergebnis": "3:2",
               "info": "OT"
             },
             {
-              "datum": "Di 22.12.",
-              "heim": "Wild",
-              "gast": "Kings",
-              "ergebnis": "3:9"
-            },
-            {
-              "datum": "Di 22.12.",
-              "heim": "Lightning",
-              "gast": "Blues",
-              "ergebnis": "1:2"
-            },
-            {
-              "datum": "Mo 21.12.",
-              "heim": "Canucks",
-              "gast": "Mammoth",
+              "datum": "So 27.12.",
+              "heim": "Sabres",
+              "gast": "Devils",
               "ergebnis": "5:1"
             },
             {
-              "datum": "Mo 21.12.",
-              "heim": "Flyers",
-              "gast": "Blue Jackets",
-              "ergebnis": "3:4"
+              "datum": "So 27.12.",
+              "heim": "Bruins",
+              "gast": "Islanders",
+              "ergebnis": "5:2"
             },
             {
-              "datum": "Mo 21.12.",
-              "heim": "Maple Leafs",
-              "gast": "Capitals",
-              "ergebnis": "0:3"
-            },
-            {
-              "datum": "So 20.12.",
-              "heim": "Blackhawks",
-              "gast": "Senators",
-              "ergebnis": "2:5",
-              "info": "Global Series Düsseldorf"
+              "datum": "So 27.12.",
+              "heim": "Panthers",
+              "gast": "Lightning",
+              "ergebnis": "4:1"
             }
           ],
-          "hinweis": "Weihnachtspause bis 25.12. In der Nacht zu Sonntag außerdem ab 04:00 Uhr: Flames – Canucks, Kings – Mammoth, Sharks – Golden Knights."
+          "hinweis": "Die drei Spätspiele ab 04:00 Uhr liefen beim Morgenlauf noch, die Ergebnisse werden nachgetragen. In der Nacht zu Montag außerdem: Islanders – Senators (01:00) und Ducks – Avalanche (02:00)."
         }
       },
       {
@@ -4150,44 +4136,91 @@
   },
   "sonstiges": {
     "englisch": {
-      "wort": "recrudescence",
-      "aussprache": "/ˌriː.kruːˈdes.əns/",
-      "wortart": "Substantiv",
-      "bedeutung": "das Wiederaufflammen von etwas Schlechtem nach einer Ruhephase, etwa einer Krankheit, Gewalt oder Krise.",
-      "beispiel": "The end of the truce brought an immediate recrudescence of violence."
+      "wort": "vitiate",
+      "aussprache": "/ˈvɪʃ.i.eɪt/",
+      "wortart": "Verb",
+      "bedeutung": "etwas beeinträchtigen, entwerten oder (rechtlich) unwirksam machen.",
+      "beispiel": "Repeated violations had vitiated the ceasefire long before it formally expired."
     },
     "chinesisch": {
-      "zeichen": "反制",
-      "pinyin": "fǎnzhì",
-      "wortart": "Verb",
-      "bedeutung": "kontern, Gegenmaßnahmen ergreifen (Politik, Handel, Militär).",
-      "beispiel": "中方表示将采取坚决的反制措施。(Zhōngfāng biǎoshì jiāng cǎiqǔ jiānjué de fǎnzhì cuòshī.) – China erklärt, es werde entschlossene Gegenmaßnahmen ergreifen."
+      "zeichen": "局势",
+      "pinyin": "júshì",
+      "wortart": "Substantiv",
+      "bedeutung": "Lage, Situation (vor allem politisch oder militärisch).",
+      "beispiel": "中东局势依然紧张。(Zhōngdōng júshì yīrán jǐnzhāng.) – Die Lage im Nahen Osten ist weiterhin angespannt."
     },
-    "funfact": "Am 26. Dezember 1898 gaben Marie und Pierre Curie mit Gustave Bémont die Entdeckung des Radiums bekannt. Marie Curies Notizbücher sind bis heute so stark radioaktiv, dass sie in Bleikisten lagern.",
+    "funfact": "Am 27. Dezember 1831 legte die „Beagle“ mit dem 22-jährigen Charles Darwin an Bord ab. Geplant waren zwei Jahre, es wurden fast fünf, und Darwin war auf See fast ständig seekrank.",
     "wissen": [
       {
         "bereich": "Geschichte",
-        "fakt": "Am 26. Dezember 2004 löste ein Seebeben der Stärke 9,1 vor Sumatra einen Tsunami im Indischen Ozean aus. In 14 Ländern starben rund 230.000 Menschen; danach entstand dort ein gemeinsames Frühwarnsystem."
+        "fakt": "Am 27. Dezember 1968 landete Apollo 8 im Pazifik. Die drei Astronauten waren die ersten Menschen, die den Mond umkreisten; von ihrem Flug stammt das berühmte Foto „Earthrise“."
       },
       {
         "bereich": "Wirtschaft",
-        "fakt": "Als „Santa-Claus-Rally“ gilt der Kursverlauf an den letzten fünf Handelstagen des alten und den ersten zwei des neuen Jahres. Den Begriff prägte Yale Hirsch 1972 im „Stock Trader’s Almanac“; eine Garantie für steigende Kurse ist er nicht."
+        "fakt": "Am 27. Dezember 1945 traten die in Bretton Woods ausgehandelten Abkommen über den Internationalen Währungsfonds und die Weltbank in Kraft. Feste Wechselkurse zum Dollar, der an Gold gebunden war, prägten das System bis Anfang der 1970er-Jahre."
       },
       {
         "bereich": "Allgemeinwissen",
-        "fakt": "Der britische Boxing Day hat nichts mit Boxkämpfen zu tun: Der Name geht wohl auf die „Christmas box“ zurück, ein Geldgeschenk für Bedienstete und Lieferanten. Gesetzlicher Feiertag ist er seit 1871."
+        "fakt": "Louis Pasteur kam am 27. Dezember 1822 zur Welt. Nach ihm ist das Pasteurisieren benannt, das kurze Erhitzen von Lebensmitteln auf unter 100 °C; entwickelt hat er es zunächst für Wein, nicht für Milch."
       }
     ],
     "steuerrecht": {
-      "frage": "Muss ich ein Weihnachtsgeschenk meines Arbeitgebers versteuern?",
-      "antwort": "Geld immer, denn es ist Arbeitslohn. Sachgeschenke bleiben steuerfrei, wenn alle Sachbezüge im Monat zusammen höchstens 50 € wert sind; das ist eine Freigrenze, bei 51 € wird also der ganze Betrag steuerpflichtig. Die 60-€-Grenze für Aufmerksamkeiten hilft nicht, weil sie nur für persönliche Anlässe wie Geburtstage gilt. Der Arbeitgeber kann die Steuer aber pauschal mit 30 % übernehmen.",
-      "norm": "§ 8 Abs. 2 Satz 11, § 19 Abs. 1 Nr. 1, § 37b EStG; R 19.6 LStR"
+      "frage": "Bis wann muss ich spenden, damit es noch für 2026 zählt, und welcher Nachweis reicht?",
+      "antwort": "Die Zahlung muss bis zum 31. Dezember geleistet sein. Spenden an gemeinnützige Organisationen sind als Sonderausgaben abziehbar, höchstens 20 % des Gesamtbetrags der Einkünfte; was darüber liegt, wird in die Folgejahre vorgetragen. Bis 300 € je Spende genügt ein Kontoauszug mit einem Beleg der Organisation, darüber braucht es eine Zuwendungsbestätigung.",
+      "norm": "§ 10b Abs. 1 EStG, § 11 Abs. 2 EStG, § 50 Abs. 4 EStDV"
     }
   },
   "mehr": {
     "schlagzeilen": {
-      "lage": "Bis Montag ruht der Handel in New York und Frankfurt. China warnt vor „Chaos“, falls Trump das Chipgesetz unterschreibt; am Golf und in der Ukraine hat sich die Lage über Weihnachten verschärft.",
+      "lage": "Bis Montag ruht der Handel in New York und Frankfurt. Über das Wochenende kamen Tote in Riad, die Krise in Bagdad und Israels Schlag gegen die Hisbollah hinzu; beim Chipgesetz steht Trumps Unterschrift weiter aus.",
       "meldungen": [
+        {
+          "tag": "Geldpolitik",
+          "titel": "Wochenausblick Wall Street: Das Fed-Protokoll ist der letzte große Termin eines schwankungsreichen Jahres",
+          "warum": "Die Fed hat 2026 zweimal erhöht, die Märkte preisen für 2027 mindestens zwei weitere Schritte ein. Offen ist, ob die Erholung der KI-Werte trägt.",
+          "quelle": "Reuters",
+          "url": "https://www.mvariety.com/business/business_news/wall-street-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year/article_814ded9b-396f-440a-99c2-3f06d8e97ffe.html",
+          "zeit": "26.12.",
+          "medien": [
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "Handel",
+          "titel": "DGB-Chefin Fahimi wirft der Koalition „planloses“ Vorgehen gegen chinesische Dumpingprodukte vor",
+          "warum": "Sie fordert, dass große ausländische Investoren Gemeinschaftsfirmen mit europäischen Partnern gründen müssen. Am 21./22. Januar verhandeln die EU-Staaten erneut über den Haushalt.",
+          "quelle": "dpa",
+          "url": "https://handelsblatt.com/politik/deutschland/wirtschaftspolitik-dgb-chefin-warnt-vor-chinesischen-dumpingprodukten/100280277.html",
+          "zeit": "26.12., 04:20",
+          "medien": [
+            "dpa",
+            "Handelsblatt"
+          ]
+        },
+        {
+          "tag": "Börsen",
+          "titel": "Wall Street schließt vor Weihnachten im Plus: Dow 50.539 Punkte (+0,9 %), S&P 500 7.431 (+0,7 %)",
+          "warum": "Auf Wochensicht gewann der S&P 500 1,8 %. Der Umsatz war mit 10,4 Mrd. Aktien dünn, und Trumps Zusage zum Chipgesetz wurde erst rund um den Handelsschluss bekannt; die Reaktion darauf steht also noch aus.",
+          "quelle": "Reuters",
+          "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
+          "zeit": "24.12., 19:50",
+          "medien": [
+            "Reuters",
+            "AP",
+            "CNBC"
+          ]
+        },
+        {
+          "tag": "Steuern",
+          "titel": "Weniger Netto statt Entlastung: Manche Steuerzahler haben 2027 bis zu 124 € im Monat weniger",
+          "warum": "Die versprochene Steuerreform ist verschoben, zugleich steigen die Sozialbeiträge vor allem für Gutverdiener. Gerechnet haben Finanzprofessor Hechtner und das IW.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/steuern-so-viel-geld-haben-steuerzahler-2027-weniger-in-der-tasche/100279003.html",
+          "zeit": "25.12., 08:03",
+          "medien": [
+            "Handelsblatt"
+          ]
+        },
         {
           "tag": "Golf",
           "titel": "Luftangriff trifft Schiff im jemenitischen Treibstoffhafen Ras Isa: laut Houthi-Medien zwei Tote, Betrieb ausgesetzt",
@@ -4239,60 +4272,34 @@
             "Reuters",
             "ZDFheute"
           ]
-        },
-        {
-          "tag": "Krypto",
-          "titel": "Bitcoin steigt auf 49.856 $ – höchster Schlusskurs seit dem 9. Dezember",
-          "warum": "Plus 1,4 % an einem Feiertag mit dünnem Handel und ohne eigenen Auslöser. Vom Hoch im September ist die Währung noch gut 42 % entfernt.",
-          "quelle": "Rio Times",
-          "url": "https://www.riotimesonline.com/crypto-markets-bitcoin-majors-friday-december-25-2026/",
-          "zeit": "25.12.",
-          "medien": [
-            "Rio Times"
-          ]
-        },
-        {
-          "tag": "Verbraucher",
-          "titel": "Verbraucherzentralen: „Leider wird auch 2027 ein teures Jahr“",
-          "warum": "Gas, Heizöl und Lebensmittel bleiben teuer, das Deutschlandticket steigt am 1. Januar von 63 auf 66,80 €. Verbandschefin Pop will die nur für 2027 geplante Stromsteuersenkung dauerhaft.",
-          "quelle": "dpa",
-          "url": "https://wiwo.de/unternehmen/hohe-kosten-verbraucherzentralen-auch-2027-ein-teures-jahr/100280271.html",
-          "zeit": "26.12., 03:00",
-          "medien": [
-            "dpa",
-            "Wirtschaftswoche"
-          ]
-        },
-        {
-          "tag": "Konsum",
-          "titel": "US-Weihnachtsgeschäft wächst laut Mastercard um 5,7 % – Elektronik und Software legen 18,4 % zu",
-          "warum": "Der Wert gilt für 1. November bis 20. Dezember und enthält die Inflation. Ein robuster Konsum gibt der Fed wenig Anlass, von weiteren Erhöhungen abzurücken.",
-          "quelle": "Mastercard",
-          "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
-          "zeit": "22.12.",
-          "medien": [
-            "Mastercard"
-          ]
-        },
-        {
-          "tag": "Handel",
-          "titel": "Trump will das Chipgesetz unterschreiben: „Es kann viele Probleme verursachen, aber ich werde es unterschreiben“",
-          "warum": "Damit dürften schärfere Regeln für den Export von KI-Chips und Chipmaschinen nach China kommen. Peking hat mit „entschlossenen Gegenmaßnahmen“ gedroht und prüft laut Reuters ein Exportverbot für Seltene Erden.",
-          "quelle": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
-          "zeit": "24.12., 19:32",
-          "medien": [
-            "CBS News",
-            "NBC News",
-            "Reuters",
-            "The Hill"
-          ]
         }
       ]
     },
     "watch": {
-      "lage": "Bei Nvidia stehen ein möglicher Großauftrag von SpaceX und das drohende Chipgesetz gegeneinander. In Tokio dreht sich viel um Nissan, wo Honda laut Medien nur eine Minderheit anbietet; in London will Imperial Brands das Gebot von Altria und Japan Tobacco empfehlen.",
+      "lage": "Bei Nvidia stehen ein möglicher Großauftrag von SpaceX und das drohende Chipgesetz gegeneinander. In Tokio dreht sich viel um Nissan, wo Honda laut Medien nur eine Minderheit anbietet; in London will Imperial Brands das Gebot von Altria und Japan Tobacco empfehlen. Coinbase kann erst am Montag auf den gemeldeten Diebstahl reagieren.",
       "meldungen": [
+        {
+          "tag": "Taiwan",
+          "titel": "Studie: China schickt siebenmal so viele Behördenschiffe um Taiwan wie im Vorjahr",
+          "warum": "Im Schnitt zählt Taiwan inzwischen vier am Tag. Die Zahl der Marineschiffe blieb dagegen etwa gleich: Peking verlagert den Druck auf Küstenwache und Behörden.",
+          "quelle": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870110",
+          "zeit": "26.12.",
+          "medien": [
+            "Taipei Times"
+          ]
+        },
+        {
+          "tag": "Geldpolitik",
+          "titel": "Wochenausblick Wall Street: Das Fed-Protokoll ist der letzte große Termin eines schwankungsreichen Jahres",
+          "warum": "Die Fed hat 2026 zweimal erhöht, die Märkte preisen für 2027 mindestens zwei weitere Schritte ein. Offen ist, ob die Erholung der KI-Werte trägt.",
+          "quelle": "Reuters",
+          "url": "https://www.mvariety.com/business/business_news/wall-street-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year/article_814ded9b-396f-440a-99c2-3f06d8e97ffe.html",
+          "zeit": "26.12.",
+          "medien": [
+            "Reuters"
+          ]
+        },
         {
           "tag": "KI",
           "titel": "SpaceX plant laut „New York Times“, 2027 für rund 250 Mrd. $ Nvidia-Chips zu kaufen",
@@ -4367,34 +4374,23 @@
             "Reuters",
             "Nikkei Asia"
           ]
-        },
-        {
-          "tag": "Rohstoffe",
-          "titel": "Seltene-Erden-Aktien geben nachbörslich nach: MP Materials −5,2 % nach dem Handelsfrieden",
-          "warum": "Die Rally beruhte auf der Sorge vor einem chinesischen Exportstopp; mit der Verlängerung bis Juli schwindet dieses Argument.",
-          "quelle": "Benzinga",
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64423687/rare-earth-stocks-pull-back-after-the-bell-heres-why",
-          "zeit": "23.12., 23:06",
-          "medien": [
-            "Benzinga"
-          ]
-        },
-        {
-          "tag": "Börse",
-          "titel": "Handelsfrieden beflügelt Asiens Börsen: Taiwan steigt um 1,5 %, Nikkei und Kospi um rund 0,5 %",
-          "warum": "Die Verlängerung bis Juli nimmt kurz vor Jahresende ein großes Risiko vom Tisch; der Förderer Lynas verlor 3,4 %, weil Anleger zuvor auf chinesische Exportsperren gesetzt hatten.",
-          "quelle": "Reuters",
-          "url": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
-          "zeit": "24.12., 02:58",
-          "medien": [
-            "Reuters"
-          ]
         }
       ]
     },
     "devisen": {
       "lage": "Der Dollar-Index lag am Donnerstag bei 106,05 und steuert auf sein bestes Jahr seit 2022 zu, der Euro kostete 1,0708 $, ein Dollar 161,85 Yen. Bis Montag ist der Handel dünn; danach zählen Chinas Antwort auf das Chipgesetz und am 30. Dezember das Fed-Protokoll.",
       "meldungen": [
+        {
+          "tag": "Geldpolitik",
+          "titel": "Wochenausblick Wall Street: Das Fed-Protokoll ist der letzte große Termin eines schwankungsreichen Jahres",
+          "warum": "Die Fed hat 2026 zweimal erhöht, die Märkte preisen für 2027 mindestens zwei weitere Schritte ein. Offen ist, ob die Erholung der KI-Werte trägt.",
+          "quelle": "Reuters",
+          "url": "https://www.mvariety.com/business/business_news/wall-street-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year/article_814ded9b-396f-440a-99c2-3f06d8e97ffe.html",
+          "zeit": "26.12.",
+          "medien": [
+            "Reuters"
+          ]
+        },
         {
           "tag": "Handel",
           "titel": "China warnt vor „Chaos“, falls Trump das Chipgesetz unterschreibt",
@@ -4478,23 +4474,26 @@
             "Bloomberg",
             "Japan Times"
           ]
-        },
-        {
-          "tag": "Dollar",
-          "titel": "Dollar nahe 21-Monats-Hoch: Euro bei 1,0698 $, Yen bei 161,61 – US-Rendite 5,02 %",
-          "warum": "Die PCE-Inflation fiel am Mittwoch mit 3,8 % höher aus als erwartet; eine Fed-Erhöhung im Januar ist seither zu rund 85 % eingepreist.",
-          "quelle": "Reuters",
-          "url": "https://za.investing.com/news/economy-news/dollar-steadies-near-21month-high-as-us-inflation-test-looms-4641906",
-          "zeit": "23.12.",
-          "medien": [
-            "Reuters"
-          ]
         }
       ]
     },
     "rohstoffe": {
-      "lage": "Brent schloss am Donnerstag bei 90,80 $, Gold bei rund 3.646 $. Am Montag kann der Markt erstmals auf die neuen Tankermeldungen und den Angriff auf Ras Isa reagieren; bei Seltenen Erden hängt viel an Trumps Unterschrift unter das Chipgesetz.",
+      "lage": "Brent schloss am Donnerstag bei 90,80 $, Gold bei rund 3.646 $. Zum Wochenstart kann der Markt erstmals auf Riad, Bagdad und Beirut reagieren; bei Seltenen Erden hängt viel an Trumps Unterschrift unter das Chipgesetz.",
       "meldungen": [
+        {
+          "tag": "Kongress",
+          "titel": "Trump will das Chipgesetz trotz Chinas Drohung unterschreiben – das Weiße Haus nennt keinen Zeitpunkt",
+          "warum": "Firmen müssten ihre Chips nachverfolgen, Verbündete den Export von Chipmaschinen nach China verschärfen. Bis Sonntagmorgen war keine Unterschrift gemeldet, die Frist läuft bis 1. Januar.",
+          "quelle": "Reuters",
+          "url": "https://www.denvergazette.com/2026/12/26/trump-to-sign-china-ai-chip-crackdown-bill-despite-retaliation-threat/",
+          "zeit": "26.12., 19:58",
+          "medien": [
+            "Reuters",
+            "NBC News",
+            "ABC News",
+            "Handelsblatt"
+          ]
+        },
         {
           "tag": "Hormus",
           "titel": "Iran meldet vier brennende Tanker an einem Tag – zwei davon westlich der Straße von Hormus",
@@ -4580,24 +4579,23 @@
           "medien": [
             "Benzinga"
           ]
-        },
-        {
-          "tag": "Rohstoffe",
-          "titel": "China erwägt als Vergeltung für das US-Chipgesetz schärfere Ausfuhrkontrollen für Seltene Erden – bis hin zum Exportverbot",
-          "warum": "China lieferte 2024 laut IEA 91 % der raffinierten Seltenen Erden für Magnete. Ob Peking schon entschieden hat, konnte Reuters nicht bestätigen; am 10. Januar läuft zudem die Aussetzung früherer Kontrollen aus.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/international/handel-china-erwaegt-offenbar-exportverbot-fuer-seltene-erden/100279966.html",
-          "zeit": "23.12., 11:51",
-          "medien": [
-            "Handelsblatt",
-            "Reuters"
-          ]
         }
       ]
     },
     "anleihen": {
       "lage": "Die zehnjährige US-Rendite liegt bei rund 5 %, die Bundrendite schloss vor den Feiertagen bei 3,25 %. Eine Fed-Erhöhung im Januar ist zu rund 85 % eingepreist; das Protokoll vom 30. Dezember zeigt, wie einig sich die Notenbank ist.",
       "meldungen": [
+        {
+          "tag": "Geldpolitik",
+          "titel": "Wochenausblick Wall Street: Das Fed-Protokoll ist der letzte große Termin eines schwankungsreichen Jahres",
+          "warum": "Die Fed hat 2026 zweimal erhöht, die Märkte preisen für 2027 mindestens zwei weitere Schritte ein. Offen ist, ob die Erholung der KI-Werte trägt.",
+          "quelle": "Reuters",
+          "url": "https://www.mvariety.com/business/business_news/wall-street-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year/article_814ded9b-396f-440a-99c2-3f06d8e97ffe.html",
+          "zeit": "26.12.",
+          "medien": [
+            "Reuters"
+          ]
+        },
         {
           "tag": "Konsum",
           "titel": "US-Weihnachtsgeschäft wächst laut Mastercard um 5,7 % – Elektronik und Software legen 18,4 % zu",
@@ -4678,23 +4676,48 @@
           "medien": [
             "Reuters"
           ]
-        },
-        {
-          "tag": "Geldpolitik",
-          "titel": "Fed-Erhöhung im Januar zu 84 % eingepreist – zehnjährige US-Rendite über 5 %",
-          "warum": "Die 30-jährige Rendite liegt bei 5,38 %; die höhere PCE-Inflation stützt sie.",
-          "quelle": "aktiencheck.de",
-          "url": "https://aktiencheck.de/en/artikel/us-staatsanleihen-zehnjaehrige-steigt-auf-501-prozent-wie-viel-fed-erhoehung",
-          "zeit": "21.12.",
-          "medien": [
-            "aktiencheck.de"
-          ]
         }
       ]
     },
     "indizes": {
       "lage": "Der S&P 500 ging am Donnerstag mit 7.431 Punkten ins Wochenende, der Dow mit 50.539, der Dax am Mittwoch mit 26.306. Der Nikkei verlor am Freitag 0,6 %. Bitcoin schloss am Freitag bei 49.856 $, dem höchsten Stand seit dem 9. Dezember.",
       "meldungen": [
+        {
+          "tag": "Geldpolitik",
+          "titel": "Wochenausblick Wall Street: Das Fed-Protokoll ist der letzte große Termin eines schwankungsreichen Jahres",
+          "warum": "Die Fed hat 2026 zweimal erhöht, die Märkte preisen für 2027 mindestens zwei weitere Schritte ein. Offen ist, ob die Erholung der KI-Werte trägt.",
+          "quelle": "Reuters",
+          "url": "https://www.mvariety.com/business/business_news/wall-street-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year/article_814ded9b-396f-440a-99c2-3f06d8e97ffe.html",
+          "zeit": "26.12.",
+          "medien": [
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "Dax",
+          "titel": "Wochenausblick: Dax könnte im ruhigen Handel Richtung Rekordhoch laufen",
+          "warum": "Das Rekordhoch vom November liegt knapp über 27.000 Punkten. Am Mittwoch, dem letzten Handelstag, schließt Frankfurt schon um 14 Uhr, also vor dem Fed-Protokoll.",
+          "quelle": "dpa-AFX",
+          "url": "https://www.t-online.de/finanzen/boerse/ticker/wochenausblick-dax-koennte-im-ruhigen-handel-richtung-rekordhoch-laufen/0DBB2E00304C5EA3/",
+          "zeit": "23.12., 15:38",
+          "medien": [
+            "dpa-AFX",
+            "t-online"
+          ]
+        },
+        {
+          "tag": "Börsen",
+          "titel": "Wall Street schließt vor Weihnachten im Plus: Dow 50.539 Punkte (+0,9 %), S&P 500 7.431 (+0,7 %)",
+          "warum": "Auf Wochensicht gewann der S&P 500 1,8 %. Der Umsatz war mit 10,4 Mrd. Aktien dünn, und Trumps Zusage zum Chipgesetz wurde erst rund um den Handelsschluss bekannt; die Reaktion darauf steht also noch aus.",
+          "quelle": "Reuters",
+          "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
+          "zeit": "24.12., 19:50",
+          "medien": [
+            "Reuters",
+            "AP",
+            "CNBC"
+          ]
+        },
         {
           "tag": "Krypto",
           "titel": "Bitcoin steigt auf 49.856 $ – höchster Schlusskurs seit dem 9. Dezember",
@@ -4751,49 +4774,23 @@
           "medien": [
             "Reuters"
           ]
-        },
-        {
-          "tag": "Börse",
-          "titel": "Dax schließt 1,4 % höher bei 26.306 Punkten – fünf Gewinntage bringen 6,2 %",
-          "warum": "Bis zum Rekordhoch von Mitte November fehlen noch knapp 700 Punkte. Rheinmetall gewann 3,6 %; gehandelt wird erst am 28. Dezember wieder.",
-          "quelle": "dpa-AFX",
-          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-richtung-rekordhoch/70697681",
-          "zeit": "23.12., 17:58",
-          "medien": [
-            "dpa",
-            "finanzen.net"
-          ]
-        },
-        {
-          "tag": "Dividenden",
-          "titel": "Dax-Konzerne zahlen Rekorddividende: 58,4 Mrd. € für das Geschäftsjahr 2026 erwartet",
-          "warum": "30 von 40 Konzernen erhöhen laut Dekabank; die Autobauer kürzen dagegen auf rund 6,3 Mrd. € nach 15,4 Mrd. € für 2023.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/gewinn-ausschuettungen-dividenden-rekord-fuer-dax-aktionaere-erwartet/100279874.html",
-          "zeit": "23.12., 05:00",
-          "medien": [
-            "Handelsblatt",
-            "ZDFheute"
-          ]
-        },
-        {
-          "tag": "Börse",
-          "titel": "Wall Street beendet Gewinnserie: Nasdaq 100 −1,33 %, Nvidia −4,6 %, Cadence fast −14 % – Dow hält sich",
-          "warum": "Der Verkauf blieb auf Chips und Chipsoftware konzentriert; der S&P 500 verlor nur 0,42 % auf 7.318 Punkte, Energie- und Bankwerte legten zu.",
-          "quelle": "dpa-AFX",
-          "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-erschwerte-us-chipexporte-12249919",
-          "zeit": "22.12., 22:42",
-          "medien": [
-            "dpa",
-            "AP",
-            "Reuters"
-          ]
         }
       ]
     },
     "verschuldung": {
       "lage": "Japans Kabinett hat Rekordausgaben von 151,7 Bio. ¥ für 2027 beschlossen, mehr als jeder fünfte Yen fließt in den Schuldendienst. Deutschland nimmt 2027 rund 210 Mrd. € neue Schulden auf; in den USA verteuern Renditen um 5 % die Zinslast.",
       "meldungen": [
+        {
+          "tag": "Steuern",
+          "titel": "Weniger Netto statt Entlastung: Manche Steuerzahler haben 2027 bis zu 124 € im Monat weniger",
+          "warum": "Die versprochene Steuerreform ist verschoben, zugleich steigen die Sozialbeiträge vor allem für Gutverdiener. Gerechnet haben Finanzprofessor Hechtner und das IW.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/steuern-so-viel-geld-haben-steuerzahler-2027-weniger-in-der-tasche/100279003.html",
+          "zeit": "25.12., 08:03",
+          "medien": [
+            "Handelsblatt"
+          ]
+        },
         {
           "tag": "Japan",
           "titel": "Japan zahlt für US-Truppen im Land bis 2031 eine Rekordsumme von 1,66 Bio. ¥",
@@ -4874,18 +4871,6 @@
             "ZDFheute",
             "Wirtschaftswoche",
             "Handelsblatt"
-          ]
-        },
-        {
-          "titel": "Was am Etat 2027 so besonders ist",
-          "warum": "Zum Start der Haushaltswoche war der Etat noch nicht fertig, weil der Stromsteuer-Kompromiss eingearbeitet werden musste; AfD spricht von 400.000 Euro neuen Schulden pro Minute.",
-          "quelle": "t-online",
-          "url": "https://www.t-online.de/nachrichten/deutschland/id_101543158/haushaltswoche-im-bundestag-was-am-etat-2027-so-besonders-ist.html",
-          "zeit": "24.11., 04:33",
-          "medien": [
-            "t-online",
-            "dpa",
-            "ZDFheute"
           ]
         }
       ]
@@ -4992,8 +4977,61 @@
       ]
     },
     "welt": {
-      "lage": "Russland greift Kiew nach dem Ende der Waffenruhe wieder an, am Golf und im Jemen gehen die Angriffe weiter. Der UN-Sicherheitsrat will am Montag über den Sudan beraten, vor Taiwan zeigt China mit Behördenschiffen Präsenz.",
+      "lage": "Israel greift den Hisbollah-Generalstabschef nahe Beirut an, in Riad sterben Menschen durch Raketentrümmer, und Russland greift die Ukraine wieder an. Der UN-Sicherheitsrat will am Montag über den Sudan beraten; die OSZE hat sich auf ihren Vorsitz bis 2030 geeinigt.",
       "meldungen": [
+        {
+          "tag": "Polen",
+          "titel": "Russische Drohne stürzt in Ostpolen ab – laut Warschau wohl durch ukrainische Störsignale vom Kurs abgekommen",
+          "warum": "Sie flog rund 20 km weit über polnisches Gebiet und fiel südlich von Hrubieszów auf freies Feld, verletzt wurde niemand. Das Militär geht nicht von Absicht aus.",
+          "quelle": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/polen-drohne-luftraum-ukraine-krieg-russland-100.html",
+          "zeit": "27.12., 02:31",
+          "medien": [
+            "ZDFheute",
+            "Reuters",
+            "The Moscow Times",
+            "Arab News",
+            "TVP World"
+          ]
+        },
+        {
+          "tag": "OSZE",
+          "titel": "OSZE einigt sich in letzter Minute auf den Vorsitz bis 2030: Norwegen übernimmt 2027",
+          "warum": "Danach folgen Aserbaidschan, Österreich und Armenien. Endgültig ist der Beschluss, wenn bis 31. Dezember, 17 Uhr, kein Staat widerspricht; zuvor hatte Georgien blockiert.",
+          "quelle": "AP",
+          "url": "https://www.lanacion.com.ar/usa/european-security-body-breaks-leadership-stalemate-that-could-hamper-monitoring-in-ukraine-nid26122026/",
+          "zeit": "26.12.",
+          "medien": [
+            "AP",
+            "dpa",
+            "TASS",
+            "ZDFheute"
+          ]
+        },
+        {
+          "tag": "Taiwan",
+          "titel": "Studie: China schickt siebenmal so viele Behördenschiffe um Taiwan wie im Vorjahr",
+          "warum": "Im Schnitt zählt Taiwan inzwischen vier am Tag. Die Zahl der Marineschiffe blieb dagegen etwa gleich: Peking verlagert den Druck auf Küstenwache und Behörden.",
+          "quelle": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870110",
+          "zeit": "26.12.",
+          "medien": [
+            "Taipei Times"
+          ]
+        },
+        {
+          "tag": "Ostsee",
+          "titel": "Polnische Kampfjets fangen russisches Aufklärungsflugzeug Il-20 über der Ostsee ab",
+          "warum": "Die Maschine flog ohne Kennung und Flugplan rund 140 km nördlich von Łeba, der polnische Luftraum wurde nicht verletzt. Erst am Mittwoch hatte Finnland einen wohl russischen Marschflugkörper abgeschossen.",
+          "quelle": "Kyiv Independent",
+          "url": "https://kyivindependent.com/polish-fighter-jets-intercept-russian-aircraft-over-baltic-sea/",
+          "zeit": "26.12., 18:04",
+          "medien": [
+            "Kyiv Independent",
+            "The Defense Post",
+            "Ukrinform"
+          ]
+        },
         {
           "tag": "Finnland",
           "titel": "Finnland vermutet neue Luftraumverletzung durch ein russisches Militärflugzeug – abgeschossene Rakete flog nahe einem Munitionsdepot",
@@ -5047,65 +5085,39 @@
             "Reuters",
             "The Times of Israel"
           ]
-        },
-        {
-          "tag": "Irak",
-          "titel": "Irak schickt nach Angriffen auf mehr als zehn Tanker eine hochrangige Delegation nach Teheran",
-          "warum": "Es geht auch um die Entwaffnung der proiranischen Milizen. Geleitet wird die Gruppe von Badr-Chef Hadi al-Amiri, der enge Verbindungen zu den Revolutionsgarden hat; Bagdad beziffert den Schaden der Drohnenangriffe auf mehr als 700 Mio. $. Laut der iranischen Agentur Fars reiste Amiri wegen der Drohungen in Bagdad noch am Samstag zurück.",
-          "quelle": "AFP",
-          "url": "https://www.arabnews.pk/middle-east/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source-3011115",
-          "zeit": "26.12., 11:52",
-          "medien": [
-            "AFP",
-            "The National",
-            "Al Jazeera",
-            "Arab News"
-          ]
-        },
-        {
-          "tag": "Sudan",
-          "titel": "Drei Tote nach Drohnenangriff in Gedaref – Sudans Armee meldet Abwehr eines RSF-Angriffs aus Äthiopien",
-          "warum": "Laut einer Militärquelle hatte die RSF vor dem Angriff bei Gallabat viele Kämpfer in Äthiopien zusammengezogen. Äthiopiens Regierungschef Abiy hatte am Donnerstag zugesagt, dass von seinem Gebiet kein Angriff ausgeht.",
-          "quelle": "AFP",
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/sudan-s-army-says-rsf-attacked-from-ethiopia-as-drones-strike-eastern-city",
-          "zeit": "25.12., 13:10",
-          "medien": [
-            "AFP",
-            "Reuters",
-            "Al Jazeera",
-            "Arab News"
-          ]
-        },
-        {
-          "tag": "Irak",
-          "titel": "Irakische Miliz Kataib Hisbollah bekennt sich zum Drohnenangriff auf US-Basis in Kuwait",
-          "warum": "Sie nennt es Vergeltung für einen US-Schlag vom Montag. Es ist ihr erster reklamierter Angriff seit dem Bruch der Waffenruhe vom April; Iraks Premier Zaidi will die Miliz entwaffnen.",
-          "quelle": "AFP",
-          "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/26/iraq-s-kataeb-hezbollah-claims-thursday-attack-on-kuwait",
-          "zeit": "25.12., 22:49",
-          "medien": [
-            "AFP",
-            "Al Jazeera",
-            "Gulf News",
-            "Arab News"
-          ]
-        },
-        {
-          "tag": "Diplomatie",
-          "titel": "UN-Sicherheitsrat plant für Montag eine Dringlichkeitssitzung zum Angriff aus Äthiopien auf den Sudan",
-          "warum": "Ägypten verurteilt eine „eklatante Verletzung“ der sudanesischen Souveränität. Äthiopien weist den Vorwurf zurück, die RSF zu unterstützen.",
-          "quelle": "Sudan Tribune",
-          "url": "https://sudantribune.com/article/322727",
-          "zeit": "25.12., 20:46",
-          "medien": [
-            "Sudan Tribune"
-          ]
         }
       ]
     },
     "usa": {
-      "lage": "Trump hat das Chipgesetz bis zum Abend des ersten Weihnachtstags nicht unterschrieben, die Frist läuft bis 1. Januar. Über einen Militäreinsatz gegen Kuba will er in den nächsten Wochen entscheiden. Ab 3. Januar kontrollieren die Demokraten beide Kammern.",
+      "lage": "Trump will das Chipgesetz unterschreiben, einen Zeitpunkt nennt das Weiße Haus nicht; die Frist läuft bis 1. Januar. Bei Kuba verstärkt das US-Militär seine Präsenz, entschieden ist nichts. Ab 3. Januar kontrollieren die Demokraten beide Kammern.",
       "meldungen": [
+        {
+          "tag": "Kuba",
+          "titel": "US-Kriegsschiff 12 Kilometer vor Kubas Küste gefilmt – Trinidad und Tobago zieht seine Diplomaten ab",
+          "warum": "Die „Hershel ‚Woody‘ Williams“ kann als schwimmende Basis für Hubschrauber und Spezialkräfte dienen. Reuters hat das Video vom 24. Dezember geprüft; wozu das Schiff dort ist, sagt das US-Militär nicht.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
+          "zeit": "26.12.",
+          "medien": [
+            "Al Jazeera",
+            "Reuters",
+            "The Hill"
+          ]
+        },
+        {
+          "tag": "Wetter",
+          "titel": "Wintersturm trifft den Nordosten der USA: fast 240.000 Kunden ohne Strom, Tausende Flüge verspätet",
+          "warum": "Am Donnerstag fielen landesweit mehr als 780 Flüge aus, knapp 8.000 waren verspätet. New York erlebte den regenreichsten Heiligabend seit Beginn der Messungen; in mehreren Staaten drohen Flüsse über die Ufer zu treten.",
+          "quelle": "CBS News",
+          "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
+          "zeit": "25.12., 13:54",
+          "medien": [
+            "CBS News",
+            "AP",
+            "CNN",
+            "Al Jazeera"
+          ]
+        },
         {
           "tag": "Kuba",
           "titel": "Trump will „in den nächsten Wochen“ über einen Militäreinsatz gegen Kuba entscheiden",
@@ -5181,38 +5193,48 @@
             "The Pioneer",
             "ANI"
           ]
-        },
-        {
-          "tag": "Agrarpolitik",
-          "titel": "Trump unterzeichnet das erste große Agrargesetz seit 2018 – rund 1,4 Bio. $ über zehn Jahre",
-          "warum": "Es regelt Subventionen und Lebensmittelhilfe für fünf Jahre und erlaubt Benzin mit mehr Ethanol ganzjährig; viele Farmer leiden unter Zöllen und teurem Dünger.",
-          "quelle": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
-          "zeit": "23.12., 23:03",
-          "medien": [
-            "CBS News",
-            "CNBC",
-            "Washington Post",
-            "The Hill"
-          ]
-        },
-        {
-          "tag": "Außenpolitik",
-          "titel": "Trump warnt am Heiligabend Iran und Kuba: Teheran solle sich „besser benehmen“, Kuba sei ein „gescheiterter Staat“",
-          "warum": "Einen Zeitplan nannte er nicht: Bei Kuba werde man „in der nächsten Zeit“ sehen, was passiert. Die Waffenruhe in der Ukraine lobte er als „großartige Sache“.",
-          "quelle": "Palm Beach Post",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-issues-cuba-warning-christmas-233025726.html",
-          "zeit": "25.12., 00:30",
-          "medien": [
-            "Palm Beach Post",
-            "Fox News"
-          ]
         }
       ]
     },
     "deutschland": {
-      "lage": "Nach dem Raketenabschuss in Finnland wird über den Umgang mit der Bedrohung durch Russland gestritten, DGB und Verbraucherzentralen verlangen mehr von der Koalition. Offen bleiben der Umgang mit der AfD, die Rente und die Einkommensteuerreform.",
+      "lage": "Die Industrie schrumpft laut BDI das fünfte Jahr in Folge, und viele Steuerzahler haben 2027 weniger Netto statt der versprochenen Entlastung. Offen bleiben der Umgang mit der AfD, die Rente und die Einkommensteuerreform.",
       "meldungen": [
+        {
+          "tag": "Steuern",
+          "titel": "Weniger Netto statt Entlastung: Manche Steuerzahler haben 2027 bis zu 124 € im Monat weniger",
+          "warum": "Die versprochene Steuerreform ist verschoben, zugleich steigen die Sozialbeiträge vor allem für Gutverdiener. Gerechnet haben Finanzprofessor Hechtner und das IW.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/steuern-so-viel-geld-haben-steuerzahler-2027-weniger-in-der-tasche/100279003.html",
+          "zeit": "25.12., 08:03",
+          "medien": [
+            "Handelsblatt"
+          ]
+        },
+        {
+          "tag": "IT-Sicherheit",
+          "titel": "Hackerangriff auf den Chaos Computer Club: Tausende falsche Warnmails vor dem Kongress in Hamburg",
+          "warum": "Über eine ungeschützte Schnittstelle gingen Nachrichten an mehr als 5.000 Adressen. Der Kongress beginnt heute, der Täter ist unbekannt.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/it-sicherheit-hackerangriff-auf-chaos-computer-club/100280328.html",
+          "zeit": "26.12., 17:06",
+          "medien": [
+            "Handelsblatt",
+            "heise online"
+          ]
+        },
+        {
+          "tag": "Außenpolitik",
+          "titel": "Wadephul sichert Finnland nach dem Abschuss „volle Solidarität“ zu",
+          "warum": "„Unsere Unterstützung für die Ukraine wankt nicht“, schreibt der Außenminister. Er fordert eine stärkere NATO-Ostflanke; deutsche Eurofighter überwachen bereits von Estland aus den Luftraum.",
+          "quelle": "WEB.DE News",
+          "url": "https://web.de/magazine/politik/russland-krieg-ukraine/abgeschossene-russische-rakete-finnland-sprengstoff-bestueckt-43086670",
+          "zeit": "25.12., 12:48",
+          "medien": [
+            "WEB.DE News",
+            "ZDFheute",
+            "Merkur"
+          ]
+        },
         {
           "tag": "Koalition",
           "titel": "Wirtschaftsministerin Reiche zu Reformen: „Die Erwartung an uns ist noch einmal gestiegen“",
@@ -5276,52 +5298,26 @@
             "dpa",
             "ZDFheute"
           ]
-        },
-        {
-          "tag": "Asyl",
-          "titel": "Asylklagen dauern im Schnitt 15,5 Monate – in Sachsen sogar 20,5",
-          "warum": "2025 waren es noch 14,3 Monate. Grund ist vor allem die steigende Zahl der Klagen; neue Prüfungen syrischer Fälle könnten die Verfahren weiter verlängern.",
-          "quelle": "dpa-AFX",
-          "url": "https://www.onvista.de/news/2026/12-24-asyl-klagen-brauchen-mehr-zeit-0-10-26596725",
-          "zeit": "24.12., 07:14",
-          "medien": [
-            "dpa-AFX",
-            "ZDFheute"
-          ]
-        },
-        {
-          "tag": "Bundespräsident",
-          "titel": "Steinmeier ruft in seiner letzten Weihnachtsansprache zu Dankbarkeit auf: „Vielfalt ist keine Last“",
-          "warum": "Er mahnt, dem Gemeinwohl zu dienen, „ganz gleich, wer regiert“. Seine Amtszeit endet im März, als wahrscheinliche Nachfolgerin gilt Ilse Aigner (CSU).",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/weihnachtsansprache-steinmeier-wuerdigt-vielfalt-und-ermutigt-zur-dankbarkeit/100280073.html",
-          "zeit": "24.12., 00:10",
-          "medien": [
-            "Handelsblatt",
-            "ZDFheute",
-            "t-online"
-          ]
-        },
-        {
-          "tag": "AfD",
-          "titel": "Merz lehnt Bund-Länder-Arbeitsgruppe zum AfD-Verbot ab: „Wird es nicht geben“",
-          "warum": "Er stellt sich damit gegen zwölf der 16 Länder und fünf CDU-Ministerpräsidenten, die das im Bundesrat gefordert hatten; der Bundesrat könne selbst einen Verbotsantrag stellen.",
-          "quelle": "Tagesspiegel",
-          "url": "https://www.tagesspiegel.de/politik/dpa-streit-uber-afd-verbot-merz-erteilt-bund-lander-arbeitsgruppe-zur-afd-eine-absage-16442685.html",
-          "zeit": "22.12., 10:34",
-          "medien": [
-            "Tagesspiegel",
-            "Tagesschau",
-            "taz",
-            "LTO",
-            "dpa"
-          ]
         }
       ]
     },
     "termine": {
       "lage": "Am Montag will der UN-Sicherheitsrat über den Sudan beraten, am 30. Dezember beginnt die zweite Waffenruhe in der Ukraine, am 31. endet das UNIFIL-Mandat. Bis 1. Januar läuft die Frist für das Chipgesetz, am 3. Januar tritt der neue US-Kongress zusammen, am 4. Januar wollen Linke, SPD und Grüne in Berlin ihren Koalitionsvertrag vorstellen.",
       "meldungen": [
+        {
+          "tag": "OSZE",
+          "titel": "OSZE einigt sich in letzter Minute auf den Vorsitz bis 2030: Norwegen übernimmt 2027",
+          "warum": "Danach folgen Aserbaidschan, Österreich und Armenien. Endgültig ist der Beschluss, wenn bis 31. Dezember, 17 Uhr, kein Staat widerspricht; zuvor hatte Georgien blockiert.",
+          "quelle": "AP",
+          "url": "https://www.lanacion.com.ar/usa/european-security-body-breaks-leadership-stalemate-that-could-hamper-monitoring-in-ukraine-nid26122026/",
+          "zeit": "26.12.",
+          "medien": [
+            "AP",
+            "dpa",
+            "TASS",
+            "ZDFheute"
+          ]
+        },
         {
           "tag": "Diplomatie",
           "titel": "UN-Sicherheitsrat plant für Montag eine Dringlichkeitssitzung zum Angriff aus Äthiopien auf den Sudan",
@@ -5407,19 +5403,6 @@
           "medien": [
             "Reuters",
             "The Local"
-          ]
-        },
-        {
-          "tag": "Iran",
-          "titel": "Trump nach Treffen mit Eisenkot: „kein unmittelbarer Plan“ für neue Angriffe auf Iran",
-          "warum": "Entscheiden will er im Januar: Wenn Iran nicht „praktisch kapituliert“, werde er handeln. Israels Premier sieht laut Axios keine akute Bedrohung, die neue Schläge rechtfertigt.",
-          "quelle": "Axios",
-          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
-          "zeit": "23.12., 01:46",
-          "medien": [
-            "Axios",
-            "Al Jazeera",
-            "Breitbart"
           ]
         }
       ]
@@ -5536,8 +5519,44 @@
       ]
     },
     "konflikte": {
-      "lage": "Die Weihnachtspause in der Ukraine ist vorbei, Kiew wurde rund eine Stunde später beschossen. Am Golf melden Iran, Kuwait und Saudi-Arabien neue Angriffe, im Jemen traf ein Luftschlag den Hafen Ras Isa, und im Sudan droht der Krieg auf Äthiopien überzugreifen.",
+      "lage": "Israels Schlag gegen die Hisbollah-Führung öffnet neben Golf, Jemen und Ukraine einen weiteren Brennpunkt. In Bagdad droht eine irannahe Miliz, in Riad gab es die ersten Toten seit Oktober, und im Sudan droht der Krieg auf Äthiopien überzugreifen.",
       "meldungen": [
+        {
+          "tag": "Irak",
+          "titel": "Was über die Krise in Bagdad bekannt ist: Festnahmen, Ultimatum, Alarmstufe",
+          "warum": "Kataib Hisbollah gab Kunden und Beschäftigten von Firmen, die sie Premier Zaidi zurechnet, drei Tage Zeit. Zu Explosionen in Dschurf al-Sachar am 24. Dezember gibt es widersprüchliche Angaben: sechs Tote oder keine.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know",
+          "zeit": "26.12.",
+          "medien": [
+            "Al Jazeera",
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "Saudi-Arabien",
+          "titel": "Erster tödlicher Angriff auf Riad seit Oktober – Bewohner erhielten keine Handywarnung",
+          "warum": "Im Oktober starben 14 Menschen am Flughafen. Die Houthis nennen den Angriff Vergeltung für saudische Schläge gegen Kraftwerke im Jemen.",
+          "quelle": "Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/houthi-missile-debris-kills-2-saudi-capital",
+          "zeit": "26.12.",
+          "medien": [
+            "Al-Monitor",
+            "The National"
+          ]
+        },
+        {
+          "tag": "Sudan",
+          "titel": "Sudan ruft nach dem Angriff aus Äthiopien Afrikanische Union und Arabische Liga an",
+          "warum": "Die Armee meldet Dutzende getötete oder verletzte RSF-Kämpfer, unabhängig geprüft ist das nicht. Äthiopien bietet Vermittlung an und fordert eine sofortige Waffenruhe.",
+          "quelle": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/26/sudan-calls-rsf-border-attack-a-declaration-of-war-by-ethiopia/",
+          "zeit": "26.12.",
+          "medien": [
+            "The Defense Post",
+            "Al Jazeera"
+          ]
+        },
         {
           "tag": "Jemen",
           "titel": "Houthis erobern den höchsten Gipfel über Taiz – Regierungsvertreter sprechen von „schwerem Verlust“",
@@ -5601,50 +5620,35 @@
             "The Moscow Times",
             "Tagesspiegel"
           ]
-        },
-        {
-          "tag": "Öl",
-          "titel": "Tanker vor der saudischen Küste von Geschoss getroffen: Feuer gelöscht, Crew unverletzt",
-          "warum": "Der Treffer lag laut der britischen Meldestelle UKMTO 122 km nordöstlich von Jubail, also tief im Golf und nicht nur an der Meerenge. Wer geschossen hat, ist offen. Der Ölmarkt kann erst nach der Weihnachtspause reagieren.",
-          "quelle": "Middle East Eye",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says",
-          "zeit": "25.12., 16:38",
-          "medien": [
-            "Middle East Eye",
-            "Türkiye Today",
-            "TASS"
-          ]
-        },
-        {
-          "tag": "Grenze",
-          "titel": "Sudans Armee: RSF-Kämpfer greifen aus Äthiopien an – Gefechte im Grenzstaat Gedaref",
-          "warum": "Erst am Donnerstag hatte Äthiopiens Regierungschef Abiy zugesagt, dass von seinem Gebiet kein Angriff auf den Sudan ausgeht. Der Bürgerkrieg droht damit auf einen Nachbarstaat überzugreifen.",
-          "quelle": "Reuters",
-          "url": "https://www.arabnews.com/middle-east/sudans-military-says-rsf-crossed-border-from-ethiopia-and-fighting-continues-3017734",
-          "zeit": "25.12., 08:34",
-          "medien": [
-            "Reuters",
-            "Al Jazeera",
-            "Arab News"
-          ]
-        },
-        {
-          "tag": "Kuwait",
-          "titel": "Kuwait macht bewaffnete Gruppen im Irak für den Drohnenangriff vom Donnerstag verantwortlich",
-          "warum": "Das Außenministerium spricht von einer „gefährlichen Eskalation“ und fordert Bagdad auf, weitere Angriffe zu verhindern. Das erhöht den Druck auf Iraks Regierung, die Milizen zu zügeln.",
-          "quelle": "The National",
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/25/kuwait-accuses-armed-groups-in-iraq-of-launching-drone-attack-on-thursday/",
-          "zeit": "25.12., 19:00",
-          "medien": [
-            "The National",
-            "Khaleej Times"
-          ]
         }
       ]
     },
     "radar": {
-      "lage": "Der Irak bleibt ganz oben, nachdem sich Kataib Hisbollah zum Angriff auf eine US-Basis in Kuwait bekannt hat. Neu dabei sind die Taiwanstraße wegen des chinesischen Einsatzes auf See und die Grenze zwischen Äthiopien und dem Sudan.",
+      "lage": "Ganz oben stehen der Libanon nach dem Schlag gegen den Hisbollah-Generalstabschef und der Irak, wo eine Miliz rund um die US-Botschaft droht. Vor Taiwan steigt der Druck durch Behördenschiffe, an der Grenze zwischen Sudan und Äthiopien wird gekämpft.",
       "meldungen": [
+        {
+          "tag": "Taiwan",
+          "titel": "Studie: China schickt siebenmal so viele Behördenschiffe um Taiwan wie im Vorjahr",
+          "warum": "Im Schnitt zählt Taiwan inzwischen vier am Tag. Die Zahl der Marineschiffe blieb dagegen etwa gleich: Peking verlagert den Druck auf Küstenwache und Behörden.",
+          "quelle": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870110",
+          "zeit": "26.12.",
+          "medien": [
+            "Taipei Times"
+          ]
+        },
+        {
+          "tag": "Sudan",
+          "titel": "Sudan ruft nach dem Angriff aus Äthiopien Afrikanische Union und Arabische Liga an",
+          "warum": "Die Armee meldet Dutzende getötete oder verletzte RSF-Kämpfer, unabhängig geprüft ist das nicht. Äthiopien bietet Vermittlung an und fordert eine sofortige Waffenruhe.",
+          "quelle": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/26/sudan-calls-rsf-border-attack-a-declaration-of-war-by-ethiopia/",
+          "zeit": "26.12.",
+          "medien": [
+            "The Defense Post",
+            "Al Jazeera"
+          ]
+        },
         {
           "tag": "Taiwan",
           "titel": "Taiwans Küstenwache: China hat östlich der Insel keine Hoheitsrechte – 23 Militärflüge an einem Tag",
@@ -5717,37 +5721,27 @@
           "medien": [
             "ISW / Critical Threats"
           ]
-        },
-        {
-          "tag": "Indien/Pakistan",
-          "titel": "Indien und Pakistan bestellen gegenseitig Diplomaten ein – Streit um tödliche Schüsse an der Grenze bei Kasur",
-          "warum": "Indien wirft Pakistan Infiltration vor, Pakistan spricht von einem getöteten unbewaffneten Bauern; die Spannungen nehmen nach dem Minenanschlag in Belutschistan wieder zu.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
-          "zeit": "20.12., 11:38",
-          "medien": [
-            "Al Jazeera",
-            "Washington Post",
-            "ABC News",
-            "ZDFheute"
-          ]
-        },
-        {
-          "tag": "Taiwan",
-          "titel": "Fotografierte G20-Notizen: Xi nennt Taiwan den „Kern der Kerninteressen“ Chinas",
-          "warum": "Die Analyse sieht Peking auf einem Mittelweg aus Druck und Angeboten an Taiwaner; zugleich widersprach das US-Außenministerium Chinas Darstellung des Gesprächs zwischen Trump und Xi.",
-          "quelle": "ABC News (Australien)",
-          "url": "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702",
-          "zeit": "23.12., 19:00",
-          "medien": [
-            "ABC News (Australien)"
-          ]
         }
       ]
     },
     "front": {
-      "lage": "Während der Pause blieben große Luftangriffe aus, an der Front wurde aber weiter gekämpft. Nun zeigt sich, ob Russland die zwei Tage zur Umgruppierung genutzt hat; bis zum 30. Dezember gilt keine Feuerpause.",
+      "lage": "Während der Pause blieben große Luftangriffe aus, an der Front wurde aber weiter gekämpft. Seit Samstag greift Russland wieder aus der Luft an; bis zum 30. Dezember gilt keine Feuerpause.",
       "meldungen": [
+        {
+          "tag": "Polen",
+          "titel": "Russische Drohne stürzt in Ostpolen ab – laut Warschau wohl durch ukrainische Störsignale vom Kurs abgekommen",
+          "warum": "Sie flog rund 20 km weit über polnisches Gebiet und fiel südlich von Hrubieszów auf freies Feld, verletzt wurde niemand. Das Militär geht nicht von Absicht aus.",
+          "quelle": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/polen-drohne-luftraum-ukraine-krieg-russland-100.html",
+          "zeit": "27.12., 02:31",
+          "medien": [
+            "ZDFheute",
+            "Reuters",
+            "The Moscow Times",
+            "Arab News",
+            "TVP World"
+          ]
+        },
         {
           "tag": "Luftkrieg",
           "titel": "Kiew: Zweiter Raketenalarm in der Nacht, auch ein Wohnhaus beschädigt",
@@ -5834,23 +5828,24 @@
             "Meduza",
             "Fontanka"
           ]
-        },
-        {
-          "tag": "Starlink",
-          "titel": "SpaceX verteidigt Tempolimit für Starlink in der Ukraine und wirft Kiew unerlaubte Drohneneinsätze vor",
-          "warum": "In besetzten Gebieten bleibt die Sperre bestehen; das zeigt, wie abhängig die ukrainische Kriegsführung von einem einzelnen US-Konzern ist.",
-          "quelle": "Kyiv Independent",
-          "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
-          "zeit": "23.12., 19:32",
-          "medien": [
-            "Kyiv Independent"
-          ]
         }
       ]
     },
     "diplomatie": {
       "lage": "Moskau hält an drei getrennten Pausen fest, Selenskyj und Europa wollen eine durchgehende Waffenruhe bis zum 8. Januar. Im Irak versucht Premier Zaidi, die Milizen zu entwaffnen; für die UN-Truppe im Libanon fehlt ein Nachfolger.",
       "meldungen": [
+        {
+          "tag": "Sudan",
+          "titel": "Sudan ruft nach dem Angriff aus Äthiopien Afrikanische Union und Arabische Liga an",
+          "warum": "Die Armee meldet Dutzende getötete oder verletzte RSF-Kämpfer, unabhängig geprüft ist das nicht. Äthiopien bietet Vermittlung an und fordert eine sofortige Waffenruhe.",
+          "quelle": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/26/sudan-calls-rsf-border-attack-a-declaration-of-war-by-ethiopia/",
+          "zeit": "26.12.",
+          "medien": [
+            "The Defense Post",
+            "Al Jazeera"
+          ]
+        },
         {
           "tag": "Ukraine",
           "titel": "Kreml: Auch die Pausen zu Neujahr und zum orthodoxen Weihnachtsfest sollen gelingen – einen konkreten Vorschlag zur Verlängerung will Moskau nicht erhalten haben",
@@ -5937,24 +5932,27 @@
             "dpa",
             "Tagesspiegel"
           ]
-        },
-        {
-          "tag": "Irak",
-          "titel": "ISW: Iran droht dem Irak mit weiteren Tankerangriffen, bis Bagdad den Druck auf die Milizen aufgibt",
-          "warum": "Premier Zaidi hat die Bedingungen bisher abgelehnt und schickt Badr-Chef Hadi al-Ameri nach Teheran; gibt er nicht nach, dürften die Angriffe weitergehen.",
-          "quelle": "ISW / Critical Threats",
-          "url": "https://www.criticalthreats.org/analysis/iran-update-december-23-2026",
-          "zeit": "23.12.",
-          "medien": [
-            "ISW / Critical Threats",
-            "TASS"
-          ]
         }
       ]
     },
     "ruestung": {
       "lage": "Trump stellt der Ukraine Patriot-Raketen in Aussicht, nennt aber weder Zahl noch Termin. Russland zieht 2027 mehr Wehrpflichtige ein, Japan zahlt mehr für US-Truppen, und die Bundeswehr hat im Dezember für mehr als 11 Mrd. € bestellt.",
       "meldungen": [
+        {
+          "tag": "Polen",
+          "titel": "Russische Drohne stürzt in Ostpolen ab – laut Warschau wohl durch ukrainische Störsignale vom Kurs abgekommen",
+          "warum": "Sie flog rund 20 km weit über polnisches Gebiet und fiel südlich von Hrubieszów auf freies Feld, verletzt wurde niemand. Das Militär geht nicht von Absicht aus.",
+          "quelle": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/polen-drohne-luftraum-ukraine-krieg-russland-100.html",
+          "zeit": "27.12., 02:31",
+          "medien": [
+            "ZDFheute",
+            "Reuters",
+            "The Moscow Times",
+            "Arab News",
+            "TVP World"
+          ]
+        },
         {
           "tag": "Saudi-Arabien",
           "titel": "USA genehmigen Raketenwarnsystem für Saudi-Arabien im Wert von bis zu 12 Mrd. $",
@@ -6037,26 +6035,24 @@
           "medien": [
             "aktiencheck.de"
           ]
-        },
-        {
-          "tag": "Rüstung",
-          "titel": "Nvidia-Chips in iranischen Drohnen gefunden, die US-Truppen angriffen",
-          "warum": "US-Dienste entdeckten laut „New York Times“ Jetson-Module in Wracks; Zwischenhändler brachten sie über Südostasien und China nach Iran. Das stärkt die Befürworter des Chipgesetzes.",
-          "quelle": "The Next Web",
-          "url": "https://thenextweb.com/news/nvidia-chips-iranian-drones-us-forces-nyt",
-          "zeit": "23.12., 12:24",
-          "medien": [
-            "The Next Web",
-            "New York Times",
-            "Haaretz",
-            "Benzinga"
-          ]
         }
       ]
     },
     "konfliktmarkt": {
-      "lage": "Brent schloss am Donnerstag bei 90,80 $. Seitdem kamen vier von Iran gemeldete Tankerbrände, ein Treffer vor Jubail und der Angriff auf Ras Isa hinzu, auf die der Markt erst am Montag reagieren kann. Der Puffer ist dünn, die US-Notreserve ist so klein wie nie seit Beginn der Statistik.",
+      "lage": "Brent schloss am Donnerstag bei 90,80 $. Seitdem kamen von Iran gemeldete Tankerbrände, Tote in Riad, die Krise in Bagdad und Israels Schlag bei Beirut hinzu, auf die der Markt erst zum Wochenstart reagieren kann. Der Puffer ist dünn, die US-Notreserve ist so klein wie nie seit Beginn der Statistik.",
       "meldungen": [
+        {
+          "tag": "Saudi-Arabien",
+          "titel": "Erster tödlicher Angriff auf Riad seit Oktober – Bewohner erhielten keine Handywarnung",
+          "warum": "Im Oktober starben 14 Menschen am Flughafen. Die Houthis nennen den Angriff Vergeltung für saudische Schläge gegen Kraftwerke im Jemen.",
+          "quelle": "Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/houthi-missile-debris-kills-2-saudi-capital",
+          "zeit": "26.12.",
+          "medien": [
+            "Al-Monitor",
+            "The National"
+          ]
+        },
         {
           "tag": "Jemen",
           "titel": "Luftangriff trifft Schiff im jemenitischen Treibstoffhafen Ras Isa: laut Houthi-Medien zwei Tote, Betrieb ausgesetzt",
@@ -6145,24 +6141,24 @@
           "medien": [
             "USAGOLD"
           ]
-        },
-        {
-          "tag": "Öl",
-          "titel": "Brent schließt 3,5 % tiefer bei 90,65 $ – Trumps Absage an schnelle Iran-Angriffe wiegt schwerer als neue Tankertreffer",
-          "warum": "Damit ist der Anstieg vom Dienstag fast vollständig ausgelöscht; WTI fiel um 3,6 % auf 81,29 $. Auf Jahressicht bleibt es der stärkste Anstieg seit 2021.",
-          "quelle": "The Nation",
-          "url": "https://www.nationthailand.com/news/world/40075000",
-          "zeit": "24.12., 01:02",
-          "medien": [
-            "The Nation",
-            "Reuters"
-          ]
         }
       ]
     },
     "humanitaer": {
       "lage": "In Taiz sind rund 65.000 Menschen geflohen, 900.000 droht schwerer Trinkwassermangel. Im Sudan traf eine Drohne ein Vertriebenenlager, über 19 Mio. Menschen haben dort nicht genug zu essen; in Kiew fielen nach dem Angriff Strom und Wasser aus.",
       "meldungen": [
+        {
+          "tag": "Ukraine",
+          "titel": "Mindestens drei Tote nach Ende der Waffenruhe: Russland greift auch Odessa und Ternopil an",
+          "warum": "In Ternopil zerstörte eine Drohne ein Hochhaus teilweise. Kiew zählt mehr als 7.380 russische Verstöße während der 48 Stunden, Moskau 5.924 ukrainische.",
+          "quelle": "AFP",
+          "url": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604",
+          "zeit": "27.12., 03:09",
+          "medien": [
+            "AFP",
+            "Malay Mail"
+          ]
+        },
         {
           "tag": "Blauer Nil",
           "titel": "Drohne trifft Vertriebenenlager bei Ed Damazin: drei Tote, rund 50 Verletzte",
@@ -6247,23 +6243,24 @@
             "Al Jazeera",
             "The Defense Post"
           ]
-        },
-        {
-          "tag": "Südsudan",
-          "titel": "Vor der Hungersnot im Südsudan: Menschen in den bedrohten Regionen verlieren die Hoffnung",
-          "warum": "Die Reportage verbindet Hunger und fehlende Gesundheitsversorgung; laut IPC-Analyse droht in mehreren Bezirken 2027 eine Hungersnot.",
-          "quelle": "NPR",
-          "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-          "zeit": "22.12.",
-          "medien": [
-            "NPR"
-          ]
         }
       ]
     },
     "energie_oel": {
       "lage": "Brent schloss am Donnerstag bei 90,80 $, WTI bei 80,93 $; am Montag öffnet der Markt mit neuen Risiken am Golf und im Roten Meer. Wachsende US-Lager und Trumps Zurückhaltung gegenüber Iran begrenzen den Preis. Für 2027 erwartet die IEA ein Überangebot.",
       "meldungen": [
+        {
+          "tag": "Saudi-Arabien",
+          "titel": "Erster tödlicher Angriff auf Riad seit Oktober – Bewohner erhielten keine Handywarnung",
+          "warum": "Im Oktober starben 14 Menschen am Flughafen. Die Houthis nennen den Angriff Vergeltung für saudische Schläge gegen Kraftwerke im Jemen.",
+          "quelle": "Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/houthi-missile-debris-kills-2-saudi-capital",
+          "zeit": "26.12.",
+          "medien": [
+            "Al-Monitor",
+            "The National"
+          ]
+        },
         {
           "tag": "Hormus",
           "titel": "Iran meldet vier brennende Tanker an einem Tag – zwei davon westlich der Straße von Hormus",
@@ -6350,18 +6347,6 @@
           "medien": [
             "Reuters",
             "Investing.com"
-          ]
-        },
-        {
-          "tag": "Irak",
-          "titel": "ISW: Iran droht dem Irak mit weiteren Tankerangriffen, bis Bagdad den Druck auf die Milizen aufgibt",
-          "warum": "Premier Zaidi hat die Bedingungen bisher abgelehnt und schickt Badr-Chef Hadi al-Ameri nach Teheran; gibt er nicht nach, dürften die Angriffe weitergehen.",
-          "quelle": "ISW / Critical Threats",
-          "url": "https://www.criticalthreats.org/analysis/iran-update-december-23-2026",
-          "zeit": "23.12.",
-          "medien": [
-            "ISW / Critical Threats",
-            "TASS"
           ]
         }
       ]
@@ -6467,8 +6452,21 @@
       ]
     },
     "energie_gas": {
-      "lage": "TTF lag am Donnerstag bei knapp 65 €/MWh und damit rund 36 % unter dem Hoch vom 30. Oktober. Rekordnahe LNG-Importe und mildes Wetter halten die Preise niedrig, eine Kältewelle träfe aber auf nur zu rund 55 % gefüllte Speicher.",
+      "lage": "TTF lag am Donnerstag bei knapp 65 €/MWh und damit rund 36 % unter dem Hoch vom 30. Oktober. Rekordnahe LNG-Importe und mildes Wetter halten die Preise niedrig, eine Kältewelle träfe aber auf nur zu rund 55 % gefüllte Speicher. Katar kauft inzwischen selbst US-LNG, weil seine Ausfuhr nur noch etwa halb so hoch ist wie vor dem Krieg.",
       "meldungen": [
+        {
+          "tag": "LNG",
+          "titel": "Katar kauft US-Flüssiggas: rund 7 Mio. t im Jahr von Cheniere und Woodside, teils erst ab 2031",
+          "warum": "Katars Ausfuhr liegt nur noch bei etwa der Hälfte der Vorkriegsmenge. Iranische Raketen beschädigten im März zwei von 14 Anlagen, die Reparatur kann drei bis fünf Jahre dauern.",
+          "quelle": "Arab Times",
+          "url": "https://www.arabtimesonline.com/news/qatar-turns-to-us-gas-as-iran-conflict-disrupts-lng-exports/",
+          "zeit": "26.12., 07:32",
+          "medien": [
+            "New York Times",
+            "Arab Times",
+            "Iran International"
+          ]
+        },
         {
           "tag": "Gas",
           "titel": "LNG-Importe Europas steuern auf einen Rekord zu: fast 13 Mio. t im Dezember, 30 % mehr als vor einem Jahr",
@@ -6552,17 +6550,6 @@
           "medien": [
             "Reuters",
             "Bloomberg"
-          ]
-        },
-        {
-          "tag": "TTF",
-          "titel": "Europäische Gaspreise nahe Zweimonatstief – LNG-Flut dämpft Hormus-Prämie",
-          "warum": "Reichlich US-LNG gleicht den Speicherabbau aus.",
-          "quelle": "OilPrice",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Hover-Near-Two-Month-Lows-as-LNG-Floods-In.html",
-          "zeit": "10.12.",
-          "medien": [
-            "OilPrice"
           ]
         }
       ]
@@ -6921,6 +6908,19 @@
       "lage": "Durch Hormus fuhren vergangene Woche nur 126 Schiffe nach 215 in der Vorwoche. Nun trifft es auch Schiffe weiter westlich, etwa vor Jubail, und den Hafen Ras Isa am Roten Meer.",
       "meldungen": [
         {
+          "tag": "LNG",
+          "titel": "Katar kauft US-Flüssiggas: rund 7 Mio. t im Jahr von Cheniere und Woodside, teils erst ab 2031",
+          "warum": "Katars Ausfuhr liegt nur noch bei etwa der Hälfte der Vorkriegsmenge. Iranische Raketen beschädigten im März zwei von 14 Anlagen, die Reparatur kann drei bis fünf Jahre dauern.",
+          "quelle": "Arab Times",
+          "url": "https://www.arabtimesonline.com/news/qatar-turns-to-us-gas-as-iran-conflict-disrupts-lng-exports/",
+          "zeit": "26.12., 07:32",
+          "medien": [
+            "New York Times",
+            "Arab Times",
+            "Iran International"
+          ]
+        },
+        {
           "tag": "Jemen",
           "titel": "Luftangriff trifft Schiff im jemenitischen Treibstoffhafen Ras Isa: laut Houthi-Medien zwei Tote, Betrieb ausgesetzt",
           "warum": "Die Houthis machen Saudi-Arabien verantwortlich, Riad äußerte sich zunächst nicht. Um Taiz sind laut örtlicher Behörde rund 65.000 Menschen geflohen, 900.000 droht dort schwerer Trinkwassermangel.",
@@ -7007,18 +7007,6 @@
           "medien": [
             "ISW / Critical Threats",
             "TASS"
-          ]
-        },
-        {
-          "tag": "LNG",
-          "titel": "Geschoss setzt Flüssiggastanker „GasLog Greece“ vor den Emiraten in Brand – Feuer gelöscht, niemand verletzt",
-          "warum": "Der Treffer südöstlich von Khor Fakkan zeigt, dass auch LNG-Schiffe außerhalb der Meerenge von Hormus gefährdet sind; am selben Tag traf es dort einen Frachter.",
-          "quelle": "Shipping Telegraph",
-          "url": "https://shippingtelegraph.com/lng-amp-amp-lpg-news/gaslogs-lng-carrier-hit-by-projectile-and-set-ablaze-off-uae/",
-          "zeit": "23.12.",
-          "medien": [
-            "ZDFheute",
-            "Shipping Telegraph"
           ]
         }
       ]
@@ -7215,13 +7203,13 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 26.12., 20:06 Uhr",
+    "stand": "Stand 27.12., 05:12 Uhr",
     "karte": [
       {
         "code": "UKR",
         "stufe": 3,
         "konflikt": "ukraine",
-        "hinweis": "Russischer Angriffskrieg; Raketen auf Kiew nach Ende der Waffenruhe (26.12.)"
+        "hinweis": "Russischer Angriffskrieg; neue Luftangriffe nach Ende der Waffenruhe (26.12.)"
       },
       {
         "code": "RUS",
@@ -7245,13 +7233,13 @@
         "code": "YEM",
         "stufe": 3,
         "konflikt": "jemen",
-        "hinweis": "Kämpfe um Taiz; Luftangriff auf den Hafen Ras Isa (25.12.)"
+        "hinweis": "Sieben Tote bei Drohnenangriff auf Schule in Taiz; Koalition geht gegen Schiffe bei Ras Isa vor (26.12.)"
       },
       {
         "code": "SAU",
         "stufe": 2,
         "konflikt": "jemen",
-        "hinweis": "Tanker vor Jubail getroffen (25.12.); Houthi-Angriffe auf Energieanlagen"
+        "hinweis": "Zwei Tote in Riad durch Raketentrümmer (26.12.); Houthi-Angriffe auf Energieanlagen"
       },
       {
         "code": "BHR",
@@ -7318,7 +7306,7 @@
       {
         "code": "LBN",
         "stufe": 2,
-        "hinweis": "Israelische Angriffe im Süden (25.12.); UNIFIL-Mandat endet am 31.12.",
+        "hinweis": "Israelischer Angriff auf den Hisbollah-Generalstabschef südlich von Beirut (26.12.)",
         "konflikt": "libanon"
       },
       {
@@ -7378,7 +7366,7 @@
         "code": "CUB",
         "stufe": 1,
         "konflikt": "kuba",
-        "hinweis": "US-Ölblockade, Pläne für mögliche US-Angriffe"
+        "hinweis": "US-Ölblockade; US-Tankflugzeuge nach Florida verlegt"
       },
       {
         "code": "AFG",
@@ -7395,6 +7383,17 @@
         "stufe": 1,
         "konflikt": "sudan",
         "hinweis": "Sudan meldet RSF-Angriff von äthiopischem Gebiet (25.12.)"
+      },
+      {
+        "code": "POL",
+        "stufe": 1,
+        "konflikt": "ukraine",
+        "hinweis": "Russische Drohne bei Hrubieszów abgestürzt (26.12.)"
+      },
+      {
+        "code": "TCD",
+        "stufe": 2,
+        "hinweis": "Boko-Haram-Angriff am Tschadsee: 56 Soldaten getötet (24.12.)"
       }
     ],
     "liste": [
@@ -7404,7 +7403,7 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Nach dem Raketenangriff auf Kiew kurz nach Ende der Weihnachts-Waffenruhe sind rund 3.000 Wohnhäuser ohne Heizung; ein Mensch starb, 13 wurden verletzt. Landesweit gab es binnen eines Tages vier Tote und 25 Verletzte. Selenskyj warnt, Russland sammle Raketen für einen weiteren Großangriff noch vor Neujahr. Eine durchgehende Feuerpause lehnte Moskau ab, die nächste 48-Stunden-Pause beginnt am 30. Dezember um 22:01 Uhr.",
+        "lage": "Nach Ende der Weihnachts-Waffenruhe greift Russland wieder aus der Luft an: Laut AFP starben mindestens drei Menschen, in Kiew sind rund 3.000 Wohnhäuser ohne Heizung. Selenskyj warnt vor einem Großangriff noch vor Neujahr. Eine russische Drohne stürzte am Samstag in Ostpolen ab, laut Warschau wohl unbeabsichtigt. Die nächste 48-Stunden-Pause beginnt am 30. Dezember um 22:01 Uhr.",
         "meldungen": [
           {
             "tag": "Ukraine",
@@ -7421,15 +7420,29 @@
           },
           {
             "tag": "Ukraine",
-            "titel": "Rund 3.000 Gebäude in Kiew ohne Heizung, große Teile der Stadt ohne Wasser",
-            "warum": "1.000 Gebäude kamen durch den Angriff nach Ende der Waffenruhe hinzu. Selenskyj sagt, Russland ziele auf Anlagen, die gerade repariert werden; Moskau meldet einen Treffer auf ein Wärmekraftwerk.",
-            "quelle": "ITV News",
-            "url": "https://www.itv.com/news/2026-12-26/russian-missiles-and-drones-pummel-ukraine-hours-after-christmas-ceasefire-ends",
-            "zeit": "26.12., 13:39",
+            "titel": "Mindestens drei Tote nach Ende der Waffenruhe: Russland greift auch Odessa und Ternopil an",
+            "warum": "In Ternopil zerstörte eine Drohne ein Hochhaus teilweise. Kiew zählt mehr als 7.380 russische Verstöße während der 48 Stunden, Moskau 5.924 ukrainische.",
+            "quelle": "AFP",
+            "url": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604",
+            "zeit": "27.12., 03:09",
             "medien": [
-              "ITV News",
-              "France 24",
-              "NPR"
+              "AFP",
+              "Malay Mail"
+            ]
+          },
+          {
+            "tag": "Polen",
+            "titel": "Russische Drohne stürzt in Ostpolen ab – laut Warschau wohl durch ukrainische Störsignale vom Kurs abgekommen",
+            "warum": "Sie flog rund 20 km weit über polnisches Gebiet und fiel südlich von Hrubieszów auf freies Feld, verletzt wurde niemand. Das Militär geht nicht von Absicht aus.",
+            "quelle": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/polen-drohne-luftraum-ukraine-krieg-russland-100.html",
+            "zeit": "27.12., 02:31",
+            "medien": [
+              "ZDFheute",
+              "Reuters",
+              "The Moscow Times",
+              "Arab News",
+              "TVP World"
             ]
           },
           {
@@ -7459,18 +7472,6 @@
               "TASS",
               "t-online"
             ]
-          },
-          {
-            "tag": "Krim",
-            "titel": "Russland öffnet die beschädigte Krim-Brücke für Autos und sperrt sie Stunden später wieder",
-            "warum": "Als Grund werden Wartungsarbeiten genannt. Die Brücke ist wichtig für den Nachschub der russischen Truppen im Süden der Ukraine.",
-            "quelle": "Kyiv Independent",
-            "url": "https://kyivindependent.com/russia-reopens-then-closes-crimean-bridge-to-car-traffic-within-hours/",
-            "zeit": "25.12., 16:13",
-            "medien": [
-              "Kyiv Independent",
-              "t-online"
-            ]
           }
         ]
       },
@@ -7480,12 +7481,12 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "In Bagdad stehen sich die Regierung und die irannahe Miliz Kataib Hisbollah gegenüber: Nach Festnahmen drohte sie rund um die US-Botschaft, der Irak versetzte alle Sicherheitskräfte in höchste Alarmbereitschaft. Bis 20 Uhr war kein Bericht über einen Angriff auf die Botschaft zu finden, Iran mahnt zur Zurückhaltung. Teheran meldet weiter brennende Tanker nahe der Straße von Hormus, unabhängig belegt ist das nicht; ernsthafte Gespräche mit den USA gibt es laut Außenminister Araghchi nicht.",
+        "lage": "In Bagdad stehen sich die Regierung und die irannahe Miliz Kataib Hisbollah gegenüber: Nach Festnahmen drohte sie rund um die US-Botschaft, der Irak versetzte alle Sicherheitskräfte in höchste Alarmbereitschaft. Berichte der Nacht nennen keinen Angriff auf die Botschaft. Teheran meldet weiter brennende Tanker nahe der Straße von Hormus, unabhängig belegt ist das nicht; ernsthafte Gespräche mit den USA gibt es laut Außenminister Araghchi nicht.",
         "meldungen": [
           {
             "tag": "Irak",
             "titel": "Irak versetzt alle Sicherheitskräfte in höchste Alarmbereitschaft – Miliz droht rund um die US-Botschaft",
-            "warum": "Die Anti-Terror-Einheit will „mit eiserner Faust“ antworten. Kataib Hisbollah hatte Anwohner aufgefordert, ab 16 Uhr deutscher Zeit 250 Meter Abstand zur Botschaft zu halten, nachdem mehrere ihrer Mitglieder festgenommen worden waren.",
+            "warum": "Die Anti-Terror-Einheit will „mit eiserner Faust“ antworten. Kataib Hisbollah hatte Anwohner aufgefordert, 250 Meter Abstand zur Botschaft zu halten. Berichte der Nacht nennen keinen Angriff.",
             "quelle": "Reuters",
             "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-nationwide-security-forces-highest-alert-after-militia-threat",
             "zeit": "26.12.",
@@ -7629,84 +7630,28 @@
         ]
       },
       {
-        "id": "sudan",
-        "kurz": "Sudan",
-        "name": "Sudan: Armee gegen RSF",
-        "stufe": 3,
-        "seit": "15.04.2023",
-        "lage": "Sudans Armee hat nach eigenen Angaben am Freitag einen RSF-Angriff aus Äthiopien auf den Grenzstaat Gedaref abgewehrt und den Übergang Gallabat geschlossen. Am Abend traf eine Drohne ein Vertriebenenlager im Bundesstaat Blauer Nil, drei Menschen starben. Außenminister Salem spricht von einer „Kriegserklärung“ Äthiopiens. Der UN-Sicherheitsrat will am Montag beraten; Äthiopien weist jede Verantwortung zurück und fordert eine Waffenruhe.",
-        "meldungen": [
-          {
-            "tag": "Sudan",
-            "titel": "„Kriegserklärung“: Sudan wirft Äthiopien vor, Angriffe der RSF von seinem Boden zuzulassen",
-            "warum": "Ein sudanesischer Regierungsberater spricht von 107 Drohnen auf fünf Städte, gestartet im äthiopischen Bahir Dar; unabhängig geprüft ist das nicht. Äthiopien weist jede Verantwortung zurück und fordert eine sofortige Waffenruhe.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
-            "zeit": "26.12.",
-            "medien": [
-              "Al Jazeera",
-              "AFP"
-            ]
-          },
-          {
-            "tag": "Diplomatie",
-            "titel": "UN-Sicherheitsrat plant für Montag eine Dringlichkeitssitzung zum Angriff aus Äthiopien auf den Sudan",
-            "warum": "Ägypten verurteilt eine „eklatante Verletzung“ der sudanesischen Souveränität. Äthiopien weist den Vorwurf zurück, die RSF zu unterstützen.",
-            "quelle": "Sudan Tribune",
-            "url": "https://sudantribune.com/article/322727",
-            "zeit": "25.12., 20:46",
-            "medien": [
-              "Sudan Tribune"
-            ]
-          },
-          {
-            "tag": "Blauer Nil",
-            "titel": "Drohne trifft Vertriebenenlager bei Ed Damazin: drei Tote, rund 50 Verletzte",
-            "warum": "Der Gouverneur macht die RSF verantwortlich und sagt, die Drohne sei von äthiopischem Gebiet gestartet. Im Lager leben Tausende neu Vertriebene.",
-            "quelle": "Sudan Tribune",
-            "url": "https://sudantribune.com/article/322729",
-            "zeit": "25.12.",
-            "medien": [
-              "Sudan Tribune"
-            ]
-          },
-          {
-            "tag": "Grenze",
-            "titel": "Sudan schließt den Grenzübergang Gallabat zu Äthiopien auf unbestimmte Zeit",
-            "warum": "Die wichtigste Landroute zwischen beiden Ländern ist damit dicht. Erst Stunden vor dem Angriff hatte Äthiopiens Regierungschef Abiy die RSF aufgefordert, sich von der Grenze zurückzuziehen.",
-            "quelle": "Sudan Tribune",
-            "url": "https://sudantribune.com/article/322720",
-            "zeit": "25.12., 12:47",
-            "medien": [
-              "Sudan Tribune",
-              "Al Jazeera",
-              "Reuters"
-            ]
-          },
-          {
-            "tag": "Grenze",
-            "titel": "Drei Tote nach Drohnenangriff in Gedaref – Sudans Armee meldet Abwehr eines RSF-Angriffs aus Äthiopien",
-            "warum": "Laut einer Militärquelle hatte die RSF vor dem Angriff bei Gallabat viele Kämpfer in Äthiopien zusammengezogen. Äthiopiens Regierungschef Abiy hatte am Donnerstag zugesagt, dass von seinem Gebiet kein Angriff ausgeht.",
-            "quelle": "AFP",
-            "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/sudan-s-army-says-rsf-attacked-from-ethiopia-as-drones-strike-eastern-city",
-            "zeit": "25.12., 13:10",
-            "medien": [
-              "AFP",
-              "Reuters",
-              "Al Jazeera",
-              "Arab News"
-            ]
-          }
-        ]
-      },
-      {
         "id": "libanon",
         "kurz": "Libanon",
         "name": "Israel – Hisbollah (Libanon)",
         "stufe": 2,
         "seit": "02.03.2026",
-        "lage": "Hisbollah-Anhänger blockierten am Samstag wieder alle Straßen zum Flughafen Beirut; ihre Proteste gegen die Regierung hatten sie über Weihnachten ausgesetzt. Israel griff auch am ersten Weihnachtstag Ziele im Südlibanon an, obwohl formal eine Waffenruhe gilt. Am 31. Dezember endet das UNIFIL-Mandat, ein Nachfolger für die rund 7.500 Blauhelme steht nicht fest.",
+        "lage": "Israel hat am Samstagabend ein Wohnhaus in Dohat al-Hoss südlich von Beirut getroffen, um Hisbollah-Generalstabschef Bilal Abu Issa zu töten. Ob er tot ist, ist offen: Die Armee strich eine erste Erfolgsmeldung wieder. Es ist der dem Zentrum Beiruts nächste Angriff seit der Waffenruhe vom Juni; die Hisbollah schwieg zunächst, Israels Armee stellt sich auf Vergeltung ein. Zugleich blockieren Hisbollah-Anhänger wieder Straßen in Beirut, und am 31. Dezember endet das UNIFIL-Mandat ohne Nachfolger.",
         "meldungen": [
+          {
+            "tag": "Libanon",
+            "titel": "Israel greift Hisbollah-Generalstabschef Bilal Abu Issa südlich von Beirut an – ob er tot ist, ist unklar",
+            "warum": "Es ist der dem Zentrum Beiruts nächste Angriff seit der Waffenruhe vom Juni. Israels Armee meldete zunächst seine Tötung, strich die Angabe dann aber wieder. Die Hisbollah äußerte sich nicht.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+            "zeit": "27.12.",
+            "medien": [
+              "Al Jazeera",
+              "Reuters",
+              "dpa",
+              "The Times of Israel",
+              "Breitbart"
+            ]
+          },
           {
             "tag": "Libanon",
             "titel": "Hisbollah-Anhänger blockieren wieder alle Straßen zum Flughafen Beirut",
@@ -7745,20 +7690,6 @@
           },
           {
             "tag": "Libanon",
-            "titel": "Hisbollah setzt Proteste über Weihnachten aus – danach soll es weitergehen",
-            "warum": "Die Pause gilt am 24. und 25. Dezember. Patriarch Rai warnt vor Provokationen, die den inneren Frieden gefährden; Streitpunkt bleibt die Entwaffnung der Miliz.",
-            "quelle": "The National",
-            "url": "https://www.thenationalnews.com/news/mena/2026/12/24/hezbollah-suspends-protests-for-christmas-as-fears-of-violence-mount-in-lebanon/",
-            "zeit": "24.12., 11:33",
-            "medien": [
-              "The National",
-              "Arab News",
-              "Breitbart",
-              "The Times of Israel"
-            ]
-          },
-          {
-            "tag": "Libanon",
             "titel": "ISW zählt 31 Proteste und Krawalle von Hisbollah-Anhängern an einem Tag – viermal so viele wie zuletzt",
             "warum": "Analysten vermuten, dass die Miliz Zusammenstöße mit Christen provozieren will; Premier Salam ordnet ein härteres Vorgehen an.",
             "quelle": "ISW / Critical Threats",
@@ -7772,13 +7703,93 @@
         ]
       },
       {
+        "id": "sudan",
+        "kurz": "Sudan",
+        "name": "Sudan: Armee gegen RSF",
+        "stufe": 3,
+        "seit": "15.04.2023",
+        "lage": "Sudans Armee hat nach eigenen Angaben am Freitag einen RSF-Angriff aus Äthiopien auf den Grenzstaat Gedaref abgewehrt und den Übergang Gallabat geschlossen. Am Abend traf eine Drohne ein Vertriebenenlager im Bundesstaat Blauer Nil, drei Menschen starben. Außenminister Salem spricht von einer „Kriegserklärung“ Äthiopiens. Der UN-Sicherheitsrat will am Montag beraten; Äthiopien weist jede Verantwortung zurück und fordert eine Waffenruhe.",
+        "meldungen": [
+          {
+            "tag": "Sudan",
+            "titel": "„Kriegserklärung“: Sudan wirft Äthiopien vor, Angriffe der RSF von seinem Boden zuzulassen",
+            "warum": "Ein sudanesischer Regierungsberater spricht von 107 Drohnen auf fünf Städte, gestartet im äthiopischen Bahir Dar; unabhängig geprüft ist das nicht. Äthiopien weist jede Verantwortung zurück und fordert eine sofortige Waffenruhe.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
+            "zeit": "26.12.",
+            "medien": [
+              "Al Jazeera",
+              "AFP"
+            ]
+          },
+          {
+            "tag": "Sudan",
+            "titel": "Sudan ruft nach dem Angriff aus Äthiopien Afrikanische Union und Arabische Liga an",
+            "warum": "Die Armee meldet Dutzende getötete oder verletzte RSF-Kämpfer, unabhängig geprüft ist das nicht. Äthiopien bietet Vermittlung an und fordert eine sofortige Waffenruhe.",
+            "quelle": "The Defense Post",
+            "url": "https://thedefensepost.com/2026/12/26/sudan-calls-rsf-border-attack-a-declaration-of-war-by-ethiopia/",
+            "zeit": "26.12.",
+            "medien": [
+              "The Defense Post",
+              "Al Jazeera"
+            ]
+          },
+          {
+            "tag": "Diplomatie",
+            "titel": "UN-Sicherheitsrat plant für Montag eine Dringlichkeitssitzung zum Angriff aus Äthiopien auf den Sudan",
+            "warum": "Ägypten verurteilt eine „eklatante Verletzung“ der sudanesischen Souveränität. Äthiopien weist den Vorwurf zurück, die RSF zu unterstützen.",
+            "quelle": "Sudan Tribune",
+            "url": "https://sudantribune.com/article/322727",
+            "zeit": "25.12., 20:46",
+            "medien": [
+              "Sudan Tribune"
+            ]
+          },
+          {
+            "tag": "Blauer Nil",
+            "titel": "Drohne trifft Vertriebenenlager bei Ed Damazin: drei Tote, rund 50 Verletzte",
+            "warum": "Der Gouverneur macht die RSF verantwortlich und sagt, die Drohne sei von äthiopischem Gebiet gestartet. Im Lager leben Tausende neu Vertriebene.",
+            "quelle": "Sudan Tribune",
+            "url": "https://sudantribune.com/article/322729",
+            "zeit": "25.12.",
+            "medien": [
+              "Sudan Tribune"
+            ]
+          },
+          {
+            "tag": "Grenze",
+            "titel": "Sudan schließt den Grenzübergang Gallabat zu Äthiopien auf unbestimmte Zeit",
+            "warum": "Die wichtigste Landroute zwischen beiden Ländern ist damit dicht. Erst Stunden vor dem Angriff hatte Äthiopiens Regierungschef Abiy die RSF aufgefordert, sich von der Grenze zurückzuziehen.",
+            "quelle": "Sudan Tribune",
+            "url": "https://sudantribune.com/article/322720",
+            "zeit": "25.12., 12:47",
+            "medien": [
+              "Sudan Tribune",
+              "Al Jazeera",
+              "Reuters"
+            ]
+          }
+        ]
+      },
+      {
         "id": "taiwan",
         "kurz": "Taiwan",
         "name": "Taiwanstraße",
         "stufe": 1,
         "seit": "1949",
-        "lage": "China hat am Mittwoch zum zweiten Mal seit Juni einen „Rechtsdurchsetzungs“-Einsatz auf See östlich von Taiwan begonnen. Taiwans Küstenwache begleitet die Schiffe und spricht von Schikane in der Grauzone; am selben Tag zählte Taipeh 23 chinesische Militärflüge. Peking reagiert damit nach eigener Darstellung auf Grenzgespräche zwischen Japan und den Philippinen.",
+        "lage": "China zeigt mit Behördenschiffen immer mehr Präsenz: Laut einer Studie zählt Taiwan im Schnitt vier am Tag, siebenmal so viele wie im Vorjahr. Am Mittwoch begann der zweite „Rechtsdurchsetzungs“-Einsatz östlich der Insel seit Juni; Taiwans Küstenwache spricht von Schikane in der Grauzone. Peking reagiert nach eigener Darstellung auf Grenzgespräche zwischen Japan und den Philippinen.",
         "meldungen": [
+          {
+            "tag": "Taiwan",
+            "titel": "Studie: China schickt siebenmal so viele Behördenschiffe um Taiwan wie im Vorjahr",
+            "warum": "Im Schnitt zählt Taiwan inzwischen vier am Tag. Die Zahl der Marineschiffe blieb dagegen etwa gleich: Peking verlagert den Druck auf Küstenwache und Behörden.",
+            "quelle": "Taipei Times",
+            "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870110",
+            "zeit": "26.12.",
+            "medien": [
+              "Taipei Times"
+            ]
+          },
           {
             "tag": "Taiwan",
             "titel": "China beginnt zweiten „Rechtsdurchsetzungs“-Einsatz auf See östlich von Taiwan",
@@ -7824,18 +7835,6 @@
             "medien": [
               "Focus Taiwan"
             ]
-          },
-          {
-            "tag": "Taiwan",
-            "titel": "Taiwan: China übt mit über 100 Schiffen „Gebietsverweigerung“ im Westpazifik",
-            "warum": "Verteidigungsminister Koo nennt die Liaoning-Trägergruppe; die Manöver liegen vor dem APEC-Gipfel in Shenzhen und Taiwans Kommunalwahlen Ende November.",
-            "quelle": "ThePrint",
-            "url": "https://theprint.in/world/taiwan-says-china-is-conducting-area-denial-drills-in-western-pacific/3094717/",
-            "zeit": "10.11., 03:30",
-            "medien": [
-              "Reuters",
-              "ThePrint"
-            ]
           }
         ]
       },
@@ -7845,8 +7844,21 @@
         "name": "USA – Kuba",
         "stufe": 1,
         "seit": "Januar 2026 (US-Ölblockade)",
-        "lage": "Trump will „in den nächsten Wochen“ entscheiden, ob die USA militärisch gegen Kuba vorgehen; einen Angriff noch in diesem Jahr erwartet er offenbar nicht. Laut „Wall Street Journal“ reichen die Optionen von der Zerstörung kubanischer Waffen bis zur Tötung oder Festnahme der Führung, Rubio mahnt zur Vorsicht. Seit Januar gilt die US-Ölblockade, nahe Guantánamo übt das US-Militär. Am 24. Dezember wurde ein US-Kriegsschiff 12 km vor der Küste gefilmt; China fordert ein Ende der Drohungen, Russland warnt vor „voreiligen Schritten“.",
+        "lage": "Trump will „in den nächsten Wochen“ entscheiden, ob die USA militärisch gegen Kuba vorgehen; laut CNN laufen die Planungen intensiver. Mehr als ein Dutzend Tankflugzeuge wurden nach Florida verlegt, ein US-Kriegsschiff war am 24. Dezember 12 km vor der Küste zu sehen. Das US-Militär spricht von angekündigten Übungen. Seit Januar gilt die US-Ölblockade; Präsident Díaz-Canel droht Angreifern mit der „Hölle auf Erden“.",
         "meldungen": [
+          {
+            "tag": "Kuba",
+            "titel": "USA verlegen mehr als ein Dutzend Tankflugzeuge nach Florida – Planungen für Kuba laut CNN intensiver",
+            "warum": "Das US-Südkommando verweist auf angekündigte Übungen in der Karibik. Entschieden hat Trump nicht; Abgeordnete verlangen, dass der Kongress einem Einsatz zustimmt.",
+            "quelle": "Business Standard",
+            "url": "https://www.business-standard.com/world-news/us-bolsters-military-presence-near-cuba-as-trump-weighs-possible-action-126122700057_1.html",
+            "zeit": "27.12., 04:11",
+            "medien": [
+              "CNN",
+              "Business Standard",
+              "Washington Post"
+            ]
+          },
           {
             "tag": "Kuba",
             "titel": "US-Kriegsschiff 12 Kilometer vor Kubas Küste gefilmt – Trinidad und Tobago zieht seine Diplomaten ab",
@@ -7897,39 +7909,24 @@
               "Wall Street Journal",
               "Türkiye Today"
             ]
-          },
-          {
-            "tag": "Kuba",
-            "titel": "Plant Trump eine Invasion in Kuba? US-Militär bestätigt Landungsübungen, Demokraten wollen Mittel sperren",
-            "warum": "Rubio nennt einen Regimewechsel einen „Prozess“, der Jahre dauern könne. Mexiko lehnt eine Intervention ab und bietet Vermittlung an.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know",
-            "zeit": "23.12.",
-            "medien": [
-              "Al Jazeera",
-              "NPR"
-            ]
           }
         ]
       }
     ],
     "front": {
-      "stand": "26.12.",
-      "lage": "Die Weihnachts-Waffenruhe ist vorbei: Rund eine Stunde nach ihrem Ende trafen ballistische Raketen Kiew. An der Front war es auch während der Pause nicht ruhig, der ukrainische Generalstab zählte am ersten Weihnachtstag 101 russische Angriffe. Das ISW sah in seinem letzten Bericht vom 24.12. keinen russischen Geländegewinn; die nächste Feuerpause beginnt am 30. Dezember.",
+      "stand": "27.12.",
+      "lage": "Seit dem Ende der Weihnachts-Waffenruhe in der Nacht zu Samstag fliegt Russland wieder Luftangriffe, unter anderem auf Kiew, Odessa und Ternopil. An der Front war es auch während der Pause nicht ruhig, der ukrainische Generalstab zählte am ersten Weihnachtstag 101 russische Angriffe. Das ISW sah in seinem Bericht vom 24.12. keinen russischen Geländegewinn; ein neuerer Bericht war am Sonntagmorgen nicht zu finden.",
       "punkte": [
         {
           "tag": "Luftkrieg",
-          "titel": "Rund eine Stunde nach Ende der Weihnachts-Waffenruhe: Russland greift Kiew mit ballistischen Raketen an",
-          "warum": "Bürgermeister Klitschko meldet einen Treffer auf eine Infrastrukturanlage, im Kiewer Stadtgebiet fielen Strom und Wasser aus. Zu Opfern gab es zunächst keine Angaben; die nächste Pause beginnt am 30. Dezember um 22:01 Uhr.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
-          "zeit": "26.12.",
+          "titel": "Mindestens drei Tote nach Ende der Waffenruhe: Russland greift auch Odessa und Ternopil an",
+          "warum": "In Ternopil zerstörte eine Drohne ein Hochhaus teilweise. Kiew zählt mehr als 7.380 russische Verstöße während der 48 Stunden, Moskau 5.924 ukrainische.",
+          "quelle": "AFP",
+          "url": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604",
+          "zeit": "27.12., 03:09",
           "medien": [
-            "Al Jazeera",
             "AFP",
-            "Reuters",
-            "ZDFheute",
-            "Kyiv Independent"
+            "Malay Mail"
           ]
         },
         {
@@ -7997,6 +7994,20 @@
     },
     "diplomatie": [
       {
+        "tag": "OSZE",
+        "titel": "OSZE einigt sich in letzter Minute auf den Vorsitz bis 2030: Norwegen übernimmt 2027",
+        "warum": "Danach folgen Aserbaidschan, Österreich und Armenien. Endgültig ist der Beschluss, wenn bis 31. Dezember, 17 Uhr, kein Staat widerspricht; zuvor hatte Georgien blockiert.",
+        "quelle": "AP",
+        "url": "https://www.lanacion.com.ar/usa/european-security-body-breaks-leadership-stalemate-that-could-hamper-monitoring-in-ukraine-nid26122026/",
+        "zeit": "26.12.",
+        "medien": [
+          "AP",
+          "dpa",
+          "TASS",
+          "ZDFheute"
+        ]
+      },
+      {
         "tag": "Katar",
         "titel": "Katar beschwert sich beim UN-Sicherheitsrat über Irans Angriff auf den LNG-Tanker „Al Shamal“",
         "warum": "Doha spricht von einer Gefahr für die weltweite Energieversorgung und behält sich Maßnahmen nach dem Völkerrecht vor. Der Fall zeigt, dass am Golf neben Öl auch Flüssiggas betroffen ist.",
@@ -8045,18 +8056,6 @@
         "zeit": "25.12., 20:46",
         "medien": [
           "Sudan Tribune"
-        ]
-      },
-      {
-        "tag": "Irak",
-        "titel": "Iraks Premier Zaidi will das Militär im ganzen Land einsetzen und die Milizen binnen sechs Monaten entwaffnen",
-        "warum": "Drei Brigaden der irannahen Kataib Hisbollah hat er bereits aufgelöst. Teheran setzt Bagdad laut ISW mit Tankerangriffen unter Druck.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country",
-        "zeit": "25.12.",
-        "medien": [
-          "Al Jazeera",
-          "Arab News"
         ]
       }
     ],
@@ -8125,7 +8124,7 @@
       }
     ],
     "markt": {
-      "lage": "Brent schloss am Donnerstag bei 90,80 $, in der Woche ein Plus von rund 0,9 %; erst am Montag kann der Ölmarkt auf die neuen Tankermeldungen, die Rakete auf Riad, die Angriffe bei Ras Isa und die Drohnen auf Kuwait reagieren. TTF-Gas lag zuletzt bei knapp 65 €/MWh, Gold bei rund 3.646 $, Rheinmetall ging mit 824,30 € in die Pause.",
+      "lage": "Brent schloss am Donnerstag bei 90,80 $, in der Woche ein Plus von rund 0,9 %; erst am Montag kann der Ölmarkt auf die Toten in Riad, die Krise in Bagdad, die Tankermeldungen und Israels Schlag bei Beirut reagieren. TTF-Gas lag zuletzt bei knapp 65 €/MWh, Gold bei rund 3.646 $, Rheinmetall ging mit 824,30 € in die Pause.",
       "routen": [
         {
           "route": "Straße von Hormus",
@@ -8154,7 +8153,7 @@
         "konflikt": "Ukraine",
         "tote": "mind. 700 Zivilisten durch Fernschläge im Sept./Okt. 2026 (UN-HRMMU), 2.957 Jan.–Okt.",
         "vertriebene": "keine aktuelle UN-Zahl geprüft",
-        "zugang": "Waffenruhe beendet; nach dem Raketenangriff vom 26.12. Strom- und Wasserausfälle in Kiew"
+        "zugang": "Waffenruhe beendet; rund 3.000 Wohnhäuser in Kiew ohne Heizung (26.12.)"
       },
       {
         "konflikt": "Iran / Golf",
@@ -8195,44 +8194,44 @@
     ],
     "radar": [
       {
+        "ort": "Libanon / Israel",
+        "stufe": "hoch",
+        "warum": "Israel hat den Hisbollah-Generalstabschef südlich von Beirut angegriffen und stellt sich auf Vergeltung ein; das gefährdet die Waffenruhe vom Juni.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+        "zeit": "27.12."
+      },
+      {
         "ort": "Irak",
         "stufe": "hoch",
-        "warum": "Kataib Hisbollah fordert Anwohner auf, Abstand zur US-Botschaft in Bagdad zu halten, nachdem Mitglieder festgenommen wurden. Premier Zaidi will die Milizen binnen sechs Monaten entwaffnen.",
-        "quelle": "The National",
-        "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/",
-        "zeit": "26.12., 14:12"
+        "warum": "Nach der Drohung von Kataib Hisbollah rund um die US-Botschaft gilt höchste Alarmbereitschaft; ihr Drei-Tage-Ultimatum gegen Firmen im Umfeld von Premier Zaidi läuft noch.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know",
+        "zeit": "26.12."
       },
       {
         "ort": "Kuba",
         "stufe": "hoch",
-        "warum": "Trump will „in den nächsten Wochen“ über einen Militäreinsatz entscheiden; Havanna droht Angreifern mit der „Hölle auf Erden“.",
-        "quelle": "AFP",
-        "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/25/trump-to-decide-within-weeks-on-possible-military-action-against-cuba",
-        "zeit": "24.12., 22:28"
+        "warum": "Laut CNN werden die Planungen intensiver, mehr als ein Dutzend US-Tankflugzeuge stehen jetzt in Florida; Trump hat nicht entschieden.",
+        "quelle": "Business Standard",
+        "url": "https://www.business-standard.com/world-news/us-bolsters-military-presence-near-cuba-as-trump-weighs-possible-action-126122700057_1.html",
+        "zeit": "27.12., 04:11"
       },
       {
         "ort": "Rotes Meer / Golf von Aden",
         "stufe": "hoch",
-        "warum": "Ein Luftangriff traf ein Schiff im Houthi-Hafen Ras Isa, die Houthis machen Riad verantwortlich; Vergeltung gegen saudische Ölanlagen ist möglich.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
-        "zeit": "25.12."
+        "warum": "In Riad starben zwei Frauen durch Trümmer einer Houthi-Rakete; die Houthis kündigen weitere Angriffe an, die Koalition geht gegen Schiffe bei Ras Isa vor.",
+        "quelle": "AP",
+        "url": "https://www.click2houston.com/news/world/2026/12/26/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/",
+        "zeit": "26.12., 15:54"
       },
       {
-        "ort": "Finnland / Baltikum",
+        "ort": "Polen / Finnland / Ostsee",
         "stufe": "erhöht",
-        "warum": "Nach dem Abschuss eines wohl russischen Marschflugkörpers über Finnland fingen polnische Jets am Samstag ein russisches Aufklärungsflugzeug über der Ostsee ab.",
-        "quelle": "Kyiv Independent",
-        "url": "https://kyivindependent.com/polish-fighter-jets-intercept-russian-aircraft-over-baltic-sea/",
-        "zeit": "26.12., 18:04"
-      },
-      {
-        "ort": "Taiwanstraße",
-        "stufe": "erhöht",
-        "warum": "China führt seit Mittwoch einen „Rechtsdurchsetzungs“-Einsatz östlich von Taiwan durch, den zweiten seit Juni, und testet damit seinen Anspruch auf die Gewässer.",
-        "quelle": "The Defense Post",
-        "url": "https://thedefensepost.com/2026/12/25/china-stages-second-maritime-law-enforcement-operation-east-of-taiwan/",
-        "zeit": "25.12., 14:07"
+        "warum": "Eine russische Drohne stürzte am Samstag in Ostpolen ab, wohl ohne Absicht; am Mittwoch hatte Finnland einen wohl russischen Marschflugkörper abgeschossen.",
+        "quelle": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/ausland/polen-drohne-luftraum-ukraine-krieg-russland-100.html",
+        "zeit": "27.12., 02:31"
       },
       {
         "ort": "Äthiopien / Sudan",
@@ -8246,44 +8245,69 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, libanesisches Gesundheitsministerium, Houthi-Behörden laut AFP/Reuters, UN-Angaben zu Kuba laut Al Jazeera; UN News 7.12.; Stand 26.12.2026; Dabanga (Sudan, 21.12.), Al Jazeera (Jemen, Ukraine, 25./26.12.)"
   },
   "briefing": {
-    "stand": "26.12., 20:06 Uhr",
+    "stand": "27.12., 05:12 Uhr",
     "saetze": [
       {
+        "tag": "Libanon",
+        "text": "Israel hat südlich von Beirut Hisbollah-Generalstabschef Bilal Abu Issa angegriffen, so nah an der Hauptstadt wie seit der Waffenruhe vom Juni nicht. Ob er tot ist, ist unklar: Die Armee strich ihre erste Erfolgsmeldung wieder. Die Antwort der Hisbollah steht aus.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+      },
+      {
         "tag": "Golf",
-        "text": "Der Jemen-Krieg trifft Riad: Trümmer einer abgefangenen Houthi-Rakete töten zwei Frauen und verletzen 24 Menschen. Die Houthis melden ihrerseits ein totes Kind nach saudischen Luftangriffen auf Sanaa. Brent schloss am Donnerstag bei 90,80 $ und reagiert erst am Montag.",
+        "text": "Zwei Frauen sterben in Riad durch Trümmer einer Houthi-Rakete. In Bagdad gilt höchste Alarmstufe, weil eine irannahe Miliz rund um die US-Botschaft droht; ein Angriff war bis zum Morgen nicht gemeldet. Brent (zuletzt 90,80 $) reagiert erst zum Wochenstart.",
         "quelle": "AP",
         "url": "https://www.click2houston.com/news/world/2026/12/26/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/"
       },
       {
-        "tag": "Konflikte",
-        "text": "Der Irak versetzt alle Sicherheitskräfte in höchste Alarmbereitschaft, nachdem die irannahe Miliz Kataib Hisbollah rund um die US-Botschaft in Bagdad gedroht hat. Ihre Frist lief um 16 Uhr deutscher Zeit ab, bis 20 Uhr war kein Bericht über einen Angriff zu finden.",
-        "quelle": "Reuters",
-        "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-nationwide-security-forces-highest-alert-after-militia-threat"
-      },
-      {
         "tag": "Ukraine",
-        "text": "Selenskyj warnt vor einem neuen russischen Großangriff noch vor Neujahr. In Kiew sind nach den Raketen der vergangenen Nacht rund 3.000 Wohnhäuser ohne Heizung. Polnische Kampfjets fingen über der Ostsee ein russisches Aufklärungsflugzeug ab.",
-        "quelle": "Kyiv Post",
-        "url": "https://www.kyivpost.com/post/94031"
+        "text": "Selenskyj erwartet noch vor Neujahr einen russischen Großangriff. Seit Ende der Waffenruhe starben mindestens drei Menschen, in Kiew sind rund 3.000 Wohnhäuser ohne Heizung. In Ostpolen stürzte eine russische Drohne ab, laut Warschau wohl ohne Absicht.",
+        "quelle": "AFP",
+        "url": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604"
       },
       {
         "tag": "Politik",
-        "text": "China warnt vor „Chaos“ in den weltweiten Lieferketten, falls Trump das Chipgesetz unterschreibt. Bis Samstag, 20 Uhr, war keine Unterschrift gemeldet, die Frist läuft bis 1. Januar; Peking prüft laut Reuters ein Exportverbot für Seltene Erden.",
-        "quelle": "Axios",
-        "url": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths"
+        "text": "Trump will das Chipgesetz trotz Chinas Drohung unterschreiben, wann, lässt das Weiße Haus offen; die Frist läuft bis 1. Januar. Peking prüft Exportbeschränkungen für Seltene Erden, die auch deutsche Autobauer treffen würden.",
+        "quelle": "Reuters",
+        "url": "https://www.denvergazette.com/2026/12/26/trump-to-sign-china-ai-chip-crackdown-bill-despite-retaliation-threat/"
       },
       {
         "tag": "Märkte",
-        "text": "Die Börsen sind bis Montag zu: Der S&P 500 steht bei 7.431 Punkten, der Dax bei 26.306. Bei Coinbase stahlen Angreifer Firmengelder, Analysten schätzen über 80 Mio. $. Wichtigster Termin der neuen Woche ist das Fed-Protokoll am Mittwoch um 20 Uhr.",
+        "text": "Heute ist kein Handel, am Montag öffnen Frankfurt und New York wieder, London erst am Dienstag. Der Dax steht bei 26.306, der S&P 500 bei 7.431 Punkten. Wichtigster Termin der kurzen Woche ist das Fed-Protokoll am Mittwoch um 20 Uhr.",
         "quelle": "Reuters",
-        "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+        "url": "https://www.mvariety.com/business/business_news/wall-street-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year/article_814ded9b-396f-440a-99c2-3f06d8e97ffe.html"
       }
     ],
     "details": [
       {
+        "tag": "Libanon",
+        "titel": "Schlag gegen die Hisbollah-Führung: Israel greift den Generalstabschef nahe Beirut an, sein Schicksal ist offen",
+        "text": "Israels Luftwaffe hat am Samstagabend ein Wohnhaus in Dohat al-Hoss südlich von Beirut getroffen. Ziel war Bilal Abu Issa, der Generalstabschef der Hisbollah und laut „Times of Israel“ nach Generalsekretär Qassem ihr zweitwichtigster Mann. Ob er tot ist, war am Sonntagmorgen offen: Die Armee meldete zunächst seine Tötung, nahm das in einer korrigierten Fassung aber wieder heraus. Ein Militärvertreter sagte laut Reuters, es sei noch unklar. Libanesische Sicherheitskreise sprachen laut dpa von mindestens einem Toten.\n\nAbu Issa hatte das Amt vor gut einem Jahr übernommen, nachdem Israel seinen Vorgänger Tabatabai getötet hatte. Israel begründet den Angriff mit einer „unmittelbaren Bedrohung“ und wirft ihm vor, die Miliz militärisch wieder aufzubauen. Die USA wurden vorab informiert. Seit Juni gilt formal eine Waffenruhe, beide Seiten werfen sich Verstöße vor; so nah an Beirut schlug Israel seither nicht zu.\n\nDer Zeitpunkt ist heikel: Hisbollah-Anhänger blockieren seit Samstag wieder Straßen in Beirut, das Mandat der UN-Friedenstruppe endet am 31. Dezember, und zwischen den USA und Iran gibt es laut Teheran keine ernsthaften Gespräche. Vergeltung der Hisbollah oder Irans könnte den Krieg wieder ausweiten. Bleibt sie aus, spräche das eher dafür, dass die Miliz geschwächt ist.",
+        "wirkung": [
+          {
+            "markt": "Brent",
+            "richtung": "unsicher",
+            "warum": "Der Libanon fördert selbst kein Öl. Reagiert Iran direkt: Der Preis dürfte steigen. Bleibt es beim Schlagabtausch an der Grenze: Die Wirkung dürfte klein sein."
+          },
+          {
+            "markt": "Gold",
+            "richtung": "unsicher",
+            "warum": "Eine Eskalation würde die Nachfrage nach Sicherheit stützen; ohne sie bremsen die US-Renditen um 5 %."
+          },
+          {
+            "markt": "Israelische Börse und Schekel",
+            "richtung": "unsicher",
+            "warum": "Folgt Beschuss auf Nordisrael: Druck auf beide. Bleibt die Antwort aus: Anleger könnten die Schwächung der Hisbollah positiv werten."
+          }
+        ],
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+        "zeit": "27.12."
+      },
+      {
         "tag": "Golf",
         "titel": "Tote in Riad, vier Schiffe bei Ras Isa: Der Krieg zwischen Houthis und Saudi-Arabien verschärft sich",
-        "text": "Trümmer eines abgefangenen Marschflugkörpers haben am Samstag in Riad zwei Frauen getötet, eine Ägypterin und eine Syrerin. 24 Menschen wurden verletzt. Laut AP sind es die ersten gemeldeten Toten durch solche Angriffe in der Hauptstadt seit Oktober. Die Houthis geben an, zwei Kraftwerke in Riad und ein Radar in Chamis Muschait angegriffen zu haben, und kündigen weitere Angriffe an. Die Behörden sprechen von begrenzten Schäden an zivilen Gebäuden.\n\nDie saudi-geführte Koalition teilte am Nachmittag mit, sie sei gegen vier Schiffe vorgegangen, die Nachschub für die Houthis nach Ras Isa gebracht haben sollen. Einzelheiten nannte sie nicht. Am Freitag hatte ein Luftangriff dort ein Schiff getroffen. Frachtern, die ohne UN-Genehmigung jemenitische Häfen anlaufen, droht sie dasselbe an. In Taiz starben laut jemenitischer Regierung sieben Menschen, als eine Houthi-Drohne eine Schule mit Vertriebenen traf; 60 wurden verletzt. Der Houthi-Sender Al-Masirah meldete am Samstag saudische Luftangriffe auf Sanaa mit einem getöteten Kind und neun Verletzten; unabhängig geprüft ist das nicht.\n\nFür die Märkte zählt, ob saudische Energieanlagen oder Exporthäfen Schaden nehmen. Saudi-Arabien leitet Öl über die Ost-West-Pipeline ans Rote Meer, um die Straße von Hormus zu umgehen, und genau dieser Ausweichweg liegt in Reichweite der Houthis.",
+        "text": "Trümmer eines abgefangenen Marschflugkörpers haben am Samstag in Riad zwei Frauen getötet, eine Ägypterin und eine Syrerin. 24 Menschen wurden verletzt. Laut AP sind es die ersten gemeldeten Toten durch solche Angriffe in der Hauptstadt seit Oktober. Die Houthis geben an, zwei Kraftwerke in Riad und ein Radar in Chamis Muschait angegriffen zu haben, und kündigen weitere Angriffe an. Die Behörden sprechen von begrenzten Schäden an zivilen Gebäuden.\n\nDie saudi-geführte Koalition teilte am Nachmittag mit, sie sei gegen vier Schiffe vorgegangen, die Nachschub für die Houthis nach Ras Isa gebracht haben sollen. Einzelheiten nannte sie nicht. Am Freitag hatte ein Luftangriff dort ein Schiff getroffen. Frachtern, die ohne UN-Genehmigung jemenitische Häfen anlaufen, droht sie dasselbe an. In Taiz starben laut jemenitischer Regierung sieben Menschen, als eine Houthi-Drohne eine Schule mit Vertriebenen traf; 60 wurden verletzt. Der Houthi-Sender Al-Masirah meldete am Samstag saudische Luftangriffe auf Sanaa mit einem getöteten Kind und neun Verletzten; unabhängig geprüft ist das nicht.\n\nAuch am Golf selbst bleibt es gefährlich: Iran meldete am Freitag vier brennende Tanker nahe der Straße von Hormus, Belege gibt es nicht. Bestätigt ist ein Treffer auf einen Tanker vor dem saudischen Jubail. Für die Märkte zählt, ob saudische Energieanlagen oder Exporthäfen Schaden nehmen: Saudi-Arabien leitet Öl über die Ost-West-Pipeline ans Rote Meer, um Hormus zu umgehen, und genau dieser Ausweichweg liegt in Reichweite der Houthis. Gebremst wird der Preis von wachsenden US-Lagern und Trumps Absage an schnelle neue Angriffe auf Iran.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -8306,9 +8330,9 @@
         "zeit": "26.12., 15:54"
       },
       {
-        "tag": "Konflikte",
+        "tag": "Irak",
         "titel": "Bagdad: Höchste Alarmstufe nach der Drohung einer irannahen Miliz rund um die US-Botschaft",
-        "text": "Der Irak hat am Samstag alle Sicherheitskräfte und das Militär in höchste Alarmbereitschaft versetzt. Zuvor hatte Kataib Hisbollah Anwohner aufgefordert, ab 18 Uhr Ortszeit (16 Uhr deutscher Zeit) mindestens 250 Meter Abstand zur US-Botschaft in Bagdad zu halten. Die Anti-Terror-Einheit kündigte eine Antwort „mit eiserner Faust“ an. Bis 20 Uhr deutscher Zeit war kein Bericht über einen Angriff auf die Botschaft zu finden.\n\nAuslöser waren Razzien, bei denen laut Asharq Al-Awsat drei Kommandeure der Miliz festgenommen wurden. Die Gruppe soll geplant haben, die Hauptstadt mit rund 2.000 Fahrzeugen lahmzulegen, davon aber abgerückt sein. Sie droht auch dem Umfeld von Premier Ali al-Zaidi: Kunden einer Bank, die sie ihm zurechnet, sollen binnen drei Tagen ihr Geld abziehen, Beschäftigte seiner Firmen kündigen. Zaidi will die Milizen unter staatliche Kontrolle bringen und hatte Anfang Dezember drei Brigaden der Gruppe aufgelöst.\n\nDie Außenminister des Irak und Irans rufen zur Mäßigung auf. Heikel bleibt die Rolle der USA: Laut Axios bestätigte ein US-Vertreter, dass die USA hinter dem Drohnenangriff stehen, bei dem im Irak Angehörige der iranischen Revolutionsgarden starben. Reuters konnte das nicht überprüfen, das Pentagon äußert sich nicht. Ein Angriff auf die Botschaft könnte den Irak tiefer in den Krieg zwischen den USA und Iran ziehen.",
+        "text": "Der Irak hat am Samstag alle Sicherheitskräfte und das Militär in höchste Alarmbereitschaft versetzt. Zuvor hatte Kataib Hisbollah Anwohner aufgefordert, ab 18 Uhr Ortszeit (16 Uhr deutscher Zeit) mindestens 250 Meter Abstand zur US-Botschaft in Bagdad zu halten. Die Anti-Terror-Einheit kündigte eine Antwort „mit eiserner Faust“ an. Auch die Berichte der Nacht zu Sonntag nennen keinen Angriff auf die Botschaft.\n\nAuslöser waren Razzien, bei denen laut Asharq Al-Awsat drei Kommandeure der Miliz festgenommen wurden. Die Gruppe soll geplant haben, die Hauptstadt mit rund 2.000 Fahrzeugen lahmzulegen, davon aber abgerückt sein. Sie droht auch dem Umfeld von Premier Ali al-Zaidi: Kunden einer Bank, die sie ihm zurechnet, sollen binnen drei Tagen ihr Geld abziehen, Beschäftigte seiner Firmen kündigen. Zaidi will die Milizen unter staatliche Kontrolle bringen und hatte Anfang Dezember drei Brigaden der Gruppe aufgelöst.\n\nDie Außenminister des Irak und Irans rufen zur Mäßigung auf. Heikel bleibt die Rolle der USA: Laut Axios bestätigte ein US-Vertreter, dass die USA hinter dem Drohnenangriff stehen, bei dem im Irak Angehörige der iranischen Revolutionsgarden starben. Reuters konnte das nicht überprüfen, das Pentagon äußert sich nicht. Ein Angriff auf die Botschaft könnte den Irak tiefer in den Krieg zwischen den USA und Iran ziehen.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -8333,7 +8357,7 @@
       {
         "tag": "Ukraine",
         "titel": "Kiew friert, Selenskyj warnt vor dem nächsten Großangriff noch vor Neujahr",
-        "text": "Russland sammelt laut Präsident Selenskyj Raketen für einen weiteren Großangriff in den letzten Tagen des Jahres. Er beruft sich auf den Militärgeheimdienst HUR. In der Nacht zum Samstag habe Russland elf ballistische Raketen eingesetzt, ein Teil davon stamme aus Nordkorea. Der Ukraine fehlen Abfangraketen für das Patriot-System.\n\nUm 22:01 Uhr deutscher Zeit war am Freitag die 48-stündige Weihnachts-Waffenruhe ausgelaufen, rund eine Stunde später schlugen Raketen in Kiew ein. Ein 52-Jähriger starb, 13 Menschen wurden verletzt. Landesweit zählten die Behörden binnen eines Tages vier Tote und 25 Verletzte. Getroffen wurden Kraftwerke, Stromleitungen und eine Pumpstation für die Wasserversorgung. Rund 3.000 Wohnhäuser haben keine Heizung. Der Versorger DTEK brachte den Strom für 265.000 Haushalte zurück.\n\nEine durchgehende Feuerpause bis zum orthodoxen Weihnachtsfest nahm Putin laut Selenskyj nicht an. Zwei weitere Pausen sind geplant, ab 30. Dezember und ab 5. Januar, jeweils um 22:01 Uhr für 48 Stunden. Auf ein baldiges Kriegsende deutet wenig hin: Putin hält an seinen Gebietsforderungen fest und lässt 2027 286.000 Wehrpflichtige einziehen, 25.000 mehr als in diesem Jahr. Trump sagt, die Ukraine brauche Patriot-Raketen „dringend“, nennt aber weder Zahl noch Liefertermin.\n\nAuch an der Ostsee bleibt es angespannt: Polnische Kampfjets fingen am Samstag rund 140 km nördlich von Łeba ein russisches Aufklärungsflugzeug vom Typ Il-20 ab, das ohne Kennung und Flugplan unterwegs war. Den polnischen Luftraum verletzte es laut Verteidigungsminister Kosiniak-Kamysz nicht.",
+        "text": "Russland sammelt laut Präsident Selenskyj Raketen für einen weiteren Großangriff in den letzten Tagen des Jahres. Er beruft sich auf den Militärgeheimdienst HUR. In der Nacht zum Samstag habe Russland elf ballistische Raketen eingesetzt, ein Teil davon stamme aus Nordkorea. Der Ukraine fehlen Abfangraketen für das Patriot-System.\n\nUm 22:01 Uhr deutscher Zeit war am Freitag die 48-stündige Weihnachts-Waffenruhe ausgelaufen, rund eine Stunde später schlugen Raketen in Kiew ein. Ein 52-Jähriger starb, 13 Menschen wurden verletzt. Landesweit zählten die Behörden binnen eines Tages vier Tote und 25 Verletzte. Getroffen wurden Kraftwerke, Stromleitungen und eine Pumpstation für die Wasserversorgung. Rund 3.000 Wohnhäuser haben keine Heizung. Der Versorger DTEK brachte den Strom für 265.000 Haushalte zurück.\n\nEine durchgehende Feuerpause bis zum orthodoxen Weihnachtsfest nahm Putin laut Selenskyj nicht an. Zwei weitere Pausen sind geplant, ab 30. Dezember und ab 5. Januar, jeweils um 22:01 Uhr für 48 Stunden. Auf ein baldiges Kriegsende deutet wenig hin: Putin hält an seinen Gebietsforderungen fest und lässt 2027 286.000 Wehrpflichtige einziehen, 25.000 mehr als in diesem Jahr. Trump sagt, die Ukraine brauche Patriot-Raketen „dringend“, nennt aber weder Zahl noch Liefertermin.\n\nAuch an der NATO-Ostflanke bleibt es angespannt: Am Samstagabend flog eine russische Drohne rund 20 km weit nach Polen und stürzte südlich von Hrubieszów auf ein Feld. Verteidigungsminister Kosiniak-Kamysz geht davon aus, dass ukrainische Störsignale sie vom Kurs abbrachten; verletzt wurde niemand. Zuvor hatten polnische Jets über der Ostsee ein russisches Aufklärungsflugzeug abgefangen.",
         "wirkung": [
           {
             "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
@@ -8358,7 +8382,7 @@
       {
         "tag": "Politik",
         "titel": "China warnt vor „Chaos“: Trumps Unterschrift unter das Chipgesetz wird zum Test für den Handelsfrieden",
-        "text": "Chinas Handelsministerium hat den Ton am Freitag verschärft. Das US-Chipgesetz würde „schwere Störungen und Chaos“ in der weltweiten Produktion und in den Lieferketten auslösen, die USA müssten dafür „die volle Verantwortung“ tragen. Peking droht mit „entschlossenen Gegenmaßnahmen“. Laut Reuters prüft die Regierung weitreichende Exportbeschränkungen für Seltene Erden bis hin zu einem Verbot.\n\nDer Export Controls Modernization Act gibt dem Kongress mehr Mitsprache beim Export von Spitzenchips, verlangt von Firmen Schutz gegen Schmuggel und drängt Verbündete wie die Niederlande und Japan zu strengeren Regeln für Chipmaschinen. Beide Kammern haben ihn einstimmig verabschiedet. Trump sagte am Donnerstag, er werde unterschreiben, obwohl das Gesetz „viele Probleme“ verursachen könne. Bis Samstag, 20 Uhr, war keine Unterschrift gemeldet; die Frist läuft bis zum 1. Januar.\n\nErst am Mittwoch hatten beide Länder ihre Handelspause bis zum 10. Juli 2027 verlängert, Exportkontrollen deckt sie aber nicht ab. Für Europa steht viel auf dem Spiel: Auto- und Maschinenbauer brauchen chinesische Magnete, ASML verdient in China. DGB-Chefin Fahimi wirft der Bundesregierung zugleich vor, zu wenig gegen chinesische Dumpingprodukte zu tun.",
+        "text": "Chinas Handelsministerium hat den Ton am Freitag verschärft. Das US-Chipgesetz würde „schwere Störungen und Chaos“ in der weltweiten Produktion und in den Lieferketten auslösen, die USA müssten dafür „die volle Verantwortung“ tragen. Peking droht mit „entschlossenen Gegenmaßnahmen“. Laut Reuters prüft die Regierung weitreichende Exportbeschränkungen für Seltene Erden bis hin zu einem Verbot.\n\nDer Export Controls Modernization Act gibt dem Kongress mehr Mitsprache beim Export von Spitzenchips, verlangt von Firmen Schutz gegen Schmuggel und drängt Verbündete wie die Niederlande und Japan zu strengeren Regeln für Chipmaschinen. Beide Kammern haben ihn einstimmig verabschiedet. Trump sagte am Donnerstag, er werde unterschreiben, obwohl das Gesetz „viele Probleme“ verursachen könne. Wann, lässt das Weiße Haus offen; bis Sonntagmorgen war keine Unterschrift gemeldet, die Frist läuft bis zum 1. Januar.\n\nErst am Mittwoch hatten beide Länder ihre Handelspause bis zum 10. Juli 2027 verlängert, Exportkontrollen deckt sie aber nicht ab. Für Europa steht viel auf dem Spiel: Auto- und Maschinenbauer brauchen chinesische Magnete, ASML verdient in China. DGB-Chefin Fahimi wirft der Bundesregierung zugleich vor, zu wenig gegen chinesische Dumpingprodukte zu tun.",
         "wirkung": [
           {
             "markt": "Chipwerte (Nvidia, AMD, Broadcom)",
@@ -8386,39 +8410,9 @@
         "zeit": "25.12., 22:52"
       },
       {
-        "tag": "Energie",
-        "titel": "Tanker, Drohnen, ein bombardierter Hafen: Am Golf und im Roten Meer wächst das Risiko, während der Ölmarkt ruht",
-        "text": "Irans Revolutionsgarden meldeten am Freitag vier brennende Tanker, zwei östlich und zwei westlich der Straße von Hormus. Sie sollen auf Seeminen gelaufen sein. Schiffsnamen oder Belege gibt es nicht, die USA nannten frühere Minenberichte eine Lüge. Bestätigt ist dagegen ein anderer Fall: Laut der britischen Meldestelle UKMTO traf ein Geschoss einen Tanker 122 km nordöstlich des saudischen Jubail. Das Feuer ist gelöscht, die Besatzung unverletzt. Am Samstag sprach Iran erneut von drei brennenden Tankern; ob sich die Angaben überschneiden, ist unklar. Eine AFP-Auswertung vom 19. Dezember fand keine Belege für Minentreffer auf Handelsschiffe.\n\nIm Jemen traf ein Luftangriff ein Schiff im Treibstoffhafen Ras Isa. Houthi-Medien melden zwei Tote und zehn Verletzte und machen Saudi-Arabien verantwortlich; am Samstag meldete die saudi-geführte Koalition ein Vorgehen gegen vier Schiffe dort. Der Hafen stellte laut jemenitischen Medien den Betrieb ein. Katar beschwerte sich am Freitag bei den UN über einen iranischen Angriff auf den LNG-Tanker „Al Shamal“. Der Irak schickte am Samstag eine hochrangige Delegation nach Teheran, weil in den vergangenen Tagen mehr als zehn Tanker vor seiner Küste angegriffen wurden; Bagdad beziffert den Schaden auf über 700 Mio. $. Für den Irak ist das heikel, weil er vom Ölexport über Basra lebt.\n\nEine schnelle Entspannung ist nicht in Sicht: Irans Außenminister Araghchi sagte der russischen Agentur Tass, es gebe derzeit keine ernsthaften Gespräche mit den USA über eine Waffenruhe. Brent schloss am Donnerstag bei 90,80 $, gehandelt wird erst am Montag wieder. Gebremst wird der Preis von wachsenden US-Lagern und Trumps Absage an schnelle neue Angriffe auf Iran. Bei Gas hält viel LNG den Preis unten: TTF lag zuletzt bei knapp 65 €/MWh, obwohl die EU-Speicher nur zu rund 55 % gefüllt sind und ab 1. Januar russisches LNG aus Langfristverträgen entfällt.",
-        "wirkung": [
-          {
-            "markt": "Brent",
-            "richtung": "unsicher",
-            "warum": "Bestätigen sich weitere Treffer oder schlagen die Houthis gegen saudische Anlagen zurück: Der Preis steigt am Montag. Läuft die Verladung weiter: Die Risikoprämie schrumpft."
-          },
-          {
-            "markt": "Tankerfracht & Versicherung",
-            "richtung": "steigt",
-            "warum": "Die Angriffe treffen inzwischen auch Schiffe weit westlich der Meerenge und Häfen am Roten Meer; das erhöht die Prämien für die ganze Region."
-          },
-          {
-            "markt": "TTF-Gas",
-            "richtung": "unsicher",
-            "warum": "Bleibt es mild: weiter niedrige Preise. Eine Kältewelle träfe auf ungewöhnlich leere Speicher."
-          },
-          {
-            "markt": "Gold",
-            "richtung": "unsicher",
-            "warum": "Weitet sich der Konflikt aus: Nachfrage nach Sicherheit. Bleiben US-Renditen um 5 %: Gegenwind für das zinslose Metall."
-          }
-        ],
-        "quelle": "Business Standard",
-        "url": "https://www.business-standard.com/amp/world-news/iran-reports-4-tanker-explosions-near-strait-of-hormuz-blames-naval-mines-126122600041_1.html",
-        "zeit": "26.12., 03:08"
-      },
-      {
         "tag": "Märkte",
         "titel": "Bis Montag geschlossen: Was sich über die Feiertage aufstaut",
-        "text": "New York schloss am Donnerstag vor Weihnachten im Plus: Der S&P 500 stieg um 0,71 % auf 7.431 Punkte, der Dow um 0,86 % auf 50.539. Der Dax ging am Mittwoch mit 26.306 Punkten in die Pause. In Asien gaben die Kurse am Freitag nach, der Nikkei um 0,6 %, Shanghai um 0,7 %. Bitcoin wird durchgehend gehandelt und schloss am Freitag bei 49.856 $, dem höchsten Stand seit dem 9. Dezember; am Samstagmorgen gab er auf rund 49.040 $ nach. Die Kryptobörse Coinbase bestätigte am Freitag, dass Angreifer über einen Softwarefehler Firmengelder gestohlen haben. Analysten schätzen 80 bis 86 Mio. $, Coinbase nennt keine Summe und sagt, Kundengelder seien sicher.\n\nFrankfurt und New York öffnen am Montag wieder, London erst am Dienstag. Bis dahin können Trumps Unterschrift, Chinas Antwort und die Lage am Golf die Stimmung drehen. Solche Nachrichten zeigen sich dann oft als Kurslücke zur Eröffnung, zumal zwischen den Jahren wenig gehandelt wird.\n\nDie Woche ist kurz: Am Mittwoch folgen die spanischen Verbraucherpreise (9 Uhr), der Chicagoer Einkaufsmanagerindex (15:45 Uhr, Prognose 56,1) und das Fed-Protokoll (20 Uhr), am Donnerstag Chinas Einkaufsmanagerindizes. Silvester bleibt Frankfurt geschlossen.",
+        "text": "New York schloss am Donnerstag vor Weihnachten im Plus: Der S&P 500 stieg um 0,71 % auf 7.431 Punkte, der Dow um 0,86 % auf 50.539. Der Dax ging am Mittwoch mit 26.306 Punkten in die Pause. In Asien gaben die Kurse am Freitag nach, der Nikkei um 0,6 %, Shanghai um 0,7 %. Bitcoin wird durchgehend gehandelt und schloss am Freitag bei 49.856 $, dem höchsten Stand seit dem 9. Dezember; am Samstagmorgen gab er auf rund 49.040 $ nach. Die Kryptobörse Coinbase bestätigte am Freitag, dass Angreifer über einen Softwarefehler Firmengelder gestohlen haben. Analysten schätzen 80 bis 86 Mio. $, Coinbase nennt keine Summe und sagt, Kundengelder seien sicher.\n\nFrankfurt und New York öffnen am Montag wieder, London erst am Dienstag. Bis dahin können Trumps Unterschrift, Chinas Antwort und die Lage im Nahen Osten die Stimmung drehen. Solche Nachrichten zeigen sich dann oft als Kurslücke zur Eröffnung, zumal zwischen den Jahren wenig gehandelt wird.\n\nDie Woche ist kurz: Am Mittwoch folgen die spanischen Verbraucherpreise (9 Uhr), der Chicagoer Einkaufsmanagerindex (15:45 Uhr, Prognose 56,1) und das Fed-Protokoll (20 Uhr), am Donnerstag Chinas Einkaufsmanagerindizes. In Frankfurt ist der Mittwoch der letzte Handelstag des Jahres, Schluss ist schon um 14 Uhr, also vor dem Fed-Protokoll.",
         "wirkung": [
           {
             "markt": "DAX",
@@ -8448,39 +8442,44 @@
     ],
     "begriffe": [
       {
-        "begriff": "Ballistische Rakete und Marschflugkörper",
-        "erklaerung": "Eine ballistische Rakete wird steil beschleunigt und fällt dann mit sehr hoher Geschwindigkeit auf ihr Ziel; abfangen können sie nur wenige Systeme wie Patriot. Ein Marschflugkörper fliegt tief und langsamer wie ein unbemanntes Flugzeug und ist leichter abzuschießen."
+        "begriff": "Enthauptungsschlag",
+        "erklaerung": "Gezielter Angriff auf die Führung eines Gegners, um ihn handlungsunfähig zu machen. Studien zeigen gemischte Ergebnisse: Organisationen mit festen Strukturen wie die Hisbollah ersetzen getötete Kommandeure oft wieder."
       },
       {
-        "begriff": "Seltene Erden",
-        "erklaerung": "Gruppe von 17 Metallen, die etwa für starke Magnete in E-Motoren, Windrädern und Waffen gebraucht werden. Selten sind weniger die Vorkommen als die Verarbeitung, die zum größten Teil in China stattfindet."
+        "begriff": "Waffenruhe und Waffenstillstand",
+        "erklaerung": "Eine Waffenruhe ist eine meist befristete oder örtlich begrenzte Kampfpause. Ein Waffenstillstand wird förmlich vereinbart und soll die Kämpfe insgesamt beenden; Frieden im rechtlichen Sinn ist auch er noch nicht."
       },
       {
-        "begriff": "Extraterritoriale Exportkontrolle",
-        "erklaerung": "Ein Staat beansprucht, auch Ausfuhren aus anderen Ländern zu regeln, etwa weil in einer niederländischen Maschine US-Technik steckt. Deshalb trifft das US-Chipgesetz auch ASML."
-      },
-      {
-        "begriff": "Kurslücke (Gap)",
-        "erklaerung": "Eine Aktie eröffnet deutlich höher oder tiefer, als sie zuletzt geschlossen hat, weil in der Pause wichtige Nachrichten kamen. Nach langen Feiertagen ist das Risiko dafür größer."
-      },
-      {
-        "begriff": "Geopolitische Risikoprämie",
-        "erklaerung": "Aufschlag im Ölpreis für mögliche Lieferausfälle. Sie steigt mit Angriffen auf Tanker oder Häfen und fällt schnell, wenn eine Eskalation ausbleibt, auch ohne dass sich das Angebot ändert."
+        "begriff": "Elektronische Kampfführung",
+        "erklaerung": "Stören oder Täuschen von Funk- und Satellitensignalen, etwa GPS. Drohnen verlieren dadurch die Orientierung und können in Nachbarländer abdriften, wie es Polen nun vermutet."
       },
       {
         "begriff": "Volksmobilisierungskräfte (PMF)",
         "erklaerung": "Dachverband überwiegend schiitischer Milizen im Irak, formal Teil der Sicherheitskräfte. Einige Gruppen wie Kataib Hisbollah stehen Iran nahe und folgen der Regierung in Bagdad nur bedingt."
       },
       {
-        "begriff": "Fed-Protokoll (Minutes)",
-        "erklaerung": "Zusammenfassung der Zinssitzung, die drei Wochen später erscheint. Sie zeigt, wie viele Mitglieder welche Argumente vertraten, und kann so Zinserwartungen verschieben."
+        "begriff": "10-Tage-Frist des US-Präsidenten",
+        "erklaerung": "Legt der Kongress ein Gesetz vor, hat der Präsident zehn Tage (Sonntage zählen nicht) für Unterschrift oder Veto. Tut er nichts, gilt es ohne Unterschrift, außer der Kongress hat sich vertagt und verhindert so die Rückgabe („Pocket Veto“)."
       },
       {
-        "begriff": "Kundenkonzentration",
-        "erklaerung": "Anteil des Umsatzes, der von wenigen Großkunden kommt. Je höher er ist, desto stärker trifft es ein Unternehmen, wenn einer davon Aufträge kürzt; bei Nvidia gilt das als zentrales Risiko."
+        "begriff": "Seltene Erden",
+        "erklaerung": "Gruppe von 17 Metallen, die etwa für starke Magnete in E-Motoren, Windrädern und Waffen gebraucht werden. Selten sind weniger die Vorkommen als die Verarbeitung, die zum größten Teil in China stattfindet."
+      },
+      {
+        "begriff": "Kurslücke (Gap)",
+        "erklaerung": "Eine Aktie eröffnet deutlich höher oder tiefer, als sie zuletzt geschlossen hat, weil in der Pause wichtige Nachrichten kamen. Nach langen Feiertagen ist das Risiko dafür größer."
+      },
+      {
+        "begriff": "Fed-Protokoll (Minutes)",
+        "erklaerung": "Zusammenfassung der Zinssitzung, die drei Wochen später erscheint. Sie zeigt, wie viele Mitglieder welche Argumente vertraten, und kann so Zinserwartungen verschieben."
       }
     ],
     "literatur": [
+      {
+        "titel": "Hezbollah: A Short History",
+        "autor": "Augustus Richard Norton, 2007 (Princeton University Press)",
+        "warum": "Kompakte Einführung, wie die Hisbollah zugleich Miliz, Partei und soziale Bewegung wurde und warum der libanesische Staat sie kaum entwaffnen kann."
+      },
       {
         "titel": "Chip War: The Fight for the World’s Most Critical Technology",
         "autor": "Chris Miller, 2022",
@@ -8499,11 +8498,6 @@
         "warum": "Primärquelle für Erklärungen und Protokolle der Fed; hier erscheint das Protokoll vom 8./9. Dezember."
       },
       {
-        "titel": "The Causes of War",
-        "autor": "Geoffrey Blainey, 1973",
-        "warum": "Klassiker zur Frage, warum Kriege beginnen und enden; hilft zu verstehen, wann Waffenruhen halten."
-      },
-      {
         "titel": "The Prize: The Epic Quest for Oil, Money, and Power",
         "autor": "Daniel Yergin, 1991",
         "warum": "Standardwerk zur Geschichte des Öls; erklärt, warum die Seewege am Golf seit Jahrzehnten Weltpolitik machen."
@@ -8511,9 +8505,9 @@
     ]
   },
   "energie": {
-    "stand": "26.12. 20:06",
+    "stand": "27.12. 05:12",
     "oel": {
-      "lage": "Brent schloss am Donnerstag bei 90,80 $ (+0,2 %), WTI bei 80,93 $; gehandelt wird erst am Montag wieder. Bis dahin stauen sich neue Risiken: Iran meldet immer neue brennende Tanker, in Bagdad droht eine irannahe Miliz im Umfeld der US-Botschaft, vor Jubail traf ein Geschoss ein Schiff, der Irak beziffert den Schaden durch Drohnen auf Tanker auf mehr als 700 Mio. $, und die Houthis wollen in Riad zwei Kraftwerke getroffen haben.",
+      "lage": "Brent schloss am Donnerstag bei 90,80 $ (+0,2 %), WTI bei 80,93 $; gehandelt wird erst wieder zum Wochenstart. Bis dahin stauen sich Risiken: Tote in Riad und nach Houthi-Angaben zwei getroffene Kraftwerke, die Krise in Bagdad, von Iran gemeldete Tankerbrände und Israels Schlag gegen die Hisbollah; der Irak beziffert den Schaden durch Drohnen auf Tanker auf mehr als 700 Mio. $.",
       "foerderung": [
         {
           "land": "USA",
@@ -8676,7 +8670,7 @@
       "quelle": "Ember, Umweltbundesamt"
     },
     "routen": {
-      "stand": "26.12.",
+      "stand": "27.12.",
       "quelle": "EIA (Normalwerte H1 2025), Kpler, IMF PortWatch",
       "liste": [
         {
@@ -8784,7 +8778,7 @@
     "termine": [
       {
         "datum": "28.12.",
-        "was": "Ölhandel startet nach der Weihnachtspause; erste Reaktion auf die Tankermeldungen vom 25. Dezember"
+        "was": "Ölhandel startet nach der Weihnachtspause; erste Reaktion auf Riad, Bagdad und Beirut"
       },
       {
         "datum": "30.12.",
@@ -8838,6 +8832,19 @@
       },
       {
         "tag": "LNG",
+        "titel": "Katar kauft US-Flüssiggas: rund 7 Mio. t im Jahr von Cheniere und Woodside, teils erst ab 2031",
+        "warum": "Katars Ausfuhr liegt nur noch bei etwa der Hälfte der Vorkriegsmenge. Iranische Raketen beschädigten im März zwei von 14 Anlagen, die Reparatur kann drei bis fünf Jahre dauern.",
+        "quelle": "Arab Times",
+        "url": "https://www.arabtimesonline.com/news/qatar-turns-to-us-gas-as-iran-conflict-disrupts-lng-exports/",
+        "zeit": "26.12., 07:32",
+        "medien": [
+          "New York Times",
+          "Arab Times",
+          "Iran International"
+        ]
+      },
+      {
+        "tag": "LNG",
         "titel": "Katar beschwert sich beim UN-Sicherheitsrat über Irans Angriff auf den LNG-Tanker „Al Shamal“",
         "warum": "Doha spricht von einer Gefahr für die weltweite Energieversorgung und behält sich Maßnahmen nach dem Völkerrecht vor. Der Fall zeigt, dass am Golf neben Öl auch Flüssiggas betroffen ist.",
         "quelle": "The Peninsula",
@@ -8887,18 +8894,6 @@
           "Middle East Eye",
           "Türkiye Today",
           "TASS"
-        ]
-      },
-      {
-        "tag": "Gas",
-        "titel": "LNG-Importe Europas steuern auf einen Rekord zu: fast 13 Mio. t im Dezember, 30 % mehr als vor einem Jahr",
-        "warum": "Der Gaspreis liegt rund 36 % unter dem Hoch vom 30. Oktober, aber 2,4-mal so hoch wie vor einem Jahr. Die EU-Speicher waren am 22. Dezember nur zu 54,95 % voll.",
-        "quelle": "IntelliNews",
-        "url": "https://www.intellinews.com/european-gas-falls-for-a-sixth-week-as-us-lng-pours-in-intellinews-lambda/",
-        "zeit": "24.12.",
-        "medien": [
-          "IntelliNews",
-          "Bloomberg"
         ]
       }
     ]
