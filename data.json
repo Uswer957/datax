@@ -1,7 +1,20 @@
 {
-  "aktualisiert": "29.12.2026, 09:06 Uhr",
+  "aktualisiert": "29.12.2026, 12:06 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Börse",
+        "titel": "Dax startet auf dem höchsten Stand seit November, gibt die Gewinne bis Mittag aber wieder ab",
+        "warum": "Zum Start stand er bei 26.523 Punkten (+0,3 %), mittags bei rund 26.450. Zum Rekord von gut 27.000 Punkten fehlen rund 2 %, gehandelt wird 2026 nur noch bis Mittwoch, 14 Uhr.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/aktien-frankfurt-eroeffnung-jahresendally-laeuft-weiter-12253340",
+        "zeit": "29.12., 09:26",
+        "medien": [
+          "dpa-AFX",
+          "Onvista",
+          "Finanzen.net"
+        ]
+      },
       {
         "tag": "Börsen",
         "titel": "Wall Street holt fast alles auf: S&P 500 schließt nur 0,2 % im Minus bei 7.419 Punkten",
@@ -16,18 +29,6 @@
         ]
       },
       {
-        "tag": "Börsen",
-        "titel": "Asiens Börsen erholen sich: Kospi +1,3 %, Nikkei +0,7 %, Hang Seng +0,7 %",
-        "warum": "Die Sorge vor einer Eskalation um Kuba lässt nach, Chipwerte ziehen an. Am Montag hatte der Kospi noch 2 % verloren.",
-        "quelle": "Kaohoon International",
-        "url": "https://www.kaohooninternational.com/markets/597358",
-        "zeit": "29.12., 03:26",
-        "medien": [
-          "Kaohoon International",
-          "CNBC TV18"
-        ]
-      },
-      {
         "tag": "Kuba",
         "titel": "UN-Sicherheitsrat berät heute um 16 Uhr in einer Dringlichkeitssitzung über den US-Angriff auf Kuba",
         "warum": "Beantragt haben sie Russland und China. Einen Beschluss gegen die USA kann Washington mit seinem Veto verhindern, die Sitzung zeigt aber, wer den Angriff stützt.",
@@ -36,6 +37,30 @@
         "zeit": "28.12.",
         "medien": [
           "TASS"
+        ]
+      },
+      {
+        "tag": "Gas",
+        "titel": "Europäischer Gaspreis steigt weiter: TTF am Morgen bei 68,25 € je Megawattstunde",
+        "warum": "Am Montag waren es gut 66 €. Für die nächsten Tage ist es kälter vorhergesagt, und ab 1. Januar entfällt russisches LNG auch aus Langfristverträgen.",
+        "quelle": "ANSA",
+        "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/il-gas-sale-sopra-quota-68-euro-sulla-piazza-ttf-di-amsterdam_f202307b-613d-4393-a43e-7c2d91a27f63.html",
+        "zeit": "29.12., 08:04",
+        "medien": [
+          "ANSA",
+          "La Gazzetta del Mezzogiorno"
+        ]
+      },
+      {
+        "tag": "Unternehmen",
+        "titel": "US-Behörde weitet Untersuchung zu Tesla-Türgriffen auf 3,7 Mio. Fahrzeuge aus",
+        "warum": "Betroffen sind Model S, X, 3, Y und Cybertruck. Der NHTSA liegen 34 Beschwerden vor, 29 davon über eingeschlossene Insassen. Die neue Prüfstufe kann in einen Rückruf münden.",
+        "quelle": "Reuters",
+        "url": "https://kelo.com/2026/12/29/us-regulator-expands-tesla-door-handle-probe-to-3-7-million-vehicles/",
+        "zeit": "29.12.",
+        "medien": [
+          "Reuters",
+          "Invezz"
         ]
       },
       {
@@ -74,31 +99,6 @@
         "medien": [
           "Quartz",
           "Handelsblatt"
-        ]
-      },
-      {
-        "tag": "Unternehmen",
-        "titel": "US-Konzerne stellen 64 der 100 wertvollsten Börsenfirmen, SAP fällt auf Rang 71",
-        "warum": "Laut EY führt Apple mit rund 5,0 Bio. $ vor Alphabet und Microsoft; Nvidia verlor 25 % und liegt auf Rang 4. Aus Europa kommen nur noch 16 der Top 100, Ende 2007 waren es 46.",
-        "quelle": "dpa",
-        "url": "https://www.handelsblatt.com/politik/deutschland/ey-auswertung-ki-boom-festigt-us-dominanz-bei-den-wertvollsten-konzernen/100280755.html",
-        "zeit": "29.12., 05:01",
-        "medien": [
-          "dpa",
-          "Handelsblatt",
-          "ZDFheute"
-        ]
-      },
-      {
-        "tag": "Gas",
-        "titel": "Europäischer Gaspreis steigt um 3,8 % auf über 66 € je Megawattstunde",
-        "warum": "Für die nächsten Tage ist kälteres Wetter vorhergesagt. Bei nur gut halb vollen EU-Speichern bleibt Europa anfällig für Preissprünge.",
-        "quelle": "ANSA",
-        "url": "https://ansa.it/sito/notizie/economia/2026/12/28/prezzo-del-gas-oltre-66-euro-con-temperature-piu-fredde-nei_0b43ab61-fdf7-4a04-915d-dff9c2ffec87.html",
-        "zeit": "28.12., 15:41",
-        "medien": [
-          "ANSA",
-          "Bloomberg"
         ]
       }
     ],
@@ -767,7 +767,7 @@
       ]
     },
     "deals": {
-      "stand": "Stand 29.12., 05:19 Uhr",
+      "stand": "Stand 29.12., 12:06 Uhr",
       "deals": [
         {
           "art": "Beteiligung",
@@ -908,12 +908,12 @@
         {
           "art": "Übernahme",
           "status": "angekuendigt",
-          "datum": "21.12.",
+          "datum": "28.12.",
           "kaeufer": "Unicredit",
           "ziel": "Commerzbank",
           "volumen": "rund 35 Mrd. € (Bewertung der Commerzbank)",
-          "konditionen": "Unicredit hält knapp 50 % und hat alle Genehmigungen; Orlopp und drei weitere Vorstände bieten Aufhebungsverträge an, Unicredit verzichtet auf das Misstrauensvotum. Hauptversammlung am 4. Februar, danach wird eine Fusion mit der HVB erwartet.",
-          "wirkung": "Commerzbank stieg am Dienstagmorgen um 0,6 %, Unicredit um 1,7 %; der geordnete Übergang senkt das Risiko eines langen Machtkampfs.",
+          "konditionen": "Unicredit hält knapp 50 % und will auf der Hauptversammlung am 4. Februar neun von zehn Vertretern der Anteilseigner im Aufsichtsrat austauschen; Orcel soll den Vorsitz übernehmen. Der Aufsichtsrat hält das für überhastet und verweist auf die reguläre Hauptversammlung am 19. Mai. Vier Vorstände, darunter Chefin Orlopp, wollen gehen.",
+          "wirkung": "Commerzbank stieg am Dienstag um rund 0,7 %. Verhindern kann der Aufsichtsrat den Umbau kaum, die Abstimmung gilt als Formsache.",
           "aktien": [
             {
               "name": "Commerzbank",
@@ -921,7 +921,7 @@
             }
           ],
           "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html"
+          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/uebernahme-commerzbank-aufsichtsraete-wehren-sich-gegen-abwahl/100280677.html"
         },
         {
           "art": "Vertrag",
@@ -1093,6 +1093,20 @@
     ],
     "usa": [
       {
+        "tag": "Kuba",
+        "titel": "US-Beamte: Keine Anzeichen, dass Kuba die USA mit Drohnen angreifen könnte",
+        "warum": "Das sagten zwei Beamte Reuters. CNN berichtet Ähnliches: Kubas Drohnen seien einfach gebaut und keine unmittelbare Gefahr. Trump hatte den Angriff genau damit begründet.",
+        "quelle": "i24NEWS",
+        "url": "https://www.i24news.tv/en/news/international/americas/artc-trump-under-pressure-to-justify-cuba-strikes-as-us-officials-cast-doubt-on-drone-threat",
+        "zeit": "29.12., 07:06",
+        "medien": [
+          "i24NEWS",
+          "Reuters",
+          "CNN",
+          "TASS"
+        ]
+      },
+      {
         "tag": "Senat",
         "titel": "Kuba-Angriff: Senator Coons lädt Außenminister Rubio für den 27. Januar zur Anhörung",
         "warum": "Coons übernimmt mit dem neuen Kongress den Vorsitz im Auswärtigen Ausschuss. Er sieht für den Angriff keine rechtliche Grundlage und will auch zum Iran-Krieg fragen. Eine Zusage Rubios war zunächst nicht bestätigt.",
@@ -1145,22 +1159,21 @@
           "The Advocate",
           "The Gateway Pundit"
         ]
-      },
-      {
-        "tag": "Handel",
-        "titel": "Trump erklärt Chinas geplanten Rekordauftrag für US-Agrargüter für „tot“",
-        "warum": "Er gibt dem Chipgesetz die Schuld. Belege, dass Peking bestehende Bestellungen storniert hat, gibt es nicht; China hatte mindestens 25 Mio. t Sojabohnen für dieses Erntejahr zugesagt.",
-        "quelle": "Investing.com",
-        "url": "https://in.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5773211",
-        "zeit": "28.12.",
-        "medien": [
-          "Investing.com",
-          "AOL",
-          "Newswav"
-        ]
       }
     ],
     "deutschland": [
+      {
+        "tag": "Bundestag",
+        "titel": "SPD will die geheime Kanzlerwahl im Bundestag abschaffen",
+        "warum": "Fraktionsmanager Wiese fordert eine offene oder namentliche Abstimmung. Anlass ist auch Sachsen-Anhalt, wo unklar ist, woher die zusätzlichen Stimmen für AfD-Ministerpräsident Siegmund kamen. Eine Änderung der Geschäftsordnung würde laut Wiese reichen.",
+        "quelle": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/deutschland/spd-geheime-kanzlerwahl-abschaffen-100.html",
+        "zeit": "29.12., 08:46",
+        "medien": [
+          "ZDFheute",
+          "Nordkurier"
+        ]
+      },
       {
         "tag": "Umfrage",
         "titel": "Umfrage: 48 % rechnen damit, dass Merz Ende 2027 nicht mehr Kanzler ist",
@@ -1171,6 +1184,19 @@
         "medien": [
           "dpa",
           "Handelsblatt"
+        ]
+      },
+      {
+        "tag": "Bundespräsident",
+        "titel": "BSW schlägt Ex-Generalinspekteur Harald Kujat als Bundespräsidenten vor",
+        "warum": "Gewählt wird am 30. Januar. Für die Union tritt Ilse Aigner an, für die AfD Thomas Berthold, für die Linke Seda Basay-Yildiz. Kujat ist wegen seiner Nähe zu russischen Positionen umstritten.",
+        "quelle": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/deutschland/bsw-bundespraesident-wahl-kandidat-kujat-100.html",
+        "zeit": "29.12., 11:50",
+        "medien": [
+          "ZDFheute",
+          "nd",
+          "Junge Freiheit"
         ]
       },
       {
@@ -1197,32 +1223,6 @@
           "dpa",
           "Stuttgarter Zeitung",
           "Tagesspiegel"
-        ]
-      },
-      {
-        "tag": "Arbeit",
-        "titel": "Mindestlohn steigt am 1. Januar von 13,90 auf 14,60 €",
-        "warum": "Arbeitsminister Schweitzer erwartet davon Impulse für die Wirtschaft. Über die Höhe für 2028 und 2029 berät die Mindestlohnkommission im Juni 2027.",
-        "quelle": "dpa",
-        "url": "https://www.tagesspiegel.de/wirtschaft/dpa-lohnuntergrenze-mindestlohn-steigt-minister-erwartet-impulse-16461155.html",
-        "zeit": "29.12., 08:43",
-        "medien": [
-          "dpa",
-          "Tagesspiegel",
-          "ZDFheute"
-        ]
-      },
-      {
-        "tag": "Rüstung",
-        "titel": "Deutsche Rüstungsexporte erreichen mit 20,7 Mrd. € einen Rekord",
-        "warum": "Der alte Höchstwert lag 2024 bei 13,4 Mrd. €. Größter Empfänger ist die Ukraine mit 6,2 Mrd. €; Israel steht mit 976 Mio. € wieder unter den ersten zehn. Die Zahlen sind vorläufig (Stand 3. Dezember).",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/politik/deutschland/waffenlieferungen-deutsche-ruestungsexporte-erreichen-rekordwert/100280498.html",
-        "zeit": "28.12., 04:00",
-        "medien": [
-          "Handelsblatt",
-          "dpa",
-          "ZDFheute"
         ]
       }
     ],
@@ -4294,6 +4294,31 @@
       "lage": "London handelt heute nach dem langen Wochenende wieder, Asien startete freundlich. China droht wegen des Chipgesetzes mit Gegenmaßnahmen, bleibt aber vage. Am Mittwoch folgt das Fed-Protokoll, Frankfurt schließt dann schon um 14 Uhr.",
       "meldungen": [
         {
+          "tag": "Unternehmen",
+          "titel": "US-Konzerne stellen 64 der 100 wertvollsten Börsenfirmen, SAP fällt auf Rang 71",
+          "warum": "Laut EY führt Apple mit rund 5,0 Bio. $ vor Alphabet und Microsoft; Nvidia verlor 25 % und liegt auf Rang 4. Aus Europa kommen nur noch 16 der Top 100, Ende 2007 waren es 46.",
+          "quelle": "dpa",
+          "url": "https://www.handelsblatt.com/politik/deutschland/ey-auswertung-ki-boom-festigt-us-dominanz-bei-den-wertvollsten-konzernen/100280755.html",
+          "zeit": "29.12., 05:01",
+          "medien": [
+            "dpa",
+            "Handelsblatt",
+            "ZDFheute"
+          ]
+        },
+        {
+          "tag": "Börsen",
+          "titel": "Asiens Börsen erholen sich: Kospi +1,3 %, Nikkei +0,7 %, Hang Seng +0,7 %",
+          "warum": "Die Sorge vor einer Eskalation um Kuba lässt nach, Chipwerte ziehen an. Am Montag hatte der Kospi noch 2 % verloren.",
+          "quelle": "Kaohoon International",
+          "url": "https://www.kaohooninternational.com/markets/597358",
+          "zeit": "29.12., 03:26",
+          "medien": [
+            "Kaohoon International",
+            "CNBC TV18"
+          ]
+        },
+        {
           "tag": "Daten",
           "titel": "US-Güterdefizit steigt im November auf den Rekordwert von 162,7 Mrd. $",
           "warum": "Erwartet waren rund 146 Mrd. $. Die Exporte fielen um 3,0 %, die Importe stiegen um 1,8 %, vor allem bei Investitionsgütern. Das dürfte die Wachstumsschätzungen für das vierte Quartal belasten.",
@@ -4366,31 +4391,6 @@
           "medien": [
             "dpa",
             "finanzen.at"
-          ]
-        },
-        {
-          "tag": "Chips",
-          "titel": "USA streichen Chinas Speicherchip-Riesen CXMT von der Militärliste, Micron fällt",
-          "warum": "Das Pentagon verweist auf ein Gerichtsurteil vom August und behält sich eine neue Aufnahme vor. Micron und SK Hynix verloren zeitweise 3 bis 5 %, weil Anleger mehr Konkurrenz bei Speicherchips fürchten.",
-          "quelle": "Reuters",
-          "url": "https://www.yahoo.com/news/politics/articles/us-removes-cxmt-pentagons-list-152355213.html",
-          "zeit": "28.12.",
-          "medien": [
-            "Reuters",
-            "Yahoo Finance",
-            "Seeking Alpha"
-          ]
-        },
-        {
-          "tag": "Unternehmen",
-          "titel": "Lufthansa-Flugbegleiter lehnen den Tarifkompromiss ab, nur 33,8 % stimmen zu",
-          "warum": "Größter Kritikpunkt ist laut Gewerkschaft Ufo die Nullrunde 2027. Der Konflikt für rund 20.000 Beschäftigte ist damit wieder offen; Streiks sind laut Hessenschau derzeit nicht absehbar.",
-          "quelle": "Hessenschau",
-          "url": "https://www.hessenschau.de/wirtschaft/lufthansa-flugbegleiter-lehnen-tarifeinigung-ab-v1,lufthansa-ufo-106.html",
-          "zeit": "28.12., 14:43",
-          "medien": [
-            "Hessenschau",
-            "ZDFheute"
           ]
         }
       ]
@@ -5227,6 +5227,19 @@
       "lage": "Ab 3. Januar kontrollieren die Demokraten beide Kammern und wollen über den Kuba-Einsatz abstimmen lassen. Trump lässt das Chipgesetz ohne Unterschrift in Kraft treten und warnt die eigene Partei vor den Folgen. Vom 1. Januar an droht Kanada ein Zoll von 50 % auf Autos und Stahl.",
       "meldungen": [
         {
+          "tag": "Handel",
+          "titel": "Trump erklärt Chinas geplanten Rekordauftrag für US-Agrargüter für „tot“",
+          "warum": "Er gibt dem Chipgesetz die Schuld. Belege, dass Peking bestehende Bestellungen storniert hat, gibt es nicht; China hatte mindestens 25 Mio. t Sojabohnen für dieses Erntejahr zugesagt.",
+          "quelle": "Investing.com",
+          "url": "https://in.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5773211",
+          "zeit": "28.12.",
+          "medien": [
+            "Investing.com",
+            "AOL",
+            "Newswav"
+          ]
+        },
+        {
           "tag": "China",
           "titel": "Trump warnt Republikaner: Das Chipgesetz mache einen Angriff Chinas auf Taiwan „unvermeidlich“",
           "warum": "In einer Nachricht an Abgeordnete ist von einem möglichen dritten Weltkrieg die Rede. Darin heißt es auch, Taiwan sei China.",
@@ -5318,23 +5331,38 @@
             "Mediaite",
             "HuffPost"
           ]
-        },
-        {
-          "tag": "Kongress",
-          "titel": "Demokraten vor der größten Mehrheit im Repräsentantenhaus seit 1990: 260 zu 175 Sitze",
-          "warum": "Auch im Senat gewannen sie neun Sitze hinzu, laut NJ.com der größte Sprung bei Zwischenwahlen seit fast 70 Jahren. Der neue Kongress tritt am 3. Januar zusammen.",
-          "quelle": "NJ.com",
-          "url": "https://www.yahoo.com/news/politics/articles/democrats-shattered-decades-old-records-140125695.html",
-          "zeit": "26.12., 15:01",
-          "medien": [
-            "NJ.com"
-          ]
         }
       ]
     },
     "deutschland": {
       "lage": "Fast die Hälfte der Befragten rechnet damit, dass Merz Ende 2027 nicht mehr Kanzler ist; im nächsten Jahr stehen fünf Landtagswahlen an. In Leverkusen werden nach dem Hauseinsturz weiter zehn Menschen vermisst. Zum Jahreswechsel endet der Tankrabatt, der Preisdeckel folgt erst am 6. Januar.",
       "meldungen": [
+        {
+          "tag": "Arbeit",
+          "titel": "Mindestlohn steigt am 1. Januar von 13,90 auf 14,60 €",
+          "warum": "Arbeitsminister Schweitzer erwartet davon Impulse für die Wirtschaft. Über die Höhe für 2028 und 2029 berät die Mindestlohnkommission im Juni 2027.",
+          "quelle": "dpa",
+          "url": "https://www.tagesspiegel.de/wirtschaft/dpa-lohnuntergrenze-mindestlohn-steigt-minister-erwartet-impulse-16461155.html",
+          "zeit": "29.12., 08:43",
+          "medien": [
+            "dpa",
+            "Tagesspiegel",
+            "ZDFheute"
+          ]
+        },
+        {
+          "tag": "Rüstung",
+          "titel": "Deutsche Rüstungsexporte erreichen mit 20,7 Mrd. € einen Rekord",
+          "warum": "Der alte Höchstwert lag 2024 bei 13,4 Mrd. €. Größter Empfänger ist die Ukraine mit 6,2 Mrd. €; Israel steht mit 976 Mio. € wieder unter den ersten zehn. Die Zahlen sind vorläufig (Stand 3. Dezember).",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/waffenlieferungen-deutsche-ruestungsexporte-erreichen-rekordwert/100280498.html",
+          "zeit": "28.12., 04:00",
+          "medien": [
+            "Handelsblatt",
+            "dpa",
+            "ZDFheute"
+          ]
+        },
         {
           "tag": "Arbeitsmarkt",
           "titel": "Arbeitslosigkeit kostete den Staat 2025 rund 84,9 Mrd. € – fast 11 % mehr als im Vorjahr",
@@ -5407,34 +5435,6 @@
             "Handelsblatt",
             "Wirtschaftswoche",
             "ZDFheute"
-          ]
-        },
-        {
-          "tag": "Koalition",
-          "titel": "Sachsens Ministerpräsident Kretschmer: Ein Bruch der Koalition im Bund wäre „Harakiri“",
-          "warum": "Der CDU-Vize hält ihn für wahrscheinlicher, je unbeliebter die Regierung wird. 2027 werde das entscheidende Jahr. Zu einer Minderheitsregierung sagt er: „Vor dieser Brücke stehen wir noch nicht.“",
-          "quelle": "dpa",
-          "url": "https://www.volksstimme.de/panorama/kretschmer-koalitionsbruch-im-bund-ware-harakiri-4379991",
-          "zeit": "27.12., 01:00",
-          "medien": [
-            "dpa",
-            "Handelsblatt",
-            "Kölner Stadt-Anzeiger"
-          ]
-        },
-        {
-          "tag": "Migration",
-          "titel": "Bundesinnenministerium bestätigt: Mutter und vierjährige Tochter vom Flughafen München nach Syrien zurückgebracht",
-          "warum": "Der Asylantrag sei abgelehnt und das mehrfach gerichtlich bestätigt worden, so das Ministerium. Der UN-Kinderrechtsausschuss hatte am Donnerstag gefordert, davon abzusehen; Pro Asyl spricht von einem „Bruch des Völkerrechts“.",
-          "quelle": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/syrien-abschiebung-mutter-tochter-muenchen-100.html",
-          "zeit": "26.12., 17:26",
-          "medien": [
-            "ZDFheute",
-            "dpa",
-            "Tagesspiegel",
-            "Handelsblatt",
-            "t-online"
           ]
         }
       ]
@@ -5655,6 +5655,32 @@
       "lage": "Der Angriff auf Kuba hat eine neue Front eröffnet, während am Golf Tanker getroffen werden. In der Ukraine steht vor der nächsten Waffenruhe ein großer Gefangenenaustausch an. Im Jemen starb der Kommandeur der Offensive vor Taiz, an der Grenze zwischen Sudan und Äthiopien fliehen Tausende.",
       "meldungen": [
         {
+          "tag": "Iran",
+          "titel": "US-Militär zerstört iranische Seedrohne, die in der Straße von Hormus Minen legen sollte",
+          "warum": "So stellt es das Regionalkommando CENTCOM dar, eine unabhängige Bestätigung gibt es nicht. Minen wären für die Schifffahrt gefährlicher als einzelne Treffer, weil sie die ganze Route sperren können.",
+          "quelle": "Iran International",
+          "url": "https://www.iranintl.com/en/liveblog/202612267802",
+          "zeit": "29.12., 01:00",
+          "medien": [
+            "Iran International",
+            "Trend",
+            "ANI"
+          ]
+        },
+        {
+          "tag": "Kuba",
+          "titel": "Kuba bestreitet jedes Gespräch mit Rubio und fordert Sondersitzungen der UN",
+          "warum": "Trump sagt, Rubio habe noch am Sonntag mit Kubas Führung gesprochen. Außenminister Rodríguez widerspricht: Weder vor noch während noch seit dem Angriff habe es Gespräche gegeben. Damit ist offen, ob die angekündigten Verhandlungen überhaupt stattfinden.",
+          "quelle": "Latin Times",
+          "url": "https://www.latintimes.com/cuba-denies-talks-washington-after-havana-strike-603563",
+          "zeit": "28.12., 18:24",
+          "medien": [
+            "Latin Times",
+            "Times of Israel",
+            "Dawn"
+          ]
+        },
+        {
           "tag": "Analyse",
           "titel": "Was die USA vom Angriff auf Kuba haben könnten",
           "warum": "Trump räumt ein, dass es keine ausdrücklichen Hinweise auf Angriffspläne Kubas gab. Fachleute verweisen auf Rubios altes Ziel eines Machtwechsels, auf Nickel und Kobalt und auf den Zeitpunkt kurz vor dem Machtwechsel im Kongress.",
@@ -5722,31 +5748,6 @@
             "Washington Times",
             "PBS",
             "ZDFheute"
-          ]
-        },
-        {
-          "tag": "Iran",
-          "titel": "Iran verurteilt den US-Angriff auf Kuba als „militärische Aggression“",
-          "warum": "Teheran stellt sich an die Seite Havannas, während Washington Iran direkte Gespräche anbietet. Das könnte eine Zusage erschweren.",
-          "quelle": "Arab News",
-          "url": "https://www.arabnews.com/world/iran-condemns-us-military-aggression-against-cuba-3018008",
-          "zeit": "28.12., 08:45",
-          "medien": [
-            "Arab News",
-            "Times of Israel",
-            "TASS"
-          ]
-        },
-        {
-          "tag": "Luftkrieg",
-          "titel": "Russische Drohnen lösen in der Nacht mehrere Brände in Kiew aus",
-          "warum": "Ein Gebäude im Bezirk Dniprowskyj geriet in Brand, laut Rettungsdienst gab es keine Opfer. Die Angriffe gehen damit bis kurz vor der nächsten Waffenruhe weiter.",
-          "quelle": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-drones-attack-kyiv-setting-fires-during-waves-of-air-raid-alerts/",
-          "zeit": "28.12., 07:06",
-          "medien": [
-            "Kyiv Independent",
-            "Kyiv Post"
           ]
         }
       ]
@@ -7398,7 +7399,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 29.12., 09:06 Uhr",
+    "stand": "Stand 29.12., 12:06 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7609,7 +7610,7 @@
         "name": "USA – Kuba",
         "stufe": 2,
         "seit": "Januar 2026 (US-Ölblockade)",
-        "lage": "Kubas Präsident Díaz-Canel schließt Zugeständnisse nach dem US-Angriff auf Havanna aus. Der UN-Sicherheitsrat berät heute um 16 Uhr. Trump hält sich weitere Schläge offen, will aber mit Havanna reden; ein kubanischer Gegenschlag ist nicht bekannt.",
+        "lage": "Der UN-Sicherheitsrat berät heute um 16 Uhr über den US-Angriff auf Havanna. US-Beamte widersprechen der Begründung: Es gebe keine Anzeichen, dass Kuba die USA mit Drohnen angreifen könne. Präsident Díaz-Canel schließt Zugeständnisse aus, Panama bietet sich als Ort für Gespräche an.",
         "meldungen": [
           {
             "tag": "UN",
@@ -7619,6 +7620,20 @@
             "url": "https://tass.com/world/2242491",
             "zeit": "28.12.",
             "medien": [
+              "TASS"
+            ]
+          },
+          {
+            "tag": "Kuba",
+            "titel": "US-Beamte: Keine Anzeichen, dass Kuba die USA mit Drohnen angreifen könnte",
+            "warum": "Das sagten zwei Beamte Reuters. CNN berichtet Ähnliches: Kubas Drohnen seien einfach gebaut und keine unmittelbare Gefahr. Trump hatte den Angriff genau damit begründet.",
+            "quelle": "i24NEWS",
+            "url": "https://www.i24news.tv/en/news/international/americas/artc-trump-under-pressure-to-justify-cuba-strikes-as-us-officials-cast-doubt-on-drone-threat",
+            "zeit": "29.12., 07:06",
+            "medien": [
+              "i24NEWS",
+              "Reuters",
+              "CNN",
               "TASS"
             ]
           },
@@ -7649,19 +7664,6 @@
           },
           {
             "tag": "Kuba",
-            "titel": "Kuba bestreitet jedes Gespräch mit Rubio und fordert Sondersitzungen der UN",
-            "warum": "Trump sagt, Rubio habe noch am Sonntag mit Kubas Führung gesprochen. Außenminister Rodríguez widerspricht: Weder vor noch während noch seit dem Angriff habe es Gespräche gegeben. Damit ist offen, ob die angekündigten Verhandlungen überhaupt stattfinden.",
-            "quelle": "Latin Times",
-            "url": "https://www.latintimes.com/cuba-denies-talks-washington-after-havana-strike-603563",
-            "zeit": "28.12., 18:24",
-            "medien": [
-              "Latin Times",
-              "Times of Israel",
-              "Dawn"
-            ]
-          },
-          {
-            "tag": "Kuba",
             "titel": "Kuba bricht die diplomatischen Beziehungen zu den USA ab",
             "warum": "US-Diplomaten müssen das Land verlassen, Rückführungsflüge für kubanische Migranten werden ausgesetzt. Die Beziehungen bestanden erst seit 2015 wieder, nach 54 Jahren Unterbrechung.",
             "quelle": "dpa",
@@ -7682,8 +7684,21 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "In der Straße von Hormus starb nach einem Drohnenangriff auf den Frachter „Ocean Freedom“ ein indischer Seemann. Am Montag wurden dort außerdem zwei Tanker getroffen; Irans Revolutionsgarden sprechen von drei Tankern und Seeminen, bestätigt ist das nicht. Iran lehnt Verhandlungen ab, solange Sanktionen und US-Seeblockade bestehen.",
+        "lage": "In der Straße von Hormus wurde am Montag auch der katarische LNG-Tanker „Bu Samra“ getroffen, bei einem Drohnenangriff auf einen Frachter starb ein indischer Seemann. Irans Revolutionsgarden sprechen von drei Tankern und Seeminen, bestätigt ist das nicht. Iran lehnt Verhandlungen ab, solange Sanktionen und US-Seeblockade bestehen.",
         "meldungen": [
+          {
+            "tag": "Hormus",
+            "titel": "Katarischer LNG-Tanker „Bu Samra“ in der Straße von Hormus getroffen",
+            "warum": "Die Reederei Nakilat spricht von „unbekannten Objekten“, verletzt wurde niemand. Es ist ihr vierter Vorfall im Dezember. Katar gehört zu den größten LNG-Exporteuren, das macht Hormus auch für den Gaspreis wichtig.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
+            "zeit": "29.12.",
+            "medien": [
+              "Al Jazeera",
+              "Arab News",
+              "TASS"
+            ]
+          },
           {
             "tag": "Hormus",
             "titel": "Indischer Seemann stirbt nach Drohnenangriff auf den Frachter „Ocean Freedom“",
@@ -7722,19 +7737,6 @@
               "Arab News",
               "Jerusalem Post",
               "Middle East Eye"
-            ]
-          },
-          {
-            "tag": "Iran",
-            "titel": "US-Militär zerstört iranische Seedrohne, die in der Straße von Hormus Minen legen sollte",
-            "warum": "So stellt es das Regionalkommando CENTCOM dar, eine unabhängige Bestätigung gibt es nicht. Minen wären für die Schifffahrt gefährlicher als einzelne Treffer, weil sie die ganze Route sperren können.",
-            "quelle": "Iran International",
-            "url": "https://www.iranintl.com/en/liveblog/202612267802",
-            "zeit": "29.12., 01:00",
-            "medien": [
-              "Iran International",
-              "Trend",
-              "ANI"
             ]
           },
           {
@@ -8450,25 +8452,25 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, IOM, libanesisches Gesundheitsministerium, Houthi-Behörden laut AFP/Reuters, UN-Angaben zu Kuba laut Al Jazeera; UN News 7. und 17.12.; Dabanga (Sudan, 21.12.); Al Jazeera (Sudan, 29.12.); Stand 29.12.2026"
   },
   "briefing": {
-    "stand": "29.12., 09:06 Uhr",
+    "stand": "29.12., 12:06 Uhr",
     "saetze": [
       {
         "tag": "Kuba",
-        "text": "Der UN-Sicherheitsrat berät heute um 16 Uhr über den US-Angriff auf Kuba. Präsident Díaz-Canel schließt Zugeständnisse aus, Trump hält sich weitere Schläge offen. In Washington soll Außenminister Rubio am 27. Januar vor dem Senat aussagen.",
-        "quelle": "TASS",
-        "url": "https://tass.com/world/2242491"
+        "text": "Der UN-Sicherheitsrat berät um 16 Uhr über den US-Angriff auf Kuba. Trumps Begründung wackelt: Laut zwei US-Beamten gibt es keine Anzeichen, dass Kuba die USA mit Drohnen angreifen könnte. Deutschland warnt inzwischen vor Reisen nach Kuba.",
+        "quelle": "i24NEWS",
+        "url": "https://www.i24news.tv/en/news/international/americas/artc-trump-under-pressure-to-justify-cuba-strikes-as-us-officials-cast-doubt-on-drone-threat"
       },
       {
         "tag": "Golf",
-        "text": "In der Straße von Hormus starb ein indischer Seemann nach einem Drohnenangriff auf einen Frachter, zwei Tanker wurden am Montag ebenfalls getroffen. Irans Revolutionsgarden sprechen von Seeminen, bestätigt ist das nicht. Brent steigt um 1,2 % auf 91,21 $.",
-        "quelle": "The Week",
-        "url": "https://www.theweek.in/news/middle-east/2026/12/29/indian-seafarer-killed-in-drone-attack-on-antigua-and-barbuda-flagged-vessel-off-uae-coast.html"
+        "text": "In der Straße von Hormus wurde am Montag auch der katarische LNG-Tanker „Bu Samra“ getroffen, bei einem weiteren Angriff starb ein indischer Seemann. Gas in Europa stieg am Morgen auf 68,25 € je Megawattstunde, Brent liegt rund 1 % höher bei 91 $.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
       },
       {
         "tag": "Märkte",
-        "text": "Der Dax wird nach sechs Gewinntagen (+6,6 %) kaum verändert erwartet, der X-Dax stand vor dem Start bei 26.480 Punkten. Bis zum Rekord von gut 27.000 fehlen rund 2 %. London handelt heute wieder, Frankfurt nur noch heute und am Mittwoch bis 14 Uhr.",
+        "text": "Der Dax hat seine frühen Gewinne abgegeben und steht mittags bei rund 26.450 Punkten, kaum verändert nach sechs Gewinntagen. Am Morgen war er mit 26.534 Punkten so hoch wie seit November nicht. Frankfurt handelt nur noch heute und am Mittwoch bis 14 Uhr.",
         "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/aktien-frankfurt-ausblick-sechs-tage-rally-duerfte-verhalten-12253295"
+        "url": "https://www.ariva.de/news/aktien-frankfurt-eroeffnung-jahresendally-laeuft-weiter-12253340"
       },
       {
         "tag": "Handel",
@@ -8486,8 +8488,8 @@
     "details": [
       {
         "tag": "Kuba",
-        "titel": "UN-Sicherheitsrat berät über Kuba, Havanna schließt Zugeständnisse aus",
-        "text": "Der UN-Sicherheitsrat kommt heute um 16 Uhr deutscher Zeit zu einer Dringlichkeitssitzung über den US-Angriff auf Havanna zusammen. Beantragt haben sie Russland und China. Kubas Präsident Díaz-Canel sprach auf einer Kundgebung von „imperialer Aggression“ und schloss Zugeständnisse aus. Trump will nach eigenen Worten für kurze Zeit mit Havanna reden, seine Geduld sei aber nicht unbegrenzt.\n\nInternational ist das Bild geteilt. Brasilien, Mexiko, China und Russland verurteilen den Angriff, auch Frankreich und Norwegen sehen das Völkerrecht verletzt. Die Bundesregierung hält die Belege bisher für unzureichend. Argentinien und Kolumbien stellen sich hinter Trump.\n\nIn Washington will der künftige Sprecher des Repräsentantenhauses, Hakeem Jeffries, kommende Woche eine Resolution voranbringen, die weitere Angriffe untersagt. Dann haben die Demokraten dort die Mehrheit. Trump könnte ein Veto einlegen, trotzdem würde die Debatte ihn unter Druck setzen. Der künftige Vorsitzende des Auswärtigen Ausschusses im Senat, Chris Coons, lädt Außenminister Rubio für den 27. Januar zur Anhörung. Mehrere Fluglinien haben ihre Kuba-Flüge gestrichen.",
+        "titel": "UN-Sicherheitsrat berät über Kuba, US-Beamte zweifeln an der Drohnengefahr",
+        "text": "Der UN-Sicherheitsrat kommt heute um 16 Uhr deutscher Zeit zu einer Dringlichkeitssitzung über den US-Angriff auf Havanna zusammen. Beantragt haben sie Russland und China. Kubas Präsident Díaz-Canel sprach auf einer Kundgebung von „imperialer Aggression“ und schloss Zugeständnisse aus. Trump will nach eigenen Worten für kurze Zeit mit Havanna reden, seine Geduld sei aber nicht unbegrenzt.\n\nTrump hatte den Angriff mit einer Drohnengefahr begründet. Zwei US-Beamte sagten Reuters nun, es gebe keine Anzeichen, dass Kuba die USA mit Drohnen angreifen könne. Laut CNN gelten Kubas Drohnen in Geheimdienstkreisen als einfach und nicht als unmittelbare Gefahr. Das dürfte die Debatte im Sicherheitsrat und im Kongress prägen. Panama bietet sich als Ort für Gespräche an.\n\nInternational ist das Bild geteilt. Brasilien, Mexiko, China und Russland verurteilen den Angriff, auch Frankreich und Norwegen sehen das Völkerrecht verletzt. Die Bundesregierung hält die Belege bisher für unzureichend und hat eine Reisewarnung für Kuba erlassen. Argentinien und Kolumbien stellen sich hinter Trump. In Washington will der künftige Sprecher des Repräsentantenhauses, Hakeem Jeffries, kommende Woche eine Resolution voranbringen, die weitere Angriffe untersagt. Dann haben die Demokraten dort die Mehrheit. Trump könnte ein Veto einlegen, trotzdem würde die Debatte ihn unter Druck setzen. Der künftige Vorsitzende des Auswärtigen Ausschusses im Senat, Chris Coons, lädt Außenminister Rubio für den 27. Januar zur Anhörung. Mehrere Fluglinien haben ihre Kuba-Flüge gestrichen.",
         "wirkung": [
           {
             "markt": "Reise- und Kreuzfahrtaktien",
@@ -8510,24 +8512,24 @@
             "warum": "Kuba fördert beide Metalle. Bleibt es beim einzelnen Schlag: kaum Folgen. Fallen Exporte aus: Preise könnten anziehen."
           }
         ],
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
-        "zeit": "29.12."
+        "quelle": "i24NEWS",
+        "url": "https://www.i24news.tv/en/news/international/americas/artc-trump-under-pressure-to-justify-cuba-strikes-as-us-officials-cast-doubt-on-drone-threat",
+        "zeit": "29.12., 07:06"
       },
       {
         "tag": "Märkte",
-        "titel": "Wall Street dämmt die Verluste ein, Asien erholt sich, London kehrt zurück",
-        "text": "Der S&P 500 schloss am Montag 0,16 % tiefer bei 7.418,97 Punkten, der Dow Jones verlor 0,11 % auf 50.481,92 und der Nasdaq 0,38 % auf 25.090,63. Zeitweise hatte der Nasdaq 1,2 % im Minus gelegen. Der Halbleiterindex drehte sogar ins Plus (+0,84 %). Micron verlor 1,8 %, Nvidia blieb unverändert. Auffällig waren die Förderer Seltener Erden: Critical Metals sprang um 19 %, USA Rare Earth um 13 %.\n\nIn Asien ging es am Morgen aufwärts. Der Nikkei lag zuletzt 1,1 % höher bei 60.606 Punkten, der Hang Seng 0,9 % und Schanghai 0,2 % im Plus. Der Dax hat in sechs Tagen 6,6 % gewonnen und schloss bei 26.454 Punkten; der X-Dax deutete vor dem Start auf 26.480 hin. Für 2026 steht ein Plus von rund 8 %. Fonds, die ihre Jahresbilanz mit gut gelaufenen Aktien schmücken, könnten den Index laut dpa-AFX noch Richtung Rekord von gut 27.000 Punkten schieben.\n\nHeute stehen nur US-Hauspreise an (15 Uhr). Wichtiger wird der Mittwoch mit Spaniens Inflation, dem Chicagoer Einkaufsmanagerindex und dem Fed-Protokoll um 20 Uhr. Gold verlor am Montag gut 1 % auf knapp 3.600 $ und steht vor dem schlechtesten Jahr seit 2013.",
+        "titel": "Dax gibt Gewinne wieder ab, London startet nach der Pause leicht im Plus",
+        "text": "Der Dax stieg am Morgen bis auf 26.534 Punkte und damit so hoch wie seit November nicht, gab die Gewinne bis zum Mittag aber wieder ab und liegt bei rund 26.450 Punkten. MDax (+0,4 %) und SDax (+0,6 %) halten sich besser. Gefragt sind Chipwerte wie Siltronic (rund +4 %) und Rheinmetall (rund +2 %). Für 2026 steht im Dax ein Plus von rund 8 %, bis zum Rekord von gut 27.000 Punkten fehlen rund 2 %. London legte nach der Feiertagspause zum Start 0,3 % zu, angeführt von BP und Shell.\n\nAn der Wall Street hatte der S&P 500 am Montag 0,16 % tiefer bei 7.418,97 Punkten geschlossen, der Nasdaq verlor 0,38 %. Die Futures liegen leicht im Minus. Tesla steht im Blick: Die Verkehrsbehörde NHTSA weitet ihre Untersuchung der Türgriffe auf rund 3,7 Mio. Fahrzeuge aus, ein Rückruf ist möglich. In Asien ging es am Morgen aufwärts, der Nikkei lag zuletzt 1,1 % höher.\n\nHeute stehen nur US-Hauspreise an (15 Uhr). Wichtiger wird der Mittwoch mit Spaniens Inflation, dem Chicagoer Einkaufsmanagerindex und dem Fed-Protokoll um 20 Uhr. Die zehnjährige US-Rendite stieg am Vormittag auf bis zu 5,08 %, der Euro steht bei rund 1,067 $. Gold hält sich knapp unter 3.600 $ und steht vor dem schlechtesten Jahr seit 2013.",
         "wirkung": [
           {
             "markt": "DAX",
             "richtung": "unsicher",
-            "warum": "Vorbörslich kaum verändert, Chipwerte wie Infineon etwas fester. Bei dünnem Handel ist beides möglich: ein Anlauf Richtung Rekord oder Gewinnmitnahmen nach sechs Gewinntagen."
+            "warum": "Der erste Anlauf Richtung Rekord ist am Mittag verpufft. Bei dünnem Handel ist beides möglich: ein neuer Versuch bis Mittwoch, 14 Uhr, oder weitere Gewinnmitnahmen."
           },
           {
             "markt": "FTSE 100",
-            "richtung": "unsicher",
-            "warum": "London holt heute die Reaktion auf Kuba und das Chipgesetz nach."
+            "richtung": "steigt",
+            "warum": "London nahm Kuba und das Chipgesetz gelassen auf (+0,3 % zum Start). Höhere Ölpreise stützen die Schwergewichte BP und Shell."
           },
           {
             "markt": "Gold",
@@ -8536,13 +8538,13 @@
           },
           {
             "markt": "US-Renditen 10 J.",
-            "richtung": "seitwaerts",
-            "warum": "Bei 5,04 % warten Anleger auf das Fed-Protokoll; eine Erhöhung im Januar ist zu 85 % eingepreist."
+            "richtung": "unsicher",
+            "warum": "Die Rendite stieg am Vormittag auf bis zu 5,08 %. Klingt das Fed-Protokoll am Mittwoch streng: weiter aufwärts. Klingt es zögerlich: Rückgang."
           }
         ],
-        "quelle": "Seoul Economic Daily",
-        "url": "https://en.sedaily.com/world/2026/12/29/cuba-strike-chip-curbs-drag-wall-street-lower-nasdaq-falls",
-        "zeit": "28.12., 22:29"
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/aktien-frankfurt-eroeffnung-jahresendally-laeuft-weiter-12253340",
+        "zeit": "29.12., 09:26"
       },
       {
         "tag": "Handel",
@@ -8576,13 +8578,13 @@
       },
       {
         "tag": "Golf",
-        "titel": "Seemann stirbt nach Drohnenangriff in Hormus, Iran spricht von Seeminen",
-        "text": "In der Straße von Hormus sind am Montag zwei Tanker von Geschossen getroffen worden. Der erste lag laut der britischen Behörde UKMTO rund 17 km östlich von Kumzar, ein Seemann wurde verletzt; das Schiff fuhr weiter. Der zweite wurde rund 13 km nördlich von Chasab getroffen, die Besatzung blieb unverletzt. Wer schoss, ist offen. Indien meldet zudem einen Drohnenangriff auf den Frachter „Ocean Freedom“, nach dem ein indischer Seemann starb.\n\nIrans Revolutionsgarden behaupten, drei Tanker seien auf nicht genehmigten Routen auf Seeminen gelaufen. Bestätigt ist das nicht. Das US-Regionalkommando CENTCOM meldet zudem, es habe eine iranische Seedrohne zerstört, die vermutlich Minen legen sollte. Unabhängig bestätigt ist das nicht. Trump sieht den Krieg in der „letzten Phase“ und spricht von „totaler Kontrolle“ über die Meerenge. Zugleich erwägt er weiter einen Angriff auf den „Pickaxe Mountain“. Iran lehnt direkte Gespräche ab, solange seine Forderungen nicht erfüllt sind.\n\nIm Jemen beanspruchen die Houthis die Tötung von Generalmajor Hamdi Schukri, der die Offensive zur Befreiung von Taiz führte. In der Stadt sind laut UN rund eine Million Menschen eingeschlossen.",
+        "titel": "Auch ein LNG-Tanker aus Katar in Hormus getroffen, ein Seemann ist tot",
+        "text": "In der Straße von Hormus sind am Montag zwei Tanker von Geschossen getroffen worden. Der erste lag laut der britischen Behörde UKMTO rund 17 km östlich von Kumzar, ein Seemann wurde verletzt; das Schiff fuhr weiter. Der zweite wurde rund 13 km nördlich von Chasab getroffen, die Besatzung blieb unverletzt. Wer schoss, ist offen. Indien meldet zudem einen Drohnenangriff auf den Frachter „Ocean Freedom“, nach dem ein indischer Seemann starb.\n\nKatars Reederei Nakilat meldet zudem, dass ihr LNG-Tanker „Bu Samra“ am Montag bei der Durchfahrt von mehreren „unbekannten Objekten“ getroffen wurde. Verletzt wurde niemand. Ob er zu den beiden von UKMTO gemeldeten Schiffen gehört, ist offen. Es ist bereits der vierte Vorfall mit einem Nakilat-Schiff im Dezember. Katar macht Iran für frühere Treffer verantwortlich, bei diesem nennt die Reederei keinen Schuldigen.\n\nIrans Revolutionsgarden behaupten, drei Tanker seien auf nicht genehmigten Routen auf Seeminen gelaufen. Bestätigt ist das nicht. Das US-Regionalkommando CENTCOM meldet zudem, es habe eine iranische Seedrohne zerstört, die vermutlich Minen legen sollte. Unabhängig bestätigt ist das nicht. Trump sieht den Krieg in der „letzten Phase“ und spricht von „totaler Kontrolle“ über die Meerenge. Zugleich erwägt er weiter einen Angriff auf den „Pickaxe Mountain“. Iran lehnt direkte Gespräche ab, solange seine Forderungen nicht erfüllt sind. Im Jemen beanspruchen die Houthis die Tötung von Generalmajor Hamdi Schukri, der die Offensive zur Befreiung von Taiz führte. In der Stadt sind laut UN rund eine Million Menschen eingeschlossen.",
         "wirkung": [
           {
             "markt": "Brent",
             "richtung": "unsicher",
-            "warum": "Der Preis stieg am Morgen um 1,2 % auf 91,21 $. Bestätigen sich Minen oder werden Exportanlagen getroffen: deutlicher Anstieg. Beginnen Gespräche: Rückgang."
+            "warum": "Der Preis liegt rund 1 % höher bei 91 $. Bestätigen sich Minen oder werden Exportanlagen getroffen: deutlicher Anstieg. Beginnen Gespräche: Rückgang."
           },
           {
             "markt": "Tankerfracht & Versicherung",
@@ -8592,12 +8594,12 @@
           {
             "markt": "Europäisches Gas (TTF)",
             "richtung": "steigt",
-            "warum": "Kälte, niedrige Speicher und das LNG-Verbot ab 1. Januar stützen; Störungen in Hormus kämen hinzu."
+            "warum": "TTF stieg am Morgen auf 68,25 €. Kälte, niedrige Speicher und das LNG-Verbot ab 1. Januar stützen, dazu kommen die Treffer auf LNG-Tanker aus Katar."
           }
         ],
-        "quelle": "The Week",
-        "url": "https://www.theweek.in/news/middle-east/2026/12/29/indian-seafarer-killed-in-drone-attack-on-antigua-and-barbuda-flagged-vessel-off-uae-coast.html",
-        "zeit": "29.12., 06:38"
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
+        "zeit": "29.12."
       },
       {
         "tag": "Ukraine",
@@ -8627,7 +8629,7 @@
       {
         "tag": "Energie",
         "titel": "Ab 1. Januar kein russisches LNG mehr: Slowakei und Ungarn klagen, die Speicher sind leerer als im Vorjahr",
-        "text": "Ab Neujahr verbietet die EU den Import von russischem Flüssiggas auch aus Langfristverträgen, Pipelinegas folgt im Herbst 2027. Der slowakische Regierungschef Fico kritisierte das am Montag bei einem Treffen mit Putin in Moskau. Die Slowakei und Ungarn klagen vor dem EuGH gegen das Verbot.\n\nDer Zeitpunkt ist heikel. Die deutschen Speicher waren am 26. Dezember zu 45,4 % gefüllt, ein Jahr zuvor waren es 59,1 %. Die Bundesnetzagentur hält die Versorgung für stabil, der Speicherverband INES sieht nur bei extremer Kälte mögliche Lücken. Der Preis am Handelsplatz TTF stieg am Montag um 3,8 % auf gut 66 €.\n\nAuch an der Tankstelle wird es teurer: Der Tankrabatt endet am 31. Dezember, der Preisdeckel greift erst am 6. Januar. Diesel könnte rechnerisch auf rund 2,23 € je Liter steigen.",
+        "text": "Ab Neujahr verbietet die EU den Import von russischem Flüssiggas auch aus Langfristverträgen, Pipelinegas folgt im Herbst 2027. Der slowakische Regierungschef Fico kritisierte das am Montag bei einem Treffen mit Putin in Moskau. Die Slowakei und Ungarn klagen vor dem EuGH gegen das Verbot.\n\nDer Zeitpunkt ist heikel. Die deutschen Speicher waren am 26. Dezember zu 45,4 % gefüllt, ein Jahr zuvor waren es 59,1 %. Die Bundesnetzagentur hält die Versorgung für stabil, der Speicherverband INES sieht nur bei extremer Kälte mögliche Lücken. Der Preis am Handelsplatz TTF stieg am Montag um 3,8 % auf gut 66 € und lag am Dienstagmorgen bei 68,25 €.\n\nAuch an der Tankstelle wird es teurer: Der Tankrabatt endet am 31. Dezember, der Preisdeckel greift erst am 6. Januar. Diesel könnte rechnerisch auf rund 2,23 € je Liter steigen.",
         "wirkung": [
           {
             "markt": "Europäisches Gas (TTF)",
@@ -8710,9 +8712,9 @@
     ]
   },
   "energie": {
-    "stand": "29.12. 09:06",
+    "stand": "29.12. 12:06",
     "oel": {
-      "lage": "Brent stieg am Morgen um 1,2 % auf 91,21 $, WTI um 1,25 % auf 80,90 $; am Montag hatte Brent bei 90,15 $ geschlossen. Treiber sind die Treffer auf Schiffe in der Straße von Hormus und die strategische US-Reserve, die mit 255,7 Mio. Barrel so klein ist wie seit 1982 nicht mehr.",
+      "lage": "Brent liegt am Dienstag rund 1 % höher bei 91 $ (Februar-Kontrakt, der am Mittwoch ausläuft), WTI 1,5 % höher bei 81 $; der März-Kontrakt für Brent kostet knapp 89 $. Treiber sind die Treffer auf Schiffe in der Straße von Hormus und die strategische US-Reserve, die mit 255,7 Mio. Barrel so klein ist wie seit 1982 nicht mehr.",
       "foerderung": [
         {
           "land": "USA",
@@ -8820,11 +8822,11 @@
       }
     },
     "gas": {
-      "lage": "TTF stieg am Montag um 3,8 % auf gut 66 €/MWh, weil kälteres Wetter vorhergesagt ist. Die deutschen Speicher sind nur zu 45,4 % gefüllt (Vorjahr 59,1 %), die der EU zu rund 55 %. Ab 1. Januar entfällt russisches LNG auch aus Langfristverträgen.",
+      "lage": "TTF stieg am Dienstagmorgen auf 68,25 €/MWh nach gut 66 € am Montag. Kälteres Wetter ist vorhergesagt, zudem wurde ein LNG-Tanker aus Katar in Hormus getroffen. Die deutschen Speicher sind nur zu 45,4 % gefüllt (Vorjahr 59,1 %), die der EU zu rund 55 %. Ab 1. Januar entfällt russisches LNG auch aus Langfristverträgen.",
       "ttf": {
-        "wert": 66.3,
-        "datum": "28.12.",
-        "veraenderung": 3.8
+        "wert": 68.25,
+        "datum": "29.12.",
+        "veraenderung": 2.3
       },
       "speicher": {
         "eu": 55.0,
@@ -9017,6 +9019,31 @@
         ]
       },
       {
+        "tag": "LNG",
+        "titel": "Katarischer LNG-Tanker „Bu Samra“ in der Straße von Hormus getroffen",
+        "warum": "Die Reederei Nakilat spricht von „unbekannten Objekten“, verletzt wurde niemand. Es ist ihr vierter Vorfall im Dezember. Katar gehört zu den größten LNG-Exporteuren, das macht Hormus auch für den Gaspreis wichtig.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
+        "zeit": "29.12.",
+        "medien": [
+          "Al Jazeera",
+          "Arab News",
+          "TASS"
+        ]
+      },
+      {
+        "tag": "Gas",
+        "titel": "Europäischer Gaspreis steigt weiter: TTF am Morgen bei 68,25 € je Megawattstunde",
+        "warum": "Am Montag waren es gut 66 €. Für die nächsten Tage ist es kälter vorhergesagt, und ab 1. Januar entfällt russisches LNG auch aus Langfristverträgen.",
+        "quelle": "ANSA",
+        "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/il-gas-sale-sopra-quota-68-euro-sulla-piazza-ttf-di-amsterdam_f202307b-613d-4393-a43e-7c2d91a27f63.html",
+        "zeit": "29.12., 08:04",
+        "medien": [
+          "ANSA",
+          "La Gazzetta del Mezzogiorno"
+        ]
+      },
+      {
         "tag": "Gas",
         "titel": "Fico trifft Putin in Moskau und lehnt das EU-Verbot von russischem Gas ab",
         "warum": "Ab 1. Januar verbietet die EU russisches LNG auch aus Langfristverträgen. Die Slowakei und Ungarn klagen dagegen vor dem EuGH; beide beziehen noch Pipelinegas aus Russland.",
@@ -9028,18 +9055,6 @@
           "ZDFheute",
           "TASS",
           "Brussels Signal"
-        ]
-      },
-      {
-        "tag": "Gas",
-        "titel": "Europäischer Gaspreis steigt um 3,8 % auf über 66 € je Megawattstunde",
-        "warum": "Für die nächsten Tage ist kälteres Wetter vorhergesagt. Bei nur gut halb vollen EU-Speichern bleibt Europa anfällig für Preissprünge.",
-        "quelle": "ANSA",
-        "url": "https://ansa.it/sito/notizie/economia/2026/12/28/prezzo-del-gas-oltre-66-euro-con-temperature-piu-fredde-nei_0b43ab61-fdf7-4a04-915d-dff9c2ffec87.html",
-        "zeit": "28.12., 15:41",
-        "medien": [
-          "ANSA",
-          "Bloomberg"
         ]
       },
       {
@@ -9074,19 +9089,6 @@
         "medien": [
           "Kreisbote",
           "Münster Aktuell"
-        ]
-      },
-      {
-        "tag": "Hormus",
-        "titel": "US-Militär zerstört iranische Seedrohne, die in der Straße von Hormus Minen legen sollte",
-        "warum": "So stellt es das Regionalkommando CENTCOM dar, eine unabhängige Bestätigung gibt es nicht. Minen wären für die Schifffahrt gefährlicher als einzelne Treffer, weil sie die ganze Route sperren können.",
-        "quelle": "Iran International",
-        "url": "https://www.iranintl.com/en/liveblog/202612267802",
-        "zeit": "29.12., 01:00",
-        "medien": [
-          "Iran International",
-          "Trend",
-          "ANI"
         ]
       }
     ]
