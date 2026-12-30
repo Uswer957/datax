@@ -1,7 +1,32 @@
 {
-  "aktualisiert": "30.12.2026, 05:16 Uhr",
+  "aktualisiert": "30.12.2026, 09:07 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Öl",
+        "titel": "Ölpreis fällt um mehr als 1 %: US-Vorräte wiegen schwerer als die Houthi-Angriffe",
+        "warum": "Brent kostete am frühen Morgen 88,35 $, WTI 78,08 $. Der Verband API meldet 8,5 Mio. Barrel mehr Rohöl auf Lager. Die offiziellen EIA-Zahlen folgen um 16:30 Uhr.",
+        "quelle": "Reuters",
+        "url": "https://whbl.com/2026/12/29/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/",
+        "zeit": "30.12.",
+        "medien": [
+          "Reuters",
+          "FXStreet"
+        ]
+      },
+      {
+        "tag": "Inflation",
+        "titel": "Spaniens Inflation sinkt im Dezember auf 3,5 %, tiefster Stand seit Juni",
+        "warum": "Erwartet waren 3,7 %, im November waren es 4,0 %. Billigerer Kraftstoff drückt die Rate. Es ist der erste Hinweis auf die Euroraum-Zahlen am 6. Januar.",
+        "quelle": "elEconomista",
+        "url": "https://www.eleconomista.es/economia/noticias/14041066/12/26/el-ipc-se-modera-al-35-en-diciembre-por-la-caida-del-precio-de-los-carburantes-y-firma-su-cota-mas-baja-desde-junio.html",
+        "zeit": "30.12.",
+        "medien": [
+          "elEconomista",
+          "El Boletín",
+          "Press Digital"
+        ]
+      },
       {
         "tag": "Anleihen",
         "titel": "Letzte US-Anleiheauktion des Jahres: Nachfrage nach siebenjährigen Papieren so schwach wie seit Jahren nicht",
@@ -29,18 +54,6 @@
         ]
       },
       {
-        "tag": "Öl",
-        "titel": "Brent schließt mit 89,37 $ unter 90 $, US-Rohölvorräte steigen laut API um 8,5 Mio. Barrel",
-        "warum": "Analysten hatten mit einem kleinen Rückgang gerechnet. Die offiziellen EIA-Zahlen folgen am Mittwoch um 16:30 Uhr. Im Jahr 2026 hat sich Brent um fast 50 % verteuert.",
-        "quelle": "The Nation",
-        "url": "https://www.nationthailand.com/news/world/40075221",
-        "zeit": "30.12., 00:59",
-        "medien": [
-          "The Nation",
-          "investingLive"
-        ]
-      },
-      {
         "tag": "Banken",
         "titel": "Drei niederländische Banken sperren Online-Dienste aus Angst vor Hackern",
         "warum": "NIBC und Ayvens haben jeweils rund 300.000 Sparkunden, BNG betreut Kommunen und Krankenhäuser. Die EZB prüft seit Dezember, wie gut Banken gegen Angriffe mit KI geschützt sind.",
@@ -64,20 +77,6 @@
         ]
       },
       {
-        "tag": "Unternehmen",
-        "titel": "Johnson & Johnson zieht den 5,5-Mrd.-$-Vergleich im Streit um Babypuder durch",
-        "warum": "Betroffen sind rund 70.000 Klagende, die Puder für Eierstockkrebs verantwortlich machen. Die ersten 3 Mrd. $ fließen im ersten Quartal. Künftige Klagen deckt der Vergleich nicht ab.",
-        "quelle": "Reuters",
-        "url": "https://finance.yahoo.com/news/j-j-moves-ahead-5-162206994.html",
-        "zeit": "29.12., 17:42",
-        "medien": [
-          "Reuters",
-          "Insurance Journal",
-          "Times Live",
-          "ZDFheute"
-        ]
-      },
-      {
         "tag": "Börse",
         "titel": "Dax geht mit sieben Gewinntagen in Folge in den letzten Handelstag des Jahres",
         "warum": "Am Dienstag schloss er bei 26.494 Punkten (+0,15 %), 2026 steht ein Plus von über 8 %. Am Mittwoch endet der Handel um 14 Uhr. Secunet sprang nach vielen Cyberangriffen um 6,8 %.",
@@ -90,16 +89,16 @@
         ]
       },
       {
-        "tag": "Handel",
-        "titel": "China droht mit Gegenmaßnahmen, falls die US-Chipgesetze umgesetzt werden",
-        "warum": "Außenamtssprecherin Mao Ning sieht Lieferketten für Halbleiter in Gefahr. Konkrete Schritte nennt Peking nicht. Mögliches Ziel sind Seltene Erden, die China weltweit zu rund 90 % verarbeitet.",
-        "quelle": "The National",
-        "url": "https://www.thenationalnews.com/future/technology/2026/12/28/china-chip-export-laws-trump-taiwan/",
-        "zeit": "28.12.",
+        "tag": "Asien",
+        "titel": "Südkoreas Börse beendet 2026 mit einem Plus von 22,9 %, der letzte Tag bringt Verluste",
+        "warum": "Der Kospi schloss 1,2 % tiefer bei 5.177 Punkten. Belastet haben die Chipwerte.",
+        "quelle": "SBS",
+        "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008916683",
+        "zeit": "30.12.",
         "medien": [
-          "The National",
-          "AP",
-          "Asia Times"
+          "SBS",
+          "Yonhap",
+          "Business Recorder"
         ]
       }
     ],
@@ -388,7 +387,7 @@
       ]
     },
     "kalender": {
-      "stand": "30.12., 05:16 Uhr",
+      "stand": "30.12., 09:06 Uhr",
       "termine": [
         {
           "zeit": "2026-12-29T15:00:00+01:00",
@@ -416,11 +415,12 @@
           "zeit": "2026-12-30T09:00:00+01:00",
           "land": "EZ",
           "wichtig": 2,
-          "was": "Verbraucherpreise Spanien Dez. (vorläufig)",
-          "prognose": "3,6 % (HVPI, J/J)",
-          "vorher": "4,1 %",
-          "ist": null,
-          "lesart": "Erster Hinweis auf die Euroraum-Inflation im Dezember, die am 6. Januar folgt."
+          "was": "Verbraucherpreise Spanien Dez. (vorläufig, nationaler Index)",
+          "prognose": "3,7 % (J/J)",
+          "vorher": "4,0 %",
+          "ist": "3,5 % (J/J)",
+          "lesart": "Der Rückgang fällt größer aus als erwartet, vor allem dank billigerem Kraftstoff. Das nimmt vor den Euroraum-Zahlen am 6. Januar etwas Druck von der EZB.",
+          "abweichung": "tiefer"
         },
         {
           "zeit": "2026-12-30T10:00:00+01:00",
@@ -585,7 +585,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "30.12., 05:16 Uhr",
+      "stand": "30.12., 09:06 Uhr",
       "termine": [
         {
           "zeit": "2026-12-30T14:00:00+01:00",
@@ -1005,15 +1005,28 @@
   "politik": {
     "welt": [
       {
-        "tag": "Ukraine",
-        "titel": "Systemstörung im ukrainischen Stromnetz: Krywyj Rih ohne Strom, 223 Bergleute saßen unter Tage fest",
-        "warum": "Die Störung begann um 1:55 Uhr deutscher Zeit während russischer Angriffe. Auch das Gebiet Kirowohrad ist dunkel, in Odessa gibt es große Ausfälle. Die Bergung der Bergleute läuft, wann der Strom zurückkommt, ist offen.",
-        "quelle": "RBC-Ukraine",
-        "url": "https://www.rbc.ua/ukr/news/ukrayini-stalasya-sistemna-avariya-energosistemi-1798599463.html",
-        "zeit": "30.12., 03:57",
+        "tag": "Jemen",
+        "titel": "Houthis melden Angriffe auf saudische Energieanlagen und fordern die Räumung von sieben Häfen am Roten Meer",
+        "warum": "Genannt werden Anlagen in Nadschran und Dschasan, eine Aramco-Pumpstation östlich von Yanbu und der Flughafen Abha. Saudi-Arabien bestätigt das nicht. Schiffen, die etwa Dschidda oder Yanbu nicht meiden, drohen die Houthis mit Beschuss.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+        "zeit": "30.12.",
         "medien": [
-          "RBC-Ukraine",
-          "UNN"
+          "Al Jazeera",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Ukraine",
+        "titel": "Blackout in Krywyj Rih: 146 von 223 Bergleuten sind noch unter Tage",
+        "warum": "Der Strom kehrt nach den russischen Angriffen seit dem Morgen schrittweise zurück. Die Behörden warnen vor starken Spannungsschwankungen.",
+        "quelle": "NV",
+        "url": "https://nv.ua/ukr/ukraine/events/blekaut-u-krivomu-rozi-pidyom-shahtariv-z-pid-zemli-trivaye-50671902.html",
+        "zeit": "30.12., 08:06",
+        "medien": [
+          "NV",
+          "Blick",
+          "Berliner Zeitung"
         ]
       },
       {
@@ -1032,29 +1045,14 @@
       },
       {
         "tag": "Kuba",
-        "titel": "Trump: Rubio hat Havanna die Bedingungen der USA vorgelegt, die Gespräche laufen „sehr gut“",
-        "warum": "Welche Bedingungen das sind und mit wem Rubio spricht, sagt Washington nicht. Trump droht mit weiteren Angriffen, falls die Gespräche scheitern. Kubas Regierung hatte am Montag jedes Gespräch bestritten.",
-        "quelle": "Investing.com",
-        "url": "https://www.yahoo.com/news/politics/articles/trump-signals-progress-cuba-talks-021728103.html",
-        "zeit": "30.12., 03:17",
+        "titel": "Trump lobt „extrem gute“ Gespräche mit Kuba; Rubio sprach laut New York Times mit Raúl Castros Enkel",
+        "warum": "Kubas Regierung hatte am Montag noch jedes Gespräch bestritten. Trump sagt zudem, ein Teil der Waffen auf Kuba könne aus Iran stammen; belegt ist das nicht.",
+        "quelle": "Euronews",
+        "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
+        "zeit": "30.12., 08:55",
         "medien": [
-          "Investing.com",
-          "Just the News",
-          "ABC News",
-          "CBS News"
-        ]
-      },
-      {
-        "tag": "Kuba",
-        "titel": "UN-Sicherheitsrat: Guterres verurteilt den US-Angriff auf Kuba, US-Botschafter Waltz hält weitere Schläge für möglich",
-        "warum": "Guterres ruft alle Seiten zur Zurückhaltung auf; Waltz nennt den Angriff notwendig und sagt, alle Optionen lägen auf dem Tisch.",
-        "quelle": "Reuters",
-        "url": "https://wkzo.com/2026/12/29/un-chief-calls-for-restraint-at-security-council-meeting-on-cuba-strikes/",
-        "zeit": "29.12., 16:26",
-        "medien": [
-          "Reuters",
-          "AP",
-          "The Hill"
+          "Euronews",
+          "New York Times"
         ]
       },
       {
@@ -1189,14 +1187,13 @@
       },
       {
         "tag": "Unglück",
-        "titel": "Hauseinsturz in Leverkusen: Fünfte Leiche geborgen, die Suche geht weiter",
-        "warum": "Gegen einen 56-jährigen Bewohner wird wegen des Verdachts einer Explosion mit Todesfolge ermittelt. Ursache und Motiv sind nicht bestätigt.",
-        "quelle": "dpa",
-        "url": "https://www.volksstimme.de/panorama/funfte-leiche-nach-hauseinsturz-in-leverkusen-geborgen-4381337",
-        "zeit": "30.12., 01:20",
+        "titel": "Hauseinsturz in Leverkusen: Sechste Leiche geborgen, zwei Menschen vermisst",
+        "warum": "Gegen einen 56-jährigen Mann wird wegen des Verdachts ermittelt, eine Explosion mit Todesfolge herbeigeführt zu haben.",
+        "quelle": "Neue Westfälische",
+        "url": "https://www.nw.de/nachrichten/zwischen_weser_und_rhein/24493528_Hauseinsturz-in-Leverkusen-Einsatzkraefte-bergen-sechste-Leiche.html",
+        "zeit": "30.12.",
         "medien": [
-          "dpa",
-          "Volksstimme",
+          "Neue Westfälische",
           "ZDFheute"
         ]
       }
@@ -3687,13 +3684,62 @@
         "spiele": {
           "naechste": [
             {
-              "datum": "Mi 30.12.",
-              "zeit": "04:30",
-              "heim": "Lakers",
+              "datum": "Do 31.12.",
+              "zeit": "01:00",
+              "heim": "Pistons",
+              "gast": "Pelicans"
+            },
+            {
+              "datum": "Do 31.12.",
+              "zeit": "01:30",
+              "heim": "Raptors",
+              "gast": "Wizards"
+            },
+            {
+              "datum": "Do 31.12.",
+              "zeit": "02:00",
+              "heim": "Bulls",
+              "gast": "Celtics"
+            },
+            {
+              "datum": "Do 31.12.",
+              "zeit": "03:00",
+              "heim": "Jazz",
+              "gast": "Knicks"
+            },
+            {
+              "datum": "Do 31.12.",
+              "zeit": "03:00",
+              "heim": "Suns",
+              "gast": "76ers"
+            },
+            {
+              "datum": "Do 31.12.",
+              "zeit": "04:00",
+              "heim": "Warriors",
               "gast": "Rockets"
             }
           ],
           "letzte": [
+            {
+              "datum": "Mi 30.12.",
+              "heim": "Lakers",
+              "gast": "Rockets",
+              "ergebnis": "131:113",
+              "info": "Dončić 40 Punkte"
+            },
+            {
+              "datum": "Mi 30.12.",
+              "heim": "Trail Blazers",
+              "gast": "Nets",
+              "ergebnis": "132:118"
+            },
+            {
+              "datum": "Mi 30.12.",
+              "heim": "Kings",
+              "gast": "76ers",
+              "ergebnis": "85:128"
+            },
             {
               "datum": "Mi 30.12.",
               "heim": "Grizzlies",
@@ -3724,27 +3770,8 @@
               "heim": "Pacers",
               "gast": "Clippers",
               "ergebnis": "120:118"
-            },
-            {
-              "datum": "Mi 30.12.",
-              "heim": "Hornets",
-              "gast": "Magic",
-              "ergebnis": "102:79"
-            },
-            {
-              "datum": "Di 29.12.",
-              "heim": "Suns",
-              "gast": "Warriors",
-              "ergebnis": "110:107"
-            },
-            {
-              "datum": "Di 29.12.",
-              "heim": "Nuggets",
-              "gast": "Timberwolves",
-              "ergebnis": "101:113"
             }
-          ],
-          "hinweis": "Lakers – Rockets, Trail Blazers – Nets und Kings – 76ers waren bei Redaktionsschluss noch nicht beendet. In der Nacht zu Donnerstag spielen unter anderem Hawks und Bucks sowie Thunder und Heat gegeneinander."
+          ]
         }
       },
       {
@@ -3928,6 +3955,30 @@
           "letzte": [
             {
               "datum": "Mi 30.12.",
+              "heim": "Ducks",
+              "gast": "Maple Leafs",
+              "ergebnis": "2:5"
+            },
+            {
+              "datum": "Mi 30.12.",
+              "heim": "Kraken",
+              "gast": "Flyers",
+              "ergebnis": "3:1"
+            },
+            {
+              "datum": "Mi 30.12.",
+              "heim": "Mammoth",
+              "gast": "Devils",
+              "ergebnis": "5:2"
+            },
+            {
+              "datum": "Mi 30.12.",
+              "heim": "Avalanche",
+              "gast": "Blues",
+              "ergebnis": "5:3"
+            },
+            {
+              "datum": "Mi 30.12.",
               "heim": "Penguins",
               "gast": "Hurricanes",
               "ergebnis": "4:7"
@@ -3950,33 +4001,8 @@
               "heim": "Rangers",
               "gast": "Red Wings",
               "ergebnis": "5:4"
-            },
-            {
-              "datum": "Mi 30.12.",
-              "heim": "Canadiens",
-              "gast": "Blue Jackets",
-              "ergebnis": "3:4"
-            },
-            {
-              "datum": "Mi 30.12.",
-              "heim": "Blackhawks",
-              "gast": "Golden Knights",
-              "ergebnis": "2:5"
-            },
-            {
-              "datum": "Mi 30.12.",
-              "heim": "Flames",
-              "gast": "Sharks",
-              "ergebnis": "5:1"
-            },
-            {
-              "datum": "Di 29.12.",
-              "heim": "Canucks",
-              "gast": "Kings",
-              "ergebnis": "2:3"
             }
-          ],
-          "hinweis": "Avalanche – Blues, Mammoth – Devils, Kraken – Flyers und Ducks – Maple Leafs waren bei Redaktionsschluss noch nicht beendet oder nicht belegt."
+          ]
         }
       },
       {
@@ -4228,6 +4254,33 @@
       "meldungen": [
         {
           "tag": "Unternehmen",
+          "titel": "Johnson & Johnson zieht den 5,5-Mrd.-$-Vergleich im Streit um Babypuder durch",
+          "warum": "Betroffen sind rund 70.000 Klagende, die Puder für Eierstockkrebs verantwortlich machen. Die ersten 3 Mrd. $ fließen im ersten Quartal. Künftige Klagen deckt der Vergleich nicht ab.",
+          "quelle": "Reuters",
+          "url": "https://finance.yahoo.com/news/j-j-moves-ahead-5-162206994.html",
+          "zeit": "29.12., 17:42",
+          "medien": [
+            "Reuters",
+            "Insurance Journal",
+            "Times Live",
+            "ZDFheute"
+          ]
+        },
+        {
+          "tag": "Handel",
+          "titel": "China droht mit Gegenmaßnahmen, falls die US-Chipgesetze umgesetzt werden",
+          "warum": "Außenamtssprecherin Mao Ning sieht Lieferketten für Halbleiter in Gefahr. Konkrete Schritte nennt Peking nicht. Mögliches Ziel sind Seltene Erden, die China weltweit zu rund 90 % verarbeitet.",
+          "quelle": "The National",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/28/china-chip-export-laws-trump-taiwan/",
+          "zeit": "28.12.",
+          "medien": [
+            "The National",
+            "AP",
+            "Asia Times"
+          ]
+        },
+        {
+          "tag": "Unternehmen",
           "titel": "Moderna gewinnt in der Berufung und spart 1,3 Mrd. $ im Patentstreit mit Arbutus",
           "warum": "Das Gericht sieht Moderna als Auftragnehmer der Regierung geschützt. Die Aktie stieg um 6,9 %, Arbutus fiel um 18,2 %. Arbutus kann das Urteil noch prüfen lassen.",
           "quelle": "Reuters",
@@ -4297,29 +4350,6 @@
             "dpa",
             "Handelsblatt",
             "ZDFheute"
-          ]
-        },
-        {
-          "tag": "Daten",
-          "titel": "US-Güterdefizit steigt im November auf den Rekordwert von 162,7 Mrd. $",
-          "warum": "Erwartet waren rund 146 Mrd. $. Die Exporte fielen um 3,0 %, die Importe stiegen um 1,8 %, vor allem bei Investitionsgütern. Das dürfte die Wachstumsschätzungen für das vierte Quartal belasten.",
-          "quelle": "Stock Analysis",
-          "url": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/",
-          "zeit": "28.12.",
-          "medien": [
-            "Stock Analysis",
-            "InvestingLive"
-          ]
-        },
-        {
-          "tag": "Seltene Erden",
-          "titel": "Erster Test am 10. Januar: Dann endet Chinas Pause bei den Exportkontrollen für Seltene Erden",
-          "warum": "Eine einfache Verlängerung wäre ein Zeichen, dass Peking den Handelsfrieden halten will. Eine Verzögerung oder neue Bedingungen wären ein Warnsignal, auch für deutsche Auto- und Maschinenbauer.",
-          "quelle": "investingLive",
-          "url": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/",
-          "zeit": "28.12., 22:51",
-          "medien": [
-            "investingLive"
           ]
         }
       ]
@@ -5049,6 +5079,19 @@
       "lage": "Der Streit um Kuba prägt die Diplomatie, Trump spricht von guten Gesprächen. In Serbien gewann der Kandidat der Studentenbewegung die Präsidentenwahl klar. In Bangladesch stieg die Zahl der Toten auf 17, in Mosambik starben bei einem Überfall auf eine Kirche mindestens 34 Menschen.",
       "meldungen": [
         {
+          "tag": "Kuba",
+          "titel": "UN-Sicherheitsrat: Guterres verurteilt den US-Angriff auf Kuba, US-Botschafter Waltz hält weitere Schläge für möglich",
+          "warum": "Guterres ruft alle Seiten zur Zurückhaltung auf; Waltz nennt den Angriff notwendig und sagt, alle Optionen lägen auf dem Tisch.",
+          "quelle": "Reuters",
+          "url": "https://wkzo.com/2026/12/29/un-chief-calls-for-restraint-at-security-council-meeting-on-cuba-strikes/",
+          "zeit": "29.12., 16:26",
+          "medien": [
+            "Reuters",
+            "AP",
+            "The Hill"
+          ]
+        },
+        {
           "tag": "Serbien",
           "titel": "Serbien: Radomir Šaičić, Kandidat der Studentenbewegung, gewinnt die Präsidentenwahl klar",
           "warum": "Der Chemieprofessor holte laut vorläufigen Ergebnissen über 80 % schon im ersten Wahlgang. Vučićs Partei stellte keinen Kandidaten, die Beteiligung war niedrig. Vučić hatte das Amt im September vorzeitig abgegeben.",
@@ -5130,17 +5173,6 @@
           "quelle": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
           "zeit": "28.12.",
-          "medien": [
-            "Al Jazeera"
-          ]
-        },
-        {
-          "tag": "Analyse",
-          "titel": "Was die USA vom Angriff auf Kuba haben könnten",
-          "warum": "Trump räumt ein, dass es keine ausdrücklichen Hinweise auf Angriffspläne Kubas gab. Fachleute verweisen auf Rubios altes Ziel eines Machtwechsels, auf Nickel und Kobalt und auf den Zeitpunkt kurz vor dem Machtwechsel im Kongress.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba",
-          "zeit": "29.12.",
           "medien": [
             "Al Jazeera"
           ]
@@ -5573,6 +5605,56 @@
       "lage": "In der Ukraine soll nach einer Nacht mit Raketen und Stromausfällen um 22:01 Uhr die Waffenruhe beginnen. Trump erwägt neue große Angriffe auf Iran und verhandelt nach eigenen Worten mit Kuba. Im Norden Mosambiks starben bei einem Überfall auf eine Kirche mindestens 34 Menschen.",
       "meldungen": [
         {
+          "tag": "Kuba",
+          "titel": "Kubas Präsident Díaz-Canel schließt Zugeständnisse an die USA aus",
+          "warum": "Auf einer Kundgebung in Havanna sprach er von „imperialer Aggression“. Trump hält sich weitere Angriffe offen, damit ist kein Ausweg aus der Krise zu erkennen.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
+          "zeit": "29.12.",
+          "medien": [
+            "Al Jazeera",
+            "The Gateway Pundit"
+          ]
+        },
+        {
+          "tag": "Jemen",
+          "titel": "Markt bei Taiz getroffen: Houthis melden 18 Tote und beschuldigen Saudi-Arabien, Jemens Regierung die Houthis",
+          "warum": "Laut den Houthis war es ein saudischer Luftangriff, laut Regierungstruppen schlug dort eine Houthi-Rakete ein. Unabhängig geprüft ist beides nicht; auch 21 Verletzte werden gemeldet.",
+          "quelle": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-18-killed-strike-taiz-yemen-government-denies-blame",
+          "zeit": "27.12., 20:41",
+          "medien": [
+            "Middle East Eye",
+            "Reuters",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "tag": "Taiz",
+          "titel": "Regierungstruppen: Houthis feuern binnen 24 Stunden 14 ballistische Raketen auf Taiz",
+          "warum": "Die Miliz rückt näher an den Stadtrand und hält Teile des Berges Sabr. Der Gouverneur will Bewohner für die Verteidigung mobilisieren. Die Zahlen stammen von einer Kriegspartei.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz",
+          "zeit": "27.12.",
+          "medien": [
+            "Al Jazeera"
+          ]
+        },
+        {
+          "tag": "Hormus",
+          "titel": "Zwei Tanker an einem Tag in der Straße von Hormus getroffen, ein Seemann verletzt",
+          "warum": "Laut UKMTO schlugen Geschosse rund 17 km östlich von Kumzar und rund 13 km nördlich von Chasab ein. Wer schoss, ist offen. Beide Orte liegen in Oman direkt an der Meerenge.",
+          "quelle": "Reuters",
+          "url": "https://www.arabnews.com/middle-east/2-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-3018102",
+          "zeit": "28.12., 22:57",
+          "medien": [
+            "Reuters",
+            "Arab News",
+            "Jerusalem Post",
+            "Middle East Eye"
+          ]
+        },
+        {
           "tag": "Mosambik",
           "titel": "Mindestens 34 Tote bei Angriff auf eine Kirche im Norden Mosambiks",
           "warum": "Der Überfall in der Provinz Niassa geschah schon am 20. Dezember, die Zahl nennt das Hilfswerk Kirche in Not. Laut einer Sicherheitsquelle bekennt sich der Islamische Staat, bestätigt ist das nicht.",
@@ -5616,54 +5698,6 @@
           "medien": [
             "Reuters",
             "Internazionale"
-          ]
-        },
-        {
-          "tag": "Iran",
-          "titel": "US-Militär zerstört iranische Seedrohne, die in der Straße von Hormus Minen legen sollte",
-          "warum": "So stellt es das Regionalkommando CENTCOM dar, eine unabhängige Bestätigung gibt es nicht. Minen wären für die Schifffahrt gefährlicher als einzelne Treffer, weil sie die ganze Route sperren können.",
-          "quelle": "Iran International",
-          "url": "https://www.iranintl.com/en/liveblog/202612267802",
-          "zeit": "29.12., 01:00",
-          "medien": [
-            "Iran International",
-            "Trend",
-            "ANI"
-          ]
-        },
-        {
-          "tag": "Kuba",
-          "titel": "Kuba bestreitet jedes Gespräch mit Rubio und fordert Sondersitzungen der UN",
-          "warum": "Trump sagt, Rubio habe noch am Sonntag mit Kubas Führung gesprochen. Außenminister Rodríguez widerspricht: Weder vor noch während noch seit dem Angriff habe es Gespräche gegeben. Damit ist offen, ob die angekündigten Verhandlungen überhaupt stattfinden.",
-          "quelle": "Latin Times",
-          "url": "https://www.latintimes.com/cuba-denies-talks-washington-after-havana-strike-603563",
-          "zeit": "28.12., 18:24",
-          "medien": [
-            "Latin Times",
-            "Times of Israel",
-            "Dawn"
-          ]
-        },
-        {
-          "tag": "Analyse",
-          "titel": "Was die USA vom Angriff auf Kuba haben könnten",
-          "warum": "Trump räumt ein, dass es keine ausdrücklichen Hinweise auf Angriffspläne Kubas gab. Fachleute verweisen auf Rubios altes Ziel eines Machtwechsels, auf Nickel und Kobalt und auf den Zeitpunkt kurz vor dem Machtwechsel im Kongress.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba",
-          "zeit": "29.12.",
-          "medien": [
-            "Al Jazeera"
-          ]
-        },
-        {
-          "tag": "Luftfahrt",
-          "titel": "Fluggesellschaften streichen Flüge nach Kuba, US-Luftraumsperre bis Dienstag 15 Uhr verlängert",
-          "warum": "American, Delta und Southwest setzten ihre Flüge aus, die Lufthansa-Gruppe meidet den Luftraum mindestens 24 Stunden. Kubas Tourismus lag schon vorher am Boden: 67 % weniger Gäste als im Vorjahr.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes",
-          "zeit": "28.12.",
-          "medien": [
-            "Al Jazeera"
           ]
         }
       ]
@@ -5986,6 +6020,19 @@
       "lage": "Die Ukraine sichert sich weitere Patriot-Raketen, während rund 60 bezahlte Geschosse laut NBC im Pentagon festhängen. Italien will vor der Wahl keine neuen Waffen liefern. Deutschlands Rüstungsexporte erreichen 2026 mit 20,7 Mrd. € einen Rekord.",
       "meldungen": [
         {
+          "tag": "Südkorea",
+          "titel": "Südkoreas Präsident Lee: Bau eines atomgetriebenen U-Boots ist angelaufen – Brennstoff aus den USA fehlt noch",
+          "warum": "Detailplanung und Bauvertrag sind für 2027 geplant, das erste Boot soll Mitte der 2030er-Jahre vom Stapel laufen. Über das angereicherte Uran wurde mit Washington bisher nur einmal auf Arbeitsebene verhandelt.",
+          "quelle": "Kyunghyang Shinmun",
+          "url": "https://www.khan.co.kr/en/article/202612261837067/",
+          "zeit": "26.12., 10:37",
+          "medien": [
+            "Kyunghyang Shinmun",
+            "ZDFheute",
+            "IntelliNews"
+          ]
+        },
+        {
           "tag": "Finnland",
           "titel": "Putin räumt gegenüber Finnlands Präsident Stubb ein: Russischer Marschflugkörper flog in finnischen Luftraum",
           "warum": "Er nennt es einen technischen Defekt. Finnische Jets hatten die Ch-101 am 23. Dezember abgeschossen. Stubb verlangt eine vollständige Aufklärung.",
@@ -6073,19 +6120,6 @@
           "medien": [
             "The Guardian",
             "Reuters"
-          ]
-        },
-        {
-          "tag": "Sicherheit",
-          "titel": "Röwekamp (CDU): Politik muss den Menschen die Gefahr durch Russland offen erklären",
-          "warum": "Der Vorsitzende des Verteidigungsausschusses nennt die Bedrohung in der „Welt am Sonntag“ konkret; sie herunterzuspielen ergebe keinen Sinn.",
-          "quelle": "t-online",
-          "url": "https://t-online.de/nachrichten/ukraine/id_101587250/ukraine-krieg-aktuell-cdu-politiker-fordert-klartext-ueber-russland.html",
-          "zeit": "25.12., 13:42",
-          "medien": [
-            "t-online",
-            "ZDFheute",
-            "Welt"
           ]
         }
       ]
@@ -7305,7 +7339,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 30.12., 05:16 Uhr",
+    "stand": "Stand 30.12., 09:06 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7521,8 +7555,21 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "In der Nacht trafen ballistische Raketen Kiew und Umgebung, ein Mensch starb, mindestens vier wurden verletzt. Eine Störung im Stromnetz legte Krywyj Rih und das Gebiet Kirowohrad lahm, 223 Bergleute saßen unter Tage fest. Um 22:01 Uhr soll die 48-stündige Neujahrs-Waffenruhe beginnen, am 30. und 31. Dezember werden 1.400 Gefangene ausgetauscht.",
+        "lage": "In der Nacht trafen ballistische Raketen Kiew und Umgebung, ein Mensch starb, mindestens vier wurden verletzt. Eine Störung im Stromnetz legte Krywyj Rih und das Gebiet Kirowohrad lahm; von 223 Bergleuten waren am Morgen noch 146 unter Tage, der Strom kehrt schrittweise zurück. Um 22:01 Uhr soll die 48-stündige Neujahrs-Waffenruhe beginnen, am 30. und 31. Dezember werden 1.400 Gefangene ausgetauscht.",
         "meldungen": [
+          {
+            "tag": "Ukraine",
+            "titel": "Blackout in Krywyj Rih: 146 von 223 Bergleuten sind noch unter Tage",
+            "warum": "Der Strom kehrt nach den russischen Angriffen seit dem Morgen schrittweise zurück. Die Behörden warnen vor starken Spannungsschwankungen.",
+            "quelle": "NV",
+            "url": "https://nv.ua/ukr/ukraine/events/blekaut-u-krivomu-rozi-pidyom-shahtariv-z-pid-zemli-trivaye-50671902.html",
+            "zeit": "30.12., 08:06",
+            "medien": [
+              "NV",
+              "Blick",
+              "Berliner Zeitung"
+            ]
+          },
           {
             "tag": "Luftkrieg",
             "titel": "Raketen auf Kiew Stunden vor der Waffenruhe: ein Toter bei Kiew, mindestens vier Verletzte",
@@ -7534,18 +7581,6 @@
               "ERR",
               "Kyiv Independent",
               "AFP"
-            ]
-          },
-          {
-            "tag": "Ukraine",
-            "titel": "Systemstörung im ukrainischen Stromnetz: Krywyj Rih ohne Strom, 223 Bergleute saßen unter Tage fest",
-            "warum": "Die Störung begann um 1:55 Uhr deutscher Zeit während russischer Angriffe. Auch das Gebiet Kirowohrad ist dunkel, in Odessa gibt es große Ausfälle. Die Bergung der Bergleute läuft, wann der Strom zurückkommt, ist offen.",
-            "quelle": "RBC-Ukraine",
-            "url": "https://www.rbc.ua/ukr/news/ukrayini-stalasya-sistemna-avariya-energosistemi-1798599463.html",
-            "zeit": "30.12., 03:57",
-            "medien": [
-              "RBC-Ukraine",
-              "UNN"
             ]
           },
           {
@@ -7593,8 +7628,21 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Trump erwägt laut Axios, die großen Angriffe auf Iran binnen Wochen wieder aufzunehmen; entschieden ist nichts. Teheran hat auf das US-Gesprächsangebot nicht geantwortet und verlangt ein Ende von Sanktionen und Seeblockade. In und vor der Straße von Hormus werden weiter Schiffe getroffen, zuletzt der katarische LNG-Tanker „Bu Samra“.",
+        "lage": "Trump erwägt laut Axios, die großen Angriffe auf Iran binnen Wochen wieder aufzunehmen; entschieden ist nichts. Teheran wolle „verzweifelt“ einen Deal, halte sich aber zurück, sagt Trump. Die Revolutionsgarden melden zwei brennende Tanker in der Straße von Hormus und kritisieren Südkoreas Marineeinsatz dort.",
         "meldungen": [
+          {
+            "tag": "Hormus",
+            "titel": "Revolutionsgarden: Zwei Tanker sind in der Straße von Hormus explodiert und in Brand geraten",
+            "warum": "Teheran wirft den Schiffen Ölschmuggel auf nicht genehmigten Routen vor. Namen, Ursache und mögliche Opfer nennt die Erklärung nicht.",
+            "quelle": "Express Tribune",
+            "url": "https://tribune.com.pk/story/2648098/irans-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz",
+            "zeit": "30.12., 07:08",
+            "medien": [
+              "Express Tribune",
+              "Al Jazeera",
+              "Mehr News"
+            ]
+          },
           {
             "tag": "Iran",
             "titel": "Axios: Trump erwägt, den Krieg gegen Iran binnen Wochen wieder auszuweiten",
@@ -7647,20 +7695,6 @@
               "Israel National News",
               "Trend"
             ]
-          },
-          {
-            "tag": "Hormus",
-            "titel": "Zwei Tanker an einem Tag in der Straße von Hormus getroffen, ein Seemann verletzt",
-            "warum": "Laut UKMTO schlugen Geschosse rund 17 km östlich von Kumzar und rund 13 km nördlich von Chasab ein. Wer schoss, ist offen. Beide Orte liegen in Oman direkt an der Meerenge.",
-            "quelle": "Reuters",
-            "url": "https://www.arabnews.com/middle-east/2-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-3018102",
-            "zeit": "28.12., 22:57",
-            "medien": [
-              "Reuters",
-              "Arab News",
-              "Jerusalem Post",
-              "Middle East Eye"
-            ]
           }
         ]
       },
@@ -7670,8 +7704,20 @@
         "name": "USA – Kuba",
         "stufe": 2,
         "seit": "Januar 2026 (US-Ölblockade)",
-        "lage": "Trump sagt, Außenminister Rubio habe Havanna die Bedingungen der USA vorgelegt und die Gespräche liefen „sehr gut“. Inhalte und Gesprächspartner nennt Washington nicht. Trump droht mit weiteren Angriffen, falls die Gespräche scheitern; Kubas Präsident Díaz-Canel schließt Zugeständnisse aus.",
+        "lage": "Trump sagt, Außenminister Rubio habe Havanna die Bedingungen der USA vorgelegt und die Gespräche liefen „sehr gut“. Laut New York Times sprach Rubio mit Raúl Castros Enkel; Inhalte nennt Washington nicht. Trump droht mit weiteren Angriffen, falls die Gespräche scheitern; Kubas Präsident Díaz-Canel schließt Zugeständnisse aus.",
         "meldungen": [
+          {
+            "tag": "Kuba",
+            "titel": "Trump lobt „extrem gute“ Gespräche mit Kuba; Rubio sprach laut New York Times mit Raúl Castros Enkel",
+            "warum": "Kubas Regierung hatte am Montag noch jedes Gespräch bestritten. Trump sagt zudem, ein Teil der Waffen auf Kuba könne aus Iran stammen; belegt ist das nicht.",
+            "quelle": "Euronews",
+            "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
+            "zeit": "30.12., 08:55",
+            "medien": [
+              "Euronews",
+              "New York Times"
+            ]
+          },
           {
             "tag": "Kuba",
             "titel": "Trump: Rubio hat Havanna die Bedingungen der USA vorgelegt, die Gespräche laufen „sehr gut“",
@@ -7723,18 +7769,6 @@
               "CBS News",
               "Handelsblatt"
             ]
-          },
-          {
-            "tag": "Kuba",
-            "titel": "Kubas Präsident Díaz-Canel schließt Zugeständnisse an die USA aus",
-            "warum": "Auf einer Kundgebung in Havanna sprach er von „imperialer Aggression“. Trump hält sich weitere Angriffe offen, damit ist kein Ausweg aus der Krise zu erkennen.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
-            "zeit": "29.12.",
-            "medien": [
-              "Al Jazeera",
-              "The Gateway Pundit"
-            ]
           }
         ]
       },
@@ -7744,8 +7778,33 @@
         "name": "Jemen: Houthis gegen Saudi-Arabien",
         "stufe": 3,
         "seit": "Juli 2026 (Ende der Waffenruhe)",
-        "lage": "In der Hafenstadt Mocha starben laut Houthis 28 Menschen bei einem Luftangriff, den sie Saudi-Arabien zuschreiben. Die Regierungsseite sagt, sie habe bewaffnete Houthis angegriffen. In Taiz sind laut UN rund eine Million Menschen eingeschlossen; für die Provinz meldeten Truppen aufseiten Riads zuletzt 36 Luftangriffe an einem Tag.",
+        "lage": "Die Houthis melden Angriffe auf saudische Energieanlagen in Nadschran, Dschasan und bei Yanbu und fordern die Räumung von sieben saudischen Häfen am Roten Meer. Riad bestätigt die Treffer nicht; an der Raffinerie Dschasan traf ein Geschoss einen Tanker. In Mocha starben laut Houthis zuvor 28 Menschen bei einem Luftangriff, den sie Saudi-Arabien zuschreiben.",
         "meldungen": [
+          {
+            "tag": "Jemen",
+            "titel": "Houthis melden Angriffe auf saudische Energieanlagen und fordern die Räumung von sieben Häfen am Roten Meer",
+            "warum": "Genannt werden Anlagen in Nadschran und Dschasan, eine Aramco-Pumpstation östlich von Yanbu und der Flughafen Abha. Saudi-Arabien bestätigt das nicht. Schiffen, die etwa Dschidda oder Yanbu nicht meiden, drohen die Houthis mit Beschuss.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+            "zeit": "30.12.",
+            "medien": [
+              "Al Jazeera",
+              "Reuters"
+            ]
+          },
+          {
+            "tag": "Rotes Meer",
+            "titel": "Tanker an der Aramco-Raffinerie Dschasan von Geschoss getroffen, Besatzung unverletzt",
+            "warum": "Die Raffinerie kann 400.000 Barrel am Tag verarbeiten. Wer geschossen hat, ist offen. Saudi-Arabien hob seine Warnung für die Region nach wenigen Minuten wieder auf.",
+            "quelle": "Reuters",
+            "url": "https://www.brecorder.com/news/40455982/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery",
+            "zeit": "30.12., 04:14",
+            "medien": [
+              "Reuters",
+              "Al Jazeera",
+              "Express Tribune"
+            ]
+          },
           {
             "titel": "Houthis: 28 Tote bei saudischem Luftangriff auf die Hafenstadt Mocha",
             "warum": "Zwölf weitere Menschen wurden verletzt, die Zahl könnte steigen. Die Regierungsseite bestreitet, Zivilisten angegriffen zu haben; Reuters konnte die Angaben nicht prüfen. Mocha liegt nahe der Handelsroute durch Bab al-Mandab.",
@@ -7781,30 +7840,6 @@
             "medien": [
               "Al Jazeera",
               "Iran International"
-            ]
-          },
-          {
-            "tag": "Jemen",
-            "titel": "Markt bei Taiz getroffen: Houthis melden 18 Tote und beschuldigen Saudi-Arabien, Jemens Regierung die Houthis",
-            "warum": "Laut den Houthis war es ein saudischer Luftangriff, laut Regierungstruppen schlug dort eine Houthi-Rakete ein. Unabhängig geprüft ist beides nicht; auch 21 Verletzte werden gemeldet.",
-            "quelle": "Middle East Eye",
-            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-18-killed-strike-taiz-yemen-government-denies-blame",
-            "zeit": "27.12., 20:41",
-            "medien": [
-              "Middle East Eye",
-              "Reuters",
-              "Al Jazeera"
-            ]
-          },
-          {
-            "tag": "Taiz",
-            "titel": "Regierungstruppen: Houthis feuern binnen 24 Stunden 14 ballistische Raketen auf Taiz",
-            "warum": "Die Miliz rückt näher an den Stadtrand und hält Teile des Berges Sabr. Der Gouverneur will Bewohner für die Verteidigung mobilisieren. Die Zahlen stammen von einer Kriegspartei.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz",
-            "zeit": "27.12.",
-            "medien": [
-              "Al Jazeera"
             ]
           }
         ]
@@ -8107,16 +8142,14 @@
     "diplomatie": [
       {
         "tag": "Kuba",
-        "titel": "Trump: Rubio hat Havanna die Bedingungen der USA vorgelegt, die Gespräche laufen „sehr gut“",
-        "warum": "Welche Bedingungen das sind und mit wem Rubio spricht, sagt Washington nicht. Trump droht mit weiteren Angriffen, falls die Gespräche scheitern. Kubas Regierung hatte am Montag jedes Gespräch bestritten.",
-        "quelle": "Investing.com",
-        "url": "https://www.yahoo.com/news/politics/articles/trump-signals-progress-cuba-talks-021728103.html",
-        "zeit": "30.12., 03:17",
+        "titel": "Trump lobt „extrem gute“ Gespräche mit Kuba; Rubio sprach laut New York Times mit Raúl Castros Enkel",
+        "warum": "Kubas Regierung hatte am Montag noch jedes Gespräch bestritten. Trump sagt zudem, ein Teil der Waffen auf Kuba könne aus Iran stammen; belegt ist das nicht.",
+        "quelle": "Euronews",
+        "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
+        "zeit": "30.12., 08:55",
         "medien": [
-          "Investing.com",
-          "Just the News",
-          "ABC News",
-          "CBS News"
+          "Euronews",
+          "New York Times"
         ]
       },
       {
@@ -8174,6 +8207,19 @@
     ],
     "ruestung": [
       {
+        "tag": "NATO",
+        "titel": "Rutte: Nato bereitet sich auf mögliche russische Atomwaffen im All vor",
+        "warum": "Westliche Geheimdienste warnten im November vor einem Satelliten mit Atomsprengkopf. Moskau weist das zurück, öffentliche Belege fehlen. Eine Explosion im All könnte viele Satelliten zerstören.",
+        "quelle": "dpa-AFX",
+        "url": "https://de.investing.com/news/economy-news/roundup-nato-rustet-sich-gegen-mogliche-russische-atomwaffen-im-all-3824665",
+        "zeit": "30.12., 06:35",
+        "medien": [
+          "dpa-AFX",
+          "Freie Presse",
+          "ZDFheute"
+        ]
+      },
+      {
         "tag": "Ukraine",
         "titel": "Italien verlängert die Ukraine-Hilfe bis Ende 2027, schickt vor der Wahl aber keine neuen Waffen",
         "warum": "Das ist ein Kompromiss zwischen Meloni und Salvini, dessen Lega Lieferungen blockieren wollte. Gewählt wird womöglich schon im Mai oder Juni.",
@@ -8224,23 +8270,10 @@
           "ZDFheute",
           "Jüdische Allgemeine"
         ]
-      },
-      {
-        "tag": "Südkorea",
-        "titel": "Südkoreas Präsident Lee: Bau eines atomgetriebenen U-Boots ist angelaufen – Brennstoff aus den USA fehlt noch",
-        "warum": "Detailplanung und Bauvertrag sind für 2027 geplant, das erste Boot soll Mitte der 2030er-Jahre vom Stapel laufen. Über das angereicherte Uran wurde mit Washington bisher nur einmal auf Arbeitsebene verhandelt.",
-        "quelle": "Kyunghyang Shinmun",
-        "url": "https://www.khan.co.kr/en/article/202612261837067/",
-        "zeit": "26.12., 10:37",
-        "medien": [
-          "Kyunghyang Shinmun",
-          "ZDFheute",
-          "IntelliNews"
-        ]
       }
     ],
     "markt": {
-      "lage": "Brent schloss am Dienstag 0,9 % tiefer bei 89,37 $, obwohl Trump laut Axios neue Angriffe auf Iran erwägt; am Morgen kostet das Fass 88,80 $. Gold fiel auf rund 3.540 $, TTF-Gas auf knapp 65 €. Rheinmetall gewann am Dienstag 1,3 %.",
+      "lage": "Brent schloss am Dienstag 0,9 % tiefer bei 89,37 $, obwohl Trump laut Axios neue Angriffe auf Iran erwägt; am Mittwochmorgen fiel es trotz der gemeldeten Houthi-Angriffe weiter auf 88,35 $. Gold fiel auf rund 3.540 $, TTF-Gas auf knapp 65 €. Rheinmetall gewann am Dienstag 1,3 %.",
       "routen": [
         {
           "route": "Straße von Hormus",
@@ -8248,7 +8281,7 @@
         },
         {
           "route": "Rotes Meer / Bab al-Mandab",
-          "status": "saudischer Luftangriff auf die Hafenstadt Mocha nahe der Meerenge, laut Houthis 28 Tote (gemeldet 28./29.12.)"
+          "status": "Houthis fordern die Räumung von sieben saudischen Häfen (u. a. Dschidda, Yanbu) und drohen Schiffen; Tanker an der Raffinerie Dschasan getroffen (30.12.)"
         },
         {
           "route": "Suezkanal",
@@ -8361,31 +8394,31 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, IOM, libanesisches Gesundheitsministerium, Houthi-Behörden laut Reuters, UN-Angaben zu Kuba laut Al Jazeera; UN News 7. und 17.12.; Dabanga (Sudan, 21.12.); Al Jazeera (Sudan, 29.12.); RBC-Ukraine (30.12.); Stand 30.12.2026"
   },
   "briefing": {
-    "stand": "30.12., 05:16 Uhr",
+    "stand": "30.12., 09:06 Uhr",
     "saetze": [
       {
         "tag": "Ukraine",
-        "text": "Stunden vor der Waffenruhe um 22:01 Uhr hat Russland Kiew mit ballistischen Raketen beschossen, ein Mensch starb. Eine Störung im Stromnetz ließ Krywyj Rih ohne Strom, 223 Bergleute saßen unter Tage fest. Der Austausch von 1.400 Gefangenen soll trotzdem laufen.",
-        "quelle": "RBC-Ukraine",
-        "url": "https://www.rbc.ua/ukr/news/ukrayini-stalasya-sistemna-avariya-energosistemi-1798599463.html"
+        "text": "Stunden vor der Waffenruhe um 22:01 Uhr hat Russland den Raum Kiew mit ballistischen Raketen beschossen, ein Mensch starb. In Krywyj Rih waren nach dem Stromausfall am Morgen noch 146 von 223 Bergleuten unter Tage. Heute soll der Austausch von 1.400 Gefangenen beginnen.",
+        "quelle": "NV",
+        "url": "https://nv.ua/ukr/ukraine/events/blekaut-u-krivomu-rozi-pidyom-shahtariv-z-pid-zemli-trivaye-50671902.html"
       },
       {
         "tag": "Zinsen",
-        "text": "Um 20 Uhr erscheint das Protokoll der Fed-Sitzung vom 9. Dezember. Händler sehen rund 83 % Wahrscheinlichkeit für die nächste Erhöhung am 27. Januar. Der S&P 500 schloss 0,3 % tiefer bei 7.393 Punkten, Frankfurt handelt heute nur bis 14 Uhr.",
+        "text": "Um 20 Uhr erscheint das Fed-Protokoll vom 9. Dezember, Händler sehen rund 83 % für eine Erhöhung am 27. Januar. In Spanien sank die Inflation stärker als erwartet auf 3,5 %. Der Dax lag vorbörslich 0,2 % im Plus, Handelsschluss ist heute um 14 Uhr.",
         "quelle": "FinanceFeeds",
         "url": "https://financefeeds.com/fed-rate-hike-odds-hold-at-87-despite-white-house/"
       },
       {
-        "tag": "Iran",
-        "text": "Trump erwägt laut Axios, die großen Angriffe auf Iran binnen Wochen wieder aufzunehmen; entschieden ist nichts. Der Ölmarkt bleibt gelassen: Brent schloss mit 89,37 $ unter 90 $.",
-        "quelle": "Axios",
-        "url": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel"
+        "tag": "Golf",
+        "text": "Die Houthis melden Angriffe auf saudische Energieanlagen und fordern die Räumung von sieben Häfen am Roten Meer. Riad bestätigt das nicht. Brent fiel trotzdem um 1,1 % auf 88,35 $, weil die US-Vorräte steigen.",
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
       },
       {
         "tag": "Kuba",
-        "text": "Washington hat Havanna seine Bedingungen übermittelt, Trump nennt die Gespräche „sehr gut“ und droht zugleich mit weiteren Angriffen. 18 demokratische Senatoren verlangen, dass der Kongress vorher zustimmt.",
-        "quelle": "Investing.com",
-        "url": "https://www.yahoo.com/news/politics/articles/trump-signals-progress-cuba-talks-021728103.html"
+        "text": "Trump nennt die Gespräche mit Havanna „extrem gut“, laut New York Times sprach Außenminister Rubio mit Raúl Castros Enkel. 18 demokratische Senatoren verlangen, dass der Kongress weiteren Angriffen vorher zustimmt.",
+        "quelle": "Euronews",
+        "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
       },
       {
         "tag": "Energie",
@@ -8398,7 +8431,7 @@
       {
         "tag": "Ukraine",
         "titel": "Raketen auf Kiew und Stromausfälle, am Abend soll die Neujahrs-Waffenruhe beginnen",
-        "text": "Russland hat in der Nacht zu Mittwoch erneut ukrainische Städte angegriffen. In Kiew und Umgebung schlugen gegen 23:15 Uhr und zwischen 1 und 2 Uhr deutscher Zeit ballistische Raketen ein. Ein Mensch starb, mindestens vier wurden verletzt. Um 1:55 Uhr kam es während der Angriffe zu einer Systemstörung im Stromnetz: Krywyj Rih und das Gebiet Kirowohrad waren ohne Strom, auch in Odessa fiel er großflächig aus. In Krywyj Rih saßen 223 Bergleute unter Tage fest, ihre Bergung lief am frühen Morgen. Schon am Dienstag war der Strom in neun Regionen unterbrochen.\n\nUm 22:01 Uhr soll trotzdem die zweite 48-stündige Waffenruhe beginnen, die dritte folgt vom 5. bis 7. Januar. Heute und morgen sollen in Belarus 1.400 Kriegsgefangene ausgetauscht werden, je 700 von beiden Seiten. Damit kämen im Dezember gut 3.400 Menschen frei. An der Front rückte laut ISW am 28. Dezember keine Seite vor. Eine längere Feuerpause lehnt Außenminister Lawrow ab.\n\nBei der Hilfe aus dem Westen ist das Bild gemischt. Kiew hat sich weitere Abfangraketen für Patriot-Systeme gesichert, die Herkunft bleibt geheim. Laut NBC News hängen zugleich rund 60 bereits bezahlte PAC-3-Raketen im Pentagon fest. Italien verlängert seine Unterstützung bis Ende 2027, will vor der Wahl aber keine neuen Waffen schicken.",
+        "text": "Russland hat in der Nacht zu Mittwoch erneut ukrainische Städte angegriffen. In Kiew und Umgebung schlugen gegen 23:15 Uhr und zwischen 1 und 2 Uhr deutscher Zeit ballistische Raketen ein. Ein Mensch starb, mindestens vier wurden verletzt. Um 1:55 Uhr kam es während der Angriffe zu einer Systemstörung im Stromnetz: Krywyj Rih und das Gebiet Kirowohrad waren ohne Strom, auch in Odessa fiel er großflächig aus. In Krywyj Rih saßen 223 Bergleute unter Tage fest, um 8:06 Uhr waren es noch 146. Der Strom kehrt dort schrittweise zurück. Schon am Dienstag war der Strom in neun Regionen unterbrochen.\n\nUm 22:01 Uhr soll trotzdem die zweite 48-stündige Waffenruhe beginnen, die dritte folgt vom 5. bis 7. Januar. Heute und morgen sollen in Belarus 1.400 Kriegsgefangene ausgetauscht werden, je 700 von beiden Seiten. Damit kämen im Dezember gut 3.400 Menschen frei. An der Front rückte laut ISW am 28. Dezember keine Seite vor. Eine längere Feuerpause lehnt Außenminister Lawrow ab.\n\nBei der Hilfe aus dem Westen ist das Bild gemischt. Kiew hat sich weitere Abfangraketen für Patriot-Systeme gesichert, die Herkunft bleibt geheim. Laut NBC News hängen zugleich rund 60 bereits bezahlte PAC-3-Raketen im Pentagon fest. Italien verlängert seine Unterstützung bis Ende 2027, will vor der Wahl aber keine neuen Waffen schicken.",
         "wirkung": [
           {
             "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
@@ -8416,14 +8449,14 @@
             "warum": "Austausch und Waffenruhe sind bekannt; für den Euro zählt heute vor allem das Fed-Protokoll."
           }
         ],
-        "quelle": "RBC-Ukraine",
-        "url": "https://www.rbc.ua/ukr/news/ukrayini-stalasya-sistemna-avariya-energosistemi-1798599463.html",
-        "zeit": "30.12., 03:57"
+        "quelle": "NV",
+        "url": "https://nv.ua/ukr/ukraine/events/blekaut-u-krivomu-rozi-pidyom-shahtariv-z-pid-zemli-trivaye-50671902.html",
+        "zeit": "30.12., 08:06"
       },
       {
         "tag": "Zinsen",
         "titel": "Fed-Protokoll um 20 Uhr: Wie einig ist sich die Notenbank vor dem Januar?",
-        "text": "Am 9. Dezember stimmten alle zwölf Mitglieder für die Zinserhöhung. Das Protokoll zeigt heute, wie viele schon damals an weitere Schritte dachten. Händler rechnen mit rund 83 % für eine Erhöhung am 27. Januar. Trump nennt die Fed den „gefährlichsten Feind“ und erhöht damit den politischen Druck. Vorher kommen Spaniens Inflation (9 Uhr), der Chicagoer Einkaufsmanagerindex (15:45 Uhr) und die US-Öllagerdaten (16:30 Uhr).\n\nDer Anleihemarkt ist angespannt. Bei der letzten US-Auktion des Jahres zahlte der Staat für siebenjährige Papiere über 44 Mrd. $ 4,985 % nach 4,708 % im November. Der Anteil indirekter Bieter, zu denen ausländische Notenbanken zählen, war der niedrigste seit Februar 2021. Die zehnjährige US-Rendite schloss bei 5,07 %, die Bundrendite bei 3,28 %.\n\nDer S&P 500 verlor am Dienstag 0,3 % auf 7.393 Punkte, der Nasdaq 0,6 %. Alphabet und Chipwerte bremsten, Micron fiel um 4,5 %. Im S&P 500 sank der 50-Tage-Schnitt erstmals seit April 2025 unter den 200-Tage-Schnitt. Der Dax gewann den siebten Tag in Folge und schloss bei 26.494 Punkten. Heute ist in Frankfurt um 14 Uhr Schluss, auf das Protokoll kann der Dax also erst im neuen Jahr reagieren. Gold fiel auf rund 3.535 $, den tiefsten Stand seit fast einem Monat.",
+        "text": "Am 9. Dezember stimmten alle zwölf Mitglieder für die Zinserhöhung. Das Protokoll zeigt heute, wie viele schon damals an weitere Schritte dachten. Händler rechnen mit rund 83 % für eine Erhöhung am 27. Januar. Trump nennt die Fed den „gefährlichsten Feind“ und erhöht damit den politischen Druck. Vorher kommen der Chicagoer Einkaufsmanagerindex (15:45 Uhr) und die US-Öllagerdaten (16:30 Uhr). Aus Europa gibt es Entlastung: Spaniens Inflation sank im Dezember von 4,0 auf 3,5 %, erwartet waren 3,7 %. Die Zahlen für den Euroraum folgen am 6. Januar.\n\nDer Anleihemarkt ist angespannt. Bei der letzten US-Auktion des Jahres zahlte der Staat für siebenjährige Papiere über 44 Mrd. $ 4,985 % nach 4,708 % im November. Der Anteil indirekter Bieter, zu denen ausländische Notenbanken zählen, war der niedrigste seit Februar 2021. Die zehnjährige US-Rendite schloss bei 5,07 %, die Bundrendite bei 3,28 %.\n\nDer S&P 500 verlor am Dienstag 0,3 % auf 7.393 Punkte, der Nasdaq 0,6 %. Alphabet und Chipwerte bremsten, Micron fiel um 4,5 %. Im S&P 500 sank der 50-Tage-Schnitt erstmals seit April 2025 unter den 200-Tage-Schnitt. Der Dax gewann den siebten Tag in Folge und schloss bei 26.494 Punkten; vor Handelsbeginn am Mittwoch lag er 0,2 % höher bei rund 26.556. Heute ist in Frankfurt um 14 Uhr Schluss, auf das Protokoll kann der Dax also erst im neuen Jahr reagieren. Gold fiel auf rund 3.535 $, den tiefsten Stand seit fast einem Monat.",
         "wirkung": [
           {
             "markt": "US-Renditen 10 J.",
@@ -8451,19 +8484,19 @@
         "zeit": "29.12."
       },
       {
-        "tag": "Iran",
-        "titel": "Trump erwägt neue große Angriffe auf Iran, der Ölpreis bleibt unter 90 $",
-        "text": "Trump prüft laut Axios, den Krieg gegen Iran binnen Wochen wieder auszuweiten. Vizepräsident Vance sprach am Dienstag drei Stunden mit Israels Sicherheitsberater Alon über das Vorgehen. Entschieden ist nichts, Trump sagt, er habe keine Eile. Noch am Montag sah er den Krieg in der „letzten Phase“. Auf das schriftliche Gesprächsangebot der USA hat Teheran nicht geantwortet.\n\nIn der Straße von Hormus bleibt es gefährlich. Am Montag wurden mehrere Schiffe getroffen, darunter der katarische LNG-Tanker „Bu Samra“. Vom 17. bis 23. Dezember zählte die britische Behörde UKMTO mindestens 176 Durchfahrten, das sind rund 80 % weniger als vor dem Krieg. Im Jemen starben laut Houthis 28 Menschen bei einem Luftangriff auf die Hafenstadt Mocha; die Regierungsseite sagt, sie habe bewaffnete Houthis angegriffen.\n\nDer Ölmarkt reagiert kaum. Brent kostete am Dienstag zeitweise über 91 $ und schloss bei 89,37 $. Der Verband API meldet 8,5 Mio. Barrel mehr US-Rohöl auf Lager, erwartet war ein kleiner Rückgang. Die offiziellen EIA-Zahlen folgen um 16:30 Uhr.",
+        "tag": "Golf",
+        "titel": "Houthis bedrohen saudische Häfen, Trump erwägt neue Angriffe auf Iran, Öl fällt trotzdem",
+        "text": "Der Krieg im Jemen rückt näher an Saudi-Arabiens Ölexport. Die Houthis melden Angriffe auf Energieanlagen in Nadschran und Dschasan und auf eine Aramco-Pumpstation östlich von Yanbu. Sie fordern die Räumung von sieben Häfen am Roten Meer, darunter Dschidda und Yanbu, und drohen Schiffen mit Beschuss. Riad hat die Angriffe nicht bestätigt. An der Raffinerie Dschasan traf laut der britischen Behörde UKMTO ein Geschoss einen Tanker, die Besatzung blieb unverletzt. Das Rote Meer ist wichtig, weil Saudi-Arabien dort die Straße von Hormus umgehen kann.\n\nIn der Straße von Hormus melden die Revolutionsgarden zwei explodierte Tanker, denen sie Ölschmuggel vorwerfen. Trump prüft laut Axios, den Krieg gegen Iran binnen Wochen wieder auszuweiten; entschieden ist nichts. Er sagt, Teheran wolle „verzweifelt“ einen Deal, warte aber ab, weil die Demokraten am 3. Januar den Kongress übernehmen. Vom 17. bis 23. Dezember zählte UKMTO dort mindestens 176 Durchfahrten, rund 80 % weniger als vor dem Krieg.\n\nDer Ölmarkt schaut auf das Angebot. Brent fiel am Mittwochmorgen um 1,1 % auf 88,35 $. Der Verband API meldet 8,5 Mio. Barrel mehr US-Rohöl auf Lager, erwartet war ein kleiner Rückgang. Laut dem Analysten Tim Waterer exportiert der Nahe Osten wieder deutlich mehr Öl als kurz nach Kriegsbeginn. Die offiziellen EIA-Zahlen folgen um 16:30 Uhr.",
         "wirkung": [
           {
             "markt": "Brent",
             "richtung": "unsicher",
-            "warum": "Bestätigt die EIA den Lageraufbau: Druck nach unten. Beschließt Trump neue Angriffe oder werden Exportanlagen getroffen: deutlicher Anstieg."
+            "warum": "Bestätigt die EIA den Lageraufbau: Druck nach unten. Fallen saudische Exporte über das Rote Meer aus oder greift Trump Iran an: deutlicher Anstieg."
           },
           {
             "markt": "Tankerfracht & Versicherung",
             "richtung": "steigt",
-            "warum": "Mehrere Treffer an einem Tag und die Aussicht auf neue Angriffe sprechen für höhere Prämien."
+            "warum": "Die Drohung gegen sieben saudische Häfen und neue Treffer sprechen für höhere Prämien."
           },
           {
             "markt": "Airlines (Lufthansa)",
@@ -8471,14 +8504,14 @@
             "warum": "Bleibt Öl unter 90 $: Entlastung bei den Kosten. Eskaliert der Krieg: teureres Kerosin und Umwege."
           }
         ],
-        "quelle": "Axios",
-        "url": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel",
-        "zeit": "29.12., 16:49"
+        "quelle": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+        "zeit": "30.12."
       },
       {
         "tag": "Kuba",
         "titel": "USA legen Kuba Bedingungen vor, Senatoren pochen auf den Kongress",
-        "text": "Trump sagt, Außenminister Rubio habe Havanna die Bedingungen der USA vorgelegt und die Gespräche liefen „sehr gut“. Welche Bedingungen das sind und wer auf kubanischer Seite spricht, sagt Washington nicht. Kubas Regierung hatte am Montag noch jedes Gespräch bestritten, Präsident Díaz-Canel schließt Zugeständnisse aus. Scheitern die Gespräche, droht Trump mit weiteren Angriffen.\n\nIn Mar-a-Lago versprach Trump Verbündeten aus Lateinamerika, Kuba zu „befreien“. Argentiniens Präsident Milei und El Salvadors Präsident Bukele nahmen teil. Laut Latin Times wollten sieben der 14 eingeladenen Staats- und Regierungschefs aber nicht selbst kommen. Im UN-Sicherheitsrat verurteilte Generalsekretär Guterres den Angriff vom 28. Dezember.\n\nIn Washington wächst der Widerstand. 18 demokratische Senatoren, darunter Schumer und Kaine, verlangen bis 4. Januar schriftliche Antworten zur Begründung und fordern, ohne den Kongress nicht weiter anzugreifen. Ab 3. Januar haben die Demokraten in beiden Kammern die Mehrheit und wollen über eine Resolution abstimmen. Trump könnte ein Veto einlegen. In einer Umfrage der Washington Post lehnen 58 % der Amerikaner den Angriff ab.",
+        "text": "Trump sagt, Außenminister Rubio habe Havanna die Bedingungen der USA vorgelegt und die Gespräche liefen „sehr gut“. Welche Bedingungen das sind, sagt Washington nicht. Laut New York Times sprach Rubio mit Raúl Guillermo Rodríguez Castro, dem Enkel von Raúl Castro. Kubas Regierung hatte am Montag noch jedes Gespräch bestritten, Präsident Díaz-Canel schließt Zugeständnisse aus. Scheitern die Gespräche, droht Trump mit weiteren Angriffen.\n\nIn Mar-a-Lago versprach Trump Verbündeten aus Lateinamerika, Kuba zu „befreien“. Argentiniens Präsident Milei und El Salvadors Präsident Bukele nahmen teil. Laut Latin Times wollten sieben der 14 eingeladenen Staats- und Regierungschefs aber nicht selbst kommen. Im UN-Sicherheitsrat verurteilte Generalsekretär Guterres den Angriff vom 28. Dezember.\n\nIn Washington wächst der Widerstand. 18 demokratische Senatoren, darunter Schumer und Kaine, verlangen bis 4. Januar schriftliche Antworten zur Begründung und fordern, ohne den Kongress nicht weiter anzugreifen. Ab 3. Januar haben die Demokraten in beiden Kammern die Mehrheit und wollen über eine Resolution abstimmen. Trump könnte ein Veto einlegen. In einer Umfrage der Washington Post lehnen 58 % der Amerikaner den Angriff ab.",
         "wirkung": [
           {
             "markt": "Reise- und Kreuzfahrtaktien",
@@ -8496,9 +8529,9 @@
             "warum": "Kuba fördert beide Metalle. Bleibt es beim einzelnen Schlag: kaum Folgen. Fallen Exporte aus: Preise könnten anziehen."
           }
         ],
-        "quelle": "Investing.com",
-        "url": "https://www.yahoo.com/news/politics/articles/trump-signals-progress-cuba-talks-021728103.html",
-        "zeit": "30.12., 03:17"
+        "quelle": "Euronews",
+        "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
+        "zeit": "30.12., 08:55"
       },
       {
         "tag": "Energie",
@@ -8611,9 +8644,9 @@
     ]
   },
   "energie": {
-    "stand": "30.12. 05:16",
+    "stand": "30.12. 09:06",
     "oel": {
-      "lage": "Brent schloss am Dienstag 0,9 % tiefer bei 89,37 $, WTI bei 78,93 $; am Morgen kostet Brent rund 88,80 $. Der Verband API meldet 8,5 Mio. Barrel mehr US-Rohöl auf Lager, erwartet war ein Rückgang; die EIA-Zahlen folgen um 16:30 Uhr. Trumps Drohung mit neuen Angriffen auf Iran und die Treffer bei Hormus stützen den Preis bisher kaum.",
+      "lage": "Brent fiel am Mittwochmorgen um 1,1 % auf 88,35 $, WTI auf 78,08 $. Der Verband API meldet 8,5 Mio. Barrel mehr US-Rohöl auf Lager, erwartet war ein Rückgang; die EIA-Zahlen folgen um 16:30 Uhr. Die gemeldeten Houthi-Angriffe auf saudische Energieanlagen und der Tankertreffer in Dschasan stützen den Preis bisher kaum.",
       "foerderung": [
         {
           "land": "USA",
@@ -8721,11 +8754,11 @@
       }
     },
     "gas": {
-      "lage": "TTF fiel am Dienstag um 3,4 % auf knapp 65 €/MWh und lag zeitweise so tief wie seit August nicht: Es soll überwiegend mild bleiben, und es kommt viel LNG an. Die deutschen Speicher waren zuletzt zu 45,4 % gefüllt (Vorjahr 59,1 %), die der EU zu knapp 55 %. Ab 1. Januar entfällt russisches LNG auch aus Langfristverträgen.",
+      "lage": "TTF kostet am Mittwochmorgen rund 64 €/MWh, so wenig wie zuletzt im August: Es soll überwiegend mild bleiben, und es kommt viel LNG an. Die deutschen Speicher waren zuletzt zu 45,4 % gefüllt (Vorjahr 59,1 %), die der EU zu knapp 55 %. Ab 1. Januar entfällt russisches LNG auch aus Langfristverträgen.",
       "ttf": {
-        "wert": 64.64,
-        "datum": "29.12.",
-        "veraenderung": -3.4
+        "wert": 64.1,
+        "datum": "30.12.",
+        "veraenderung": null
       },
       "speicher": {
         "eu": 54.8,
@@ -8788,7 +8821,7 @@
         {
           "route": "Bab el-Mandeb / Rotes Meer",
           "normal": "ca. 5 Mio. b/d",
-          "lage": "Q3 2026 rund 6,3 Mio. b/d (EIA); Luftangriff auf Mocha nahe der Meerenge (29.12.)",
+          "lage": "Q3 2026 rund 6,3 Mio. b/d (EIA); Houthis drohen Schiffen in sieben saudischen Häfen, Tanker in Dschasan getroffen (30.12.)",
           "status": "rot"
         },
         {
@@ -8812,7 +8845,7 @@
         {
           "route": "Saudische Ost-West-Pipeline",
           "normal": "umgeht Hormus",
-          "lage": "zuletzt rund 5,8 Mio. b/d; Endpunkte am Roten Meer durch Houthi-Angriffe bedroht",
+          "lage": "zuletzt rund 5,8 Mio. b/d; Houthis melden Angriff auf eine Pumpstation östlich von Yanbu (29.12., unbestätigt)",
           "status": "gelb"
         }
       ]
@@ -8878,7 +8911,7 @@
       "quelle": "UBA, EEA, UNFCCC-NDCs, Climate Action Tracker; Stände gerundet"
     },
     "eua": {
-      "wert": 85.29,
+      "wert": 84.97,
       "datum": "29.12."
     },
     "termine": [
@@ -8905,27 +8938,41 @@
     ],
     "news": [
       {
-        "tag": "Strom",
-        "titel": "Systemstörung im ukrainischen Stromnetz: Krywyj Rih ohne Strom, 223 Bergleute saßen unter Tage fest",
-        "warum": "Die Störung begann um 1:55 Uhr deutscher Zeit während russischer Angriffe. Auch das Gebiet Kirowohrad ist dunkel, in Odessa gibt es große Ausfälle. Die Bergung der Bergleute läuft, wann der Strom zurückkommt, ist offen.",
-        "quelle": "RBC-Ukraine",
-        "url": "https://www.rbc.ua/ukr/news/ukrayini-stalasya-sistemna-avariya-energosistemi-1798599463.html",
-        "zeit": "30.12., 03:57",
+        "tag": "Öl",
+        "titel": "Ölpreis fällt um mehr als 1 %: US-Vorräte wiegen schwerer als die Houthi-Angriffe",
+        "warum": "Brent kostete am frühen Morgen 88,35 $, WTI 78,08 $. Der Verband API meldet 8,5 Mio. Barrel mehr Rohöl auf Lager. Die offiziellen EIA-Zahlen folgen um 16:30 Uhr.",
+        "quelle": "Reuters",
+        "url": "https://whbl.com/2026/12/29/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/",
+        "zeit": "30.12.",
         "medien": [
-          "RBC-Ukraine",
-          "UNN"
+          "Reuters",
+          "FXStreet"
         ]
       },
       {
-        "tag": "Öl",
-        "titel": "Brent schließt mit 89,37 $ unter 90 $, US-Rohölvorräte steigen laut API um 8,5 Mio. Barrel",
-        "warum": "Analysten hatten mit einem kleinen Rückgang gerechnet. Die offiziellen EIA-Zahlen folgen am Mittwoch um 16:30 Uhr. Im Jahr 2026 hat sich Brent um fast 50 % verteuert.",
-        "quelle": "The Nation",
-        "url": "https://www.nationthailand.com/news/world/40075221",
-        "zeit": "30.12., 00:59",
+        "tag": "Rotes Meer",
+        "titel": "Tanker an der Aramco-Raffinerie Dschasan von Geschoss getroffen, Besatzung unverletzt",
+        "warum": "Die Raffinerie kann 400.000 Barrel am Tag verarbeiten. Wer geschossen hat, ist offen. Saudi-Arabien hob seine Warnung für die Region nach wenigen Minuten wieder auf.",
+        "quelle": "Reuters",
+        "url": "https://www.brecorder.com/news/40455982/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery",
+        "zeit": "30.12., 04:14",
         "medien": [
-          "The Nation",
-          "investingLive"
+          "Reuters",
+          "Al Jazeera",
+          "Express Tribune"
+        ]
+      },
+      {
+        "tag": "Strom",
+        "titel": "Blackout in Krywyj Rih: 146 von 223 Bergleuten sind noch unter Tage",
+        "warum": "Der Strom kehrt nach den russischen Angriffen seit dem Morgen schrittweise zurück. Die Behörden warnen vor starken Spannungsschwankungen.",
+        "quelle": "NV",
+        "url": "https://nv.ua/ukr/ukraine/events/blekaut-u-krivomu-rozi-pidyom-shahtariv-z-pid-zemli-trivaye-50671902.html",
+        "zeit": "30.12., 08:06",
+        "medien": [
+          "NV",
+          "Blick",
+          "Berliner Zeitung"
         ]
       },
       {
@@ -8964,18 +9011,6 @@
           "Al Jazeera",
           "Arab News",
           "TASS"
-        ]
-      },
-      {
-        "tag": "Gas",
-        "titel": "Europäischer Gaspreis dreht: TTF fällt von über 68 auf rund 64 € je Megawattstunde",
-        "warum": "Überwiegend mildes Wetter und viel LNG drücken den Preis, obwohl ab 1. Januar russisches LNG wegfällt. Binnen eines Tages schwankte er damit um rund 4 €.",
-        "quelle": "ANSA",
-        "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/il-gas-inverte-la-rotta-e-scende-sotto-i-65-euro-sul-ttf-di-amsterdam_7bdb3183-5d7b-4438-b42e-86686169ca40.html",
-        "zeit": "29.12., 13:31",
-        "medien": [
-          "ANSA",
-          "Trading Economics"
         ]
       },
       {
