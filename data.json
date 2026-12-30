@@ -1,7 +1,44 @@
 {
-  "aktualisiert": "30.12.2026, 12:07 Uhr",
+  "aktualisiert": "30.12.2026, 15:06 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Börse",
+        "titel": "Dax beendet 2026 mit acht Gewinntagen in Folge: 26.585 Punkte, 8,6 % Jahresplus",
+        "warum": "Zum Rekord fehlen weniger als 2 %. SAP war mit +1,2 % stärkster Wert. Größte Verlierer des Jahres sind Rheinmetall, BMW, Mercedes und VW, vorn liegen Bayer, Deutsche Börse und Symrise. Weiter geht es am 4. Januar.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-jahresendrally-bringt-dax-dem-rekordhoch-nah-16137972",
+        "zeit": "30.12., 14:40",
+        "medien": [
+          "dpa-AFX",
+          "Handelsblatt"
+        ]
+      },
+      {
+        "tag": "Wall Street",
+        "titel": "US-Börsen vor leichten Gewinnen: Chipwerte erholen sich, alle warten auf das Fed-Protokoll",
+        "warum": "Die Kontrakte auf den Nasdaq 100 lagen vorbörslich 0,5 % höher. IT-Sicherheitswerte wie CrowdStrike stiegen um mehr als 3 %. Händler rechnen zu 85 % mit einer Zinserhöhung im Januar.",
+        "quelle": "Reuters",
+        "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-futures-steady-as-chip-stocks-recover-fed-minutes-in-focus-ce7959d8de80fe27",
+        "zeit": "30.12., 13:47",
+        "medien": [
+          "Reuters",
+          "Upstox"
+        ]
+      },
+      {
+        "tag": "Chipindustrie",
+        "titel": "SK Hynix bestellt bei ASML Maschinen für 6,53 Mrd. €",
+        "warum": "Es ist nach dem Auftrag vom März die zweite Großbestellung des Speicherherstellers in diesem Jahr. Geliefert wird schrittweise bis Ende 2028. Das zeigt, wie stark der KI-Boom die Nachfrage nach Speicherchips treibt.",
+        "quelle": "Seoul Economic Daily",
+        "url": "https://en.sedaily.com/business/2026/12/30/sk-hynix-adds-93-trillion-won-in-duv-lithography-tools",
+        "zeit": "30.12., 09:32",
+        "medien": [
+          "Seoul Economic Daily",
+          "The Next Web",
+          "Investing.com"
+        ]
+      },
       {
         "tag": "Öl",
         "titel": "Ölpreis gibt weiter nach: Brent fällt auf 87,37 $",
@@ -13,19 +50,6 @@
           "APA",
           "dpa-AFX",
           "Reuters"
-        ]
-      },
-      {
-        "tag": "Börse",
-        "titel": "Dax steigt den achten Tag in Folge und nähert sich dem Rekordhoch",
-        "warum": "Am Vormittag lag er 0,5 % im Plus bei 26.632 Punkten, zum Rekord von gut 27.000 fehlten 1,4 %. Für 2026 steht ein Plus von rund 8,7 %. Um 14 Uhr endet das Börsenjahr. Rheinmetall verlor 1,2 %.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-dax-steigt-am-achten-handelstag-in-folge-dicht-ans-rekordhoch-16137780",
-        "zeit": "30.12., 11:40",
-        "medien": [
-          "dpa-AFX",
-          "ZDFheute",
-          "ARIVA.DE"
         ]
       },
       {
@@ -64,31 +88,6 @@
           "Seeking Alpha",
           "TokenPost",
           "ZeroHedge"
-        ]
-      },
-      {
-        "tag": "Geldmenge",
-        "titel": "Geldmenge im Euroraum wächst nur noch um 2,9 %, erwartet waren 3,5 %",
-        "warum": "Im Oktober waren es 3,6 %. Kredite an Unternehmen wuchsen dagegen schneller, um 4,8 nach 4,5 %. Ein klares Bremssignal für die Konjunktur ist das deshalb nicht.",
-        "quelle": "EZB",
-        "url": "https://www.ecb.europa.eu/press/stats/md/html/ecb.md2611~4939064c48.en.html",
-        "zeit": "30.12., 10:00",
-        "medien": [
-          "EZB",
-          "Trading Economics"
-        ]
-      },
-      {
-        "tag": "Wall Street",
-        "titel": "Wall Street schließt erneut schwächer: S&P 500 −0,3 % auf 7.393 Punkte, Nasdaq −0,6 %",
-        "warum": "Alphabet und Chipwerte bremsten. Für 2026 steht im S&P 500 trotzdem ein Plus von 8 %. Der 50-Tage-Schnitt fiel erstmals seit April 2025 unter den 200-Tage-Schnitt, das werten manche Händler als Warnsignal.",
-        "quelle": "AP",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html",
-        "zeit": "29.12., 22:33",
-        "medien": [
-          "AP",
-          "Seattle Times",
-          "Handelsblatt"
         ]
       },
       {
@@ -207,7 +206,7 @@
     ],
     "renditen_stand": "Stand 29.12., Handelsschluss (Japan 30.12., 02:48 Uhr), Quelle: CNBC – die Seite lädt Renditen live.",
     "watchlist": {
-      "stand": "Stand 30.12., 05:16 Uhr",
+      "stand": "Stand 30.12., 15:06 Uhr",
       "maerkte": [
         {
           "markt": "USA",
@@ -229,9 +228,9 @@
               "grund": "Ein US-Gericht kippte am Dienstagabend die Zulassung von Derivaten ohne Laufzeitende auf einzelne Aktien; auch Coinbase ist betroffen."
             },
             {
-              "name": "Johnson & Johnson",
-              "symbol": "NYSE:JNJ",
-              "grund": "Zieht den Vergleich über 5,5 Mrd. $ im Streit um Babypuder durch, die ersten 3 Mrd. $ werden im ersten Quartal fällig."
+              "name": "Palo Alto Networks",
+              "symbol": "NASDAQ:PANW",
+              "grund": "Vorbörslich auf Rekordhoch, weil Cyberangriffe die Nachfrage nach Schutz erhöhen. StoneX stuft die Aktie trotzdem von „Buy“ auf „Hold“ ab."
             },
             {
               "name": "Moderna",
@@ -252,7 +251,7 @@
             {
               "name": "Secunet",
               "symbol": "XETR:YSN",
-              "grund": "Stieg nach zahlreichen Cyberangriffen um 6,8 % auf den höchsten Stand seit über vier Jahren. Zuletzt traf es drei Banken in den Niederlanden und das Bundesumweltministerium."
+              "grund": "Schloss am letzten Handelstag 2,1 % höher bei 311 €, zuvor höchster Stand seit Juni 2022. Treiber sind die vielen Cyberangriffe."
             },
             {
               "name": "Rheinmetall",
@@ -262,12 +261,12 @@
             {
               "name": "ASML",
               "symbol": "NASDAQ:ASML",
-              "grund": "Das US-Chipgesetz soll ab Freitag gelten. Verbündete haben 150 Tage zum Mitziehen, ASML droht laut AP ein Teil des China-Geschäfts wegzubrechen."
+              "grund": "SK Hynix bestellt Maschinen für 6,53 Mrd. €, die Aktie stieg vorbörslich um 0,6 %. Belastend bleibt das US-Chipgesetz, das ab Freitag gelten soll."
             },
             {
               "name": "Shell",
               "symbol": "NYSE:SHEL",
-              "grund": "Brent schloss unter 90 $, obwohl Trump laut Axios neue Angriffe auf Iran erwägt. Um 16:30 Uhr folgen die US-Öllagerdaten."
+              "grund": "Brent fiel am Mittwoch unter 88 $, obwohl der Konflikt um saudische Energieanlagen eskaliert. Um 16:30 Uhr folgen die US-Öllagerdaten."
             }
           ]
         },
@@ -306,7 +305,7 @@
       ]
     },
     "notenbanken": {
-      "stand": "Markterwartung Fed 29.12. (übrige 17. bis 24.12.)",
+      "stand": "Markterwartung Fed 30.12. (übrige 17. bis 24.12.)",
       "banken": [
         {
           "kuerzel": "Fed",
@@ -316,16 +315,16 @@
           "szenarien": [
             {
               "was": "+25 bp",
-              "p": 83
+              "p": 85
             },
             {
               "was": "Halten",
-              "p": 17
+              "p": 15
             }
           ],
-          "notiz": "CME FedWatch zeigt rund 83 % für eine Erhöhung am 27. Januar, die Wettplattform Polymarket 87 %. Am 9. Dezember stimmten alle zwölf Mitglieder für +25 bp. Das Protokoll dazu folgt am 30. Dezember um 20 Uhr; Trump attackiert die Fed scharf.",
-          "quelle": "CME FedWatch laut FinanceFeeds, 29.12.",
-          "url": "https://financefeeds.com/fed-rate-hike-odds-hold-at-87-despite-white-house/"
+          "notiz": "CME FedWatch zeigt 85 % für eine Erhöhung am 27. Januar. Am 9. Dezember stimmten alle zwölf Mitglieder für +25 bp. Das Protokoll dazu folgt heute um 20 Uhr; Trump attackiert die Fed scharf.",
+          "quelle": "CME FedWatch laut Reuters, 30.12.",
+          "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-futures-steady-as-chip-stocks-recover-fed-minutes-in-focus-ce7959d8de80fe27"
         },
         {
           "kuerzel": "EZB",
@@ -388,7 +387,7 @@
       ]
     },
     "kalender": {
-      "stand": "30.12., 12:07 Uhr",
+      "stand": "30.12., 15:06 Uhr",
       "termine": [
         {
           "zeit": "2026-12-29T15:00:00+01:00",
@@ -588,7 +587,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "30.12., 12:07 Uhr",
+      "stand": "30.12., 15:06 Uhr",
       "termine": [
         {
           "zeit": "2026-12-30T14:00:00+01:00",
@@ -597,7 +596,8 @@
           "was": "Börse Frankfurt: letzter Handelstag 2026, Schluss schon um 14 Uhr",
           "prognose": null,
           "vorher": null,
-          "ist": null
+          "ist": "erledigt",
+          "lesart": "Der Dax schloss bei 26.585 Punkten (+0,35 %) und gewann 2026 insgesamt 8,6 %."
         },
         {
           "zeit": "2026-12-31T12:00:00+01:00",
@@ -740,8 +740,26 @@
       ]
     },
     "deals": {
-      "stand": "Stand 30.12., 12:07 Uhr",
+      "stand": "Stand 30.12., 15:06 Uhr",
       "deals": [
+        {
+          "art": "Vertrag",
+          "status": "angekuendigt",
+          "datum": "30.12.",
+          "kaeufer": "SK Hynix",
+          "ziel": "ASML",
+          "volumen": "6,53 Mrd. €",
+          "konditionen": "Kauf von DUV-Belichtungsmaschinen für die Werke Yongin und Cheongju, Lieferung schrittweise von 2027 bis Ende 2028, Zahlung je Maschine. Preis und Zeitplan können sich noch ändern.",
+          "wirkung": "ASML stieg vorbörslich um 0,6 %; der Auftrag mildert die Sorgen um das China-Geschäft durch das US-Chipgesetz.",
+          "aktien": [
+            {
+              "name": "ASML",
+              "symbol": "NASDAQ:ASML"
+            }
+          ],
+          "quelle": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/business/2026/12/30/sk-hynix-adds-93-trillion-won-in-duv-lithography-tools"
+        },
         {
           "art": "Übernahme",
           "status": "verhandlung",
@@ -983,24 +1001,6 @@
           ],
           "quelle": "SAP",
           "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
-        },
-        {
-          "art": "Beteiligung",
-          "status": "angekuendigt",
-          "datum": "18.12.",
-          "kaeufer": "Bund (über KfW)",
-          "ziel": "KNDS (50 %)",
-          "volumen": "nicht genannt",
-          "konditionen": "KfW unterzeichnete im Auftrag der Bundesregierung den Kaufvertrag über 50 % der KNDS N.V., bisher bei der Familie hinter Krauss-Maffei Wegmann; die andere Hälfte behält der französische Staat.",
-          "wirkung": "Staatlicher Ankeraktionär bei Europas größtem Landsystemhersteller; stützt die Bewertung der Branche und könnte Konsolidierung und Börsenpläne beeinflussen.",
-          "aktien": [
-            {
-              "name": "Rheinmetall",
-              "symbol": "XETR:RHM"
-            }
-          ],
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/verteidigung-bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein/100279065.html"
         }
       ]
     }
@@ -1008,28 +1008,29 @@
   "politik": {
     "welt": [
       {
-        "tag": "Jemen",
-        "titel": "Houthis melden Angriffe auf saudische Energieanlagen und fordern die Räumung von sieben Häfen am Roten Meer",
-        "warum": "Genannt werden Anlagen in Nadschran und Dschasan, eine Aramco-Pumpstation östlich von Yanbu und der Flughafen Abha. Saudi-Arabien bestätigt das nicht. Schiffen, die etwa Dschidda oder Yanbu nicht meiden, drohen die Houthis mit Beschuss.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
-        "zeit": "30.12.",
+        "tag": "Ukraine",
+        "titel": "Gefangenenaustausch hat begonnen: Russland und die Ukraine lassen je 350 Kriegsgefangene frei",
+        "warum": "Es ist der erste von zwei Tagen, am Donnerstag sollen noch einmal so viele folgen. Insgesamt umfasst die von den USA vermittelte Vereinbarung 3.404 Gefangene. Um 22:01 Uhr soll die 48-stündige Neujahrs-Waffenruhe beginnen.",
+        "quelle": "AFP",
+        "url": "https://www.brecorder.com/news/40456035/russia-ukraine-swap-350-pows-each-in-us-brokered-exchange-moscow",
+        "zeit": "30.12., 14:54",
         "medien": [
-          "Al Jazeera",
-          "Reuters"
+          "AFP",
+          "CBS News",
+          "AP",
+          "TASS"
         ]
       },
       {
-        "tag": "Ukraine",
-        "titel": "Krywyj Rih: Alle 223 Bergleute sind nach dem Blackout wieder an der Oberfläche",
-        "warum": "Sie saßen seit dem Stromausfall in der Nacht unter Tage fest. Die Rettung meldet Olexander Wilkul, der Leiter des städtischen Verteidigungsrats.",
-        "quelle": "Ukrinform",
-        "url": "https://ukrinform.ua/rubric-regions/4200264-blekaut-u-krivomu-rozi-usih-sahtariv-pidnali-na-poverhnu.html",
-        "zeit": "30.12., 11:28",
+        "tag": "Jemen",
+        "titel": "Saudi-geführte Koalition fängt zwei Drohnen und zwei Marschflugkörper der Houthis ab und droht mit Reaktion",
+        "warum": "Koalitionssprecher al-Maliki kündigt ein Vorgehen gegen die „Quellen der Bedrohung“ an. Treffer auf die Energieanlagen hat Riad weiter nicht bestätigt. Die Arabische Liga schlägt eine Waffenruhe zum Ramadan ab 8. Februar vor.",
+        "quelle": "Gulf News",
+        "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+        "zeit": "30.12.",
         "medien": [
-          "Ukrinform",
-          "NV",
-          "RegioNews"
+          "Gulf News",
+          "dpa"
         ]
       },
       {
@@ -1139,6 +1140,19 @@
     ],
     "deutschland": [
       {
+        "tag": "Sabotage",
+        "titel": "Mutmaßlicher Anschlag auf Drohnen-Zulieferer in Südbaden vereitelt, Spur nach Russland",
+        "warum": "Die Bundesanwaltschaft ermittelt gegen zwei Letten (26 und 34), die am 20. Dezember nahe der Firma gefasst wurden. In der Nähe lagen Rauchgranaten und Material für Molotowcocktails. Das Unternehmen liefert Bauteile für Abfangsysteme der Bundeswehr und der Ukraine.",
+        "quelle": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/deutschland/anschlagsplan-suedbaden-ermittlungen-bundesanwaltschaft-russland-100.html",
+        "zeit": "30.12., 10:54",
+        "medien": [
+          "ZDFheute",
+          "Tagesspiegel",
+          "dpa"
+        ]
+      },
+      {
         "tag": "Energie",
         "titel": "Reiche dämpft Erwartungen an den Spritpreisdeckel: Er könne „höchstens Margen begrenzen“",
         "warum": "Der Deckel gilt ab 6. Januar und folgt den Großhandelspreisen. Eine Übergewinnsteuer für Ölkonzerne lehnt die Ministerin ab. Super E10 dürfte ab Neujahr von etwa 1,80 auf rund 2 € steigen.",
@@ -1171,19 +1185,6 @@
         "zeit": "29.12., 17:13",
         "medien": [
           "Handelsblatt"
-        ]
-      },
-      {
-        "tag": "Bundespräsident",
-        "titel": "BSW schlägt Ex-Generalinspekteur Harald Kujat als Bundespräsidenten vor",
-        "warum": "Gewählt wird am 30. Januar. Für die Union tritt Ilse Aigner an, für die AfD Thomas Berthold, für die Linke Seda Basay-Yildiz. Kujat ist wegen seiner Nähe zu russischen Positionen umstritten.",
-        "quelle": "ZDFheute",
-        "url": "https://www.zdfheute.de/politik/deutschland/bsw-bundespraesident-wahl-kandidat-kujat-100.html",
-        "zeit": "29.12., 11:50",
-        "medien": [
-          "ZDFheute",
-          "nd",
-          "Junge Freiheit"
         ]
       },
       {
@@ -1589,6 +1590,19 @@
     "recht_usa": [
       {
         "tag": "Bundesgericht",
+        "titel": "Richter: Bezahlter Vorab-Zugang zu Trumps Truth-Social-Beiträgen ist wohl verfassungswidrig",
+        "warum": "Richter Oetken in New York wies den Antrag der Regierung ab, die Klage von The Intercept und der Freedom of the Press Foundation zu verwerfen. Eine einstweilige Verfügung erließ er noch nicht, beide Seiten haben zwei Wochen für Stellungnahmen.",
+        "quelle": "The Intercept",
+        "url": "https://theintercept.com/2026/12/29/trump-truth-social-lawsuit-intercept/",
+        "zeit": "30.12., 00:29",
+        "medien": [
+          "The Intercept",
+          "Engadget",
+          "ZDFheute"
+        ]
+      },
+      {
+        "tag": "Bundesgericht",
         "titel": "US-Gericht kippt die Zulassung von Dauer-Derivaten auf Aktien, Dämpfer für Coinbase und Kalshi",
         "warum": "Die Aufsicht CFTC hatte die Papiere ohne festes Laufzeitende erst im November erlaubt. Laut Richterin Schofield stufte sie sie rechtswidrig ein. Die Behörde muss das Urteil binnen sieben Tagen umsetzen.",
         "quelle": "Handelsblatt",
@@ -1623,21 +1637,6 @@
           "Mediaite",
           "The Advocate",
           "The Gateway Pundit"
-        ]
-      },
-      {
-        "tag": "Kongress",
-        "titel": "Kehrtwende: Trump unterschreibt das Chipgesetz nicht, lässt es aber in Kraft treten",
-        "warum": "Er nennt es „feindselig“ und schädlich für das Verhältnis zu China und für US-Farmer. Ein Veto kündigt er nicht an, laut AP gilt es damit ab 1. Januar. Peking hat Gegenmaßnahmen angedroht.",
-        "quelle": "Axios",
-        "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
-        "zeit": "27.12., 22:49",
-        "medien": [
-          "Axios",
-          "AP",
-          "Al Jazeera",
-          "Fox Business",
-          "ZDFheute"
         ]
       }
     ]
@@ -4255,6 +4254,31 @@
       "lage": "Der S&P 500 schloss am Dienstag 0,3 % schwächer, weil Alphabet und Chipwerte bremsten. Moderna sprang nach einem Gerichtserfolg um 6,9 %. Um 20 Uhr folgt das Fed-Protokoll, Frankfurt handelt heute nur bis 14 Uhr.",
       "meldungen": [
         {
+          "tag": "Wall Street",
+          "titel": "Wall Street schließt erneut schwächer: S&P 500 −0,3 % auf 7.393 Punkte, Nasdaq −0,6 %",
+          "warum": "Alphabet und Chipwerte bremsten. Für 2026 steht im S&P 500 trotzdem ein Plus von 8 %. Der 50-Tage-Schnitt fiel erstmals seit April 2025 unter den 200-Tage-Schnitt, das werten manche Händler als Warnsignal.",
+          "quelle": "AP",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html",
+          "zeit": "29.12., 22:33",
+          "medien": [
+            "AP",
+            "Seattle Times",
+            "Handelsblatt"
+          ]
+        },
+        {
+          "tag": "Geldmenge",
+          "titel": "Geldmenge im Euroraum wächst nur noch um 2,9 %, erwartet waren 3,5 %",
+          "warum": "Im Oktober waren es 3,6 %. Kredite an Unternehmen wuchsen dagegen schneller, um 4,8 nach 4,5 %. Ein klares Bremssignal für die Konjunktur ist das deshalb nicht.",
+          "quelle": "EZB",
+          "url": "https://www.ecb.europa.eu/press/stats/md/html/ecb.md2611~4939064c48.en.html",
+          "zeit": "30.12., 10:00",
+          "medien": [
+            "EZB",
+            "Trading Economics"
+          ]
+        },
+        {
           "tag": "Banken",
           "titel": "Drei niederländische Banken sperren Online-Dienste aus Angst vor Hackern",
           "warum": "NIBC und Ayvens haben jeweils rund 300.000 Sparkunden, BNG betreut Kommunen und Krankenhäuser. Die EZB prüft seit Dezember, wie gut Banken gegen Angriffe mit KI geschützt sind.",
@@ -4329,29 +4353,6 @@
           "zeit": "29.12., 08:50",
           "medien": [
             "Handelsblatt"
-          ]
-        },
-        {
-          "tag": "Geldpolitik",
-          "titel": "Trump nennt die Fed „gefährlichsten Feind“, Händler erwarten trotzdem eine Zinserhöhung im Januar",
-          "warum": "CME FedWatch zeigt für den 27. Januar rund 83 %. Alle zwölf Stimmberechtigten hatten die Erhöhung vom 9. Dezember mitgetragen. Das Protokoll dazu erscheint am Mittwoch um 20 Uhr.",
-          "quelle": "FinanceFeeds",
-          "url": "https://financefeeds.com/fed-rate-hike-odds-hold-at-87-despite-white-house/",
-          "zeit": "29.12.",
-          "medien": [
-            "FinanceFeeds"
-          ]
-        },
-        {
-          "tag": "Unternehmen",
-          "titel": "Google: Hacker stehlen Code von zwei Gemini-Modellen",
-          "warum": "Der Angreifer kam über eine Schwachstelle mit Zugangsdaten eines Mitarbeiters in eine Testumgebung. Den Umfang nennt Google nicht, die Alphabet-Aktie gab am Vormittag (New York) nach.",
-          "quelle": "Reuters",
-          "url": "https://lufkindailynews.com/news_reuters/business/google-says-attacker-stole-code-of-two-gemini-ai-models-in-data-breach/article_37104ce0-5d51-569b-811f-927a7a14f900.html",
-          "zeit": "29.12., 16:10",
-          "medien": [
-            "Reuters",
-            "CNBC"
           ]
         }
       ]
@@ -5293,6 +5294,19 @@
       "lage": "Justizministerin Hubig will 2027 das Abstammungsrecht reformieren, die KfW entlastet den Bund um bis zu 1 Mrd. €. Fast die Hälfte der Befragten glaubt nicht, dass Merz Ende 2027 noch Kanzler ist. Zum Jahreswechsel endet der Tankrabatt, und der Mindestlohn steigt auf 14,60 €.",
       "meldungen": [
         {
+          "tag": "Bundespräsident",
+          "titel": "BSW schlägt Ex-Generalinspekteur Harald Kujat als Bundespräsidenten vor",
+          "warum": "Gewählt wird am 30. Januar. Für die Union tritt Ilse Aigner an, für die AfD Thomas Berthold, für die Linke Seda Basay-Yildiz. Kujat ist wegen seiner Nähe zu russischen Positionen umstritten.",
+          "quelle": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/bsw-bundespraesident-wahl-kandidat-kujat-100.html",
+          "zeit": "29.12., 11:50",
+          "medien": [
+            "ZDFheute",
+            "nd",
+            "Junge Freiheit"
+          ]
+        },
+        {
           "tag": "Energie",
           "titel": "Branche warnt: Sprit könnte ab Neujahr um bis zu 30 Cent je Liter teurer werden",
           "warum": "Knapp 17 Cent entfallen auf das Ende des Tankrabatts, 8 bis 11 Cent auf die höhere Klimaquote, rund 1 Cent auf den CO₂-Preis. Der Preisdeckel greift erst am 6. Januar mittags.",
@@ -5380,19 +5394,6 @@
             "Tagesspiegel",
             "nd",
             "Tagesschau"
-          ]
-        },
-        {
-          "tag": "Arbeit",
-          "titel": "Mindestlohn steigt am 1. Januar von 13,90 auf 14,60 €",
-          "warum": "Arbeitsminister Schweitzer erwartet davon Impulse für die Wirtschaft. Über die Höhe für 2028 und 2029 berät die Mindestlohnkommission im Juni 2027.",
-          "quelle": "dpa",
-          "url": "https://www.tagesspiegel.de/wirtschaft/dpa-lohnuntergrenze-mindestlohn-steigt-minister-erwartet-impulse-16461155.html",
-          "zeit": "29.12., 08:43",
-          "medien": [
-            "dpa",
-            "Tagesspiegel",
-            "ZDFheute"
           ]
         }
       ]
@@ -5504,6 +5505,21 @@
       "lage": "Ein US-Gericht kippt die Zulassung von Dauer-Derivaten auf Aktien, Moderna gewinnt im Patentstreit mit Arbutus. In Deutschland plant Justizministerin Hubig eine Reform des Abstammungsrechts. Zum 1. Januar ändern sich viele Regeln, etwa beim Mindestlohn.",
       "meldungen": [
         {
+          "tag": "Kongress",
+          "titel": "Kehrtwende: Trump unterschreibt das Chipgesetz nicht, lässt es aber in Kraft treten",
+          "warum": "Er nennt es „feindselig“ und schädlich für das Verhältnis zu China und für US-Farmer. Ein Veto kündigt er nicht an, laut AP gilt es damit ab 1. Januar. Peking hat Gegenmaßnahmen angedroht.",
+          "quelle": "Axios",
+          "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+          "zeit": "27.12., 22:49",
+          "medien": [
+            "Axios",
+            "AP",
+            "Al Jazeera",
+            "Fox Business",
+            "ZDFheute"
+          ]
+        },
+        {
           "tag": "Unternehmen",
           "titel": "Moderna gewinnt in der Berufung und spart 1,3 Mrd. $ im Patentstreit mit Arbutus",
           "warum": "Das Gericht sieht Moderna als Auftragnehmer der Regierung geschützt. Die Aktie stieg um 6,9 %, Arbutus fiel um 18,2 %. Arbutus kann das Urteil noch prüfen lassen.",
@@ -5587,19 +5603,6 @@
           "zeit": "28.12.",
           "medien": [
             "Al Jazeera"
-          ]
-        },
-        {
-          "tag": "Kommission",
-          "titel": "Rekordstrafe nach dem DSA: 1,91 Mrd. € gegen TikTok wegen süchtig machenden Designs",
-          "warum": "TikTok muss bis Mai 2027 einen Plan vorlegen, Endlos-Scrollen und Autoplay für Jugendliche einschränken; der Konzern klagt.",
-          "quelle": "France 24",
-          "url": "https://www.france24.com/en/europe/20261217-eu-fines-tiktok-record-1-9-billion-euros-over-harmful-addictive-design",
-          "zeit": "17.12.",
-          "medien": [
-            "Al Jazeera",
-            "Reuters",
-            "Euronews"
           ]
         }
       ]
@@ -7342,7 +7345,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 30.12., 12:07 Uhr",
+    "stand": "Stand 30.12., 15:06 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7558,19 +7561,32 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Um 22:01 Uhr soll die 48-stündige Neujahrs-Waffenruhe beginnen. Der Austausch von 1.400 Gefangenen läuft an, erste Ukrainer sind in Belarus gelandet. In der Nacht starb bei Kiew ein Mensch durch russische Raketen; alle 223 Bergleute in Krywyj Rih sind nach dem Blackout gerettet. Russland meldet drei Tote durch ukrainische Drohnen im Gebiet Kursk.",
+        "lage": "Russland und die Ukraine haben heute je 350 Kriegsgefangene ausgetauscht, am Donnerstag soll die zweite Hälfte folgen. Um 22:01 Uhr soll die 48-stündige Neujahrs-Waffenruhe beginnen. In der Nacht starben im russischen Lgow zehn Menschen durch einen ukrainischen Angriff und einer bei Kiew; mehr als 420.000 ukrainische Haushalte waren zeitweise ohne Strom.",
         "meldungen": [
           {
             "tag": "Ukraine",
-            "titel": "Neujahrsaustausch läuft an: Erste ukrainische Kriegsgefangene sind in Belarus gelandet",
-            "warum": "Zwei Militärflugzeuge brachten sie laut belarussischen Medien nach Gomel, von dort geht es per Bus zum Grenzübergang Nowa Huta. Bis Silvester sollen je 700 Gefangene beider Seiten freikommen.",
-            "quelle": "UNIAN",
-            "url": "https://www.unian.ua/society/novorichniy-obmin-700-na-700-v-bilorus-privezli-ukrajinskih-viyskovopolonenih-13607064.html",
-            "zeit": "30.12., 10:09",
+            "titel": "Gefangenenaustausch hat begonnen: Russland und die Ukraine lassen je 350 Kriegsgefangene frei",
+            "warum": "Es ist der erste von zwei Tagen, am Donnerstag sollen noch einmal so viele folgen. Insgesamt umfasst die von den USA vermittelte Vereinbarung 3.404 Gefangene. Um 22:01 Uhr soll die 48-stündige Neujahrs-Waffenruhe beginnen.",
+            "quelle": "AFP",
+            "url": "https://www.brecorder.com/news/40456035/russia-ukraine-swap-350-pows-each-in-us-brokered-exchange-moscow",
+            "zeit": "30.12., 14:54",
             "medien": [
-              "UNIAN",
-              "Censor.NET",
-              "ZN.UA"
+              "AFP",
+              "CBS News",
+              "AP",
+              "TASS"
+            ]
+          },
+          {
+            "tag": "Luftkrieg",
+            "titel": "Zehn Tote bei ukrainischem Angriff auf Lgow im russischen Gebiet Kursk",
+            "warum": "27 Menschen wurden laut Gouverneur Chinschtein verletzt; acht Opfer starben in einem Lebensmittelladen, zwei Polizisten in einer Wache. Russland griff die Ukraine laut Selenskyj mit rund 350 Drohnen und 55 Raketen an, mehr als 420.000 Haushalte waren ohne Strom.",
+            "quelle": "CBS News",
+            "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+            "zeit": "30.12., 13:49",
+            "medien": [
+              "CBS News",
+              "AP"
             ]
           },
           {
@@ -7611,17 +7627,6 @@
               "Euronews"
             ],
             "tag": "Luftkrieg"
-          },
-          {
-            "tag": "Ukraine",
-            "titel": "Russische Angriffe unterbrechen den Strom in neun ukrainischen Regionen, Kiew am stärksten betroffen",
-            "warum": "Schon vor dem Raketenangriff in der Nacht zu Mittwoch war das Netz stark beschädigt. In der Region Sumy starben zwei Beschäftigte eines Energiebetriebs.",
-            "quelle": "LB.ua",
-            "url": "https://en.lb.ua/news/2026/12/29/56704_russian_attacks_cut_power_across.html",
-            "zeit": "29.12., 09:46",
-            "medien": [
-              "LB.ua"
-            ]
           }
         ]
       },
@@ -7631,8 +7636,21 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Trump erwägt laut Axios, die großen Angriffe auf Iran binnen Wochen wieder aufzunehmen; entschieden ist nichts. Teheran wolle „verzweifelt“ einen Deal, halte sich aber zurück, sagt Trump. Die Revolutionsgarden melden zwei brennende Tanker in der Straße von Hormus und kritisieren Südkoreas Marineeinsatz dort. Die britische Behörde UKMTO meldete am frühen Mittwoch einen weiteren von einem Geschoss getroffenen Tanker, die Besatzung ist unverletzt.",
+        "lage": "Trump erwägt laut Axios, die großen Angriffe auf Iran binnen Wochen wieder aufzunehmen; entschieden ist nichts. Teheran wolle „verzweifelt“ einen Deal, halte sich aber zurück, sagt Trump. Irans Marine meldet vier Tanker, die über Nacht östlich der Straße von Hormus auf Minen liefen, die Revolutionsgarden zwei weitere brennende; unabhängig bestätigt ist das nicht. Die britische Behörde UKMTO meldete am frühen Mittwoch einen weiteren von einem Geschoss getroffenen Tanker, die Besatzung ist unverletzt.",
         "meldungen": [
+          {
+            "tag": "Hormus",
+            "titel": "Irans Marine: Vier Tanker sind über Nacht östlich der Straße von Hormus auf Minen gelaufen",
+            "warum": "Die Revolutionsgarden melden zwei weitere brennende Tanker. Unabhängig bestätigt ist das nicht; US-Finanzminister Bessent warf den Garden vergangene Woche vor, über Minentreffer zu lügen.",
+            "quelle": "The Defense Post",
+            "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/",
+            "zeit": "30.12., 11:31",
+            "medien": [
+              "The Defense Post",
+              "Al Jazeera",
+              "Gulf News"
+            ]
+          },
           {
             "tag": "Hormus",
             "titel": "Revolutionsgarden: Zwei Tanker sind in der Straße von Hormus explodiert und in Brand geraten",
@@ -7684,19 +7702,6 @@
               "The Week",
               "Deccan Herald",
               "The Tribune"
-            ]
-          },
-          {
-            "tag": "Hormus",
-            "titel": "Revolutionsgarden: Drei Tanker sind in der Straße von Hormus auf Seeminen gelaufen",
-            "warum": "Unabhängig bestätigt ist das nicht. Die britische Behörde UKMTO meldete für Montag zwei Tanker, die von Geschossen getroffen wurden. Bestätigte Minen würden Schifffahrt und Versicherungen deutlich stärker treffen.",
-            "quelle": "Iran International",
-            "url": "https://www.iranintl.com/en/202612299619",
-            "zeit": "29.12.",
-            "medien": [
-              "Iran International",
-              "Israel National News",
-              "Trend"
             ]
           }
         ]
@@ -7781,8 +7786,20 @@
         "name": "Jemen: Houthis gegen Saudi-Arabien",
         "stufe": 3,
         "seit": "Juli 2026 (Ende der Waffenruhe)",
-        "lage": "Die Houthis melden Angriffe auf saudische Energieanlagen in Nadschran, Dschasan und bei Yanbu und fordern die Räumung von sieben saudischen Häfen am Roten Meer. Riad bestätigt die Treffer nicht; an der Raffinerie Dschasan traf ein Geschoss einen Tanker. In Mocha starben laut Houthis zuvor 28 Menschen bei einem Luftangriff, den sie Saudi-Arabien zuschreiben.",
+        "lage": "Die Houthis melden Angriffe auf saudische Energieanlagen in Nadschran, Dschasan und bei Yanbu und fordern die Räumung von sieben saudischen Häfen am Roten Meer. Die saudisch geführte Koalition fing nach eigenen Angaben zwei Drohnen und zwei Marschflugkörper ab und droht mit einer Reaktion; Treffer bestätigt Riad nicht. An der Raffinerie Dschasan traf ein Geschoss einen Tanker. In Mocha starben laut Houthis zuvor 28 Menschen bei einem Luftangriff, den sie Saudi-Arabien zuschreiben.",
         "meldungen": [
+          {
+            "tag": "Jemen",
+            "titel": "Saudi-geführte Koalition fängt zwei Drohnen und zwei Marschflugkörper der Houthis ab und droht mit Reaktion",
+            "warum": "Koalitionssprecher al-Maliki kündigt ein Vorgehen gegen die „Quellen der Bedrohung“ an. Treffer auf die Energieanlagen hat Riad weiter nicht bestätigt. Die Arabische Liga schlägt eine Waffenruhe zum Ramadan ab 8. Februar vor.",
+            "quelle": "Gulf News",
+            "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+            "zeit": "30.12.",
+            "medien": [
+              "Gulf News",
+              "dpa"
+            ]
+          },
           {
             "tag": "Jemen",
             "titel": "Houthis melden Angriffe auf saudische Energieanlagen und fordern die Räumung von sieben Häfen am Roten Meer",
@@ -7831,18 +7848,6 @@
             "medien": [
               "Modern Diplomacy",
               "Reuters"
-            ]
-          },
-          {
-            "tag": "Jemen",
-            "titel": "Kommandeur der jemenitischen Regierungstruppen vor Taiz getötet",
-            "warum": "Generalmajor Hamdi Schukri führte die Offensive, die den Belagerungsring der Houthis um Taiz durchbrechen sollte. Die Houthis beanspruchen die Tötung für sich. Das schwächt die Gegenseite in einer entscheidenden Phase.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz",
-            "zeit": "28.12.",
-            "medien": [
-              "Al Jazeera",
-              "Iran International"
             ]
           }
         ]
@@ -8159,15 +8164,16 @@
       },
       {
         "tag": "Ukraine",
-        "titel": "Neujahrsaustausch läuft an: Erste ukrainische Kriegsgefangene sind in Belarus gelandet",
-        "warum": "Zwei Militärflugzeuge brachten sie laut belarussischen Medien nach Gomel, von dort geht es per Bus zum Grenzübergang Nowa Huta. Bis Silvester sollen je 700 Gefangene beider Seiten freikommen.",
-        "quelle": "UNIAN",
-        "url": "https://www.unian.ua/society/novorichniy-obmin-700-na-700-v-bilorus-privezli-ukrajinskih-viyskovopolonenih-13607064.html",
-        "zeit": "30.12., 10:09",
+        "titel": "Gefangenenaustausch hat begonnen: Russland und die Ukraine lassen je 350 Kriegsgefangene frei",
+        "warum": "Es ist der erste von zwei Tagen, am Donnerstag sollen noch einmal so viele folgen. Insgesamt umfasst die von den USA vermittelte Vereinbarung 3.404 Gefangene. Um 22:01 Uhr soll die 48-stündige Neujahrs-Waffenruhe beginnen.",
+        "quelle": "AFP",
+        "url": "https://www.brecorder.com/news/40456035/russia-ukraine-swap-350-pows-each-in-us-brokered-exchange-moscow",
+        "zeit": "30.12., 14:54",
         "medien": [
-          "UNIAN",
-          "Censor.NET",
-          "ZN.UA"
+          "AFP",
+          "CBS News",
+          "AP",
+          "TASS"
         ]
       },
       {
@@ -8399,25 +8405,25 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, IOM, libanesisches Gesundheitsministerium, Houthi-Behörden laut Reuters, UN-Angaben zu Kuba laut Al Jazeera; UN News 7. und 17.12.; Dabanga (Sudan, 21.12.); Al Jazeera (Sudan, 29.12.); RBC-Ukraine (30.12.); Stand 30.12.2026"
   },
   "briefing": {
-    "stand": "30.12., 12:07 Uhr",
+    "stand": "30.12., 15:06 Uhr",
     "saetze": [
       {
         "tag": "Ukraine",
-        "text": "Um 22:01 Uhr soll die Neujahrs-Waffenruhe beginnen, der Austausch von 1.400 Gefangenen läuft an: Erste Ukrainer sind in Belarus gelandet. In Krywyj Rih sind alle 223 Bergleute gerettet, die nach dem Blackout unter Tage festsaßen.",
-        "quelle": "UNIAN",
-        "url": "https://www.unian.ua/society/novorichniy-obmin-700-na-700-v-bilorus-privezli-ukrajinskih-viyskovopolonenih-13607064.html"
+        "text": "Der Gefangenenaustausch hat begonnen: Russland und die Ukraine ließen heute je 350 Soldaten frei, morgen sollen ebenso viele folgen. Um 22:01 Uhr soll die Neujahrs-Waffenruhe beginnen. In der Nacht starben im russischen Lgow zehn Menschen, bei Kiew einer.",
+        "quelle": "AFP",
+        "url": "https://www.brecorder.com/news/40456035/russia-ukraine-swap-350-pows-each-in-us-brokered-exchange-moscow"
       },
       {
         "tag": "Zinsen",
-        "text": "Um 20 Uhr erscheint das Fed-Protokoll vom 9. Dezember, Händler sehen rund 83 % für eine Erhöhung am 27. Januar. Der Dax steigt den achten Tag in Folge und lag am Vormittag bei 26.632 Punkten, 1,4 % unter dem Rekord. Handelsschluss ist um 14 Uhr.",
-        "quelle": "FinanceFeeds",
-        "url": "https://financefeeds.com/fed-rate-hike-odds-hold-at-87-despite-white-house/"
+        "text": "Um 20 Uhr erscheint das Fed-Protokoll vom 9. Dezember, Händler sehen inzwischen 85 % für eine Erhöhung am 27. Januar. Der Dax beendet das Jahr mit dem achten Gewinntag in Folge bei 26.585 Punkten, 8,6 % höher als Ende 2025.",
+        "quelle": "Reuters",
+        "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-futures-steady-as-chip-stocks-recover-fed-minutes-in-focus-ce7959d8de80fe27"
       },
       {
         "tag": "Golf",
-        "text": "Die Houthis melden Angriffe auf saudische Energieanlagen und fordern die Räumung von sieben Häfen am Roten Meer. Riad bestätigt das nicht. Brent fiel trotzdem um 1,7 % auf 87,37 $, weil die US-Vorräte steigen. Die offiziellen Lagerdaten folgen um 16:30 Uhr.",
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+        "text": "Die saudisch geführte Koalition hat Drohnen und Marschflugkörper der Houthis abgefangen und droht mit einer Reaktion. Iran meldet sechs brennende Tanker bei Hormus. Brent fiel trotzdem unter 88 $, weil die US-Vorräte steigen. Die offiziellen Lagerdaten folgen um 16:30 Uhr.",
+        "quelle": "Gulf News",
+        "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
       },
       {
         "tag": "Kuba",
@@ -8435,8 +8441,8 @@
     "details": [
       {
         "tag": "Ukraine",
-        "titel": "Gefangenenaustausch läuft an, am Abend soll die Neujahrs-Waffenruhe beginnen",
-        "text": "Russland hat in der Nacht zu Mittwoch erneut ukrainische Städte angegriffen. In Kiew und Umgebung schlugen gegen 23:15 Uhr und zwischen 1 und 2 Uhr deutscher Zeit ballistische Raketen ein. Ein Mensch starb, mindestens vier wurden verletzt. Um 1:55 Uhr kam es während der Angriffe zu einer Systemstörung im Stromnetz: Krywyj Rih und das Gebiet Kirowohrad waren ohne Strom, auch in Odessa fiel er großflächig aus. In Krywyj Rih saßen 223 Bergleute unter Tage fest, am Vormittag waren alle wieder an der Oberfläche. Russland meldet seinerseits drei Tote durch ukrainische Drohnen im Gebiet Kursk. Schon am Dienstag war der Strom in neun Regionen unterbrochen.\n\nUm 22:01 Uhr soll trotzdem die zweite 48-stündige Waffenruhe beginnen, die dritte folgt vom 5. bis 7. Januar. Heute und morgen sollen in Belarus 1.400 Kriegsgefangene ausgetauscht werden, je 700 von beiden Seiten. Die ersten Ukrainer sind am Vormittag in Gomel gelandet und werden zum Grenzübergang Nowa Huta gebracht. Damit kämen im Dezember gut 3.400 Menschen frei. An der Front rückte laut ISW am 28. Dezember keine Seite vor. Eine längere Feuerpause lehnt Außenminister Lawrow ab.\n\nBei der Hilfe aus dem Westen ist das Bild gemischt. Kiew hat sich weitere Abfangraketen für Patriot-Systeme gesichert, die Herkunft bleibt geheim. Laut NBC News hängen zugleich rund 60 bereits bezahlte PAC-3-Raketen im Pentagon fest. Italien verlängert seine Unterstützung bis Ende 2027, will vor der Wahl aber keine neuen Waffen schicken.",
+        "titel": "Je 350 Gefangene sind frei, am Abend soll die Neujahrs-Waffenruhe beginnen",
+        "text": "Kurz vor der Waffenruhe haben sich beide Seiten noch einmal schwer angegriffen. Russland setzte laut Präsident Selenskyj rund 350 Drohnen und 55 Raketen ein, mehr als 420.000 Haushalte waren ohne Strom. Bei Kiew starb ein Mensch. In Krywyj Rih saßen 223 Bergleute nach dem Stromausfall stundenlang unter Tage fest, alle sind gerettet. In der russischen Stadt Lgow im Gebiet Kursk starben laut Gouverneur zehn Menschen durch einen ukrainischen Angriff, 27 wurden verletzt.\n\nDer Gefangenenaustausch läuft trotzdem. Russland und die Ukraine ließen am Mittwoch je 350 Soldaten frei, am Donnerstag soll die zweite Hälfte folgen. Mit den Runden von Mitte Dezember kämen gut 3.400 Menschen frei, so viele wie noch nie in diesem Krieg. Um 22:01 Uhr soll die zweite 48-stündige Waffenruhe beginnen, die dritte folgt vom 5. bis 7. Januar. Bei der ersten zu Weihnachten warfen sich beide Seiten Verstöße vor. An der Front rückte laut ISW am 28. Dezember keine Seite vor. Eine längere Feuerpause lehnt Außenminister Lawrow ab.\n\nBei der Hilfe aus dem Westen ist das Bild gemischt. Kiew hat sich weitere Abfangraketen für Patriot-Systeme gesichert, die Herkunft bleibt geheim. Laut NBC News hängen zugleich rund 60 bereits bezahlte PAC-3-Raketen im Pentagon fest. Italien verlängert seine Unterstützung bis Ende 2027, will vor der Wahl aber keine neuen Waffen schicken.",
         "wirkung": [
           {
             "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
@@ -8454,14 +8460,14 @@
             "warum": "Austausch und Waffenruhe sind bekannt; für den Euro zählt heute vor allem das Fed-Protokoll."
           }
         ],
-        "quelle": "UNIAN",
-        "url": "https://www.unian.ua/society/novorichniy-obmin-700-na-700-v-bilorus-privezli-ukrajinskih-viyskovopolonenih-13607064.html",
-        "zeit": "30.12., 10:09"
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+        "zeit": "30.12., 13:49"
       },
       {
         "tag": "Zinsen",
         "titel": "Fed-Protokoll um 20 Uhr: Wie einig ist sich die Notenbank vor dem Januar?",
-        "text": "Am 9. Dezember stimmten alle zwölf Mitglieder für die Zinserhöhung. Das Protokoll zeigt heute, wie viele schon damals an weitere Schritte dachten. Händler rechnen mit rund 83 % für eine Erhöhung am 27. Januar. Trump nennt die Fed den „gefährlichsten Feind“ und erhöht damit den politischen Druck. Vorher kommen der Chicagoer Einkaufsmanagerindex (15:45 Uhr) und die US-Öllagerdaten (16:30 Uhr). Aus Europa gibt es Entlastung: Spaniens Inflation sank im Dezember von 4,0 auf 3,5 %, erwartet waren 3,7 %. Die Zahlen für den Euroraum folgen am 6. Januar. Die Geldmenge M3 wuchs dort im November nur noch um 2,9 % nach 3,6 %, Unternehmenskredite legten aber stärker zu.\n\nDer Anleihemarkt ist angespannt. Bei der letzten US-Auktion des Jahres zahlte der Staat für siebenjährige Papiere über 44 Mrd. $ 4,985 % nach 4,708 % im November. Der Anteil indirekter Bieter, zu denen ausländische Notenbanken zählen, war der niedrigste seit Februar 2021. Die zehnjährige US-Rendite schloss bei 5,07 %, die Bundrendite bei 3,28 %.\n\nDer S&P 500 verlor am Dienstag 0,3 % auf 7.393 Punkte, der Nasdaq 0,6 %. Alphabet und Chipwerte bremsten, Micron fiel um 4,5 %. Im S&P 500 sank der 50-Tage-Schnitt erstmals seit April 2025 unter den 200-Tage-Schnitt. Der Dax steigt dagegen den achten Tag in Folge: Am Mittwochvormittag lag er 0,5 % höher bei 26.632 Punkten, 1,4 % unter dem Rekord. Für 2026 steht ein Plus von rund 8,7 %. Analyst Jochen Stanzl erklärt das damit, dass im Dax kaum KI- und Chipwerte stecken. Heute ist in Frankfurt um 14 Uhr Schluss, auf das Protokoll kann der Dax also erst im neuen Jahr reagieren. Gold fiel am Dienstag auf den tiefsten Stand seit fast einem Monat und kostet nun rund 3.548 $.",
+        "text": "Am 9. Dezember stimmten alle zwölf Mitglieder für die Zinserhöhung. Das Protokoll zeigt heute, wie viele schon damals an weitere Schritte dachten. Händler rechnen mit 85 % für eine Erhöhung am 27. Januar. Trump nennt die Fed den „gefährlichsten Feind“ und erhöht damit den politischen Druck. Vorher kommen der Chicagoer Einkaufsmanagerindex (15:45 Uhr) und die US-Öllagerdaten (16:30 Uhr). Aus Europa gibt es Entlastung: Spaniens Inflation sank im Dezember von 4,0 auf 3,5 %, erwartet waren 3,7 %. Die Zahlen für den Euroraum folgen am 6. Januar. Die Geldmenge M3 wuchs dort im November nur noch um 2,9 % nach 3,6 %, Unternehmenskredite legten aber stärker zu.\n\nDer Anleihemarkt ist angespannt. Bei der letzten US-Auktion des Jahres zahlte der Staat für siebenjährige Papiere über 44 Mrd. $ 4,985 % nach 4,708 % im November. Der Anteil indirekter Bieter, zu denen ausländische Notenbanken zählen, war der niedrigste seit Februar 2021. Die zehnjährige US-Rendite schloss bei 5,07 %, die Bundrendite bei 3,28 %.\n\nDer Dax schloss am letzten Handelstag 0,35 % höher bei 26.585 Punkten. Es war der achte Gewinntag in Folge, für 2026 steht ein Plus von 8,6 %. Zum Rekord von knapp über 27.000 fehlen weniger als 2 %. SAP gewann 1,2 %. Analyst Jochen Stanzl sieht die Rally aber erst bestätigt, wenn im Januar die großen Investoren zurückkehren, denn die Umsätze waren zuletzt sehr dünn. Auf das Fed-Protokoll kann der Dax erst am 4. Januar reagieren.\n\nDie Wall Street deutete vor Handelsbeginn leichte Gewinne an: Die Terminkontrakte auf den Nasdaq 100 lagen 0,5 % höher, die auf den S&P 500 0,1 %. Chipwerte erholten sich, Broadcom gewann vorbörslich 1,2 %. Aktien von IT-Sicherheitsfirmen wie CrowdStrike und Fortinet stiegen um mehr als 3 %, nachdem Hacker KI-Code von Google gestohlen hatten. Am Dienstag hatte der S&P 500 noch 0,3 % verloren. Der Euro fiel unter 1,06 $.",
         "wirkung": [
           {
             "markt": "US-Renditen 10 J.",
@@ -8480,18 +8486,18 @@
           },
           {
             "markt": "DAX",
-            "richtung": "seitwaerts",
-            "warum": "Wenig Umsatz am verkürzten letzten Handelstag; nach acht Gewinntagen sind auch Gewinnmitnahmen möglich."
+            "richtung": "unsicher",
+            "warum": "Der Handel ruht bis 4. Januar. Klingt das Protokoll mild: Rückenwind Richtung Rekord. Klingt es streng: Gewinnmitnahmen nach acht Gewinntagen."
           }
         ],
-        "quelle": "FinanceFeeds",
-        "url": "https://financefeeds.com/fed-rate-hike-odds-hold-at-87-despite-white-house/",
-        "zeit": "29.12."
+        "quelle": "Reuters",
+        "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-futures-steady-as-chip-stocks-recover-fed-minutes-in-focus-ce7959d8de80fe27",
+        "zeit": "30.12., 13:47"
       },
       {
         "tag": "Golf",
-        "titel": "Houthis bedrohen saudische Häfen, Trump erwägt neue Angriffe auf Iran, Öl fällt trotzdem",
-        "text": "Der Krieg im Jemen rückt näher an Saudi-Arabiens Ölexport. Die Houthis melden Angriffe auf Energieanlagen in Nadschran und Dschasan und auf eine Aramco-Pumpstation östlich von Yanbu. Sie fordern die Räumung von sieben Häfen am Roten Meer, darunter Dschidda und Yanbu, und drohen Schiffen mit Beschuss. Riad hat die Angriffe nicht bestätigt. An der Raffinerie Dschasan traf laut der britischen Behörde UKMTO ein Geschoss einen Tanker, die Besatzung blieb unverletzt. Das Rote Meer ist wichtig, weil Saudi-Arabien dort die Straße von Hormus umgehen kann.\n\nIn der Straße von Hormus melden die Revolutionsgarden zwei explodierte Tanker, denen sie Ölschmuggel vorwerfen. Trump prüft laut Axios, den Krieg gegen Iran binnen Wochen wieder auszuweiten; entschieden ist nichts. Er sagt, Teheran wolle „verzweifelt“ einen Deal, warte aber ab, weil die Demokraten am 3. Januar den Kongress übernehmen. Vom 17. bis 23. Dezember zählte UKMTO dort mindestens 176 Durchfahrten, rund 80 % weniger als vor dem Krieg.\n\nDer Ölmarkt schaut auf das Angebot. Brent fiel bis Mittwochmittag um 1,7 % auf 87,37 $. Der Verband API meldet 8,5 Mio. Barrel mehr US-Rohöl auf Lager, erwartet war ein kleiner Rückgang. Laut dem Analysten Tim Waterer exportiert der Nahe Osten wieder deutlich mehr Öl als kurz nach Kriegsbeginn. Die offiziellen EIA-Zahlen folgen um 16:30 Uhr.",
+        "titel": "Riad fängt Houthi-Geschosse ab und droht mit Reaktion, Öl fällt trotzdem",
+        "text": "Der Krieg im Jemen rückt näher an Saudi-Arabiens Ölexport. Die Houthis melden Angriffe auf Energieanlagen in Nadschran und Dschasan und auf eine Aramco-Pumpstation östlich von Yanbu. Sie fordern die Räumung von sieben Häfen am Roten Meer, darunter Dschidda und Yanbu, und drohen Schiffen mit Beschuss. Treffer hat Riad nicht bestätigt. Die saudisch geführte Koalition meldet aber, sie habe zwei Drohnen und zwei Marschflugkörper abgefangen, und will gegen die „Quellen der Bedrohung“ vorgehen. Die Arabische Liga schlägt eine Waffenruhe zum Ramadan ab 8. Februar vor. An der Raffinerie Dschasan traf laut der britischen Behörde UKMTO ein Geschoss einen Tanker, die Besatzung blieb unverletzt. Das Rote Meer ist wichtig, weil Saudi-Arabien dort die Straße von Hormus umgehen kann.\n\nÖstlich der Straße von Hormus liefen laut Irans Marine über Nacht vier Tanker auf Minen. Die Revolutionsgarden melden zwei weitere explodierte Tanker, denen sie Ölschmuggel vorwerfen. Unabhängig bestätigt ist das nicht. Trump prüft laut Axios, den Krieg gegen Iran binnen Wochen wieder auszuweiten; entschieden ist nichts. Er sagt, Teheran wolle „verzweifelt“ einen Deal, warte aber ab, weil die Demokraten am 3. Januar den Kongress übernehmen. Vom 17. bis 23. Dezember zählte UKMTO dort mindestens 176 Durchfahrten, rund 80 % weniger als vor dem Krieg.\n\nDer Ölmarkt schaut auf das Angebot. Brent fiel bis Mittwochmittag um 1,7 % auf 87,37 $. Der Verband API meldet 8,5 Mio. Barrel mehr US-Rohöl auf Lager, erwartet war ein kleiner Rückgang. Laut dem Analysten Tim Waterer exportiert der Nahe Osten wieder deutlich mehr Öl als kurz nach Kriegsbeginn. Die offiziellen EIA-Zahlen folgen um 16:30 Uhr.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -8509,8 +8515,8 @@
             "warum": "Bleibt Öl unter 90 $: Entlastung bei den Kosten. Eskaliert der Krieg: teureres Kerosin und Umwege."
           }
         ],
-        "quelle": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+        "quelle": "Gulf News",
+        "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
         "zeit": "30.12."
       },
       {
@@ -8566,7 +8572,7 @@
       {
         "tag": "Handel",
         "titel": "US-Chipgesetz gilt ab Freitag, Taiwan widerspricht Trump",
-        "text": "Am 1. Januar sollen die drei US-Chipgesetze ohne Trumps Unterschrift in Kraft treten. China droht mit Gegenmaßnahmen, nennt aber keine Schritte. Verbündete haben 150 Tage, um sich anzupassen; der niederländische Hersteller ASML müsste womöglich auch die Wartung älterer Maschinen in China einstellen.\n\nDer nächste feste Termin ist der 10. Januar. Dann endet Chinas Pause bei erweiterten Exportkontrollen für Seltene Erden. China verarbeitet rund 90 % dieser Metalle. Die Aktie von USA Rare Earth stieg am Dienstag um weitere 5 %.\n\nFür Unruhe sorgt auch Trumps Aussage, Taiwan gehöre zu China. Taiwans Präsident Lai antwortet: „Taiwan ist Taiwan.“ Wirtschaftlich läuft es auf der Insel glänzend: Das Institut Academia Sinica erwartet für 2026 ein Wachstum von 13,6 % und für 2027 von 7,2 %. Die Werke des Chipherstellers TSMC sollen 2027 zu 97 % ausgelastet sein. Als Risiko nennt das Institut strengere US-Exportregeln.",
+        "text": "Am 1. Januar sollen die drei US-Chipgesetze ohne Trumps Unterschrift in Kraft treten. China droht mit Gegenmaßnahmen, nennt aber keine Schritte. Verbündete haben 150 Tage, um sich anzupassen; der niederländische Hersteller ASML müsste womöglich auch die Wartung älterer Maschinen in China einstellen. Gute Nachrichten kommen dagegen aus Südkorea: Der Speicherhersteller SK Hynix bestellt bei ASML Belichtungsmaschinen für 6,53 Mrd. €, Lieferung bis Ende 2028.\n\nDer nächste feste Termin ist der 10. Januar. Dann endet Chinas Pause bei erweiterten Exportkontrollen für Seltene Erden. China verarbeitet rund 90 % dieser Metalle. Die Aktie von USA Rare Earth stieg am Dienstag um weitere 5 %.\n\nFür Unruhe sorgt auch Trumps Aussage, Taiwan gehöre zu China. Taiwans Präsident Lai antwortet: „Taiwan ist Taiwan.“ Wirtschaftlich läuft es auf der Insel glänzend: Das Institut Academia Sinica erwartet für 2026 ein Wachstum von 13,6 % und für 2027 von 7,2 %. Die Werke des Chipherstellers TSMC sollen 2027 zu 97 % ausgelastet sein. Als Risiko nennt das Institut strengere US-Exportregeln.",
         "wirkung": [
           {
             "markt": "Förderer Seltener Erden",
@@ -8575,8 +8581,8 @@
           },
           {
             "markt": "ASML",
-            "richtung": "faellt",
-            "warum": "Weniger Verkauf und Wartung in China würde ein wichtiges Geschäft treffen."
+            "richtung": "unsicher",
+            "warum": "Der Großauftrag von SK Hynix stützt, vorbörslich gewann die Aktie 0,6 %. Verliert ASML Verkauf und Wartung in China: Druck."
           },
           {
             "markt": "TSMC",
@@ -8649,9 +8655,9 @@
     ]
   },
   "energie": {
-    "stand": "30.12. 12:07",
+    "stand": "30.12. 15:06",
     "oel": {
-      "lage": "Brent fiel bis zum Mittag um 1,7 % auf 87,37 $, WTI auf 77,42 $. Der Verband API meldet 8,5 Mio. Barrel mehr US-Rohöl auf Lager, erwartet war ein Rückgang; die EIA-Zahlen folgen um 16:30 Uhr. Die gemeldeten Houthi-Angriffe auf saudische Energieanlagen und Tankertreffer bei Dschasan und in der Straße von Hormus stützen den Preis bisher kaum.",
+      "lage": "Brent fiel bis zum Mittag um 1,7 % auf 87,37 $, WTI auf 77,42 $. Der Verband API meldet 8,5 Mio. Barrel mehr US-Rohöl auf Lager, erwartet war ein Rückgang; die EIA-Zahlen folgen um 16:30 Uhr. Auch am Nachmittag blieb Brent unter 88 $. Die gemeldeten Houthi-Angriffe auf saudische Energieanlagen und Tankertreffer bei Dschasan und in der Straße von Hormus stützen den Preis bisher kaum.",
       "foerderung": [
         {
           "land": "USA",
@@ -8759,9 +8765,9 @@
       }
     },
     "gas": {
-      "lage": "TTF kostet am Mittwochmorgen rund 64 €/MWh, so wenig wie zuletzt im August: Es soll überwiegend mild bleiben, und es kommt viel LNG an. Die deutschen Speicher waren zuletzt zu 45,4 % gefüllt (Vorjahr 59,1 %), die der EU zu knapp 55 %. Ab 1. Januar entfällt russisches LNG auch aus Langfristverträgen.",
+      "lage": "TTF kostet am Mittwochnachmittag rund 64 €/MWh, so wenig wie zuletzt im August: Es soll überwiegend mild bleiben, und es kommt viel LNG an. Die deutschen Speicher waren zuletzt zu 45,4 % gefüllt (Vorjahr 59,1 %), die der EU zu knapp 55 %. Ab 1. Januar entfällt russisches LNG auch aus Langfristverträgen.",
       "ttf": {
-        "wert": 64.1,
+        "wert": 64.0,
         "datum": "30.12.",
         "veraenderung": null
       },
@@ -8916,8 +8922,8 @@
       "quelle": "UBA, EEA, UNFCCC-NDCs, Climate Action Tracker; Stände gerundet"
     },
     "eua": {
-      "wert": 84.97,
-      "datum": "29.12."
+      "wert": 83.98,
+      "datum": "30.12."
     },
     "termine": [
       {
@@ -8956,6 +8962,18 @@
         ]
       },
       {
+        "tag": "Saudi-Arabien",
+        "titel": "Saudi-geführte Koalition fängt zwei Drohnen und zwei Marschflugkörper der Houthis ab und droht mit Reaktion",
+        "warum": "Koalitionssprecher al-Maliki kündigt ein Vorgehen gegen die „Quellen der Bedrohung“ an. Treffer auf die Energieanlagen hat Riad weiter nicht bestätigt. Die Arabische Liga schlägt eine Waffenruhe zum Ramadan ab 8. Februar vor.",
+        "quelle": "Gulf News",
+        "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+        "zeit": "30.12.",
+        "medien": [
+          "Gulf News",
+          "dpa"
+        ]
+      },
+      {
         "tag": "Rotes Meer",
         "titel": "Tanker an der Aramco-Raffinerie Dschasan von Geschoss getroffen, Besatzung unverletzt",
         "warum": "Die Raffinerie kann 400.000 Barrel am Tag verarbeiten. Wer geschossen hat, ist offen. Saudi-Arabien hob seine Warnung für die Region nach wenigen Minuten wieder auf.",
@@ -8966,19 +8984,6 @@
           "Reuters",
           "Al Jazeera",
           "Express Tribune"
-        ]
-      },
-      {
-        "tag": "Strom",
-        "titel": "Krywyj Rih: Alle 223 Bergleute sind nach dem Blackout wieder an der Oberfläche",
-        "warum": "Sie saßen seit dem Stromausfall in der Nacht unter Tage fest. Die Rettung meldet Olexander Wilkul, der Leiter des städtischen Verteidigungsrats.",
-        "quelle": "Ukrinform",
-        "url": "https://ukrinform.ua/rubric-regions/4200264-blekaut-u-krivomu-rozi-usih-sahtariv-pidnali-na-poverhnu.html",
-        "zeit": "30.12., 11:28",
-        "medien": [
-          "Ukrinform",
-          "NV",
-          "RegioNews"
         ]
       },
       {
