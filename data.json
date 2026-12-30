@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "30.12.2026, 15:06 Uhr",
+  "aktualisiert": "30.12.2026, 18:07 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -16,14 +16,14 @@
       },
       {
         "tag": "Wall Street",
-        "titel": "US-Börsen vor leichten Gewinnen: Chipwerte erholen sich, alle warten auf das Fed-Protokoll",
-        "warum": "Die Kontrakte auf den Nasdaq 100 lagen vorbörslich 0,5 % höher. IT-Sicherheitswerte wie CrowdStrike stiegen um mehr als 3 %. Händler rechnen zu 85 % mit einer Zinserhöhung im Januar.",
-        "quelle": "Reuters",
-        "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-futures-steady-as-chip-stocks-recover-fed-minutes-in-focus-ce7959d8de80fe27",
-        "zeit": "30.12., 13:47",
+        "titel": "US-Börsen geben vor dem Fed-Protokoll nach: S&P 500 am Vormittag 0,4 % im Minus",
+        "warum": "Rund 83 % der Aktien im Index fielen, Meta verlor 1,6 % und Alphabet 1,3 %. IT-Sicherheitswerte wie CrowdStrike (+6,4 %) stiegen gegen den Trend. Der Handel ist vor Neujahr dünn.",
+        "quelle": "AP",
+        "url": "https://kstp.com/kstp-news/business-news/us-stocks-slide-for-third-straight-day-ahead-of-the-release-of-fed-minutes/",
+        "zeit": "30.12., 17:20",
         "medien": [
-          "Reuters",
-          "Upstox"
+          "AP",
+          "Bloomberg"
         ]
       },
       {
@@ -41,15 +41,27 @@
       },
       {
         "tag": "Öl",
-        "titel": "Ölpreis gibt weiter nach: Brent fällt auf 87,37 $",
-        "warum": "Das sind 1,7 % weniger als am Vortag, WTI kostet 77,42 $. Der Verband API meldet 8,5 Mio. Barrel mehr US-Rohöl auf Lager. Die offiziellen EIA-Zahlen folgen um 16:30 Uhr.",
-        "quelle": "APA",
-        "url": "https://www.finanzen.at/nachrichten/aktien/rohstoffe-vormittag-brent-oelpreis-fallt-weiter-auf-88-usd-je-fass-1036856289",
-        "zeit": "30.12., 11:42",
+        "titel": "US-Öllager wachsen um 5 Mio. Barrel, Brent fällt auf 87,12 $",
+        "warum": "Analysten hatten laut Reuters einen Rückgang um 2,1 Mio. Barrel erwartet. Auch die Vorräte an Diesel und Heizöl stiegen stärker als gedacht. WTI kostet 76,88 $, beide Sorten verlieren rund 2,5 %.",
+        "quelle": "Reuters",
+        "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/",
+        "zeit": "30.12., 17:01",
         "medien": [
-          "APA",
-          "dpa-AFX",
-          "Reuters"
+          "Reuters",
+          "Investing.com"
+        ]
+      },
+      {
+        "tag": "Unternehmen",
+        "titel": "Snap zahlt bis zu 500 Mio. $ im Streit um den Schutz von Jugendlichen",
+        "warum": "Der Vergleich mit den meisten US-Bundesstaaten verlangt auch Zeitlimits für 13- bis 17-Jährige bei Snapchat. Gerichte müssen noch zustimmen. Meta hatte sich im August auf bis zu 18 Mrd. $ geeinigt.",
+        "quelle": "Reuters",
+        "url": "https://gazette.com/2026/12/30/snap-to-pay-up-to-500-million-in-us-teen-safety-harm-settlement/",
+        "zeit": "30.12., 17:46",
+        "medien": [
+          "Reuters",
+          "CNBC",
+          "Quartz"
         ]
       },
       {
@@ -88,17 +100,6 @@
           "Seeking Alpha",
           "TokenPost",
           "ZeroHedge"
-        ]
-      },
-      {
-        "tag": "Krypto",
-        "titel": "US-Gericht kippt die Zulassung von Dauer-Derivaten auf Aktien, Dämpfer für Coinbase und Kalshi",
-        "warum": "Die Aufsicht CFTC hatte die Papiere ohne festes Laufzeitende erst im November erlaubt. Laut Richterin Schofield stufte sie sie rechtswidrig ein. Die Behörde muss das Urteil binnen sieben Tagen umsetzen.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/maerkte/boerse-inside/derivate-us-gericht-blockiert-produkte-daempfer-fuer-coinbase-co/100280933.html",
-        "zeit": "29.12., 21:51",
-        "medien": [
-          "Handelsblatt"
         ]
       }
     ],
@@ -387,7 +388,7 @@
       ]
     },
     "kalender": {
-      "stand": "30.12., 15:06 Uhr",
+      "stand": "30.12., 18:07 Uhr",
       "termine": [
         {
           "zeit": "2026-12-29T15:00:00+01:00",
@@ -440,17 +441,20 @@
           "was": "Einkaufsmanagerindex Chicago Dez.",
           "prognose": "56,0",
           "vorher": "57,4",
-          "ist": null
+          "ist": "53,9",
+          "abweichung": "tiefer",
+          "lesart": "Die Industrie im Raum Chicago wächst den vierten Monat in Folge, aber deutlich langsamer als erwartet. Der Preisindex fiel auf den tiefsten Stand seit März."
         },
         {
           "zeit": "2026-12-30T16:30:00+01:00",
           "land": "US",
           "wichtig": 1,
           "was": "EIA-Rohölvorräte (Woche)",
-          "prognose": "−0,5 Mio. Barrel",
+          "prognose": "−2,1 Mio. Barrel",
           "vorher": "+0,8 Mio. Barrel",
-          "ist": null,
-          "lesart": "Der Verband API meldete vorab ein Plus von 8,5 Mio. Barrel; bestätigt die EIA das, drückt es eher auf den Ölpreis."
+          "ist": "+5,0 Mio. Barrel",
+          "lesart": "Statt zu sinken, stiegen die Vorräte deutlich auf 428,3 Mio. Barrel. Das drückt den Ölpreis, Brent verlor rund 2,5 %.",
+          "abweichung": "hoeher"
         },
         {
           "zeit": "2026-12-30T20:00:00+01:00",
@@ -587,7 +591,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "30.12., 15:06 Uhr",
+      "stand": "30.12., 18:07 Uhr",
       "termine": [
         {
           "zeit": "2026-12-30T14:00:00+01:00",
@@ -1023,14 +1027,15 @@
       },
       {
         "tag": "Jemen",
-        "titel": "Saudi-geführte Koalition fängt zwei Drohnen und zwei Marschflugkörper der Houthis ab und droht mit Reaktion",
-        "warum": "Koalitionssprecher al-Maliki kündigt ein Vorgehen gegen die „Quellen der Bedrohung“ an. Treffer auf die Energieanlagen hat Riad weiter nicht bestätigt. Die Arabische Liga schlägt eine Waffenruhe zum Ramadan ab 8. Februar vor.",
-        "quelle": "Gulf News",
-        "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-        "zeit": "30.12.",
+        "titel": "Houthis: Zwölf Tote bei saudischem Luftangriff auf ein Fahrzeug im Süden des Jemen",
+        "warum": "Der Angriff traf laut dem Gesundheitsministerium der Houthis die Provinz Al-Dalea, Riad äußerte sich zunächst nicht. Die Zahl der Toten von Mocha stieg nach Houthi-Angaben auf 37.",
+        "quelle": "Reuters",
+        "url": "https://duke.fm/2026/12/30/saudi-airstrike-kills-12-people-in-yemen-houthi-health-ministry-says-2/",
+        "zeit": "30.12., 14:28",
         "medien": [
-          "Gulf News",
-          "dpa"
+          "Reuters",
+          "Xinhua",
+          "Khaleej Times"
         ]
       },
       {
@@ -4254,6 +4259,17 @@
       "lage": "Der S&P 500 schloss am Dienstag 0,3 % schwächer, weil Alphabet und Chipwerte bremsten. Moderna sprang nach einem Gerichtserfolg um 6,9 %. Um 20 Uhr folgt das Fed-Protokoll, Frankfurt handelt heute nur bis 14 Uhr.",
       "meldungen": [
         {
+          "tag": "Krypto",
+          "titel": "US-Gericht kippt die Zulassung von Dauer-Derivaten auf Aktien, Dämpfer für Coinbase und Kalshi",
+          "warum": "Die Aufsicht CFTC hatte die Papiere ohne festes Laufzeitende erst im November erlaubt. Laut Richterin Schofield stufte sie sie rechtswidrig ein. Die Behörde muss das Urteil binnen sieben Tagen umsetzen.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/boerse-inside/derivate-us-gericht-blockiert-produkte-daempfer-fuer-coinbase-co/100280933.html",
+          "zeit": "29.12., 21:51",
+          "medien": [
+            "Handelsblatt"
+          ]
+        },
+        {
           "tag": "Wall Street",
           "titel": "Wall Street schließt erneut schwächer: S&P 500 −0,3 % auf 7.393 Punkte, Nasdaq −0,6 %",
           "warum": "Alphabet und Chipwerte bremsten. Für 2026 steht im S&P 500 trotzdem ein Plus von 8 %. Der 50-Tage-Schnitt fiel erstmals seit April 2025 unter den 200-Tage-Schnitt, das werten manche Händler als Warnsignal.",
@@ -4342,17 +4358,6 @@
             "CNBC",
             "Fierce Pharma",
             "ZDFheute"
-          ]
-        },
-        {
-          "tag": "Börse",
-          "titel": "Handelsblatt: Warum EZB und Fed vor Kursverlusten im neuen Jahr warnen",
-          "warum": "Weltweit stiegen Aktien in drei Jahren um rund 50 %. Die 100 wertvollsten Konzerne legten 2026 um 27 % zu und sind damit anfällig für Rückschläge.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/unternehmen/aktienmaerkte-warum-ezb-und-fed-vor-kursverlusten-im-neuen-jahr-warnen/100277646.html",
-          "zeit": "29.12., 08:50",
-          "medien": [
-            "Handelsblatt"
           ]
         }
       ]
@@ -5611,6 +5616,71 @@
       "lage": "In der Ukraine soll nach einer Nacht mit Raketen und Stromausfällen um 22:01 Uhr die Waffenruhe beginnen. Trump erwägt neue große Angriffe auf Iran und verhandelt nach eigenen Worten mit Kuba. Im Norden Mosambiks starben bei einem Überfall auf eine Kirche mindestens 34 Menschen.",
       "meldungen": [
         {
+          "tag": "Israel",
+          "titel": "Drei Tote bei Angriff auf Hisbollah-Militärchef – Flughafen Beirut nach sechs Stunden Pause wieder in Betrieb",
+          "warum": "Die Zahl stammt vom libanesischen Gesundheitsministerium, eine Frau und ein Kind wurden verletzt. Im Osten wurden am Sonntag zwei Zivilschützer verletzt, als sie eine blinde Frau in Sicherheit brachten.",
+          "quelle": "AP",
+          "url": "https://www.wgauradio.com/news/world/eisenkot-vows-firm/GGGOQ5LRQA24RCXDIOVOM5MK5I/",
+          "zeit": "27.12., 14:18",
+          "medien": [
+            "AP",
+            "Reuters",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "tag": "Libanon",
+          "titel": "Hisbollah bestätigt: Israel hat ihren Generalstabschef Abu Issa südlich von Beirut getötet",
+          "warum": "Es war der erste Angriff im Großraum Beirut seit der Waffenruhe vom Juni. Der Militärexperte Danny Citrinowicz hält eine Eskalation für möglich, weil die Hisbollah die Tötung kaum unbeantwortet lassen könne.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-hisbollah-bestaetigt-tod-eines-kommandeurs-durch-israel/100280388.html",
+          "zeit": "27.12., 06:30",
+          "medien": [
+            "Handelsblatt",
+            "dpa",
+            "Middle East Eye",
+            "ZDFheute"
+          ]
+        },
+        {
+          "tag": "Jemen",
+          "titel": "Analyse: Rutscht der Jemen nach dem Angriff auf Mocha in einen größeren Krieg?",
+          "warum": "Am selben Tag meldeten Truppen aufseiten Riads 36 Luftangriffe in der Provinz Taiz. Seit Juli wird wieder gekämpft, die Ruhe seit der UN-Waffenruhe von 2022 ist vorbei.",
+          "quelle": "Modern Diplomacy",
+          "url": "https://moderndiplomacy.eu/2026/12/29/is-yemen-heading-back-towards-a-wider-war-after-deadly-mocha-airstrike/",
+          "zeit": "29.12.",
+          "medien": [
+            "Modern Diplomacy",
+            "Reuters"
+          ]
+        },
+        {
+          "tag": "Hormus",
+          "titel": "Indischer Seemann stirbt nach Drohnenangriff auf den Frachter „Ocean Freedom“",
+          "warum": "Das meldet Indiens Schifffahrtsminister. An Bord waren 17 Inder, das Schiff wurde nach Khor Fakkan in den Emiraten umgeleitet. Wer angriff, ist offen.",
+          "quelle": "The Week",
+          "url": "https://www.theweek.in/news/middle-east/2026/12/29/indian-seafarer-killed-in-drone-attack-on-antigua-and-barbuda-flagged-vessel-off-uae-coast.html",
+          "zeit": "29.12., 06:38",
+          "medien": [
+            "The Week",
+            "Deccan Herald",
+            "The Tribune"
+          ]
+        },
+        {
+          "titel": "Drei Tote bei russischen Angriffen auf Saporischschja, Gefangenenaustausch bestätigt",
+          "warum": "Mindestens acht Menschen wurden verletzt. Der Austausch von je 700 Gefangenen läuft über zwei Tage und geht auf die Absprachen von Abu Dhabi zurück.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
+          "zeit": "29.12.",
+          "medien": [
+            "Al Jazeera",
+            "The Defense Post",
+            "Euronews"
+          ],
+          "tag": "Luftkrieg"
+        },
+        {
           "tag": "Taiwan",
           "titel": "Studie: China schickt siebenmal so viele Behördenschiffe um Taiwan wie im Vorjahr",
           "warum": "Im Schnitt zählt Taiwan inzwischen vier am Tag. Die Zahl der Marineschiffe blieb dagegen etwa gleich: Peking verlagert den Druck auf Küstenwache und Behörden.",
@@ -5643,67 +5713,6 @@
           "medien": [
             "Al Jazeera",
             "The Gateway Pundit"
-          ]
-        },
-        {
-          "tag": "Jemen",
-          "titel": "Markt bei Taiz getroffen: Houthis melden 18 Tote und beschuldigen Saudi-Arabien, Jemens Regierung die Houthis",
-          "warum": "Laut den Houthis war es ein saudischer Luftangriff, laut Regierungstruppen schlug dort eine Houthi-Rakete ein. Unabhängig geprüft ist beides nicht; auch 21 Verletzte werden gemeldet.",
-          "quelle": "Middle East Eye",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-18-killed-strike-taiz-yemen-government-denies-blame",
-          "zeit": "27.12., 20:41",
-          "medien": [
-            "Middle East Eye",
-            "Reuters",
-            "Al Jazeera"
-          ]
-        },
-        {
-          "tag": "Taiz",
-          "titel": "Regierungstruppen: Houthis feuern binnen 24 Stunden 14 ballistische Raketen auf Taiz",
-          "warum": "Die Miliz rückt näher an den Stadtrand und hält Teile des Berges Sabr. Der Gouverneur will Bewohner für die Verteidigung mobilisieren. Die Zahlen stammen von einer Kriegspartei.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz",
-          "zeit": "27.12.",
-          "medien": [
-            "Al Jazeera"
-          ]
-        },
-        {
-          "tag": "Hormus",
-          "titel": "Zwei Tanker an einem Tag in der Straße von Hormus getroffen, ein Seemann verletzt",
-          "warum": "Laut UKMTO schlugen Geschosse rund 17 km östlich von Kumzar und rund 13 km nördlich von Chasab ein. Wer schoss, ist offen. Beide Orte liegen in Oman direkt an der Meerenge.",
-          "quelle": "Reuters",
-          "url": "https://www.arabnews.com/middle-east/2-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-3018102",
-          "zeit": "28.12., 22:57",
-          "medien": [
-            "Reuters",
-            "Arab News",
-            "Jerusalem Post",
-            "Middle East Eye"
-          ]
-        },
-        {
-          "tag": "Mosambik",
-          "titel": "Mindestens 34 Tote bei Angriff auf eine Kirche im Norden Mosambiks",
-          "warum": "Der Überfall in der Provinz Niassa geschah schon am 20. Dezember, die Zahl nennt das Hilfswerk Kirche in Not. Laut einer Sicherheitsquelle bekennt sich der Islamische Staat, bestätigt ist das nicht.",
-          "quelle": "Reuters",
-          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/29/gunmen-kill-at-least-34-people-in-mozambique-church-attack-catholic-charity-says",
-          "zeit": "29.12., 11:30",
-          "medien": [
-            "Reuters",
-            "Internazionale"
-          ]
-        },
-        {
-          "tag": "Lateinamerika",
-          "titel": "Nach dem Kuba-Angriff: Sieben von 14 eingeladenen Staatschefs bleiben Trumps Treffen fern",
-          "warum": "Einige nennen Naturkatastrophen oder Terminprobleme als Grund. Die Karibikgemeinschaft CARICOM verurteilt den Angriff, Argentinien und Kolumbien stützen ihn.",
-          "quelle": "Latin Times",
-          "url": "https://www.latintimes.com/after-cuba-strikes-half-trumps-invited-regional-leaders-sit-out-mar-lago-dinner-603628",
-          "zeit": "29.12., 18:23",
-          "medien": [
-            "Latin Times"
           ]
         }
       ]
@@ -7345,7 +7354,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 30.12., 15:06 Uhr",
+    "stand": "Stand 30.12., 18:07 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7561,8 +7570,21 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Russland und die Ukraine haben heute je 350 Kriegsgefangene ausgetauscht, am Donnerstag soll die zweite Hälfte folgen. Um 22:01 Uhr soll die 48-stündige Neujahrs-Waffenruhe beginnen. In der Nacht starben im russischen Lgow zehn Menschen durch einen ukrainischen Angriff und einer bei Kiew; mehr als 420.000 ukrainische Haushalte waren zeitweise ohne Strom.",
+        "lage": "Russland und die Ukraine haben heute je 350 Kriegsgefangene ausgetauscht, am Donnerstag soll die zweite Hälfte folgen. Um 22:01 Uhr soll die 48-stündige Neujahrs-Waffenruhe beginnen, Selenskyj warnt bis dahin vor weiteren Raketenangriffen. In der Nacht starben im russischen Lgow zehn Menschen durch einen ukrainischen Angriff und einer bei Kiew; mehr als 420.000 ukrainische Haushalte waren zeitweise ohne Strom.",
         "meldungen": [
+          {
+            "tag": "Luftkrieg",
+            "titel": "Ukraine drosselt Atomkraftwerke nach Angriffen auf das Stromnetz, Selenskyj warnt vor weiteren Raketen",
+            "warum": "Leitungen und Umspannwerke sind zerstört. Selenskyj sagte Macron, Russland könne noch am Mittwoch vor Beginn der Waffenruhe erneut angreifen.",
+            "quelle": "Censor.net",
+            "url": "https://censor.net/ua/news/4041349/zelenskyi-obhovoryv-iz-makronom-masovanu-ataku-rf-holovna-mishen-enerhetyka-aes-znyzyly-heneratsiiu",
+            "zeit": "30.12., 12:28",
+            "medien": [
+              "Censor.net",
+              "UNIAN",
+              "NV"
+            ]
+          },
           {
             "tag": "Ukraine",
             "titel": "Gefangenenaustausch hat begonnen: Russland und die Ukraine lassen je 350 Kriegsgefangene frei",
@@ -7614,19 +7636,6 @@
               "Kyiv Independent",
               "AFP"
             ]
-          },
-          {
-            "titel": "Drei Tote bei russischen Angriffen auf Saporischschja, Gefangenenaustausch bestätigt",
-            "warum": "Mindestens acht Menschen wurden verletzt. Der Austausch von je 700 Gefangenen läuft über zwei Tage und geht auf die Absprachen von Abu Dhabi zurück.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
-            "zeit": "29.12.",
-            "medien": [
-              "Al Jazeera",
-              "The Defense Post",
-              "Euronews"
-            ],
-            "tag": "Luftkrieg"
           }
         ]
       },
@@ -7636,8 +7645,21 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Trump erwägt laut Axios, die großen Angriffe auf Iran binnen Wochen wieder aufzunehmen; entschieden ist nichts. Teheran wolle „verzweifelt“ einen Deal, halte sich aber zurück, sagt Trump. Irans Marine meldet vier Tanker, die über Nacht östlich der Straße von Hormus auf Minen liefen, die Revolutionsgarden zwei weitere brennende; unabhängig bestätigt ist das nicht. Die britische Behörde UKMTO meldete am frühen Mittwoch einen weiteren von einem Geschoss getroffenen Tanker, die Besatzung ist unverletzt.",
+        "lage": "Trump erwägt laut Axios, die großen Angriffe auf Iran binnen Wochen wieder aufzunehmen; entschieden ist nichts. Teheran wolle „verzweifelt“ einen Deal, halte sich aber zurück, sagt Trump. Irans Marine zählt seit der Nacht fünf brennende Tanker nach Minentreffern bei Hormus; unabhängig bestätigt ist das nicht. Staatsmedien machen Israel für den Tod eines Wissenschaftlers bei Teheran verantwortlich. Die britische Behörde UKMTO meldete am frühen Mittwoch einen weiteren von einem Geschoss getroffenen Tanker, die Besatzung ist unverletzt.",
         "meldungen": [
+          {
+            "tag": "Iran",
+            "titel": "Irans Staatsmedien: Israel steckt hinter dem Tod eines Wissenschaftlers bei Teheran",
+            "warum": "Ali-Asghar Abhari gehörte laut Staatsfernsehen zur Basij-Miliz. Die Explosion in Malard war schon am 20. Dezember; belegt ist der Vorwurf nicht.",
+            "quelle": "Al Arabiya",
+            "url": "https://english.alarabiya.net/News/middle-east/2026/12/30/iran-says-israel-behind-assassination-of-scientist-near-tehran",
+            "zeit": "30.12., 13:08",
+            "medien": [
+              "Al Arabiya",
+              "AFP",
+              "Arab News"
+            ]
+          },
           {
             "tag": "Hormus",
             "titel": "Irans Marine: Vier Tanker sind über Nacht östlich der Straße von Hormus auf Minen gelaufen",
@@ -7689,19 +7711,6 @@
               "Al Jazeera",
               "Arab News",
               "TASS"
-            ]
-          },
-          {
-            "tag": "Hormus",
-            "titel": "Indischer Seemann stirbt nach Drohnenangriff auf den Frachter „Ocean Freedom“",
-            "warum": "Das meldet Indiens Schifffahrtsminister. An Bord waren 17 Inder, das Schiff wurde nach Khor Fakkan in den Emiraten umgeleitet. Wer angriff, ist offen.",
-            "quelle": "The Week",
-            "url": "https://www.theweek.in/news/middle-east/2026/12/29/indian-seafarer-killed-in-drone-attack-on-antigua-and-barbuda-flagged-vessel-off-uae-coast.html",
-            "zeit": "29.12., 06:38",
-            "medien": [
-              "The Week",
-              "Deccan Herald",
-              "The Tribune"
             ]
           }
         ]
@@ -7786,8 +7795,21 @@
         "name": "Jemen: Houthis gegen Saudi-Arabien",
         "stufe": 3,
         "seit": "Juli 2026 (Ende der Waffenruhe)",
-        "lage": "Die Houthis melden Angriffe auf saudische Energieanlagen in Nadschran, Dschasan und bei Yanbu und fordern die Räumung von sieben saudischen Häfen am Roten Meer. Die saudisch geführte Koalition fing nach eigenen Angaben zwei Drohnen und zwei Marschflugkörper ab und droht mit einer Reaktion; Treffer bestätigt Riad nicht. An der Raffinerie Dschasan traf ein Geschoss einen Tanker. In Mocha starben laut Houthis zuvor 28 Menschen bei einem Luftangriff, den sie Saudi-Arabien zuschreiben.",
+        "lage": "Die Houthis melden Angriffe auf saudische Energieanlagen in Nadschran, Dschasan und bei Yanbu und fordern die Räumung von sieben saudischen Häfen am Roten Meer. Die saudisch geführte Koalition fing nach eigenen Angaben zwei Drohnen und zwei Marschflugkörper ab und droht mit einer Reaktion; Treffer bestätigt Riad nicht. An der Raffinerie Dschasan traf ein Geschoss einen Tanker. Laut Houthis starben am Mittwoch zwölf Menschen bei einem saudischen Luftangriff in Al-Dalea; die Zahl der Toten von Mocha stieg auf 37.",
         "meldungen": [
+          {
+            "tag": "Jemen",
+            "titel": "Houthis: Zwölf Tote bei saudischem Luftangriff auf ein Fahrzeug im Süden des Jemen",
+            "warum": "Der Angriff traf laut dem Gesundheitsministerium der Houthis die Provinz Al-Dalea, Riad äußerte sich zunächst nicht. Die Zahl der Toten von Mocha stieg nach Houthi-Angaben auf 37.",
+            "quelle": "Reuters",
+            "url": "https://duke.fm/2026/12/30/saudi-airstrike-kills-12-people-in-yemen-houthi-health-ministry-says-2/",
+            "zeit": "30.12., 14:28",
+            "medien": [
+              "Reuters",
+              "Xinhua",
+              "Khaleej Times"
+            ]
+          },
           {
             "tag": "Jemen",
             "titel": "Saudi-geführte Koalition fängt zwei Drohnen und zwei Marschflugkörper der Houthis ab und droht mit Reaktion",
@@ -7837,18 +7859,6 @@
               "TASS"
             ],
             "tag": "Jemen"
-          },
-          {
-            "tag": "Jemen",
-            "titel": "Analyse: Rutscht der Jemen nach dem Angriff auf Mocha in einen größeren Krieg?",
-            "warum": "Am selben Tag meldeten Truppen aufseiten Riads 36 Luftangriffe in der Provinz Taiz. Seit Juli wird wieder gekämpft, die Ruhe seit der UN-Waffenruhe von 2022 ist vorbei.",
-            "quelle": "Modern Diplomacy",
-            "url": "https://moderndiplomacy.eu/2026/12/29/is-yemen-heading-back-towards-a-wider-war-after-deadly-mocha-airstrike/",
-            "zeit": "29.12.",
-            "medien": [
-              "Modern Diplomacy",
-              "Reuters"
-            ]
           }
         ]
       },
@@ -7929,8 +7939,36 @@
         "name": "Israel – Hisbollah (Libanon)",
         "stufe": 2,
         "seit": "02.03.2026",
-        "lage": "Am 31. Dezember endet das Mandat der UN-Truppe UNIFIL, am 1. Januar beginnt ihr Abzug; eine Nachfolge ist offen. UNIFIL meldet zuletzt deutlich mehr israelischen Beschuss. Die Hisbollah droht nach der Tötung ihres Generalstabschefs Abu Issa mit Folgen, ein Gegenschlag ist bisher nicht bekannt.",
+        "lage": "Israel griff am Mittwoch einen Bus bei Tripoli im Norden an, der Waffen für die Hisbollah transportiert haben soll; Tote wurden nicht gemeldet. Am 31. Dezember endet das Mandat der UN-Truppe UNIFIL, eine Nachfolge gibt es nicht. Die Hisbollah droht nach der Tötung ihres Generalstabschefs Abu Issa mit Folgen.",
         "meldungen": [
+          {
+            "tag": "Libanon",
+            "titel": "Israel greift Bus bei Tripoli im Nordlibanon an: Ziel sollen Waffen für die Hisbollah gewesen sein",
+            "warum": "Angriffe so weit im Norden sind selten. Der Bus hatte syrische Kennzeichen, Tote oder Verletzte meldet Libanons staatliche Agentur nicht.",
+            "quelle": "Reuters",
+            "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah",
+            "zeit": "30.12.",
+            "medien": [
+              "Reuters",
+              "AFP",
+              "Times of Israel",
+              "Jerusalem Post",
+              "Haaretz"
+            ]
+          },
+          {
+            "tag": "Libanon",
+            "titel": "UN-Mission UNIFIL endet „ohne klare Vorstellung, was folgt“",
+            "warum": "Das sagt der amtierende UN-Beauftragte für den Libanon, Jean Arnault. Das Mandat läuft am 31. Dezember aus, danach soll Libanons schlecht ausgerüstete Armee den Süden sichern.",
+            "quelle": "Arab News",
+            "url": "https://www.arabnews.com/middle-east/lebanon-peacekeeping-mission-ends-without-clear-vision-of-what-follows-un-official-3018289",
+            "zeit": "30.12., 15:07",
+            "medien": [
+              "Arab News",
+              "dpa",
+              "ZDFheute"
+            ]
+          },
           {
             "tag": "Libanon",
             "titel": "UNIFIL zählt vor dem Ende ihres Mandats deutlich mehr israelische Verstöße im Libanon",
@@ -7969,33 +8007,6 @@
               "The Times of Israel",
               "Israel National News",
               "Gulf News"
-            ]
-          },
-          {
-            "tag": "Israel",
-            "titel": "Drei Tote bei Angriff auf Hisbollah-Militärchef – Flughafen Beirut nach sechs Stunden Pause wieder in Betrieb",
-            "warum": "Die Zahl stammt vom libanesischen Gesundheitsministerium, eine Frau und ein Kind wurden verletzt. Im Osten wurden am Sonntag zwei Zivilschützer verletzt, als sie eine blinde Frau in Sicherheit brachten.",
-            "quelle": "AP",
-            "url": "https://www.wgauradio.com/news/world/eisenkot-vows-firm/GGGOQ5LRQA24RCXDIOVOM5MK5I/",
-            "zeit": "27.12., 14:18",
-            "medien": [
-              "AP",
-              "Reuters",
-              "Al Jazeera"
-            ]
-          },
-          {
-            "tag": "Libanon",
-            "titel": "Hisbollah bestätigt: Israel hat ihren Generalstabschef Abu Issa südlich von Beirut getötet",
-            "warum": "Es war der erste Angriff im Großraum Beirut seit der Waffenruhe vom Juni. Der Militärexperte Danny Citrinowicz hält eine Eskalation für möglich, weil die Hisbollah die Tötung kaum unbeantwortet lassen könne.",
-            "quelle": "Handelsblatt",
-            "url": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-hisbollah-bestaetigt-tod-eines-kommandeurs-durch-israel/100280388.html",
-            "zeit": "27.12., 06:30",
-            "medien": [
-              "Handelsblatt",
-              "dpa",
-              "Middle East Eye",
-              "ZDFheute"
             ]
           }
         ]
@@ -8405,25 +8416,25 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, IOM, libanesisches Gesundheitsministerium, Houthi-Behörden laut Reuters, UN-Angaben zu Kuba laut Al Jazeera; UN News 7. und 17.12.; Dabanga (Sudan, 21.12.); Al Jazeera (Sudan, 29.12.); RBC-Ukraine (30.12.); Stand 30.12.2026"
   },
   "briefing": {
-    "stand": "30.12., 15:06 Uhr",
+    "stand": "30.12., 18:07 Uhr",
     "saetze": [
       {
         "tag": "Ukraine",
-        "text": "Der Gefangenenaustausch hat begonnen: Russland und die Ukraine ließen heute je 350 Soldaten frei, morgen sollen ebenso viele folgen. Um 22:01 Uhr soll die Neujahrs-Waffenruhe beginnen. In der Nacht starben im russischen Lgow zehn Menschen, bei Kiew einer.",
+        "text": "Um 22:01 Uhr soll die 48-stündige Neujahrs-Waffenruhe in der Ukraine beginnen, Selenskyj warnt bis dahin vor neuen Raketen. Nach den Angriffen der Nacht musste die Ukraine Atomkraftwerke drosseln. Je 350 Gefangene kamen heute frei, morgen folgen ebenso viele.",
         "quelle": "AFP",
         "url": "https://www.brecorder.com/news/40456035/russia-ukraine-swap-350-pows-each-in-us-brokered-exchange-moscow"
       },
       {
         "tag": "Zinsen",
-        "text": "Um 20 Uhr erscheint das Fed-Protokoll vom 9. Dezember, Händler sehen inzwischen 85 % für eine Erhöhung am 27. Januar. Der Dax beendet das Jahr mit dem achten Gewinntag in Folge bei 26.585 Punkten, 8,6 % höher als Ende 2025.",
-        "quelle": "Reuters",
-        "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-futures-steady-as-chip-stocks-recover-fed-minutes-in-focus-ce7959d8de80fe27"
+        "text": "Um 20 Uhr erscheint das Fed-Protokoll vom 9. Dezember, Händler sehen 85 % für eine Erhöhung am 27. Januar. Die US-Börsen geben vorher nach, der S&P 500 lag am Vormittag 0,4 % im Minus. Der Einkaufsmanagerindex Chicago fiel auf 53,9 Punkte, erwartet waren 56,0.",
+        "quelle": "AP",
+        "url": "https://kstp.com/kstp-news/business-news/us-stocks-slide-for-third-straight-day-ahead-of-the-release-of-fed-minutes/"
       },
       {
         "tag": "Golf",
-        "text": "Die saudisch geführte Koalition hat Drohnen und Marschflugkörper der Houthis abgefangen und droht mit einer Reaktion. Iran meldet sechs brennende Tanker bei Hormus. Brent fiel trotzdem unter 88 $, weil die US-Vorräte steigen. Die offiziellen Lagerdaten folgen um 16:30 Uhr.",
-        "quelle": "Gulf News",
-        "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+        "text": "Die US-Öllager sind um 5 Mio. Barrel gewachsen statt zu sinken, Brent fällt auf rund 87 $. Dabei eskaliert der Krieg im Jemen: Die Houthis melden zwölf Tote bei einem saudischen Luftangriff. Iran zählt fünf brennende Tanker nach Minentreffern bei Hormus.",
+        "quelle": "Reuters",
+        "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/"
       },
       {
         "tag": "Kuba",
@@ -8442,7 +8453,7 @@
       {
         "tag": "Ukraine",
         "titel": "Je 350 Gefangene sind frei, am Abend soll die Neujahrs-Waffenruhe beginnen",
-        "text": "Kurz vor der Waffenruhe haben sich beide Seiten noch einmal schwer angegriffen. Russland setzte laut Präsident Selenskyj rund 350 Drohnen und 55 Raketen ein, mehr als 420.000 Haushalte waren ohne Strom. Bei Kiew starb ein Mensch. In Krywyj Rih saßen 223 Bergleute nach dem Stromausfall stundenlang unter Tage fest, alle sind gerettet. In der russischen Stadt Lgow im Gebiet Kursk starben laut Gouverneur zehn Menschen durch einen ukrainischen Angriff, 27 wurden verletzt.\n\nDer Gefangenenaustausch läuft trotzdem. Russland und die Ukraine ließen am Mittwoch je 350 Soldaten frei, am Donnerstag soll die zweite Hälfte folgen. Mit den Runden von Mitte Dezember kämen gut 3.400 Menschen frei, so viele wie noch nie in diesem Krieg. Um 22:01 Uhr soll die zweite 48-stündige Waffenruhe beginnen, die dritte folgt vom 5. bis 7. Januar. Bei der ersten zu Weihnachten warfen sich beide Seiten Verstöße vor. An der Front rückte laut ISW am 28. Dezember keine Seite vor. Eine längere Feuerpause lehnt Außenminister Lawrow ab.\n\nBei der Hilfe aus dem Westen ist das Bild gemischt. Kiew hat sich weitere Abfangraketen für Patriot-Systeme gesichert, die Herkunft bleibt geheim. Laut NBC News hängen zugleich rund 60 bereits bezahlte PAC-3-Raketen im Pentagon fest. Italien verlängert seine Unterstützung bis Ende 2027, will vor der Wahl aber keine neuen Waffen schicken.",
+        "text": "Kurz vor der Waffenruhe haben sich beide Seiten noch einmal schwer angegriffen. Russland setzte laut Präsident Selenskyj rund 350 Drohnen und 55 Raketen ein, mehr als 420.000 Haushalte waren ohne Strom. Weil Leitungen und Umspannwerke zerstört sind, mussten Atomkraftwerke ihre Leistung senken. Selenskyj warnte Frankreichs Präsident Macron, Russland könne noch vor dem Beginn der Waffenruhe erneut angreifen. Bei Kiew starb ein Mensch. In Krywyj Rih saßen 223 Bergleute nach dem Stromausfall stundenlang unter Tage fest, alle sind gerettet. In der russischen Stadt Lgow im Gebiet Kursk starben laut Gouverneur zehn Menschen durch einen ukrainischen Angriff, 27 wurden verletzt.\n\nDer Gefangenenaustausch läuft trotzdem. Russland und die Ukraine ließen am Mittwoch je 350 Soldaten frei, am Donnerstag soll die zweite Hälfte folgen. Mit den Runden von Mitte Dezember kämen gut 3.400 Menschen frei, so viele wie noch nie in diesem Krieg. Um 22:01 Uhr soll die zweite 48-stündige Waffenruhe beginnen, die dritte folgt vom 5. bis 7. Januar. Bei der ersten zu Weihnachten warfen sich beide Seiten Verstöße vor. An der Front rückte laut ISW am 28. Dezember keine Seite vor. Eine längere Feuerpause lehnt Außenminister Lawrow ab.\n\nBei der Hilfe aus dem Westen ist das Bild gemischt. Kiew hat sich weitere Abfangraketen für Patriot-Systeme gesichert, die Herkunft bleibt geheim. Laut NBC News hängen zugleich rund 60 bereits bezahlte PAC-3-Raketen im Pentagon fest. Italien verlängert seine Unterstützung bis Ende 2027, will vor der Wahl aber keine neuen Waffen schicken.",
         "wirkung": [
           {
             "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
@@ -8467,7 +8478,7 @@
       {
         "tag": "Zinsen",
         "titel": "Fed-Protokoll um 20 Uhr: Wie einig ist sich die Notenbank vor dem Januar?",
-        "text": "Am 9. Dezember stimmten alle zwölf Mitglieder für die Zinserhöhung. Das Protokoll zeigt heute, wie viele schon damals an weitere Schritte dachten. Händler rechnen mit 85 % für eine Erhöhung am 27. Januar. Trump nennt die Fed den „gefährlichsten Feind“ und erhöht damit den politischen Druck. Vorher kommen der Chicagoer Einkaufsmanagerindex (15:45 Uhr) und die US-Öllagerdaten (16:30 Uhr). Aus Europa gibt es Entlastung: Spaniens Inflation sank im Dezember von 4,0 auf 3,5 %, erwartet waren 3,7 %. Die Zahlen für den Euroraum folgen am 6. Januar. Die Geldmenge M3 wuchs dort im November nur noch um 2,9 % nach 3,6 %, Unternehmenskredite legten aber stärker zu.\n\nDer Anleihemarkt ist angespannt. Bei der letzten US-Auktion des Jahres zahlte der Staat für siebenjährige Papiere über 44 Mrd. $ 4,985 % nach 4,708 % im November. Der Anteil indirekter Bieter, zu denen ausländische Notenbanken zählen, war der niedrigste seit Februar 2021. Die zehnjährige US-Rendite schloss bei 5,07 %, die Bundrendite bei 3,28 %.\n\nDer Dax schloss am letzten Handelstag 0,35 % höher bei 26.585 Punkten. Es war der achte Gewinntag in Folge, für 2026 steht ein Plus von 8,6 %. Zum Rekord von knapp über 27.000 fehlen weniger als 2 %. SAP gewann 1,2 %. Analyst Jochen Stanzl sieht die Rally aber erst bestätigt, wenn im Januar die großen Investoren zurückkehren, denn die Umsätze waren zuletzt sehr dünn. Auf das Fed-Protokoll kann der Dax erst am 4. Januar reagieren.\n\nDie Wall Street deutete vor Handelsbeginn leichte Gewinne an: Die Terminkontrakte auf den Nasdaq 100 lagen 0,5 % höher, die auf den S&P 500 0,1 %. Chipwerte erholten sich, Broadcom gewann vorbörslich 1,2 %. Aktien von IT-Sicherheitsfirmen wie CrowdStrike und Fortinet stiegen um mehr als 3 %, nachdem Hacker KI-Code von Google gestohlen hatten. Am Dienstag hatte der S&P 500 noch 0,3 % verloren. Der Euro fiel unter 1,06 $.",
+        "text": "Am 9. Dezember stimmten alle zwölf Mitglieder für die Zinserhöhung. Das Protokoll zeigt heute, wie viele schon damals an weitere Schritte dachten. Händler rechnen mit 85 % für eine Erhöhung am 27. Januar. Trump nennt die Fed den „gefährlichsten Feind“ und erhöht damit den politischen Druck. Die Konjunktur gab am Nachmittag ein schwächeres Signal: Der Chicagoer Einkaufsmanagerindex fiel von 57,4 auf 53,9 Punkte, erwartet waren 56,0. Er liegt damit noch über der Wachstumsschwelle von 50, und der Preisdruck ließ deutlich nach. Aus Europa gibt es Entlastung: Spaniens Inflation sank im Dezember von 4,0 auf 3,5 %, erwartet waren 3,7 %. Die Zahlen für den Euroraum folgen am 6. Januar. Die Geldmenge M3 wuchs dort im November nur noch um 2,9 % nach 3,6 %, Unternehmenskredite legten aber stärker zu.\n\nDer Anleihemarkt ist angespannt. Bei der letzten US-Auktion des Jahres zahlte der Staat für siebenjährige Papiere über 44 Mrd. $ 4,985 % nach 4,708 % im November. Der Anteil indirekter Bieter, zu denen ausländische Notenbanken zählen, war der niedrigste seit Februar 2021. Die zehnjährige US-Rendite schloss bei 5,07 %, die Bundrendite bei 3,28 %.\n\nDer Dax schloss am letzten Handelstag 0,35 % höher bei 26.585 Punkten. Es war der achte Gewinntag in Folge, für 2026 steht ein Plus von 8,6 %. Zum Rekord von knapp über 27.000 fehlen weniger als 2 %. SAP gewann 1,2 %. Analyst Jochen Stanzl sieht die Rally aber erst bestätigt, wenn im Januar die großen Investoren zurückkehren, denn die Umsätze waren zuletzt sehr dünn. Auf das Fed-Protokoll kann der Dax erst am 4. Januar reagieren.\n\nDie Wall Street gibt vor dem Protokoll nach. Nach einem kaum veränderten Start lag der S&P 500 am Vormittag (Ortszeit) 0,4 % im Minus, der Nasdaq 0,5 %. Meta verlor 1,6 %, Alphabet 1,3 %. Aktien von IT-Sicherheitsfirmen wie CrowdStrike (+6,4 %) und Okta (+8,4 %) stiegen, nachdem Hacker KI-Code von Google gestohlen hatten. Die zehnjährige US-Rendite hielt sich bei 5,07 %. Der Euro kostet gut 1,06 $.",
         "wirkung": [
           {
             "markt": "US-Renditen 10 J.",
@@ -8490,19 +8501,19 @@
             "warum": "Der Handel ruht bis 4. Januar. Klingt das Protokoll mild: Rückenwind Richtung Rekord. Klingt es streng: Gewinnmitnahmen nach acht Gewinntagen."
           }
         ],
-        "quelle": "Reuters",
-        "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-futures-steady-as-chip-stocks-recover-fed-minutes-in-focus-ce7959d8de80fe27",
-        "zeit": "30.12., 13:47"
+        "quelle": "AP",
+        "url": "https://kstp.com/kstp-news/business-news/us-stocks-slide-for-third-straight-day-ahead-of-the-release-of-fed-minutes/",
+        "zeit": "30.12., 17:20"
       },
       {
         "tag": "Golf",
-        "titel": "Riad fängt Houthi-Geschosse ab und droht mit Reaktion, Öl fällt trotzdem",
-        "text": "Der Krieg im Jemen rückt näher an Saudi-Arabiens Ölexport. Die Houthis melden Angriffe auf Energieanlagen in Nadschran und Dschasan und auf eine Aramco-Pumpstation östlich von Yanbu. Sie fordern die Räumung von sieben Häfen am Roten Meer, darunter Dschidda und Yanbu, und drohen Schiffen mit Beschuss. Treffer hat Riad nicht bestätigt. Die saudisch geführte Koalition meldet aber, sie habe zwei Drohnen und zwei Marschflugkörper abgefangen, und will gegen die „Quellen der Bedrohung“ vorgehen. Die Arabische Liga schlägt eine Waffenruhe zum Ramadan ab 8. Februar vor. An der Raffinerie Dschasan traf laut der britischen Behörde UKMTO ein Geschoss einen Tanker, die Besatzung blieb unverletzt. Das Rote Meer ist wichtig, weil Saudi-Arabien dort die Straße von Hormus umgehen kann.\n\nÖstlich der Straße von Hormus liefen laut Irans Marine über Nacht vier Tanker auf Minen. Die Revolutionsgarden melden zwei weitere explodierte Tanker, denen sie Ölschmuggel vorwerfen. Unabhängig bestätigt ist das nicht. Trump prüft laut Axios, den Krieg gegen Iran binnen Wochen wieder auszuweiten; entschieden ist nichts. Er sagt, Teheran wolle „verzweifelt“ einen Deal, warte aber ab, weil die Demokraten am 3. Januar den Kongress übernehmen. Vom 17. bis 23. Dezember zählte UKMTO dort mindestens 176 Durchfahrten, rund 80 % weniger als vor dem Krieg.\n\nDer Ölmarkt schaut auf das Angebot. Brent fiel bis Mittwochmittag um 1,7 % auf 87,37 $. Der Verband API meldet 8,5 Mio. Barrel mehr US-Rohöl auf Lager, erwartet war ein kleiner Rückgang. Laut dem Analysten Tim Waterer exportiert der Nahe Osten wieder deutlich mehr Öl als kurz nach Kriegsbeginn. Die offiziellen EIA-Zahlen folgen um 16:30 Uhr.",
+        "titel": "US-Öllager wachsen, Brent fällt auf 87 $, während der Jemen-Krieg eskaliert",
+        "text": "Der Krieg im Jemen rückt näher an Saudi-Arabiens Ölexport. Die Houthis melden Angriffe auf Energieanlagen in Nadschran und Dschasan und auf eine Aramco-Pumpstation östlich von Yanbu. Sie fordern die Räumung von sieben Häfen am Roten Meer, darunter Dschidda und Yanbu, und drohen Schiffen mit Beschuss. Treffer hat Riad nicht bestätigt. Die saudisch geführte Koalition meldet aber, sie habe zwei Drohnen und zwei Marschflugkörper abgefangen, und will gegen die „Quellen der Bedrohung“ vorgehen. Am Mittwoch starben laut den Houthis zwölf Menschen bei einem saudischen Luftangriff auf ein Fahrzeug in der Provinz Al-Dalea, Riad äußerte sich zunächst nicht. Die Arabische Liga schlägt eine Waffenruhe zum Ramadan ab 8. Februar vor. An der Raffinerie Dschasan traf laut der britischen Behörde UKMTO ein Geschoss einen Tanker, die Besatzung blieb unverletzt. Das Rote Meer ist wichtig, weil Saudi-Arabien dort die Straße von Hormus umgehen kann.\n\nÖstlich der Straße von Hormus lief laut Irans Marine ein weiterer Tanker auf eine Mine, damit brannten seit der Nacht fünf Schiffe. Die Revolutionsgarden melden zwei weitere explodierte Tanker, denen sie Ölschmuggel vorwerfen. Unabhängig bestätigt ist das nicht. Trump prüft laut Axios, den Krieg gegen Iran binnen Wochen wieder auszuweiten; entschieden ist nichts. Er sagt, Teheran wolle „verzweifelt“ einen Deal, warte aber ab, weil die Demokraten am 3. Januar den Kongress übernehmen. Vom 17. bis 23. Dezember zählte UKMTO dort mindestens 176 Durchfahrten, rund 80 % weniger als vor dem Krieg.\n\nDer Ölmarkt schaut auf das Angebot. Die US-Rohölvorräte stiegen laut der Behörde EIA in der Woche bis 25. Dezember um 5 Mio. auf 428,3 Mio. Barrel, erwartet war ein Rückgang um 2,1 Mio. Brent fiel danach um 2,5 % auf 87,12 $, WTI auf 76,88 $. Laut dem Analysten Tim Waterer kommt aus dem Nahen Osten über Pipelines und Umladungen auf See weiter recht viel Öl. Trotzdem steuert Brent auf den größten Jahresgewinn seit 2021 zu.",
         "wirkung": [
           {
             "markt": "Brent",
             "richtung": "unsicher",
-            "warum": "Bestätigt die EIA den Lageraufbau: Druck nach unten. Fallen saudische Exporte über das Rote Meer aus oder greift Trump Iran an: deutlicher Anstieg."
+            "warum": "Die Lager wachsen und für 2027 wird ein Überschuss erwartet: Druck nach unten. Fallen saudische Exporte über das Rote Meer aus oder greift Trump Iran an: deutlicher Anstieg."
           },
           {
             "markt": "Tankerfracht & Versicherung",
@@ -8515,9 +8526,9 @@
             "warum": "Bleibt Öl unter 90 $: Entlastung bei den Kosten. Eskaliert der Krieg: teureres Kerosin und Umwege."
           }
         ],
-        "quelle": "Gulf News",
-        "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-        "zeit": "30.12."
+        "quelle": "Reuters",
+        "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/",
+        "zeit": "30.12., 17:01"
       },
       {
         "tag": "Kuba",
@@ -8547,7 +8558,7 @@
       {
         "tag": "Energie",
         "titel": "Sprit könnte ab Neujahr bis zu 30 Cent teurer werden, Gas wird billiger",
-        "text": "Die Tankstellenbranche warnt vor einem Preissprung zum Jahreswechsel. Knapp 17 Cent je Liter entfallen auf das Ende des Tankrabatts am 31. Dezember, 8 bis 11 Cent auf die höhere Klimaquote (THG-Quote) und rund 1 Cent auf den CO₂-Preis. Der Verband TIV erwartet Super E10 bei rund 2 € statt 1,80 € und Diesel bei bis zu 2,30 € statt 2,05 €. Der Preisdeckel der Bundesregierung greift erst am 6. Januar mittags und kann laut Ministerin Reiche „höchstens Margen begrenzen“, weil er den Großhandelspreisen folgt. Wer kann, tankt also noch vor Neujahr.\n\nBeim Gas ist die Richtung umgekehrt. Der europäische Preis TTF fiel am Dienstag um 3,4 % auf knapp 65 €/MWh und lag zeitweise so tief wie seit August nicht. Es soll überwiegend mild bleiben, und es kommt viel Flüssiggas (LNG) an. Die Speicher bleiben aber die Schwachstelle: In Deutschland waren sie zuletzt zu 45,4 % gefüllt, vor einem Jahr zu 59,1 %.\n\nAb 1. Januar verbietet die EU russisches LNG komplett. Der Anteil Russlands an den Gasimporten ist seit 2021 von 45 % auf 12 % gesunken. Die Slowakei und Ungarn klagen vor dem EuGH gegen den Ausstieg aus russischem Gas.",
+        "text": "Die Tankstellenbranche warnt vor einem Preissprung zum Jahreswechsel. Knapp 17 Cent je Liter entfallen auf das Ende des Tankrabatts am 31. Dezember, 8 bis 11 Cent auf die höhere Klimaquote (THG-Quote) und rund 1 Cent auf den CO₂-Preis. Der Verband TIV erwartet Super E10 bei rund 2 € statt 1,80 € und Diesel bei bis zu 2,30 € statt 2,05 €. Der Preisdeckel der Bundesregierung greift erst am 6. Januar mittags und kann laut Ministerin Reiche „höchstens Margen begrenzen“, weil er den Großhandelspreisen folgt. Wer kann, tankt also noch vor Neujahr.\n\nBeim Gas ist die Richtung umgekehrt. Der europäische Preis TTF fiel bis Mittwochnachmittag auf 63,73 €/MWh, den tiefsten Stand seit August. Es soll überwiegend mild bleiben, und es kommt viel Flüssiggas (LNG) an. Die Speicher bleiben aber die Schwachstelle: In Deutschland waren sie zuletzt zu 45,4 % gefüllt, vor einem Jahr zu 59,1 %.\n\nAb 1. Januar verbietet die EU russisches LNG komplett. Der Anteil Russlands an den Gasimporten ist seit 2021 von 45 % auf 12 % gesunken. Die Slowakei und Ungarn klagen vor dem EuGH gegen den Ausstieg aus russischem Gas.",
         "wirkung": [
           {
             "markt": "Europäisches Gas (TTF)",
@@ -8655,9 +8666,9 @@
     ]
   },
   "energie": {
-    "stand": "30.12. 15:06",
+    "stand": "30.12. 18:07",
     "oel": {
-      "lage": "Brent fiel bis zum Mittag um 1,7 % auf 87,37 $, WTI auf 77,42 $. Der Verband API meldet 8,5 Mio. Barrel mehr US-Rohöl auf Lager, erwartet war ein Rückgang; die EIA-Zahlen folgen um 16:30 Uhr. Auch am Nachmittag blieb Brent unter 88 $. Die gemeldeten Houthi-Angriffe auf saudische Energieanlagen und Tankertreffer bei Dschasan und in der Straße von Hormus stützen den Preis bisher kaum.",
+      "lage": "Brent fiel am Mittwochnachmittag um 2,5 % auf 87,12 $, WTI auf 76,88 $: Die US-Rohölvorräte stiegen laut EIA um 5 Mio. Barrel, erwartet war ein Rückgang um 2,1 Mio. Die Angriffe im Jemen und auf Tanker bei Hormus stützen den Preis bisher kaum, weil für 2027 ein Überschuss erwartet wird.",
       "foerderung": [
         {
           "land": "USA",
@@ -8765,11 +8776,11 @@
       }
     },
     "gas": {
-      "lage": "TTF kostet am Mittwochnachmittag rund 64 €/MWh, so wenig wie zuletzt im August: Es soll überwiegend mild bleiben, und es kommt viel LNG an. Die deutschen Speicher waren zuletzt zu 45,4 % gefüllt (Vorjahr 59,1 %), die der EU zu knapp 55 %. Ab 1. Januar entfällt russisches LNG auch aus Langfristverträgen.",
+      "lage": "TTF kostet am Mittwochnachmittag 63,73 €/MWh, so wenig wie zuletzt im August: Es soll überwiegend mild bleiben, und es kommt viel LNG an. Die deutschen Speicher waren zuletzt zu 45,4 % gefüllt (Vorjahr 59,1 %), die der EU zu knapp 55 %. Ab 1. Januar entfällt russisches LNG auch aus Langfristverträgen.",
       "ttf": {
-        "wert": 64.0,
+        "wert": 63.73,
         "datum": "30.12.",
-        "veraenderung": null
+        "veraenderung": -0.5
       },
       "speicher": {
         "eu": 54.8,
@@ -8950,15 +8961,14 @@
     "news": [
       {
         "tag": "Öl",
-        "titel": "Ölpreis gibt weiter nach: Brent fällt auf 87,37 $",
-        "warum": "Das sind 1,7 % weniger als am Vortag, WTI kostet 77,42 $. Der Verband API meldet 8,5 Mio. Barrel mehr US-Rohöl auf Lager. Die offiziellen EIA-Zahlen folgen um 16:30 Uhr.",
-        "quelle": "APA",
-        "url": "https://www.finanzen.at/nachrichten/aktien/rohstoffe-vormittag-brent-oelpreis-fallt-weiter-auf-88-usd-je-fass-1036856289",
-        "zeit": "30.12., 11:42",
+        "titel": "US-Öllager wachsen um 5 Mio. Barrel, Brent fällt auf 87,12 $",
+        "warum": "Analysten hatten laut Reuters einen Rückgang um 2,1 Mio. Barrel erwartet. Auch die Vorräte an Diesel und Heizöl stiegen stärker als gedacht. WTI kostet 76,88 $, beide Sorten verlieren rund 2,5 %.",
+        "quelle": "Reuters",
+        "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/",
+        "zeit": "30.12., 17:01",
         "medien": [
-          "APA",
-          "dpa-AFX",
-          "Reuters"
+          "Reuters",
+          "Investing.com"
         ]
       },
       {
