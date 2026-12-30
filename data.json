@@ -1,7 +1,19 @@
 {
-  "aktualisiert": "30.12.2026, 18:07 Uhr",
+  "aktualisiert": "30.12.2026, 20:06 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Geldpolitik",
+        "titel": "Fed-Protokoll: Fast alle Mitglieder erwarten weitere Zinserhöhungen",
+        "warum": "Einige wenige halten auch Schritte über 0,25 Punkte für möglich, falls die Inflation nicht überzeugend sinkt. Die meisten sehen den Fortschritt bei der Inflation ins Stocken geraten. Nächste Entscheidung: 27. Januar.",
+        "quelle": "JBizNews",
+        "url": "https://jbiznews.com/fed-minutes-more-rate-hikes-december-meeting/",
+        "zeit": "30.12., 20:02",
+        "medien": [
+          "JBizNews",
+          "The Daily Letter"
+        ]
+      },
       {
         "tag": "Börse",
         "titel": "Dax beendet 2026 mit acht Gewinntagen in Folge: 26.585 Punkte, 8,6 % Jahresplus",
@@ -87,19 +99,6 @@
         "medien": [
           "Reuters",
           "The Information"
-        ]
-      },
-      {
-        "tag": "Anleihen",
-        "titel": "Letzte US-Anleiheauktion des Jahres: Nachfrage nach siebenjährigen Papieren so schwach wie seit Jahren nicht",
-        "warum": "Der Staat zahlt für 44 Mrd. $ nun 4,985 % Rendite nach 4,708 % im November. Der Anteil indirekter Bieter, zu denen ausländische Notenbanken zählen, war der niedrigste seit Februar 2021.",
-        "quelle": "Seeking Alpha",
-        "url": "https://seekingalpha.com/news/4687340-u-s-7-year-notes-draw-weakest-demand-in-years-at-final-2026-coupon-auction",
-        "zeit": "29.12., 21:07",
-        "medien": [
-          "Seeking Alpha",
-          "TokenPost",
-          "ZeroHedge"
         ]
       }
     ],
@@ -323,7 +322,7 @@
               "p": 15
             }
           ],
-          "notiz": "CME FedWatch zeigt 85 % für eine Erhöhung am 27. Januar. Am 9. Dezember stimmten alle zwölf Mitglieder für +25 bp. Das Protokoll dazu folgt heute um 20 Uhr; Trump attackiert die Fed scharf.",
+          "notiz": "CME FedWatch zeigt 85 % für eine Erhöhung am 27. Januar. Am 9. Dezember stimmten alle zwölf Mitglieder für +25 bp. Laut dem Protokoll erwarten fast alle weitere Erhöhungen. Die 85 % stammen von vor der Veröffentlichung.",
           "quelle": "CME FedWatch laut Reuters, 30.12.",
           "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-futures-steady-as-chip-stocks-recover-fed-minutes-in-focus-ce7959d8de80fe27"
         },
@@ -388,7 +387,7 @@
       ]
     },
     "kalender": {
-      "stand": "30.12., 18:07 Uhr",
+      "stand": "30.12., 20:06 Uhr",
       "termine": [
         {
           "zeit": "2026-12-29T15:00:00+01:00",
@@ -463,8 +462,8 @@
           "was": "Fed-Protokoll der Sitzung vom 8./9. Dezember",
           "prognose": null,
           "vorher": null,
-          "ist": null,
-          "lesart": "Zeigt, wie viele Mitglieder schon im Januar weiter erhöhen wollten. Der Beschluss vom 9. Dezember fiel mit 12:0 Stimmen."
+          "ist": "veröffentlicht",
+          "lesart": "Streng: Fast alle Mitglieder erwarten weitere Erhöhungen, einige wenige halten auch größere Schritte für möglich. Das stützt Dollar und Renditen."
         },
         {
           "zeit": "2026-12-31T02:30:00+01:00",
@@ -591,7 +590,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "30.12., 18:07 Uhr",
+      "stand": "30.12., 20:06 Uhr",
       "termine": [
         {
           "zeit": "2026-12-30T14:00:00+01:00",
@@ -744,8 +743,26 @@
       ]
     },
     "deals": {
-      "stand": "Stand 30.12., 15:06 Uhr",
+      "stand": "Stand 30.12., 20:06 Uhr",
       "deals": [
+        {
+          "art": "Übernahme",
+          "status": "angekuendigt",
+          "datum": "30.12.",
+          "kaeufer": "SMBC (Sumitomo Mitsui)",
+          "ziel": "Yes Bank",
+          "volumen": "bis zu 7,5 Mrd. $",
+          "konditionen": "SMBC stockt von 24,9 % auf mindestens 62 % auf: bis zu 5,7 Mrd. $ über neue Aktien, dazu ein Pflichtangebot für bis zu 26 %, jeweils zu 22,10 Rupien je Aktie (4,2 % über dem Dienstagskurs). Hauptversammlung am 23. Januar, Behörden müssen zustimmen, Abschluss 2027 erwartet.",
+          "wirkung": "Yes Bank stieg um 3,8 % auf 22 Rupien, ein Dreimonatshoch. Eine japanische Großbank übernimmt damit die Kontrolle über eine indische Privatbank.",
+          "aktien": [
+            {
+              "name": "Sumitomo Mitsui",
+              "symbol": "NYSE:SMFG"
+            }
+          ],
+          "quelle": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+        },
         {
           "art": "Vertrag",
           "status": "angekuendigt",
@@ -877,32 +894,6 @@
           ],
           "quelle": "Reuters",
           "url": "https://www.esmmagazine.com/a-brands/imperial-brands-minded-to-back-30-1bn-takeover-offer-from-altria-japan-tobacco-329192"
-        },
-        {
-          "art": "Übernahme",
-          "status": "angekuendigt",
-          "datum": "24.12.",
-          "kaeufer": "Ares Management",
-          "ziel": "XPLR Infrastructure (Ökostrom, NextEra)",
-          "volumen": "rund 1,5 Mrd. $ Eigenkapital, dazu 1,9 Mrd. $ neuer Kredit",
-          "konditionen": "11 $ je Anteil in bar, rund 100 % über dem Schlusskurs vom 23.12. (5,51 $). NextEra behält rund 30 % des operativen Geschäfts und stimmt zu; andere Bieter haben 45 Tage Zeit. Abschluss im zweiten Quartal 2027 erwartet.",
-          "wirkung": "XPLR verdoppelte sich vorbörslich fast (+95 %). Der hohe Aufschlag zeigt, dass Finanzinvestoren US-Wind- und Solarparks deutlich höher bewerten als zuletzt die Börse.",
-          "aktien": [
-            {
-              "name": "XPLR Infrastructure",
-              "symbol": "NYSE:XIFR"
-            },
-            {
-              "name": "Ares Management",
-              "symbol": "NYSE:ARES"
-            },
-            {
-              "name": "NextEra Energy",
-              "symbol": "NYSE:NEE"
-            }
-          ],
-          "quelle": "XPLR Infrastructure",
-          "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
         },
         {
           "art": "Beteiligung",
@@ -1194,15 +1185,15 @@
       },
       {
         "tag": "Unglück",
-        "titel": "Hauseinsturz in Leverkusen: Letzte Vermisste geborgen, acht Menschen sind tot",
-        "warum": "Unter den Toten ist ein siebenjähriges Mädchen. Gegen einen 56-jährigen Bewohner wird wegen des Verdachts einer Sprengstoffexplosion mit Todesfolge ermittelt; die Ursache ist noch offen.",
-        "quelle": "Osthessen News",
-        "url": "https://osthessen-news.de/n11805707/traurige-gewissheit-acht-tote-bei-hauseinsturz-darunter-eine-7-jahrige.html",
-        "zeit": "30.12., 07:11",
+        "titel": "Hauseinsturz in Leverkusen: Haftbefehl gegen Bewohner wegen achtfachen Mordes",
+        "warum": "Der 56-Jährige soll in seiner Wohnung Feuer gelegt und so eine Explosion ausgelöst haben. Er liegt im Koma; geprüft wird auch eine Beziehungstat. Es gilt die Unschuldsvermutung.",
+        "quelle": "ZDFheute",
+        "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html",
+        "zeit": "30.12., 17:50",
         "medien": [
-          "Osthessen News",
           "ZDFheute",
-          "Antenne NRW"
+          "Tagesspiegel",
+          "20 Minuten"
         ]
       }
     ],
@@ -4256,7 +4247,7 @@
   },
   "mehr": {
     "schlagzeilen": {
-      "lage": "Der S&P 500 schloss am Dienstag 0,3 % schwächer, weil Alphabet und Chipwerte bremsten. Moderna sprang nach einem Gerichtserfolg um 6,9 %. Um 20 Uhr folgt das Fed-Protokoll, Frankfurt handelt heute nur bis 14 Uhr.",
+      "lage": "Der S&P 500 schloss am Dienstag 0,3 % schwächer, weil Alphabet und Chipwerte bremsten. Moderna sprang nach einem Gerichtserfolg um 6,9 %. Das Fed-Protokoll vom Mittwochabend klingt streng, Frankfurt handelt erst am 4. Januar wieder.",
       "meldungen": [
         {
           "tag": "Krypto",
@@ -4465,7 +4456,7 @@
       ]
     },
     "devisen": {
-      "lage": "Der Euro kostet am Morgen 1,063 $ und liegt damit unter seinem bisherigen Jahrestief, ein Dollar kostet knapp 163 Yen. Hohe US-Zinsen stützen den Dollar. Das Fed-Protokoll um 20 Uhr ist der letzte große Termin des Jahres für den Devisenmarkt.",
+      "lage": "Der Euro kostet am Morgen 1,063 $ und liegt damit unter seinem bisherigen Jahrestief, ein Dollar kostet knapp 163 Yen. Hohe US-Zinsen stützen den Dollar. Das Fed-Protokoll vom Mittwochabend spricht für weitere Zinserhöhungen.",
       "meldungen": [
         {
           "tag": "Asien",
@@ -4671,7 +4662,7 @@
       ]
     },
     "anleihen": {
-      "lage": "Die letzte US-Auktion des Jahres verlief schwach: Siebenjährige Papiere bringen 4,985 %. Die zehnjährige US-Rendite schloss bei 5,07 %, die Bundrendite bei 3,28 %. Heute zählt das Fed-Protokoll, am 5. Januar folgt die deutsche Inflation.",
+      "lage": "Die letzte US-Auktion des Jahres verlief schwach: Siebenjährige Papiere bringen 4,985 %. Die zehnjährige US-Rendite schloss bei 5,07 %, die Bundrendite bei 3,28 %. Laut Fed-Protokoll erwarten fast alle Mitglieder weitere Zinserhöhungen, am 5. Januar folgt die deutsche Inflation.",
       "meldungen": [
         {
           "tag": "Anleihen",
@@ -7354,7 +7345,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 30.12., 18:07 Uhr",
+    "stand": "Stand 30.12., 20:06 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7570,8 +7561,20 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Russland und die Ukraine haben heute je 350 Kriegsgefangene ausgetauscht, am Donnerstag soll die zweite Hälfte folgen. Um 22:01 Uhr soll die 48-stündige Neujahrs-Waffenruhe beginnen, Selenskyj warnt bis dahin vor weiteren Raketenangriffen. In der Nacht starben im russischen Lgow zehn Menschen durch einen ukrainischen Angriff und einer bei Kiew; mehr als 420.000 ukrainische Haushalte waren zeitweise ohne Strom.",
+        "lage": "Russland und die Ukraine haben heute je 350 Kriegsgefangene ausgetauscht, am Donnerstag soll die zweite Hälfte folgen. Um 22:01 Uhr soll die 48-stündige Neujahrs-Waffenruhe beginnen, Selenskyj warnt bis dahin vor weiteren Raketenangriffen. In der Nacht starben im russischen Lgow zehn Menschen durch einen ukrainischen Angriff; in der Ukraine gab es binnen eines Tages mindestens acht Tote und 56 Verletzte. Mehr als 420.000 ukrainische Haushalte waren zeitweise ohne Strom.",
         "meldungen": [
+          {
+            "tag": "Luftkrieg",
+            "titel": "Acht Tote und 56 Verletzte binnen eines Tages: Russische Angriffe kappen Strom, Heizung und Wasser",
+            "warum": "Am schwersten traf es Saporischschja mit fünf Toten. Die Angriffe kamen Stunden vor Beginn der Neujahrs-Waffenruhe.",
+            "quelle": "Kyiv Independent",
+            "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/",
+            "zeit": "30.12., 10:56",
+            "medien": [
+              "Kyiv Independent",
+              "ABC News"
+            ]
+          },
           {
             "tag": "Luftkrieg",
             "titel": "Ukraine drosselt Atomkraftwerke nach Angriffen auf das Stromnetz, Selenskyj warnt vor weiteren Raketen",
@@ -7622,19 +7625,6 @@
               "Ukrinform",
               "NV",
               "RegioNews"
-            ]
-          },
-          {
-            "tag": "Luftkrieg",
-            "titel": "Raketen auf Kiew Stunden vor der Waffenruhe: ein Toter bei Kiew, mindestens vier Verletzte",
-            "warum": "Gegen 23:15 Uhr und erneut zwischen 1 und 2 Uhr deutscher Zeit schlugen ballistische Raketen ein. Getroffen wurde ein Sozialamt, in Browary brannte ein Lagerhaus. Selenskyj hatte vor diesem Angriff gewarnt.",
-            "quelle": "ERR",
-            "url": "https://en.reflect.ee/article/at-least-one-dead-in-russian-attack-on-kyiv-and-surrounding-area-27b836",
-            "zeit": "30.12., 04:18",
-            "medien": [
-              "ERR",
-              "Kyiv Independent",
-              "AFP"
             ]
           }
         ]
@@ -7795,8 +7785,20 @@
         "name": "Jemen: Houthis gegen Saudi-Arabien",
         "stufe": 3,
         "seit": "Juli 2026 (Ende der Waffenruhe)",
-        "lage": "Die Houthis melden Angriffe auf saudische Energieanlagen in Nadschran, Dschasan und bei Yanbu und fordern die Räumung von sieben saudischen Häfen am Roten Meer. Die saudisch geführte Koalition fing nach eigenen Angaben zwei Drohnen und zwei Marschflugkörper ab und droht mit einer Reaktion; Treffer bestätigt Riad nicht. An der Raffinerie Dschasan traf ein Geschoss einen Tanker. Laut Houthis starben am Mittwoch zwölf Menschen bei einem saudischen Luftangriff in Al-Dalea; die Zahl der Toten von Mocha stieg auf 37.",
+        "lage": "Die Houthis melden Angriffe auf saudische Energieanlagen in Nadschran, Dschasan und bei Yanbu und fordern die Räumung von sieben saudischen Häfen am Roten Meer. Die saudisch geführte Koalition fing nach eigenen Angaben zwei Drohnen und zwei Marschflugkörper ab und droht mit einer Reaktion; Treffer bestätigt Riad nicht. An der Raffinerie Dschasan wurde ein Tanker getroffen, die Houthis bekennen sich dazu. Laut Houthis starben am Mittwoch zwölf Menschen bei einem saudischen Luftangriff in Al-Dalea; die Zahl der Toten von Mocha stieg auf 37.",
         "meldungen": [
+          {
+            "tag": "Angriff",
+            "titel": "Houthis bekennen sich zum Angriff auf Tanker im saudischen Hafen Dschasan",
+            "warum": "Sie melden insgesamt vier Angriffe, auch auf ein Kraftwerk und den Flughafen Abha. Laut der Sicherheitsfirma Vanguard trafen zwei Drohnen den Rohöltanker „Ursus Arctos“ beim Löschen der Ladung.",
+            "quelle": "AFP",
+            "url": "https://www.24newshd.tv/30-Dec-2026/yemen-s-houthis-say-struck-tanker-saudi-port",
+            "zeit": "30.12., 19:41",
+            "medien": [
+              "AFP",
+              "France 24"
+            ]
+          },
           {
             "tag": "Jemen",
             "titel": "Houthis: Zwölf Tote bei saudischem Luftangriff auf ein Fahrzeug im Süden des Jemen",
@@ -7832,19 +7834,6 @@
             "medien": [
               "Al Jazeera",
               "Reuters"
-            ]
-          },
-          {
-            "tag": "Rotes Meer",
-            "titel": "Tanker an der Aramco-Raffinerie Dschasan von Geschoss getroffen, Besatzung unverletzt",
-            "warum": "Die Raffinerie kann 400.000 Barrel am Tag verarbeiten. Wer geschossen hat, ist offen. Saudi-Arabien hob seine Warnung für die Region nach wenigen Minuten wieder auf.",
-            "quelle": "Reuters",
-            "url": "https://www.brecorder.com/news/40455982/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery",
-            "zeit": "30.12., 04:14",
-            "medien": [
-              "Reuters",
-              "Al Jazeera",
-              "Express Tribune"
             ]
           },
           {
@@ -8416,23 +8405,23 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, IOM, libanesisches Gesundheitsministerium, Houthi-Behörden laut Reuters, UN-Angaben zu Kuba laut Al Jazeera; UN News 7. und 17.12.; Dabanga (Sudan, 21.12.); Al Jazeera (Sudan, 29.12.); RBC-Ukraine (30.12.); Stand 30.12.2026"
   },
   "briefing": {
-    "stand": "30.12., 18:07 Uhr",
+    "stand": "30.12., 20:06 Uhr",
     "saetze": [
       {
-        "tag": "Ukraine",
-        "text": "Um 22:01 Uhr soll die 48-stündige Neujahrs-Waffenruhe in der Ukraine beginnen, Selenskyj warnt bis dahin vor neuen Raketen. Nach den Angriffen der Nacht musste die Ukraine Atomkraftwerke drosseln. Je 350 Gefangene kamen heute frei, morgen folgen ebenso viele.",
-        "quelle": "AFP",
-        "url": "https://www.brecorder.com/news/40456035/russia-ukraine-swap-350-pows-each-in-us-brokered-exchange-moscow"
+        "tag": "Zinsen",
+        "text": "Das Fed-Protokoll klingt streng: Fast alle Mitglieder erwarten weitere Zinserhöhungen, einige wenige halten bei hartnäckiger Inflation sogar größere Schritte für denkbar. Schon vorher sahen Händler 85 % für eine Erhöhung am 27. Januar. Die US-Börsen lagen im Tagesverlauf bis zu 1 % im Minus.",
+        "quelle": "JBizNews",
+        "url": "https://jbiznews.com/fed-minutes-more-rate-hikes-december-meeting/"
       },
       {
-        "tag": "Zinsen",
-        "text": "Um 20 Uhr erscheint das Fed-Protokoll vom 9. Dezember, Händler sehen 85 % für eine Erhöhung am 27. Januar. Die US-Börsen geben vorher nach, der S&P 500 lag am Vormittag 0,4 % im Minus. Der Einkaufsmanagerindex Chicago fiel auf 53,9 Punkte, erwartet waren 56,0.",
-        "quelle": "AP",
-        "url": "https://kstp.com/kstp-news/business-news/us-stocks-slide-for-third-straight-day-ahead-of-the-release-of-fed-minutes/"
+        "tag": "Ukraine",
+        "text": "Um 22:01 Uhr soll die 48-stündige Neujahrs-Waffenruhe in der Ukraine beginnen. Zuvor starben binnen eines Tages mindestens acht Menschen bei russischen Angriffen, 56 wurden verletzt. Je 350 Gefangene kamen heute frei, morgen sollen ebenso viele folgen.",
+        "quelle": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/"
       },
       {
         "tag": "Golf",
-        "text": "Die US-Öllager sind um 5 Mio. Barrel gewachsen statt zu sinken, Brent fällt auf rund 87 $. Dabei eskaliert der Krieg im Jemen: Die Houthis melden zwölf Tote bei einem saudischen Luftangriff. Iran zählt fünf brennende Tanker nach Minentreffern bei Hormus.",
+        "text": "Die US-Öllager sind um 5 Mio. Barrel gewachsen statt zu sinken, Brent fällt auf rund 87 $. Dabei eskaliert der Krieg im Jemen: Die Houthis bekennen sich zum Treffer auf einen Tanker im saudischen Hafen Dschasan. Iran zählt fünf brennende Tanker nach Minentreffern bei Hormus.",
         "quelle": "Reuters",
         "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/"
       },
@@ -8451,9 +8440,39 @@
     ],
     "details": [
       {
+        "tag": "Zinsen",
+        "titel": "Fed-Protokoll: Fast alle Mitglieder erwarten weitere Zinserhöhungen",
+        "text": "Das Protokoll der Sitzung vom 8. und 9. Dezember fällt streng aus. Laut einem ersten Bericht von JBizNews halten fast alle Mitglieder weitere Zinserhöhungen für wahrscheinlich angemessen, wenn sich die Wirtschaft wie erwartet entwickelt. Einige wenige sehen auch Schritte von mehr als 0,25 Punkten als möglich, falls die Inflation nicht überzeugend Richtung 2 % sinkt. Die meisten finden, dass der Fortschritt bei der Inflation ins Stocken geraten ist. Auch der Bau von Rechenzentren treibt demnach manche Preise. Den Arbeitsmarkt nennen sie stabil, mehrere verweisen aber auf ungewöhnlich wenige Einstellungen. Auf den Januar legt sich die Fed nicht fest. Vor der Veröffentlichung rechneten Händler mit 85 % für eine Erhöhung am 27. Januar. Trump nennt die Fed den „gefährlichsten Feind“ und erhöht damit den politischen Druck. Die Konjunktur gab am Nachmittag ein schwächeres Signal: Der Chicagoer Einkaufsmanagerindex fiel von 57,4 auf 53,9 Punkte, erwartet waren 56,0. Er liegt damit noch über der Wachstumsschwelle von 50, und der Preisdruck ließ deutlich nach. Aus Europa gibt es Entlastung: Spaniens Inflation sank im Dezember von 4,0 auf 3,5 %, erwartet waren 3,7 %. Die Zahlen für den Euroraum folgen am 6. Januar. Die Geldmenge M3 wuchs dort im November nur noch um 2,9 % nach 3,6 %, Unternehmenskredite legten aber stärker zu.\n\nDer Anleihemarkt ist angespannt. Bei der letzten US-Auktion des Jahres zahlte der Staat für siebenjährige Papiere über 44 Mrd. $ 4,985 % nach 4,708 % im November. Der Anteil indirekter Bieter, zu denen ausländische Notenbanken zählen, war der niedrigste seit Februar 2021. Die zehnjährige US-Rendite schloss bei 5,07 %, die Bundrendite bei 3,28 %.\n\nDer Dax schloss am letzten Handelstag 0,35 % höher bei 26.585 Punkten. Es war der achte Gewinntag in Folge, für 2026 steht ein Plus von 8,6 %. Zum Rekord von knapp über 27.000 fehlen weniger als 2 %. SAP gewann 1,2 %. Analyst Jochen Stanzl sieht die Rally aber erst bestätigt, wenn im Januar die großen Investoren zurückkehren, denn die Umsätze waren zuletzt sehr dünn. Auf das Fed-Protokoll kann der Dax erst am 4. Januar reagieren.\n\nDie Wall Street gab schon vor dem Protokoll nach. Der S&P 500 lag am Vormittag (Ortszeit) 0,4 % im Minus, im Tagesverlauf verloren die großen Indizes laut Trading Economics bis zu 1 %. Wie die Kurse auf das Protokoll selbst reagieren, war kurz nach der Veröffentlichung noch nicht belegt. Meta verlor 1,6 %, Alphabet 1,3 %. Aktien von IT-Sicherheitsfirmen wie CrowdStrike (+6,4 %) und Okta (+8,4 %) stiegen, nachdem Hacker KI-Code von Google gestohlen hatten. Die zehnjährige US-Rendite hielt sich bei 5,07 %. Der Euro kostet gut 1,06 $.",
+        "wirkung": [
+          {
+            "markt": "US-Renditen 10 J.",
+            "richtung": "steigt",
+            "warum": "Fast alle Mitglieder erwarten weitere Erhöhungen, das stützt die Renditen. Ein Teil davon war mit 5,07 % aber schon eingepreist."
+          },
+          {
+            "markt": "US-Dollar",
+            "richtung": "steigt",
+            "warum": "Die Aussicht auf weitere Erhöhungen stützt den Dollar, der Dollarindex lag vor dem Protokoll bei knapp 107 Punkten."
+          },
+          {
+            "markt": "Gold",
+            "richtung": "faellt",
+            "warum": "Hohe Zinsen und der starke Dollar belasten; neue Angriffe auf Iran könnten den Trend unterbrechen."
+          },
+          {
+            "markt": "DAX",
+            "richtung": "unsicher",
+            "warum": "Der Handel ruht bis 4. Januar. Das strenge Protokoll spricht für Gewinnmitnahmen nach acht Gewinntagen. Fängt sich die Wall Street bis dahin, bleibt der Rekord in Reichweite."
+          }
+        ],
+        "quelle": "JBizNews",
+        "url": "https://jbiznews.com/fed-minutes-more-rate-hikes-december-meeting/",
+        "zeit": "30.12., 20:02"
+      },
+      {
         "tag": "Ukraine",
         "titel": "Je 350 Gefangene sind frei, am Abend soll die Neujahrs-Waffenruhe beginnen",
-        "text": "Kurz vor der Waffenruhe haben sich beide Seiten noch einmal schwer angegriffen. Russland setzte laut Präsident Selenskyj rund 350 Drohnen und 55 Raketen ein, mehr als 420.000 Haushalte waren ohne Strom. Weil Leitungen und Umspannwerke zerstört sind, mussten Atomkraftwerke ihre Leistung senken. Selenskyj warnte Frankreichs Präsident Macron, Russland könne noch vor dem Beginn der Waffenruhe erneut angreifen. Bei Kiew starb ein Mensch. In Krywyj Rih saßen 223 Bergleute nach dem Stromausfall stundenlang unter Tage fest, alle sind gerettet. In der russischen Stadt Lgow im Gebiet Kursk starben laut Gouverneur zehn Menschen durch einen ukrainischen Angriff, 27 wurden verletzt.\n\nDer Gefangenenaustausch läuft trotzdem. Russland und die Ukraine ließen am Mittwoch je 350 Soldaten frei, am Donnerstag soll die zweite Hälfte folgen. Mit den Runden von Mitte Dezember kämen gut 3.400 Menschen frei, so viele wie noch nie in diesem Krieg. Um 22:01 Uhr soll die zweite 48-stündige Waffenruhe beginnen, die dritte folgt vom 5. bis 7. Januar. Bei der ersten zu Weihnachten warfen sich beide Seiten Verstöße vor. An der Front rückte laut ISW am 28. Dezember keine Seite vor. Eine längere Feuerpause lehnt Außenminister Lawrow ab.\n\nBei der Hilfe aus dem Westen ist das Bild gemischt. Kiew hat sich weitere Abfangraketen für Patriot-Systeme gesichert, die Herkunft bleibt geheim. Laut NBC News hängen zugleich rund 60 bereits bezahlte PAC-3-Raketen im Pentagon fest. Italien verlängert seine Unterstützung bis Ende 2027, will vor der Wahl aber keine neuen Waffen schicken.",
+        "text": "Kurz vor der Waffenruhe haben sich beide Seiten noch einmal schwer angegriffen. Russland setzte laut Präsident Selenskyj rund 350 Drohnen und 55 Raketen ein, mehr als 420.000 Haushalte waren ohne Strom. Weil Leitungen und Umspannwerke zerstört sind, mussten Atomkraftwerke ihre Leistung senken. Selenskyj warnte Frankreichs Präsident Macron, Russland könne noch vor dem Beginn der Waffenruhe erneut angreifen. Binnen eines Tages starben laut Behörden mindestens acht Menschen, 56 wurden verletzt; allein in und um Saporischschja gab es fünf Tote. In Krywyj Rih saßen 223 Bergleute nach dem Stromausfall stundenlang unter Tage fest, alle sind gerettet. In der russischen Stadt Lgow im Gebiet Kursk starben laut Gouverneur zehn Menschen durch einen ukrainischen Angriff, 27 wurden verletzt.\n\nDer Gefangenenaustausch läuft trotzdem. Russland und die Ukraine ließen am Mittwoch je 350 Soldaten frei, am Donnerstag soll die zweite Hälfte folgen. Mit den Runden von Mitte Dezember kämen gut 3.400 Menschen frei, so viele wie noch nie in diesem Krieg. Um 22:01 Uhr soll die zweite 48-stündige Waffenruhe beginnen, die dritte folgt vom 5. bis 7. Januar. Bei der ersten zu Weihnachten warfen sich beide Seiten Verstöße vor. An der Front rückte laut ISW am 28. Dezember keine Seite vor. Eine längere Feuerpause lehnt Außenminister Lawrow ab.\n\nBei der Hilfe aus dem Westen ist das Bild gemischt. Kiew hat sich weitere Abfangraketen für Patriot-Systeme gesichert, die Herkunft bleibt geheim. Laut NBC News hängen zugleich rund 60 bereits bezahlte PAC-3-Raketen im Pentagon fest. Italien verlängert seine Unterstützung bis Ende 2027, will vor der Wahl aber keine neuen Waffen schicken.",
         "wirkung": [
           {
             "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
@@ -8468,7 +8487,7 @@
           {
             "markt": "Euro",
             "richtung": "seitwaerts",
-            "warum": "Austausch und Waffenruhe sind bekannt; für den Euro zählt heute vor allem das Fed-Protokoll."
+            "warum": "Austausch und Waffenruhe sind bekannt; für den Euro zählt vor allem der Zinsausblick der Fed."
           }
         ],
         "quelle": "CBS News",
@@ -8476,39 +8495,9 @@
         "zeit": "30.12., 13:49"
       },
       {
-        "tag": "Zinsen",
-        "titel": "Fed-Protokoll um 20 Uhr: Wie einig ist sich die Notenbank vor dem Januar?",
-        "text": "Am 9. Dezember stimmten alle zwölf Mitglieder für die Zinserhöhung. Das Protokoll zeigt heute, wie viele schon damals an weitere Schritte dachten. Händler rechnen mit 85 % für eine Erhöhung am 27. Januar. Trump nennt die Fed den „gefährlichsten Feind“ und erhöht damit den politischen Druck. Die Konjunktur gab am Nachmittag ein schwächeres Signal: Der Chicagoer Einkaufsmanagerindex fiel von 57,4 auf 53,9 Punkte, erwartet waren 56,0. Er liegt damit noch über der Wachstumsschwelle von 50, und der Preisdruck ließ deutlich nach. Aus Europa gibt es Entlastung: Spaniens Inflation sank im Dezember von 4,0 auf 3,5 %, erwartet waren 3,7 %. Die Zahlen für den Euroraum folgen am 6. Januar. Die Geldmenge M3 wuchs dort im November nur noch um 2,9 % nach 3,6 %, Unternehmenskredite legten aber stärker zu.\n\nDer Anleihemarkt ist angespannt. Bei der letzten US-Auktion des Jahres zahlte der Staat für siebenjährige Papiere über 44 Mrd. $ 4,985 % nach 4,708 % im November. Der Anteil indirekter Bieter, zu denen ausländische Notenbanken zählen, war der niedrigste seit Februar 2021. Die zehnjährige US-Rendite schloss bei 5,07 %, die Bundrendite bei 3,28 %.\n\nDer Dax schloss am letzten Handelstag 0,35 % höher bei 26.585 Punkten. Es war der achte Gewinntag in Folge, für 2026 steht ein Plus von 8,6 %. Zum Rekord von knapp über 27.000 fehlen weniger als 2 %. SAP gewann 1,2 %. Analyst Jochen Stanzl sieht die Rally aber erst bestätigt, wenn im Januar die großen Investoren zurückkehren, denn die Umsätze waren zuletzt sehr dünn. Auf das Fed-Protokoll kann der Dax erst am 4. Januar reagieren.\n\nDie Wall Street gibt vor dem Protokoll nach. Nach einem kaum veränderten Start lag der S&P 500 am Vormittag (Ortszeit) 0,4 % im Minus, der Nasdaq 0,5 %. Meta verlor 1,6 %, Alphabet 1,3 %. Aktien von IT-Sicherheitsfirmen wie CrowdStrike (+6,4 %) und Okta (+8,4 %) stiegen, nachdem Hacker KI-Code von Google gestohlen hatten. Die zehnjährige US-Rendite hielt sich bei 5,07 %. Der Euro kostet gut 1,06 $.",
-        "wirkung": [
-          {
-            "markt": "US-Renditen 10 J.",
-            "richtung": "unsicher",
-            "warum": "Klingt das Protokoll streng: weiter aufwärts. Zeigt es Zweifel an schnellen Schritten: Rückgang."
-          },
-          {
-            "markt": "US-Dollar",
-            "richtung": "steigt",
-            "warum": "Hohe Zinsen stützen, der Dollar kostet knapp 163 Yen. Ein zögerliches Protokoll könnte das umkehren."
-          },
-          {
-            "markt": "Gold",
-            "richtung": "faellt",
-            "warum": "Hohe Zinsen und der starke Dollar belasten; neue Angriffe auf Iran könnten den Trend unterbrechen."
-          },
-          {
-            "markt": "DAX",
-            "richtung": "unsicher",
-            "warum": "Der Handel ruht bis 4. Januar. Klingt das Protokoll mild: Rückenwind Richtung Rekord. Klingt es streng: Gewinnmitnahmen nach acht Gewinntagen."
-          }
-        ],
-        "quelle": "AP",
-        "url": "https://kstp.com/kstp-news/business-news/us-stocks-slide-for-third-straight-day-ahead-of-the-release-of-fed-minutes/",
-        "zeit": "30.12., 17:20"
-      },
-      {
         "tag": "Golf",
         "titel": "US-Öllager wachsen, Brent fällt auf 87 $, während der Jemen-Krieg eskaliert",
-        "text": "Der Krieg im Jemen rückt näher an Saudi-Arabiens Ölexport. Die Houthis melden Angriffe auf Energieanlagen in Nadschran und Dschasan und auf eine Aramco-Pumpstation östlich von Yanbu. Sie fordern die Räumung von sieben Häfen am Roten Meer, darunter Dschidda und Yanbu, und drohen Schiffen mit Beschuss. Treffer hat Riad nicht bestätigt. Die saudisch geführte Koalition meldet aber, sie habe zwei Drohnen und zwei Marschflugkörper abgefangen, und will gegen die „Quellen der Bedrohung“ vorgehen. Am Mittwoch starben laut den Houthis zwölf Menschen bei einem saudischen Luftangriff auf ein Fahrzeug in der Provinz Al-Dalea, Riad äußerte sich zunächst nicht. Die Arabische Liga schlägt eine Waffenruhe zum Ramadan ab 8. Februar vor. An der Raffinerie Dschasan traf laut der britischen Behörde UKMTO ein Geschoss einen Tanker, die Besatzung blieb unverletzt. Das Rote Meer ist wichtig, weil Saudi-Arabien dort die Straße von Hormus umgehen kann.\n\nÖstlich der Straße von Hormus lief laut Irans Marine ein weiterer Tanker auf eine Mine, damit brannten seit der Nacht fünf Schiffe. Die Revolutionsgarden melden zwei weitere explodierte Tanker, denen sie Ölschmuggel vorwerfen. Unabhängig bestätigt ist das nicht. Trump prüft laut Axios, den Krieg gegen Iran binnen Wochen wieder auszuweiten; entschieden ist nichts. Er sagt, Teheran wolle „verzweifelt“ einen Deal, warte aber ab, weil die Demokraten am 3. Januar den Kongress übernehmen. Vom 17. bis 23. Dezember zählte UKMTO dort mindestens 176 Durchfahrten, rund 80 % weniger als vor dem Krieg.\n\nDer Ölmarkt schaut auf das Angebot. Die US-Rohölvorräte stiegen laut der Behörde EIA in der Woche bis 25. Dezember um 5 Mio. auf 428,3 Mio. Barrel, erwartet war ein Rückgang um 2,1 Mio. Brent fiel danach um 2,5 % auf 87,12 $, WTI auf 76,88 $. Laut dem Analysten Tim Waterer kommt aus dem Nahen Osten über Pipelines und Umladungen auf See weiter recht viel Öl. Trotzdem steuert Brent auf den größten Jahresgewinn seit 2021 zu.",
+        "text": "Der Krieg im Jemen rückt näher an Saudi-Arabiens Ölexport. Die Houthis melden Angriffe auf Energieanlagen in Nadschran und Dschasan und auf eine Aramco-Pumpstation östlich von Yanbu. Sie fordern die Räumung von sieben Häfen am Roten Meer, darunter Dschidda und Yanbu, und drohen Schiffen mit Beschuss. Treffer hat Riad nicht bestätigt. Die saudisch geführte Koalition meldet aber, sie habe zwei Drohnen und zwei Marschflugkörper abgefangen, und will gegen die „Quellen der Bedrohung“ vorgehen. Am Mittwoch starben laut den Houthis zwölf Menschen bei einem saudischen Luftangriff auf ein Fahrzeug in der Provinz Al-Dalea, Riad äußerte sich zunächst nicht. Die Arabische Liga schlägt eine Waffenruhe zum Ramadan ab 8. Februar vor. An der Raffinerie Dschasan wurde ein Tanker getroffen, die Besatzung blieb unverletzt. Die Houthis bekennen sich dazu und melden auch Angriffe auf ein Kraftwerk und den Flughafen Abha. Laut der Sicherheitsfirma Vanguard trafen zwei Drohnen die „Ursus Arctos“, während sie Ladung löschte. Das Rote Meer ist wichtig, weil Saudi-Arabien dort die Straße von Hormus umgehen kann.\n\nÖstlich der Straße von Hormus lief laut Irans Marine ein weiterer Tanker auf eine Mine, damit brannten seit der Nacht fünf Schiffe. Die Revolutionsgarden melden zwei weitere explodierte Tanker, denen sie Ölschmuggel vorwerfen. Unabhängig bestätigt ist das nicht. Trump prüft laut Axios, den Krieg gegen Iran binnen Wochen wieder auszuweiten; entschieden ist nichts. Er sagt, Teheran wolle „verzweifelt“ einen Deal, warte aber ab, weil die Demokraten am 3. Januar den Kongress übernehmen. Vom 17. bis 23. Dezember zählte UKMTO dort mindestens 176 Durchfahrten, rund 80 % weniger als vor dem Krieg.\n\nDer Ölmarkt schaut auf das Angebot. Die US-Rohölvorräte stiegen laut der Behörde EIA in der Woche bis 25. Dezember um 5 Mio. auf 428,3 Mio. Barrel, erwartet war ein Rückgang um 2,1 Mio. Brent fiel danach um 2,5 % auf 87,12 $, WTI auf 76,88 $. Laut dem Analysten Tim Waterer kommt aus dem Nahen Osten über Pipelines und Umladungen auf See weiter recht viel Öl. Trotzdem steuert Brent auf den größten Jahresgewinn seit 2021 zu.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -8666,7 +8655,7 @@
     ]
   },
   "energie": {
-    "stand": "30.12. 18:07",
+    "stand": "30.12. 20:06",
     "oel": {
       "lage": "Brent fiel am Mittwochnachmittag um 2,5 % auf 87,12 $, WTI auf 76,88 $: Die US-Rohölvorräte stiegen laut EIA um 5 Mio. Barrel, erwartet war ein Rückgang um 2,1 Mio. Die Angriffe im Jemen und auf Tanker bei Hormus stützen den Preis bisher kaum, weil für 2027 ein Überschuss erwartet wird.",
       "foerderung": [
@@ -8776,9 +8765,9 @@
       }
     },
     "gas": {
-      "lage": "TTF kostet am Mittwochnachmittag 63,73 €/MWh, so wenig wie zuletzt im August: Es soll überwiegend mild bleiben, und es kommt viel LNG an. Die deutschen Speicher waren zuletzt zu 45,4 % gefüllt (Vorjahr 59,1 %), die der EU zu knapp 55 %. Ab 1. Januar entfällt russisches LNG auch aus Langfristverträgen.",
+      "lage": "TTF kostet am Mittwochabend 63,76 €/MWh, so wenig wie zuletzt im August: Es soll überwiegend mild bleiben, und es kommt viel LNG an. Die deutschen Speicher waren zuletzt zu 45,4 % gefüllt (Vorjahr 59,1 %), die der EU zu knapp 55 %. Ab 1. Januar entfällt russisches LNG auch aus Langfristverträgen.",
       "ttf": {
-        "wert": 63.73,
+        "wert": 63.76,
         "datum": "30.12.",
         "veraenderung": -0.5
       },
@@ -8960,6 +8949,19 @@
     ],
     "news": [
       {
+        "tag": "Solar",
+        "titel": "Neuen Solaranlagen droht ab 1. Januar eine Förderlücke: EU-Genehmigung fehlt noch",
+        "warum": "Die alte Genehmigung läuft zum Jahresende aus, das neue EEG ist noch nicht freigegeben. Der Solarverband befürchtet eine Lücke von mehreren Wochen. 2026 kamen rund 20 GW Solarleistung hinzu.",
+        "quelle": "WirtschaftsWoche",
+        "url": "https://www.wiwo.de/unternehmen/neues-eeg-gilt-ab-januar-eu-genehmigung-fuer-foerderung-neuer-solaranlagen-fehlt-noch/100281121.html",
+        "zeit": "30.12., 15:01",
+        "medien": [
+          "WirtschaftsWoche",
+          "Nordkurier",
+          "dpa-AFX"
+        ]
+      },
+      {
         "tag": "Öl",
         "titel": "US-Öllager wachsen um 5 Mio. Barrel, Brent fällt auf 87,12 $",
         "warum": "Analysten hatten laut Reuters einen Rückgang um 2,1 Mio. Barrel erwartet. Auch die Vorräte an Diesel und Heizöl stiegen stärker als gedacht. WTI kostet 76,88 $, beide Sorten verlieren rund 2,5 %.",
@@ -9030,17 +9032,6 @@
           "Al Jazeera",
           "Arab News",
           "TASS"
-        ]
-      },
-      {
-        "tag": "Gasspeicher",
-        "titel": "Deutsche Gasspeicher nur zu gut 45 % gefüllt, vor einem Jahr waren es 59 %",
-        "warum": "Die Bundesnetzagentur nennt die Versorgung stabil. Engpässe sieht der Speicherverband INES nur bei extremer Kälte.",
-        "quelle": "Münster Aktuell",
-        "url": "https://ms-aktuell.de/welt/energiepreise-gasspeicher-28-12-2026/",
-        "zeit": "28.12.",
-        "medien": [
-          "Münster Aktuell"
         ]
       }
     ]
