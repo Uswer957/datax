@@ -1,17 +1,31 @@
 {
-  "aktualisiert": "30.12.2026, 09:07 Uhr",
+  "aktualisiert": "30.12.2026, 12:07 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
         "tag": "Öl",
-        "titel": "Ölpreis fällt um mehr als 1 %: US-Vorräte wiegen schwerer als die Houthi-Angriffe",
-        "warum": "Brent kostete am frühen Morgen 88,35 $, WTI 78,08 $. Der Verband API meldet 8,5 Mio. Barrel mehr Rohöl auf Lager. Die offiziellen EIA-Zahlen folgen um 16:30 Uhr.",
-        "quelle": "Reuters",
-        "url": "https://whbl.com/2026/12/29/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/",
-        "zeit": "30.12.",
+        "titel": "Ölpreis gibt weiter nach: Brent fällt auf 87,37 $",
+        "warum": "Das sind 1,7 % weniger als am Vortag, WTI kostet 77,42 $. Der Verband API meldet 8,5 Mio. Barrel mehr US-Rohöl auf Lager. Die offiziellen EIA-Zahlen folgen um 16:30 Uhr.",
+        "quelle": "APA",
+        "url": "https://www.finanzen.at/nachrichten/aktien/rohstoffe-vormittag-brent-oelpreis-fallt-weiter-auf-88-usd-je-fass-1036856289",
+        "zeit": "30.12., 11:42",
         "medien": [
-          "Reuters",
-          "FXStreet"
+          "APA",
+          "dpa-AFX",
+          "Reuters"
+        ]
+      },
+      {
+        "tag": "Börse",
+        "titel": "Dax steigt den achten Tag in Folge und nähert sich dem Rekordhoch",
+        "warum": "Am Vormittag lag er 0,5 % im Plus bei 26.632 Punkten, zum Rekord von gut 27.000 fehlten 1,4 %. Für 2026 steht ein Plus von rund 8,7 %. Um 14 Uhr endet das Börsenjahr. Rheinmetall verlor 1,2 %.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-dax-steigt-am-achten-handelstag-in-folge-dicht-ans-rekordhoch-16137780",
+        "zeit": "30.12., 11:40",
+        "medien": [
+          "dpa-AFX",
+          "ZDFheute",
+          "ARIVA.DE"
         ]
       },
       {
@@ -28,6 +42,18 @@
         ]
       },
       {
+        "tag": "KI-Chips",
+        "titel": "Oracle leiht sich laut Bericht bis zu 16 Mrd. $ für Chips von OpenAI",
+        "warum": "Es geht um den Chip „Jalapeño“, den OpenAI mit Broadcom entwickelt hat. Laut The Information wäre es die erste Finanzierung dieser Art für OpenAI. Reuters konnte den Bericht nicht prüfen.",
+        "quelle": "Reuters",
+        "url": "https://www.globalbankingandfinance.com/oracle-borrowing-up-16-billion-buy-openais-jalape-o-chips/",
+        "zeit": "30.12., 03:50",
+        "medien": [
+          "Reuters",
+          "The Information"
+        ]
+      },
+      {
         "tag": "Anleihen",
         "titel": "Letzte US-Anleiheauktion des Jahres: Nachfrage nach siebenjährigen Papieren so schwach wie seit Jahren nicht",
         "warum": "Der Staat zahlt für 44 Mrd. $ nun 4,985 % Rendite nach 4,708 % im November. Der Anteil indirekter Bieter, zu denen ausländische Notenbanken zählen, war der niedrigste seit Februar 2021.",
@@ -38,6 +64,18 @@
           "Seeking Alpha",
           "TokenPost",
           "ZeroHedge"
+        ]
+      },
+      {
+        "tag": "Geldmenge",
+        "titel": "Geldmenge im Euroraum wächst nur noch um 2,9 %, erwartet waren 3,5 %",
+        "warum": "Im Oktober waren es 3,6 %. Kredite an Unternehmen wuchsen dagegen schneller, um 4,8 nach 4,5 %. Ein klares Bremssignal für die Konjunktur ist das deshalb nicht.",
+        "quelle": "EZB",
+        "url": "https://www.ecb.europa.eu/press/stats/md/html/ecb.md2611~4939064c48.en.html",
+        "zeit": "30.12., 10:00",
+        "medien": [
+          "EZB",
+          "Trading Economics"
         ]
       },
       {
@@ -54,18 +92,6 @@
         ]
       },
       {
-        "tag": "Banken",
-        "titel": "Drei niederländische Banken sperren Online-Dienste aus Angst vor Hackern",
-        "warum": "NIBC und Ayvens haben jeweils rund 300.000 Sparkunden, BNG betreut Kommunen und Krankenhäuser. Die EZB prüft seit Dezember, wie gut Banken gegen Angriffe mit KI geschützt sind.",
-        "quelle": "Reuters",
-        "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-drei-niederlaendische-banken-sperren-dienste-nach-cyber-bedrohungen/100280867.html",
-        "zeit": "29.12., 14:29",
-        "medien": [
-          "Reuters",
-          "Handelsblatt"
-        ]
-      },
-      {
         "tag": "Krypto",
         "titel": "US-Gericht kippt die Zulassung von Dauer-Derivaten auf Aktien, Dämpfer für Coinbase und Kalshi",
         "warum": "Die Aufsicht CFTC hatte die Papiere ohne festes Laufzeitende erst im November erlaubt. Laut Richterin Schofield stufte sie sie rechtswidrig ein. Die Behörde muss das Urteil binnen sieben Tagen umsetzen.",
@@ -74,31 +100,6 @@
         "zeit": "29.12., 21:51",
         "medien": [
           "Handelsblatt"
-        ]
-      },
-      {
-        "tag": "Börse",
-        "titel": "Dax geht mit sieben Gewinntagen in Folge in den letzten Handelstag des Jahres",
-        "warum": "Am Dienstag schloss er bei 26.494 Punkten (+0,15 %), 2026 steht ein Plus von über 8 %. Am Mittwoch endet der Handel um 14 Uhr. Secunet sprang nach vielen Cyberangriffen um 6,8 %.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-jahresendrally-auf-12253814",
-        "zeit": "29.12., 18:03",
-        "medien": [
-          "dpa-AFX",
-          "ARIVA.DE"
-        ]
-      },
-      {
-        "tag": "Asien",
-        "titel": "Südkoreas Börse beendet 2026 mit einem Plus von 22,9 %, der letzte Tag bringt Verluste",
-        "warum": "Der Kospi schloss 1,2 % tiefer bei 5.177 Punkten. Belastet haben die Chipwerte.",
-        "quelle": "SBS",
-        "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008916683",
-        "zeit": "30.12.",
-        "medien": [
-          "SBS",
-          "Yonhap",
-          "Business Recorder"
         ]
       }
     ],
@@ -387,7 +388,7 @@
       ]
     },
     "kalender": {
-      "stand": "30.12., 09:06 Uhr",
+      "stand": "30.12., 12:07 Uhr",
       "termine": [
         {
           "zeit": "2026-12-29T15:00:00+01:00",
@@ -427,9 +428,11 @@
           "land": "EZ",
           "wichtig": 1,
           "was": "Geldmenge M3 Nov.",
-          "prognose": "3,4 %",
+          "prognose": "3,5 %",
           "vorher": "3,6 %",
-          "ist": null
+          "ist": "2,9 %",
+          "abweichung": "tiefer",
+          "lesart": "Die Geldmenge wächst deutlich langsamer als erwartet. Kredite an Unternehmen legten aber stärker zu (4,8 %)."
         },
         {
           "zeit": "2026-12-30T15:45:00+01:00",
@@ -585,7 +588,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "30.12., 09:06 Uhr",
+      "stand": "30.12., 12:07 Uhr",
       "termine": [
         {
           "zeit": "2026-12-30T14:00:00+01:00",
@@ -737,7 +740,7 @@
       ]
     },
     "deals": {
-      "stand": "Stand 30.12., 05:16 Uhr",
+      "stand": "Stand 30.12., 12:07 Uhr",
       "deals": [
         {
           "art": "Übernahme",
@@ -760,6 +763,28 @@
           ],
           "quelle": "The Telegraph",
           "url": "https://www.aol.com/articles/burnham-urged-block-sale-british-060000000.html"
+        },
+        {
+          "art": "Vertrag",
+          "status": "verhandlung",
+          "datum": "29.12.",
+          "kaeufer": "Oracle",
+          "ziel": "OpenAI (Chip „Jalapeño“)",
+          "volumen": "knapp 16 Mrd. $ (Kredit)",
+          "konditionen": "Oracle hat laut The Information Kredite von knapp 16 Mrd. $ arrangiert, um OpenAIs eigene KI-Chips für Rechenzentren zu kaufen. Bestätigt ist das nicht.",
+          "wirkung": "Der Kauf würde Oracles Schulden erhöhen. Für Nvidia wäre es ein weiteres Zeichen, dass große Kunden eigene Chips einsetzen.",
+          "aktien": [
+            {
+              "name": "Oracle",
+              "symbol": "NYSE:ORCL"
+            },
+            {
+              "name": "Broadcom",
+              "symbol": "NASDAQ:AVGO"
+            }
+          ],
+          "quelle": "Reuters",
+          "url": "https://www.globalbankingandfinance.com/oracle-borrowing-up-16-billion-buy-openais-jalape-o-chips/"
         },
         {
           "art": "Übernahme",
@@ -976,28 +1001,6 @@
           ],
           "quelle": "Handelsblatt",
           "url": "https://www.handelsblatt.com/politik/deutschland/verteidigung-bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein/100279065.html"
-        },
-        {
-          "art": "Abspaltung",
-          "status": "verhandlung",
-          "datum": "21.12.",
-          "kaeufer": "Diehl, Blackstone, CVC, EQT, PAI, I Squared (Interessenten)",
-          "ziel": "TK Elevator (Europa-Geschäft)",
-          "volumen": "rund 5 Mrd. €",
-          "konditionen": "Kone muss für die Kartellfreigabe der im April vereinbarten 29-Mrd.-€-Übernahme von TK Elevator das Europageschäft abgeben; laut Financial Times bietet auch die Nürnberger Familie Diehl mit.",
-          "wirkung": "Thyssenkrupp (noch an TKE beteiligt) stieg am Montag um rund 1,9 %; ein Bieterwettstreit würde den Erlös und damit die Kone-Finanzierung stützen.",
-          "aktien": [
-            {
-              "name": "Kone",
-              "symbol": "OMXHEX:KNEBV"
-            },
-            {
-              "name": "Thyssenkrupp",
-              "symbol": "XETR:TKA"
-            }
-          ],
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/unternehmen/industrie/aufzughersteller-diehl-offenbar-an-europa-geschaeft-von-tk-elevator-interessiert/100279140.html"
         }
       ]
     }
@@ -1018,15 +1021,15 @@
       },
       {
         "tag": "Ukraine",
-        "titel": "Blackout in Krywyj Rih: 146 von 223 Bergleuten sind noch unter Tage",
-        "warum": "Der Strom kehrt nach den russischen Angriffen seit dem Morgen schrittweise zurück. Die Behörden warnen vor starken Spannungsschwankungen.",
-        "quelle": "NV",
-        "url": "https://nv.ua/ukr/ukraine/events/blekaut-u-krivomu-rozi-pidyom-shahtariv-z-pid-zemli-trivaye-50671902.html",
-        "zeit": "30.12., 08:06",
+        "titel": "Krywyj Rih: Alle 223 Bergleute sind nach dem Blackout wieder an der Oberfläche",
+        "warum": "Sie saßen seit dem Stromausfall in der Nacht unter Tage fest. Die Rettung meldet Olexander Wilkul, der Leiter des städtischen Verteidigungsrats.",
+        "quelle": "Ukrinform",
+        "url": "https://ukrinform.ua/rubric-regions/4200264-blekaut-u-krivomu-rozi-usih-sahtariv-pidnali-na-poverhnu.html",
+        "zeit": "30.12., 11:28",
         "medien": [
+          "Ukrinform",
           "NV",
-          "Blick",
-          "Berliner Zeitung"
+          "RegioNews"
         ]
       },
       {
@@ -1137,16 +1140,14 @@
     "deutschland": [
       {
         "tag": "Energie",
-        "titel": "Branche warnt: Sprit könnte ab Neujahr um bis zu 30 Cent je Liter teurer werden",
-        "warum": "Knapp 17 Cent entfallen auf das Ende des Tankrabatts, 8 bis 11 Cent auf die höhere Klimaquote, rund 1 Cent auf den CO₂-Preis. Der Preisdeckel greift erst am 6. Januar mittags.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.onvista.de/news/2026/12-29-verband-sprit-koennte-ab-neujahr-30-cent-teurer-werden-0-10-26598076",
-        "zeit": "29.12., 16:40",
+        "titel": "Reiche dämpft Erwartungen an den Spritpreisdeckel: Er könne „höchstens Margen begrenzen“",
+        "warum": "Der Deckel gilt ab 6. Januar und folgt den Großhandelspreisen. Eine Übergewinnsteuer für Ölkonzerne lehnt die Ministerin ab. Super E10 dürfte ab Neujahr von etwa 1,80 auf rund 2 € steigen.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/deutschland/teures-tanken-ministerin-reiche-daempft-erwartungen-an-spritpreisdeckel/100280984.html",
+        "zeit": "30.12., 05:00",
         "medien": [
-          "dpa-AFX",
-          "Tagesspiegel",
-          "ZDFheute",
-          "Epoch Times"
+          "Handelsblatt",
+          "ZDFheute"
         ]
       },
       {
@@ -1187,14 +1188,15 @@
       },
       {
         "tag": "Unglück",
-        "titel": "Hauseinsturz in Leverkusen: Sechste Leiche geborgen, zwei Menschen vermisst",
-        "warum": "Gegen einen 56-jährigen Mann wird wegen des Verdachts ermittelt, eine Explosion mit Todesfolge herbeigeführt zu haben.",
-        "quelle": "Neue Westfälische",
-        "url": "https://www.nw.de/nachrichten/zwischen_weser_und_rhein/24493528_Hauseinsturz-in-Leverkusen-Einsatzkraefte-bergen-sechste-Leiche.html",
-        "zeit": "30.12.",
+        "titel": "Hauseinsturz in Leverkusen: Letzte Vermisste geborgen, acht Menschen sind tot",
+        "warum": "Unter den Toten ist ein siebenjähriges Mädchen. Gegen einen 56-jährigen Bewohner wird wegen des Verdachts einer Sprengstoffexplosion mit Todesfolge ermittelt; die Ursache ist noch offen.",
+        "quelle": "Osthessen News",
+        "url": "https://osthessen-news.de/n11805707/traurige-gewissheit-acht-tote-bei-hauseinsturz-darunter-eine-7-jahrige.html",
+        "zeit": "30.12., 07:11",
         "medien": [
-          "Neue Westfälische",
-          "ZDFheute"
+          "Osthessen News",
+          "ZDFheute",
+          "Antenne NRW"
         ]
       }
     ],
@@ -4253,6 +4255,31 @@
       "lage": "Der S&P 500 schloss am Dienstag 0,3 % schwächer, weil Alphabet und Chipwerte bremsten. Moderna sprang nach einem Gerichtserfolg um 6,9 %. Um 20 Uhr folgt das Fed-Protokoll, Frankfurt handelt heute nur bis 14 Uhr.",
       "meldungen": [
         {
+          "tag": "Banken",
+          "titel": "Drei niederländische Banken sperren Online-Dienste aus Angst vor Hackern",
+          "warum": "NIBC und Ayvens haben jeweils rund 300.000 Sparkunden, BNG betreut Kommunen und Krankenhäuser. Die EZB prüft seit Dezember, wie gut Banken gegen Angriffe mit KI geschützt sind.",
+          "quelle": "Reuters",
+          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-drei-niederlaendische-banken-sperren-dienste-nach-cyber-bedrohungen/100280867.html",
+          "zeit": "29.12., 14:29",
+          "medien": [
+            "Reuters",
+            "Handelsblatt"
+          ]
+        },
+        {
+          "tag": "Asien",
+          "titel": "Südkoreas Börse beendet 2026 mit einem Plus von 22,9 %, der letzte Tag bringt Verluste",
+          "warum": "Der Kospi schloss 1,2 % tiefer bei 5.177 Punkten. Belastet haben die Chipwerte.",
+          "quelle": "SBS",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008916683",
+          "zeit": "30.12.",
+          "medien": [
+            "SBS",
+            "Yonhap",
+            "Business Recorder"
+          ]
+        },
+        {
           "tag": "Unternehmen",
           "titel": "Johnson & Johnson zieht den 5,5-Mrd.-$-Vergleich im Streit um Babypuder durch",
           "warum": "Betroffen sind rund 70.000 Klagende, die Puder für Eierstockkrebs verantwortlich machen. Die ersten 3 Mrd. $ fließen im ersten Quartal. Künftige Klagen deckt der Vergleich nicht ab.",
@@ -4325,31 +4352,6 @@
           "medien": [
             "Reuters",
             "CNBC"
-          ]
-        },
-        {
-          "tag": "Unternehmen",
-          "titel": "US-Behörde weitet Untersuchung zu Tesla-Türgriffen auf 3,7 Mio. Fahrzeuge aus",
-          "warum": "Betroffen sind Model S, X, 3, Y und Cybertruck. Der NHTSA liegen 34 Beschwerden vor, 29 davon über eingeschlossene Insassen. Die neue Prüfstufe kann in einen Rückruf münden.",
-          "quelle": "Reuters",
-          "url": "https://kelo.com/2026/12/29/us-regulator-expands-tesla-door-handle-probe-to-3-7-million-vehicles/",
-          "zeit": "29.12.",
-          "medien": [
-            "Reuters",
-            "Invezz"
-          ]
-        },
-        {
-          "tag": "Unternehmen",
-          "titel": "US-Konzerne stellen 64 der 100 wertvollsten Börsenfirmen, SAP fällt auf Rang 71",
-          "warum": "Laut EY führt Apple mit rund 5,0 Bio. $ vor Alphabet und Microsoft; Nvidia verlor 25 % und liegt auf Rang 4. Aus Europa kommen nur noch 16 der Top 100, Ende 2007 waren es 46.",
-          "quelle": "dpa",
-          "url": "https://www.handelsblatt.com/politik/deutschland/ey-auswertung-ki-boom-festigt-us-dominanz-bei-den-wertvollsten-konzernen/100280755.html",
-          "zeit": "29.12., 05:01",
-          "medien": [
-            "dpa",
-            "Handelsblatt",
-            "ZDFheute"
           ]
         }
       ]
@@ -5291,6 +5293,20 @@
       "lage": "Justizministerin Hubig will 2027 das Abstammungsrecht reformieren, die KfW entlastet den Bund um bis zu 1 Mrd. €. Fast die Hälfte der Befragten glaubt nicht, dass Merz Ende 2027 noch Kanzler ist. Zum Jahreswechsel endet der Tankrabatt, und der Mindestlohn steigt auf 14,60 €.",
       "meldungen": [
         {
+          "tag": "Energie",
+          "titel": "Branche warnt: Sprit könnte ab Neujahr um bis zu 30 Cent je Liter teurer werden",
+          "warum": "Knapp 17 Cent entfallen auf das Ende des Tankrabatts, 8 bis 11 Cent auf die höhere Klimaquote, rund 1 Cent auf den CO₂-Preis. Der Preisdeckel greift erst am 6. Januar mittags.",
+          "quelle": "dpa-AFX",
+          "url": "https://www.onvista.de/news/2026/12-29-verband-sprit-koennte-ab-neujahr-30-cent-teurer-werden-0-10-26598076",
+          "zeit": "29.12., 16:40",
+          "medien": [
+            "dpa-AFX",
+            "Tagesspiegel",
+            "ZDFheute",
+            "Epoch Times"
+          ]
+        },
+        {
           "tag": "Haushalt",
           "titel": "KfW entlastet den Bund von 2027 bis 2029 um bis zu 1 Mrd. €",
           "warum": "Die Förderbank verzichtet auf Forderungen von bis zu 870 Mio. € und zahlt Zuschüsse aus eigener Kraft. Eine geplante Gewinnabführung hatte das KfW-Gesetz verboten.",
@@ -5376,19 +5392,6 @@
           "medien": [
             "dpa",
             "Tagesspiegel",
-            "ZDFheute"
-          ]
-        },
-        {
-          "tag": "Rüstung",
-          "titel": "Deutsche Rüstungsexporte erreichen mit 20,7 Mrd. € einen Rekord",
-          "warum": "Der alte Höchstwert lag 2024 bei 13,4 Mrd. €. Größter Empfänger ist die Ukraine mit 6,2 Mrd. €; Israel steht mit 976 Mio. € wieder unter den ersten zehn. Die Zahlen sind vorläufig (Stand 3. Dezember).",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/waffenlieferungen-deutsche-ruestungsexporte-erreichen-rekordwert/100280498.html",
-          "zeit": "28.12., 04:00",
-          "medien": [
-            "Handelsblatt",
-            "dpa",
             "ZDFheute"
           ]
         }
@@ -5605,6 +5608,29 @@
       "lage": "In der Ukraine soll nach einer Nacht mit Raketen und Stromausfällen um 22:01 Uhr die Waffenruhe beginnen. Trump erwägt neue große Angriffe auf Iran und verhandelt nach eigenen Worten mit Kuba. Im Norden Mosambiks starben bei einem Überfall auf eine Kirche mindestens 34 Menschen.",
       "meldungen": [
         {
+          "tag": "Taiwan",
+          "titel": "Studie: China schickt siebenmal so viele Behördenschiffe um Taiwan wie im Vorjahr",
+          "warum": "Im Schnitt zählt Taiwan inzwischen vier am Tag. Die Zahl der Marineschiffe blieb dagegen etwa gleich: Peking verlagert den Druck auf Küstenwache und Behörden.",
+          "quelle": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870110",
+          "zeit": "26.12.",
+          "medien": [
+            "Taipei Times"
+          ]
+        },
+        {
+          "tag": "Senat",
+          "titel": "18 demokratische Senatoren fordern Trump auf, Kuba nicht ohne den Kongress weiter anzugreifen",
+          "warum": "Schumer, Kaine und weitere verlangen bis 4. Januar schriftliche Antworten zur Begründung des Angriffs. Ab 3. Januar haben die Demokraten in beiden Kammern die Mehrheit.",
+          "quelle": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+          "zeit": "29.12., 16:57",
+          "medien": [
+            "CBS News",
+            "Handelsblatt"
+          ]
+        },
+        {
           "tag": "Kuba",
           "titel": "Kubas Präsident Díaz-Canel schließt Zugeständnisse an die USA aus",
           "warum": "Auf einer Kundgebung in Havanna sprach er von „imperialer Aggression“. Trump hält sich weitere Angriffe offen, damit ist kein Ausweg aus der Krise zu erkennen.",
@@ -5675,29 +5701,6 @@
           "zeit": "29.12., 18:23",
           "medien": [
             "Latin Times"
-          ]
-        },
-        {
-          "tag": "Analyse",
-          "titel": "Analyse: Das Jahr, in dem Russlands Krieg auf dem Schlachtfeld in eine Sackgasse geriet",
-          "warum": "Der Rückblick passt zu den ISW-Berichten der letzten Tage: Die Front bewegt sich kaum, umso stärker trifft Russland Städte und Stromnetze aus der Luft.",
-          "quelle": "Kyiv Independent",
-          "url": "https://kyivindependent.com/analysis-the-year-russias-war-hit-a-dead-end-on-the-battlefield/",
-          "zeit": "28.12., 19:56",
-          "medien": [
-            "Kyiv Independent"
-          ]
-        },
-        {
-          "tag": "Bangladesch",
-          "titel": "Bangladesch: Zahl der Toten nach Hasinas Rückkehrversuch steigt auf 17",
-          "warum": "Die Unruhen erfassen rund ein Viertel der 64 Distrikte, in Dhaka wurden mehr als 200 Menschen festgenommen. Demonstranten zerstörten die Zentrale der Awami-Liga.",
-          "quelle": "Reuters",
-          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/29/deaths-in-bangladesh-from-unrest-over-hasina-rise-to-17-ex-cricket-captain-held",
-          "zeit": "29.12., 16:06",
-          "medien": [
-            "Reuters",
-            "Internazionale"
           ]
         }
       ]
@@ -7339,7 +7342,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 30.12., 09:06 Uhr",
+    "stand": "Stand 30.12., 12:07 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7555,19 +7558,32 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "In der Nacht trafen ballistische Raketen Kiew und Umgebung, ein Mensch starb, mindestens vier wurden verletzt. Eine Störung im Stromnetz legte Krywyj Rih und das Gebiet Kirowohrad lahm; von 223 Bergleuten waren am Morgen noch 146 unter Tage, der Strom kehrt schrittweise zurück. Um 22:01 Uhr soll die 48-stündige Neujahrs-Waffenruhe beginnen, am 30. und 31. Dezember werden 1.400 Gefangene ausgetauscht.",
+        "lage": "Um 22:01 Uhr soll die 48-stündige Neujahrs-Waffenruhe beginnen. Der Austausch von 1.400 Gefangenen läuft an, erste Ukrainer sind in Belarus gelandet. In der Nacht starb bei Kiew ein Mensch durch russische Raketen; alle 223 Bergleute in Krywyj Rih sind nach dem Blackout gerettet. Russland meldet drei Tote durch ukrainische Drohnen im Gebiet Kursk.",
         "meldungen": [
           {
             "tag": "Ukraine",
-            "titel": "Blackout in Krywyj Rih: 146 von 223 Bergleuten sind noch unter Tage",
-            "warum": "Der Strom kehrt nach den russischen Angriffen seit dem Morgen schrittweise zurück. Die Behörden warnen vor starken Spannungsschwankungen.",
-            "quelle": "NV",
-            "url": "https://nv.ua/ukr/ukraine/events/blekaut-u-krivomu-rozi-pidyom-shahtariv-z-pid-zemli-trivaye-50671902.html",
-            "zeit": "30.12., 08:06",
+            "titel": "Neujahrsaustausch läuft an: Erste ukrainische Kriegsgefangene sind in Belarus gelandet",
+            "warum": "Zwei Militärflugzeuge brachten sie laut belarussischen Medien nach Gomel, von dort geht es per Bus zum Grenzübergang Nowa Huta. Bis Silvester sollen je 700 Gefangene beider Seiten freikommen.",
+            "quelle": "UNIAN",
+            "url": "https://www.unian.ua/society/novorichniy-obmin-700-na-700-v-bilorus-privezli-ukrajinskih-viyskovopolonenih-13607064.html",
+            "zeit": "30.12., 10:09",
             "medien": [
+              "UNIAN",
+              "Censor.NET",
+              "ZN.UA"
+            ]
+          },
+          {
+            "tag": "Ukraine",
+            "titel": "Krywyj Rih: Alle 223 Bergleute sind nach dem Blackout wieder an der Oberfläche",
+            "warum": "Sie saßen seit dem Stromausfall in der Nacht unter Tage fest. Die Rettung meldet Olexander Wilkul, der Leiter des städtischen Verteidigungsrats.",
+            "quelle": "Ukrinform",
+            "url": "https://ukrinform.ua/rubric-regions/4200264-blekaut-u-krivomu-rozi-usih-sahtariv-pidnali-na-poverhnu.html",
+            "zeit": "30.12., 11:28",
+            "medien": [
+              "Ukrinform",
               "NV",
-              "Blick",
-              "Berliner Zeitung"
+              "RegioNews"
             ]
           },
           {
@@ -7580,19 +7596,6 @@
             "medien": [
               "ERR",
               "Kyiv Independent",
-              "AFP"
-            ]
-          },
-          {
-            "tag": "Ukraine",
-            "titel": "Größter Austausch des Krieges geht zu Ende: Am 30. und 31. Dezember kommen 1.400 Gefangene frei",
-            "warum": "Übergeben werden sie in Belarus. Damit sind im Dezember gut 3.400 Menschen freigekommen. Um 22:01 Uhr soll die 48-stündige Neujahrs-Waffenruhe beginnen.",
-            "quelle": "South China Morning Post",
-            "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
-            "zeit": "29.12., 17:51",
-            "medien": [
-              "South China Morning Post",
-              "ABC News Australia",
               "AFP"
             ]
           },
@@ -7628,7 +7631,7 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Trump erwägt laut Axios, die großen Angriffe auf Iran binnen Wochen wieder aufzunehmen; entschieden ist nichts. Teheran wolle „verzweifelt“ einen Deal, halte sich aber zurück, sagt Trump. Die Revolutionsgarden melden zwei brennende Tanker in der Straße von Hormus und kritisieren Südkoreas Marineeinsatz dort.",
+        "lage": "Trump erwägt laut Axios, die großen Angriffe auf Iran binnen Wochen wieder aufzunehmen; entschieden ist nichts. Teheran wolle „verzweifelt“ einen Deal, halte sich aber zurück, sagt Trump. Die Revolutionsgarden melden zwei brennende Tanker in der Straße von Hormus und kritisieren Südkoreas Marineeinsatz dort. Die britische Behörde UKMTO meldete am frühen Mittwoch einen weiteren von einem Geschoss getroffenen Tanker, die Besatzung ist unverletzt.",
         "meldungen": [
           {
             "tag": "Hormus",
@@ -7704,7 +7707,7 @@
         "name": "USA – Kuba",
         "stufe": 2,
         "seit": "Januar 2026 (US-Ölblockade)",
-        "lage": "Trump sagt, Außenminister Rubio habe Havanna die Bedingungen der USA vorgelegt und die Gespräche liefen „sehr gut“. Laut New York Times sprach Rubio mit Raúl Castros Enkel; Inhalte nennt Washington nicht. Trump droht mit weiteren Angriffen, falls die Gespräche scheitern; Kubas Präsident Díaz-Canel schließt Zugeständnisse aus.",
+        "lage": "Trump sagt, Außenminister Rubio habe Havanna die Bedingungen der USA vorgelegt und die Gespräche liefen „sehr gut“. Laut New York Times sprach Rubio mit Raúl Castros Enkel; Inhalte nennt Washington nicht. Vor dem Angriff verlangten die USA laut USA Today Häfen, Energieanlagen und Land. Trump droht mit weiteren Angriffen, falls die Gespräche scheitern; Kubas Präsident Díaz-Canel schließt Zugeständnisse aus.",
         "meldungen": [
           {
             "tag": "Kuba",
@@ -7716,6 +7719,18 @@
             "medien": [
               "Euronews",
               "New York Times"
+            ]
+          },
+          {
+            "tag": "Kuba",
+            "titel": "USA verlangten laut USA Today schon vor dem Angriff Kubas Häfen, Energieanlagen und Land",
+            "warum": "Die Zeitung beruft sich auf fünf mit den Gesprächen vertraute Personen. Kuba bot demnach Lizenzen und Teilprivatisierungen an, im Mai stockten die Gespräche. Dass dies zum Angriffsbefehl führte, ist nicht belegt.",
+            "quelle": "bne IntelliNews",
+            "url": "https://www.intellinews.com/us-pressed-cuba-to-give-up-ports-oil-land-before-havana-strike/",
+            "zeit": "30.12., 10:29",
+            "medien": [
+              "bne IntelliNews",
+              "USA Today"
             ]
           },
           {
@@ -7756,18 +7771,6 @@
               "Reuters",
               "AP",
               "The Hill"
-            ]
-          },
-          {
-            "tag": "Senat",
-            "titel": "18 demokratische Senatoren fordern Trump auf, Kuba nicht ohne den Kongress weiter anzugreifen",
-            "warum": "Schumer, Kaine und weitere verlangen bis 4. Januar schriftliche Antworten zur Begründung des Angriffs. Ab 3. Januar haben die Demokraten in beiden Kammern die Mehrheit.",
-            "quelle": "CBS News",
-            "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-            "zeit": "29.12., 16:57",
-            "medien": [
-              "CBS News",
-              "Handelsblatt"
             ]
           }
         ]
@@ -7998,8 +8001,21 @@
         "name": "Taiwanstraße",
         "stufe": 1,
         "seit": "1949",
-        "lage": "Präsident Lai weist Trumps Aussage zurück, die Insel gehöre zu China: „Taiwan ist Taiwan.“ Sie weicht von der bisherigen US-Linie ab und weckt Zweifel am Rückhalt Washingtons. Militärisch ist es ruhiger, Chinas Einsatz östlich der Insel endete am 26. Dezember.",
+        "lage": "Das Pentagon bescheinigt China in seinem Jahresbericht Fortschritte bei der Fähigkeit, Taiwan mit Gewalt zu nehmen. Präsident Lai weist Trumps Aussage zurück, die Insel gehöre zu China: „Taiwan ist Taiwan.“ Trumps Aussage weicht von der bisherigen US-Linie ab und weckt Zweifel am Rückhalt Washingtons. Militärisch ist es ruhiger, Chinas Einsatz östlich der Insel endete am 26. Dezember.",
         "meldungen": [
+          {
+            "tag": "USA",
+            "titel": "Pentagon-Bericht: China baut seine Fähigkeit aus, Taiwan mit Gewalt zu nehmen",
+            "warum": "China übte 2025 Teile einer Blockade und schoss Raketen so nah an der Insel wie seit 1996 nicht. Der Bestand an Atomsprengköpfen wuchs nur leicht und liegt zwischen 600 und 700.",
+            "quelle": "AP",
+            "url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
+            "zeit": "30.12.",
+            "medien": [
+              "AP",
+              "ABC News",
+              "ZDFheute"
+            ]
+          },
           {
             "tag": "Taiwan",
             "titel": "Taiwans Präsident Lai antwortet Trump: „Taiwan ist Taiwan“",
@@ -8046,17 +8062,6 @@
             "medien": [
               "Taipei Times",
               "The Defense Post"
-            ]
-          },
-          {
-            "tag": "Taiwan",
-            "titel": "Studie: China schickt siebenmal so viele Behördenschiffe um Taiwan wie im Vorjahr",
-            "warum": "Im Schnitt zählt Taiwan inzwischen vier am Tag. Die Zahl der Marineschiffe blieb dagegen etwa gleich: Peking verlagert den Druck auf Küstenwache und Behörden.",
-            "quelle": "Taipei Times",
-            "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870110",
-            "zeit": "26.12.",
-            "medien": [
-              "Taipei Times"
             ]
           }
         ]
@@ -8154,15 +8159,15 @@
       },
       {
         "tag": "Ukraine",
-        "titel": "Größter Austausch des Krieges geht zu Ende: Am 30. und 31. Dezember kommen 1.400 Gefangene frei",
-        "warum": "Übergeben werden sie in Belarus. Damit sind im Dezember gut 3.400 Menschen freigekommen. Um 22:01 Uhr soll die 48-stündige Neujahrs-Waffenruhe beginnen.",
-        "quelle": "South China Morning Post",
-        "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
-        "zeit": "29.12., 17:51",
+        "titel": "Neujahrsaustausch läuft an: Erste ukrainische Kriegsgefangene sind in Belarus gelandet",
+        "warum": "Zwei Militärflugzeuge brachten sie laut belarussischen Medien nach Gomel, von dort geht es per Bus zum Grenzübergang Nowa Huta. Bis Silvester sollen je 700 Gefangene beider Seiten freikommen.",
+        "quelle": "UNIAN",
+        "url": "https://www.unian.ua/society/novorichniy-obmin-700-na-700-v-bilorus-privezli-ukrajinskih-viyskovopolonenih-13607064.html",
+        "zeit": "30.12., 10:09",
         "medien": [
-          "South China Morning Post",
-          "ABC News Australia",
-          "AFP"
+          "UNIAN",
+          "Censor.NET",
+          "ZN.UA"
         ]
       },
       {
@@ -8394,49 +8399,49 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, IOM, libanesisches Gesundheitsministerium, Houthi-Behörden laut Reuters, UN-Angaben zu Kuba laut Al Jazeera; UN News 7. und 17.12.; Dabanga (Sudan, 21.12.); Al Jazeera (Sudan, 29.12.); RBC-Ukraine (30.12.); Stand 30.12.2026"
   },
   "briefing": {
-    "stand": "30.12., 09:06 Uhr",
+    "stand": "30.12., 12:07 Uhr",
     "saetze": [
       {
         "tag": "Ukraine",
-        "text": "Stunden vor der Waffenruhe um 22:01 Uhr hat Russland den Raum Kiew mit ballistischen Raketen beschossen, ein Mensch starb. In Krywyj Rih waren nach dem Stromausfall am Morgen noch 146 von 223 Bergleuten unter Tage. Heute soll der Austausch von 1.400 Gefangenen beginnen.",
-        "quelle": "NV",
-        "url": "https://nv.ua/ukr/ukraine/events/blekaut-u-krivomu-rozi-pidyom-shahtariv-z-pid-zemli-trivaye-50671902.html"
+        "text": "Um 22:01 Uhr soll die Neujahrs-Waffenruhe beginnen, der Austausch von 1.400 Gefangenen läuft an: Erste Ukrainer sind in Belarus gelandet. In Krywyj Rih sind alle 223 Bergleute gerettet, die nach dem Blackout unter Tage festsaßen.",
+        "quelle": "UNIAN",
+        "url": "https://www.unian.ua/society/novorichniy-obmin-700-na-700-v-bilorus-privezli-ukrajinskih-viyskovopolonenih-13607064.html"
       },
       {
         "tag": "Zinsen",
-        "text": "Um 20 Uhr erscheint das Fed-Protokoll vom 9. Dezember, Händler sehen rund 83 % für eine Erhöhung am 27. Januar. In Spanien sank die Inflation stärker als erwartet auf 3,5 %. Der Dax lag vorbörslich 0,2 % im Plus, Handelsschluss ist heute um 14 Uhr.",
+        "text": "Um 20 Uhr erscheint das Fed-Protokoll vom 9. Dezember, Händler sehen rund 83 % für eine Erhöhung am 27. Januar. Der Dax steigt den achten Tag in Folge und lag am Vormittag bei 26.632 Punkten, 1,4 % unter dem Rekord. Handelsschluss ist um 14 Uhr.",
         "quelle": "FinanceFeeds",
         "url": "https://financefeeds.com/fed-rate-hike-odds-hold-at-87-despite-white-house/"
       },
       {
         "tag": "Golf",
-        "text": "Die Houthis melden Angriffe auf saudische Energieanlagen und fordern die Räumung von sieben Häfen am Roten Meer. Riad bestätigt das nicht. Brent fiel trotzdem um 1,1 % auf 88,35 $, weil die US-Vorräte steigen.",
+        "text": "Die Houthis melden Angriffe auf saudische Energieanlagen und fordern die Räumung von sieben Häfen am Roten Meer. Riad bestätigt das nicht. Brent fiel trotzdem um 1,7 % auf 87,37 $, weil die US-Vorräte steigen. Die offiziellen Lagerdaten folgen um 16:30 Uhr.",
         "quelle": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
       },
       {
         "tag": "Kuba",
-        "text": "Trump nennt die Gespräche mit Havanna „extrem gut“, laut New York Times sprach Außenminister Rubio mit Raúl Castros Enkel. 18 demokratische Senatoren verlangen, dass der Kongress weiteren Angriffen vorher zustimmt.",
-        "quelle": "Euronews",
-        "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+        "text": "Trump nennt die Gespräche mit Havanna „extrem gut“. Laut USA Today verlangte Washington schon vor dem Angriff Häfen, Energieanlagen und Land. 18 demokratische Senatoren wollen, dass der Kongress weiteren Angriffen vorher zustimmt.",
+        "quelle": "bne IntelliNews",
+        "url": "https://www.intellinews.com/us-pressed-cuba-to-give-up-ports-oil-land-before-havana-strike/"
       },
       {
         "tag": "Energie",
-        "text": "An deutschen Tankstellen droht ab Neujahr ein Aufschlag von bis zu 30 Cent je Liter, weil der Tankrabatt endet und die Klimaquote steigt. Der Preisdeckel greift erst am 6. Januar.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.onvista.de/news/2026/12-29-verband-sprit-koennte-ab-neujahr-30-cent-teurer-werden-0-10-26598076"
+        "text": "Ab Neujahr wird Tanken deutlich teurer: Super E10 dürfte von etwa 1,80 auf rund 2 € steigen, Diesel von 2,05 auf bis zu 2,30 €. Ministerin Reiche dämpft die Erwartungen an den Preisdeckel ab 6. Januar.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/deutschland/tankstellen-deutlicher-preissprung-bei-benzin-und-diesel-erwartet/100281028.html"
       }
     ],
     "details": [
       {
         "tag": "Ukraine",
-        "titel": "Raketen auf Kiew und Stromausfälle, am Abend soll die Neujahrs-Waffenruhe beginnen",
-        "text": "Russland hat in der Nacht zu Mittwoch erneut ukrainische Städte angegriffen. In Kiew und Umgebung schlugen gegen 23:15 Uhr und zwischen 1 und 2 Uhr deutscher Zeit ballistische Raketen ein. Ein Mensch starb, mindestens vier wurden verletzt. Um 1:55 Uhr kam es während der Angriffe zu einer Systemstörung im Stromnetz: Krywyj Rih und das Gebiet Kirowohrad waren ohne Strom, auch in Odessa fiel er großflächig aus. In Krywyj Rih saßen 223 Bergleute unter Tage fest, um 8:06 Uhr waren es noch 146. Der Strom kehrt dort schrittweise zurück. Schon am Dienstag war der Strom in neun Regionen unterbrochen.\n\nUm 22:01 Uhr soll trotzdem die zweite 48-stündige Waffenruhe beginnen, die dritte folgt vom 5. bis 7. Januar. Heute und morgen sollen in Belarus 1.400 Kriegsgefangene ausgetauscht werden, je 700 von beiden Seiten. Damit kämen im Dezember gut 3.400 Menschen frei. An der Front rückte laut ISW am 28. Dezember keine Seite vor. Eine längere Feuerpause lehnt Außenminister Lawrow ab.\n\nBei der Hilfe aus dem Westen ist das Bild gemischt. Kiew hat sich weitere Abfangraketen für Patriot-Systeme gesichert, die Herkunft bleibt geheim. Laut NBC News hängen zugleich rund 60 bereits bezahlte PAC-3-Raketen im Pentagon fest. Italien verlängert seine Unterstützung bis Ende 2027, will vor der Wahl aber keine neuen Waffen schicken.",
+        "titel": "Gefangenenaustausch läuft an, am Abend soll die Neujahrs-Waffenruhe beginnen",
+        "text": "Russland hat in der Nacht zu Mittwoch erneut ukrainische Städte angegriffen. In Kiew und Umgebung schlugen gegen 23:15 Uhr und zwischen 1 und 2 Uhr deutscher Zeit ballistische Raketen ein. Ein Mensch starb, mindestens vier wurden verletzt. Um 1:55 Uhr kam es während der Angriffe zu einer Systemstörung im Stromnetz: Krywyj Rih und das Gebiet Kirowohrad waren ohne Strom, auch in Odessa fiel er großflächig aus. In Krywyj Rih saßen 223 Bergleute unter Tage fest, am Vormittag waren alle wieder an der Oberfläche. Russland meldet seinerseits drei Tote durch ukrainische Drohnen im Gebiet Kursk. Schon am Dienstag war der Strom in neun Regionen unterbrochen.\n\nUm 22:01 Uhr soll trotzdem die zweite 48-stündige Waffenruhe beginnen, die dritte folgt vom 5. bis 7. Januar. Heute und morgen sollen in Belarus 1.400 Kriegsgefangene ausgetauscht werden, je 700 von beiden Seiten. Die ersten Ukrainer sind am Vormittag in Gomel gelandet und werden zum Grenzübergang Nowa Huta gebracht. Damit kämen im Dezember gut 3.400 Menschen frei. An der Front rückte laut ISW am 28. Dezember keine Seite vor. Eine längere Feuerpause lehnt Außenminister Lawrow ab.\n\nBei der Hilfe aus dem Westen ist das Bild gemischt. Kiew hat sich weitere Abfangraketen für Patriot-Systeme gesichert, die Herkunft bleibt geheim. Laut NBC News hängen zugleich rund 60 bereits bezahlte PAC-3-Raketen im Pentagon fest. Italien verlängert seine Unterstützung bis Ende 2027, will vor der Wahl aber keine neuen Waffen schicken.",
         "wirkung": [
           {
             "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
             "richtung": "unsicher",
-            "warum": "Rheinmetall gewann am Dienstag 1,3 %. Hält die Waffenruhe und folgen Gespräche: Druck. Gehen die Angriffe weiter: Rückenwind."
+            "warum": "Rheinmetall verlor am Mittwochvormittag 1,2 %. Hält die Waffenruhe und folgen Gespräche: Druck. Gehen die Angriffe weiter: Rückenwind."
           },
           {
             "markt": "Europäisches Gas (TTF)",
@@ -8449,14 +8454,14 @@
             "warum": "Austausch und Waffenruhe sind bekannt; für den Euro zählt heute vor allem das Fed-Protokoll."
           }
         ],
-        "quelle": "NV",
-        "url": "https://nv.ua/ukr/ukraine/events/blekaut-u-krivomu-rozi-pidyom-shahtariv-z-pid-zemli-trivaye-50671902.html",
-        "zeit": "30.12., 08:06"
+        "quelle": "UNIAN",
+        "url": "https://www.unian.ua/society/novorichniy-obmin-700-na-700-v-bilorus-privezli-ukrajinskih-viyskovopolonenih-13607064.html",
+        "zeit": "30.12., 10:09"
       },
       {
         "tag": "Zinsen",
         "titel": "Fed-Protokoll um 20 Uhr: Wie einig ist sich die Notenbank vor dem Januar?",
-        "text": "Am 9. Dezember stimmten alle zwölf Mitglieder für die Zinserhöhung. Das Protokoll zeigt heute, wie viele schon damals an weitere Schritte dachten. Händler rechnen mit rund 83 % für eine Erhöhung am 27. Januar. Trump nennt die Fed den „gefährlichsten Feind“ und erhöht damit den politischen Druck. Vorher kommen der Chicagoer Einkaufsmanagerindex (15:45 Uhr) und die US-Öllagerdaten (16:30 Uhr). Aus Europa gibt es Entlastung: Spaniens Inflation sank im Dezember von 4,0 auf 3,5 %, erwartet waren 3,7 %. Die Zahlen für den Euroraum folgen am 6. Januar.\n\nDer Anleihemarkt ist angespannt. Bei der letzten US-Auktion des Jahres zahlte der Staat für siebenjährige Papiere über 44 Mrd. $ 4,985 % nach 4,708 % im November. Der Anteil indirekter Bieter, zu denen ausländische Notenbanken zählen, war der niedrigste seit Februar 2021. Die zehnjährige US-Rendite schloss bei 5,07 %, die Bundrendite bei 3,28 %.\n\nDer S&P 500 verlor am Dienstag 0,3 % auf 7.393 Punkte, der Nasdaq 0,6 %. Alphabet und Chipwerte bremsten, Micron fiel um 4,5 %. Im S&P 500 sank der 50-Tage-Schnitt erstmals seit April 2025 unter den 200-Tage-Schnitt. Der Dax gewann den siebten Tag in Folge und schloss bei 26.494 Punkten; vor Handelsbeginn am Mittwoch lag er 0,2 % höher bei rund 26.556. Heute ist in Frankfurt um 14 Uhr Schluss, auf das Protokoll kann der Dax also erst im neuen Jahr reagieren. Gold fiel auf rund 3.535 $, den tiefsten Stand seit fast einem Monat.",
+        "text": "Am 9. Dezember stimmten alle zwölf Mitglieder für die Zinserhöhung. Das Protokoll zeigt heute, wie viele schon damals an weitere Schritte dachten. Händler rechnen mit rund 83 % für eine Erhöhung am 27. Januar. Trump nennt die Fed den „gefährlichsten Feind“ und erhöht damit den politischen Druck. Vorher kommen der Chicagoer Einkaufsmanagerindex (15:45 Uhr) und die US-Öllagerdaten (16:30 Uhr). Aus Europa gibt es Entlastung: Spaniens Inflation sank im Dezember von 4,0 auf 3,5 %, erwartet waren 3,7 %. Die Zahlen für den Euroraum folgen am 6. Januar. Die Geldmenge M3 wuchs dort im November nur noch um 2,9 % nach 3,6 %, Unternehmenskredite legten aber stärker zu.\n\nDer Anleihemarkt ist angespannt. Bei der letzten US-Auktion des Jahres zahlte der Staat für siebenjährige Papiere über 44 Mrd. $ 4,985 % nach 4,708 % im November. Der Anteil indirekter Bieter, zu denen ausländische Notenbanken zählen, war der niedrigste seit Februar 2021. Die zehnjährige US-Rendite schloss bei 5,07 %, die Bundrendite bei 3,28 %.\n\nDer S&P 500 verlor am Dienstag 0,3 % auf 7.393 Punkte, der Nasdaq 0,6 %. Alphabet und Chipwerte bremsten, Micron fiel um 4,5 %. Im S&P 500 sank der 50-Tage-Schnitt erstmals seit April 2025 unter den 200-Tage-Schnitt. Der Dax steigt dagegen den achten Tag in Folge: Am Mittwochvormittag lag er 0,5 % höher bei 26.632 Punkten, 1,4 % unter dem Rekord. Für 2026 steht ein Plus von rund 8,7 %. Analyst Jochen Stanzl erklärt das damit, dass im Dax kaum KI- und Chipwerte stecken. Heute ist in Frankfurt um 14 Uhr Schluss, auf das Protokoll kann der Dax also erst im neuen Jahr reagieren. Gold fiel am Dienstag auf den tiefsten Stand seit fast einem Monat und kostet nun rund 3.548 $.",
         "wirkung": [
           {
             "markt": "US-Renditen 10 J.",
@@ -8476,7 +8481,7 @@
           {
             "markt": "DAX",
             "richtung": "seitwaerts",
-            "warum": "Wenig Umsatz am verkürzten letzten Handelstag; nach sieben Gewinntagen sind auch Gewinnmitnahmen möglich."
+            "warum": "Wenig Umsatz am verkürzten letzten Handelstag; nach acht Gewinntagen sind auch Gewinnmitnahmen möglich."
           }
         ],
         "quelle": "FinanceFeeds",
@@ -8486,7 +8491,7 @@
       {
         "tag": "Golf",
         "titel": "Houthis bedrohen saudische Häfen, Trump erwägt neue Angriffe auf Iran, Öl fällt trotzdem",
-        "text": "Der Krieg im Jemen rückt näher an Saudi-Arabiens Ölexport. Die Houthis melden Angriffe auf Energieanlagen in Nadschran und Dschasan und auf eine Aramco-Pumpstation östlich von Yanbu. Sie fordern die Räumung von sieben Häfen am Roten Meer, darunter Dschidda und Yanbu, und drohen Schiffen mit Beschuss. Riad hat die Angriffe nicht bestätigt. An der Raffinerie Dschasan traf laut der britischen Behörde UKMTO ein Geschoss einen Tanker, die Besatzung blieb unverletzt. Das Rote Meer ist wichtig, weil Saudi-Arabien dort die Straße von Hormus umgehen kann.\n\nIn der Straße von Hormus melden die Revolutionsgarden zwei explodierte Tanker, denen sie Ölschmuggel vorwerfen. Trump prüft laut Axios, den Krieg gegen Iran binnen Wochen wieder auszuweiten; entschieden ist nichts. Er sagt, Teheran wolle „verzweifelt“ einen Deal, warte aber ab, weil die Demokraten am 3. Januar den Kongress übernehmen. Vom 17. bis 23. Dezember zählte UKMTO dort mindestens 176 Durchfahrten, rund 80 % weniger als vor dem Krieg.\n\nDer Ölmarkt schaut auf das Angebot. Brent fiel am Mittwochmorgen um 1,1 % auf 88,35 $. Der Verband API meldet 8,5 Mio. Barrel mehr US-Rohöl auf Lager, erwartet war ein kleiner Rückgang. Laut dem Analysten Tim Waterer exportiert der Nahe Osten wieder deutlich mehr Öl als kurz nach Kriegsbeginn. Die offiziellen EIA-Zahlen folgen um 16:30 Uhr.",
+        "text": "Der Krieg im Jemen rückt näher an Saudi-Arabiens Ölexport. Die Houthis melden Angriffe auf Energieanlagen in Nadschran und Dschasan und auf eine Aramco-Pumpstation östlich von Yanbu. Sie fordern die Räumung von sieben Häfen am Roten Meer, darunter Dschidda und Yanbu, und drohen Schiffen mit Beschuss. Riad hat die Angriffe nicht bestätigt. An der Raffinerie Dschasan traf laut der britischen Behörde UKMTO ein Geschoss einen Tanker, die Besatzung blieb unverletzt. Das Rote Meer ist wichtig, weil Saudi-Arabien dort die Straße von Hormus umgehen kann.\n\nIn der Straße von Hormus melden die Revolutionsgarden zwei explodierte Tanker, denen sie Ölschmuggel vorwerfen. Trump prüft laut Axios, den Krieg gegen Iran binnen Wochen wieder auszuweiten; entschieden ist nichts. Er sagt, Teheran wolle „verzweifelt“ einen Deal, warte aber ab, weil die Demokraten am 3. Januar den Kongress übernehmen. Vom 17. bis 23. Dezember zählte UKMTO dort mindestens 176 Durchfahrten, rund 80 % weniger als vor dem Krieg.\n\nDer Ölmarkt schaut auf das Angebot. Brent fiel bis Mittwochmittag um 1,7 % auf 87,37 $. Der Verband API meldet 8,5 Mio. Barrel mehr US-Rohöl auf Lager, erwartet war ein kleiner Rückgang. Laut dem Analysten Tim Waterer exportiert der Nahe Osten wieder deutlich mehr Öl als kurz nach Kriegsbeginn. Die offiziellen EIA-Zahlen folgen um 16:30 Uhr.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -8511,7 +8516,7 @@
       {
         "tag": "Kuba",
         "titel": "USA legen Kuba Bedingungen vor, Senatoren pochen auf den Kongress",
-        "text": "Trump sagt, Außenminister Rubio habe Havanna die Bedingungen der USA vorgelegt und die Gespräche liefen „sehr gut“. Welche Bedingungen das sind, sagt Washington nicht. Laut New York Times sprach Rubio mit Raúl Guillermo Rodríguez Castro, dem Enkel von Raúl Castro. Kubas Regierung hatte am Montag noch jedes Gespräch bestritten, Präsident Díaz-Canel schließt Zugeständnisse aus. Scheitern die Gespräche, droht Trump mit weiteren Angriffen.\n\nIn Mar-a-Lago versprach Trump Verbündeten aus Lateinamerika, Kuba zu „befreien“. Argentiniens Präsident Milei und El Salvadors Präsident Bukele nahmen teil. Laut Latin Times wollten sieben der 14 eingeladenen Staats- und Regierungschefs aber nicht selbst kommen. Im UN-Sicherheitsrat verurteilte Generalsekretär Guterres den Angriff vom 28. Dezember.\n\nIn Washington wächst der Widerstand. 18 demokratische Senatoren, darunter Schumer und Kaine, verlangen bis 4. Januar schriftliche Antworten zur Begründung und fordern, ohne den Kongress nicht weiter anzugreifen. Ab 3. Januar haben die Demokraten in beiden Kammern die Mehrheit und wollen über eine Resolution abstimmen. Trump könnte ein Veto einlegen. In einer Umfrage der Washington Post lehnen 58 % der Amerikaner den Angriff ab.",
+        "text": "Trump sagt, Außenminister Rubio habe Havanna die Bedingungen der USA vorgelegt und die Gespräche liefen „sehr gut“. Welche Bedingungen das sind, sagt Washington nicht. Laut USA Today verlangten die USA schon Monate vor dem Angriff Häfen, Energieanlagen und Land im Milliardenwert; Kuba bot nur Lizenzen und Teilprivatisierungen an. Laut New York Times sprach Rubio mit Raúl Guillermo Rodríguez Castro, dem Enkel von Raúl Castro. Kubas Regierung hatte am Montag noch jedes Gespräch bestritten, Präsident Díaz-Canel schließt Zugeständnisse aus. Scheitern die Gespräche, droht Trump mit weiteren Angriffen.\n\nIn Mar-a-Lago versprach Trump Verbündeten aus Lateinamerika, Kuba zu „befreien“. Argentiniens Präsident Milei und El Salvadors Präsident Bukele nahmen teil. Laut Latin Times wollten sieben der 14 eingeladenen Staats- und Regierungschefs aber nicht selbst kommen. Im UN-Sicherheitsrat verurteilte Generalsekretär Guterres den Angriff vom 28. Dezember.\n\nIn Washington wächst der Widerstand. 18 demokratische Senatoren, darunter Schumer und Kaine, verlangen bis 4. Januar schriftliche Antworten zur Begründung und fordern, ohne den Kongress nicht weiter anzugreifen. Ab 3. Januar haben die Demokraten in beiden Kammern die Mehrheit und wollen über eine Resolution abstimmen. Trump könnte ein Veto einlegen. In einer Umfrage der Washington Post lehnen 58 % der Amerikaner den Angriff ab.",
         "wirkung": [
           {
             "markt": "Reise- und Kreuzfahrtaktien",
@@ -8536,7 +8541,7 @@
       {
         "tag": "Energie",
         "titel": "Sprit könnte ab Neujahr bis zu 30 Cent teurer werden, Gas wird billiger",
-        "text": "Die Tankstellenbranche warnt vor einem Preissprung zum Jahreswechsel. Knapp 17 Cent je Liter entfallen auf das Ende des Tankrabatts am 31. Dezember, 8 bis 11 Cent auf die höhere Klimaquote (THG-Quote) und rund 1 Cent auf den CO₂-Preis. Der Preisdeckel der Bundesregierung greift erst am 6. Januar mittags. Wer kann, tankt also noch vor Neujahr.\n\nBeim Gas ist die Richtung umgekehrt. Der europäische Preis TTF fiel am Dienstag um 3,4 % auf knapp 65 €/MWh und lag zeitweise so tief wie seit August nicht. Es soll überwiegend mild bleiben, und es kommt viel Flüssiggas (LNG) an. Die Speicher bleiben aber die Schwachstelle: In Deutschland waren sie zuletzt zu 45,4 % gefüllt, vor einem Jahr zu 59,1 %.\n\nAb 1. Januar verbietet die EU russisches LNG komplett. Der Anteil Russlands an den Gasimporten ist seit 2021 von 45 % auf 12 % gesunken. Die Slowakei und Ungarn klagen vor dem EuGH gegen den Ausstieg aus russischem Gas.",
+        "text": "Die Tankstellenbranche warnt vor einem Preissprung zum Jahreswechsel. Knapp 17 Cent je Liter entfallen auf das Ende des Tankrabatts am 31. Dezember, 8 bis 11 Cent auf die höhere Klimaquote (THG-Quote) und rund 1 Cent auf den CO₂-Preis. Der Verband TIV erwartet Super E10 bei rund 2 € statt 1,80 € und Diesel bei bis zu 2,30 € statt 2,05 €. Der Preisdeckel der Bundesregierung greift erst am 6. Januar mittags und kann laut Ministerin Reiche „höchstens Margen begrenzen“, weil er den Großhandelspreisen folgt. Wer kann, tankt also noch vor Neujahr.\n\nBeim Gas ist die Richtung umgekehrt. Der europäische Preis TTF fiel am Dienstag um 3,4 % auf knapp 65 €/MWh und lag zeitweise so tief wie seit August nicht. Es soll überwiegend mild bleiben, und es kommt viel Flüssiggas (LNG) an. Die Speicher bleiben aber die Schwachstelle: In Deutschland waren sie zuletzt zu 45,4 % gefüllt, vor einem Jahr zu 59,1 %.\n\nAb 1. Januar verbietet die EU russisches LNG komplett. Der Anteil Russlands an den Gasimporten ist seit 2021 von 45 % auf 12 % gesunken. Die Slowakei und Ungarn klagen vor dem EuGH gegen den Ausstieg aus russischem Gas.",
         "wirkung": [
           {
             "markt": "Europäisches Gas (TTF)",
@@ -8644,9 +8649,9 @@
     ]
   },
   "energie": {
-    "stand": "30.12. 09:06",
+    "stand": "30.12. 12:07",
     "oel": {
-      "lage": "Brent fiel am Mittwochmorgen um 1,1 % auf 88,35 $, WTI auf 78,08 $. Der Verband API meldet 8,5 Mio. Barrel mehr US-Rohöl auf Lager, erwartet war ein Rückgang; die EIA-Zahlen folgen um 16:30 Uhr. Die gemeldeten Houthi-Angriffe auf saudische Energieanlagen und der Tankertreffer in Dschasan stützen den Preis bisher kaum.",
+      "lage": "Brent fiel bis zum Mittag um 1,7 % auf 87,37 $, WTI auf 77,42 $. Der Verband API meldet 8,5 Mio. Barrel mehr US-Rohöl auf Lager, erwartet war ein Rückgang; die EIA-Zahlen folgen um 16:30 Uhr. Die gemeldeten Houthi-Angriffe auf saudische Energieanlagen und Tankertreffer bei Dschasan und in der Straße von Hormus stützen den Preis bisher kaum.",
       "foerderung": [
         {
           "land": "USA",
@@ -8939,14 +8944,15 @@
     "news": [
       {
         "tag": "Öl",
-        "titel": "Ölpreis fällt um mehr als 1 %: US-Vorräte wiegen schwerer als die Houthi-Angriffe",
-        "warum": "Brent kostete am frühen Morgen 88,35 $, WTI 78,08 $. Der Verband API meldet 8,5 Mio. Barrel mehr Rohöl auf Lager. Die offiziellen EIA-Zahlen folgen um 16:30 Uhr.",
-        "quelle": "Reuters",
-        "url": "https://whbl.com/2026/12/29/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/",
-        "zeit": "30.12.",
+        "titel": "Ölpreis gibt weiter nach: Brent fällt auf 87,37 $",
+        "warum": "Das sind 1,7 % weniger als am Vortag, WTI kostet 77,42 $. Der Verband API meldet 8,5 Mio. Barrel mehr US-Rohöl auf Lager. Die offiziellen EIA-Zahlen folgen um 16:30 Uhr.",
+        "quelle": "APA",
+        "url": "https://www.finanzen.at/nachrichten/aktien/rohstoffe-vormittag-brent-oelpreis-fallt-weiter-auf-88-usd-je-fass-1036856289",
+        "zeit": "30.12., 11:42",
         "medien": [
-          "Reuters",
-          "FXStreet"
+          "APA",
+          "dpa-AFX",
+          "Reuters"
         ]
       },
       {
@@ -8964,29 +8970,27 @@
       },
       {
         "tag": "Strom",
-        "titel": "Blackout in Krywyj Rih: 146 von 223 Bergleuten sind noch unter Tage",
-        "warum": "Der Strom kehrt nach den russischen Angriffen seit dem Morgen schrittweise zurück. Die Behörden warnen vor starken Spannungsschwankungen.",
-        "quelle": "NV",
-        "url": "https://nv.ua/ukr/ukraine/events/blekaut-u-krivomu-rozi-pidyom-shahtariv-z-pid-zemli-trivaye-50671902.html",
-        "zeit": "30.12., 08:06",
+        "titel": "Krywyj Rih: Alle 223 Bergleute sind nach dem Blackout wieder an der Oberfläche",
+        "warum": "Sie saßen seit dem Stromausfall in der Nacht unter Tage fest. Die Rettung meldet Olexander Wilkul, der Leiter des städtischen Verteidigungsrats.",
+        "quelle": "Ukrinform",
+        "url": "https://ukrinform.ua/rubric-regions/4200264-blekaut-u-krivomu-rozi-usih-sahtariv-pidnali-na-poverhnu.html",
+        "zeit": "30.12., 11:28",
         "medien": [
+          "Ukrinform",
           "NV",
-          "Blick",
-          "Berliner Zeitung"
+          "RegioNews"
         ]
       },
       {
         "tag": "Kraftstoff",
-        "titel": "Branche warnt: Sprit könnte ab Neujahr um bis zu 30 Cent je Liter teurer werden",
-        "warum": "Knapp 17 Cent entfallen auf das Ende des Tankrabatts, 8 bis 11 Cent auf die höhere Klimaquote, rund 1 Cent auf den CO₂-Preis. Der Preisdeckel greift erst am 6. Januar mittags.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.onvista.de/news/2026/12-29-verband-sprit-koennte-ab-neujahr-30-cent-teurer-werden-0-10-26598076",
-        "zeit": "29.12., 16:40",
+        "titel": "Reiche dämpft Erwartungen an den Spritpreisdeckel: Er könne „höchstens Margen begrenzen“",
+        "warum": "Der Deckel gilt ab 6. Januar und folgt den Großhandelspreisen. Eine Übergewinnsteuer für Ölkonzerne lehnt die Ministerin ab. Super E10 dürfte ab Neujahr von etwa 1,80 auf rund 2 € steigen.",
+        "quelle": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/deutschland/teures-tanken-ministerin-reiche-daempft-erwartungen-an-spritpreisdeckel/100280984.html",
+        "zeit": "30.12., 05:00",
         "medien": [
-          "dpa-AFX",
-          "Tagesspiegel",
-          "ZDFheute",
-          "Epoch Times"
+          "Handelsblatt",
+          "ZDFheute"
         ]
       },
       {
