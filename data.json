@@ -1,18 +1,31 @@
 {
-  "aktualisiert": "31.12.2026, 15:06 Uhr",
+  "aktualisiert": "31.12.2026, 18:07 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
         "tag": "Öl",
-        "titel": "Öl steigt um mehr als 5 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt",
-        "warum": "Brent kostet rund 89 $, WTI rund 81 $. Der Preissprung drückt Aktien und Anleihen: Die zehnjährige US-Rendite steigt auf rund 5,15 %. Für Öl wird 2026 das beste Jahr seit 2021.",
+        "titel": "Öl steigt um mehr als 6 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt",
+        "warum": "Brent kostet rund 90 $, WTI rund 81 $. Der Preissprung drückt Aktien und Anleihen: Die zehnjährige US-Rendite steigt auf 5,18 %. Für Öl wird 2026 das beste Jahr seit 2021.",
         "quelle": "Bloomberg",
-        "url": "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
-        "zeit": "31.12., 11:07",
+        "url": "https://www.swissinfo.ch/eng/stocks-and-bonds-extend-losses-as-oil-prices-surge:-markets-wrap/92616744",
+        "zeit": "31.12., 16:55",
         "medien": [
           "Bloomberg",
           "Reuters",
           "Euronews"
+        ]
+      },
+      {
+        "tag": "Wall Street",
+        "titel": "Vierter Verlusttag in Folge: S&P 500 fällt am letzten Handelstag um rund 1 %",
+        "warum": "Teures Öl und steigende Renditen belasten. Für 2026 bleibt im S&P 500 ein Plus von rund 7 %, der Stoxx Europe 600 schaffte fast 12 %. Stand kurz vor 17 Uhr, New York handelt noch bis 22 Uhr.",
+        "quelle": "Bloomberg",
+        "url": "https://www.swissinfo.ch/eng/stocks-and-bonds-extend-losses-as-oil-prices-surge:-markets-wrap/92616744",
+        "zeit": "31.12., 16:55",
+        "medien": [
+          "Bloomberg",
+          "AP",
+          "Investing.com"
         ]
       },
       {
@@ -41,19 +54,6 @@
           "Reuters",
           "Bloomberg",
           "Investing.com"
-        ]
-      },
-      {
-        "tag": "Wall Street",
-        "titel": "Dritter Verlusttag in Folge: S&P 500 fällt um 0,8 % auf 7.331 Punkte, Dow um 1 %",
-        "warum": "Auslöser sind laut Handelsblatt das Fed-Protokoll, die Debatte über KI-Regeln und Kuba. Nvidia verlor 2,5 %, Aktien von IT-Sicherheitsfirmen stiegen. Heute handelt New York regulär, es ist der letzte Handelstag des Jahres.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-minus/100281136.html",
-        "zeit": "30.12., 20:12",
-        "medien": [
-          "Handelsblatt",
-          "AP",
-          "CNBC"
         ]
       },
       {
@@ -259,7 +259,7 @@
             {
               "name": "Shell",
               "symbol": "NYSE:SHEL",
-              "grund": "Öl steigt um mehr als 5 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt. Am 8. Januar folgt der Ausblick auf das Quartal."
+              "grund": "Öl steigt um mehr als 6 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt. Am 8. Januar folgt der Ausblick auf das Quartal."
             },
             {
               "name": "ASML",
@@ -395,7 +395,7 @@
       ]
     },
     "kalender": {
-      "stand": "31.12., 15:06 Uhr",
+      "stand": "31.12., 18:07 Uhr",
       "termine": [
         {
           "zeit": "2026-12-30T09:00:00+01:00",
@@ -654,7 +654,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "31.12., 15:06 Uhr",
+      "stand": "31.12., 18:07 Uhr",
       "termine": [
         {
           "zeit": "2026-12-30T14:00:00+01:00",
@@ -1097,6 +1097,19 @@
         ]
       },
       {
+        "tag": "Rotes Meer",
+        "titel": "Saudische Koalition: Houthis legen Treibminen im südlichen Roten Meer, 26 schon geräumt",
+        "warum": "Die Minen lagen laut Koalition auf internationalen Schifffahrtsrouten. Saudi-Arabien führt sein Öl über das Rote Meer aus, um Hormus zu umgehen. Damit sind beide Wege bedroht.",
+        "quelle": "Reuters",
+        "url": "https://www.jpost.com/middle-east/article-919967",
+        "zeit": "31.12., 15:13",
+        "medien": [
+          "Reuters",
+          "Arab News",
+          "The National"
+        ]
+      },
+      {
         "tag": "Ukraine",
         "titel": "Ukraine und Russland tauschen am Silvestertag erneut je 350 Gefangene aus",
         "warum": "Selenskyj und das russische Verteidigungsministerium bestätigen den Austausch. Um den 7. Januar sollen je 500 weitere Gefangene freikommen.",
@@ -1122,19 +1135,6 @@
           "The Moscow Times",
           "Meduza",
           "TASS"
-        ]
-      },
-      {
-        "tag": "Saudi-Arabien",
-        "titel": "Houthis feuern ballistische Rakete auf Riad, die Luftabwehr fängt sie ab",
-        "warum": "Kurz zuvor hatten die Houthis zur Räumung des Hochhauses Al Majdoul im Zentrum aufgerufen. Berichte über Verletzte gibt es nicht. Die Angriffe rücken damit wieder an die Hauptstadt heran.",
-        "quelle": "TASS",
-        "url": "https://tass.com/world/2243767",
-        "zeit": "31.12.",
-        "medien": [
-          "TASS",
-          "Khaleej Times",
-          "Iran International"
         ]
       },
       {
@@ -1181,6 +1181,19 @@
         ]
       },
       {
+        "tag": "Somalia",
+        "titel": "Trump verbietet per Dekret Geldüberweisungen aus den USA nach Somalia",
+        "warum": "Trump begründet das mit Terrorfinanzierung durch Al-Shabaab. Somalia warnt vor Folgen für arme Haushalte, laut US-Regierung fließen über 3 Mrd. $ im Jahr dorthin. Ausnahmen gelten für humanitäre Hilfe, für Geschäfte teils bis 3. März.",
+        "quelle": "The Hill",
+        "url": "https://thehill.com/policy/international/6309840-trump-signs-somalia-remittance-ban/amp/",
+        "zeit": "31.12., 17:12",
+        "medien": [
+          "The Hill",
+          "NBC News",
+          "Bloomberg"
+        ]
+      },
+      {
         "tag": "Kongress",
         "titel": "Trump meldet den Kuba-Angriff förmlich an den Kongress und nennt ihn „begrenzt und maßvoll“",
         "warum": "Der Brief ist laut War Powers Resolution binnen 48 Stunden Pflicht. Belege für eine unmittelbare Bedrohung nannte Trump auf Nachfrage nicht. Er sagte auch, man könne „bis zum Ende gehen“.",
@@ -1207,19 +1220,6 @@
           "New York Times",
           "Wall Street Journal",
           "Iran International"
-        ]
-      },
-      {
-        "tag": "Washington",
-        "titel": "Planungskommission soll heute Trumps Bauprojekte absegnen, kurz bevor die Demokraten den Kongress übernehmen",
-        "warum": "Ab 16 Uhr geht es vor allem um einen großen Golfplatz im East Potomac Park. Eine Richterin ließ die Sitzung zu, die Bauarbeiten am Golfplatz sind aber gerichtlich gestoppt.",
-        "quelle": "AP",
-        "url": "https://www.wsls.com/news/politics/2026/12/31/key-panel-set-to-approve-trumps-washington-projects-days-before-democrats-take-over-congress/",
-        "zeit": "31.12., 06:01",
-        "medien": [
-          "AP",
-          "CNN",
-          "NBC News"
         ]
       }
     ],
@@ -1675,6 +1675,19 @@
     ],
     "recht_usa": [
       {
+        "tag": "Executive Order",
+        "titel": "Trump verbietet per Dekret Geldüberweisungen aus den USA nach Somalia",
+        "warum": "Trump begründet das mit Terrorfinanzierung durch Al-Shabaab. Somalia warnt vor Folgen für arme Haushalte, laut US-Regierung fließen über 3 Mrd. $ im Jahr dorthin. Ausnahmen gelten für humanitäre Hilfe, für Geschäfte teils bis 3. März.",
+        "quelle": "The Hill",
+        "url": "https://thehill.com/policy/international/6309840-trump-signs-somalia-remittance-ban/amp/",
+        "zeit": "31.12., 17:12",
+        "medien": [
+          "The Hill",
+          "NBC News",
+          "Bloomberg"
+        ]
+      },
+      {
         "tag": "Kongress",
         "titel": "Connected Vehicle Security Act ist Gesetz: USA verbieten chinesische Autos für mindestens 15 Jahre",
         "warum": "Der Senat stimmte einstimmig zu. Das Verbot erfasst auch Russland, Iran und Nordkorea. Der Handelsminister kann es nach 15 Jahren um jeweils fünf Jahre verlängern.",
@@ -1713,17 +1726,6 @@
           "The Intercept",
           "Engadget",
           "ZDFheute"
-        ]
-      },
-      {
-        "tag": "Bundesgericht",
-        "titel": "US-Gericht kippt die Zulassung von Dauer-Derivaten auf Aktien, Dämpfer für Coinbase und Kalshi",
-        "warum": "Die Aufsicht CFTC hatte die Papiere ohne festes Laufzeitende erst im November erlaubt. Laut Richterin Schofield stufte sie sie rechtswidrig ein. Die Behörde muss das Urteil binnen sieben Tagen umsetzen.",
-        "quelle": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/maerkte/boerse-inside/derivate-us-gericht-blockiert-produkte-daempfer-fuer-coinbase-co/100280933.html",
-        "zeit": "29.12., 21:51",
-        "medien": [
-          "Handelsblatt"
         ]
       }
     ]
@@ -4711,11 +4713,11 @@
         },
         {
           "tag": "Öl",
-          "titel": "Öl steigt um mehr als 5 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt",
-          "warum": "Brent kostet rund 89 $, WTI rund 81 $. Der Preissprung drückt Aktien und Anleihen: Die zehnjährige US-Rendite steigt auf rund 5,15 %. Für Öl wird 2026 das beste Jahr seit 2021.",
+          "titel": "Öl steigt um mehr als 6 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt",
+          "warum": "Brent kostet rund 90 $, WTI rund 81 $. Der Preissprung drückt Aktien und Anleihen: Die zehnjährige US-Rendite steigt auf 5,18 %. Für Öl wird 2026 das beste Jahr seit 2021.",
           "quelle": "Bloomberg",
-          "url": "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
-          "zeit": "31.12., 11:07",
+          "url": "https://www.swissinfo.ch/eng/stocks-and-bonds-extend-losses-as-oil-prices-surge:-markets-wrap/92616744",
+          "zeit": "31.12., 16:55",
           "medien": [
             "Bloomberg",
             "Reuters",
@@ -5221,6 +5223,19 @@
       "lage": "Trump erwägt neue Angriffe auf Iran und lotet mit Putin weitere Ukraine-Gespräche aus. Havanna bestreitet Verhandlungen mit Washington. Vor Tunesien werden nach einem Bootsunglück mehr als 25 Menschen vermisst.",
       "meldungen": [
         {
+          "tag": "Saudi-Arabien",
+          "titel": "Houthis feuern ballistische Rakete auf Riad, die Luftabwehr fängt sie ab",
+          "warum": "Kurz zuvor hatten die Houthis zur Räumung des Hochhauses Al Majdoul im Zentrum aufgerufen. Berichte über Verletzte gibt es nicht. Die Angriffe rücken damit wieder an die Hauptstadt heran.",
+          "quelle": "TASS",
+          "url": "https://tass.com/world/2243767",
+          "zeit": "31.12.",
+          "medien": [
+            "TASS",
+            "Khaleej Times",
+            "Iran International"
+          ]
+        },
+        {
           "tag": "Nordkorea",
           "titel": "Kim meldet erstmals stationierte Interkontinentalraketen und sagt Russland weitere Hilfe zu",
           "warum": "Mobile und unterirdische Systeme stehen laut Kim an drei Orten. Den US-Angriff auf Kuba verurteilt er, spricht aber von „guten Gefühlen“ für Trump. Analysten sehen darin Offenheit für ein Treffen 2027.",
@@ -5303,18 +5318,6 @@
           "quelle": "Reuters",
           "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/29/deaths-in-bangladesh-from-unrest-over-hasina-rise-to-17-ex-cricket-captain-held",
           "zeit": "29.12., 16:06",
-          "medien": [
-            "Reuters",
-            "Internazionale"
-          ]
-        },
-        {
-          "tag": "Mosambik",
-          "titel": "Mindestens 34 Tote bei Angriff auf eine Kirche im Norden Mosambiks",
-          "warum": "Der Überfall in der Provinz Niassa geschah schon am 20. Dezember, die Zahl nennt das Hilfswerk Kirche in Not. Laut einer Sicherheitsquelle bekennt sich der Islamische Staat, bestätigt ist das nicht.",
-          "quelle": "Reuters",
-          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/29/gunmen-kill-at-least-34-people-in-mozambique-church-attack-catholic-charity-says",
-          "zeit": "29.12., 11:30",
           "medien": [
             "Reuters",
             "Internazionale"
@@ -5648,6 +5651,17 @@
       "lage": "Karlsruhe stärkt den Rechtsschutz im Asylverfahren am Flughafen. In Kalifornien gilt ab morgen ein strenges Jugendschutzgesetz für soziale Medien, ein Eilantrag von Google, Meta und TikTok scheiterte. In der EU tritt das volle Verbot für russisches LNG in Kraft.",
       "meldungen": [
         {
+          "tag": "Bundesgericht",
+          "titel": "US-Gericht kippt die Zulassung von Dauer-Derivaten auf Aktien, Dämpfer für Coinbase und Kalshi",
+          "warum": "Die Aufsicht CFTC hatte die Papiere ohne festes Laufzeitende erst im November erlaubt. Laut Richterin Schofield stufte sie sie rechtswidrig ein. Die Behörde muss das Urteil binnen sieben Tagen umsetzen.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/boerse-inside/derivate-us-gericht-blockiert-produkte-daempfer-fuer-coinbase-co/100280933.html",
+          "zeit": "29.12., 21:51",
+          "medien": [
+            "Handelsblatt"
+          ]
+        },
+        {
           "tag": "Supreme Court",
           "titel": "Trump-Regierung ruft den Supreme Court an: Streit um über 4 Mrd. $ für die Obdachlosenhilfe",
           "warum": "Eine Bundesrichterin hatte im November neue Vergabekriterien des Wohnungsbauministeriums gekippt. Die Regierung will die Anordnung aussetzen lassen; zuständig ist zunächst Richterin Jackson.",
@@ -5742,25 +5756,24 @@
             "Fox News",
             "Washington Times"
           ]
-        },
-        {
-          "tag": "Kommission",
-          "titel": "EU und Großbritannien wenden 10-%-Zölle auf E-Autos vorerst ab – flexiblere Batterieregeln bis Ende 2029",
-          "warum": "Ab Januar müssten sonst 55 % des Fahrzeugwerts aus der EU oder Großbritannien stammen; das Königreich nimmt 35 % der E-Auto-Exporte aus der EU ab – eine Entlastung für VW, BMW und Mercedes.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/brexit-folge-eu-und-grossbritannien-wenden-zoelle-auf-e-autos-vorerst-ab/100279555.html",
-          "zeit": "21.12., 17:42",
-          "medien": [
-            "Handelsblatt",
-            "dpa",
-            "t-online"
-          ]
         }
       ]
     },
     "konflikte": {
       "lage": "In der Ukraine gilt seit Mittwochabend eine Waffenruhe für 48 Stunden. Am Golf wächst dagegen die Gefahr: Trump erwägt neue große Angriffe auf Iran, und die Houthis feuern auf Riad. Im Libanon endet heute das Mandat der UN-Truppe.",
       "meldungen": [
+        {
+          "tag": "Jemen",
+          "titel": "Houthis melden Angriffe auf saudische Energieanlagen und fordern die Räumung von sieben Häfen am Roten Meer",
+          "warum": "Genannt werden Anlagen in Nadschran und Dschasan, eine Aramco-Pumpstation östlich von Yanbu und der Flughafen Abha. Saudi-Arabien bestätigt das nicht. Schiffen, die etwa Dschidda oder Yanbu nicht meiden, drohen die Houthis mit Beschuss.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+          "zeit": "30.12.",
+          "medien": [
+            "Al Jazeera",
+            "Reuters"
+          ]
+        },
         {
           "tag": "Hormus",
           "titel": "Katarischer LNG-Tanker „Bu Samra“ in der Straße von Hormus getroffen",
@@ -5846,18 +5859,6 @@
             "Al Arabiya",
             "AFP",
             "Arab News"
-          ]
-        },
-        {
-          "tag": "Jemen",
-          "titel": "Saudi-geführte Koalition fängt zwei Drohnen und zwei Marschflugkörper der Houthis ab und droht mit Reaktion",
-          "warum": "Koalitionssprecher al-Maliki kündigt ein Vorgehen gegen die „Quellen der Bedrohung“ an. Treffer auf die Energieanlagen hat Riad weiter nicht bestätigt. Die Arabische Liga schlägt eine Waffenruhe zum Ramadan ab 8. Februar vor.",
-          "quelle": "Gulf News",
-          "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
-          "zeit": "30.12.",
-          "medien": [
-            "Gulf News",
-            "dpa"
           ]
         }
       ]
@@ -5970,6 +5971,18 @@
       "meldungen": [
         {
           "tag": "Luftkrieg",
+          "titel": "Vor der Waffenruhe: Russische Angriffe nehmen sieben von zehn Kiewer Bezirken den Strom",
+          "warum": "Selenskyj sagt, Teile des Energiesystems müssten fast vollständig neu gebaut werden. Zusätzliche Trupps reparieren während der Feuerpause rund um die Uhr. Für den 7. Januar ist ein weiterer Austausch von je 500 Gefangenen vorgesehen.",
+          "quelle": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94256",
+          "zeit": "30.12., 22:15",
+          "medien": [
+            "Kyiv Post",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "tag": "Luftkrieg",
           "titel": "Zahl der Toten nach ukrainischem Angriff auf das russische Lgow steigt auf 21",
           "warum": "Rund 40 Menschen wurden laut russischen Behörden verletzt, unter den Toten sind ein vierjähriges Mädchen, seine Mutter und mehrere Polizisten. Am 2. Januar gilt in der Region Kursk ein Trauertag.",
           "quelle": "The Moscow Times",
@@ -6051,18 +6064,6 @@
           "medien": [
             "ISW",
             "Mezha"
-          ]
-        },
-        {
-          "tag": "UA-Gegenangriff",
-          "titel": "Operation „Vivaldi“: Ukraine meldet weitere 100 km² im Donbass zurückerobert, insgesamt rund 400 km²",
-          "warum": "Ein russischer Brückenkopf zwischen Schwarzem Scherebez und Nitrius sei beseitigt, der Weg nach Slowjansk und Kramatorsk damit versperrt; unabhängig geprüft sind die Angaben nicht.",
-          "quelle": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-retakes-another-100-square-kilometers-in-donbas-eliminates-over-5-000-russian-troops-in-operation-vivaldi-military-says/",
-          "zeit": "21.12., 11:28",
-          "medien": [
-            "Kyiv Independent",
-            "Tagesspiegel"
           ]
         }
       ]
@@ -6287,15 +6288,15 @@
       ]
     },
     "konfliktmarkt": {
-      "lage": "Öl steigt um mehr als 5 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt. Am Mittwoch hatten hohe US-Lagerbestände den Preis noch gedrückt. Gold gewinnt gut 1 % auf rund 3.570 $.",
+      "lage": "Öl steigt um mehr als 6 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt. Am Mittwoch hatten hohe US-Lagerbestände den Preis noch gedrückt. Gold gewinnt gut 1 % auf rund 3.570 $.",
       "meldungen": [
         {
           "tag": "Öl",
-          "titel": "Öl steigt um mehr als 5 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt",
-          "warum": "Brent kostet rund 89 $, WTI rund 81 $. Der Preissprung drückt Aktien und Anleihen: Die zehnjährige US-Rendite steigt auf rund 5,15 %. Für Öl wird 2026 das beste Jahr seit 2021.",
+          "titel": "Öl steigt um mehr als 6 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt",
+          "warum": "Brent kostet rund 90 $, WTI rund 81 $. Der Preissprung drückt Aktien und Anleihen: Die zehnjährige US-Rendite steigt auf 5,18 %. Für Öl wird 2026 das beste Jahr seit 2021.",
           "quelle": "Bloomberg",
-          "url": "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
-          "zeit": "31.12., 11:07",
+          "url": "https://www.swissinfo.ch/eng/stocks-and-bonds-extend-losses-as-oil-prices-surge:-markets-wrap/92616744",
+          "zeit": "31.12., 16:55",
           "medien": [
             "Bloomberg",
             "Reuters",
@@ -6490,15 +6491,15 @@
       ]
     },
     "energie_oel": {
-      "lage": "Brent schloss am Mittwoch bei 87,03 $ und WTI bei 76,36 $, am Donnerstag ziehen beide um mehr als 5 % an. Grund ist ein Bericht über mögliche neue US-Angriffe auf Iran. Auf Jahressicht steht Brent rund 43 % im Plus.",
+      "lage": "Brent schloss am Mittwoch bei 87,03 $ und WTI bei 76,36 $, am Donnerstag ziehen beide um mehr als 6 % an. Grund ist ein Bericht über mögliche neue US-Angriffe auf Iran. Auf Jahressicht steht Brent rund 43 % im Plus.",
       "meldungen": [
         {
           "tag": "Öl",
-          "titel": "Öl steigt um mehr als 5 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt",
-          "warum": "Brent kostet rund 89 $, WTI rund 81 $. Der Preissprung drückt Aktien und Anleihen: Die zehnjährige US-Rendite steigt auf rund 5,15 %. Für Öl wird 2026 das beste Jahr seit 2021.",
+          "titel": "Öl steigt um mehr als 6 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt",
+          "warum": "Brent kostet rund 90 $, WTI rund 81 $. Der Preissprung drückt Aktien und Anleihen: Die zehnjährige US-Rendite steigt auf 5,18 %. Für Öl wird 2026 das beste Jahr seit 2021.",
           "quelle": "Bloomberg",
-          "url": "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
-          "zeit": "31.12., 11:07",
+          "url": "https://www.swissinfo.ch/eng/stocks-and-bonds-extend-losses-as-oil-prices-surge:-markets-wrap/92616744",
+          "zeit": "31.12., 16:55",
           "medien": [
             "Bloomberg",
             "Reuters",
@@ -7100,7 +7101,7 @@
       ]
     },
     "energie_news": {
-      "lage": "Morgen greifen das EU-Verbot für russisches LNG und die Stromsteuersenkung, der Tankrabatt endet heute. Öl steigt um mehr als 5 %, weil Trump neue Angriffe auf Iran erwägt. In der Ukraine laufen während der Waffenruhe Reparaturen am Stromnetz.",
+      "lage": "Morgen greifen das EU-Verbot für russisches LNG und die Stromsteuersenkung, der Tankrabatt endet heute. Öl steigt um mehr als 6 %, weil Trump neue Angriffe auf Iran erwägt. In der Ukraine laufen während der Waffenruhe Reparaturen am Stromnetz.",
       "meldungen": [
         {
           "tag": "Öl",
@@ -7510,7 +7511,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 31.12., 15:06 Uhr",
+    "stand": "Stand 31.12., 18:07 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7726,7 +7727,7 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Seit Mittwoch, 22:01 Uhr, gilt die zweite der drei 48-stündigen Waffenruhen, sie hält weitgehend. Russland meldet 420 ukrainische Verstöße, bestätigt aber weniger Beschuss. Heute kamen noch einmal je 350 Gefangene frei. Trump und Putin telefonierten 40 Minuten, neue Gespräche in Abu Dhabi sind im Januar möglich. Kurz vor der Pause starben im russischen Lgow laut dem Gouverneur 21 Menschen, in Kiew fiel in sieben von zehn Bezirken der Strom aus.",
+        "lage": "Seit Mittwoch, 22:01 Uhr, gilt die zweite der drei 48-stündigen Waffenruhen, sie hält weitgehend. Russland meldet 420 ukrainische Verstöße, bestätigt aber weniger Beschuss. Heute kamen noch einmal je 350 Gefangene frei. Putin dankte in seiner Neujahrsansprache für die „landesweite Unterstützung“ des Krieges. Trump und Putin telefonierten 40 Minuten, neue Gespräche in Abu Dhabi sind im Januar möglich. Kurz vor der Pause starben im russischen Lgow laut dem Gouverneur 21 Menschen, in Kiew fiel in sieben von zehn Bezirken der Strom aus.",
         "meldungen": [
           {
             "tag": "Ukraine",
@@ -7738,6 +7739,19 @@
             "medien": [
               "AFP",
               "ORF"
+            ]
+          },
+          {
+            "tag": "Russland",
+            "titel": "Putin dankt in der Neujahrsansprache für „landesweite Unterstützung“ des Krieges",
+            "warum": "„Gemeinsam werden wir siegen“, sagte er mitten in der Waffenruhe. Das klingt nicht nach baldigen Zugeständnissen.",
+            "quelle": "The Moscow Times",
+            "url": "https://www.themoscowtimes.com/2026/12/31/in-new-years-address-putin-thanks-russians-for-nationwide-support-of-war-a812649",
+            "zeit": "31.12., 14:04",
+            "medien": [
+              "The Moscow Times",
+              "Meduza",
+              "TVP World"
             ]
           },
           {
@@ -7780,18 +7794,6 @@
               "TASS",
               "AP"
             ]
-          },
-          {
-            "tag": "Luftkrieg",
-            "titel": "Vor der Waffenruhe: Russische Angriffe nehmen sieben von zehn Kiewer Bezirken den Strom",
-            "warum": "Selenskyj sagt, Teile des Energiesystems müssten fast vollständig neu gebaut werden. Zusätzliche Trupps reparieren während der Feuerpause rund um die Uhr. Für den 7. Januar ist ein weiterer Austausch von je 500 Gefangenen vorgesehen.",
-            "quelle": "Kyiv Post",
-            "url": "https://www.kyivpost.com/post/94256",
-            "zeit": "30.12., 22:15",
-            "medien": [
-              "Kyiv Post",
-              "Al Jazeera"
-            ]
           }
         ]
       },
@@ -7801,7 +7803,7 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Trump erwägt laut New York Times ernsthaft neue große Angriffe auf Iran, Israels Militär ist in hoher Alarmbereitschaft. Eine Entscheidung gibt es nicht, seine Berater sind uneins. Außenminister Araghtschi sagt, Iran sei „bereit für Krieg“. Irans Armee meldet 13 Schiffe, die in zwei Nächten bei Hormus auf Minen gelaufen seien, unabhängig bestätigt ist das nicht. Der Schiffsverkehr liegt rund 80 % unter dem Niveau vor dem Krieg.",
+        "lage": "Trump erwägt laut New York Times ernsthaft neue große Angriffe auf Iran, Israels Militär ist in hoher Alarmbereitschaft. Eine Entscheidung gibt es nicht, seine Berater sind uneins. Laut CNN geht es auch um die Anlage Pickaxe Mountain, wo Israel angereichertes Uran vermutet. Außenminister Araghtschi sagt, Iran sei „bereit für Krieg“. Irans Armee meldet 13 Schiffe, die in zwei Nächten bei Hormus auf Minen gelaufen seien, unabhängig bestätigt ist das nicht. Der Schiffsverkehr liegt rund 80 % unter dem Niveau vor dem Krieg.",
         "meldungen": [
           {
             "tag": "Iran",
@@ -7951,8 +7953,21 @@
         "name": "Jemen: Houthis gegen Saudi-Arabien",
         "stufe": 3,
         "seit": "Juli 2026 (Ende der Waffenruhe)",
-        "lage": "Die Houthis feuerten in der Nacht eine ballistische Rakete auf Riad, die saudische Luftabwehr fing sie ab. Zuvor hatten sie zur Räumung eines Hochhauses in der Hauptstadt aufgerufen. In Taiz traf eine Rakete ein Wohnviertel und tötete mindestens einen Menschen und verletzte mehr als 50, die Regierungstruppen führen dort eine Offensive. Ein weiteres Geschoss schlug laut der saudischen Koalition in Dschasan ein. Sieben saudische Häfen am Roten Meer bleiben bedroht.",
+        "lage": "Die saudische Koalition wirft den Houthis vor, Treibminen im südlichen Roten Meer zu legen, 26 seien schon geräumt. In der Nacht fing die Luftabwehr eine ballistische Rakete auf Riad ab. In Taiz starben laut einem Parteienbündnis zwei Menschen, mindestens 47 wurden verletzt; die Houthis bestreiten den Beschuss. Sieben saudische Häfen am Roten Meer bleiben bedroht.",
         "meldungen": [
+          {
+            "tag": "Rotes Meer",
+            "titel": "Saudische Koalition: Houthis legen Treibminen im südlichen Roten Meer, 26 schon geräumt",
+            "warum": "Die Minen lagen laut Koalition auf internationalen Schifffahrtsrouten. Saudi-Arabien führt sein Öl über das Rote Meer aus, um Hormus zu umgehen. Damit sind beide Wege bedroht.",
+            "quelle": "Reuters",
+            "url": "https://www.jpost.com/middle-east/article-919967",
+            "zeit": "31.12., 15:13",
+            "medien": [
+              "Reuters",
+              "Arab News",
+              "The National"
+            ]
+          },
           {
             "tag": "Saudi-Arabien",
             "titel": "Houthis feuern ballistische Rakete auf Riad, die Luftabwehr fängt sie ab",
@@ -7968,12 +7983,13 @@
           },
           {
             "tag": "Jemen",
-            "titel": "Rakete der Houthis trifft Wohnviertel in Taiz: mehr als 40 Verletzte, auch Tote gemeldet",
-            "warum": "Eine genaue Zahl der Toten nannte die Armee nicht. Die Regierungstruppen führen eine Offensive und melden mehr als 1.300 Angriffe auf Houthi-Stellungen; unabhängig geprüft ist das nicht.",
-            "quelle": "Arab News",
-            "url": "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278",
-            "zeit": "30.12., 14:08",
+            "titel": "Zwei Tote und mindestens 47 Verletzte in Taiz: Jemens Parteien fordern den UN-Sicherheitsrat zum Handeln auf",
+            "warum": "Sie sprechen von einem Kriegsverbrechen und verlangen ein strengeres Waffenembargo gegen die Houthis. Deren Militärsprecher bestreitet, Geschosse auf Taiz gefeuert zu haben.",
+            "quelle": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz",
+            "zeit": "31.12., 13:59",
             "medien": [
+              "Al Jazeera",
               "Arab News"
             ]
           },
@@ -8000,18 +8016,6 @@
               "Reuters",
               "Xinhua",
               "Khaleej Times"
-            ]
-          },
-          {
-            "tag": "Jemen",
-            "titel": "Houthis melden Angriffe auf saudische Energieanlagen und fordern die Räumung von sieben Häfen am Roten Meer",
-            "warum": "Genannt werden Anlagen in Nadschran und Dschasan, eine Aramco-Pumpstation östlich von Yanbu und der Flughafen Abha. Saudi-Arabien bestätigt das nicht. Schiffen, die etwa Dschidda oder Yanbu nicht meiden, drohen die Houthis mit Beschuss.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
-            "zeit": "30.12.",
-            "medien": [
-              "Al Jazeera",
-              "Reuters"
             ]
           }
         ]
@@ -8453,7 +8457,7 @@
       }
     ],
     "markt": {
-      "lage": "Öl steigt um mehr als 5 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt: Brent kostet rund 89 $, WTI rund 81 $. Gold verteuert sich um knapp 1 % auf rund 3.550 $, TTF-Gas um knapp 4 % auf rund 66 €/MWh.",
+      "lage": "Öl steigt um mehr als 6 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt: Brent kostet rund 90 $, WTI rund 81 $. Gold verteuert sich um rund 1,5 % auf rund 3.575 $, TTF-Gas um knapp 4 % auf rund 66 €/MWh.",
       "routen": [
         {
           "route": "Straße von Hormus",
@@ -8461,7 +8465,7 @@
         },
         {
           "route": "Rotes Meer / Bab al-Mandab",
-          "status": "Houthis drohen Schiffen in sieben saudischen Häfen (u. a. Dschidda, Yanbu); Tanker im Hafen Dschasan getroffen (30.12.)"
+          "status": "26 Treibminen der Houthis im Süden geräumt (Koalition, 31.12.); Drohungen gegen sieben saudische Häfen (u. a. Dschidda, Yanbu)"
         },
         {
           "route": "Suezkanal",
@@ -8574,19 +8578,19 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, IOM, libanesisches Gesundheitsministerium, Houthi-Behörden laut Reuters, UN-Angaben zu Kuba laut Al Jazeera; UN News 7. und 17.12.; Dabanga (Sudan, 21.12.); Al Jazeera (Sudan, 29. und 30.12.); Kyiv Post (30.12.); Arab News (31.12.); Stand 31.12.2026"
   },
   "briefing": {
-    "stand": "31.12., 15:06 Uhr",
+    "stand": "31.12., 18:07 Uhr",
     "saetze": [
       {
         "tag": "Golf",
-        "text": "Trump erwägt ernsthaft neue große Angriffe auf Iran, entschieden ist nichts. Teheran sagt, es sei „bereit für Krieg“, und meldet 13 Schiffe, die in zwei Nächten bei Hormus auf Minen gelaufen seien. Bestätigt ist das nicht. Brent steigt um mehr als 5 % auf rund 89 $.",
+        "text": "Trump erwägt ernsthaft neue große Angriffe auf Iran, entschieden ist nichts. Teheran ist nach eigenen Worten „bereit für Krieg“. Zugleich sollen die Houthis Minen im südlichen Roten Meer legen, 26 wurden laut der saudischen Koalition geräumt. Brent steigt um mehr als 6 % auf rund 90 $.",
         "quelle": "Reuters",
-        "url": "https://www.arabnews.pk/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3011559"
+        "url": "https://www.jpost.com/middle-east/article-919967"
       },
       {
-        "tag": "Zinsen",
-        "text": "Die Fed bleibt streng: Fast alle Mitglieder halten weitere Zinserhöhungen für angemessen, Händler sehen 85 % für den 27. Januar. Dazu passt der stabile Arbeitsmarkt, mit nur 188.000 Erstanträgen auf Arbeitslosenhilfe. Dem S&P 500 droht heute der vierte Verlusttag in Folge, die US-Rendite für 10 Jahre liegt bei rund 5,15 %.",
-        "quelle": "Reuters",
-        "url": "https://whbl.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/"
+        "tag": "Märkte",
+        "text": "Der S&P 500 fällt am letzten Handelstag um rund 1 %, es ist der vierte Verlusttag in Folge. Teures Öl treibt die US-Rendite für 10 Jahre auf 5,18 %. Für den 27. Januar sehen Händler 85 % Chance auf eine weitere Zinserhöhung der Fed. New York schließt um 22 Uhr.",
+        "quelle": "Bloomberg",
+        "url": "https://www.swissinfo.ch/eng/stocks-and-bonds-extend-losses-as-oil-prices-surge:-markets-wrap/92616744"
       },
       {
         "tag": "Handel",
@@ -8596,9 +8600,9 @@
       },
       {
         "tag": "Ukraine",
-        "text": "Die Neujahrs-Waffenruhe hält weitgehend: Russland wirft der Ukraine 420 Verstöße vor, meldet aber selbst weniger Beschuss. Heute kamen noch einmal je 350 Gefangene frei. Neue Gespräche in Abu Dhabi sind im Januar möglich, Moskau lehnt eine längere Feuerpause aber ab.",
-        "quelle": "AFP",
-        "url": "https://de.nachrichten.yahoo.com/russland-wirft-ukraine-verst%C3%B6%C3%9Fe-gegen-104429126.html"
+        "text": "Die Neujahrs-Waffenruhe hält weitgehend, heute kamen noch einmal je 350 Gefangene frei. Putin dankt in seiner Neujahrsansprache aber für die „landesweite Unterstützung“ des Krieges und verspricht den Sieg. Neue Gespräche in Abu Dhabi sind im Januar möglich.",
+        "quelle": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2026/12/31/in-new-years-address-putin-thanks-russians-for-nationwide-support-of-war-a812649"
       },
       {
         "tag": "Deutschland",
@@ -8609,14 +8613,14 @@
     ],
     "details": [
       {
-        "tag": "Zinsen",
-        "titel": "Strenges Fed-Protokoll drückt die Wall Street, heute ist letzter Handelstag",
-        "text": "Reuters bestätigt den strengen Ton des Fed-Protokolls vom Mittwochabend. Fast alle Mitglieder halten weitere Zinserhöhungen für angemessen, wenn die Wirtschaft wie erwartet läuft. Einige wenige wären auch zu Schritten von mehr als 0,25 Punkten bereit. Die meisten finden, dass der Rückgang der Inflation ins Stocken geraten ist; die Kernrate PCE lag im November bei 3,4 %, das Ziel sind 2 %. Marktpreise zeigen 85 % für eine Erhöhung am 27. Januar, einen weiteren Schritt erwarten Händler im März oder April.\n\nDer S&P 500 verlor 0,8 % auf 7.331 Punkte, es war der dritte Verlusttag in Folge. Der Dow gab 1 % nach. Laut Handelsblatt belasteten neben der Fed auch die Debatte über KI-Regeln und Kuba. Nvidia fiel um 2,5 %, Meta um 2,3 %, dagegen stiegen Aktien von IT-Sicherheitsfirmen. Für 2026 steht im S&P 500 noch ein Plus von gut 7 %, im Dax sind es 8,6 %.\n\nVor Handelsbeginn gaben die Terminkontrakte auf den S&P 500 um rund 0,5 % nach, es wäre der vierte Verlusttag in Folge. Die Rendite zehnjähriger US-Anleihen steigt mit dem Ölpreis auf rund 5,15 %. Der Stoxx Europe 600 verliert 0,2 %. New York handelt regulär, Frankfurt, Tokio und Seoul haben geschlossen, London und Paris schließen früher. In der Vorwoche stellten 188.000 Menschen in den USA einen Erstantrag auf Arbeitslosenhilfe, erwartet waren 190.000, davor waren es 182.000. Wer schon Hilfe bezieht, zählt zu 1,637 Mio., so wenige waren es zuletzt Anfang 2023. Es gibt also kaum Entlassungen, das stützt die strenge Linie der Fed. Wegen der dünnen Umsätze können Kurse heute stärker schwanken als sonst. Wichtig wird die nächste Woche: Am 5. Januar kommt die deutsche Inflation, am 6. die des Euroraums und am 8. der US-Arbeitsmarktbericht. Im November waren in den USA 6.000 Stellen verloren gegangen, das passt schlecht zu weiteren Zinserhöhungen.",
+        "tag": "Märkte",
+        "titel": "Wall Street verliert den vierten Tag in Folge, Öl und Fed belasten",
+        "text": "Reuters bestätigt den strengen Ton des Fed-Protokolls vom Mittwochabend. Fast alle Mitglieder halten weitere Zinserhöhungen für angemessen, wenn die Wirtschaft wie erwartet läuft. Einige wenige wären auch zu Schritten von mehr als 0,25 Punkten bereit. Die meisten finden, dass der Rückgang der Inflation ins Stocken geraten ist; die Kernrate PCE lag im November bei 3,4 %, das Ziel sind 2 %. Marktpreise zeigen 85 % für eine Erhöhung am 27. Januar, einen weiteren Schritt erwarten Händler im März oder April.\n\nDer S&P 500 lag kurz vor 17 Uhr rund 1 % im Minus, der Dow 0,9 %. Es ist der vierte Verlusttag in Folge. Am Mittwoch hatte der S&P 500 schon 0,8 % auf 7.331 Punkte verloren. Auch die Aktie des KI-Entwicklers Anthropic fiel im frühen Handel, um rund 6 %. Für 2026 steht im S&P 500 noch ein Plus von rund 7 %. Europa schnitt besser ab: Der Stoxx Europe 600 gewann im Jahr fast 12 %, der FTSE 100 gut 10 % und der Dax 8,6 %. Die Bergbaukonzerne Glencore und Antofagasta stiegen heute wegen des US-Kupferzolls um rund 6 %.\n\nDie Rendite zehnjähriger US-Anleihen steigt mit dem Ölpreis auf 5,18 %, das sind 0,1 Punkte mehr als am Vortag. New York handelt bis 22 Uhr, am 1. Januar ruht der Handel. In der Vorwoche stellten 188.000 Menschen in den USA einen Erstantrag auf Arbeitslosenhilfe, erwartet waren 190.000, davor waren es 182.000. Wer schon Hilfe bezieht, zählt zu 1,637 Mio., so wenige waren es zuletzt Anfang 2023. Es gibt also kaum Entlassungen, das stützt die strenge Linie der Fed. Wegen der dünnen Umsätze können Kurse heute stärker schwanken als sonst. Wichtig wird die nächste Woche: Am 5. Januar kommt die deutsche Inflation, am 6. die des Euroraums und am 8. der US-Arbeitsmarktbericht. Im November waren in den USA 6.000 Stellen verloren gegangen, das passt schlecht zu weiteren Zinserhöhungen.",
         "wirkung": [
           {
             "markt": "US-Renditen 10 J.",
             "richtung": "unsicher",
-            "warum": "Die Aussicht auf weitere Erhöhungen stützt die Renditen, mit rund 5,15 % ist viel davon eingepreist. Ein schwacher Arbeitsmarktbericht am 8. Januar würde sie drücken."
+            "warum": "Die Aussicht auf weitere Erhöhungen stützt die Renditen, mit 5,18 % ist viel davon eingepreist. Ein schwacher Arbeitsmarktbericht am 8. Januar würde sie drücken."
           },
           {
             "markt": "US-Dollar",
@@ -8626,7 +8630,7 @@
           {
             "markt": "S&P 500",
             "richtung": "unsicher",
-            "warum": "Drei Verlusttage und eine strenge Fed belasten. Bei dünnem Handel am letzten Tag des Jahres sind Ausschläge in beide Richtungen möglich."
+            "warum": "Vier Verlusttage und eine strenge Fed belasten. Bei dünnem Handel am letzten Tag des Jahres sind Ausschläge in beide Richtungen möglich."
           },
           {
             "markt": "DAX",
@@ -8634,39 +8638,39 @@
             "warum": "Der Handel ruht bis 4. Januar. Bleibt die Wall Street schwach, dürfte der Dax tiefer ins neue Jahr starten."
           }
         ],
-        "quelle": "Reuters",
-        "url": "https://whbl.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/",
-        "zeit": "30.12."
+        "quelle": "Bloomberg",
+        "url": "https://www.swissinfo.ch/eng/stocks-and-bonds-extend-losses-as-oil-prices-surge:-markets-wrap/92616744",
+        "zeit": "31.12., 16:55"
       },
       {
         "tag": "Golf",
-        "titel": "Trump erwägt neue große Angriffe auf Iran, Öl steigt um mehr als 5 %",
-        "text": "Laut New York Times erwägt Trump ernsthaft neue große Angriffe auf Iran. Israels Militär ist in hoher Alarmbereitschaft. Entschieden ist nichts, und seine Regierung ist uneins: Laut Wall Street Journal wollen einige Beamte nur defensive Schläge und die Seeblockade fortsetzen. Finanzminister Bessent warnt vor höheren Energiepreisen, Vizepräsident Vance vor den politischen Risiken. Am Mittwoch berieten die Sicherheitsberater in Mar-a-Lago. Irans Außenminister Araghtschi warnt, das Land sei „bereit für Krieg, besser vorbereitet als je zuvor“. Ein US-Angebot für neue Gespräche vom Dezember lehnte Teheran ab, weil es Sanktionen und Blockade nicht anspreche. Katar und Pakistan vermitteln.\n\nIrans Armee meldet, in zwei Nächten seien 13 Schiffe östlich der Straße von Hormus auf Minen gelaufen, sieben davon in der Nacht zu Donnerstag. Reuters konnte das nicht bestätigen. Fachleute vermuten, dass Iran die Schiffe selbst mit Drohnen und Raketen angreift. Das US-Militär hatte ähnliche Angaben der Revolutionsgarden in diesem Monat bestritten.\n\nZugleich rückt der Krieg im Jemen wieder an die saudische Hauptstadt heran. Die Houthis feuerten eine ballistische Rakete auf Riad, die Luftabwehr fing sie ab. In Taiz starb durch eine Rakete mindestens ein Mensch, mehr als 50 wurden verletzt. Die Houthis bedrohen außerdem Schiffe in sieben saudischen Häfen am Roten Meer. Das ist heikel, weil Saudi-Arabien dort die Straße von Hormus umgehen kann. Durch diese fahren rund 80 % weniger Schiffe als vor dem Krieg.\n\nBrent kostet am Nachmittag rund 89 $, das sind mehr als 5 % mehr als am Vortag, WTI rund 81 $. Am Mittwoch war Öl noch gefallen, weil die US-Rohölvorräte um 5 Mio. Barrel stiegen. Für 2027 erwarten Analysten einen Überschuss. Brent liegt für 2026 rund 46 % im Plus, das wäre der größte Jahresgewinn seit 2021.",
+        "titel": "Trump erwägt neue Angriffe auf Iran, Minen auch im Roten Meer: Öl steigt um mehr als 6 %",
+        "text": "Laut New York Times erwägt Trump ernsthaft neue große Angriffe auf Iran. Israels Militär ist in hoher Alarmbereitschaft. Entschieden ist nichts, und seine Regierung ist uneins: Laut Wall Street Journal wollen einige Beamte nur defensive Schläge und die Seeblockade fortsetzen. Finanzminister Bessent warnt vor höheren Energiepreisen, Vizepräsident Vance vor den politischen Risiken. Am Mittwoch berieten die Sicherheitsberater in Mar-a-Lago. Laut CNN denkt Trump auch an einen Schlag gegen die Anlage Pickaxe Mountain, wo Israel angereichertes Uran vermutet. Irans Außenminister Araghtschi warnt, das Land sei „bereit für Krieg, besser vorbereitet als je zuvor“. Ein US-Angebot für neue Gespräche vom Dezember lehnte Teheran ab, weil es Sanktionen und Blockade nicht anspreche. Katar und Pakistan vermitteln.\n\nIrans Armee meldet, in zwei Nächten seien 13 Schiffe östlich der Straße von Hormus auf Minen gelaufen, sieben davon in der Nacht zu Donnerstag. Reuters konnte das nicht bestätigen. Fachleute vermuten, dass Iran die Schiffe selbst mit Drohnen und Raketen angreift. Das US-Militär hatte ähnliche Angaben der Revolutionsgarden in diesem Monat bestritten.\n\nZugleich wird das Rote Meer gefährlicher. Die saudische Koalition wirft den Houthis vor, im Süden Treibminen auf Schifffahrtsrouten zu legen, 26 seien schon geräumt. Das ist heikel, weil Saudi-Arabien über das Rote Meer die Straße von Hormus umgeht. Durch diese fahren rund 80 % weniger Schiffe als vor dem Krieg. Die Houthis bedrohen außerdem Schiffe in sieben saudischen Häfen und feuerten eine ballistische Rakete auf Riad, die abgefangen wurde. In Taiz starben laut einem Parteienbündnis zwei Menschen, mindestens 47 wurden verletzt.\n\nBrent kostet am späten Nachmittag rund 90 $, das sind mehr als 6 % mehr als am Vortag, WTI rund 81 $. Am Mittwoch war Öl noch gefallen, weil die US-Rohölvorräte um 5 Mio. Barrel stiegen. Für 2027 erwarten Analysten einen Überschuss. Brent liegt für 2026 rund 46 % im Plus, das wäre der größte Jahresgewinn seit 2021.",
         "wirkung": [
           {
             "markt": "Brent",
             "richtung": "unsicher",
-            "warum": "Greift Trump an oder trifft es saudische Häfen: deutlicher Anstieg. Bleibt es bei Drohungen, drücken volle US-Lager und der erwartete Überschuss 2027."
+            "warum": "Greift Trump an oder trifft es die Schifffahrt im Roten Meer: deutlicher Anstieg. Bleibt es bei Drohungen, drücken volle US-Lager und der erwartete Überschuss 2027."
           },
           {
             "markt": "Gold",
             "richtung": "steigt",
-            "warum": "Anleger suchen vor möglichen Angriffen Sicherheit, am Vormittag steht ein Plus von knapp 1 %. Steigende Renditen bremsen den Anstieg."
+            "warum": "Anleger suchen vor möglichen Angriffen Sicherheit, heute steht ein Plus von rund 1,5 %. Steigende Renditen bremsen den Anstieg."
           },
           {
             "markt": "Tankerfracht & Versicherung",
             "richtung": "steigt",
-            "warum": "Minen bei Hormus und die Drohungen gegen saudische Häfen sprechen für höhere Prämien."
+            "warum": "Minen bei Hormus und nun auch im südlichen Roten Meer sprechen für höhere Prämien."
           },
           {
             "markt": "Airlines (Lufthansa)",
             "richtung": "unsicher",
-            "warum": "Steigt Öl weiter, wird Kerosin teurer. Brent nähert sich der Marke von 90 $; fällt der Preis wieder, hält sich die Belastung in Grenzen."
+            "warum": "Steigt Öl weiter, wird Kerosin teurer. Brent kostet schon rund 90 $; fällt der Preis wieder, hält sich die Belastung in Grenzen."
           }
         ],
         "quelle": "Bloomberg",
-        "url": "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
-        "zeit": "31.12., 11:07"
+        "url": "https://www.swissinfo.ch/eng/stocks-and-bonds-extend-losses-as-oil-prices-surge:-markets-wrap/92616744",
+        "zeit": "31.12., 16:55"
       },
       {
         "tag": "Handel",
@@ -8701,7 +8705,7 @@
       {
         "tag": "Ukraine",
         "titel": "Die Waffenruhe hält offenbar, je 350 Gefangene kommen frei",
-        "text": "Seit Mittwoch, 22:01 Uhr, schweigen in der Ukraine offiziell die Waffen, die Pause gilt für 48 Stunden und auch im Schwarzen Meer. In der Nacht gab es laut RFE/RL weder Luftalarm noch gemeldete Gefechte. Russland wirft der Ukraine 420 Verstöße mit Artillerie und Drohnen vor, sagt aber selbst, dass an der ganzen Front weniger geschossen wird. Heute kamen noch einmal je 350 Gefangene frei, beide Seiten bestätigen das. Die dritte Waffenruhe folgt vom 5. bis 7. Januar, für den 7. Januar ist ein weiterer Austausch von je 500 Gefangenen vorgesehen.\n\nKurz davor eskalierte der Luftkrieg. In Kiew fiel in sieben von zehn Bezirken der Strom aus. Selenskyj sagt, Teile des Energiesystems müssten fast vollständig neu gebaut werden. Im russischen Lgow starben laut dem Gouverneur 21 Menschen durch einen ukrainischen Angriff, rund 40 wurden verletzt. An der Front rückte laut ISW auch am 29. Dezember keine Seite vor.\n\nTrump und Putin telefonierten 40 Minuten. Neue Gespräche in Abu Dhabi sind im Januar möglich, die erste Runde im November brachte keinen Durchbruch. Trump sagt, er habe das „starke Gefühl“, dass Putin den Krieg beenden wolle. Putin will laut Kreml aber keine kurze Feuerpause, sondern eine umfassende Lösung. Außenminister Lawrow macht laut ISW Moskaus Forderungen von 2021 zur Grundlage. Das spricht gegen schnelle Fortschritte.",
+        "text": "Seit Mittwoch, 22:01 Uhr, schweigen in der Ukraine offiziell die Waffen, die Pause gilt für 48 Stunden und auch im Schwarzen Meer. In der Nacht gab es laut RFE/RL weder Luftalarm noch gemeldete Gefechte. Russland wirft der Ukraine 420 Verstöße mit Artillerie und Drohnen vor, sagt aber selbst, dass an der ganzen Front weniger geschossen wird. Heute kamen noch einmal je 350 Gefangene frei, beide Seiten bestätigen das. Die dritte Waffenruhe folgt vom 5. bis 7. Januar, für den 7. Januar ist ein weiterer Austausch von je 500 Gefangenen vorgesehen.\n\nKurz davor eskalierte der Luftkrieg. In Kiew fiel in sieben von zehn Bezirken der Strom aus. Selenskyj sagt, Teile des Energiesystems müssten fast vollständig neu gebaut werden. Im russischen Lgow starben laut dem Gouverneur 21 Menschen durch einen ukrainischen Angriff, rund 40 wurden verletzt. An der Front rückte laut ISW auch am 29. Dezember keine Seite vor.\n\nTrump und Putin telefonierten 40 Minuten. Neue Gespräche in Abu Dhabi sind im Januar möglich, die erste Runde im November brachte keinen Durchbruch. Trump sagt, er habe das „starke Gefühl“, dass Putin den Krieg beenden wolle. In seiner Neujahrsansprache dankte Putin den Russen für die „landesweite Unterstützung“ des Krieges und sagte den Soldaten, man werde gemeinsam siegen. Er will laut Kreml keine kurze Feuerpause, sondern eine umfassende Lösung. Außenminister Lawrow macht laut ISW Moskaus Forderungen von 2021 zur Grundlage. Das spricht gegen schnelle Fortschritte.",
         "wirkung": [
           {
             "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
@@ -8828,9 +8832,9 @@
     ]
   },
   "energie": {
-    "stand": "31.12. 15:06",
+    "stand": "31.12. 18:07",
     "oel": {
-      "lage": "Öl steigt am Donnerstag um mehr als 5 %, Brent auf rund 89 $ und WTI auf rund 81 $: Laut New York Times erwägt Trump neue große Angriffe auf Iran, dazu meldet Teheran 13 getroffene Schiffe bei Hormus. Gebremst wird der Anstieg durch höhere US-Rohölvorräte (+5 Mio. Barrel) und den für 2027 erwarteten Überschuss.",
+      "lage": "Öl steigt am Donnerstag um mehr als 6 %, Brent auf rund 90 $ und WTI auf rund 81 $: Laut New York Times erwägt Trump neue große Angriffe auf Iran, dazu meldet Teheran 13 getroffene Schiffe bei Hormus, und im Roten Meer sollen die Houthis Minen legen. Gebremst wird der Anstieg durch höhere US-Rohölvorräte (+5 Mio. Barrel) und den für 2027 erwarteten Überschuss.",
       "foerderung": [
         {
           "land": "USA",
@@ -8940,9 +8944,9 @@
     "gas": {
       "lage": "TTF steigt am Donnerstag um knapp 4 % auf rund 66 €/MWh, weil neue US-Angriffe auf Iran möglich sind. Am Mittwoch war Gas so billig wie zuletzt im August. Mildes Wetter und viel LNG drücken den Preis, die deutschen Speicher waren zuletzt aber nur zu 45,4 % gefüllt (Vorjahr 59,1 %). Ab morgen ist russisches LNG in der EU ganz verboten.",
       "ttf": {
-        "wert": 66.46,
+        "wert": 66.23,
         "datum": "31.12.",
-        "veraenderung": 4.0
+        "veraenderung": 3.6
       },
       "speicher": {
         "eu": 54.8,
@@ -9005,7 +9009,7 @@
         {
           "route": "Bab el-Mandeb / Rotes Meer",
           "normal": "ca. 5 Mio. b/d",
-          "lage": "Q3 2026 rund 6,3 Mio. b/d (EIA); Houthis drohen Schiffen in sieben saudischen Häfen, Tanker in Dschasan getroffen (30.12.)",
+          "lage": "Q3 2026 rund 6,3 Mio. b/d (EIA); saudische Koalition meldet 26 geräumte Houthi-Minen (31.12.), sieben saudische Häfen bedroht",
           "status": "rot"
         },
         {
@@ -9127,15 +9131,28 @@
     "news": [
       {
         "tag": "Öl",
-        "titel": "Öl steigt um mehr als 5 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt",
-        "warum": "Brent kostet rund 89 $, WTI rund 81 $. Der Preissprung drückt Aktien und Anleihen: Die zehnjährige US-Rendite steigt auf rund 5,15 %. Für Öl wird 2026 das beste Jahr seit 2021.",
+        "titel": "Öl steigt um mehr als 6 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt",
+        "warum": "Brent kostet rund 90 $, WTI rund 81 $. Der Preissprung drückt Aktien und Anleihen: Die zehnjährige US-Rendite steigt auf 5,18 %. Für Öl wird 2026 das beste Jahr seit 2021.",
         "quelle": "Bloomberg",
-        "url": "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
-        "zeit": "31.12., 11:07",
+        "url": "https://www.swissinfo.ch/eng/stocks-and-bonds-extend-losses-as-oil-prices-surge:-markets-wrap/92616744",
+        "zeit": "31.12., 16:55",
         "medien": [
           "Bloomberg",
           "Reuters",
           "Euronews"
+        ]
+      },
+      {
+        "tag": "Rotes Meer",
+        "titel": "Saudische Koalition: Houthis legen Treibminen im südlichen Roten Meer, 26 schon geräumt",
+        "warum": "Die Minen lagen laut Koalition auf internationalen Schifffahrtsrouten. Saudi-Arabien führt sein Öl über das Rote Meer aus, um Hormus zu umgehen. Damit sind beide Wege bedroht.",
+        "quelle": "Reuters",
+        "url": "https://www.jpost.com/middle-east/article-919967",
+        "zeit": "31.12., 15:13",
+        "medien": [
+          "Reuters",
+          "Arab News",
+          "The National"
         ]
       },
       {
@@ -9187,18 +9204,6 @@
         "medien": [
           "Euromaidan Press",
           "Eunews"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "US-Öllager wachsen um 5 Mio. Barrel, Brent fällt auf 87,12 $",
-        "warum": "Analysten hatten laut Reuters einen Rückgang um 2,1 Mio. Barrel erwartet. Auch die Vorräte an Diesel und Heizöl stiegen stärker als gedacht. WTI kostet 76,88 $, beide Sorten verlieren rund 2,5 %.",
-        "quelle": "Reuters",
-        "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/",
-        "zeit": "30.12., 17:01",
-        "medien": [
-          "Reuters",
-          "Investing.com"
         ]
       },
       {
