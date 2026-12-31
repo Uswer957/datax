@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "31.12.2026, 12:08 Uhr",
+  "aktualisiert": "31.12.2026, 15:06 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -13,6 +13,21 @@
           "Bloomberg",
           "Reuters",
           "Euronews"
+        ]
+      },
+      {
+        "tag": "Autos",
+        "titel": "Trump unterschreibt Verbot chinesischer Autos in den USA für mindestens 15 Jahre",
+        "warum": "Einfuhr, Bau und Verkauf sind verboten, auch bestimmte Software. Das schützt Ford, GM und Toyota vor Chinas Konkurrenz. Peking protestiert, der Handelsfrieden bis Juli 2027 bleibt aber bestehen.",
+        "quelle": "AP",
+        "url": "https://www.bostonglobe.com/2026/12/31/business/trump-china-auto-ban/",
+        "zeit": "31.12., 14:23",
+        "medien": [
+          "AP",
+          "AFP",
+          "BBC",
+          "Bloomberg",
+          "CNN"
         ]
       },
       {
@@ -92,19 +107,6 @@
           "Handelsblatt",
           "Stuttgarter Nachrichten",
           "ZDFheute"
-        ]
-      },
-      {
-        "tag": "Chipindustrie",
-        "titel": "SK Hynix bestellt bei ASML Maschinen für 6,53 Mrd. €",
-        "warum": "Es ist nach dem Auftrag vom März die zweite Großbestellung des Speicherherstellers in diesem Jahr. Geliefert wird schrittweise bis Ende 2028. Das zeigt, wie stark der KI-Boom die Nachfrage nach Speicherchips treibt.",
-        "quelle": "Seoul Economic Daily",
-        "url": "https://en.sedaily.com/business/2026/12/30/sk-hynix-adds-93-trillion-won-in-duv-lithography-tools",
-        "zeit": "30.12., 09:32",
-        "medien": [
-          "Seoul Economic Daily",
-          "The Next Web",
-          "Investing.com"
         ]
       }
     ],
@@ -212,7 +214,7 @@
     ],
     "renditen_stand": "Stand 30.12., Handelsschluss (Japan 31.12., 03:25 Uhr), Quelle: CNBC, USA: US-Finanzministerium – die Seite lädt Renditen live.",
     "watchlist": {
-      "stand": "Stand 31.12., 05:17 Uhr",
+      "stand": "Stand 31.12., 15:06 Uhr",
       "maerkte": [
         {
           "markt": "USA",
@@ -244,9 +246,9 @@
               "grund": "Gewann 0,9 %. Der Konzern beantragt in Grünheide eine neue Halle für rund 3 Mrd. €, dort sollen ab 2029 Robotaxis entstehen."
             },
             {
-              "name": "Snap",
-              "symbol": "NYSE:SNAP",
-              "grund": "Schloss 5,7 % höher, nachdem der Vergleich mit den US-Bundesstaaten zum Jugendschutz bekannt wurde."
+              "name": "General Motors",
+              "symbol": "NYSE:GM",
+              "grund": "Trump hat das Verbot chinesischer Autos für mindestens 15 Jahre unterschrieben. GM unterstützt das Gesetz, es hält Konkurrenten wie BYD vom US-Markt fern."
             }
           ]
         },
@@ -257,7 +259,7 @@
             {
               "name": "Shell",
               "symbol": "NYSE:SHEL",
-              "grund": "Öl steigt am Morgen um gut 3 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt. Am 8. Januar folgt der Ausblick auf das Quartal."
+              "grund": "Öl steigt um mehr als 5 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt. Am 8. Januar folgt der Ausblick auf das Quartal."
             },
             {
               "name": "ASML",
@@ -393,7 +395,7 @@
       ]
     },
     "kalender": {
-      "stand": "31.12., 12:06 Uhr",
+      "stand": "31.12., 15:06 Uhr",
       "termine": [
         {
           "zeit": "2026-12-30T09:00:00+01:00",
@@ -477,8 +479,10 @@
           "wichtig": 1,
           "was": "Erstanträge auf Arbeitslosenhilfe (Woche)",
           "prognose": "190.000",
-          "vorher": "181.000",
-          "ist": null
+          "vorher": "182.000 (revidiert)",
+          "ist": "188.000",
+          "abweichung": "tiefer",
+          "lesart": "Kaum Entlassungen: Der Arbeitsmarkt bleibt trotz schwacher Einstellungen stabil. Das spricht eher für eine weitere Zinserhöhung am 27. Januar."
         },
         {
           "zeit": "2027-01-04T02:45:00+01:00",
@@ -650,7 +654,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "31.12., 12:06 Uhr",
+      "stand": "31.12., 15:06 Uhr",
       "termine": [
         {
           "zeit": "2026-12-30T14:00:00+01:00",
@@ -1149,6 +1153,21 @@
     ],
     "usa": [
       {
+        "tag": "Autos",
+        "titel": "Trump unterschreibt Verbot chinesischer Autos in den USA für mindestens 15 Jahre",
+        "warum": "Einfuhr, Bau und Verkauf sind verboten, auch bestimmte Software. Das schützt Ford, GM und Toyota vor Chinas Konkurrenz. Peking protestiert, der Handelsfrieden bis Juli 2027 bleibt aber bestehen.",
+        "quelle": "AP",
+        "url": "https://www.bostonglobe.com/2026/12/31/business/trump-china-auto-ban/",
+        "zeit": "31.12., 14:23",
+        "medien": [
+          "AP",
+          "AFP",
+          "BBC",
+          "Bloomberg",
+          "CNN"
+        ]
+      },
+      {
         "tag": "Zölle",
         "titel": "Trump verhängt ab Neujahr 15 % Zoll auf raffiniertes Kupfer, ab 2028 sind es 30 %",
         "warum": "Der Kupferpreis in London sprang danach zeitweise um 8,5 % auf 13.029,50 $ je Tonne. Das verteuert Kabel, Stromnetze und Rechenzentren in den USA.",
@@ -1201,19 +1220,6 @@
           "AP",
           "CNN",
           "NBC News"
-        ]
-      },
-      {
-        "tag": "Kongress",
-        "titel": "Demokraten wollen kommende Woche im Repräsentantenhaus über Trumps Kuba-Einsatz abstimmen lassen",
-        "warum": "Hakeem Jeffries, der künftige Sprecher, sieht keine Belege, die den Angriff rechtfertigen. Im Senat will Schumer Rubio und Hegseth unter Eid befragen. Ab 3. Januar haben die Demokraten in beiden Kammern die Mehrheit.",
-        "quelle": "The Hill",
-        "url": "https://www.yahoo.com/news/politics/articles/jeffries-says-house-democrats-advance-212146028.html",
-        "zeit": "28.12., 22:21",
-        "medien": [
-          "The Hill",
-          "Just the News",
-          "Common Dreams"
         ]
       }
     ],
@@ -1669,6 +1675,21 @@
     ],
     "recht_usa": [
       {
+        "tag": "Kongress",
+        "titel": "Connected Vehicle Security Act ist Gesetz: USA verbieten chinesische Autos für mindestens 15 Jahre",
+        "warum": "Der Senat stimmte einstimmig zu. Das Verbot erfasst auch Russland, Iran und Nordkorea. Der Handelsminister kann es nach 15 Jahren um jeweils fünf Jahre verlängern.",
+        "quelle": "AP",
+        "url": "https://www.bostonglobe.com/2026/12/31/business/trump-china-auto-ban/",
+        "zeit": "31.12., 14:23",
+        "medien": [
+          "AP",
+          "AFP",
+          "BBC",
+          "Bloomberg",
+          "CNN"
+        ]
+      },
+      {
         "tag": "Bundesgericht",
         "titel": "Richter lehnt Eilantrag von Google, Meta und TikTok ab: Kaliforniens Jugendschutzgesetz gilt ab Freitag",
         "warum": "Plattformen dürfen unter 16-Jährigen keine personalisierten Empfehlungen und kein automatisches Abspielen mehr anbieten. Laut Richter Davila sind solche Algorithmen keine geschützte Meinungsäußerung. Google und Meta wollen Berufung einlegen.",
@@ -1703,19 +1724,6 @@
         "zeit": "29.12., 21:51",
         "medien": [
           "Handelsblatt"
-        ]
-      },
-      {
-        "tag": "Supreme Court",
-        "titel": "Trump-Regierung ruft den Supreme Court an: Streit um über 4 Mrd. $ für die Obdachlosenhilfe",
-        "warum": "Eine Bundesrichterin hatte im November neue Vergabekriterien des Wohnungsbauministeriums gekippt. Die Regierung will die Anordnung aussetzen lassen; zuständig ist zunächst Richterin Jackson.",
-        "quelle": "SCOTUSblog",
-        "url": "https://www.scotusblog.com/2026/12/trump-administration-asks-supreme-court-to-intervene-in-homelessness-funding-dispute/",
-        "zeit": "28.12., 18:58",
-        "medien": [
-          "SCOTUSblog",
-          "Washington Post",
-          "Seattle Times"
         ]
       }
     ]
@@ -4371,6 +4379,19 @@
       "lage": "Der S&P 500 fiel am Mittwoch um 0,8 % auf 7.331 Punkte, der dritte Verlusttag in Folge. Trumps Kupferzoll ließ den Metallpreis in London zeitweise um 8,5 % steigen. New York handelt heute regulär, Frankfurt öffnet erst wieder am 4. Januar.",
       "meldungen": [
         {
+          "tag": "Chipindustrie",
+          "titel": "SK Hynix bestellt bei ASML Maschinen für 6,53 Mrd. €",
+          "warum": "Es ist nach dem Auftrag vom März die zweite Großbestellung des Speicherherstellers in diesem Jahr. Geliefert wird schrittweise bis Ende 2028. Das zeigt, wie stark der KI-Boom die Nachfrage nach Speicherchips treibt.",
+          "quelle": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/business/2026/12/30/sk-hynix-adds-93-trillion-won-in-duv-lithography-tools",
+          "zeit": "30.12., 09:32",
+          "medien": [
+            "Seoul Economic Daily",
+            "The Next Web",
+            "Investing.com"
+          ]
+        },
+        {
           "tag": "KI",
           "titel": "New York Times: SpaceX trainierte Grok heimlich mit Claude, Anthropic griff ein",
           "warum": "Auch Tesla-Ingenieure verloren im November für einige Tage den Zugang. Anthropic darf die Nutzung durch SpaceX nun prüfen. SpaceX und Tesla reagierten nicht auf Anfragen, Anthropic äußerte sich nicht.",
@@ -4456,19 +4477,6 @@
           "medien": [
             "Reuters",
             "The Information"
-          ]
-        },
-        {
-          "tag": "Inflation",
-          "titel": "Spaniens Inflation sinkt im Dezember auf 3,5 %, tiefster Stand seit Juni",
-          "warum": "Erwartet waren 3,7 %, im November waren es 4,0 %. Billigerer Kraftstoff drückt die Rate. Es ist der erste Hinweis auf die Euroraum-Zahlen am 6. Januar.",
-          "quelle": "elEconomista",
-          "url": "https://www.eleconomista.es/economia/noticias/14041066/12/26/el-ipc-se-modera-al-35-en-diciembre-por-la-caida-del-precio-de-los-carburantes-y-firma-su-cota-mas-baja-desde-junio.html",
-          "zeit": "30.12.",
-          "medien": [
-            "elEconomista",
-            "El Boletín",
-            "Press Digital"
           ]
         }
       ]
@@ -5227,15 +5235,15 @@
         },
         {
           "tag": "Luftkrieg",
-          "titel": "Zahl der Toten nach ukrainischem Angriff auf das russische Lgow steigt auf 19",
-          "warum": "40 Menschen wurden laut dem Gouverneur verletzt, unter den Toten sind ein vierjähriges Kind und seine Mutter. Laut Meduza ist es der schwerste ukrainische Einzelangriff auf russischem Boden seit drei Jahren.",
-          "quelle": "AP",
-          "url": "https://www.clickorlando.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/",
-          "zeit": "31.12., 08:45",
+          "titel": "Zahl der Toten nach ukrainischem Angriff auf das russische Lgow steigt auf 21",
+          "warum": "Rund 40 Menschen wurden laut russischen Behörden verletzt, unter den Toten sind ein vierjähriges Mädchen, seine Mutter und mehrere Polizisten. Am 2. Januar gilt in der Region Kursk ein Trauertag.",
+          "quelle": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/30/at-least-21-dead-after-ukraine-strikes-kursk-region-a812641",
+          "zeit": "31.12., 11:31",
           "medien": [
-            "AP",
-            "Meduza",
-            "RFE/RL"
+            "The Moscow Times",
+            "TASS",
+            "AP"
           ]
         },
         {
@@ -5318,6 +5326,19 @@
       "lage": "Trump verhängt ab morgen 15 % Zoll auf raffiniertes Kupfer und meldet den Kuba-Angriff an den Kongress. Bei Iran ist seine Regierung uneins. Ab 3. Januar kontrollieren die Demokraten beide Kammern und wollen über den Kuba-Einsatz abstimmen lassen.",
       "meldungen": [
         {
+          "tag": "Kongress",
+          "titel": "Demokraten wollen kommende Woche im Repräsentantenhaus über Trumps Kuba-Einsatz abstimmen lassen",
+          "warum": "Hakeem Jeffries, der künftige Sprecher, sieht keine Belege, die den Angriff rechtfertigen. Im Senat will Schumer Rubio und Hegseth unter Eid befragen. Ab 3. Januar haben die Demokraten in beiden Kammern die Mehrheit.",
+          "quelle": "The Hill",
+          "url": "https://www.yahoo.com/news/politics/articles/jeffries-says-house-democrats-advance-212146028.html",
+          "zeit": "28.12., 22:21",
+          "medien": [
+            "The Hill",
+            "Just the News",
+            "Common Dreams"
+          ]
+        },
+        {
           "tag": "Künstliche Intelligenz",
           "titel": "US-Kongress will am 9. Februar die Chefs der großen KI-Firmen anhören",
           "warum": "Eingeladen sind Altman, Amodei, Musk, Pichai und Zuckerberg, es geht um die Sicherheit der Technik. Der künftige Ausschusschef Pallone ist Demokrat, damit rücken strengere Regeln näher.",
@@ -5392,18 +5413,6 @@
             "Seoul Economic Daily",
             "Latin Times",
             "The Hill"
-          ]
-        },
-        {
-          "tag": "Senat",
-          "titel": "18 demokratische Senatoren fordern Trump auf, Kuba nicht ohne den Kongress weiter anzugreifen",
-          "warum": "Schumer, Kaine und weitere verlangen bis 4. Januar schriftliche Antworten zur Begründung des Angriffs. Ab 3. Januar haben die Demokraten in beiden Kammern die Mehrheit.",
-          "quelle": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-          "zeit": "29.12., 16:57",
-          "medien": [
-            "CBS News",
-            "Handelsblatt"
           ]
         },
         {
@@ -5639,6 +5648,19 @@
       "lage": "Karlsruhe stärkt den Rechtsschutz im Asylverfahren am Flughafen. In Kalifornien gilt ab morgen ein strenges Jugendschutzgesetz für soziale Medien, ein Eilantrag von Google, Meta und TikTok scheiterte. In der EU tritt das volle Verbot für russisches LNG in Kraft.",
       "meldungen": [
         {
+          "tag": "Supreme Court",
+          "titel": "Trump-Regierung ruft den Supreme Court an: Streit um über 4 Mrd. $ für die Obdachlosenhilfe",
+          "warum": "Eine Bundesrichterin hatte im November neue Vergabekriterien des Wohnungsbauministeriums gekippt. Die Regierung will die Anordnung aussetzen lassen; zuständig ist zunächst Richterin Jackson.",
+          "quelle": "SCOTUSblog",
+          "url": "https://www.scotusblog.com/2026/12/trump-administration-asks-supreme-court-to-intervene-in-homelessness-funding-dispute/",
+          "zeit": "28.12., 18:58",
+          "medien": [
+            "SCOTUSblog",
+            "Washington Post",
+            "Seattle Times"
+          ]
+        },
+        {
           "tag": "Kongress",
           "titel": "Trump meldet den Kuba-Angriff förmlich an den Kongress und nennt ihn „begrenzt und maßvoll“",
           "warum": "Der Brief ist laut War Powers Resolution binnen 48 Stunden Pflicht. Belege für eine unmittelbare Bedrohung nannte Trump auf Nachfrage nicht. Er sagte auch, man könne „bis zum Ende gehen“.",
@@ -5733,25 +5755,25 @@
             "dpa",
             "t-online"
           ]
-        },
-        {
-          "tag": "Bundesrat",
-          "titel": "Bundesrat billigt Stromsteuersenkung für alle: EU-Minimum ab 1. Januar, befristet bis Ende 2027",
-          "warum": "Entlastet Haushalte und Mittelstand bei den Stromkosten, kostet aber rund 5 Mrd. € Steuereinnahmen.",
-          "quelle": "Handelsblatt",
-          "url": "https://handelsblatt.com/politik/deutschland/bundespolitik-bundesrat-macht-weg-fuer-mehr-geheimdienst-befugnisse-frei/100137034.html",
-          "zeit": "18.12.",
-          "medien": [
-            "Handelsblatt",
-            "dpa",
-            "Stuttgarter Zeitung"
-          ]
         }
       ]
     },
     "konflikte": {
       "lage": "In der Ukraine gilt seit Mittwochabend eine Waffenruhe für 48 Stunden. Am Golf wächst dagegen die Gefahr: Trump erwägt neue große Angriffe auf Iran, und die Houthis feuern auf Riad. Im Libanon endet heute das Mandat der UN-Truppe.",
       "meldungen": [
+        {
+          "tag": "Hormus",
+          "titel": "Katarischer LNG-Tanker „Bu Samra“ in der Straße von Hormus getroffen",
+          "warum": "Die Reederei Nakilat spricht von „unbekannten Objekten“, verletzt wurde niemand. Es ist ihr vierter Vorfall im Dezember. Katar gehört zu den größten LNG-Exporteuren, das macht Hormus auch für den Gaspreis wichtig.",
+          "quelle": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
+          "zeit": "29.12.",
+          "medien": [
+            "Al Jazeera",
+            "Arab News",
+            "TASS"
+          ]
+        },
         {
           "tag": "Luftkrieg",
           "titel": "Acht Tote und 56 Verletzte binnen eines Tages: Russische Angriffe kappen Strom, Heizung und Wasser",
@@ -5786,18 +5808,6 @@
           "medien": [
             "ISW",
             "Kyiv Post"
-          ]
-        },
-        {
-          "tag": "Irak",
-          "titel": "ISW: Mitglied der Miliz Kataib Hisbollah gesteht Angriffe auf Öltanker vor dem Irak",
-          "warum": "Seit dem 15. Dezember zählt das Institut acht gemeldete Angriffe. Iraks Ermittler sagen dagegen, sie seien von außerhalb des Landes gestartet worden.",
-          "quelle": "ISW",
-          "url": "https://mezha.net/eng/news/mezha-49e069d58a6c853d8647ab82_iran_update-_december",
-          "zeit": "29.12.",
-          "medien": [
-            "ISW",
-            "Mezha"
           ]
         },
         {
@@ -5960,15 +5970,15 @@
       "meldungen": [
         {
           "tag": "Luftkrieg",
-          "titel": "Zahl der Toten nach ukrainischem Angriff auf das russische Lgow steigt auf 19",
-          "warum": "40 Menschen wurden laut dem Gouverneur verletzt, unter den Toten sind ein vierjähriges Kind und seine Mutter. Laut Meduza ist es der schwerste ukrainische Einzelangriff auf russischem Boden seit drei Jahren.",
-          "quelle": "AP",
-          "url": "https://www.clickorlando.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/",
-          "zeit": "31.12., 08:45",
+          "titel": "Zahl der Toten nach ukrainischem Angriff auf das russische Lgow steigt auf 21",
+          "warum": "Rund 40 Menschen wurden laut russischen Behörden verletzt, unter den Toten sind ein vierjähriges Mädchen, seine Mutter und mehrere Polizisten. Am 2. Januar gilt in der Region Kursk ein Trauertag.",
+          "quelle": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/30/at-least-21-dead-after-ukraine-strikes-kursk-region-a812641",
+          "zeit": "31.12., 11:31",
           "medien": [
-            "AP",
-            "Meduza",
-            "RFE/RL"
+            "The Moscow Times",
+            "TASS",
+            "AP"
           ]
         },
         {
@@ -6277,7 +6287,7 @@
       ]
     },
     "konfliktmarkt": {
-      "lage": "Öl steigt am Morgen um gut 3 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt. Am Mittwoch hatten hohe US-Lagerbestände den Preis noch gedrückt. Gold gewinnt gut 1 % auf rund 3.570 $.",
+      "lage": "Öl steigt um mehr als 5 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt. Am Mittwoch hatten hohe US-Lagerbestände den Preis noch gedrückt. Gold gewinnt gut 1 % auf rund 3.570 $.",
       "meldungen": [
         {
           "tag": "Öl",
@@ -6688,7 +6698,7 @@
       ]
     },
     "energie_gas": {
-      "lage": "TTF steigt am Donnerstag um knapp 3 % auf 65,71 €/MWh, am Mittwoch war Gas so billig wie zuletzt im August. Ab morgen ist russisches LNG in der EU auch aus alten Langfristverträgen verboten. Die deutschen Speicher waren zuletzt nur zu 45,4 % gefüllt.",
+      "lage": "TTF steigt am Donnerstag um knapp 4 % auf rund 66 €/MWh, am Mittwoch war Gas so billig wie zuletzt im August. Ab morgen ist russisches LNG in der EU auch aus alten Langfristverträgen verboten. Die deutschen Speicher waren zuletzt nur zu 45,4 % gefüllt.",
       "meldungen": [
         {
           "tag": "EU-Verordnung",
@@ -7500,7 +7510,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 31.12., 12:06 Uhr",
+    "stand": "Stand 31.12., 15:06 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7512,7 +7522,7 @@
         "code": "RUS",
         "stufe": 3,
         "konflikt": "ukraine",
-        "hinweis": "Kriegspartei gegen die Ukraine; 18 Tote in Lgow vor der Waffenruhe (30.12.)"
+        "hinweis": "Kriegspartei gegen die Ukraine; 21 Tote in Lgow vor der Waffenruhe (30.12.)"
       },
       {
         "code": "IRN",
@@ -7716,8 +7726,20 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Seit Mittwoch, 22:01 Uhr, gilt die zweite der drei 48-stündigen Waffenruhen, bis zum Morgen meldete die ukrainische Luftwaffe keine Angriffe. Heute kamen noch einmal je 350 Gefangene frei. Trump und Putin telefonierten 40 Minuten, neue Gespräche in Abu Dhabi sind im Januar möglich. Kurz vor der Pause starben im russischen Lgow 19 Menschen, in Kiew fiel in sieben von zehn Bezirken der Strom aus.",
+        "lage": "Seit Mittwoch, 22:01 Uhr, gilt die zweite der drei 48-stündigen Waffenruhen, sie hält weitgehend. Russland meldet 420 ukrainische Verstöße, bestätigt aber weniger Beschuss. Heute kamen noch einmal je 350 Gefangene frei. Trump und Putin telefonierten 40 Minuten, neue Gespräche in Abu Dhabi sind im Januar möglich. Kurz vor der Pause starben im russischen Lgow laut dem Gouverneur 21 Menschen, in Kiew fiel in sieben von zehn Bezirken der Strom aus.",
         "meldungen": [
+          {
+            "tag": "Ukraine",
+            "titel": "Russland wirft der Ukraine 420 Verstöße gegen die Waffenruhe vor, meldet aber weniger Beschuss",
+            "warum": "Moskau spricht von Artillerie und Drohnen, erklärt die Feuerpause aber nicht für gescheitert. Sie gilt bis 1. Januar, 22:01 Uhr.",
+            "quelle": "AFP",
+            "url": "https://de.nachrichten.yahoo.com/russland-wirft-ukraine-verst%C3%B6%C3%9Fe-gegen-104429126.html",
+            "zeit": "31.12., 11:44",
+            "medien": [
+              "AFP",
+              "ORF"
+            ]
+          },
           {
             "tag": "Ukraine",
             "titel": "Ukraine und Russland tauschen am Silvestertag erneut je 350 Gefangene aus",
@@ -7729,21 +7751,6 @@
               "Kyiv Independent",
               "TASS",
               "RFE/RL"
-            ]
-          },
-          {
-            "tag": "Ukraine",
-            "titel": "Neujahrs-Waffenruhe läuft: Bis zum Morgen meldet die ukrainische Luftwaffe keine Angriffe",
-            "warum": "Die Feuerpause gilt bis 1. Januar, 22:01 Uhr, für alle Waffen und auch im Schwarzen Meer. Eine dritte Pause folgt vom 5. bis 7. Januar.",
-            "quelle": "dpa",
-            "url": "https://handelsblatt.com/politik/international/die-lage-im-ueberblick-zweite-feuerpause-im-ukraine-krieg-laeuft/100281194.html",
-            "zeit": "31.12., 04:03",
-            "medien": [
-              "dpa",
-              "Handelsblatt",
-              "Meduza",
-              "Al Jazeera",
-              "Kyiv Post"
             ]
           },
           {
@@ -7763,15 +7770,15 @@
           },
           {
             "tag": "Luftkrieg",
-            "titel": "Zahl der Toten nach ukrainischem Angriff auf das russische Lgow steigt auf 19",
-            "warum": "40 Menschen wurden laut dem Gouverneur verletzt, unter den Toten sind ein vierjähriges Kind und seine Mutter. Laut Meduza ist es der schwerste ukrainische Einzelangriff auf russischem Boden seit drei Jahren.",
-            "quelle": "AP",
-            "url": "https://www.clickorlando.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/",
-            "zeit": "31.12., 08:45",
+            "titel": "Zahl der Toten nach ukrainischem Angriff auf das russische Lgow steigt auf 21",
+            "warum": "Rund 40 Menschen wurden laut russischen Behörden verletzt, unter den Toten sind ein vierjähriges Mädchen, seine Mutter und mehrere Polizisten. Am 2. Januar gilt in der Region Kursk ein Trauertag.",
+            "quelle": "The Moscow Times",
+            "url": "https://www.themoscowtimes.com/2026/12/30/at-least-21-dead-after-ukraine-strikes-kursk-region-a812641",
+            "zeit": "31.12., 11:31",
             "medien": [
-              "AP",
-              "Meduza",
-              "RFE/RL"
+              "The Moscow Times",
+              "TASS",
+              "AP"
             ]
           },
           {
@@ -7794,8 +7801,20 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Trump erwägt laut New York Times ernsthaft neue große Angriffe auf Iran, Israels Militär ist in hoher Alarmbereitschaft. Eine Entscheidung gibt es nicht, seine Berater sind uneins. Irans Armee meldet 13 Schiffe, die in zwei Nächten bei Hormus auf Minen gelaufen seien, unabhängig bestätigt ist das nicht. Der Schiffsverkehr liegt rund 80 % unter dem Niveau vor dem Krieg.",
+        "lage": "Trump erwägt laut New York Times ernsthaft neue große Angriffe auf Iran, Israels Militär ist in hoher Alarmbereitschaft. Eine Entscheidung gibt es nicht, seine Berater sind uneins. Außenminister Araghtschi sagt, Iran sei „bereit für Krieg“. Irans Armee meldet 13 Schiffe, die in zwei Nächten bei Hormus auf Minen gelaufen seien, unabhängig bestätigt ist das nicht. Der Schiffsverkehr liegt rund 80 % unter dem Niveau vor dem Krieg.",
         "meldungen": [
+          {
+            "tag": "Iran",
+            "titel": "Irans Außenminister Araghtschi: „Bereit für Krieg, besser vorbereitet als je zuvor“",
+            "warum": "Neue US-Angriffe würden laut Araghtschi die ganze Region bedrohen. Ein Gesprächsangebot aus Washington lehnte Teheran im Dezember ab, Katar und Pakistan vermitteln weiter.",
+            "quelle": "AFP",
+            "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/iran-says-loaded-locked-against-threat-of-renewed-us-attacks",
+            "zeit": "31.12., 12:01",
+            "medien": [
+              "AFP",
+              "Reuters"
+            ]
+          },
           {
             "tag": "Hormus",
             "titel": "Irans Armee: 13 Schiffe sind in zwei Nächten bei Hormus auf Minen gelaufen",
@@ -7848,19 +7867,6 @@
               "New York Times",
               "Wall Street Journal",
               "Iran International"
-            ]
-          },
-          {
-            "tag": "Hormus",
-            "titel": "Katarischer LNG-Tanker „Bu Samra“ in der Straße von Hormus getroffen",
-            "warum": "Die Reederei Nakilat spricht von „unbekannten Objekten“, verletzt wurde niemand. Es ist ihr vierter Vorfall im Dezember. Katar gehört zu den größten LNG-Exporteuren, das macht Hormus auch für den Gaspreis wichtig.",
-            "quelle": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
-            "zeit": "29.12.",
-            "medien": [
-              "Al Jazeera",
-              "Arab News",
-              "TASS"
             ]
           }
         ]
@@ -8447,7 +8453,7 @@
       }
     ],
     "markt": {
-      "lage": "Öl steigt um mehr als 5 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt: Brent kostet rund 89 $, WTI rund 81 $. Gold verteuert sich um knapp 1 % auf rund 3.550 $, TTF-Gas um knapp 3 % auf 65,71 €/MWh.",
+      "lage": "Öl steigt um mehr als 5 %, weil Trump laut New York Times neue Angriffe auf Iran erwägt: Brent kostet rund 89 $, WTI rund 81 $. Gold verteuert sich um knapp 1 % auf rund 3.550 $, TTF-Gas um knapp 4 % auf rund 66 €/MWh.",
       "routen": [
         {
           "route": "Straße von Hormus",
@@ -8568,31 +8574,31 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, IOM, libanesisches Gesundheitsministerium, Houthi-Behörden laut Reuters, UN-Angaben zu Kuba laut Al Jazeera; UN News 7. und 17.12.; Dabanga (Sudan, 21.12.); Al Jazeera (Sudan, 29. und 30.12.); Kyiv Post (30.12.); Arab News (31.12.); Stand 31.12.2026"
   },
   "briefing": {
-    "stand": "31.12., 12:06 Uhr",
+    "stand": "31.12., 15:06 Uhr",
     "saetze": [
       {
         "tag": "Golf",
-        "text": "Trump erwägt ernsthaft neue große Angriffe auf Iran, entschieden ist nichts. Irans Armee meldet 13 Schiffe, die in zwei Nächten bei Hormus auf Minen gelaufen seien, bestätigt ist das nicht. Brent steigt um mehr als 5 % auf rund 89 $.",
+        "text": "Trump erwägt ernsthaft neue große Angriffe auf Iran, entschieden ist nichts. Teheran sagt, es sei „bereit für Krieg“, und meldet 13 Schiffe, die in zwei Nächten bei Hormus auf Minen gelaufen seien. Bestätigt ist das nicht. Brent steigt um mehr als 5 % auf rund 89 $.",
         "quelle": "Reuters",
         "url": "https://www.arabnews.pk/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3011559"
       },
       {
         "tag": "Zinsen",
-        "text": "Das Fed-Protokoll klingt streng: Fast alle Mitglieder halten weitere Zinserhöhungen für angemessen, Händler sehen 85 % für den 27. Januar. Teures Öl treibt die US-Rendite für 10 Jahre auf rund 5,15 %. Dem S&P 500 droht heute der vierte Verlusttag in Folge, um 14:30 Uhr kommen die Erstanträge auf Arbeitslosenhilfe.",
+        "text": "Die Fed bleibt streng: Fast alle Mitglieder halten weitere Zinserhöhungen für angemessen, Händler sehen 85 % für den 27. Januar. Dazu passt der stabile Arbeitsmarkt, mit nur 188.000 Erstanträgen auf Arbeitslosenhilfe. Dem S&P 500 droht heute der vierte Verlusttag in Folge, die US-Rendite für 10 Jahre liegt bei rund 5,15 %.",
         "quelle": "Reuters",
         "url": "https://whbl.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/"
       },
       {
         "tag": "Handel",
-        "text": "Trump verhängt ab morgen 15 % Zoll auf raffiniertes Kupfer, ab 2028 sind es 30 %. In New York sprang der Preis zeitweise um bis zu 18 %, in London um 8,5 %. Zugleich soll morgen das US-Chipgesetz in Kraft treten, China droht mit Gegenmaßnahmen.",
-        "quelle": "Reuters",
-        "url": "https://whbl.com/2026/12/30/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1/"
+        "text": "Trump verbietet chinesische Autos in den USA für mindestens 15 Jahre, Peking protestiert. Ab morgen gelten außerdem 15 % Zoll auf raffiniertes Kupfer und das US-Chipgesetz. Der Handelsfrieden mit China bis Juli 2027 bleibt vorerst bestehen.",
+        "quelle": "AP",
+        "url": "https://www.bostonglobe.com/2026/12/31/business/trump-china-auto-ban/"
       },
       {
         "tag": "Ukraine",
-        "text": "Die Neujahrs-Waffenruhe hält offenbar, und heute kamen noch einmal je 350 Gefangene frei. Um den 7. Januar sollen je 500 weitere folgen. Neue Gespräche in Abu Dhabi sind im Januar möglich, Moskau lehnt eine längere Feuerpause aber ab.",
-        "quelle": "Kyiv Independent",
-        "url": "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/"
+        "text": "Die Neujahrs-Waffenruhe hält weitgehend: Russland wirft der Ukraine 420 Verstöße vor, meldet aber selbst weniger Beschuss. Heute kamen noch einmal je 350 Gefangene frei. Neue Gespräche in Abu Dhabi sind im Januar möglich, Moskau lehnt eine längere Feuerpause aber ab.",
+        "quelle": "AFP",
+        "url": "https://de.nachrichten.yahoo.com/russland-wirft-ukraine-verst%C3%B6%C3%9Fe-gegen-104429126.html"
       },
       {
         "tag": "Deutschland",
@@ -8605,7 +8611,7 @@
       {
         "tag": "Zinsen",
         "titel": "Strenges Fed-Protokoll drückt die Wall Street, heute ist letzter Handelstag",
-        "text": "Reuters bestätigt den strengen Ton des Fed-Protokolls vom Mittwochabend. Fast alle Mitglieder halten weitere Zinserhöhungen für angemessen, wenn die Wirtschaft wie erwartet läuft. Einige wenige wären auch zu Schritten von mehr als 0,25 Punkten bereit. Die meisten finden, dass der Rückgang der Inflation ins Stocken geraten ist; die Kernrate PCE lag im November bei 3,4 %, das Ziel sind 2 %. Marktpreise zeigen 85 % für eine Erhöhung am 27. Januar, einen weiteren Schritt erwarten Händler im März oder April.\n\nDer S&P 500 verlor 0,8 % auf 7.331 Punkte, es war der dritte Verlusttag in Folge. Der Dow gab 1 % nach. Laut Handelsblatt belasteten neben der Fed auch die Debatte über KI-Regeln und Kuba. Nvidia fiel um 2,5 %, Meta um 2,3 %, dagegen stiegen Aktien von IT-Sicherheitsfirmen. Für 2026 steht im S&P 500 noch ein Plus von gut 7 %, im Dax sind es 8,6 %.\n\nAm Vormittag geben die Terminkontrakte auf den S&P 500 um 0,3 % nach, es wäre der vierte Verlusttag in Folge. Die Rendite zehnjähriger US-Anleihen steigt mit dem Ölpreis auf rund 5,15 %. Der Stoxx Europe 600 verliert 0,2 %. New York handelt regulär, Frankfurt, Tokio und Seoul haben geschlossen, London und Paris schließen früher. Um 14:30 Uhr folgen die Erstanträge auf Arbeitslosenhilfe, erwartet werden 190.000 nach 181.000. Wegen der dünnen Umsätze können Kurse heute stärker schwanken als sonst. Wichtig wird die nächste Woche: Am 5. Januar kommt die deutsche Inflation, am 6. die des Euroraums und am 8. der US-Arbeitsmarktbericht. Im November waren in den USA 6.000 Stellen verloren gegangen, das passt schlecht zu weiteren Zinserhöhungen.",
+        "text": "Reuters bestätigt den strengen Ton des Fed-Protokolls vom Mittwochabend. Fast alle Mitglieder halten weitere Zinserhöhungen für angemessen, wenn die Wirtschaft wie erwartet läuft. Einige wenige wären auch zu Schritten von mehr als 0,25 Punkten bereit. Die meisten finden, dass der Rückgang der Inflation ins Stocken geraten ist; die Kernrate PCE lag im November bei 3,4 %, das Ziel sind 2 %. Marktpreise zeigen 85 % für eine Erhöhung am 27. Januar, einen weiteren Schritt erwarten Händler im März oder April.\n\nDer S&P 500 verlor 0,8 % auf 7.331 Punkte, es war der dritte Verlusttag in Folge. Der Dow gab 1 % nach. Laut Handelsblatt belasteten neben der Fed auch die Debatte über KI-Regeln und Kuba. Nvidia fiel um 2,5 %, Meta um 2,3 %, dagegen stiegen Aktien von IT-Sicherheitsfirmen. Für 2026 steht im S&P 500 noch ein Plus von gut 7 %, im Dax sind es 8,6 %.\n\nVor Handelsbeginn gaben die Terminkontrakte auf den S&P 500 um rund 0,5 % nach, es wäre der vierte Verlusttag in Folge. Die Rendite zehnjähriger US-Anleihen steigt mit dem Ölpreis auf rund 5,15 %. Der Stoxx Europe 600 verliert 0,2 %. New York handelt regulär, Frankfurt, Tokio und Seoul haben geschlossen, London und Paris schließen früher. In der Vorwoche stellten 188.000 Menschen in den USA einen Erstantrag auf Arbeitslosenhilfe, erwartet waren 190.000, davor waren es 182.000. Wer schon Hilfe bezieht, zählt zu 1,637 Mio., so wenige waren es zuletzt Anfang 2023. Es gibt also kaum Entlassungen, das stützt die strenge Linie der Fed. Wegen der dünnen Umsätze können Kurse heute stärker schwanken als sonst. Wichtig wird die nächste Woche: Am 5. Januar kommt die deutsche Inflation, am 6. die des Euroraums und am 8. der US-Arbeitsmarktbericht. Im November waren in den USA 6.000 Stellen verloren gegangen, das passt schlecht zu weiteren Zinserhöhungen.",
         "wirkung": [
           {
             "markt": "US-Renditen 10 J.",
@@ -8635,7 +8641,7 @@
       {
         "tag": "Golf",
         "titel": "Trump erwägt neue große Angriffe auf Iran, Öl steigt um mehr als 5 %",
-        "text": "Laut New York Times erwägt Trump ernsthaft neue große Angriffe auf Iran. Israels Militär ist in hoher Alarmbereitschaft. Entschieden ist nichts, und seine Regierung ist uneins: Laut Wall Street Journal wollen einige Beamte nur defensive Schläge und die Seeblockade fortsetzen. Finanzminister Bessent warnt vor höheren Energiepreisen, Vizepräsident Vance vor den politischen Risiken. Am Mittwoch berieten die Sicherheitsberater in Mar-a-Lago. Teheran hat auf das Gesprächsangebot der USA nicht inhaltlich geantwortet.\n\nIrans Armee meldet, in zwei Nächten seien 13 Schiffe östlich der Straße von Hormus auf Minen gelaufen, sieben davon in der Nacht zu Donnerstag. Reuters konnte das nicht bestätigen. Fachleute vermuten, dass Iran die Schiffe selbst mit Drohnen und Raketen angreift. Das US-Militär hatte ähnliche Angaben der Revolutionsgarden in diesem Monat bestritten.\n\nZugleich rückt der Krieg im Jemen wieder an die saudische Hauptstadt heran. Die Houthis feuerten eine ballistische Rakete auf Riad, die Luftabwehr fing sie ab. In Taiz starb durch eine Rakete mindestens ein Mensch, mehr als 50 wurden verletzt. Die Houthis bedrohen außerdem Schiffe in sieben saudischen Häfen am Roten Meer. Das ist heikel, weil Saudi-Arabien dort die Straße von Hormus umgehen kann. Durch diese fahren rund 80 % weniger Schiffe als vor dem Krieg.\n\nBrent kostet am Vormittag rund 89 $, das sind mehr als 5 % mehr als am Vortag, WTI rund 81 $. Am Mittwoch war Öl noch gefallen, weil die US-Rohölvorräte um 5 Mio. Barrel stiegen. Für 2027 erwarten Analysten einen Überschuss. Brent liegt für 2026 rund 46 % im Plus, das wäre der größte Jahresgewinn seit 2021.",
+        "text": "Laut New York Times erwägt Trump ernsthaft neue große Angriffe auf Iran. Israels Militär ist in hoher Alarmbereitschaft. Entschieden ist nichts, und seine Regierung ist uneins: Laut Wall Street Journal wollen einige Beamte nur defensive Schläge und die Seeblockade fortsetzen. Finanzminister Bessent warnt vor höheren Energiepreisen, Vizepräsident Vance vor den politischen Risiken. Am Mittwoch berieten die Sicherheitsberater in Mar-a-Lago. Irans Außenminister Araghtschi warnt, das Land sei „bereit für Krieg, besser vorbereitet als je zuvor“. Ein US-Angebot für neue Gespräche vom Dezember lehnte Teheran ab, weil es Sanktionen und Blockade nicht anspreche. Katar und Pakistan vermitteln.\n\nIrans Armee meldet, in zwei Nächten seien 13 Schiffe östlich der Straße von Hormus auf Minen gelaufen, sieben davon in der Nacht zu Donnerstag. Reuters konnte das nicht bestätigen. Fachleute vermuten, dass Iran die Schiffe selbst mit Drohnen und Raketen angreift. Das US-Militär hatte ähnliche Angaben der Revolutionsgarden in diesem Monat bestritten.\n\nZugleich rückt der Krieg im Jemen wieder an die saudische Hauptstadt heran. Die Houthis feuerten eine ballistische Rakete auf Riad, die Luftabwehr fing sie ab. In Taiz starb durch eine Rakete mindestens ein Mensch, mehr als 50 wurden verletzt. Die Houthis bedrohen außerdem Schiffe in sieben saudischen Häfen am Roten Meer. Das ist heikel, weil Saudi-Arabien dort die Straße von Hormus umgehen kann. Durch diese fahren rund 80 % weniger Schiffe als vor dem Krieg.\n\nBrent kostet am Nachmittag rund 89 $, das sind mehr als 5 % mehr als am Vortag, WTI rund 81 $. Am Mittwoch war Öl noch gefallen, weil die US-Rohölvorräte um 5 Mio. Barrel stiegen. Für 2027 erwarten Analysten einen Überschuss. Brent liegt für 2026 rund 46 % im Plus, das wäre der größte Jahresgewinn seit 2021.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -8664,18 +8670,18 @@
       },
       {
         "tag": "Handel",
-        "titel": "Kupferzoll und Chipgesetz: Ab morgen gelten neue Handelsregeln",
-        "text": "Trump verhängt ab 1. Januar 15 % Zoll auf raffiniertes Kupfer, ab 2028 sind es 30 %. In London sprang der Preis danach zeitweise um 8,5 % auf 13.029,50 $ je Tonne, in New York um bis zu 18 %. Kupfer steckt in Kabeln, Stromnetzen, Autos und Rechenzentren. Für US-Verarbeiter wird das Metall damit teurer, während Förderer in den USA profitieren könnten. Für Autos und Stahl aus Kanada hatte Trump 50 % angedroht, eine förmliche Anordnung gibt es bisher nicht.\n\nEbenfalls morgen soll das US-Chipgesetz ohne Trumps Unterschrift in Kraft treten. Verbündete haben 150 Tage, um sich anzupassen. Der niederländische Hersteller ASML müsste womöglich auch die Wartung älterer Maschinen in China einstellen. China droht mit Gegenmaßnahmen. Laut Bloomberg erwarten Berater der Regierung zunächst nur kleine Schritte, härtere hält Peking in Reserve. Am 10. Januar endet zudem Chinas Pause bei erweiterten Exportkontrollen für Seltene Erden.\n\nChinas Wirtschaft bleibt schwach. Der offizielle Einkaufsmanagerindex der Industrie stieg im Dezember nur leicht auf 49,5 Punkte und liegt den dritten Monat unter der Wachstumsschwelle von 50. Dienste und Bau erreichten genau 50,0. Die Weltbank erwartet für 2027 noch 4,3 % Wachstum.",
+        "titel": "Trump sperrt Chinas Autos aus, ab morgen gelten Kupferzoll und Chipgesetz",
+        "text": "Trump hat den Connected Vehicle Security Act unterschrieben. Das Gesetz verbietet für mindestens 15 Jahre Einfuhr, Bau und Verkauf von Fahrzeugen mit Verbindung zu China, dazu bestimmte Software und Technik. Auch Russland, Iran und Nordkorea sind erfasst. Ford, GM, Toyota und Honda unterstützen es. Wegen hoher Zölle waren chinesische Autos in den USA ohnehin kaum zu haben, die BYD-Aktie stieg in Hongkong sogar um 1,1 %. Peking protestiert, der Handelsfrieden bis 10. Juli 2027 gilt aber weiter.\n\nAußerdem verhängt Trump ab 1. Januar 15 % Zoll auf raffiniertes Kupfer, ab 2028 sind es 30 %. In London sprang der Preis danach zeitweise um 8,5 % auf 13.029,50 $ je Tonne, in New York um bis zu 18 %. Kupfer steckt in Kabeln, Stromnetzen, Autos und Rechenzentren. Für US-Verarbeiter wird das Metall damit teurer, während Förderer in den USA profitieren könnten. Für Autos und Stahl aus Kanada hatte Trump 50 % angedroht, eine förmliche Anordnung gibt es bisher nicht.\n\nEbenfalls morgen soll das US-Chipgesetz ohne Trumps Unterschrift in Kraft treten. Verbündete haben 150 Tage, um sich anzupassen. Der niederländische Hersteller ASML müsste womöglich auch die Wartung älterer Maschinen in China einstellen. China droht mit Gegenmaßnahmen. Laut Bloomberg erwarten Berater der Regierung zunächst nur kleine Schritte, härtere hält Peking in Reserve. Am 10. Januar endet zudem Chinas Pause bei erweiterten Exportkontrollen für Seltene Erden.\n\nChinas Wirtschaft bleibt schwach. Der offizielle Einkaufsmanagerindex der Industrie stieg im Dezember nur leicht auf 49,5 Punkte und liegt den dritten Monat unter der Wachstumsschwelle von 50. Dienste und Bau erreichten genau 50,0. Die Weltbank erwartet für 2027 noch 4,3 % Wachstum.",
         "wirkung": [
+          {
+            "markt": "US-Autobauer (GM, Ford)",
+            "richtung": "unsicher",
+            "warum": "Das Verbot hält billige Konkurrenz aus China fern. Antwortet Peking mit Gegenmaßnahmen, leidet ihr Geschäft in China."
+          },
           {
             "markt": "Kupfer",
             "richtung": "unsicher",
             "warum": "Der Zoll treibt vor allem den Preis in den USA. Verlagern Händler Metall, das nicht mehr in die USA geht, könnte der Preis in London wieder nachgeben."
-          },
-          {
-            "markt": "US-Kupferförderer (Freeport)",
-            "richtung": "steigt",
-            "warum": "Der Zoll schützt heimische Produktion und erlaubt höhere Preise im Inland."
           },
           {
             "markt": "ASML",
@@ -8688,14 +8694,14 @@
             "warum": "Verlängert China die Pause bei Seltenen Erden: Entlastung. Kommen Gegenmaßnahmen: Teile werden knapp und teurer."
           }
         ],
-        "quelle": "Reuters",
-        "url": "https://whbl.com/2026/12/30/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1/",
-        "zeit": "31.12., 03:55"
+        "quelle": "AP",
+        "url": "https://www.bostonglobe.com/2026/12/31/business/trump-china-auto-ban/",
+        "zeit": "31.12., 14:23"
       },
       {
         "tag": "Ukraine",
         "titel": "Die Waffenruhe hält offenbar, je 350 Gefangene kommen frei",
-        "text": "Seit Mittwoch, 22:01 Uhr, schweigen in der Ukraine offiziell die Waffen, die Pause gilt für 48 Stunden und auch im Schwarzen Meer. In der Nacht gab es laut RFE/RL weder Luftalarm noch gemeldete Gefechte. Heute kamen noch einmal je 350 Gefangene frei, beide Seiten bestätigen das. Die dritte Waffenruhe folgt vom 5. bis 7. Januar, für den 7. Januar ist ein weiterer Austausch von je 500 Gefangenen vorgesehen.\n\nKurz davor eskalierte der Luftkrieg. In Kiew fiel in sieben von zehn Bezirken der Strom aus. Selenskyj sagt, Teile des Energiesystems müssten fast vollständig neu gebaut werden. Im russischen Lgow starben laut dem Gouverneur 19 Menschen durch einen ukrainischen Angriff, 40 wurden verletzt. An der Front rückte laut ISW auch am 29. Dezember keine Seite vor.\n\nTrump und Putin telefonierten 40 Minuten. Neue Gespräche in Abu Dhabi sind im Januar möglich, die erste Runde im November brachte keinen Durchbruch. Trump sagt, er habe das „starke Gefühl“, dass Putin den Krieg beenden wolle. Putin will laut Kreml aber keine kurze Feuerpause, sondern eine umfassende Lösung. Außenminister Lawrow macht laut ISW Moskaus Forderungen von 2021 zur Grundlage. Das spricht gegen schnelle Fortschritte.",
+        "text": "Seit Mittwoch, 22:01 Uhr, schweigen in der Ukraine offiziell die Waffen, die Pause gilt für 48 Stunden und auch im Schwarzen Meer. In der Nacht gab es laut RFE/RL weder Luftalarm noch gemeldete Gefechte. Russland wirft der Ukraine 420 Verstöße mit Artillerie und Drohnen vor, sagt aber selbst, dass an der ganzen Front weniger geschossen wird. Heute kamen noch einmal je 350 Gefangene frei, beide Seiten bestätigen das. Die dritte Waffenruhe folgt vom 5. bis 7. Januar, für den 7. Januar ist ein weiterer Austausch von je 500 Gefangenen vorgesehen.\n\nKurz davor eskalierte der Luftkrieg. In Kiew fiel in sieben von zehn Bezirken der Strom aus. Selenskyj sagt, Teile des Energiesystems müssten fast vollständig neu gebaut werden. Im russischen Lgow starben laut dem Gouverneur 21 Menschen durch einen ukrainischen Angriff, rund 40 wurden verletzt. An der Front rückte laut ISW auch am 29. Dezember keine Seite vor.\n\nTrump und Putin telefonierten 40 Minuten. Neue Gespräche in Abu Dhabi sind im Januar möglich, die erste Runde im November brachte keinen Durchbruch. Trump sagt, er habe das „starke Gefühl“, dass Putin den Krieg beenden wolle. Putin will laut Kreml aber keine kurze Feuerpause, sondern eine umfassende Lösung. Außenminister Lawrow macht laut ISW Moskaus Forderungen von 2021 zur Grundlage. Das spricht gegen schnelle Fortschritte.",
         "wirkung": [
           {
             "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
@@ -8745,7 +8751,7 @@
       {
         "tag": "Deutschland",
         "titel": "Was sich ab morgen ändert: Sprit, Gas, Gesundheit und Strom",
-        "text": "Heute ist der letzte Tag mit Tankrabatt. Die Branche rechnet ab Neujahr mit bis zu 30 Cent mehr je Liter, weil auch die Klimaquote und der CO₂-Preis steigen. Der Preisdeckel der Regierung greift erst am 6. Januar um 12 Uhr und kann laut Ministerin Reiche „höchstens Margen begrenzen“. Wer kann, tankt also noch heute. Kassenpatienten zahlen für Medikamente künftig 7,50 bis 15 € dazu und im Krankenhaus 15 statt 10 € am Tag. Entlastung bringt die Stromsteuer, sie sinkt für alle auf das EU-Minimum. Der Mindestlohn steigt auf 14,60 €.\n\nAb morgen verbietet die EU russisches Flüssiggas auch aus alten Langfristverträgen. Verstöße kosten mindestens 40 Mio. € oder 3,5 % des weltweiten Umsatzes. Der Gaspreis TTF steigt heute um knapp 3 % auf 65,71 €/MWh, vor allem wegen der Spannungen am Golf. Die deutschen Speicher waren am 26. Dezember aber nur zu 45,4 % gefüllt, ein Jahr zuvor zu 59,1 %.\n\nMerz wirbt in seiner Neujahrsansprache für weitere Reformen bei Gesundheit, Pflege und Rente. Arbeitsagentur-Chefin Nahles erwartet, dass die Zahl der Arbeitslosen 2027 zunächst bei rund drei Millionen bleibt. In der Industrie gingen binnen eines Jahres 160.000 Stellen verloren. Der Wirtschaftsweise Truger hält höhere Steuern für kaum noch vermeidbar.",
+        "text": "Heute ist der letzte Tag mit Tankrabatt. Die Branche rechnet ab Neujahr mit bis zu 30 Cent mehr je Liter, weil auch die Klimaquote und der CO₂-Preis steigen. Der Preisdeckel der Regierung greift erst am 6. Januar um 12 Uhr und kann laut Ministerin Reiche „höchstens Margen begrenzen“. Wer kann, tankt also noch heute. Kassenpatienten zahlen für Medikamente künftig 7,50 bis 15 € dazu und im Krankenhaus 15 statt 10 € am Tag. Entlastung bringt die Stromsteuer, sie sinkt für alle auf das EU-Minimum. Der Mindestlohn steigt auf 14,60 €.\n\nAb morgen verbietet die EU russisches Flüssiggas auch aus alten Langfristverträgen. Verstöße kosten mindestens 40 Mio. € oder 3,5 % des weltweiten Umsatzes. Der Gaspreis TTF steigt heute um knapp 4 % auf rund 66 €/MWh, vor allem wegen der Spannungen am Golf. Die deutschen Speicher waren am 26. Dezember aber nur zu 45,4 % gefüllt, ein Jahr zuvor zu 59,1 %.\n\nMerz wirbt in seiner Neujahrsansprache für weitere Reformen bei Gesundheit, Pflege und Rente. Arbeitsagentur-Chefin Nahles erwartet, dass die Zahl der Arbeitslosen 2027 zunächst bei rund drei Millionen bleibt. In der Industrie gingen binnen eines Jahres 160.000 Stellen verloren. Der Wirtschaftsweise Truger hält höhere Steuern für kaum noch vermeidbar.",
         "wirkung": [
           {
             "markt": "Verbraucherpreise Deutschland",
@@ -8822,7 +8828,7 @@
     ]
   },
   "energie": {
-    "stand": "31.12. 12:06",
+    "stand": "31.12. 15:06",
     "oel": {
       "lage": "Öl steigt am Donnerstag um mehr als 5 %, Brent auf rund 89 $ und WTI auf rund 81 $: Laut New York Times erwägt Trump neue große Angriffe auf Iran, dazu meldet Teheran 13 getroffene Schiffe bei Hormus. Gebremst wird der Anstieg durch höhere US-Rohölvorräte (+5 Mio. Barrel) und den für 2027 erwarteten Überschuss.",
       "foerderung": [
@@ -8932,11 +8938,11 @@
       }
     },
     "gas": {
-      "lage": "TTF steigt am Donnerstag um knapp 3 % auf 65,71 €/MWh, weil neue US-Angriffe auf Iran möglich sind. Am Mittwoch war Gas so billig wie zuletzt im August. Mildes Wetter und viel LNG drücken den Preis, die deutschen Speicher waren zuletzt aber nur zu 45,4 % gefüllt (Vorjahr 59,1 %). Ab morgen ist russisches LNG in der EU ganz verboten.",
+      "lage": "TTF steigt am Donnerstag um knapp 4 % auf rund 66 €/MWh, weil neue US-Angriffe auf Iran möglich sind. Am Mittwoch war Gas so billig wie zuletzt im August. Mildes Wetter und viel LNG drücken den Preis, die deutschen Speicher waren zuletzt aber nur zu 45,4 % gefüllt (Vorjahr 59,1 %). Ab morgen ist russisches LNG in der EU ganz verboten.",
       "ttf": {
-        "wert": 65.71,
+        "wert": 66.46,
         "datum": "31.12.",
-        "veraenderung": 2.8
+        "veraenderung": 4.0
       },
       "speicher": {
         "eu": 54.8,
@@ -9089,8 +9095,8 @@
       "quelle": "UBA, EEA, UNFCCC-NDCs, Climate Action Tracker; Stände gerundet"
     },
     "eua": {
-      "wert": 82.6,
-      "datum": "30.12."
+      "wert": 82.17,
+      "datum": "31.12."
     },
     "termine": [
       {
