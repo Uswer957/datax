@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "31.12.2026, 18:07 Uhr",
+  "aktualisiert": "31.12.2026, 20:05 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -17,15 +17,15 @@
       },
       {
         "tag": "Wall Street",
-        "titel": "Vierter Verlusttag in Folge: S&P 500 fällt am letzten Handelstag um rund 1 %",
-        "warum": "Teures Öl und steigende Renditen belasten. Für 2026 bleibt im S&P 500 ein Plus von rund 7 %, der Stoxx Europe 600 schaffte fast 12 %. Stand kurz vor 17 Uhr, New York handelt noch bis 22 Uhr.",
-        "quelle": "Bloomberg",
-        "url": "https://www.swissinfo.ch/eng/stocks-and-bonds-extend-losses-as-oil-prices-surge:-markets-wrap/92616744",
-        "zeit": "31.12., 16:55",
+        "titel": "Vierter Verlusttag in Folge: S&P 500 verliert am letzten Handelstag rund 1,4 %",
+        "warum": "Etwa 93 % der Aktien im Index fallen, die zehnjährige US-Rendite steigt auf 5,20 %. Damit schrumpft das Jahresplus auf 5,6 %. Stand 19:18 Uhr, New York handelt noch bis 22 Uhr.",
+        "quelle": "AP",
+        "url": "https://www.audacy.com/kdawn/news/business/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2",
+        "zeit": "31.12., 19:23",
         "medien": [
-          "Bloomberg",
           "AP",
-          "Investing.com"
+          "Bloomberg",
+          "Benzinga"
         ]
       },
       {
@@ -1084,15 +1084,15 @@
     "welt": [
       {
         "tag": "Iran",
-        "titel": "New York Times: Trump erwägt ernsthaft neue große Angriffe auf Iran, Israels Militär ist in hoher Alarmbereitschaft",
-        "warum": "Entschieden ist nichts. Finanzminister Bessent warnt laut dem Bericht vor höheren Energiepreisen und mehr Inflation. Auf das Gesprächsangebot der USA hat Teheran nicht inhaltlich geantwortet.",
-        "quelle": "Investing.com",
-        "url": "https://www.yahoo.com/news/politics/articles/trump-weighs-fresh-iran-strikes-030216076.html",
-        "zeit": "31.12., 04:02",
+        "titel": "Trump zu neuen Angriffen auf Iran: „Wir haben noch keine Entscheidung getroffen“",
+        "warum": "Das sagte er Axios am Telefon, einen Tag nach der Beratung mit seinem Sicherheitsteam. Demokraten wollen seinen Spielraum per Gesetz begrenzen, sobald der neue Kongress vereidigt ist.",
+        "quelle": "Axios",
+        "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
+        "zeit": "31.12., 18:55",
         "medien": [
-          "New York Times",
-          "Investing.com",
-          "The Hill",
+          "Axios",
+          "JNS",
+          "TASS",
           "Iran International"
         ]
       },
@@ -1111,6 +1111,20 @@
       },
       {
         "tag": "Ukraine",
+        "titel": "Drohne trifft Auto in Charkiw während der Waffenruhe: ein Kind tot, zwei Menschen verletzt",
+        "warum": "Bürgermeister Terechow macht Russland verantwortlich, verletzt wurden der Vater und ein weiteres Kind. Es ist einer der ersten gemeldeten Verstöße mit einem Todesopfer seit Beginn der Neujahrs-Waffenruhe.",
+        "quelle": "Kyiv Independent",
+        "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/",
+        "zeit": "31.12., 14:34",
+        "medien": [
+          "Kyiv Independent",
+          "AP",
+          "Censor.net",
+          "Gwara Media"
+        ]
+      },
+      {
+        "tag": "Ukraine",
         "titel": "Ukraine und Russland tauschen am Silvestertag erneut je 350 Gefangene aus",
         "warum": "Selenskyj und das russische Verteidigungsministerium bestätigen den Austausch. Um den 7. Januar sollen je 500 weitere Gefangene freikommen.",
         "quelle": "Kyiv Independent",
@@ -1123,35 +1137,36 @@
         ]
       },
       {
-        "tag": "Ukraine",
-        "titel": "Trump und Putin telefonieren 40 Minuten: Neue Ukraine-Gespräche in Abu Dhabi im Januar möglich",
-        "warum": "Putin will laut Kreml eine umfassende Lösung und keine kurze Feuerpause. Trump sagt, er habe das „starke Gefühl“, dass Putin den Krieg beenden wolle. Die erste Runde im November brachte keinen Durchbruch.",
-        "quelle": "Reuters",
-        "url": "https://whbl.com/2026/12/30/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says/",
-        "zeit": "30.12., 18:10",
+        "tag": "Mosambik",
+        "titel": "34 aus Kirche entführte Männer in Mosambik enthauptet: Behörden bestätigen Angriffe, aber nicht die Totenzahl",
+        "warum": "Die Zahl nennt der örtliche Bischof. Mutmaßliche Dschihadisten hatten am 20. Dezember eine katholische Kapelle in der Provinz Niassa überfallen. Heute verurteilte auch der Weltkirchenrat die Tat.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/news/mozambique-confirms-attacks-reported-beheadings-christians/",
+        "zeit": "30.12., 14:09",
         "medien": [
-          "Reuters",
-          "Bloomberg",
-          "The Moscow Times",
-          "Meduza",
-          "TASS"
-        ]
-      },
-      {
-        "tag": "Kuba",
-        "titel": "Havanna widerspricht Trump: Es gibt Kontakt mit den USA, aber keine Verhandlungen",
-        "warum": "Das sagt Vize-Außenminister Fernández de Cossío. Er nennt den Angriff vom 28. Dezember „feige militärische Aggression“. Die Schweiz bietet sich als Vermittlerin an.",
-        "quelle": "Fox News",
-        "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30",
-        "zeit": "30.12.",
-        "medien": [
+          "CBS News",
           "Fox News",
-          "CNN",
+          "Washington Times",
+          "UPI",
           "ZDFheute"
         ]
       }
     ],
     "usa": [
+      {
+        "tag": "Iran",
+        "titel": "Trump zu neuen Angriffen auf Iran: „Wir haben noch keine Entscheidung getroffen“",
+        "warum": "Das sagte er Axios am Telefon, einen Tag nach der Beratung mit seinem Sicherheitsteam. Demokraten wollen seinen Spielraum per Gesetz begrenzen, sobald der neue Kongress vereidigt ist.",
+        "quelle": "Axios",
+        "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
+        "zeit": "31.12., 18:55",
+        "medien": [
+          "Axios",
+          "JNS",
+          "TASS",
+          "Iran International"
+        ]
+      },
       {
         "tag": "Autos",
         "titel": "Trump unterschreibt Verbot chinesischer Autos in den USA für mindestens 15 Jahre",
@@ -1206,20 +1221,6 @@
           "The Hill",
           "Breitbart",
           "Fox News"
-        ]
-      },
-      {
-        "tag": "Iran",
-        "titel": "Trumps Regierung ist uneins: begrenzte Schläge oder Rückkehr zum großen Krieg gegen Iran",
-        "warum": "Laut Wall Street Journal wollen einige Beamte nur defensive Schläge und die Seeblockade fortsetzen. Vizepräsident Vance warnt laut New York Times vor den politischen Risiken für die Republikaner.",
-        "quelle": "Arab Times",
-        "url": "https://www.arabtimesonline.com/news/trump-considers-major-iran-strikes-as-advisers-split-over-military-offensive-israel-raises-alert/",
-        "zeit": "31.12., 03:35",
-        "medien": [
-          "Arab Times",
-          "New York Times",
-          "Wall Street Journal",
-          "Iran International"
         ]
       }
     ],
@@ -7511,7 +7512,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 31.12., 18:07 Uhr",
+    "stand": "Stand 31.12., 20:05 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7727,8 +7728,22 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Seit Mittwoch, 22:01 Uhr, gilt die zweite der drei 48-stündigen Waffenruhen, sie hält weitgehend. Russland meldet 420 ukrainische Verstöße, bestätigt aber weniger Beschuss. Heute kamen noch einmal je 350 Gefangene frei. Putin dankte in seiner Neujahrsansprache für die „landesweite Unterstützung“ des Krieges. Trump und Putin telefonierten 40 Minuten, neue Gespräche in Abu Dhabi sind im Januar möglich. Kurz vor der Pause starben im russischen Lgow laut dem Gouverneur 21 Menschen, in Kiew fiel in sieben von zehn Bezirken der Strom aus.",
+        "lage": "Seit Mittwoch, 22:01 Uhr, gilt die zweite der drei 48-stündigen Waffenruhen, sie ist aber brüchig. In Charkiw tötete eine Drohne laut dem Bürgermeister am Mittag ein Kind und verletzte zwei Menschen. Russland meldet 420 ukrainische Verstöße, bestätigt aber weniger Beschuss. Heute kamen noch einmal je 350 Gefangene frei. Putin dankte in seiner Neujahrsansprache für die „landesweite Unterstützung“ des Krieges. Trump und Putin telefonierten 40 Minuten, neue Gespräche in Abu Dhabi sind im Januar möglich. Kurz vor der Pause starben im russischen Lgow laut dem Gouverneur 21 Menschen, in Kiew fiel in sieben von zehn Bezirken der Strom aus.",
         "meldungen": [
+          {
+            "tag": "Ukraine",
+            "titel": "Drohne trifft Auto in Charkiw während der Waffenruhe: ein Kind tot, zwei Menschen verletzt",
+            "warum": "Bürgermeister Terechow macht Russland verantwortlich, verletzt wurden der Vater und ein weiteres Kind. Es ist einer der ersten gemeldeten Verstöße mit einem Todesopfer seit Beginn der Neujahrs-Waffenruhe.",
+            "quelle": "Kyiv Independent",
+            "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/",
+            "zeit": "31.12., 14:34",
+            "medien": [
+              "Kyiv Independent",
+              "AP",
+              "Censor.net",
+              "Gwara Media"
+            ]
+          },
           {
             "tag": "Ukraine",
             "titel": "Russland wirft der Ukraine 420 Verstöße gegen die Waffenruhe vor, meldet aber weniger Beschuss",
@@ -7781,19 +7796,6 @@
               "Meduza",
               "TASS"
             ]
-          },
-          {
-            "tag": "Luftkrieg",
-            "titel": "Zahl der Toten nach ukrainischem Angriff auf das russische Lgow steigt auf 21",
-            "warum": "Rund 40 Menschen wurden laut russischen Behörden verletzt, unter den Toten sind ein vierjähriges Mädchen, seine Mutter und mehrere Polizisten. Am 2. Januar gilt in der Region Kursk ein Trauertag.",
-            "quelle": "The Moscow Times",
-            "url": "https://www.themoscowtimes.com/2026/12/30/at-least-21-dead-after-ukraine-strikes-kursk-region-a812641",
-            "zeit": "31.12., 11:31",
-            "medien": [
-              "The Moscow Times",
-              "TASS",
-              "AP"
-            ]
           }
         ]
       },
@@ -7803,8 +7805,35 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Trump erwägt laut New York Times ernsthaft neue große Angriffe auf Iran, Israels Militär ist in hoher Alarmbereitschaft. Eine Entscheidung gibt es nicht, seine Berater sind uneins. Laut CNN geht es auch um die Anlage Pickaxe Mountain, wo Israel angereichertes Uran vermutet. Außenminister Araghtschi sagt, Iran sei „bereit für Krieg“. Irans Armee meldet 13 Schiffe, die in zwei Nächten bei Hormus auf Minen gelaufen seien, unabhängig bestätigt ist das nicht. Der Schiffsverkehr liegt rund 80 % unter dem Niveau vor dem Krieg.",
+        "lage": "Trump erwägt laut New York Times ernsthaft neue große Angriffe auf Iran, Israels Militär ist in hoher Alarmbereitschaft. Am Donnerstag sagte Trump Axios, eine Entscheidung gebe es noch nicht. Seine Berater sind uneins. Laut CNN geht es auch um die Anlage Pickaxe Mountain, wo Israel angereichertes Uran vermutet. Außenminister Araghtschi sagt, Iran sei „bereit für Krieg“. Irans Armee meldet 13 Schiffe, die in zwei Nächten bei Hormus auf Minen gelaufen seien, das Marinezentrum JMIC bestätigt das nicht. Es zählt für Dezember 22 getroffene Schiffe, laut amtlichen Berichten alle durch Geschosse. Der Schiffsverkehr liegt rund 80 % unter dem Niveau vor dem Krieg.",
         "meldungen": [
+          {
+            "tag": "Iran",
+            "titel": "Trump zu neuen Angriffen auf Iran: „Wir haben noch keine Entscheidung getroffen“",
+            "warum": "Das sagte er Axios am Telefon, einen Tag nach der Beratung mit seinem Sicherheitsteam. Demokraten wollen seinen Spielraum per Gesetz begrenzen, sobald der neue Kongress vereidigt ist.",
+            "quelle": "Axios",
+            "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
+            "zeit": "31.12., 18:55",
+            "medien": [
+              "Axios",
+              "JNS",
+              "TASS",
+              "Iran International"
+            ]
+          },
+          {
+            "tag": "Hormus",
+            "titel": "Marinezentrum zählt 22 getroffene Schiffe bei Hormus im Dezember, Minentreffer sind nicht bestätigt",
+            "warum": "Alle amtlichen Berichte nennen Geschosse als Ursache, nicht Minen. Das widerspricht Irans Darstellung. Vom 27. bis 30. Dezember fuhren rund 39 Schiffe am Tag durch, 2025 waren es etwa 138.",
+            "quelle": "The Defense Post",
+            "url": "https://thedefensepost.com/2026/12/31/hormuz-ships-struck-december/",
+            "zeit": "31.12., 16:07",
+            "medien": [
+              "The Defense Post",
+              "Iran International",
+              "Middle East Eye"
+            ]
+          },
           {
             "tag": "Iran",
             "titel": "Irans Außenminister Araghtschi: „Bereit für Krieg, besser vorbereitet als je zuvor“",
@@ -7841,33 +7870,6 @@
               "New York Times",
               "Investing.com",
               "The Hill",
-              "Iran International"
-            ]
-          },
-          {
-            "tag": "Iran",
-            "titel": "Trumps Sicherheitsberater beraten in Mar-a-Lago über Iran, womöglich auch über Kuba",
-            "warum": "Laut zwei Insidern ging es auch um mögliche Militärschläge. Die Demokraten, die nächste Woche den Kongress übernehmen, kündigen Untersuchungen an.",
-            "quelle": "Reuters",
-            "url": "https://kelo.com/2026/12/30/trump-aides-meet-on-iran-next-steps-possibly-cuba-sources-say/",
-            "zeit": "30.12., 23:17",
-            "medien": [
-              "Reuters",
-              "The Tribune",
-              "Al-Monitor"
-            ]
-          },
-          {
-            "tag": "Iran",
-            "titel": "Trumps Regierung ist uneins: begrenzte Schläge oder Rückkehr zum großen Krieg gegen Iran",
-            "warum": "Laut Wall Street Journal wollen einige Beamte nur defensive Schläge und die Seeblockade fortsetzen. Vizepräsident Vance warnt laut New York Times vor den politischen Risiken für die Republikaner.",
-            "quelle": "Arab Times",
-            "url": "https://www.arabtimesonline.com/news/trump-considers-major-iran-strikes-as-advisers-split-over-military-offensive-israel-raises-alert/",
-            "zeit": "31.12., 03:35",
-            "medien": [
-              "Arab Times",
-              "New York Times",
-              "Wall Street Journal",
               "Iran International"
             ]
           }
@@ -8323,6 +8325,20 @@
     },
     "diplomatie": [
       {
+        "tag": "Iran",
+        "titel": "Trump zu neuen Angriffen auf Iran: „Wir haben noch keine Entscheidung getroffen“",
+        "warum": "Das sagte er Axios am Telefon, einen Tag nach der Beratung mit seinem Sicherheitsteam. Demokraten wollen seinen Spielraum per Gesetz begrenzen, sobald der neue Kongress vereidigt ist.",
+        "quelle": "Axios",
+        "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
+        "zeit": "31.12., 18:55",
+        "medien": [
+          "Axios",
+          "JNS",
+          "TASS",
+          "Iran International"
+        ]
+      },
+      {
         "tag": "Ukraine",
         "titel": "Trump und Putin telefonieren 40 Minuten: Neue Ukraine-Gespräche in Abu Dhabi im Januar möglich",
         "warum": "Putin will laut Kreml eine umfassende Lösung und keine kurze Feuerpause. Trump sagt, er habe das „starke Gefühl“, dass Putin den Krieg beenden wolle. Die erste Runde im November brachte keinen Durchbruch.",
@@ -8348,20 +8364,6 @@
           "Fox News",
           "CNN",
           "ZDFheute"
-        ]
-      },
-      {
-        "tag": "Iran",
-        "titel": "New York Times: Trump erwägt ernsthaft neue große Angriffe auf Iran, Israels Militär ist in hoher Alarmbereitschaft",
-        "warum": "Entschieden ist nichts. Finanzminister Bessent warnt laut dem Bericht vor höheren Energiepreisen und mehr Inflation. Auf das Gesprächsangebot der USA hat Teheran nicht inhaltlich geantwortet.",
-        "quelle": "Investing.com",
-        "url": "https://www.yahoo.com/news/politics/articles/trump-weighs-fresh-iran-strikes-030216076.html",
-        "zeit": "31.12., 04:02",
-        "medien": [
-          "New York Times",
-          "Investing.com",
-          "The Hill",
-          "Iran International"
         ]
       },
       {
@@ -8578,19 +8580,19 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, IOM, libanesisches Gesundheitsministerium, Houthi-Behörden laut Reuters, UN-Angaben zu Kuba laut Al Jazeera; UN News 7. und 17.12.; Dabanga (Sudan, 21.12.); Al Jazeera (Sudan, 29. und 30.12.); Kyiv Post (30.12.); Arab News (31.12.); Stand 31.12.2026"
   },
   "briefing": {
-    "stand": "31.12., 18:07 Uhr",
+    "stand": "31.12., 20:05 Uhr",
     "saetze": [
       {
         "tag": "Golf",
-        "text": "Trump erwägt ernsthaft neue große Angriffe auf Iran, entschieden ist nichts. Teheran ist nach eigenen Worten „bereit für Krieg“. Zugleich sollen die Houthis Minen im südlichen Roten Meer legen, 26 wurden laut der saudischen Koalition geräumt. Brent steigt um mehr als 6 % auf rund 90 $.",
-        "quelle": "Reuters",
-        "url": "https://www.jpost.com/middle-east/article-919967"
+        "text": "Trump hat über neue große Angriffe auf Iran nach eigenen Worten noch nicht entschieden. Irans Armee droht für diesen Fall mit einer „unbegrenzten Antwort“. Bei Hormus wurden im Dezember 22 Schiffe getroffen, laut amtlichen Berichten von Geschossen und nicht von Minen. Brent steigt um mehr als 6 % auf rund 90 $.",
+        "quelle": "Axios",
+        "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
       },
       {
         "tag": "Märkte",
-        "text": "Der S&P 500 fällt am letzten Handelstag um rund 1 %, es ist der vierte Verlusttag in Folge. Teures Öl treibt die US-Rendite für 10 Jahre auf 5,18 %. Für den 27. Januar sehen Händler 85 % Chance auf eine weitere Zinserhöhung der Fed. New York schließt um 22 Uhr.",
-        "quelle": "Bloomberg",
-        "url": "https://www.swissinfo.ch/eng/stocks-and-bonds-extend-losses-as-oil-prices-surge:-markets-wrap/92616744"
+        "text": "Der S&P 500 verliert am letzten Handelstag rund 1,4 %, es ist der vierte Verlusttag in Folge. Das Jahresplus schrumpft auf 5,6 %. Teures Öl treibt die US-Rendite für 10 Jahre auf 5,20 %. Für den 27. Januar sehen Händler 85 % Chance auf eine weitere Zinserhöhung der Fed. New York schließt um 22 Uhr.",
+        "quelle": "AP",
+        "url": "https://www.audacy.com/kdawn/news/business/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2"
       },
       {
         "tag": "Handel",
@@ -8600,9 +8602,9 @@
       },
       {
         "tag": "Ukraine",
-        "text": "Die Neujahrs-Waffenruhe hält weitgehend, heute kamen noch einmal je 350 Gefangene frei. Putin dankt in seiner Neujahrsansprache aber für die „landesweite Unterstützung“ des Krieges und verspricht den Sieg. Neue Gespräche in Abu Dhabi sind im Januar möglich.",
-        "quelle": "The Moscow Times",
-        "url": "https://www.themoscowtimes.com/2026/12/31/in-new-years-address-putin-thanks-russians-for-nationwide-support-of-war-a812649"
+        "text": "Die Neujahrs-Waffenruhe ist brüchig: In Charkiw tötete eine Drohne laut dem Bürgermeister ein Kind, zwei Menschen wurden verletzt. Zugleich kamen je 350 Gefangene frei. Putin verspricht in seiner Neujahrsansprache den Sieg. Neue Gespräche in Abu Dhabi sind im Januar möglich.",
+        "quelle": "Kyiv Independent",
+        "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/"
       },
       {
         "tag": "Deutschland",
@@ -8615,12 +8617,12 @@
       {
         "tag": "Märkte",
         "titel": "Wall Street verliert den vierten Tag in Folge, Öl und Fed belasten",
-        "text": "Reuters bestätigt den strengen Ton des Fed-Protokolls vom Mittwochabend. Fast alle Mitglieder halten weitere Zinserhöhungen für angemessen, wenn die Wirtschaft wie erwartet läuft. Einige wenige wären auch zu Schritten von mehr als 0,25 Punkten bereit. Die meisten finden, dass der Rückgang der Inflation ins Stocken geraten ist; die Kernrate PCE lag im November bei 3,4 %, das Ziel sind 2 %. Marktpreise zeigen 85 % für eine Erhöhung am 27. Januar, einen weiteren Schritt erwarten Händler im März oder April.\n\nDer S&P 500 lag kurz vor 17 Uhr rund 1 % im Minus, der Dow 0,9 %. Es ist der vierte Verlusttag in Folge. Am Mittwoch hatte der S&P 500 schon 0,8 % auf 7.331 Punkte verloren. Auch die Aktie des KI-Entwicklers Anthropic fiel im frühen Handel, um rund 6 %. Für 2026 steht im S&P 500 noch ein Plus von rund 7 %. Europa schnitt besser ab: Der Stoxx Europe 600 gewann im Jahr fast 12 %, der FTSE 100 gut 10 % und der Dax 8,6 %. Die Bergbaukonzerne Glencore und Antofagasta stiegen heute wegen des US-Kupferzolls um rund 6 %.\n\nDie Rendite zehnjähriger US-Anleihen steigt mit dem Ölpreis auf 5,18 %, das sind 0,1 Punkte mehr als am Vortag. New York handelt bis 22 Uhr, am 1. Januar ruht der Handel. In der Vorwoche stellten 188.000 Menschen in den USA einen Erstantrag auf Arbeitslosenhilfe, erwartet waren 190.000, davor waren es 182.000. Wer schon Hilfe bezieht, zählt zu 1,637 Mio., so wenige waren es zuletzt Anfang 2023. Es gibt also kaum Entlassungen, das stützt die strenge Linie der Fed. Wegen der dünnen Umsätze können Kurse heute stärker schwanken als sonst. Wichtig wird die nächste Woche: Am 5. Januar kommt die deutsche Inflation, am 6. die des Euroraums und am 8. der US-Arbeitsmarktbericht. Im November waren in den USA 6.000 Stellen verloren gegangen, das passt schlecht zu weiteren Zinserhöhungen.",
+        "text": "Reuters bestätigt den strengen Ton des Fed-Protokolls vom Mittwochabend. Fast alle Mitglieder halten weitere Zinserhöhungen für angemessen, wenn die Wirtschaft wie erwartet läuft. Einige wenige wären auch zu Schritten von mehr als 0,25 Punkten bereit. Die meisten finden, dass der Rückgang der Inflation ins Stocken geraten ist; die Kernrate PCE lag im November bei 3,4 %, das Ziel sind 2 %. Marktpreise zeigen 85 % für eine Erhöhung am 27. Januar, einen weiteren Schritt erwarten Händler im März oder April.\n\nDer S&P 500 und der Dow lagen um 19:18 Uhr je rund 1,4 % im Minus, der Nasdaq 1,7 %. Etwa 93 % der Aktien im S&P 500 fielen. Es ist der vierte Verlusttag in Folge. Am Mittwoch hatte der S&P 500 schon 0,8 % auf 7.331 Punkte verloren. Auch die Aktie des KI-Entwicklers Anthropic fiel im frühen Handel, um rund 6 %. Für 2026 steht im S&P 500 noch ein Plus von 5,6 %. Europa schnitt besser ab: Der Stoxx Europe 600 gewann im Jahr fast 12 %, der FTSE 100 gut 10 % und der Dax 8,6 %. Die Bergbaukonzerne Glencore und Antofagasta stiegen heute wegen des US-Kupferzolls um rund 6 %.\n\nDie Rendite zehnjähriger US-Anleihen steigt mit dem Ölpreis auf 5,20 %, am Vorabend waren es 5,06 %. New York handelt bis 22 Uhr, am 1. Januar ruht der Handel. In der Vorwoche stellten 188.000 Menschen in den USA einen Erstantrag auf Arbeitslosenhilfe, erwartet waren 190.000, davor waren es 182.000. Wer schon Hilfe bezieht, zählt zu 1,637 Mio., so wenige waren es zuletzt Anfang 2023. Es gibt also kaum Entlassungen, das stützt die strenge Linie der Fed. Wegen der dünnen Umsätze können Kurse heute stärker schwanken als sonst. Wichtig wird die nächste Woche: Am 5. Januar kommt die deutsche Inflation, am 6. die des Euroraums und am 8. der US-Arbeitsmarktbericht. Im November waren in den USA 6.000 Stellen verloren gegangen, das passt schlecht zu weiteren Zinserhöhungen.",
         "wirkung": [
           {
             "markt": "US-Renditen 10 J.",
             "richtung": "unsicher",
-            "warum": "Die Aussicht auf weitere Erhöhungen stützt die Renditen, mit 5,18 % ist viel davon eingepreist. Ein schwacher Arbeitsmarktbericht am 8. Januar würde sie drücken."
+            "warum": "Die Aussicht auf weitere Erhöhungen stützt die Renditen, mit 5,20 % ist viel davon eingepreist. Ein schwacher Arbeitsmarktbericht am 8. Januar würde sie drücken."
           },
           {
             "markt": "US-Dollar",
@@ -8638,14 +8640,14 @@
             "warum": "Der Handel ruht bis 4. Januar. Bleibt die Wall Street schwach, dürfte der Dax tiefer ins neue Jahr starten."
           }
         ],
-        "quelle": "Bloomberg",
-        "url": "https://www.swissinfo.ch/eng/stocks-and-bonds-extend-losses-as-oil-prices-surge:-markets-wrap/92616744",
-        "zeit": "31.12., 16:55"
+        "quelle": "AP",
+        "url": "https://www.audacy.com/kdawn/news/business/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2",
+        "zeit": "31.12., 19:23"
       },
       {
         "tag": "Golf",
-        "titel": "Trump erwägt neue Angriffe auf Iran, Minen auch im Roten Meer: Öl steigt um mehr als 6 %",
-        "text": "Laut New York Times erwägt Trump ernsthaft neue große Angriffe auf Iran. Israels Militär ist in hoher Alarmbereitschaft. Entschieden ist nichts, und seine Regierung ist uneins: Laut Wall Street Journal wollen einige Beamte nur defensive Schläge und die Seeblockade fortsetzen. Finanzminister Bessent warnt vor höheren Energiepreisen, Vizepräsident Vance vor den politischen Risiken. Am Mittwoch berieten die Sicherheitsberater in Mar-a-Lago. Laut CNN denkt Trump auch an einen Schlag gegen die Anlage Pickaxe Mountain, wo Israel angereichertes Uran vermutet. Irans Außenminister Araghtschi warnt, das Land sei „bereit für Krieg, besser vorbereitet als je zuvor“. Ein US-Angebot für neue Gespräche vom Dezember lehnte Teheran ab, weil es Sanktionen und Blockade nicht anspreche. Katar und Pakistan vermitteln.\n\nIrans Armee meldet, in zwei Nächten seien 13 Schiffe östlich der Straße von Hormus auf Minen gelaufen, sieben davon in der Nacht zu Donnerstag. Reuters konnte das nicht bestätigen. Fachleute vermuten, dass Iran die Schiffe selbst mit Drohnen und Raketen angreift. Das US-Militär hatte ähnliche Angaben der Revolutionsgarden in diesem Monat bestritten.\n\nZugleich wird das Rote Meer gefährlicher. Die saudische Koalition wirft den Houthis vor, im Süden Treibminen auf Schifffahrtsrouten zu legen, 26 seien schon geräumt. Das ist heikel, weil Saudi-Arabien über das Rote Meer die Straße von Hormus umgeht. Durch diese fahren rund 80 % weniger Schiffe als vor dem Krieg. Die Houthis bedrohen außerdem Schiffe in sieben saudischen Häfen und feuerten eine ballistische Rakete auf Riad, die abgefangen wurde. In Taiz starben laut einem Parteienbündnis zwei Menschen, mindestens 47 wurden verletzt.\n\nBrent kostet am späten Nachmittag rund 90 $, das sind mehr als 6 % mehr als am Vortag, WTI rund 81 $. Am Mittwoch war Öl noch gefallen, weil die US-Rohölvorräte um 5 Mio. Barrel stiegen. Für 2027 erwarten Analysten einen Überschuss. Brent liegt für 2026 rund 46 % im Plus, das wäre der größte Jahresgewinn seit 2021.",
+        "titel": "Trump lässt neue Angriffe auf Iran offen: Öl steigt um mehr als 6 %",
+        "text": "Laut New York Times erwägt Trump ernsthaft neue große Angriffe auf Iran. Israels Militär ist in hoher Alarmbereitschaft. Am Donnerstag sagte Trump Axios: „Wir haben noch keine Entscheidung getroffen.“ Laut dem israelischen Sender Kan drängen Saudi-Arabien und andere arabische Staaten auf Aufschub. Demokraten wollen Trumps Spielraum per Gesetz begrenzen, sobald der neue Kongress vereidigt ist. Trumps Regierung ist uneins: Laut Wall Street Journal wollen einige Beamte nur defensive Schläge und die Seeblockade fortsetzen. Finanzminister Bessent warnt vor höheren Energiepreisen, Vizepräsident Vance vor den politischen Risiken. Am Mittwoch berieten die Sicherheitsberater in Mar-a-Lago. Laut CNN denkt Trump auch an einen Schlag gegen die Anlage Pickaxe Mountain, wo Israel angereichertes Uran vermutet. Irans Außenminister Araghtschi warnt, das Land sei „bereit für Krieg, besser vorbereitet als je zuvor“. Ein Armeesprecher kündigt eine sofortige und unbegrenzte Antwort auf jeden Angriff an. Ein US-Angebot für neue Gespräche vom Dezember lehnte Teheran ab, weil es Sanktionen und Blockade nicht anspreche. Katar und Pakistan vermitteln.\n\nIrans Armee meldet, in zwei Nächten seien 13 Schiffe östlich der Straße von Hormus auf Minen gelaufen, sieben davon in der Nacht zu Donnerstag. Das Marinezentrum JMIC bestätigt das nicht: Es zählt für Dezember 22 getroffene Schiffe, amtliche Berichte nennen als Ursache stets Geschosse und keine Minen. Fachleute vermuten, dass Iran die Schiffe selbst mit Drohnen und Raketen angreift. Das US-Militär hatte ähnliche Angaben der Revolutionsgarden in diesem Monat bestritten.\n\nZugleich wird das Rote Meer gefährlicher. Die saudische Koalition wirft den Houthis vor, im Süden Treibminen auf Schifffahrtsrouten zu legen, 26 seien schon geräumt. Das ist heikel, weil Saudi-Arabien über das Rote Meer die Straße von Hormus umgeht. Durch diese fahren rund 80 % weniger Schiffe als vor dem Krieg. Die Houthis bedrohen außerdem Schiffe in sieben saudischen Häfen und feuerten eine ballistische Rakete auf Riad, die abgefangen wurde. In Taiz starben laut einem Parteienbündnis zwei Menschen, mindestens 47 wurden verletzt.\n\nBrent kostet am späten Nachmittag rund 90 $, das sind mehr als 6 % mehr als am Vortag, WTI rund 81 $. Am Mittwoch war Öl noch gefallen, weil die US-Rohölvorräte um 5 Mio. Barrel stiegen. Für 2027 erwarten Analysten einen Überschuss. Brent liegt für 2026 rund 46 % im Plus, das wäre der größte Jahresgewinn seit 2021.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -8668,9 +8670,9 @@
             "warum": "Steigt Öl weiter, wird Kerosin teurer. Brent kostet schon rund 90 $; fällt der Preis wieder, hält sich die Belastung in Grenzen."
           }
         ],
-        "quelle": "Bloomberg",
-        "url": "https://www.swissinfo.ch/eng/stocks-and-bonds-extend-losses-as-oil-prices-surge:-markets-wrap/92616744",
-        "zeit": "31.12., 16:55"
+        "quelle": "Axios",
+        "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
+        "zeit": "31.12., 18:55"
       },
       {
         "tag": "Handel",
@@ -8704,8 +8706,8 @@
       },
       {
         "tag": "Ukraine",
-        "titel": "Die Waffenruhe hält offenbar, je 350 Gefangene kommen frei",
-        "text": "Seit Mittwoch, 22:01 Uhr, schweigen in der Ukraine offiziell die Waffen, die Pause gilt für 48 Stunden und auch im Schwarzen Meer. In der Nacht gab es laut RFE/RL weder Luftalarm noch gemeldete Gefechte. Russland wirft der Ukraine 420 Verstöße mit Artillerie und Drohnen vor, sagt aber selbst, dass an der ganzen Front weniger geschossen wird. Heute kamen noch einmal je 350 Gefangene frei, beide Seiten bestätigen das. Die dritte Waffenruhe folgt vom 5. bis 7. Januar, für den 7. Januar ist ein weiterer Austausch von je 500 Gefangenen vorgesehen.\n\nKurz davor eskalierte der Luftkrieg. In Kiew fiel in sieben von zehn Bezirken der Strom aus. Selenskyj sagt, Teile des Energiesystems müssten fast vollständig neu gebaut werden. Im russischen Lgow starben laut dem Gouverneur 21 Menschen durch einen ukrainischen Angriff, rund 40 wurden verletzt. An der Front rückte laut ISW auch am 29. Dezember keine Seite vor.\n\nTrump und Putin telefonierten 40 Minuten. Neue Gespräche in Abu Dhabi sind im Januar möglich, die erste Runde im November brachte keinen Durchbruch. Trump sagt, er habe das „starke Gefühl“, dass Putin den Krieg beenden wolle. In seiner Neujahrsansprache dankte Putin den Russen für die „landesweite Unterstützung“ des Krieges und sagte den Soldaten, man werde gemeinsam siegen. Er will laut Kreml keine kurze Feuerpause, sondern eine umfassende Lösung. Außenminister Lawrow macht laut ISW Moskaus Forderungen von 2021 zur Grundlage. Das spricht gegen schnelle Fortschritte.",
+        "titel": "Kind in Charkiw getötet: Die Neujahrs-Waffenruhe ist brüchig",
+        "text": "Seit Mittwoch, 22:01 Uhr, schweigen in der Ukraine offiziell die Waffen, die Pause gilt für 48 Stunden und auch im Schwarzen Meer. In der Nacht blieb es laut RFE/RL ruhig. Am Mittag trafen dann laut Bürgermeister Terechow zwei russische Drohnen dieselbe Stelle in Charkiw. In einem Auto starb ein Kind, der Vater und ein weiteres Kind wurden verletzt. AP konnte das nicht unabhängig bestätigen. Russland wirft der Ukraine 420 Verstöße mit Artillerie und Drohnen vor, sagt aber selbst, dass an der ganzen Front weniger geschossen wird. Heute kamen noch einmal je 350 Gefangene frei, beide Seiten bestätigen das. Die dritte Waffenruhe folgt vom 5. bis 7. Januar, für den 7. Januar ist ein weiterer Austausch von je 500 Gefangenen vorgesehen.\n\nKurz davor eskalierte der Luftkrieg. In Kiew fiel in sieben von zehn Bezirken der Strom aus. Selenskyj sagt, Teile des Energiesystems müssten fast vollständig neu gebaut werden. Im russischen Lgow starben laut dem Gouverneur 21 Menschen durch einen ukrainischen Angriff, rund 40 wurden verletzt. An der Front rückte laut ISW auch am 29. Dezember keine Seite vor.\n\nTrump und Putin telefonierten 40 Minuten. Neue Gespräche in Abu Dhabi sind im Januar möglich, die erste Runde im November brachte keinen Durchbruch. Trump sagt, er habe das „starke Gefühl“, dass Putin den Krieg beenden wolle. In seiner Neujahrsansprache dankte Putin den Russen für die „landesweite Unterstützung“ des Krieges und sagte den Soldaten, man werde gemeinsam siegen. Er will laut Kreml keine kurze Feuerpause, sondern eine umfassende Lösung. Außenminister Lawrow macht laut ISW Moskaus Forderungen von 2021 zur Grundlage. Das spricht gegen schnelle Fortschritte.",
         "wirkung": [
           {
             "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
@@ -8724,8 +8726,8 @@
           }
         ],
         "quelle": "Kyiv Independent",
-        "url": "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/",
-        "zeit": "31.12., 11:27"
+        "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/",
+        "zeit": "31.12., 14:34"
       },
       {
         "tag": "Kuba",
@@ -8832,9 +8834,9 @@
     ]
   },
   "energie": {
-    "stand": "31.12. 18:07",
+    "stand": "31.12. 20:05",
     "oel": {
-      "lage": "Öl steigt am Donnerstag um mehr als 6 %, Brent auf rund 90 $ und WTI auf rund 81 $: Laut New York Times erwägt Trump neue große Angriffe auf Iran, dazu meldet Teheran 13 getroffene Schiffe bei Hormus, und im Roten Meer sollen die Houthis Minen legen. Gebremst wird der Anstieg durch höhere US-Rohölvorräte (+5 Mio. Barrel) und den für 2027 erwarteten Überschuss.",
+      "lage": "Öl steigt am Donnerstag um mehr als 6 %, Brent auf rund 90 $ und WTI auf rund 81 $: Laut New York Times erwägt Trump neue große Angriffe auf Iran, entschieden hat er nach eigenen Worten noch nicht, bei Hormus wurden im Dezember laut dem Marinezentrum JMIC 22 Schiffe getroffen, und im Roten Meer sollen die Houthis Minen legen. Gebremst wird der Anstieg durch höhere US-Rohölvorräte (+5 Mio. Barrel) und den für 2027 erwarteten Überschuss.",
       "foerderung": [
         {
           "land": "USA",
@@ -8944,9 +8946,9 @@
     "gas": {
       "lage": "TTF steigt am Donnerstag um knapp 4 % auf rund 66 €/MWh, weil neue US-Angriffe auf Iran möglich sind. Am Mittwoch war Gas so billig wie zuletzt im August. Mildes Wetter und viel LNG drücken den Preis, die deutschen Speicher waren zuletzt aber nur zu 45,4 % gefüllt (Vorjahr 59,1 %). Ab morgen ist russisches LNG in der EU ganz verboten.",
       "ttf": {
-        "wert": 66.23,
+        "wert": 66.34,
         "datum": "31.12.",
-        "veraenderung": 3.6
+        "veraenderung": 3.8
       },
       "speicher": {
         "eu": 54.8,
@@ -9157,15 +9159,15 @@
       },
       {
         "tag": "Hormus",
-        "titel": "Irans Armee: 13 Schiffe sind in zwei Nächten bei Hormus auf Minen gelaufen",
-        "warum": "Sieben davon sollen in der Nacht zu Donnerstag getroffen worden sein. Bestätigt ist das nicht. Fachleute vermuten laut Reuters, dass Iran die Schiffe selbst mit Drohnen und Raketen angreift.",
-        "quelle": "Reuters",
-        "url": "https://www.arabnews.pk/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3011559",
-        "zeit": "31.12., 07:44",
+        "titel": "Marinezentrum zählt 22 getroffene Schiffe bei Hormus im Dezember, Minentreffer sind nicht bestätigt",
+        "warum": "Alle amtlichen Berichte nennen Geschosse als Ursache, nicht Minen. Das widerspricht Irans Darstellung. Vom 27. bis 30. Dezember fuhren rund 39 Schiffe am Tag durch, 2025 waren es etwa 138.",
+        "quelle": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/31/hormuz-ships-struck-december/",
+        "zeit": "31.12., 16:07",
         "medien": [
-          "Reuters",
-          "Euronews",
-          "The New Arab"
+          "The Defense Post",
+          "Iran International",
+          "Middle East Eye"
         ]
       },
       {
