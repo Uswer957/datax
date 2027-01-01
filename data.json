@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "01.01.2027, 12:06 Uhr",
+  "aktualisiert": "01.01.2027, 15:06 Uhr",
   "maerkte": {
     "schlagzeilen": [
       {
@@ -68,17 +68,15 @@
       },
       {
         "tag": "Zölle Kanada",
-        "titel": "Trump erhöht Zoll auf Autos aus Kanada von 25 auf 35 %, auch Autoteile sind betroffen",
-        "warum": "Bei Ware nach USMCA-Regeln zählt nur der Anteil, der nicht aus den USA stammt. Der Zoll greift binnen einer Woche nach der amtlichen Bekanntmachung. Kanadas Premier Carney nennt ihn „völlig ungerechtfertigt“. Angedroht waren 50 %.",
-        "quelle": "Fox Business",
-        "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa",
-        "zeit": "01.01., 00:35",
+        "titel": "Trump hebt Autozoll für Kanada auf 35 % und stellt zugleich eine Einigung in Aussicht",
+        "warum": "Wann der Zoll greift, ist offen, die amtliche Bekanntmachung fehlt noch. Premier Carney will antworten, sobald er gilt. Ontarios Premier Ford fordert 35 % auf US-Autos.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/roundup-2-trump-gegen-kanada-geht-der-zollkrieg-in-die-12255562",
+        "zeit": "01.01., 13:34",
         "medien": [
+          "dpa-AFX",
           "Fox Business",
-          "CNBC",
-          "NBC News",
-          "NPR",
-          "ZDFheute"
+          "SRF"
         ]
       },
       {
@@ -1100,16 +1098,29 @@
     "welt": [
       {
         "tag": "Iran",
-        "titel": "Iran lädt fünf Außenminister zu Sicherheitsgesprächen nach Teheran ein",
-        "warum": "Erwartet werden die Türkei, Pakistan, Ägypten, Saudi-Arabien und Katar. Teheran nennt keinen Termin, Axios berichtet vom Sonntag. Das Treffen kann Trumps Angriffspläne bremsen, Zusagen der Gäste sind nicht bekannt.",
-        "quelle": "Anadolu",
-        "url": "https://www.aa.com.tr/en/middle-east/iran-to-host-6-nation-meeting-of-foreign-ministers-on-regional-security/4177635",
-        "zeit": "01.01.",
+        "titel": "Sechs Außenminister sollen am Sonntag in Teheran über den Krieg beraten",
+        "warum": "Irans Gäste kommen aus der Türkei, Saudi-Arabien, Katar, Ägypten und Pakistan. Es geht um einen eigenen Sicherheitsrahmen für die Region. Ein Ergebnis könnte Trumps Entscheidung über neue Angriffe beeinflussen.",
+        "quelle": "RFE/RL",
+        "url": "https://rferl.org/a/trump-says-nothing-imminent-on-iran-as-regional-powers-prepare-to-meet/33931687.html",
+        "zeit": "01.01., 11:45",
         "medien": [
+          "RFE/RL",
           "Anadolu",
-          "Reuters",
-          "Türkiye Today",
-          "Geo News"
+          "Axios"
+        ]
+      },
+      {
+        "tag": "Ukraine",
+        "titel": "Kiew und Moskau werfen sich Tausende Verstöße gegen die Waffenruhe vor",
+        "warum": "Die Ukraine zählt mehr als 5.700 Verstöße mit sechs Toten, Russland mehr als 4.000. Die Feuerpause endet heute um 22:01 Uhr. Nach der Weihnachtspause griffen beide Seiten sofort wieder an.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/",
+        "zeit": "01.01., 13:26",
+        "medien": [
+          "CBS News",
+          "AP",
+          "Washington Post",
+          "dpa"
         ]
       },
       {
@@ -1128,30 +1139,16 @@
       },
       {
         "tag": "Gaza",
-        "titel": "Israelische Angriffe töten am Neujahrstag mindestens 14 Menschen in Gaza, auch Kinder",
-        "warum": "Im Osten von Gaza-Stadt starben laut dem Schifa-Krankenhaus sieben Menschen in einem Wohnhaus. Israels Armee spricht von Angriffen auf Hamas-Kämpfer und prüft die Fälle noch. Seit Beginn der Waffenruhe im Oktober 2025 starben laut Gesundheitsbehörde fast 2.000 Palästinenser.",
-        "quelle": "AP",
-        "url": "https://www.clickondetroit.com/news/world/2027/01/01/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14/",
-        "zeit": "01.01., 11:36",
+        "titel": "Israelische Angriffe töten am Neujahrstag mindestens 15 Menschen in Gaza",
+        "warum": "Acht der Toten gehörten laut örtlichen Behörden zu einer Familie in Gaza-Stadt, darunter zwei Kinder. Die Angriffe dauern trotz der Waffenruhe von Oktober 2025 an, Israel hält rund 63 % des Gebiets.",
+        "quelle": "The National",
+        "url": "https://www.thenationalnews.com/news/mena/2027/01/01/israeli-strikes-kill-at-least-15-people-in-gaza-on-new-years-day/",
+        "zeit": "01.01., 11:45",
         "medien": [
+          "The National",
+          "Anadolu",
           "AP",
-          "Middle East Eye",
-          "WAFA",
-          "ZDFheute"
-        ]
-      },
-      {
-        "tag": "Ukraine",
-        "titel": "US-Militär: Waffenruhe hält ohne Fernangriffe, Kiew zählt 5.726 Verstöße und sechs Tote",
-        "warum": "Bis Freitagmorgen meldet der ukrainische Generalstab 4.681 Drohnenangriffe, 990 Mal Beschuss und 55 Sturmangriffe, dazu 15 Verletzte. Das US-Kommando Europa spricht von vereinzelter Aktivität entlang der Front.",
-        "quelle": "LB.ua",
-        "url": "https://en.lb.ua/news/2027/01/01/57100_us_european_command.html",
-        "zeit": "01.01., 07:35",
-        "medien": [
-          "LB.ua",
-          "Kyiv Post",
-          "Interfax-Ukraine",
-          "Censor.net"
+          "Middle East Eye"
         ]
       },
       {
@@ -1213,18 +1210,16 @@
         ]
       },
       {
-        "tag": "Zölle",
-        "titel": "Trump erhöht Zoll auf Autos aus Kanada von 25 auf 35 %, auch Autoteile sind betroffen",
-        "warum": "Bei Ware nach USMCA-Regeln zählt nur der Anteil, der nicht aus den USA stammt. Der Zoll greift binnen einer Woche nach der amtlichen Bekanntmachung. Kanadas Premier Carney nennt ihn „völlig ungerechtfertigt“. Angedroht waren 50 %.",
-        "quelle": "Fox Business",
-        "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa",
-        "zeit": "01.01., 00:35",
+        "tag": "Zölle Kanada",
+        "titel": "Trump hebt Autozoll für Kanada auf 35 % und stellt zugleich eine Einigung in Aussicht",
+        "warum": "Wann der Zoll greift, ist offen, die amtliche Bekanntmachung fehlt noch. Premier Carney will antworten, sobald er gilt. Ontarios Premier Ford fordert 35 % auf US-Autos.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/roundup-2-trump-gegen-kanada-geht-der-zollkrieg-in-die-12255562",
+        "zeit": "01.01., 13:34",
         "medien": [
+          "dpa-AFX",
           "Fox Business",
-          "CNBC",
-          "NBC News",
-          "NPR",
-          "ZDFheute"
+          "SRF"
         ]
       },
       {
@@ -1246,29 +1241,28 @@
     "deutschland": [
       {
         "tag": "Kraftstoff",
-        "titel": "Spritpreise springen nach Ende des Tankrabatts um rund 12 Cent je Liter",
-        "warum": "Der Sprung kam binnen einer Stunde nach Mitternacht, gegenüber dem Vortag sind es 14 bis 15 Cent. Viele Tankstellen waren nachts zu, der Anstieg kann weitergehen. Der Preisdeckel gilt ab 6. Januar.",
-        "quelle": "ZDFheute",
-        "url": "https://www.zdfheute.de/wirtschaft/spritpreise-ende-tankrabatt-preisanstieg-100.html",
-        "zeit": "01.01., 07:56",
+        "titel": "Zwei Preissprünge an einem Tag: Sprit wird um rund 17 Cent teurer, mittags kommen etwa 7 Cent dazu",
+        "warum": "Um 8:15 Uhr kostete E10 laut ADAC im Schnitt 2,053 €, Diesel 2,256 €. Der Tankrabatt von 16,7 Cent ist ausgelaufen. Der Preisdeckel ab 6. Januar begrenzt nur die Margen und wirkt laut RWI viel schwächer.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/roundup-2-tanken-wird-teurer-2027-beginnt-mit-zwei-12255561",
+        "zeit": "01.01., 13:28",
         "medien": [
+          "dpa-AFX",
           "ZDFheute",
-          "dpa",
-          "Tagesspiegel",
-          "web.de"
+          "t-online"
         ]
       },
       {
-        "tag": "Silvester",
-        "titel": "Silvesternacht meist friedlich: ein Toter durch Feuerwerk, über 200 Festnahmen in Berlin",
-        "warum": "Im niedersächsischen Saterland starb ein 39-Jähriger. In Berlin waren rund 4.000 Polizisten im Einsatz, am Brandenburger Tor feierten bis zu 22.000 Menschen. In Leipzig wurden Polizisten mit Pyrotechnik angegriffen.",
-        "quelle": "ZDFheute",
-        "url": "https://zdfheute.de/panorama/silvester-neujahr-2027-deutschland-100.html",
-        "zeit": "01.01., 03:53",
+        "tag": "Steuern",
+        "titel": "CSU fordert gesetzlichen Automatismus gegen die kalte Progression",
+        "warum": "Der Staat soll Mehreinnahmen durch Inflation jedes Jahr zurückgeben. 2027 würde das rund 4,2 Mrd. € kosten. Das steht im Entwurf für die CSU-Klausur ab 6. Januar. Auch CDU-Ministerpräsidenten lehnten einen Ausgleich zuletzt ab.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/csu-fordert-automatischen-ausgleich-der-kalten-progression-12255563",
+        "zeit": "01.01., 13:39",
         "medien": [
-          "ZDFheute",
-          "t-online",
-          "dpa"
+          "dpa-AFX",
+          "Handelsblatt",
+          "Wirtschaftswoche"
         ]
       },
       {
@@ -4394,6 +4388,21 @@
       "lage": "Der S&P 500 beendete 2026 bei 7.266 Punkten und einem Jahresplus von 6,1 %. Öl und Kupfer sprangen am letzten Tag nach oben, die US-Rendite stieg auf 5,21 %. Heute ruht der Handel, am Montag öffnen die Börsen wieder.",
       "meldungen": [
         {
+          "tag": "Zölle Kanada",
+          "titel": "Trump erhöht Zoll auf Autos aus Kanada von 25 auf 35 %, auch Autoteile sind betroffen",
+          "warum": "Bei Ware nach USMCA-Regeln zählt nur der Anteil, der nicht aus den USA stammt. Der Zoll greift binnen einer Woche nach der amtlichen Bekanntmachung. Kanadas Premier Carney nennt ihn „völlig ungerechtfertigt“. Angedroht waren 50 %.",
+          "quelle": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa",
+          "zeit": "01.01., 00:35",
+          "medien": [
+            "Fox Business",
+            "CNBC",
+            "NBC News",
+            "NPR",
+            "ZDFheute"
+          ]
+        },
+        {
           "tag": "Ausblick",
           "titel": "Arbeitsmarktbericht am 8. Januar wird der erste große Test für US-Aktien im neuen Jahr",
           "warum": "Ökonomen erwarten laut LSEG 67.000 neue Stellen und 4,1 % Arbeitslosigkeit. Im November gingen 6.000 Stellen verloren. Händler rechnen mit einer Zinserhöhung im Januar und einer weiteren im März oder April.",
@@ -4479,19 +4488,6 @@
             "Handelsblatt",
             "Stuttgarter Nachrichten",
             "ZDFheute"
-          ]
-        },
-        {
-          "tag": "Chipindustrie",
-          "titel": "SK Hynix bestellt bei ASML Maschinen für 6,53 Mrd. €",
-          "warum": "Es ist nach dem Auftrag vom März die zweite Großbestellung des Speicherherstellers in diesem Jahr. Geliefert wird schrittweise bis Ende 2028. Das zeigt, wie stark der KI-Boom die Nachfrage nach Speicherchips treibt.",
-          "quelle": "Seoul Economic Daily",
-          "url": "https://en.sedaily.com/business/2026/12/30/sk-hynix-adds-93-trillion-won-in-duv-lithography-tools",
-          "zeit": "30.12., 09:32",
-          "medien": [
-            "Seoul Economic Daily",
-            "The Next Web",
-            "Investing.com"
           ]
         }
       ]
@@ -5235,6 +5231,20 @@
       "lage": "Trump dämpft die Sorge vor einem sofortigen Angriff auf Iran, in der Nacht gab es aber Explosionen bei Bandar Abbas. Die Waffenruhe in der Ukraine endet heute Abend. Im Ostkongo soll einen Monat lang nicht gekämpft werden.",
       "meldungen": [
         {
+          "tag": "Ukraine",
+          "titel": "US-Militär: Waffenruhe hält ohne Fernangriffe, Kiew zählt 5.726 Verstöße und sechs Tote",
+          "warum": "Bis Freitagmorgen meldet der ukrainische Generalstab 4.681 Drohnenangriffe, 990 Mal Beschuss und 55 Sturmangriffe, dazu 15 Verletzte. Das US-Kommando Europa spricht von vereinzelter Aktivität entlang der Front.",
+          "quelle": "LB.ua",
+          "url": "https://en.lb.ua/news/2027/01/01/57100_us_european_command.html",
+          "zeit": "01.01., 07:35",
+          "medien": [
+            "LB.ua",
+            "Kyiv Post",
+            "Interfax-Ukraine",
+            "Censor.net"
+          ]
+        },
+        {
           "tag": "Iran",
           "titel": "Explosionen bei Bandar Abbas und auf der Insel Qeschm: USA und Iran bestreiten einen Angriff",
           "warum": "Die Ursache ist unklar, Schäden oder Opfer sind nicht bestätigt. Laut Provinzregierung wurde der Flughafen nicht getroffen. Laut Fox News landeten zugleich mehrere US-Tankflugzeuge in Tel Aviv.",
@@ -5328,27 +5338,27 @@
             "Arab News",
             "ZDFheute"
           ]
-        },
-        {
-          "tag": "Mosambik",
-          "titel": "34 aus Kirche entführte Männer in Mosambik enthauptet: Behörden bestätigen Angriffe, aber nicht die Totenzahl",
-          "warum": "Die Zahl nennt der örtliche Bischof. Mutmaßliche Dschihadisten hatten am 20. Dezember eine katholische Kapelle in der Provinz Niassa überfallen. Auch der Weltkirchenrat verurteilte die Tat.",
-          "quelle": "CBS News",
-          "url": "https://www.cbsnews.com/news/mozambique-confirms-attacks-reported-beheadings-christians/",
-          "zeit": "30.12., 14:09",
-          "medien": [
-            "CBS News",
-            "Fox News",
-            "Washington Times",
-            "UPI",
-            "ZDFheute"
-          ]
         }
       ]
     },
     "usa": {
       "lage": "Trump erhöht den Zoll auf Autos aus Kanada und besetzt den Posten bei der UN neu. Ab 3. Januar kontrollieren die Demokraten beide Kammern und wollen über den Kuba-Einsatz abstimmen lassen.",
       "meldungen": [
+        {
+          "tag": "Zölle",
+          "titel": "Trump erhöht Zoll auf Autos aus Kanada von 25 auf 35 %, auch Autoteile sind betroffen",
+          "warum": "Bei Ware nach USMCA-Regeln zählt nur der Anteil, der nicht aus den USA stammt. Der Zoll greift binnen einer Woche nach der amtlichen Bekanntmachung. Kanadas Premier Carney nennt ihn „völlig ungerechtfertigt“. Angedroht waren 50 %.",
+          "quelle": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa",
+          "zeit": "01.01., 00:35",
+          "medien": [
+            "Fox Business",
+            "CNBC",
+            "NBC News",
+            "NPR",
+            "ZDFheute"
+          ]
+        },
         {
           "tag": "Regierung",
           "titel": "Trump macht EPA-Chef Lee Zeldin zum kommissarischen UN-Botschafter, Waltz wird Sprecher des Weißen Hauses",
@@ -5441,25 +5451,39 @@
             "Handelsblatt",
             "ZDFheute"
           ]
-        },
-        {
-          "tag": "Iran",
-          "titel": "Trumps Sicherheitsberater beraten in Mar-a-Lago über Iran, womöglich auch über Kuba",
-          "warum": "Laut zwei Insidern ging es auch um mögliche Militärschläge. Die Demokraten, die nächste Woche den Kongress übernehmen, kündigen Untersuchungen an.",
-          "quelle": "Reuters",
-          "url": "https://kelo.com/2026/12/30/trump-aides-meet-on-iran-next-steps-possibly-cuba-sources-say/",
-          "zeit": "30.12., 23:17",
-          "medien": [
-            "Reuters",
-            "The Tribune",
-            "Al-Monitor"
-          ]
         }
       ]
     },
     "deutschland": {
       "lage": "Der Tankrabatt ist ausgelaufen, Zuzahlungen und Mindestlohn steigen. Die Silvesternacht verlief laut Polizei meist friedlich. In Sachsen-Anhalt wirbt AfD-Ministerpräsident Siegmund für das Ende der Brandmauer.",
       "meldungen": [
+        {
+          "tag": "Silvester",
+          "titel": "Silvesternacht meist friedlich: ein Toter durch Feuerwerk, über 200 Festnahmen in Berlin",
+          "warum": "Im niedersächsischen Saterland starb ein 39-Jähriger. In Berlin waren rund 4.000 Polizisten im Einsatz, am Brandenburger Tor feierten bis zu 22.000 Menschen. In Leipzig wurden Polizisten mit Pyrotechnik angegriffen.",
+          "quelle": "ZDFheute",
+          "url": "https://zdfheute.de/panorama/silvester-neujahr-2027-deutschland-100.html",
+          "zeit": "01.01., 03:53",
+          "medien": [
+            "ZDFheute",
+            "t-online",
+            "dpa"
+          ]
+        },
+        {
+          "tag": "Kraftstoff",
+          "titel": "Spritpreise springen nach Ende des Tankrabatts um rund 12 Cent je Liter",
+          "warum": "Der Sprung kam binnen einer Stunde nach Mitternacht, gegenüber dem Vortag sind es 14 bis 15 Cent. Viele Tankstellen waren nachts zu, der Anstieg kann weitergehen. Der Preisdeckel gilt ab 6. Januar.",
+          "quelle": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/spritpreise-ende-tankrabatt-preisanstieg-100.html",
+          "zeit": "01.01., 07:56",
+          "medien": [
+            "ZDFheute",
+            "dpa",
+            "Tagesspiegel",
+            "web.de"
+          ]
+        },
         {
           "tag": "Kraftstoff",
           "titel": "Ansturm vor Ende des Tankrabatts: Tankstellen laufen leer, Berliner Feuerwehr meldet Engpässe",
@@ -5536,32 +5560,6 @@
           "medien": [
             "dpa",
             "t-online"
-          ]
-        },
-        {
-          "tag": "Wirtschaft",
-          "titel": "Umfrage: Neun von zehn Unternehmen sind mit der Bundesregierung unzufrieden",
-          "warum": "Es ist der schlechteste Wert seit Beginn der Befragung im November 2025. Die Regierung verweist auf 446 beschlossene Vorhaben und über 30 Mrd. € Entlastung bei den Energiekosten.",
-          "quelle": "dpa",
-          "url": "https://www.oz-online.de/artikel/1716122/Nicht-geliefert-Unternehmer-unzufrieden-mit-Regierung",
-          "zeit": "30.12., 07:06",
-          "medien": [
-            "dpa",
-            "Ostfriesen-Zeitung"
-          ]
-        },
-        {
-          "tag": "Unternehmen",
-          "titel": "Tesla beantragt eine neue Werkshalle in Grünheide, Kosten: rund 3 Mrd. €",
-          "warum": "Dort sollen ab 2029 Robotaxis vom Typ Cybercab gebaut werden, langfristig bis zu eine Million Stück. Mehrere tausend neue Stellen sind geplant. Das Werk braucht dafür zusätzlich 200 Megawatt Strom.",
-          "quelle": "dpa-AFX",
-          "url": "https://www.finanzen.net/nachricht/aktien/tesla-stellt-antrag-fuer-bau-grosser-neuer-werkshalle-16138373",
-          "zeit": "30.12., 17:20",
-          "medien": [
-            "dpa-AFX",
-            "Handelsblatt",
-            "Stuttgarter Nachrichten",
-            "ZDFheute"
           ]
         }
       ]
@@ -5787,6 +5785,46 @@
       "lage": "Die Waffenruhe in der Ukraine endet heute um 22:01 Uhr. Am Golf bleibt die Lage gespannt, auch wenn Trump neue Angriffe nicht unmittelbar plant. Im Ostkongo beginnt eine einmonatige Feuerpause, im Libanon der Abzug der UN-Truppe.",
       "meldungen": [
         {
+          "tag": "Kongress",
+          "titel": "Trump meldet den Kuba-Angriff förmlich an den Kongress und nennt ihn „begrenzt und maßvoll“",
+          "warum": "Der Brief ist laut War Powers Resolution binnen 48 Stunden Pflicht. Belege für eine unmittelbare Bedrohung nannte Trump auf Nachfrage nicht. Er sagte auch, man könne „bis zum Ende gehen“.",
+          "quelle": "ABC News",
+          "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663",
+          "zeit": "30.12., 20:13",
+          "medien": [
+            "ABC News",
+            "AP",
+            "The Hill",
+            "Breitbart",
+            "Fox News"
+          ]
+        },
+        {
+          "tag": "Hormus",
+          "titel": "Marinezentrum zählt 22 getroffene Schiffe bei Hormus im Dezember, Minentreffer sind nicht bestätigt",
+          "warum": "Alle amtlichen Berichte nennen Geschosse als Ursache, nicht Minen. Das widerspricht Irans Darstellung. Vom 27. bis 30. Dezember fuhren rund 39 Schiffe am Tag durch, 2025 waren es etwa 138.",
+          "quelle": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/31/hormuz-ships-struck-december/",
+          "zeit": "31.12., 16:07",
+          "medien": [
+            "The Defense Post",
+            "Iran International",
+            "Middle East Eye"
+          ]
+        },
+        {
+          "tag": "Ukraine",
+          "titel": "Russland wirft der Ukraine 420 Verstöße gegen die Waffenruhe vor, meldet aber weniger Beschuss",
+          "warum": "Moskau spricht von Artillerie und Drohnen, erklärt die Feuerpause aber nicht für gescheitert. Sie gilt bis 1. Januar, 22:01 Uhr.",
+          "quelle": "AFP",
+          "url": "https://de.nachrichten.yahoo.com/russland-wirft-ukraine-verst%C3%B6%C3%9Fe-gegen-104429126.html",
+          "zeit": "31.12., 11:44",
+          "medien": [
+            "AFP",
+            "ORF"
+          ]
+        },
+        {
           "tag": "Gaza",
           "titel": "Israelische Angriffe töten am Neujahrstag mindestens 14 Menschen in Gaza, auch Kinder",
           "warum": "Im Osten von Gaza-Stadt starben laut dem Schifa-Krankenhaus sieben Menschen in einem Wohnhaus. Israels Armee spricht von Angriffen auf Hamas-Kämpfer und prüft die Fälle noch. Seit Beginn der Waffenruhe im Oktober 2025 starben laut Gesundheitsbehörde fast 2.000 Palästinenser.",
@@ -5850,43 +5888,6 @@
           "zeit": "31.12., 11:18",
           "medien": [
             "Sudan Tribune"
-          ]
-        },
-        {
-          "tag": "Jemen",
-          "titel": "Houthis melden Angriffe auf saudische Energieanlagen und fordern die Räumung von sieben Häfen am Roten Meer",
-          "warum": "Genannt werden Anlagen in Nadschran und Dschasan, eine Aramco-Pumpstation östlich von Yanbu und der Flughafen Abha. Saudi-Arabien bestätigt das nicht. Schiffen, die etwa Dschidda oder Yanbu nicht meiden, drohen die Houthis mit Beschuss.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
-          "zeit": "30.12.",
-          "medien": [
-            "Al Jazeera",
-            "Reuters"
-          ]
-        },
-        {
-          "tag": "Hormus",
-          "titel": "Katarischer LNG-Tanker „Bu Samra“ in der Straße von Hormus getroffen",
-          "warum": "Die Reederei Nakilat spricht von „unbekannten Objekten“, verletzt wurde niemand. Es ist ihr vierter Vorfall im Dezember. Katar gehört zu den größten LNG-Exporteuren, das macht Hormus auch für den Gaspreis wichtig.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
-          "zeit": "29.12.",
-          "medien": [
-            "Al Jazeera",
-            "Arab News",
-            "TASS"
-          ]
-        },
-        {
-          "tag": "Luftkrieg",
-          "titel": "Acht Tote und 56 Verletzte binnen eines Tages: Russische Angriffe kappen Strom, Heizung und Wasser",
-          "warum": "Am schwersten traf es Saporischschja mit fünf Toten. Die Angriffe kamen Stunden vor Beginn der Neujahrs-Waffenruhe.",
-          "quelle": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/",
-          "zeit": "30.12., 10:56",
-          "medien": [
-            "Kyiv Independent",
-            "ABC News"
           ]
         }
       ]
@@ -7152,6 +7153,20 @@
       "lage": "Seit heute gelten das EU-Verbot für russisches LNG und die niedrigere Stromsteuer, der Tankrabatt ist ausgelaufen. Brent beendete 2026 bei 90,33 $. Vor Oman wurde in der Nacht ein Tanker getroffen.",
       "meldungen": [
         {
+          "tag": "Kraftstoff",
+          "titel": "Spritpreise springen nach Ende des Tankrabatts um rund 12 Cent je Liter",
+          "warum": "Der Sprung kam binnen einer Stunde nach Mitternacht, gegenüber dem Vortag sind es 14 bis 15 Cent. Viele Tankstellen waren nachts zu, der Anstieg kann weitergehen. Der Preisdeckel gilt ab 6. Januar.",
+          "quelle": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/spritpreise-ende-tankrabatt-preisanstieg-100.html",
+          "zeit": "01.01., 07:56",
+          "medien": [
+            "ZDFheute",
+            "dpa",
+            "Tagesspiegel",
+            "web.de"
+          ]
+        },
+        {
           "tag": "Rechenzentren",
           "titel": "Xcel Energy liefert 20 Jahre Strom an ein KI-Rechenzentrum und investiert 8 Mrd. $",
           "warum": "Dafür entstehen rund 4.400 Megawatt neue Leistung. Der Kunde bleibt ungenannt und trägt die Mehrkosten. Behörden müssen noch zustimmen, die Anträge folgen 2027.",
@@ -7233,19 +7248,6 @@
           "medien": [
             "Iran International",
             "Straits Daily Brief"
-          ]
-        },
-        {
-          "tag": "Rotes Meer",
-          "titel": "Tanker an der Aramco-Raffinerie Dschasan von Geschoss getroffen, Besatzung unverletzt",
-          "warum": "Die Raffinerie kann 400.000 Barrel am Tag verarbeiten. Wer geschossen hat, ist offen. Saudi-Arabien hob seine Warnung für die Region nach wenigen Minuten wieder auf.",
-          "quelle": "Reuters",
-          "url": "https://www.brecorder.com/news/40455982/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery",
-          "zeit": "30.12., 04:14",
-          "medien": [
-            "Reuters",
-            "Al Jazeera",
-            "Express Tribune"
           ]
         }
       ]
@@ -7565,7 +7567,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 01.01., 12:06 Uhr",
+    "stand": "Stand 01.01., 15:06 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7787,8 +7789,22 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Die zweite von drei 48-stündigen Waffenruhen endet heute um 22:01 Uhr. Laut US-Militär hält sie, Fernangriffe gab es nicht. Kiew zählt bis Freitagmorgen 5.726 Verstöße mit sechs toten Zivilisten, Moskau warf der Ukraine zuvor 420 vor. Nach der Weihnachtspause folgten sofort schwere Angriffe. Im Februar soll die Ukraine laut Selenskyj die ersten Gripen-Jets aus Schweden bekommen. In den Feiertagen kamen je 1.702 Gefangene frei, neue Gespräche in Abu Dhabi sind im Januar möglich.",
+        "lage": "Die zweite von drei 48-stündigen Waffenruhen endet heute um 22:01 Uhr. Laut US-Militär gab es keine Fernangriffe. Kiew zählt mehr als 5.700 Verstöße mit sechs toten Zivilisten, Moskau wirft der Ukraine mehr als 4.000 vor. Nach der Weihnachtspause folgten sofort schwere Angriffe. Russland gewann 2026 laut ISW nur 74 Quadratkilometer hinzu, das Portal Deep State kommt auf 846. Neue Gespräche in Abu Dhabi sind im Januar möglich.",
         "meldungen": [
+          {
+            "tag": "Ukraine",
+            "titel": "Kiew und Moskau werfen sich Tausende Verstöße gegen die Waffenruhe vor",
+            "warum": "Die Ukraine zählt mehr als 5.700 Verstöße mit sechs Toten, Russland mehr als 4.000. Die Feuerpause endet heute um 22:01 Uhr. Nach der Weihnachtspause griffen beide Seiten sofort wieder an.",
+            "quelle": "CBS News",
+            "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/",
+            "zeit": "01.01., 13:26",
+            "medien": [
+              "CBS News",
+              "AP",
+              "Washington Post",
+              "dpa"
+            ]
+          },
           {
             "tag": "Ukraine",
             "titel": "US-Militär: Waffenruhe hält ohne Fernangriffe, Kiew zählt 5.726 Verstöße und sechs Tote",
@@ -7831,18 +7847,6 @@
             ]
           },
           {
-            "tag": "Ukraine",
-            "titel": "Russland wirft der Ukraine 420 Verstöße gegen die Waffenruhe vor, meldet aber weniger Beschuss",
-            "warum": "Moskau spricht von Artillerie und Drohnen, erklärt die Feuerpause aber nicht für gescheitert. Sie gilt bis 1. Januar, 22:01 Uhr.",
-            "quelle": "AFP",
-            "url": "https://de.nachrichten.yahoo.com/russland-wirft-ukraine-verst%C3%B6%C3%9Fe-gegen-104429126.html",
-            "zeit": "31.12., 11:44",
-            "medien": [
-              "AFP",
-              "ORF"
-            ]
-          },
-          {
             "tag": "Russland",
             "titel": "Putin dankt in der Neujahrsansprache für „landesweite Unterstützung“ des Krieges",
             "warum": "„Gemeinsam werden wir siegen“, sagte er mitten in der Waffenruhe. Das klingt nicht nach baldigen Zugeständnissen.",
@@ -7863,20 +7867,32 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "Trump sagt, neue Angriffe auf Iran stünden nicht unmittelbar bevor, hält sich aber alles offen. Teheran lädt fünf Außenminister der Region zu Gesprächen ein, laut Axios am Sonntag. In der Nacht gab es Explosionen bei Bandar Abbas und auf Qeschm, die USA und Iran bestreiten einen Angriff. Nach dem Treffer auf den Tanker „Al Faya“ vor Oman werden drei Seeleute vermisst. Irans Marine meldet zwei weitere Tanker in Brand nach Minentreffern, unabhängig bestätigt ist das nicht. Im Dezember wurden bei Hormus laut dem Marinezentrum JMIC 22 Schiffe getroffen, der Verkehr liegt rund 80 % unter dem Niveau vor dem Krieg.",
+        "lage": "Trump sagt, neue Angriffe auf Iran stünden nicht unmittelbar bevor, hält sich aber alles offen. Am Sonntag sollen fünf Außenminister der Region zu Gesprächen nach Teheran kommen. In der Nacht gab es Explosionen bei Bandar Abbas und auf Qeschm, die USA und Iran bestreiten einen Angriff. Nach dem Treffer auf den Tanker „Al Faya“ vor Oman werden drei Seeleute vermisst. Iran meldet vier weitere Tanker in Brand nach Minentreffern, unabhängig bestätigt ist das nicht. Der Verkehr bei Hormus liegt rund 80 % unter dem Niveau vor dem Krieg.",
         "meldungen": [
           {
             "tag": "Iran",
-            "titel": "Iran lädt fünf Außenminister zu Sicherheitsgesprächen nach Teheran ein",
-            "warum": "Erwartet werden die Türkei, Pakistan, Ägypten, Saudi-Arabien und Katar. Teheran nennt keinen Termin, Axios berichtet vom Sonntag. Das Treffen kann Trumps Angriffspläne bremsen, Zusagen der Gäste sind nicht bekannt.",
-            "quelle": "Anadolu",
-            "url": "https://www.aa.com.tr/en/middle-east/iran-to-host-6-nation-meeting-of-foreign-ministers-on-regional-security/4177635",
-            "zeit": "01.01.",
+            "titel": "Sechs Außenminister sollen am Sonntag in Teheran über den Krieg beraten",
+            "warum": "Irans Gäste kommen aus der Türkei, Saudi-Arabien, Katar, Ägypten und Pakistan. Es geht um einen eigenen Sicherheitsrahmen für die Region. Ein Ergebnis könnte Trumps Entscheidung über neue Angriffe beeinflussen.",
+            "quelle": "RFE/RL",
+            "url": "https://rferl.org/a/trump-says-nothing-imminent-on-iran-as-regional-powers-prepare-to-meet/33931687.html",
+            "zeit": "01.01., 11:45",
             "medien": [
+              "RFE/RL",
               "Anadolu",
-              "Reuters",
-              "Türkiye Today",
-              "Geo News"
+              "Axios"
+            ]
+          },
+          {
+            "tag": "Hormus",
+            "titel": "Iran meldet vier brennende Tanker nach Minentreffern bei Hormus",
+            "warum": "Das teilen Armee und Revolutionsgarden mit, unabhängig bestätigt ist es nicht. Insgesamt will Irans Marine 13 Treffer in zwei Nächten gezählt haben. Amtliche Berichte zum Dezember nennen Geschosse, keine Minen.",
+            "quelle": "Xinhua",
+            "url": "https://english.news.cn/20270101/0332be9c16144142898a5271e870d186/c.html",
+            "zeit": "01.01., 12:19",
+            "medien": [
+              "Xinhua",
+              "Al Jazeera",
+              "IANS"
             ]
           },
           {
@@ -7920,19 +7936,6 @@
               "Reuters",
               "Gulf News"
             ]
-          },
-          {
-            "tag": "Hormus",
-            "titel": "Marinezentrum zählt 22 getroffene Schiffe bei Hormus im Dezember, Minentreffer sind nicht bestätigt",
-            "warum": "Alle amtlichen Berichte nennen Geschosse als Ursache, nicht Minen. Das widerspricht Irans Darstellung. Vom 27. bis 30. Dezember fuhren rund 39 Schiffe am Tag durch, 2025 waren es etwa 138.",
-            "quelle": "The Defense Post",
-            "url": "https://thedefensepost.com/2026/12/31/hormuz-ships-struck-december/",
-            "zeit": "31.12., 16:07",
-            "medien": [
-              "The Defense Post",
-              "Iran International",
-              "Middle East Eye"
-            ]
           }
         ]
       },
@@ -7942,8 +7945,20 @@
         "name": "USA – Kuba",
         "stufe": 2,
         "seit": "Januar 2026 (US-Ölblockade)",
-        "lage": "China will seine Hilfe für Kuba ausbauen und fordert ein Ende aller US-Militäraktionen. Trump lässt prüfen, ob Unterstützer Kubas in den USA nach einem Gesetz von 1954 belangt werden können. Havanna bestreitet Verhandlungen mit Washington. Der neue US-Kongress will kommende Woche über den Einsatz abstimmen.",
+        "lage": "Raúl Castro meldete sich erstmals seit dem US-Angriff und zeigte sich zuversichtlich. China will seine Hilfe für Kuba ausbauen und fordert ein Ende aller US-Militäraktionen. Trump lässt prüfen, ob Unterstützer Kubas in den USA nach einem Gesetz von 1954 belangt werden können. Havanna bestreitet Verhandlungen mit Washington. Der neue US-Kongress will kommende Woche über den Einsatz abstimmen.",
         "meldungen": [
+          {
+            "tag": "Kuba",
+            "titel": "Raúl Castro meldet sich erstmals nach dem US-Angriff: Kuba werde „alle Hindernisse überwinden“",
+            "warum": "Die Neujahrsbotschaft des 95-Jährigen erschien in der Parteizeitung „Granma“. Den Angriff vom Montag erwähnt er nicht. Er gilt hinter den Kulissen weiter als Schlüsselfigur.",
+            "quelle": "dpa-AFX",
+            "url": "https://www.ariva.de/news/erste-wortmeldung-nach-us-angriff-castro-demonstriert-12255552",
+            "zeit": "01.01., 12:59",
+            "medien": [
+              "dpa-AFX",
+              "TRT World"
+            ]
+          },
           {
             "tag": "Kuba",
             "titel": "China will seine Hilfe für Kuba nach dem US-Angriff ausbauen",
@@ -7995,21 +8010,6 @@
               "Fox News",
               "CNN",
               "ZDFheute"
-            ]
-          },
-          {
-            "tag": "Kongress",
-            "titel": "Trump meldet den Kuba-Angriff förmlich an den Kongress und nennt ihn „begrenzt und maßvoll“",
-            "warum": "Der Brief ist laut War Powers Resolution binnen 48 Stunden Pflicht. Belege für eine unmittelbare Bedrohung nannte Trump auf Nachfrage nicht. Er sagte auch, man könne „bis zum Ende gehen“.",
-            "quelle": "ABC News",
-            "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663",
-            "zeit": "30.12., 20:13",
-            "medien": [
-              "ABC News",
-              "AP",
-              "The Hill",
-              "Breitbart",
-              "Fox News"
             ]
           }
         ]
@@ -8387,16 +8387,15 @@
     "diplomatie": [
       {
         "tag": "Iran",
-        "titel": "Iran lädt fünf Außenminister zu Sicherheitsgesprächen nach Teheran ein",
-        "warum": "Erwartet werden die Türkei, Pakistan, Ägypten, Saudi-Arabien und Katar. Teheran nennt keinen Termin, Axios berichtet vom Sonntag. Das Treffen kann Trumps Angriffspläne bremsen, Zusagen der Gäste sind nicht bekannt.",
-        "quelle": "Anadolu",
-        "url": "https://www.aa.com.tr/en/middle-east/iran-to-host-6-nation-meeting-of-foreign-ministers-on-regional-security/4177635",
-        "zeit": "01.01.",
+        "titel": "Sechs Außenminister sollen am Sonntag in Teheran über den Krieg beraten",
+        "warum": "Irans Gäste kommen aus der Türkei, Saudi-Arabien, Katar, Ägypten und Pakistan. Es geht um einen eigenen Sicherheitsrahmen für die Region. Ein Ergebnis könnte Trumps Entscheidung über neue Angriffe beeinflussen.",
+        "quelle": "RFE/RL",
+        "url": "https://rferl.org/a/trump-says-nothing-imminent-on-iran-as-regional-powers-prepare-to-meet/33931687.html",
+        "zeit": "01.01., 11:45",
         "medien": [
+          "RFE/RL",
           "Anadolu",
-          "Reuters",
-          "Türkiye Today",
-          "Geo News"
+          "Axios"
         ]
       },
       {
@@ -8645,19 +8644,19 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, IOM, libanesisches Gesundheitsministerium, Houthi-Behörden laut Reuters, UN-Angaben zu Kuba laut Al Jazeera; UN News 7. und 17.12.; Dabanga (Sudan, 21.12.); Al Jazeera (Sudan, 29. und 30.12.); Kyiv Post (30.12.); Arab News (31.12.); Stand 31.12.2026"
   },
   "briefing": {
-    "stand": "01.01., 12:06 Uhr",
+    "stand": "01.01., 15:06 Uhr",
     "saetze": [
       {
         "tag": "Golf",
-        "text": "Nach dem Treffer auf einen Tanker vor Oman werden drei Seeleute vermisst. Trump sagt, neue Angriffe auf Iran stünden nicht unmittelbar bevor. Teheran lädt fünf Außenminister der Region ein, laut Axios schon für Sonntag. Brent schloss 2026 bei 90,33 $.",
-        "quelle": "Anadolu",
-        "url": "https://tribune.com.pk/story/2648403/2-indian-seafarers-missing-after-liberia-flagged-tanker-attacked-near-strait-of-hormuz"
+        "text": "Am Sonntag sollen fünf Außenminister der Region in Teheran über den Krieg beraten, der Ölhandel reagiert darauf erst danach. Trump sagt, neue Angriffe stünden nicht unmittelbar bevor. Nach dem Treffer auf einen Tanker vor Oman fehlen drei Seeleute. Brent schloss 2026 bei 90,33 $.",
+        "quelle": "RFE/RL",
+        "url": "https://rferl.org/a/trump-says-nothing-imminent-on-iran-as-regional-powers-prepare-to-meet/33931687.html"
       },
       {
         "tag": "Ukraine",
-        "text": "Die Waffenruhe endet heute um 22:01 Uhr. Laut US-Militär gab es bisher keine Fernangriffe, Kiew zählt aber 5.726 Verstöße mit sechs toten Zivilisten. Selenskyj erwartet im Februar die ersten Gripen-Jets aus Schweden.",
-        "quelle": "LB.ua",
-        "url": "https://en.lb.ua/news/2027/01/01/57100_us_european_command.html"
+        "text": "Die Waffenruhe endet heute um 22:01 Uhr. Kiew zählt mehr als 5.700 Verstöße mit sechs toten Zivilisten, Moskau mehr als 4.000. Fernangriffe gab es laut US-Militär nicht, nach der Weihnachtspause folgten sie aber sofort.",
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
       },
       {
         "tag": "Märkte",
@@ -8667,22 +8666,22 @@
       },
       {
         "tag": "Autos",
-        "text": "BMW und Mercedes rufen in China rund 772.000 Autos zurück, das kann die Aktien am Montag belasten. BYD verkaufte 2026 mit 4,6 Mio. Autos kaum mehr als im Vorjahr. Trump hebt den Zoll auf Autos aus Kanada auf 35 %.",
+        "text": "BMW und Mercedes rufen in China rund 772.000 Autos zurück, das kann die Aktien am Montag belasten. Trump hebt den Zoll auf Autos aus Kanada auf 35 %, hält eine Einigung aber für wahrscheinlich. BYD verkaufte 2026 mit 4,6 Mio. Autos kaum mehr als im Vorjahr.",
         "quelle": "dpa-AFX",
         "url": "https://www.finanzen.net/nachricht/aktien/bmw-und-mercedes-rufen-in-china-rund-772-000-autos-zurueck-16140388"
       },
       {
         "tag": "Deutschland",
-        "text": "Ohne Tankrabatt sprangen die Spritpreise kurz nach Mitternacht um rund 12 Cent je Liter, es kann noch mehr werden. Der Preisdeckel gilt erst ab 6. Januar. Zugleich sinkt die Stromsteuer, und der Mindestlohn steigt auf 14,60 €.",
-        "quelle": "ZDFheute",
-        "url": "https://www.zdfheute.de/wirtschaft/spritpreise-ende-tankrabatt-preisanstieg-100.html"
+        "text": "Sprit wurde seit Mitternacht gleich zweimal teurer: bis zum Morgen um rund 17 Cent, mittags um weitere 7 Cent je Liter. Am Morgen kostete E10 im Schnitt 2,053 €. Der Preisdeckel gilt erst ab 6. Januar. Der Mindestlohn steigt auf 14,60 €.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/roundup-2-tanken-wird-teurer-2027-beginnt-mit-zwei-12255561"
       }
     ],
     "details": [
       {
         "tag": "Golf",
-        "titel": "Trump bremst bei Iran, Teheran lädt die Nachbarn zu Gesprächen ein",
-        "text": "„Nichts Unmittelbares, aber Iran benimmt sich daneben“, sagte Trump am Silvesterabend in Mar-a-Lago. Ob er Angriffe plant, würde er nach eigenen Worten nicht verraten. Zuvor hatten New York Times, Axios und Wall Street Journal berichtet, dass er eine neue Welle großer Luftangriffe erwägt. Seine Regierung ist uneins: Finanzminister Bessent warnt vor höheren Energiepreisen, Vizepräsident Vance vor politischen Risiken. Irans Außenminister Araghtschi kündigt auf jeden Angriff eine schnelle und entschlossene Antwort an.\n\nTeheran sucht derweil Rückhalt in der Region. Außenamtssprecher Baghaei kündigte ein Treffen mit den Außenministern der Türkei, Pakistans, Ägyptens, Saudi-Arabiens und Katars an. Einen Termin nannte er nicht, Axios berichtet vom Sonntag. Zusagen der Gäste sind nicht bekannt. Katars Emir sprach am Donnerstag mit Trump über Entspannung und freie Schifffahrt.\n\nIn der Nacht meldeten iranische Medien Explosionen bei Bandar Abbas und auf der Insel Qeschm, beide liegen an der Straße von Hormus. Das US-Militär und Irans Behörden bestreiten einen Angriff, die Ursache ist offen. Vor dem omanischen Hafen Sohar traf ein unbekanntes Geschoss den Supertanker „Al Faya“. Laut Indiens Schifffahrtsminister werden drei Seeleute vermisst. Irans Marine meldet zudem zwei Tanker, die nach Minentreffern brennen, unabhängig bestätigt ist das nicht. Für Dezember zählt das Marinezentrum JMIC 22 getroffene Schiffe. Durch die Straße von Hormus fahren rund 80 % weniger Schiffe als vor dem Krieg. Brent schloss am Donnerstag bei 90,33 $, WTI bei knapp 81 $. Das Plus von rund 7 % täuscht etwas, weil am Mittwoch der teurere Februar-Kontrakt auslief. Ihm gegenüber sind es knapp 4 %. Im Jahr 2026 stieg Brent um rund 48 %, so stark wie seit 2021 nicht. Für 2027 erwarten Analysten laut Reuters im Schnitt 82,33 $ und einen Überschuss von rund 2,5 Mio. Barrel am Tag.",
+        "titel": "Trump bremst bei Iran, am Sonntag beraten die Nachbarn in Teheran",
+        "text": "„Nichts Unmittelbares, aber Iran benimmt sich daneben“, sagte Trump am Silvesterabend in Mar-a-Lago. Ob er Angriffe plant, würde er nach eigenen Worten nicht verraten. Zuvor hatten New York Times, Axios und Wall Street Journal berichtet, dass er eine neue Welle großer Luftangriffe erwägt. Seine Regierung ist uneins: Finanzminister Bessent warnt vor höheren Energiepreisen, Vizepräsident Vance vor politischen Risiken. Irans Außenminister Araghtschi kündigt auf jeden Angriff eine schnelle und entschlossene Antwort an.\n\nTeheran sucht derweil Rückhalt in der Region. Am Sonntag sollen die Außenminister der Türkei, Pakistans, Ägyptens, Saudi-Arabiens und Katars nach Teheran kommen, das berichten RFE/RL und Axios. Laut Außenamtssprecher Baghaei geht es um einen eigenen Sicherheitsrahmen für die Region. Pakistan hat im April schon einmal zwischen Washington und Teheran vermittelt. Katars Emir sprach am Donnerstag mit Trump über Entspannung und freie Schifffahrt.\n\nIn der Nacht meldeten iranische Medien Explosionen bei Bandar Abbas und auf der Insel Qeschm, beide liegen an der Straße von Hormus. Das US-Militär und Irans Behörden bestreiten einen Angriff, die Ursache ist offen. Vor dem omanischen Hafen Sohar traf ein unbekanntes Geschoss den Supertanker „Al Faya“. Laut Indiens Schifffahrtsminister werden drei Seeleute vermisst. Iran meldet zudem vier Tanker, die nach Minentreffern brennen, und spricht von 13 Treffern in zwei Nächten. Unabhängig bestätigt ist das nicht. Für Dezember zählt das Marinezentrum JMIC 22 getroffene Schiffe. Durch die Straße von Hormus fahren rund 80 % weniger Schiffe als vor dem Krieg. Brent schloss am Donnerstag bei 90,33 $, WTI bei knapp 81 $. Das Plus von rund 7 % täuscht etwas, weil am Mittwoch der teurere Februar-Kontrakt auslief. Ihm gegenüber sind es knapp 4 %. Im Jahr 2026 stieg Brent um rund 48 %, so stark wie seit 2021 nicht. Für 2027 erwarten Analysten laut Reuters im Schnitt 82,33 $ und einen Überschuss von rund 2,5 Mio. Barrel am Tag.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -8705,14 +8704,14 @@
             "warum": "Bleibt Öl bei 90 $, wird Kerosin teurer. Fällt der Kriegsaufschlag weg, entlastet das."
           }
         ],
-        "quelle": "Anadolu",
-        "url": "https://www.aa.com.tr/en/middle-east/iran-to-host-6-nation-meeting-of-foreign-ministers-on-regional-security/4177635",
-        "zeit": "01.01."
+        "quelle": "RFE/RL",
+        "url": "https://rferl.org/a/trump-says-nothing-imminent-on-iran-as-regional-powers-prepare-to-meet/33931687.html",
+        "zeit": "01.01., 11:45"
       },
       {
         "tag": "Ukraine",
-        "titel": "Waffenruhe hält ohne Fernangriffe und endet heute Abend",
-        "text": "Um 22:01 Uhr läuft die zweite von drei 48-stündigen Feuerpausen aus. Das US-Kommando Europa meldet keine Fernangriffe, nur vereinzelte Aktivität an der Front. Der ukrainische Generalstab zählt bis Freitagmorgen 5.726 russische Verstöße, davon 4.681 mit Drohnen. Sechs Zivilisten starben, 15 Menschen wurden verletzt. In Charkiw traf eine Drohne laut dem Bürgermeister ein Auto und tötete einen 16-Jährigen. Moskau wirft Kiew 420 Verstöße vor. Unabhängig geprüft ist beides nicht. Die nächste Pause gilt vom 5. bis 7. Januar.\n\nHeute Nacht ist Vorsicht angebracht: Nach der Weihnachts-Waffenruhe griff Russland Kiew und andere Städte sofort wieder massiv an. Kurz vor der jetzigen Pause waren es laut ISW 350 Drohnen und 62 Raketen. An der Front rückte die Ukraine laut ISW zuletzt im Norden der Region Charkiw und Richtung Slowjansk vor. Armeechef Drapatyj spricht von mehr als 1.200 Quadratkilometern, die 2026 zurückerobert wurden. Für Februar kündigt Selenskyj die ersten schwedischen Gripen-Kampfjets an, zunächst sollen es 16 ältere Maschinen sein.\n\nDiplomatisch gibt es kleine Fortschritte. In den Feiertagen kamen auf jeder Seite 1.702 Gefangene frei, um den 7. Januar sollen je 500 folgen. Neue Gespräche in Abu Dhabi sind im Januar möglich. Putin versprach den Soldaten in seiner Neujahrsansprache aber den gemeinsamen Sieg.",
+        "titel": "Waffenruhe endet heute Abend, beide Seiten melden Tausende Verstöße",
+        "text": "Um 22:01 Uhr läuft die zweite von drei 48-stündigen Feuerpausen aus. Das US-Kommando Europa meldet keine Fernangriffe, nur vereinzelte Aktivität an der Front. Der ukrainische Generalstab zählt bis Freitagmorgen 5.726 russische Verstöße, davon 4.681 mit Drohnen. Sechs Zivilisten starben, 15 Menschen wurden verletzt. In Charkiw traf eine Drohne laut dem Bürgermeister ein Auto und tötete einen 16-Jährigen. Moskau wirft Kiew mehr als 4.000 Verstöße vor. Unabhängig geprüft ist beides nicht. Die nächste Pause gilt vom 5. bis 7. Januar.\n\nHeute Nacht ist Vorsicht angebracht: Nach der Weihnachts-Waffenruhe griff Russland Kiew und andere Städte sofort wieder massiv an. Kurz vor der jetzigen Pause waren es laut ISW 350 Drohnen und 62 Raketen. An der Front rückte die Ukraine laut ISW zuletzt im Norden der Region Charkiw und Richtung Slowjansk vor. Armeechef Drapatyj spricht von mehr als 1.200 Quadratkilometern, die 2026 zurückerobert wurden. Russland gewann laut ISW im ganzen Jahr nur 74 Quadratkilometer hinzu, das Portal Deep State kommt auf 846. Für Februar kündigt Selenskyj die ersten schwedischen Gripen-Kampfjets an, zunächst sollen es 16 ältere Maschinen sein.\n\nDiplomatisch gibt es kleine Fortschritte. In den Feiertagen kamen auf jeder Seite 1.702 Gefangene frei, um den 7. Januar sollen je 500 folgen. Neue Gespräche in Abu Dhabi sind im Januar möglich. Putin versprach den Soldaten in seiner Neujahrsansprache aber den gemeinsamen Sieg.",
         "wirkung": [
           {
             "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
@@ -8730,9 +8729,9 @@
             "warum": "Für den Euro zählt vor allem der Zinsabstand zu den USA, ein Friedensschluss ist nicht in Sicht."
           }
         ],
-        "quelle": "LB.ua",
-        "url": "https://en.lb.ua/news/2027/01/01/57100_us_european_command.html",
-        "zeit": "01.01., 07:35"
+        "quelle": "CBS News",
+        "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/",
+        "zeit": "01.01., 13:26"
       },
       {
         "tag": "Märkte",
@@ -8797,7 +8796,7 @@
       {
         "tag": "Handel",
         "titel": "35 % auf Autos aus Kanada, 15 % auf Kupfer: Das Jahr beginnt mit neuen US-Zöllen",
-        "text": "Trump erhöht den Zoll auf Pkw aus Kanada von 25 auf 35 %, neu sind 35 % auch auf zentrale Autoteile. Er begründet das mit Kanadas Gegenzöllen. Gedroht hatte er mit 50 %. Für Ware, die die Regeln des Abkommens USMCA erfüllt, zählt nur der Anteil, der nicht aus den USA stammt. Der Zoll greift binnen einer Woche nach der amtlichen Bekanntmachung, die am Abend noch fehlte. Premier Carney spricht von einem Verstoß gegen das Abkommen und kündigt „angemessene Maßnahmen“ an.\n\nSeit heute kostet die Einfuhr von raffiniertem Kupfer 15 % Zoll, ab 2028 sind es 30 %. Der Preis in New York stieg am Donnerstag um 10 %, zeitweise sogar um 18 %. Die Aktie des US-Förderers Freeport-McMoRan sprang um 12,5 %. Für Hersteller von Kabeln, Autos und Rechenzentren wird das Metall teurer.\n\nAuch mit China bleibt es angespannt. Trump hat chinesische Autos für mindestens 15 Jahre vom US-Markt verbannt. Laut AP gilt seit heute zudem das US-Chipgesetz, das auch ASML trifft. Peking droht mit Gegenmaßnahmen, dürfte nach Einschätzung von Regierungsberatern aber klein anfangen. Am 10. Januar endet Chinas Pause bei erweiterten Exportkontrollen für Seltene Erden.",
+        "text": "Trump erhöht den Zoll auf Pkw aus Kanada von 25 auf 35 %, neu sind 35 % auch auf zentrale Autoteile. Er begründet das mit Kanadas Gegenzöllen. Gedroht hatte er mit 50 %. Für Ware, die die Regeln des Abkommens USMCA erfüllt, zählt nur der Anteil, der nicht aus den USA stammt. Der Zoll greift binnen einer Woche nach der amtlichen Bekanntmachung, die noch fehlt. Trump sagte am Silvesterabend aber auch, man werde „wahrscheinlich eine Einigung“ erzielen. Premier Carney nennt den Schritt ungerechtfertigt und will antworten, sobald der Zoll gilt. Ontarios Premier Ford fordert 35 % auf US-Autos.\n\nSeit heute kostet die Einfuhr von raffiniertem Kupfer 15 % Zoll, ab 2028 sind es 30 %. Der Preis in New York stieg am Donnerstag um 10 %, zeitweise sogar um 18 %. Die Aktie des US-Förderers Freeport-McMoRan sprang um 12,5 %. Für Hersteller von Kabeln, Autos und Rechenzentren wird das Metall teurer.\n\nAuch mit China bleibt es angespannt. Trump hat chinesische Autos für mindestens 15 Jahre vom US-Markt verbannt. Laut AP gilt seit heute zudem das US-Chipgesetz, das auch ASML trifft. Pekings Handelsministerium kündigte heute „entschlossene Gegenmaßnahmen“ an, nannte aber keine Einzelheiten. Regierungsberater erwarten einen kleinen Anfang. Am 10. Januar endet Chinas Pause bei erweiterten Exportkontrollen für Seltene Erden.",
         "wirkung": [
           {
             "markt": "US-Autobauer (GM, Ford)",
@@ -8820,14 +8819,14 @@
             "warum": "Der Auftrag von SK Hynix über 6,53 Mrd. € stützt. Fallen Verkauf und Wartung in China weg: Druck."
           }
         ],
-        "quelle": "Fox Business",
-        "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa",
-        "zeit": "01.01., 00:35"
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/roundup-2-trump-gegen-kanada-geht-der-zollkrieg-in-die-12255562",
+        "zeit": "01.01., 13:34"
       },
       {
         "tag": "Deutschland",
         "titel": "Was sich seit heute ändert: Sprit, Gas, Gesundheit und Strom",
-        "text": "Der Tankrabatt von knapp 17 Cent je Liter ist ausgelaufen. Kurz nach Mitternacht stiegen die Preise laut Tankerkönig um rund 12 Cent, gegenüber dem Vortag um 14 bis 15 Cent. Am Silvestertag gab es deshalb lange Schlangen, in Berlin ging einigen Tankstellen der Sprit aus. Der ADAC rechnet zusätzlich mit 1 bis 3 Cent durch die höhere Klimaquote, die Branche insgesamt mit 20 bis 30 Cent. Der Preisdeckel greift am 6. Januar und gilt zunächst bis Ende April. Er begrenzt vor allem Ausreißer nach oben.\n\nKassenpatienten zahlen für Medikamente nun 7,50 bis 15 € dazu und im Krankenhaus 15 statt 10 € am Tag. Der Mindestlohn steigt auf 14,60 €, und die Stromsteuer sinkt für alle auf das EU-Minimum. Wer jetzt eine Solaranlage in Betrieb nimmt, muss auf die Förderung warten: Die EU hat das neue EEG noch nicht genehmigt, der Beschluss wird im ersten Quartal erwartet.\n\nSeit heute ist russisches Flüssiggas in der EU auch aus alten Langfristverträgen verboten. Der Gaspreis TTF stieg am Donnerstag um gut 4 % auf rund 67 €/MWh. Im Dezember war er um über 20 % gefallen. Die EU-Speicher sind zu weniger als 55 % gefüllt, so wenig wie seit 2021 nicht.",
+        "text": "Der Tankrabatt von 16,7 Cent je Liter ist ausgelaufen. Bis zum Morgen stiegen die Preise um rund 17 Cent, E10 kostete laut ADAC um 8:15 Uhr im Schnitt 2,053 €, Diesel 2,256 €. Um 12 Uhr kamen binnen einer halben Stunde noch einmal etwa 7 Cent dazu. Ob dieser Mittagssprung bleibt, ist offen, denn die 12-Uhr-Regel ist zum Jahreswechsel weggefallen. Der Preisdeckel greift am 6. Januar und gilt zunächst vier Monate. Er begrenzt nur die Margen und wirkt laut dem Institut RWI viel schwächer als der Rabatt.\n\nKassenpatienten zahlen für Medikamente nun 7,50 bis 15 € dazu und im Krankenhaus 15 statt 10 € am Tag. Der Mindestlohn steigt auf 14,60 €, und die Stromsteuer sinkt für alle auf das EU-Minimum. Wer jetzt eine Solaranlage in Betrieb nimmt, muss auf die Förderung warten: Die EU hat das neue EEG noch nicht genehmigt, der Beschluss wird im ersten Quartal erwartet.\n\nSeit heute ist russisches Flüssiggas in der EU auch aus alten Langfristverträgen verboten. Der Gaspreis TTF stieg am Donnerstag um gut 4 % auf rund 67 €/MWh. Im Dezember war er um über 20 % gefallen. Die EU-Speicher sind zu weniger als 55 % gefüllt, so wenig wie seit 2021 nicht.",
         "wirkung": [
           {
             "markt": "Verbraucherpreise Deutschland",
@@ -8850,9 +8849,9 @@
             "warum": "Kunden könnten Aufträge bis zur EU-Genehmigung verschieben. Kommt sie früh im Quartal, holt der Markt das nach."
           }
         ],
-        "quelle": "ZDFheute",
-        "url": "https://www.zdfheute.de/wirtschaft/spritpreise-ende-tankrabatt-preisanstieg-100.html",
-        "zeit": "01.01., 07:56"
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/roundup-2-tanken-wird-teurer-2027-beginnt-mit-zwei-12255561",
+        "zeit": "01.01., 13:28"
       }
     ],
     "begriffe": [
@@ -8909,9 +8908,9 @@
     ]
   },
   "energie": {
-    "stand": "01.01. 12:06",
+    "stand": "01.01. 15:06",
     "oel": {
-      "lage": "Brent schloss 2026 bei 90,33 $ und WTI bei knapp 81 $, ein Tagesplus von rund 7 und 6 %, weil Trump neue Angriffe auf Iran erwägt; am Abend sagte er, sie stünden nicht unmittelbar bevor. In der Nacht traf ein Geschoss einen Tanker vor Oman, drei Seeleute werden vermisst; für 2027 erwarten Analysten laut Reuters dennoch einen Überschuss von rund 2,5 Mio. Barrel am Tag und im Schnitt 82,33 $.",
+      "lage": "Brent schloss 2026 bei 90,33 $ und WTI bei knapp 81 $, ein Tagesplus von rund 7 und 6 %, weil Trump neue Angriffe auf Iran erwägt; am Abend sagte er, sie stünden nicht unmittelbar bevor. In der Nacht traf ein Geschoss einen Tanker vor Oman, drei Seeleute werden vermisst, am Sonntag beraten sechs Außenminister in Teheran; für 2027 erwarten Analysten laut Reuters dennoch einen Überschuss von rund 2,5 Mio. Barrel am Tag und im Schnitt 82,33 $.",
       "foerderung": [
         {
           "land": "USA",
@@ -9208,16 +9207,15 @@
     "news": [
       {
         "tag": "Kraftstoff",
-        "titel": "Spritpreise springen nach Ende des Tankrabatts um rund 12 Cent je Liter",
-        "warum": "Der Sprung kam binnen einer Stunde nach Mitternacht, gegenüber dem Vortag sind es 14 bis 15 Cent. Viele Tankstellen waren nachts zu, der Anstieg kann weitergehen. Der Preisdeckel gilt ab 6. Januar.",
-        "quelle": "ZDFheute",
-        "url": "https://www.zdfheute.de/wirtschaft/spritpreise-ende-tankrabatt-preisanstieg-100.html",
-        "zeit": "01.01., 07:56",
+        "titel": "Zwei Preissprünge an einem Tag: Sprit wird um rund 17 Cent teurer, mittags kommen etwa 7 Cent dazu",
+        "warum": "Um 8:15 Uhr kostete E10 laut ADAC im Schnitt 2,053 €, Diesel 2,256 €. Der Tankrabatt von 16,7 Cent ist ausgelaufen. Der Preisdeckel ab 6. Januar begrenzt nur die Margen und wirkt laut RWI viel schwächer.",
+        "quelle": "dpa-AFX",
+        "url": "https://www.ariva.de/news/roundup-2-tanken-wird-teurer-2027-beginnt-mit-zwei-12255561",
+        "zeit": "01.01., 13:28",
         "medien": [
+          "dpa-AFX",
           "ZDFheute",
-          "dpa",
-          "Tagesspiegel",
-          "web.de"
+          "t-online"
         ]
       },
       {
