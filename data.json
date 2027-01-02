@@ -1,7 +1,32 @@
 {
-  "aktualisiert": "02.01.2027, 12:07 Uhr",
+  "aktualisiert": "02.01.2027, 15:08 Uhr",
   "maerkte": {
     "schlagzeilen": [
+      {
+        "tag": "Öl",
+        "titel": "Irak setzt die Ölverladung bei Basra aus, nachdem zwei Drohnen über der Plattform explodierten",
+        "warum": "Vier Insider sagten Reuters inzwischen, dass alle Häfen im Süden des Landes stillstehen. Irak ist der zweitgrößte Förderer der Opec und exportiert dort den Großteil seines Öls.",
+        "quelle": "Iraqi News",
+        "url": "https://www.iraqinews.com/business/iraq-suspends-crude-oil-loading-at-platform-near-basra-oil-terminal/",
+        "zeit": "02.01., 11:32",
+        "medien": [
+          "Iraqi News",
+          "Reuters",
+          "Clash Report"
+        ]
+      },
+      {
+        "tag": "Öl",
+        "titel": "Iran meldet Angriffe auf Raffinerien in Saudi-Arabien und den Emiraten, bestätigt ist das nicht",
+        "warum": "Die Revolutionsgarden nennen Dschubail, Ras Tanura und Ruwais und sprechen von Vergeltung für Angriffe auf ein iranisches Chemiewerk. Aramco, Adnoc und die Regierungen äußerten sich zunächst nicht.",
+        "quelle": "Clash Report",
+        "url": "https://clashreport.com/world/articles/iran-s-irgc-claims-strikes-on-jubail-ras-tanura-and-ruwais-oil-facilities-k5wnalrcbg",
+        "zeit": "02.01., 14:26",
+        "medien": [
+          "Clash Report",
+          "Islamic Invitation Turkey"
+        ]
+      },
       {
         "tag": "Gas",
         "titel": "Katar stoppt den Betrieb an den LNG-Häfen Ras Laffan und Mesaieed und schickt alle Schiffe weg",
@@ -43,7 +68,7 @@
       },
       {
         "tag": "Öl",
-        "titel": "Iran verbietet Tankern ab 14:30 Uhr das Anlegen an Ölhäfen am Golf und droht mit Angriffen",
+        "titel": "Iran verbietet Tankern seit 14:30 Uhr das Anlegen an Ölhäfen am Golf und droht mit Angriffen",
         "warum": "Das Verbot gilt auch für den Golf von Oman und damit für Ausweichhäfen außerhalb von Hormus. Wer trotzdem belädt, ist für die Revolutionsgarden ein „legitimes Ziel“.",
         "quelle": "Bloomberg",
         "url": "https://www.business-standard.com/amp/world-news/iran-threatens-to-target-gulf-oil-terminals-amid-renewed-regional-conflict-127010200302_1.html",
@@ -53,18 +78,6 @@
           "Reuters",
           "Times of Israel",
           "Al Jazeera"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "Analysten halten nach dem Angriff auf Iran einen Ölpreis von 100 $ für möglich",
-        "warum": "Die Eurasia Group rechnet mit einem Sprung auf 100 $ oder mehr. US-Öl stieg im Wochenendhandel des Brokers IG schon um fast 8 %.",
-        "quelle": "Reuters",
-        "url": "https://www.timeslive.co.za/news/world/2027-01-02-renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/",
-        "zeit": "02.01., 08:43",
-        "medien": [
-          "Reuters",
-          "The National"
         ]
       },
       {
@@ -90,19 +103,6 @@
           "AP",
           "ABC News",
           "Seattle Times"
-        ]
-      },
-      {
-        "tag": "Zölle Kanada",
-        "titel": "Trump hebt Autozoll für Kanada auf 35 % und stellt zugleich eine Einigung in Aussicht",
-        "warum": "Wann der Zoll greift, ist offen, die amtliche Bekanntmachung fehlt noch. Premier Carney will antworten, sobald er gilt. Ontarios Premier Ford fordert 35 % auf US-Autos.",
-        "quelle": "dpa-AFX",
-        "url": "https://www.ariva.de/news/roundup-2-trump-gegen-kanada-geht-der-zollkrieg-in-die-12255562",
-        "zeit": "01.01., 13:34",
-        "medien": [
-          "dpa-AFX",
-          "Fox Business",
-          "SRF"
         ]
       }
     ],
@@ -210,7 +210,7 @@
     ],
     "renditen_stand": "Stand 31.12., Handelsschluss 2026, Quelle: CNBC, USA: AP – die Seite lädt Renditen live.",
     "watchlist": {
-      "stand": "Stand 02.01., 05:14 Uhr",
+      "stand": "Stand 02.01., 15:08 Uhr",
       "maerkte": [
         {
           "markt": "USA",
@@ -224,7 +224,7 @@
             {
               "name": "ExxonMobil",
               "symbol": "NYSE:XOM",
-              "grund": "Nach dem Angriff auf Iran stieg Brent auf Hyperliquid auf rund 95 $. Zu Kriegsbeginn im März 2026 gewann die Aktie am ersten Handelstag 2,2 %."
+              "grund": "Nach dem Angriff auf Iran stieg Brent auf Hyperliquid auf rund 97 $. Zu Kriegsbeginn im März 2026 gewann die Aktie am ersten Handelstag 2,2 %."
             },
             {
               "name": "Lockheed Martin",
@@ -255,7 +255,7 @@
             {
               "name": "Shell",
               "symbol": "NYSE:SHEL",
-              "grund": "Brent schloss 2026 bei 90,33 $ und stieg nach dem Angriff auf Hyperliquid auf rund 95 $. Am 8. Januar folgt der Ausblick auf das Quartal."
+              "grund": "Brent schloss 2026 bei 90,33 $ und stieg nach dem Angriff auf Hyperliquid auf rund 97 $. Am 8. Januar folgt der Ausblick auf das Quartal."
             },
             {
               "name": "Lufthansa",
@@ -391,7 +391,7 @@
       ]
     },
     "kalender": {
-      "stand": "02.01., 12:07 Uhr",
+      "stand": "02.01., 15:08 Uhr",
       "termine": [
         {
           "zeit": "2027-01-04T02:45:00+01:00",
@@ -638,7 +638,7 @@
       ]
     },
     "unternehmenskalender": {
-      "stand": "02.01., 12:07 Uhr",
+      "stand": "02.01., 15:08 Uhr",
       "termine": [
         {
           "zeit": "2027-01-01T12:00:00+01:00",
@@ -660,7 +660,7 @@
           "prognose": "481.871 Fahrzeuge",
           "vorher": "418.227 Fahrzeuge",
           "ist": null,
-          "lesart": "Den Termin hat Tesla nicht bestätigt, möglich ist auch Montag. Ab 483.900 Autos wäre 2026 ein Rekordjahr.",
+          "lesart": "Bis 15 Uhr lagen keine Zahlen vor. Den Termin hat Tesla nicht bestätigt, möglich ist auch Montag. Ab 483.900 Autos wäre 2026 ein Rekordjahr.",
           "ohne_zeit": true
         },
         {
@@ -1060,16 +1060,42 @@
   "politik": {
     "welt": [
       {
-        "tag": "Golf",
-        "titel": "US-Botschaft in Riad brennt nach Drohnentreffern, auch die Botschaft in Bagdad wird angegriffen",
-        "warum": "Ob es Opfer gab, ist unklar. Saudi-Arabien behält sich eine Antwort auf Irans Raketen vor, damit wächst die Gefahr, dass die Golfstaaten selbst Kriegspartei werden.",
+        "tag": "Iran",
+        "titel": "Iran erklärt, Chamenei lebe: Chef der Revolutionsgarden weist Todesmeldungen zurück",
+        "warum": "Ahmad Wahidi wurde selbst für tot erklärt und meldete sich nun im Staatsfernsehen. Israel sagt, es sei „zu früh“ für ein Urteil. Unabhängig geprüft ist beides nicht.",
+        "quelle": "24 News HD",
+        "url": "https://www.24newshd.tv/02-Jan-2027/iran-rejects-reports-mojtaba-khamenei-s-death-us-israeli-strike",
+        "zeit": "02.01., 14:28",
+        "medien": [
+          "24 News HD",
+          "L'Orient Today",
+          "Seoul Economic Daily"
+        ]
+      },
+      {
+        "tag": "Saudi-Arabien",
+        "titel": "Trümmer abgefangener iranischer Raketen töten zwölf Menschen bei Riad",
+        "warum": "13 weitere wurden laut Zivilschutz verletzt, getroffen wurden Werkstätten südlich der Stadt. Auch Kuwait meldet drei Tote durch Trümmer. Der Druck auf die Golfstaaten wächst, selbst zurückzuschlagen.",
         "quelle": "AP",
-        "url": "https://battlefordsnow.com/2027/01/02/the-us-embassy-in-the-saudi-capital-is-on-fire-after-being-struck-in-attack-2-officials-say/",
-        "zeit": "02.01.",
+        "url": "https://business-standard.com/amp/world-news/iranian-missile-interception-debris-kills-12-injures-13-in-saudi-arabia-127010200634_1.html",
+        "zeit": "02.01., 14:50",
         "medien": [
           "AP",
           "CBS News",
-          "Euronews"
+          "L'Orient Today"
+        ]
+      },
+      {
+        "tag": "Öl",
+        "titel": "Irak setzt die Ölverladung bei Basra aus, nachdem zwei Drohnen über der Plattform explodierten",
+        "warum": "Vier Insider sagten Reuters inzwischen, dass alle Häfen im Süden des Landes stillstehen. Irak ist der zweitgrößte Förderer der Opec und exportiert dort den Großteil seines Öls.",
+        "quelle": "Iraqi News",
+        "url": "https://www.iraqinews.com/business/iraq-suspends-crude-oil-loading-at-platform-near-basra-oil-terminal/",
+        "zeit": "02.01., 11:32",
+        "medien": [
+          "Iraqi News",
+          "Reuters",
+          "Clash Report"
         ]
       },
       {
@@ -1098,33 +1124,6 @@
           "Al Jazeera",
           "ZDFheute",
           "ORF"
-        ]
-      },
-      {
-        "tag": "Golf",
-        "titel": "Iran verbietet Tankern ab 14:30 Uhr das Anlegen an Ölhäfen am Golf und droht mit Angriffen",
-        "warum": "Das Verbot gilt auch für den Golf von Oman und damit für Ausweichhäfen außerhalb von Hormus. Wer trotzdem belädt, ist für die Revolutionsgarden ein „legitimes Ziel“.",
-        "quelle": "Bloomberg",
-        "url": "https://www.business-standard.com/amp/world-news/iran-threatens-to-target-gulf-oil-terminals-amid-renewed-regional-conflict-127010200302_1.html",
-        "zeit": "02.01., 08:40",
-        "medien": [
-          "Bloomberg",
-          "Reuters",
-          "Times of Israel",
-          "Al Jazeera"
-        ]
-      },
-      {
-        "tag": "Golf",
-        "titel": "Iran beschießt Israel und mehrere Golfstaaten, in Dubai stirbt ein Mensch durch Trümmer",
-        "warum": "Zwei weitere Menschen wurden verletzt. Saudi-Arabien fing nach eigenen Angaben fünf Raketen ab, Jordanien sieben. In Bahrain gab es Explosionen.",
-        "quelle": "Stars and Stripes",
-        "url": "https://www.stripes.com/theaters/middle_east/2027-01-02/iran-retaliation-strikes-us-forces-23925253.html",
-        "zeit": "02.01., 08:26",
-        "medien": [
-          "Stars and Stripes",
-          "CBS News",
-          "Gulf News"
         ]
       }
     ],
@@ -1199,16 +1198,15 @@
     "deutschland": [
       {
         "tag": "Iran",
-        "titel": "Merz beruft nach dem Angriff auf Iran das Sicherheitskabinett ein",
-        "warum": "Es geht um den Schutz von Deutschen, Diplomaten und Bundeswehrsoldaten in der Region und um Unterstützung für Israel. Beschlüsse waren bis zum Mittag nicht bekannt.",
-        "quelle": "Stuttgarter Zeitung",
-        "url": "https://www.stuttgarter-zeitung.de/politik/iran-krieg-bundesregierung-beruft-sicherheitskabinett-ein-79912721.html",
-        "zeit": "02.01., 10:21",
+        "titel": "Bundesregierung ist „sehr besorgt“ und ruft die USA und Iran an den Verhandlungstisch",
+        "warum": "Das Sicherheitskabinett beriet 45 Minuten und vereinbarte „operative und diplomatische Schritte“, ohne Details zu nennen. Reiche berichtete über erste Folgen für den Energiemarkt.",
+        "quelle": "dts Nachrichtenagentur",
+        "url": "https://regionalheute.de/merz-telefoniert-mit-sicherheitskabinett-zu-angriffen-auf-den-iran-1798889402/",
+        "zeit": "02.01., 12:30",
         "medien": [
-          "Stuttgarter Zeitung",
-          "dpa",
-          "Euronews",
-          "t-online"
+          "dts Nachrichtenagentur",
+          "Tagesspiegel",
+          "dpa"
         ]
       },
       {
@@ -3192,13 +3190,6 @@
           "naechste": [
             {
               "datum": "Sa 02.01.",
-              "zeit": "12:30",
-              "heim": "Cagliari",
-              "gast": "Genua",
-              "info": "17. Spieltag"
-            },
-            {
-              "datum": "Sa 02.01.",
               "zeit": "15:00",
               "heim": "Florenz",
               "gast": "Lazio",
@@ -3234,6 +3225,13 @@
             },
             {
               "datum": "So 03.01.",
+              "zeit": "15:00",
+              "heim": "Como",
+              "gast": "Lecce",
+              "info": "17. Spieltag"
+            },
+            {
+              "datum": "So 03.01.",
               "zeit": "18:00",
               "heim": "Parma",
               "gast": "Neapel",
@@ -3248,6 +3246,13 @@
             }
           ],
           "letzte": [
+            {
+              "datum": "Sa 02.01.",
+              "heim": "Cagliari",
+              "gast": "Genua",
+              "ergebnis": "2:1",
+              "info": "17. Spieltag"
+            },
             {
               "datum": "So 20.12.",
               "heim": "Atalanta",
@@ -3296,16 +3301,9 @@
               "gast": "Como",
               "ergebnis": "1:1",
               "info": "16. Spieltag"
-            },
-            {
-              "datum": "Sa 19.12.",
-              "heim": "Sassuolo",
-              "gast": "Parma",
-              "ergebnis": "4:1",
-              "info": "16. Spieltag"
             }
           ],
-          "hinweis": "Am 17. Spieltag außerdem: Como – Lecce und Udinese – Atalanta (beide So 03.01., 15:00)."
+          "hinweis": "Am 17. Spieltag außerdem: Udinese – Atalanta (So 03.01., 15:00)."
         }
       },
       {
@@ -4350,6 +4348,31 @@
       "meldungen": [
         {
           "tag": "Öl",
+          "titel": "Analysten halten nach dem Angriff auf Iran einen Ölpreis von 100 $ für möglich",
+          "warum": "Die Eurasia Group rechnet mit einem Sprung auf 100 $ oder mehr. US-Öl stieg im Wochenendhandel des Brokers IG schon um fast 8 %.",
+          "quelle": "Reuters",
+          "url": "https://www.timeslive.co.za/news/world/2027-01-02-renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/",
+          "zeit": "02.01., 08:43",
+          "medien": [
+            "Reuters",
+            "The National"
+          ]
+        },
+        {
+          "tag": "Zölle Kanada",
+          "titel": "Trump hebt Autozoll für Kanada auf 35 % und stellt zugleich eine Einigung in Aussicht",
+          "warum": "Wann der Zoll greift, ist offen, die amtliche Bekanntmachung fehlt noch. Premier Carney will antworten, sobald er gilt. Ontarios Premier Ford fordert 35 % auf US-Autos.",
+          "quelle": "dpa-AFX",
+          "url": "https://www.ariva.de/news/roundup-2-trump-gegen-kanada-geht-der-zollkrieg-in-die-12255562",
+          "zeit": "01.01., 13:34",
+          "medien": [
+            "dpa-AFX",
+            "Fox Business",
+            "SRF"
+          ]
+        },
+        {
+          "tag": "Öl",
           "titel": "Angriff auf Iran: Brent steigt auf der Krypto-Börse Hyperliquid auf rund 95 $, Bitcoin fällt unter 47.000 $",
           "warum": "Der reguläre Ölhandel ruht bis Montag, 0 Uhr. Brent schloss am Donnerstag bei 90,33 $. Der Kurs auf Hyperliquid ist nur ein erster Hinweis. Kontrakte auf den S&P 500 gaben dort rund 0,9 % nach.",
           "quelle": "CoinDesk",
@@ -4423,31 +4446,6 @@
           "zeit": "02.01., 04:22",
           "medien": [
             "aktiencheck.de"
-          ]
-        },
-        {
-          "tag": "Iran",
-          "titel": "Bloomberg: Trump nennt den Angriff beispiellos, Iran stellt den zivilen Flugverkehr ein",
-          "warum": "Die Folgen für Öl und Schifffahrt sind noch unklar. Die Ausmaße der Schäden und die Zahl der Opfer stehen nicht fest.",
-          "quelle": "Bloomberg",
-          "url": "https://www.spokesman.com/stories/2027/jan/01/us-launches-missile-and-drone-strikes-in-iran-trum/",
-          "zeit": "02.01., 02:43",
-          "medien": [
-            "Bloomberg",
-            "AP"
-          ]
-        },
-        {
-          "tag": "China",
-          "titel": "Gericht erklärt Evergrandes wichtigste Immobilientochter Hengda für bankrott",
-          "warum": "Der Zusammenbruch des einst größten Entwicklers steht für Chinas Immobilienkrise. Sie drückt seit Jahren auf Konsum und Vertrauen, was auch deutsche Exporteure spüren.",
-          "quelle": "Der Standard",
-          "url": "https://www.derstandard.at/story/3000000356511/gericht-erkl228rt-evergrandes-immobilientochter-f252r-bankrott",
-          "zeit": "01.01.",
-          "medien": [
-            "Der Standard",
-            "ZDFheute",
-            "watson"
           ]
         }
       ]
@@ -5193,6 +5191,46 @@
       "lage": "Der neue Großangriff auf Iran überlagert alles, Vermittler suchen nach einem Ausweg. In der Ukraine ist die Waffenruhe beendet. Kaschmir und Frankreich kämpfen mit Lawinen und Sturmschäden.",
       "meldungen": [
         {
+          "tag": "Golf",
+          "titel": "US-Botschaft in Riad brennt nach Drohnentreffern, auch die Botschaft in Bagdad wird angegriffen",
+          "warum": "Ob es Opfer gab, ist unklar. Saudi-Arabien behält sich eine Antwort auf Irans Raketen vor, damit wächst die Gefahr, dass die Golfstaaten selbst Kriegspartei werden.",
+          "quelle": "AP",
+          "url": "https://battlefordsnow.com/2027/01/02/the-us-embassy-in-the-saudi-capital-is-on-fire-after-being-struck-in-attack-2-officials-say/",
+          "zeit": "02.01.",
+          "medien": [
+            "AP",
+            "CBS News",
+            "Euronews"
+          ]
+        },
+        {
+          "tag": "Golf",
+          "titel": "Iran verbietet Tankern seit 14:30 Uhr das Anlegen an Ölhäfen am Golf und droht mit Angriffen",
+          "warum": "Das Verbot gilt auch für den Golf von Oman und damit für Ausweichhäfen außerhalb von Hormus. Wer trotzdem belädt, ist für die Revolutionsgarden ein „legitimes Ziel“.",
+          "quelle": "Bloomberg",
+          "url": "https://www.business-standard.com/amp/world-news/iran-threatens-to-target-gulf-oil-terminals-amid-renewed-regional-conflict-127010200302_1.html",
+          "zeit": "02.01., 08:40",
+          "medien": [
+            "Bloomberg",
+            "Reuters",
+            "Times of Israel",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "tag": "Golf",
+          "titel": "Iran beschießt Israel und mehrere Golfstaaten, in Dubai stirbt ein Mensch durch Trümmer",
+          "warum": "Zwei weitere Menschen wurden verletzt. Saudi-Arabien fing nach eigenen Angaben fünf Raketen ab, Jordanien sieben. In Bahrain gab es Explosionen.",
+          "quelle": "Stars and Stripes",
+          "url": "https://www.stripes.com/theaters/middle_east/2027-01-02/iran-retaliation-strikes-us-forces-23925253.html",
+          "zeit": "02.01., 08:26",
+          "medien": [
+            "Stars and Stripes",
+            "CBS News",
+            "Gulf News"
+          ]
+        },
+        {
           "tag": "Ukraine",
           "titel": "Russischer Angriff auf Wohnhaus in Sumy: 13 Verletzte, darunter drei Kinder",
           "warum": "Der Angriff kam kurz nach dem Ende der Neujahrs-Waffenruhe. Retter brachten 54 Menschen aus dem Gebäude.",
@@ -5257,44 +5295,6 @@
             "Al Jazeera",
             "The Hill",
             "Washington Post"
-          ]
-        },
-        {
-          "tag": "Iran",
-          "titel": "Saudi-Arabien fordert ein Ende der Eskalation und neue Verhandlungen",
-          "warum": "Das Königreich will Pakistan und Katar als Vermittler. Es wurde seit Februar mehrfach Ziel iranischer Gegenschläge und meldete auch in dieser Nacht Raketen.",
-          "quelle": "ORF",
-          "url": "https://orf.at/stories/3452596/",
-          "zeit": "02.01., 02:09",
-          "medien": [
-            "ORF",
-            "ABC News Australia"
-          ]
-        },
-        {
-          "tag": "Großbritannien",
-          "titel": "Premier Burnham mahnte Trump am Telefon zur Zurückhaltung, kurz darauf begannen die Angriffe",
-          "warum": "London hatte sein Botschaftspersonal schon vorher aus Iran abgezogen. Großbritannien rät nun von nicht notwendigen Reisen in mehrere Staaten der Region ab.",
-          "quelle": "Press Association",
-          "url": "https://uk.news.yahoo.com/trump-warns-iranian-strikes-not-034652540.html",
-          "zeit": "02.01., 04:46",
-          "medien": [
-            "Press Association",
-            "Gulf News",
-            "ZDFheute"
-          ]
-        },
-        {
-          "tag": "Iran",
-          "titel": "USA drängen fünf Staaten laut einem Diplomaten, das Treffen am Sonntag in Teheran abzusagen",
-          "warum": "Die Außenminister aus Katar, der Türkei, Saudi-Arabien, Ägypten und Pakistan wollten dort eine neue Eskalation verhindern. Nach den Angriffen der Nacht ist offen, ob sie noch reisen.",
-          "quelle": "Times of Israel",
-          "url": "https://www.timesofisrael.com/liveblog_entry/us-pressuring-muslim-mediating-countries-not-to-hold-sunday-summit-in-iran-diplomat/",
-          "zeit": "01.01., 19:55",
-          "medien": [
-            "Times of Israel",
-            "International Business Times",
-            "AP"
           ]
         }
       ]
@@ -5414,6 +5414,20 @@
       "lage": "Der Tankrabatt ist ausgelaufen, die Koalition dämpft die Erwartungen an den Preisdeckel ab 6. Januar. Der Angriff auf Iran könnte Energie weiter verteuern. In Sachsen-Anhalt wirbt AfD-Ministerpräsident Siegmund für das Ende der Brandmauer.",
       "meldungen": [
         {
+          "tag": "Iran",
+          "titel": "Merz beruft nach dem Angriff auf Iran das Sicherheitskabinett ein",
+          "warum": "Es geht um den Schutz von Deutschen, Diplomaten und Bundeswehrsoldaten in der Region und um Unterstützung für Israel. Beschlüsse waren bis zum Mittag nicht bekannt.",
+          "quelle": "Stuttgarter Zeitung",
+          "url": "https://www.stuttgarter-zeitung.de/politik/iran-krieg-bundesregierung-beruft-sicherheitskabinett-ein-79912721.html",
+          "zeit": "02.01., 10:21",
+          "medien": [
+            "Stuttgarter Zeitung",
+            "dpa",
+            "Euronews",
+            "t-online"
+          ]
+        },
+        {
           "tag": "Steuern",
           "titel": "CSU fordert gesetzlichen Automatismus gegen die kalte Progression",
           "warum": "Der Staat soll Mehreinnahmen durch Inflation jedes Jahr zurückgeben. 2027 würde das rund 4,2 Mrd. € kosten. Das steht im Entwurf für die CSU-Klausur ab 6. Januar. Auch CDU-Ministerpräsidenten lehnten einen Ausgleich zuletzt ab.",
@@ -5500,21 +5514,6 @@
             "dpa",
             "Tagesspiegel",
             "web.de"
-          ]
-        },
-        {
-          "tag": "Kraftstoff",
-          "titel": "Ansturm vor Ende des Tankrabatts: Tankstellen laufen leer, Berliner Feuerwehr meldet Engpässe",
-          "warum": "Der Rabatt von knapp 17 Cent je Liter ist um Mitternacht ausgelaufen. Der Verband Freier Tankstellen sprach von „Chaos“. Die Feuerwehr hat eigene Reserven. Der Preisdeckel gilt ab 6. Januar.",
-          "quelle": "dpa",
-          "url": "https://www.tagesspiegel.de/berlin/dpa-probleme-zu-silvester-spritprobleme-bei-feuerwehr-engpasse-an-tankstellen-16471907.html",
-          "zeit": "31.12., 20:40",
-          "medien": [
-            "dpa",
-            "Tagesspiegel",
-            "Berliner Kurier",
-            "Volksstimme",
-            "ZDFheute"
           ]
         }
       ]
@@ -5740,6 +5739,57 @@
       "lage": "USA und Israel führen wieder Krieg in großem Umfang gegen Iran, die Golfstaaten sind mitbetroffen. In der Ukraine endete die Waffenruhe mit neuen Angriffen. In Gaza starben am Neujahrstag mindestens 20 Menschen, im Ostkongo gilt eine Feuerpause.",
       "meldungen": [
         {
+          "tag": "Golf",
+          "titel": "US-Botschaft in Riad brennt nach Drohnentreffern, auch die Botschaft in Bagdad wird angegriffen",
+          "warum": "Ob es Opfer gab, ist unklar. Saudi-Arabien behält sich eine Antwort auf Irans Raketen vor, damit wächst die Gefahr, dass die Golfstaaten selbst Kriegspartei werden.",
+          "quelle": "AP",
+          "url": "https://battlefordsnow.com/2027/01/02/the-us-embassy-in-the-saudi-capital-is-on-fire-after-being-struck-in-attack-2-officials-say/",
+          "zeit": "02.01.",
+          "medien": [
+            "AP",
+            "CBS News",
+            "Euronews"
+          ]
+        },
+        {
+          "tag": "Iran",
+          "titel": "Dutzende Tote in Iran gemeldet, auch der frühere Atomunterhändler Bagheri Kani soll getötet worden sein",
+          "warum": "Staatsmedien nennen 13 Tote in der Provinz Fars, acht in Maschhad und vier in Bandar Abbas. Said Dschalili starb laut der Agentur Irna mit Frau und Kind.",
+          "quelle": "AFP",
+          "url": "https://www.24newshd.tv/02-Jan-2027/iran-forces-retaliate-dozens-killed-new-us-israeli-air-attacks",
+          "zeit": "02.01.",
+          "medien": [
+            "AFP",
+            "CNN"
+          ]
+        },
+        {
+          "tag": "Iran",
+          "titel": "Trump spricht von 159 angegriffenen Orten, drei Raketen fliegen Richtung Zypern",
+          "warum": "Zwei Raketen fielen ins Meer, eine wurde abgefangen. Mit Zypern gerät ein EU-Staat in die Reichweite des Kriegs.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/iran-krieg-neue-phase-im-iran-krieg-oberster-fuehrer-im-visier/100281425.html",
+          "zeit": "02.01., 11:33",
+          "medien": [
+            "Handelsblatt",
+            "dpa"
+          ]
+        },
+        {
+          "tag": "Golf",
+          "titel": "Iran verbietet Tankern seit 14:30 Uhr das Anlegen an Ölhäfen am Golf und droht mit Angriffen",
+          "warum": "Das Verbot gilt auch für den Golf von Oman und damit für Ausweichhäfen außerhalb von Hormus. Wer trotzdem belädt, ist für die Revolutionsgarden ein „legitimes Ziel“.",
+          "quelle": "Bloomberg",
+          "url": "https://www.business-standard.com/amp/world-news/iran-threatens-to-target-gulf-oil-terminals-amid-renewed-regional-conflict-127010200302_1.html",
+          "zeit": "02.01., 08:40",
+          "medien": [
+            "Bloomberg",
+            "Reuters",
+            "Times of Israel",
+            "Al Jazeera"
+          ]
+        },
+        {
           "tag": "Ukraine",
           "titel": "Selenskyj: Ukraine bekommt im Februar die ersten Gripen-Kampfjets aus Schweden",
           "warum": "Schweden gibt zunächst 16 ältere Maschinen ab, sie sollen bei der Abwehr russischer Gleitbomben helfen. Mit den USA verhandelt Kiew laut Selenskyj über 100 neue F-16, Details nannte er nicht.",
@@ -5790,59 +5840,6 @@
             "Stars and Stripes",
             "CBS News",
             "Gulf News"
-          ]
-        },
-        {
-          "tag": "Iran",
-          "titel": "USA und Israel greifen Iran wieder massiv an, Trump kündigt einen langen Einsatz an",
-          "warum": "Getroffen wurden laut US-Angaben Atomanlagen, Raketen- und Drohnenstellungen sowie Kommandozentralen. Der Einsatz sei „noch lange nicht beendet“, sagt Trump, einen Deal suche er derzeit nicht. Am Vortag hatte er neue Angriffe noch als nicht unmittelbar bevorstehend bezeichnet.",
-          "quelle": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-          "zeit": "02.01.",
-          "medien": [
-            "CBS News",
-            "AP",
-            "Al Jazeera",
-            "ZDFheute",
-            "ORF"
-          ]
-        },
-        {
-          "tag": "Nahost",
-          "titel": "AP: Neue Angriffe auf Iran, mindestens 18 Tote in Gaza und 17 im Jemen an einem Tag",
-          "warum": "In Gaza starben laut Gesundheitsministerium mindestens 100 Menschen, seit Premier Eisenkot am 10. Dezember sein Amt antrat. Ob das Treffen in Teheran am Sonntag stattfindet, ist offen.",
-          "quelle": "AP",
-          "url": "https://www.opb.org/article/2027/01/01/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
-          "zeit": "02.01.",
-          "medien": [
-            "AP",
-            "Arab News"
-          ]
-        },
-        {
-          "tag": "Großbritannien",
-          "titel": "Premier Burnham mahnte Trump am Telefon zur Zurückhaltung, kurz darauf begannen die Angriffe",
-          "warum": "London hatte sein Botschaftspersonal schon vorher aus Iran abgezogen. Großbritannien rät nun von nicht notwendigen Reisen in mehrere Staaten der Region ab.",
-          "quelle": "Press Association",
-          "url": "https://uk.news.yahoo.com/trump-warns-iranian-strikes-not-034652540.html",
-          "zeit": "02.01., 04:46",
-          "medien": [
-            "Press Association",
-            "Gulf News",
-            "ZDFheute"
-          ]
-        },
-        {
-          "tag": "Iran",
-          "titel": "Axios: Israel wollte Irans obersten Führer Chamenei in Maschhad töten",
-          "warum": "Es ist der zweite Versuch binnen eines Jahres, Irans obersten Führer zu töten. Der erste traf zu Kriegsbeginn Chameneis Vater. Laut Axios geht der Einsatz damit über Atom- und Energieanlagen hinaus.",
-          "quelle": "Axios",
-          "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
-          "zeit": "02.01., 00:06",
-          "medien": [
-            "Axios",
-            "Jerusalem Post",
-            "Handelsblatt"
           ]
         }
       ]
@@ -5959,6 +5956,42 @@
       "meldungen": [
         {
           "tag": "Ukraine",
+          "titel": "Drohnen greifen laut Berichten das Chemiewerk Asot in der russischen Region Tula an",
+          "warum": "Das Werk in Nowomoskowsk liefert auch Vorprodukte für Sprengstoff. Schäden sind nicht unabhängig bestätigt, Moskau meldet nur 91 abgefangene Drohnen.",
+          "quelle": "APA",
+          "url": "https://en.apa.az/cis-countries/ukrainian-drones-attack-azot-chemical-plant-in-russias-tula-region-video-545795",
+          "zeit": "02.01., 08:57",
+          "medien": [
+            "APA",
+            "Censor.net"
+          ]
+        },
+        {
+          "tag": "Bilanz",
+          "titel": "ISW: Russland bräuchte beim jetzigen Tempo mehr als 60 Jahre für den Rest der Region Donezk",
+          "warum": "Moskau setzt laut ISW darauf, die Ukraine im Winter mit Fernangriffen zu zermürben. Dass das Kiew zur Aufgabe zwingt, hält das Institut für unwahrscheinlich.",
+          "quelle": "NV",
+          "url": "https://english.nv.ua/nation/ukraine-reshapes-war-in-2026-russia-would-need-60-plus-years-to-seize-rest-of-donetsk-oblast-isw-50672532.html",
+          "zeit": "02.01., 00:55",
+          "medien": [
+            "NV",
+            "ISW"
+          ]
+        },
+        {
+          "tag": "Front",
+          "titel": "Ukrainische Armee: Russische Soldaten versuchen trotz Waffenruhe, in ein Grenzdorf bei Wowtschansk einzudringen",
+          "warum": "Der Vorstoß auf Karaijitschne kam am Donnerstag in zwei Wellen. Armeesprecher Trehubow sieht dort „kein Anzeichen einer Waffenruhe“. Solche Versuche gebe es an der Grenze ständig.",
+          "quelle": "LB.ua",
+          "url": "https://en.lb.ua/news/2027/01/01/57164_defence_forces_russian_troops.html",
+          "zeit": "01.01., 16:02",
+          "medien": [
+            "LB.ua",
+            "Suspilne"
+          ]
+        },
+        {
+          "tag": "Ukraine",
           "titel": "Waffenruhe vorbei: Russland feuert Minuten später wieder, in Sumy werden drei Menschen verletzt",
           "warum": "Gegen 1 Uhr Ortszeit wurde ein Wohngebiet in Sumy getroffen, acht Hochhäuser sind beschädigt. Unter den Verletzten ist ein Jugendlicher. Auch in Kiew gab es Explosionen.",
           "quelle": "Interfax-Ukraine",
@@ -6020,50 +6053,26 @@
             "Censor.net",
             "Gwara Media"
           ]
-        },
-        {
-          "tag": "Ukraine",
-          "titel": "Russland wirft der Ukraine 420 Verstöße gegen die Waffenruhe vor, meldet aber weniger Beschuss",
-          "warum": "Moskau spricht von Artillerie und Drohnen, erklärt die Feuerpause aber nicht für gescheitert. Sie gilt bis 1. Januar, 22:01 Uhr.",
-          "quelle": "AFP",
-          "url": "https://de.nachrichten.yahoo.com/russland-wirft-ukraine-verst%C3%B6%C3%9Fe-gegen-104429126.html",
-          "zeit": "31.12., 11:44",
-          "medien": [
-            "AFP",
-            "ORF"
-          ]
-        },
-        {
-          "tag": "Luftkrieg",
-          "titel": "Zahl der Toten nach ukrainischem Angriff auf das russische Lgow steigt auf 21",
-          "warum": "Rund 40 Menschen wurden laut russischen Behörden verletzt, unter den Toten sind ein vierjähriges Mädchen, seine Mutter und mehrere Polizisten. Am 2. Januar gilt in der Region Kursk ein Trauertag.",
-          "quelle": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/30/at-least-21-dead-after-ukraine-strikes-kursk-region-a812641",
-          "zeit": "31.12., 11:31",
-          "medien": [
-            "The Moscow Times",
-            "TASS",
-            "AP"
-          ]
-        },
-        {
-          "tag": "Luftkrieg",
-          "titel": "Ukraine drosselt Atomkraftwerke nach Angriffen auf das Stromnetz, Selenskyj warnt vor weiteren Raketen",
-          "warum": "Leitungen und Umspannwerke sind zerstört. Selenskyj sagte Macron, Russland könne noch am Mittwoch vor Beginn der Waffenruhe erneut angreifen.",
-          "quelle": "Censor.net",
-          "url": "https://censor.net/ua/news/4041349/zelenskyi-obhovoryv-iz-makronom-masovanu-ataku-rf-holovna-mishen-enerhetyka-aes-znyzyly-heneratsiiu",
-          "zeit": "30.12., 12:28",
-          "medien": [
-            "Censor.net",
-            "UNIAN",
-            "NV"
-          ]
         }
       ]
     },
     "diplomatie": {
       "lage": "Nach dem Angriff auf Iran versuchen Vermittler, einen langen Regionalkrieg zu verhindern. Das Treffen in Teheran am Sonntag ist fraglich. Neue Ukraine-Gespräche in Abu Dhabi sind im Januar möglich, Havanna bietet den USA einen Dialog an.",
       "meldungen": [
+        {
+          "tag": "Kuba",
+          "titel": "Kuba hält einen „ernsthaften“ Dialog mit den USA für möglich und verstärkt das Militär in Havanna",
+          "warum": "Vize-Außenminister Fernández de Cossío verlangt dafür Respekt vor Kuba und dem Völkerrecht. Nach dem Angriff hat Havanna die letzten diplomatischen Beziehungen gekappt und US-Diplomaten ausgewiesen.",
+          "quelle": "AP",
+          "url": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence",
+          "zeit": "01.01., 15:05",
+          "medien": [
+            "AP",
+            "Al Jazeera",
+            "The Hill",
+            "Washington Post"
+          ]
+        },
         {
           "tag": "Kongo",
           "titel": "Kongos Regierung und Rebellen vereinbaren eine humanitäre Feuerpause für einen Monat",
@@ -6154,19 +6163,6 @@
             "Kyiv Independent",
             "TASS",
             "RFE/RL"
-          ]
-        },
-        {
-          "tag": "Regierung",
-          "titel": "Trump macht EPA-Chef Lee Zeldin zum kommissarischen UN-Botschafter, Waltz wird Sprecher des Weißen Hauses",
-          "warum": "Zeldin leitet die Umweltbehörde weiter. Mike Waltz wechselt zum 1. Januar. Mehrere Spitzenposten der US-Vertretung bei der UN sind nach Abgängen und Entlassungen unbesetzt.",
-          "quelle": "AP",
-          "url": "https://www.ksat.com/news/politics/2026/12/31/trump-says-epas-lee-zeldin-will-serve-as-acting-us-ambassador-to-the-un-replacing-mike-waltz/",
-          "zeit": "31.12., 22:13",
-          "medien": [
-            "AP",
-            "CNN",
-            "ZDFheute"
           ]
         }
       ]
@@ -6495,7 +6491,7 @@
       "meldungen": [
         {
           "tag": "Öl",
-          "titel": "Iran verbietet Tankern ab 14:30 Uhr das Anlegen an Ölhäfen am Golf und droht mit Angriffen",
+          "titel": "Iran verbietet Tankern seit 14:30 Uhr das Anlegen an Ölhäfen am Golf und droht mit Angriffen",
           "warum": "Das Verbot gilt auch für den Golf von Oman und damit für Ausweichhäfen außerhalb von Hormus. Wer trotzdem belädt, ist für die Revolutionsgarden ein „legitimes Ziel“.",
           "quelle": "Bloomberg",
           "url": "https://www.business-standard.com/amp/world-news/iran-threatens-to-target-gulf-oil-terminals-amid-renewed-regional-conflict-127010200302_1.html",
@@ -7113,6 +7109,44 @@
       "meldungen": [
         {
           "tag": "Öl",
+          "titel": "Analysten halten nach dem Angriff auf Iran einen Ölpreis von 100 $ für möglich",
+          "warum": "Die Eurasia Group rechnet mit einem Sprung auf 100 $ oder mehr. US-Öl stieg im Wochenendhandel des Brokers IG schon um fast 8 %.",
+          "quelle": "Reuters",
+          "url": "https://www.timeslive.co.za/news/world/2027-01-02-renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/",
+          "zeit": "02.01., 08:43",
+          "medien": [
+            "Reuters",
+            "The National"
+          ]
+        },
+        {
+          "tag": "Kraftstoff",
+          "titel": "Union und SPD räumen ein: Der Spritpreisdeckel ab 6. Januar entlastet nur begrenzt",
+          "warum": "SPD-Fraktionsvize Zorn sagt, der Deckel gleiche das Ende des Tankrabatts von rund 17 Cent nicht voll aus. Die Grünen fordern eine Übergewinnsteuer, die Linke einen Gewinndeckel. Der Iran-Angriff könnte Sprit zusätzlich verteuern.",
+          "quelle": "dts Nachrichtenagentur",
+          "url": "https://regionalheute.de/spritpreisdeckel-koalition-raeumt-begrenzte-wirkung-ein-1798844588/",
+          "zeit": "02.01., 00:03",
+          "medien": [
+            "dts Nachrichtenagentur",
+            "n-tv"
+          ]
+        },
+        {
+          "tag": "Hormus",
+          "titel": "Drei Seeleute nach Treffer auf Tanker „Al Faya“ vor Oman vermisst",
+          "warum": "Ein unbekanntes Geschoss traf den Supertanker nördlich von Sohar. Laut Indiens Schifffahrtsminister fehlen drei Besatzungsmitglieder, das Schiff wird gelöscht. Die britische Behörde UKMTO hatte zunächst keine Opfer gemeldet.",
+          "quelle": "Anadolu",
+          "url": "https://tribune.com.pk/story/2648403/2-indian-seafarers-missing-after-liberia-flagged-tanker-attacked-near-strait-of-hormuz",
+          "zeit": "01.01., 06:53",
+          "medien": [
+            "Anadolu",
+            "The Week",
+            "Reuters",
+            "Gulf News"
+          ]
+        },
+        {
+          "tag": "Öl",
           "titel": "Angriff auf Iran: Brent steigt auf der Krypto-Börse Hyperliquid auf rund 95 $, Bitcoin fällt unter 47.000 $",
           "warum": "Der reguläre Ölhandel ruht bis Montag, 0 Uhr. Brent schloss am Donnerstag bei 90,33 $. Der Kurs auf Hyperliquid ist nur ein erster Hinweis. Kontrakte auf den S&P 500 gaben dort rund 0,9 % nach.",
           "quelle": "CoinDesk",
@@ -7174,44 +7208,6 @@
             "Euromaidan Press",
             "UNIAN"
           ]
-        },
-        {
-          "tag": "Iran",
-          "titel": "Saudi-Arabien fordert ein Ende der Eskalation und neue Verhandlungen",
-          "warum": "Das Königreich will Pakistan und Katar als Vermittler. Es wurde seit Februar mehrfach Ziel iranischer Gegenschläge und meldete auch in dieser Nacht Raketen.",
-          "quelle": "ORF",
-          "url": "https://orf.at/stories/3452596/",
-          "zeit": "02.01., 02:09",
-          "medien": [
-            "ORF",
-            "ABC News Australia"
-          ]
-        },
-        {
-          "tag": "Hormus",
-          "titel": "USA werfen die „Mutter aller Bomben“ auf eine iranische Insel bei Hormus",
-          "warum": "Die Revolutionsgarden sollen von dort Schiffe bedroht haben. Welche Insel es war, sagt das US-Militär nicht. Es ist der erste Einsatz der GBU-43 in diesem Krieg.",
-          "quelle": "Gulf News",
-          "url": "https://gulfnews.com/world/mena/how-us-dropped-gbu-43-bomb-on-iran-island-used-by-irgc-to-threaten-hormuz-shipping-centcom-1.500802996",
-          "zeit": "02.01.",
-          "medien": [
-            "Gulf News",
-            "CBS News",
-            "ynet"
-          ]
-        },
-        {
-          "tag": "Frankreich",
-          "titel": "Sturm „Éric“: 550.000 Haushalte in Frankreich ohne Strom",
-          "warum": "Am stärksten betroffen ist der Norden, allein in der Bretagne waren es 118.000. Der Sturm zog weiter in die Schweiz, nach Deutschland und Österreich.",
-          "quelle": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power",
-          "zeit": "02.01.",
-          "medien": [
-            "Al Jazeera",
-            "Der Standard",
-            "Berliner Zeitung"
-          ]
         }
       ]
     },
@@ -7220,7 +7216,7 @@
       "meldungen": [
         {
           "tag": "Öl",
-          "titel": "Iran verbietet Tankern ab 14:30 Uhr das Anlegen an Ölhäfen am Golf und droht mit Angriffen",
+          "titel": "Iran verbietet Tankern seit 14:30 Uhr das Anlegen an Ölhäfen am Golf und droht mit Angriffen",
           "warum": "Das Verbot gilt auch für den Golf von Oman und damit für Ausweichhäfen außerhalb von Hormus. Wer trotzdem belädt, ist für die Revolutionsgarden ein „legitimes Ziel“.",
           "quelle": "Bloomberg",
           "url": "https://www.business-standard.com/amp/world-news/iran-threatens-to-target-gulf-oil-terminals-amid-renewed-regional-conflict-127010200302_1.html",
@@ -7532,7 +7528,7 @@
     }
   },
   "konflikte": {
-    "stand": "Stand 02.01., 12:07 Uhr",
+    "stand": "Stand 02.01., 15:08 Uhr",
     "karte": [
       {
         "code": "UKR",
@@ -7766,19 +7762,57 @@
         "name": "Iran-Krieg und Straße von Hormus",
         "stufe": 3,
         "seit": "2026",
-        "lage": "USA und Israel greifen Iran seit der Nacht wieder in großem Umfang an, Trump spricht von 159 Orten in 27 Provinzen. Israel hält den obersten Führer Modschtaba Chamenei laut Axios für tot, bestätigt ist das nicht. Iran beschießt Israel und die Golfstaaten, die US-Botschaft in Riad brennt. Das US-Militär schützt vorerst keine Schiffe mehr in Hormus, Katar hat seine LNG-Häfen geschlossen. Trump spricht um 15 Uhr.",
+        "lage": "USA und Israel greifen Iran seit der Nacht in großem Umfang an, Teheran zählt 97 Tote. Das Schicksal von Modschtaba Chamenei ist offen: Iran sagt, er lebe, Israel hält ein Urteil für verfrüht. Trümmer iranischer Raketen töteten zwölf Menschen bei Riad und drei in Kuwait. Irak hat die Ölverladung im Süden gestoppt, Katar seine LNG-Häfen. Die Revolutionsgarden melden Angriffe auf Raffinerien am Golf, bestätigt ist das nicht.",
         "meldungen": [
           {
-            "tag": "Golf",
-            "titel": "US-Botschaft in Riad brennt nach Drohnentreffern, auch die Botschaft in Bagdad wird angegriffen",
-            "warum": "Ob es Opfer gab, ist unklar. Saudi-Arabien behält sich eine Antwort auf Irans Raketen vor, damit wächst die Gefahr, dass die Golfstaaten selbst Kriegspartei werden.",
+            "tag": "Iran",
+            "titel": "Iran erklärt, Chamenei lebe: Chef der Revolutionsgarden weist Todesmeldungen zurück",
+            "warum": "Ahmad Wahidi wurde selbst für tot erklärt und meldete sich nun im Staatsfernsehen. Israel sagt, es sei „zu früh“ für ein Urteil. Unabhängig geprüft ist beides nicht.",
+            "quelle": "24 News HD",
+            "url": "https://www.24newshd.tv/02-Jan-2027/iran-rejects-reports-mojtaba-khamenei-s-death-us-israeli-strike",
+            "zeit": "02.01., 14:28",
+            "medien": [
+              "24 News HD",
+              "L'Orient Today",
+              "Seoul Economic Daily"
+            ]
+          },
+          {
+            "tag": "Saudi-Arabien",
+            "titel": "Trümmer abgefangener iranischer Raketen töten zwölf Menschen bei Riad",
+            "warum": "13 weitere wurden laut Zivilschutz verletzt, getroffen wurden Werkstätten südlich der Stadt. Auch Kuwait meldet drei Tote durch Trümmer. Der Druck auf die Golfstaaten wächst, selbst zurückzuschlagen.",
             "quelle": "AP",
-            "url": "https://battlefordsnow.com/2027/01/02/the-us-embassy-in-the-saudi-capital-is-on-fire-after-being-struck-in-attack-2-officials-say/",
-            "zeit": "02.01.",
+            "url": "https://business-standard.com/amp/world-news/iranian-missile-interception-debris-kills-12-injures-13-in-saudi-arabia-127010200634_1.html",
+            "zeit": "02.01., 14:50",
             "medien": [
               "AP",
               "CBS News",
-              "Euronews"
+              "L'Orient Today"
+            ]
+          },
+          {
+            "tag": "Iran",
+            "titel": "Iran zählt 97 Tote und 389 Verletzte, Israel greift auch die Atomanlage Natans an",
+            "warum": "Das jüngste Opfer war laut Gesundheitsministerium 18 Monate alt. Israel wirft Iran vor, Natans heimlich wieder aufzubauen. Auch aus Isfahan meldet die IAEA einen Angriff, aber keine erhöhte Strahlung.",
+            "quelle": "CBS News",
+            "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+            "zeit": "02.01., 13:03",
+            "medien": [
+              "CBS News",
+              "The New Arab",
+              "L'Orient Today"
+            ]
+          },
+          {
+            "tag": "Öl",
+            "titel": "Iran meldet Angriffe auf Raffinerien in Saudi-Arabien und den Emiraten, bestätigt ist das nicht",
+            "warum": "Die Revolutionsgarden nennen Dschubail, Ras Tanura und Ruwais und sprechen von Vergeltung für Angriffe auf ein iranisches Chemiewerk. Aramco, Adnoc und die Regierungen äußerten sich zunächst nicht.",
+            "quelle": "Clash Report",
+            "url": "https://clashreport.com/world/articles/iran-s-irgc-claims-strikes-on-jubail-ras-tanura-and-ruwais-oil-facilities-k5wnalrcbg",
+            "zeit": "02.01., 14:26",
+            "medien": [
+              "Clash Report",
+              "Islamic Invitation Turkey"
             ]
           },
           {
@@ -7793,44 +7827,6 @@
               "Bloomberg",
               "LB.ua"
             ]
-          },
-          {
-            "tag": "Iran",
-            "titel": "Dutzende Tote in Iran gemeldet, auch der frühere Atomunterhändler Bagheri Kani soll getötet worden sein",
-            "warum": "Staatsmedien nennen 13 Tote in der Provinz Fars, acht in Maschhad und vier in Bandar Abbas. Said Dschalili starb laut der Agentur Irna mit Frau und Kind.",
-            "quelle": "AFP",
-            "url": "https://www.24newshd.tv/02-Jan-2027/iran-forces-retaliate-dozens-killed-new-us-israeli-air-attacks",
-            "zeit": "02.01.",
-            "medien": [
-              "AFP",
-              "CNN"
-            ]
-          },
-          {
-            "tag": "Iran",
-            "titel": "Trump spricht von 159 angegriffenen Orten, drei Raketen fliegen Richtung Zypern",
-            "warum": "Zwei Raketen fielen ins Meer, eine wurde abgefangen. Mit Zypern gerät ein EU-Staat in die Reichweite des Kriegs.",
-            "quelle": "Handelsblatt",
-            "url": "https://www.handelsblatt.com/politik/international/iran-krieg-neue-phase-im-iran-krieg-oberster-fuehrer-im-visier/100281425.html",
-            "zeit": "02.01., 11:33",
-            "medien": [
-              "Handelsblatt",
-              "dpa"
-            ]
-          },
-          {
-            "tag": "Golf",
-            "titel": "Iran verbietet Tankern ab 14:30 Uhr das Anlegen an Ölhäfen am Golf und droht mit Angriffen",
-            "warum": "Das Verbot gilt auch für den Golf von Oman und damit für Ausweichhäfen außerhalb von Hormus. Wer trotzdem belädt, ist für die Revolutionsgarden ein „legitimes Ziel“.",
-            "quelle": "Bloomberg",
-            "url": "https://www.business-standard.com/amp/world-news/iran-threatens-to-target-gulf-oil-terminals-amid-renewed-regional-conflict-127010200302_1.html",
-            "zeit": "02.01., 08:40",
-            "medien": [
-              "Bloomberg",
-              "Reuters",
-              "Times of Israel",
-              "Al Jazeera"
-            ]
           }
         ]
       },
@@ -7840,18 +7836,40 @@
         "name": "Russland – Ukraine",
         "stufe": 3,
         "seit": "24.02.2022",
-        "lage": "Nach dem Ende der Neujahrs-Waffenruhe griff Russland in der Nacht mit 107 Drohnen und Marschflugkörpern an. In Sumy wurden 13 Menschen verletzt, darunter drei Kinder. Russland meldet seinerseits 91 abgeschossene ukrainische Drohnen. Ziel war laut Berichten das Chemiewerk Asot bei Tula. Am Boden kam Moskau 2026 kaum voran. Die nächste Pause beginnt am 5. Januar, neue Gespräche in Abu Dhabi sind im Januar möglich.",
+        "lage": "Seit dem Ende der Neujahrs-Waffenruhe greift Russland wieder an. In Barwinkowe starben zwei Menschen, in Sumy wurden 13 verletzt. Selenskyj warnt vor neuen Großangriffen mit Raketen. Das Atomkraftwerk Saporischschja hängt erneut an Dieselgeneratoren. Am Boden kam Moskau 2026 kaum voran. Die nächste Pause beginnt am 5. Januar, neue Gespräche in Abu Dhabi sind im Januar möglich.",
         "meldungen": [
           {
             "tag": "Ukraine",
-            "titel": "Drohnen greifen laut Berichten das Chemiewerk Asot in der russischen Region Tula an",
-            "warum": "Das Werk in Nowomoskowsk liefert auch Vorprodukte für Sprengstoff. Schäden sind nicht unabhängig bestätigt, Moskau meldet nur 91 abgefangene Drohnen.",
-            "quelle": "APA",
-            "url": "https://en.apa.az/cis-countries/ukrainian-drones-attack-azot-chemical-plant-in-russias-tula-region-video-545795",
-            "zeit": "02.01., 08:57",
+            "titel": "Selenskyj warnt vor neuen russischen Großangriffen mit Raketen und Marschflugkörpern",
+            "warum": "Der Strom fehlt vor allem im Osten und im Zentrum, wichtige Anlagen laufen mit Generatoren. Kiew bittet Partner um schnelle Lieferung von Abfangraketen.",
+            "quelle": "LB.ua",
+            "url": "https://en.lb.ua/news/2027/01/02/57310_zelenskyy_warns_russia_preparing.html",
+            "zeit": "02.01., 14:00",
             "medien": [
-              "APA",
-              "Censor.net"
+              "LB.ua",
+              "UNN"
+            ]
+          },
+          {
+            "tag": "Ukraine",
+            "titel": "Russische Drohnen töten zwei Menschen in Barwinkowe in der Region Charkiw",
+            "warum": "Die Drohnen schlugen am frühen Morgen in Wohnhäuser ein. In Saporischschja verletzte ein weiterer Angriff drei Menschen.",
+            "quelle": "LB.ua",
+            "url": "https://en.lb.ua/news/2027/01/02/57292_two_killed_russian_drone_attack.html",
+            "zeit": "02.01., 12:36",
+            "medien": [
+              "LB.ua"
+            ]
+          },
+          {
+            "tag": "Ukraine",
+            "titel": "Atomkraftwerk Saporischschja verliert zum 33. Mal die externe Stromversorgung",
+            "warum": "Dieselgeneratoren versorgen seit dem Vormittag die Sicherheitssysteme. Der letzte Ausfall war erst am 30. Dezember.",
+            "quelle": "LB.ua",
+            "url": "https://en.lb.ua/news/2027/01/02/57296_zaporizhzhia_nuclear_plant_loses.html",
+            "zeit": "02.01., 12:45",
+            "medien": [
+              "LB.ua"
             ]
           },
           {
@@ -7878,30 +7896,6 @@
               "LB.ua",
               "UNN",
               "Ukrajinska Prawda"
-            ]
-          },
-          {
-            "tag": "Bilanz",
-            "titel": "ISW: Russland bräuchte beim jetzigen Tempo mehr als 60 Jahre für den Rest der Region Donezk",
-            "warum": "Moskau setzt laut ISW darauf, die Ukraine im Winter mit Fernangriffen zu zermürben. Dass das Kiew zur Aufgabe zwingt, hält das Institut für unwahrscheinlich.",
-            "quelle": "NV",
-            "url": "https://english.nv.ua/nation/ukraine-reshapes-war-in-2026-russia-would-need-60-plus-years-to-seize-rest-of-donetsk-oblast-isw-50672532.html",
-            "zeit": "02.01., 00:55",
-            "medien": [
-              "NV",
-              "ISW"
-            ]
-          },
-          {
-            "tag": "Front",
-            "titel": "Ukrainische Armee: Russische Soldaten versuchen trotz Waffenruhe, in ein Grenzdorf bei Wowtschansk einzudringen",
-            "warum": "Der Vorstoß auf Karaijitschne kam am Donnerstag in zwei Wellen. Armeesprecher Trehubow sieht dort „kein Anzeichen einer Waffenruhe“. Solche Versuche gebe es an der Grenze ständig.",
-            "quelle": "LB.ua",
-            "url": "https://en.lb.ua/news/2027/01/01/57164_defence_forces_russian_troops.html",
-            "zeit": "01.01., 16:02",
-            "medien": [
-              "LB.ua",
-              "Suspilne"
             ]
           }
         ]
@@ -8352,6 +8346,19 @@
     "diplomatie": [
       {
         "tag": "Iran",
+        "titel": "Berlin und Brüssel rufen alle Seiten zur Zurückhaltung auf",
+        "warum": "Die Bundesregierung verlangt von Iran ein Ende der Angriffe und des militärischen Atomprogramms, von den USA die Rückkehr zu Gesprächen. Auch Macron fordert ein Ende der Angriffe.",
+        "quelle": "Tagesspiegel",
+        "url": "https://www.tagesspiegel.de/politik/nach-neuen-angriffen-der-usa-und-israels-auf-den-iranbundesregierung-zeigt-sich-sehr-besorgt-uber-militarische-eskalation-16474585.html",
+        "zeit": "02.01., 11:41",
+        "medien": [
+          "Tagesspiegel",
+          "dpa",
+          "LB.ua"
+        ]
+      },
+      {
+        "tag": "Iran",
         "titel": "Iran beantragt eine Dringlichkeitssitzung des UN-Sicherheitsrats",
         "warum": "Ein Beschluss gegen die USA ist unwahrscheinlich, denn Washington hat dort ein Vetorecht.",
         "quelle": "TASS",
@@ -8397,20 +8404,6 @@
         "medien": [
           "ORF",
           "ABC News Australia"
-        ]
-      },
-      {
-        "tag": "Kuba",
-        "titel": "Kuba hält einen „ernsthaften“ Dialog mit den USA für möglich und verstärkt das Militär in Havanna",
-        "warum": "Vize-Außenminister Fernández de Cossío verlangt dafür Respekt vor Kuba und dem Völkerrecht. Nach dem Angriff hat Havanna die letzten diplomatischen Beziehungen gekappt und US-Diplomaten ausgewiesen.",
-        "quelle": "AP",
-        "url": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence",
-        "zeit": "01.01., 15:05",
-        "medien": [
-          "AP",
-          "Al Jazeera",
-          "The Hill",
-          "Washington Post"
         ]
       }
     ],
@@ -8486,7 +8479,7 @@
       "routen": [
         {
           "route": "Straße von Hormus",
-          "status": "US-Militär setzt den Schutz für Schiffe aus und rät von der Durchfahrt ab (2.1.); zuletzt rund 39 Schiffe am Tag (2025: etwa 138); Iran droht Ölhäfen am Golf ab 14:30 Uhr"
+          "status": "kein US-Schutz mehr, Verkehr steht laut Bloomberg praktisch still; Irak und Katar stoppen die Verladung, Tanker im Golf von Oman getroffen (2.1.)"
         },
         {
           "route": "Rotes Meer / Bab al-Mandab",
@@ -8603,25 +8596,25 @@
     "humanitaer_quelle": "UN-HRMMU, OCHA, UNHCR, WFP, IOM, libanesisches Gesundheitsministerium, Houthi-Behörden laut Reuters, UN-Angaben zu Kuba laut Al Jazeera; UN News 7. und 17.12.; Dabanga (Sudan, 21.12.); Al Jazeera (Sudan, 29. und 30.12.); Kyiv Post (30.12.); Arab News (31.12.); The Media Line und Al Jazeera (1. und 2.1.); Stand 02.01.2027"
   },
   "briefing": {
-    "stand": "02.01., 12:07 Uhr",
+    "stand": "02.01., 15:08 Uhr",
     "saetze": [
       {
         "tag": "Iran",
-        "text": "Ob Irans oberster Führer Chamenei den Angriff der Nacht überlebt hat, ist weiter offen. Iran meldet Dutzende Tote und schießt zurück, die US-Botschaft in Riad brennt. Trump spricht um 15 Uhr.",
-        "quelle": "AP",
-        "url": "https://battlefordsnow.com/2027/01/02/the-us-embassy-in-the-saudi-capital-is-on-fire-after-being-struck-in-attack-2-officials-say/"
+        "text": "Iran widerspricht Israel: Der oberste Führer Chamenei lebe. Geprüft ist das nicht. Teheran zählt nach den Angriffen 97 Tote, bei Riad starben zwölf Menschen durch Raketentrümmer. Trumps Pressekonferenz war für 15 Uhr angesetzt.",
+        "quelle": "24 News HD",
+        "url": "https://www.24newshd.tv/02-Jan-2027/iran-rejects-reports-mojtaba-khamenei-s-death-us-israeli-strike"
+      },
+      {
+        "tag": "Öl",
+        "text": "Irak hat die Ölverladung bei Basra gestoppt, laut Reuters stehen inzwischen alle Häfen im Süden still. Damit fehlt dem Weltmarkt der Großteil der Exporte des zweitgrößten Opec-Förderers.",
+        "quelle": "Iraqi News",
+        "url": "https://www.iraqinews.com/business/iraq-suspends-crude-oil-loading-at-platform-near-basra-oil-terminal/"
       },
       {
         "tag": "Gas",
         "text": "Katar hat seine LNG-Häfen Ras Laffan und Mesaieed bis auf Weiteres geschlossen. Vor dem Krieg kamen von dort rund 20 % der weltweiten LNG-Exporte. Für Europa mit halb leeren Speichern dürfte Gas am Montag teurer werden.",
         "quelle": "The News International",
         "url": "https://www.thenews.com.pk/latest/1429961-qatarenergy-suspends-operations-at-two-key-energy-ports-amid-middle-east-turmoil"
-      },
-      {
-        "tag": "Golf",
-        "text": "Das US-Militär schützt vorerst keine Schiffe mehr in der Straße von Hormus. Iran will ab 14:30 Uhr Ölhäfen am Golf angreifen, die noch Tanker beladen. Erste Reedereien haben Fahrten abgesagt.",
-        "quelle": "Reuters",
-        "url": "https://www.al-monitor.com/originals/2027/01/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news"
       },
       {
         "tag": "Märkte",
@@ -8631,16 +8624,16 @@
       },
       {
         "tag": "Deutschland",
-        "text": "Kanzler Merz hat das Sicherheitskabinett einberufen, es geht auch um Deutsche und Bundeswehrsoldaten in der Region. Lufthansa streicht bis 4. Januar alle Flüge nach Tel Aviv, Dubai und zu vier weiteren Zielen.",
-        "quelle": "Stuttgarter Zeitung",
-        "url": "https://www.stuttgarter-zeitung.de/politik/iran-krieg-bundesregierung-beruft-sicherheitskabinett-ein-79912721.html"
+        "text": "Das Sicherheitskabinett hat „operative und diplomatische Schritte“ vereinbart, nennt aber keine Details. Berlin ist „sehr besorgt“ und fordert neue Gespräche. Lufthansa fliegt bis 4. Januar sechs Ziele in der Region nicht an.",
+        "quelle": "dts Nachrichtenagentur",
+        "url": "https://regionalheute.de/merz-telefoniert-mit-sicherheitskabinett-zu-angriffen-auf-den-iran-1798889402/"
       }
     ],
     "details": [
       {
         "tag": "Iran",
-        "titel": "USA und Israel greifen Iran an, das Schicksal von Chamenei ist offen",
-        "text": "Am frühen Samstagmorgen haben die USA und Israel Iran mit Raketen, Flugzeugen und Drohnen angegriffen. Israel nennt den Einsatz „True Alliance“. Explosionen gab es unter anderem in Teheran, Maschhad, Isfahan, Täbris und Bandar Abbas. Zu den Zielen zählen laut US-Angaben Atomanlagen, Raketen- und Drohnenstellungen, Kommandozentralen und mutmaßliche Chemiewaffenanlagen. Iran bestätigt einen Treffer auf die Atomanlage Fordo, sieht aber keine Strahlengefahr. Auf eine Insel bei Hormus warf die US-Luftwaffe eine GBU-43 ab, bekannt als „Mutter aller Bomben“.\n\nIsrael wollte den obersten Führer Modschtaba Chamenei in Maschhad töten und hält ihn laut Axios inzwischen für tot. Ein US-Beamter sagte dem Portal: „Wenn er in dem Gebäude war, ist er tot.“ Trump nannte die Chance „50:50, vielleicht 70:30“ und erwartet Klarheit in 24 bis 48 Stunden. Iran hat sich dazu nicht geäußert. Das Staatsfernsehen bestätigt den Tod von Said Dschalili, der Chamenei im Sicherheitsrat vertrat. Chameneis Vater war Ende Februar 2026 am ersten Kriegstag getötet worden.\n\nTrump begründet den Angriff mit Irans Atomprogramm, Chemiewaffen und Mordplänen gegen US-Politiker. Unabhängig belegt ist das nicht, Teheran bestreitet es. Trump spricht von 159 angegriffenen Orten in 27 Provinzen und sagt, er suche eigentlich keine Verhandlungen. CNN zählt mindestens 37 Tote in Iran. Staatsmedien nennen 13 in der Provinz Fars, acht in Maschhad und vier in Bandar Abbas. Auch der frühere Atomunterhändler Ali Bagheri Kani soll tot sein. Iran greift seinerseits Israel, die Golfstaaten und US-Botschaften an: In Riad brennt das Gebäude, in Bagdad gab es fünf Drohnenangriffe. Drei Raketen flogen Richtung Zypern, zwei fielen ins Meer, eine wurde abgefangen. Um 15 Uhr tritt Trump in Mar-a-Lago vor die Presse.",
+        "titel": "USA und Israel greifen Iran an, Teheran sagt: Chamenei lebt",
+        "text": "Am frühen Samstagmorgen haben die USA und Israel Iran mit Raketen, Flugzeugen und Drohnen angegriffen. Israel nennt den Einsatz „True Alliance“. Explosionen gab es unter anderem in Teheran, Maschhad, Isfahan, Täbris und Bandar Abbas. Zu den Zielen zählen laut US-Angaben Atomanlagen, Raketen- und Drohnenstellungen, Kommandozentralen und mutmaßliche Chemiewaffenanlagen. Iran bestätigt einen Treffer auf die Atomanlage Fordo, sieht aber keine Strahlengefahr. Auf eine Insel bei Hormus warf die US-Luftwaffe eine GBU-43 ab, bekannt als „Mutter aller Bomben“.\n\nIsrael wollte den obersten Führer Modschtaba Chamenei in Maschhad töten und hielt ihn laut Axios für tot. Teheran widerspricht: Außenminister Araghtschi versicherte führenden Politikern der Region laut Guardian, Chamenei lebe. Auch der Chef der Revolutionsgarden, Ahmad Wahidi, der selbst für tot erklärt worden war, meldete sich telefonisch im Staatsfernsehen und wies die Berichte zurück. Ein Lebenszeichen von Chamenei selbst gibt es nicht. Israels Regierungssprecher sagt, es sei „zu früh“ für ein Urteil. Trump nannte die Chance „50:50, vielleicht 70:30“ und erwartet Klarheit in 24 bis 48 Stunden. Sicher tot sind laut Staatsmedien Said Dschalili und der frühere Atomunterhändler Ali Bagheri Kani.\n\nIrans Gesundheitsministerium zählt 97 Tote und 389 Verletzte. Israel griff inzwischen auch die Atomanlage Natans an, aus Isfahan meldet die IAEA ebenfalls einen Angriff, aber keine erhöhte Strahlung. Iran beschießt Israel, die Golfstaaten und US-Vertretungen. Trümmer zweier abgefangener Raketen töteten zwölf Menschen bei Riad, in Kuwait starben drei Ägypter. An der US-Botschaft in Riad gab es laut Saudi-Arabien nur geringe Schäden. Trump begründet den Angriff mit Atomprogramm, Chemiewaffen und Mordplänen, unabhängig belegt ist das nicht. Seine Pressekonferenz in Mar-a-Lago war für 15 Uhr angesetzt, Aussagen daraus lagen bei diesem Stand noch nicht vor.",
         "wirkung": [
           {
             "markt": "Brent",
@@ -8663,15 +8656,20 @@
             "warum": "In Krisen suchen Anleger oft Sicherheit im Dollar, zudem sind US-Zinsen hoch und die USA fördern selbst viel Öl."
           }
         ],
-        "quelle": "CBS News",
-        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-        "zeit": "02.01."
+        "quelle": "24 News HD",
+        "url": "https://www.24newshd.tv/02-Jan-2027/iran-rejects-reports-mojtaba-khamenei-s-death-us-israeli-strike",
+        "zeit": "02.01., 14:28"
       },
       {
         "tag": "Golf",
-        "titel": "Katar schließt seine LNG-Häfen, die USA schützen in Hormus keine Schiffe mehr",
-        "text": "QatarEnergy hat am Samstag den Betrieb in Ras Laffan und Mesaieed bis auf Weiteres eingestellt und nennt eine direkte Bedrohung der Häfen. Alle Schiffe müssen die Häfen verlassen. Vor dem Krieg kam rund ein Fünftel der weltweiten LNG-Exporte aus Katar. Laut IEA gibt es für dieses Gas keinen anderen Weg als Hormus, und andere Exporteure arbeiten schon fast an der Grenze. Die meisten Kunden sitzen in Asien, sie konkurrieren nun mit Europa um den Ersatz.\n\nDas US-Militär hat den Reedereien mitgeteilt, dass es Schiffe in der Straße von Hormus vorerst nicht mehr schützt, und rät von der Durchfahrt ab. Ende Dezember fuhren laut Bloomberg 39 Schiffe am Tag mit US-Hilfe. Mehrere Reedereien sagten Fahrten ab, in Sohar und Fudschaira könnte die Beladung ruhen. Die Revolutionsgarden wollen ab 14:30 Uhr deutscher Zeit Ölhäfen am Golf und am Golf von Oman angreifen, die noch Tanker beladen. Das trifft auch Ausweichrouten wie die Pipeline der Emirate nach Fudschaira. Offen bleibt der saudische Weg über Yanbu am Roten Meer, dort drohen aber die Houthis.\n\nIran beschießt zugleich mehrere Golfstaaten. Die Emirate melden einen Toten und 13 Verletzte durch Trümmer. Saudi-Arabien fing fünf Raketen ab und behält sich eine Antwort vor. Trump hatte gewarnt, er werde Irans Energieversorgung zerstören, wenn Teheran Anlagen der Nachbarn angreift. Entscheidend ist heute, ob Iran seine Drohung nach 14:30 Uhr wahr macht.",
+        "titel": "Irak und Katar stoppen die Verladung, durch Hormus fährt kaum noch ein Schiff",
+        "text": "Irak hat am Samstag die Ölverladung an einer Plattform bei Basra ausgesetzt, nachdem zwei Drohnen darüber explodiert waren. Vier Insider sagten Reuters später, dass alle Häfen im Süden des Landes stillstehen. Das Land ist der zweitgrößte Förderer der Opec und exportiert dort den Großteil seines Öls. Wie lange der Stopp dauert, ist offen. QatarEnergy hat schon am Vormittag die LNG-Häfen Ras Laffan und Mesaieed geschlossen. Vor dem Krieg kam rund ein Fünftel der weltweiten LNG-Exporte aus Katar.\n\nDas US-Militär schützt Schiffe in der Straße von Hormus vorerst nicht mehr. Der Verkehr ist laut Bloomberg praktisch zum Erliegen gekommen, auch in Sohar und Fudschaira wird nicht verladen. Im Golf von Oman trafen am Vormittag zwei Geschosse einen Tanker, die Crew blieb unverletzt. Seit 14:30 Uhr gilt Irans Verbot, an Ölhäfen am Golf und am Golf von Oman anzulegen.\n\nDie Revolutionsgarden melden zudem Angriffe auf Dschubail und Ras Tanura in Saudi-Arabien und auf die Raffinerie Ruwais in den Emiraten. Bestätigt hat das zunächst niemand, in Ras Tanura gab es am Nachmittag Alarm. Iran nennt auch Seekabel als mögliche Ziele. Trump hatte gedroht, Irans Energieversorgung zu zerstören, wenn Teheran Anlagen der Nachbarn angreift. Ob die Raffinerien wirklich getroffen wurden, ist deshalb jetzt die wichtigste Frage für den Ölpreis.",
         "wirkung": [
+          {
+            "markt": "Brent",
+            "richtung": "steigt",
+            "warum": "Mit Irak fällt ein großer Exporteur vorerst aus. Bestätigen sich Schäden an saudischen Raffinerien, dürfte der Aufschlag größer werden. Öffnen die Häfen vor Montag, kleiner."
+          },
           {
             "markt": "Europäisches Gas (TTF)",
             "richtung": "steigt",
@@ -8686,16 +8684,11 @@
             "markt": "Tankerfracht & Versicherung",
             "richtung": "steigt",
             "warum": "Ohne US-Schutz und mit Irans Drohung gegen die Ölhäfen steigt das Risiko für jedes Schiff am Golf und damit die Prämie."
-          },
-          {
-            "markt": "Börsen am Golf",
-            "richtung": "faellt",
-            "warum": "Die Staaten sind selbst Ziel von Raketen. Eine schnelle Waffenruhe würde die Verluste begrenzen."
           }
         ],
-        "quelle": "The News International",
-        "url": "https://www.thenews.com.pk/latest/1429961-qatarenergy-suspends-operations-at-two-key-energy-ports-amid-middle-east-turmoil",
-        "zeit": "02.01., 11:20"
+        "quelle": "Iraqi News",
+        "url": "https://www.iraqinews.com/business/iraq-suspends-crude-oil-loading-at-platform-near-basra-oil-terminal/",
+        "zeit": "02.01., 11:32"
       },
       {
         "tag": "Märkte",
@@ -8729,8 +8722,8 @@
       },
       {
         "tag": "Deutschland",
-        "titel": "Merz beruft das Sicherheitskabinett ein, Gas und Sprit dürften teurer werden",
-        "text": "Kanzler Merz wurde in der Nacht über den Angriff informiert und berät seit dem Morgen mit Wadephul, Pistorius und Klingbeil. Für den späten Vormittag war eine Telefonkonferenz des Sicherheitskabinetts geplant. Themen sind der Schutz von Deutschen, Diplomaten und Bundeswehrsoldaten in der Region sowie Hilfe für Israel. Beschlüsse waren bis zum Mittag nicht bekannt. Der SPD-Außenpolitiker Ahmetović nennt den Angriff rechtswidrig und warnt, er stärke das Regime. Lufthansa setzt bis 4. Januar die Flüge nach Tel Aviv, Dubai, Amman, Beirut, Erbil und Bagdad aus.\n\nSeit Neujahr fehlt der Tankrabatt von 16,7 Cent je Liter. Am Neujahrsmorgen kostete E10 laut ADAC im Schnitt 2,053 €, Diesel 2,256 €. Steigt Öl am Montag, dürfte sich das an den Tankstellen schnell zeigen. Der Spritpreisdeckel greift am 6. Januar, begrenzt aber nur die Margen, das räumt auch die Koalition ein.\n\nBeim Gas ist die Reserve klein. Die deutschen Speicher waren am 30. Dezember zu 46,3 % gefüllt, ein Jahr zuvor zu 57,1 %. Seit Neujahr ist russisches LNG in der EU ganz verboten. RWE-Chef Krebber erwartet trotzdem keinen Mangel. Sinkende Preise sieht er 2027 aber nur, wenn sich die Lage im Nahen Osten entspannt. Mit dem Stopp der Häfen in Katar ist das vorerst in die Ferne gerückt.",
+        "titel": "Berlin ist „sehr besorgt“, Gas und Sprit dürften teurer werden",
+        "text": "Das Sicherheitskabinett hat am Samstag 45 Minuten telefoniert und „operative und diplomatische Schritte“ vereinbart. Welche das sind, sagte Regierungssprecher Kornelius nicht. Es ging um Deutsche, Soldaten und Botschaftspersonal in der Region, um die innere Sicherheit und um erste Folgen für den Energiemarkt, über die Wirtschaftsministerin Reiche berichtete. Die Regierung ist „sehr besorgt“ und ruft die USA und Iran zu Verhandlungen auf. Von Teheran verlangt sie ein Ende der Angriffe auf Nachbarn und des militärischen Atomprogramms. Der SPD-Außenpolitiker Ahmetović nennt den Angriff der USA und Israels rechtswidrig. Lufthansa setzt bis 4. Januar die Flüge nach Tel Aviv, Dubai, Amman, Beirut, Erbil und Bagdad aus.\n\nSeit Neujahr fehlt der Tankrabatt von 16,7 Cent je Liter. Am Neujahrsmorgen kostete E10 laut ADAC im Schnitt 2,053 €, Diesel 2,256 €. Steigt Öl am Montag, dürfte sich das an den Tankstellen schnell zeigen. Der Spritpreisdeckel greift am 6. Januar, begrenzt aber nur die Margen, das räumt auch die Koalition ein.\n\nBeim Gas ist die Reserve klein. Die deutschen Speicher waren am 30. Dezember zu 46,3 % gefüllt, ein Jahr zuvor zu 57,1 %. Seit Neujahr ist russisches LNG in der EU ganz verboten. RWE-Chef Krebber erwartet trotzdem keinen Mangel. Sinkende Preise sieht er 2027 aber nur, wenn sich die Lage im Nahen Osten entspannt. Mit dem Stopp der Häfen in Katar ist das vorerst in die Ferne gerückt.",
         "wirkung": [
           {
             "markt": "Verbraucherpreise Deutschland",
@@ -8753,9 +8746,9 @@
             "warum": "Höhere Strompreise helfen Erzeugern wie RWE. Die Politik könnte aber mit neuen Abgaben reagieren."
           }
         ],
-        "quelle": "Stuttgarter Zeitung",
-        "url": "https://www.stuttgarter-zeitung.de/politik/iran-krieg-bundesregierung-beruft-sicherheitskabinett-ein-79912721.html",
-        "zeit": "02.01., 10:21"
+        "quelle": "dts Nachrichtenagentur",
+        "url": "https://regionalheute.de/merz-telefoniert-mit-sicherheitskabinett-zu-angriffen-auf-den-iran-1798889402/",
+        "zeit": "02.01., 12:30"
       },
       {
         "tag": "USA",
@@ -8784,8 +8777,8 @@
       },
       {
         "tag": "Ukraine",
-        "titel": "Die Feuerpause ist vorbei, Russland greift sofort wieder an",
-        "text": "Um 22:01 Uhr endete die zweite von drei 48-stündigen Waffenruhen, Minuten später griff Russland wieder an. Die ukrainische Luftwaffe zählte in der Nacht 107 Drohnen, 46 davon mit Düsenantrieb, dazu Marschflugkörper. 92 Drohnen wurden abgewehrt, neun Orte getroffen. In Sumy traf ein Angriff ein neunstöckiges Wohnhaus: 13 Verletzte, darunter drei Kinder, 54 Menschen wurden herausgeholt. Auch Kiew und Charkiw wurden angegriffen. Russland meldet 91 abgeschossene ukrainische Drohnen, einige davon über der Region Tula. Dort war laut Berichten das Chemiewerk Asot in Nowomoskowsk das Ziel, das auch Vorprodukte für Sprengstoff liefert. Schäden sind nicht bestätigt.\n\nWährend der Pause starben laut Kiew sechs Zivilisten, 15 wurden verletzt. Moskau wirft der Ukraine 4.007 Verstöße vor. Die Angaben sind nicht unabhängig geprüft. Die dritte Pause gilt vom 5. bis 7. Januar, dann sollen auch je 500 Gefangene freikommen.\n\nAm Boden kommt Russland kaum voran. Laut Euronews gewann es 2026 weniger als 70 Quadratkilometer, 2025 waren es mehr als 4.800. Das ISW rechnet vor, dass Moskau beim jetzigen Tempo über 60 Jahre für den Rest der Region Donezk bräuchte. Putin setzt laut ISW deshalb auf Fernangriffe im Winter. Der neue Iran-Krieg könnte die Ukraine treffen: Abfangraketen vom Typ Patriot dürften nun auch am Golf stärker gebraucht werden.",
+        "titel": "Die Feuerpause ist vorbei, Selenskyj warnt vor neuen Großangriffen",
+        "text": "Um 22:01 Uhr endete die zweite von drei 48-stündigen Waffenruhen, Minuten später griff Russland wieder an. Die ukrainische Luftwaffe zählte in der Nacht 107 Drohnen und dazu Marschflugkörper. In Barwinkowe in der Region Charkiw starben zwei Menschen, in Sumy wurden 13 verletzt, darunter drei Kinder, in Saporischschja drei. Das besetzte Atomkraftwerk Saporischschja verlor am Vormittag die externe Stromversorgung, zum 33. Mal seit der Besetzung. Dieselgeneratoren halten die Sicherheitssysteme am Laufen. Selenskyj warnt, Russland bereite neue Großangriffe mit Raketen und Marschflugkörpern vor. Russland meldet seinerseits 91 abgeschossene ukrainische Drohnen.\n\nWährend der Pause starben laut Kiew sechs Zivilisten, 15 wurden verletzt. Moskau wirft der Ukraine 4.007 Verstöße vor. Die Angaben sind nicht unabhängig geprüft. Die dritte Pause gilt vom 5. bis 7. Januar, dann sollen auch je 500 Gefangene freikommen.\n\nAm Boden kommt Russland kaum voran. Laut Euronews gewann es 2026 weniger als 70 Quadratkilometer, 2025 waren es mehr als 4.800. Das ISW rechnet vor, dass Moskau beim jetzigen Tempo über 60 Jahre für den Rest der Region Donezk bräuchte. Putin setzt laut ISW deshalb auf Fernangriffe im Winter. Der neue Iran-Krieg könnte die Ukraine treffen: Abfangraketen vom Typ Patriot dürften nun auch am Golf stärker gebraucht werden.",
         "wirkung": [
           {
             "markt": "Rüstungsaktien (Rheinmetall, Hensoldt)",
@@ -8804,8 +8797,8 @@
           }
         ],
         "quelle": "LB.ua",
-        "url": "https://en.lb.ua/news/2027/01/02/57244_russian_strike_sumy_residential.html",
-        "zeit": "02.01., 08:04"
+        "url": "https://en.lb.ua/news/2027/01/02/57310_zelenskyy_warns_russia_preparing.html",
+        "zeit": "02.01., 14:00"
       }
     ],
     "begriffe": [
@@ -8862,9 +8855,9 @@
     ]
   },
   "energie": {
-    "stand": "02.01. 12:07",
+    "stand": "02.01. 15:08",
     "oel": {
-      "lage": "Das US-Militär schützt seit heute keine Schiffe mehr in der Straße von Hormus, Iran will ab 14:30 Uhr Ölhäfen angreifen, die noch Tanker beladen. Durch Hormus kamen laut Kpler zuletzt 10,9 Mio. Barrel am Tag, vor dem Krieg waren es 17,1 Mio. Brent schloss 2026 bei 90,33 $ und stieg im Wochenendhandel auf Hyperliquid auf rund 97 $. Der reguläre Handel beginnt am Montag um 0 Uhr.",
+      "lage": "Der Schiffsverkehr durch Hormus ruht laut Bloomberg praktisch, und Irak hat laut Reuters die Ausfuhr über alle Häfen im Süden gestoppt. Auch in Sohar und Fudschaira wird nicht verladen. Brent schloss 2026 bei 90,33 $ und stieg im Wochenendhandel auf Hyperliquid auf rund 97 $, der reguläre Handel beginnt am Montag um 0 Uhr.",
       "foerderung": [
         {
           "land": "USA",
@@ -9033,7 +9026,7 @@
         {
           "route": "Straße von Hormus",
           "normal": "20,9 Mio. b/d",
-          "lage": "im Schnitt 10,9 Mio. b/d in der Woche bis 29.12. (Kpler); seit 2.1. kein US-Schutz für Schiffe, Katars LNG-Häfen geschlossen, Iran droht Ölhäfen ab 14:30 Uhr",
+          "lage": "im Schnitt 10,9 Mio. b/d in der Woche bis 29.12. (Kpler); seit 2.1. ruht der Verkehr laut Bloomberg praktisch, Irak und Katar haben die Verladung gestoppt",
           "status": "rot"
         },
         {
@@ -9160,6 +9153,44 @@
     ],
     "news": [
       {
+        "tag": "Öl",
+        "titel": "Irak setzt die Ölverladung bei Basra aus, nachdem zwei Drohnen über der Plattform explodierten",
+        "warum": "Vier Insider sagten Reuters inzwischen, dass alle Häfen im Süden des Landes stillstehen. Irak ist der zweitgrößte Förderer der Opec und exportiert dort den Großteil seines Öls.",
+        "quelle": "Iraqi News",
+        "url": "https://www.iraqinews.com/business/iraq-suspends-crude-oil-loading-at-platform-near-basra-oil-terminal/",
+        "zeit": "02.01., 11:32",
+        "medien": [
+          "Iraqi News",
+          "Reuters",
+          "Clash Report"
+        ]
+      },
+      {
+        "tag": "Öl",
+        "titel": "Iran meldet Angriffe auf Raffinerien in Saudi-Arabien und den Emiraten, bestätigt ist das nicht",
+        "warum": "Die Revolutionsgarden nennen Dschubail, Ras Tanura und Ruwais und sprechen von Vergeltung für Angriffe auf ein iranisches Chemiewerk. Aramco, Adnoc und die Regierungen äußerten sich zunächst nicht.",
+        "quelle": "Clash Report",
+        "url": "https://clashreport.com/world/articles/iran-s-irgc-claims-strikes-on-jubail-ras-tanura-and-ruwais-oil-facilities-k5wnalrcbg",
+        "zeit": "02.01., 14:26",
+        "medien": [
+          "Clash Report",
+          "Islamic Invitation Turkey"
+        ]
+      },
+      {
+        "tag": "Hormus",
+        "titel": "Zwei Geschosse treffen einen Tanker im Golf von Oman, die Crew ist unverletzt",
+        "warum": "Es ist laut UKMTO der erste Angriff auf ein Handelsschiff seit Beginn der neuen Kämpfe. Wer schoss, ist offen. Die Hormus-Durchfahrten lagen schon zuvor rund 75 % unter dem Vorkriegsniveau.",
+        "quelle": "3News",
+        "url": "https://3news.com/news/world/tanker-hit-gulf-of-oman",
+        "zeit": "02.01., 14:42",
+        "medien": [
+          "3News",
+          "Xinhua",
+          "Middle East Eye"
+        ]
+      },
+      {
         "tag": "Gas",
         "titel": "Katar stoppt den Betrieb an den LNG-Häfen Ras Laffan und Mesaieed und schickt alle Schiffe weg",
         "warum": "QatarEnergy nennt eine direkte Bedrohung der Häfen in der Region. Vor dem Krieg kamen rund 20 % der weltweiten LNG-Exporte aus Katar, Ersatz ist laut IEA kaum zu finden.",
@@ -9200,7 +9231,7 @@
       },
       {
         "tag": "Öl",
-        "titel": "Iran verbietet Tankern ab 14:30 Uhr das Anlegen an Ölhäfen am Golf und droht mit Angriffen",
+        "titel": "Iran verbietet Tankern seit 14:30 Uhr das Anlegen an Ölhäfen am Golf und droht mit Angriffen",
         "warum": "Das Verbot gilt auch für den Golf von Oman und damit für Ausweichhäfen außerhalb von Hormus. Wer trotzdem belädt, ist für die Revolutionsgarden ein „legitimes Ziel“.",
         "quelle": "Bloomberg",
         "url": "https://www.business-standard.com/amp/world-news/iran-threatens-to-target-gulf-oil-terminals-amid-renewed-regional-conflict-127010200302_1.html",
@@ -9210,44 +9241,6 @@
           "Reuters",
           "Times of Israel",
           "Al Jazeera"
-        ]
-      },
-      {
-        "tag": "Öl",
-        "titel": "Analysten halten nach dem Angriff auf Iran einen Ölpreis von 100 $ für möglich",
-        "warum": "Die Eurasia Group rechnet mit einem Sprung auf 100 $ oder mehr. US-Öl stieg im Wochenendhandel des Brokers IG schon um fast 8 %.",
-        "quelle": "Reuters",
-        "url": "https://www.timeslive.co.za/news/world/2027-01-02-renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/",
-        "zeit": "02.01., 08:43",
-        "medien": [
-          "Reuters",
-          "The National"
-        ]
-      },
-      {
-        "tag": "Kraftstoff",
-        "titel": "Union und SPD räumen ein: Der Spritpreisdeckel ab 6. Januar entlastet nur begrenzt",
-        "warum": "SPD-Fraktionsvize Zorn sagt, der Deckel gleiche das Ende des Tankrabatts von rund 17 Cent nicht voll aus. Die Grünen fordern eine Übergewinnsteuer, die Linke einen Gewinndeckel. Der Iran-Angriff könnte Sprit zusätzlich verteuern.",
-        "quelle": "dts Nachrichtenagentur",
-        "url": "https://regionalheute.de/spritpreisdeckel-koalition-raeumt-begrenzte-wirkung-ein-1798844588/",
-        "zeit": "02.01., 00:03",
-        "medien": [
-          "dts Nachrichtenagentur",
-          "n-tv"
-        ]
-      },
-      {
-        "tag": "Hormus",
-        "titel": "Drei Seeleute nach Treffer auf Tanker „Al Faya“ vor Oman vermisst",
-        "warum": "Ein unbekanntes Geschoss traf den Supertanker nördlich von Sohar. Laut Indiens Schifffahrtsminister fehlen drei Besatzungsmitglieder, das Schiff wird gelöscht. Die britische Behörde UKMTO hatte zunächst keine Opfer gemeldet.",
-        "quelle": "Anadolu",
-        "url": "https://tribune.com.pk/story/2648403/2-indian-seafarers-missing-after-liberia-flagged-tanker-attacked-near-strait-of-hormuz",
-        "zeit": "01.01., 06:53",
-        "medien": [
-          "Anadolu",
-          "The Week",
-          "Reuters",
-          "Gulf News"
         ]
       }
     ]
